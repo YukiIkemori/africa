@@ -32,9 +32,15 @@ dots receives requests through the relay.
 - [x] Logo mark and icons: A mark (header, favicon, touch icon, 512 logo).
 - [x] Sister-site footer: AsiaVela, MenaVela and LatamVela (`ui.json` `sisterSites`, `SISTER_SITES` in generate.py).
 - [x] Own IndexNow key in `africavela-hosting.yml`.
-- [ ] Region copy still LatamVela's in the 14 other languages: the theme hubs (`site/themes.json`; English done),
-      the festival calendar and entry table page copy (`site/calendar.json`, `site/entry-table.json`,
-      `site/entry-americas.json` notes). Rewrite with the rows / translations, before the first country goes public.
+- [x] Region copy for Africa in 15 languages (2026-12-01): theme hubs (`site/themes.json`), festival calendar and
+      entry table page copy (`site/calendar.json`, `site/entry-table.json`); LatamVela's country notes removed from
+      `site/entry-americas.json`. Written by one agent: include in the independent language check. The calendar's
+      front teaser names Easter, Eid al-Fitr and Diwali: keep them as rows when the calendar is built.
+- [x] Hungarian pages named "AsiaVela" in inflected forms (AsiaVelát, AsiaVelával ...): fixed to AfricaVela, and
+      "a AfricaVela" to "az AfricaVela".
+- [ ] Festival calendar rows and entry-table rows (`site/calendar.json`, `site/entry-table.json`,
+      `site/entry-americas.json` cells): build from the reviewed entry guides and official sources once the English
+      editions are accepted (the pages appear when rows exist).
 - [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
 
 ## B. Accounts and hosting (through dots)
