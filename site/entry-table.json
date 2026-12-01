@@ -1,0 +1,442 @@
+{
+  "path": "africa-entry-requirements",
+  "modifiedAt": "2026-12-01",
+  "langs": {
+    "en": {
+      "nav": "Africa entry rules at a glance",
+      "title": "Africa entry requirements 2027: visa rules for {countries} countries",
+      "description": "Visa, online forms, yellow fever and passport rules for UK, EU, Norwegian and Swiss passports in {countries} African countries, plus US, Canadian and Australian passports. See each guide for exceptions.",
+      "heading": "Africa entry requirements at a glance",
+      "intro": "Entry rules for UK, EU, Norwegian and Swiss passport holders in {countries} African countries: whether you need a visa, how long you can stay, what to file or carry before you fly, including yellow-fever certificates, and how long your passport must be valid. A second table covers US, Canadian and Australian passports. Each row comes from our full entry guide for that country, checked against official sources.",
+      "how": "Entry rules depend on your exact nationality and passport, and they change. Use this table to see where you need to act, then open the country's guide for the full rules, fees and exceptions, and check the official site before you book. Coverage varies by row. If your Icelandic, Liechtenstein or other passport is not covered by a row, start from the guide and check its official nationality list.",
+      "kindLabels": {
+        "free": "Visa-free",
+        "mixed": "Depends on passport",
+        "visa": "Visa or authorisation needed"
+      },
+      "kindText": {
+        "free": "No visa for these passports for a short tourist visit.",
+        "mixed": "Visa-free for some of these passports; others need a visa or an online authorisation.",
+        "visa": "Every passport in this group needs a visa or an online authorisation."
+      },
+      "colCountry": "Country",
+      "colVisa": "Visa and stay (UK, EU, Norwegian and Swiss passports)",
+      "colBefore": "Before you fly",
+      "colPassport": "Passport",
+      "seeGuide": "See the guide",
+      "guideLink": "Full guide",
+      "articleLink": "Compare all {countries} countries: Africa entry requirements at a glance",
+      "frontTitle": "Visa rules for {countries} countries, one table",
+      "frontText": "Where UK, EU, Norwegian, Swiss, US, Canadian and Australian passports need a visa or an online form, how long you can stay and when a yellow-fever certificate is asked for.",
+      "frontButton": "Compare entry rules",
+      "officialLink": "Official source"
+    },
+    "de": {
+      "nav": "Einreiseregeln in Lateinamerika im Überblick",
+      "title": "Einreisebestimmungen Lateinamerika 2027: Visaregeln für {countries} Länder",
+      "description": "Regeln zu Visum, Online-Formularen, Gelbfieber und Reisepass für britische, EU-, norwegische und Schweizer Pässe in {countries} Ländern Lateinamerikas, dazu US-amerikanische, kanadische und australische Pässe. Ausnahmen stehen im jeweiligen Reiseführer.",
+      "heading": "Einreisebestimmungen in Lateinamerika im Überblick",
+      "intro": "Einreiseregeln für Inhaber britischer, EU-, norwegischer und Schweizer Pässe in {countries} Ländern Lateinamerikas: ob Sie ein Visum brauchen, wie lange Sie bleiben dürfen, was Sie vor dem Abflug einreichen oder mitführen müssen, einschließlich Gelbfieberbescheinigungen, und wie lange Ihr Pass gültig sein muss. Eine zweite Tabelle behandelt US-amerikanische, kanadische und australische Pässe. Jede Zeile stammt aus unserem ausführlichen Einreise-Ratgeber für das jeweilige Land, geprüft anhand amtlicher Quellen.",
+      "how": "Die Einreiseregeln hängen von Ihrer genauen Staatsangehörigkeit und Ihrem Pass ab, und sie ändern sich. Sehen Sie in dieser Tabelle nach, wo Sie etwas erledigen müssen, öffnen Sie dann den Reiseführer des Landes für alle Regeln, Gebühren und Ausnahmen und prüfen Sie vor der Buchung die offizielle Website. Welche Pässe erfasst sind, unterscheidet sich je nach Zeile. Falls eine Zeile Ihren isländischen, liechtensteinischen oder anderen Pass nicht erfasst, beginnen Sie beim Reiseführer und prüfen die offizielle Liste der Staatsangehörigkeiten.",
+      "kindLabels": {
+        "free": "Visumfrei",
+        "mixed": "Je nach Pass",
+        "visa": "Visum oder Genehmigung nötig"
+      },
+      "kindText": {
+        "free": "Kein Visum für diese Pässe bei einem kurzen touristischen Besuch.",
+        "mixed": "Visumfrei für einige dieser Pässe; andere brauchen ein Visum oder eine Online-Reisegenehmigung.",
+        "visa": "Jeder Pass in dieser Gruppe braucht ein Visum oder eine Online-Reisegenehmigung."
+      },
+      "colCountry": "Land",
+      "colVisa": "Visum und Aufenthalt (britische, EU-, norwegische und Schweizer Pässe)",
+      "colBefore": "Vor dem Abflug",
+      "colPassport": "Reisepass",
+      "seeGuide": "Zum Reiseführer",
+      "guideLink": "Vollständiger Reiseführer",
+      "articleLink": "Alle {countries} Länder im Vergleich: Einreisebestimmungen in Lateinamerika im Überblick",
+      "frontTitle": "Visaregeln für {countries} Länder in einer Tabelle",
+      "frontText": "Wo Sie mit britischen, EU-, norwegischen, Schweizer, US-amerikanischen, kanadischen und australischen Pässen ein Visum oder ein Online-Formular brauchen, wie lange Sie bleiben dürfen und wann eine Gelbfieberbescheinigung verlangt wird.",
+      "frontButton": "Einreiseregeln vergleichen",
+      "officialLink": "Offizielle Quelle"
+    },
+    "fr": {
+      "nav": "Conditions d’entrée en Amérique latine en un coup d’œil",
+      "title": "Conditions d’entrée en Amérique latine 2027 : règles de visa pour {countries} pays",
+      "description": "Règles de visa, formulaires en ligne, fièvre jaune et passeport pour les passeports britanniques, de l’UE, norvégiens et suisses dans {countries} pays d’Amérique latine, ainsi que pour les passeports américains, canadiens et australiens. Les exceptions figurent dans chaque guide.",
+      "heading": "Conditions d’entrée en Amérique latine en un coup d’œil",
+      "intro": "Les règles d’entrée pour les titulaires de passeports britanniques, de l’UE, norvégiens et suisses dans {countries} pays d’Amérique latine : faut-il un visa, combien de temps pouvez-vous rester, que faut-il déposer ou emporter avant le vol, certificats de fièvre jaune compris, et quelle doit être la validité de votre passeport. Un second tableau couvre les passeports américains, canadiens et australiens. Chaque ligne provient de notre guide complet sur l’entrée dans le pays concerné, vérifié auprès des sources officielles.",
+      "how": "Les règles d’entrée dépendent de votre nationalité exacte et de votre passeport, et elles changent. Servez-vous de ce tableau pour voir où vous devez effectuer une démarche, puis ouvrez le guide du pays pour l’ensemble des règles, des frais et des exceptions, et vérifiez le site officiel avant de réserver. Les passeports pris en compte varient selon les lignes. Si une ligne ne couvre pas votre passeport islandais, liechtensteinois ou tout autre passeport, commencez par le guide et consultez la liste officielle des nationalités.",
+      "kindLabels": {
+        "free": "Sans visa",
+        "mixed": "Selon le passeport",
+        "visa": "Visa ou autorisation requis"
+      },
+      "kindText": {
+        "free": "Pas de visa pour ces passeports pour un court séjour touristique.",
+        "mixed": "Sans visa pour certains de ces passeports ; les autres ont besoin d’un visa ou d’une autorisation en ligne.",
+        "visa": "Chaque passeport de ce groupe a besoin d’un visa ou d’une autorisation en ligne."
+      },
+      "colCountry": "Pays",
+      "colVisa": "Visa et séjour (passeports britanniques, de l’UE, norvégiens et suisses)",
+      "colBefore": "Avant le vol",
+      "colPassport": "Passeport",
+      "seeGuide": "Voir le guide",
+      "guideLink": "Guide complet",
+      "articleLink": "Comparez les {countries} pays : conditions d’entrée en Amérique latine en un coup d’œil",
+      "frontTitle": "Les règles de visa de {countries} pays, en un seul tableau",
+      "frontText": "Où les passeports britanniques, de l’UE, norvégiens, suisses, américains, canadiens et australiens ont besoin d’un visa ou d’un formulaire en ligne, combien de temps vous pouvez rester et quand un certificat de fièvre jaune est demandé.",
+      "frontButton": "Comparer les règles d’entrée",
+      "officialLink": "Source officielle"
+    },
+    "it": {
+      "nav": "Regole d’ingresso in America Latina in sintesi",
+      "title": "Requisiti d’ingresso in America Latina 2027: regole sui visti per {countries} paesi",
+      "description": "Regole su visto, moduli online, febbre gialla e passaporto per i passaporti britannici, UE, norvegesi e svizzeri in {countries} paesi dell'America Latina, oltre ai passaporti statunitensi, canadesi e australiani. Le eccezioni sono in ogni guida.",
+      "heading": "Requisiti d’ingresso in America Latina in sintesi",
+      "intro": "Le regole d’ingresso per i titolari di passaporto britannico, UE, norvegese e svizzero in {countries} paesi dell'America Latina: se vi serve un visto, quanto potete restare, cosa presentare o portare con voi prima del volo, compresi i certificati per la febbre gialla, e per quanto deve essere valido il passaporto. Una seconda tabella riguarda i passaporti statunitensi, canadesi e australiani. Ogni riga viene dalla nostra guida completa all’ingresso nel rispettivo paese, verificata sulle fonti ufficiali.",
+      "how": "Le regole d’ingresso dipendono dalla vostra nazionalità e dal vostro passaporto esatti, e cambiano. Usate questa tabella per vedere dove dovete sbrigare una pratica, poi aprite la guida del paese per le regole complete, le tariffe e le eccezioni, e controllate il sito ufficiale prima di prenotare. I passaporti inclusi variano da una riga all’altra. Se una riga non include il vostro passaporto islandese, del Liechtenstein o un altro passaporto, partite dalla guida e consultate l’elenco ufficiale delle nazionalità.",
+      "kindLabels": {
+        "free": "Senza visto",
+        "mixed": "Dipende dal passaporto",
+        "visa": "Serve visto o autorizzazione"
+      },
+      "kindText": {
+        "free": "Nessun visto per questi passaporti per una breve visita turistica.",
+        "mixed": "Senza visto per alcuni di questi passaporti; per altri serve un visto o un'autorizzazione online.",
+        "visa": "Ogni passaporto di questo gruppo ha bisogno di un visto o di un'autorizzazione online."
+      },
+      "colCountry": "Paese",
+      "colVisa": "Visto e soggiorno (passaporti britannici, UE, norvegesi e svizzeri)",
+      "colBefore": "Prima del volo",
+      "colPassport": "Passaporto",
+      "seeGuide": "Vedi la guida",
+      "guideLink": "Guida completa",
+      "articleLink": "Confrontate tutti i {countries} paesi: requisiti d’ingresso in America Latina in sintesi",
+      "frontTitle": "Le regole sui visti di {countries} paesi, in una tabella",
+      "frontText": "Dove con un passaporto britannico, UE, norvegese, svizzero, statunitense, canadese o australiano vi serve un visto o un modulo online, quanto potete restare e quando viene richiesto un certificato per la febbre gialla.",
+      "frontButton": "Confronta le regole d'ingresso",
+      "officialLink": "Fonte ufficiale"
+    },
+    "es": {
+      "nav": "Requisitos de entrada en Latinoamérica de un vistazo",
+      "title": "Requisitos de entrada en Latinoamérica 2027: normas de visado para {countries} países",
+      "description": "Normas de visado, formularios en línea, fiebre amarilla y pasaporte para pasaportes británicos, de la UE, noruegos y suizos en {countries} países de Latinoamérica, además de pasaportes estadounidenses, canadienses y australianos. Consulta las excepciones en cada guía.",
+      "heading": "Requisitos de entrada en Latinoamérica de un vistazo",
+      "intro": "Las normas de entrada para titulares de pasaportes británicos, de la UE, noruegos y suizos en {countries} países de Latinoamérica: si necesitas visado, cuánto tiempo puedes quedarte, qué tramitar o llevar antes de volar, incluidos los certificados de fiebre amarilla, y cuánta validez debe tener tu pasaporte. Una segunda tabla cubre los pasaportes estadounidenses, canadienses y australianos. Cada fila procede de nuestra guía completa de entrada a ese país, comprobada con fuentes oficiales.",
+      "how": "Las normas de entrada dependen de tu nacionalidad y tu pasaporte exactos, y cambian. Usa esta tabla para ver dónde tienes que hacer algún trámite, abre después la guía del país para consultar todas las normas, tasas y excepciones, y comprueba la web oficial antes de reservar. Los pasaportes incluidos varían según la fila. Si una fila no incluye tu pasaporte islandés, de Liechtenstein u otro pasaporte, empieza por la guía y consulta la lista oficial de nacionalidades.",
+      "kindLabels": {
+        "free": "Sin visado",
+        "mixed": "Según el pasaporte",
+        "visa": "Visado o autorización"
+      },
+      "kindText": {
+        "free": "Sin visado para estos pasaportes en una visita turística corta.",
+        "mixed": "Sin visado para algunos de estos pasaportes; otros necesitan visado o una autorización en línea.",
+        "visa": "Todos los pasaportes de este grupo necesitan visado o una autorización en línea."
+      },
+      "colCountry": "País",
+      "colVisa": "Visado y estancia (pasaportes británicos, de la UE, noruegos y suizos)",
+      "colBefore": "Antes de volar",
+      "colPassport": "Pasaporte",
+      "seeGuide": "Ver la guía",
+      "guideLink": "Guía completa",
+      "articleLink": "Compara los {countries} países: requisitos de entrada en Latinoamérica de un vistazo",
+      "frontTitle": "Normas de visado de {countries} países, en una tabla",
+      "frontText": "Dónde necesitas visado o un formulario en línea con un pasaporte británico, de la UE, noruego, suizo, estadounidense, canadiense o australiano, cuánto tiempo puedes quedarte y cuándo se pide un certificado de fiebre amarilla.",
+      "frontButton": "Comparar normas de entrada",
+      "officialLink": "Fuente oficial"
+    },
+    "sv": {
+      "nav": "Inreseregler i Latinamerika i korthet",
+      "title": "Inresekrav i Latinamerika 2027: visumregler för {countries} länder",
+      "description": "Regler om visum, onlineformulär, gula febern och pass för brittiska, EU-, norska och schweiziska pass i {countries} länder i Latinamerika, samt för amerikanska, kanadensiska och australiska pass. Undantag finns i varje guide.",
+      "heading": "Inresekrav i Latinamerika i korthet",
+      "intro": "Inreseregler för innehavare av brittiska, EU-, norska och schweiziska pass i {countries} länder i Latinamerika: om du behöver visum, hur länge du får stanna, vad du ska fylla i eller ha med dig innan du flyger, inklusive intyg om vaccination mot gula febern, och hur länge passet måste vara giltigt. En andra tabell gäller amerikanska, kanadensiska och australiska pass. Varje rad kommer från vår fullständiga inreseguide för landet, kontrollerad mot officiella källor.",
+      "how": "Inresereglerna beror på din exakta nationalitet och ditt pass, och de ändras. Använd tabellen för att se var du behöver ordna något, öppna sedan landets guide för alla regler, avgifter och undantag och kontrollera den officiella webbplatsen innan du bokar. Vilka pass som omfattas varierar mellan raderna. Om ditt isländska pass, ditt pass från Liechtenstein eller något annat pass inte omfattas av en rad, börja med guiden och kontrollera den officiella listan över nationaliteter.",
+      "kindLabels": {
+        "free": "Visumfritt",
+        "mixed": "Beror på passet",
+        "visa": "Visum eller resetillstånd krävs"
+      },
+      "kindText": {
+        "free": "Inget visum krävs för dessa pass vid ett kort turistbesök.",
+        "mixed": "Visumfritt för vissa av dessa pass; andra behöver visum eller ett resetillstånd online.",
+        "visa": "Alla pass i den här gruppen behöver visum eller ett resetillstånd online."
+      },
+      "colCountry": "Land",
+      "colVisa": "Visum och vistelse (brittiska pass, EU-pass samt norska och schweiziska pass)",
+      "colBefore": "Före avresan",
+      "colPassport": "Pass",
+      "seeGuide": "Se guiden",
+      "guideLink": "Fullständig guide",
+      "articleLink": "Jämför alla {countries} länder: inresekrav i Latinamerika i korthet",
+      "frontTitle": "Visumregler för {countries} länder, i en tabell",
+      "frontText": "Var du med brittiskt, EU-, norskt, schweiziskt, amerikanskt, kanadensiskt eller australiskt pass behöver visum eller ett onlineformulär, hur länge du får stanna och när ett intyg om vaccination mot gula febern krävs.",
+      "frontButton": "Jämför inreseregler",
+      "officialLink": "Officiell källa"
+    },
+    "nl": {
+      "nav": "Inreisregels Latijns-Amerika in één oogopslag",
+      "title": "Inreisvereisten Latijns-Amerika 2027: visumregels voor {countries} landen",
+      "description": "Regels voor visum, onlineformulieren, gele koorts en paspoort voor Britse, EU-, Noorse en Zwitserse paspoorten in {countries} Latijns-Amerikaanse landen, plus Amerikaanse, Canadese en Australische paspoorten. Uitzonderingen staan in elke gids.",
+      "heading": "Inreisvereisten Latijns-Amerika in één oogopslag",
+      "intro": "Inreisregels voor houders van een Brits, EU-, Noors of Zwitsers paspoort in {countries} Latijns-Amerikaanse landen: of je een visum nodig hebt, hoe lang je mag blijven, wat je vóór je vlucht moet invullen of meenemen, inclusief bewijzen van inenting tegen gele koorts, en hoe lang je paspoort geldig moet zijn. Een tweede tabel behandelt Amerikaanse, Canadese en Australische paspoorten. Elke rij komt uit onze volledige inreisgids voor dat land, gecontroleerd aan de hand van officiële bronnen.",
+      "how": "Inreisregels hangen af van je precieze nationaliteit en paspoort, en ze veranderen. Gebruik deze tabel om te zien waar je iets moet regelen, open dan de gids van het land voor alle regels, kosten en uitzonderingen en controleer de officiële site voordat je boekt. Welke paspoorten worden behandeld, verschilt per rij. Als je IJslandse paspoort, je paspoort uit Liechtenstein of een ander paspoort niet in een rij wordt behandeld, begin je bij de gids en controleer je de officiële nationaliteitenlijst.",
+      "kindLabels": {
+        "free": "Visumvrij",
+        "mixed": "Hangt af van paspoort",
+        "visa": "Visum of reisautorisatie nodig"
+      },
+      "kindText": {
+        "free": "Geen visum nodig met deze paspoorten voor een kort toeristisch bezoek.",
+        "mixed": "Visumvrij voor sommige van deze paspoorten; andere hebben een visum of een online reisautorisatie nodig.",
+        "visa": "Elk paspoort in deze groep heeft een visum of een online reisautorisatie nodig."
+      },
+      "colCountry": "Land",
+      "colVisa": "Visum en verblijf (Britse, EU-, Noorse en Zwitserse paspoorten)",
+      "colBefore": "Vóór je vlucht",
+      "colPassport": "Paspoort",
+      "seeGuide": "Bekijk de gids",
+      "guideLink": "Volledige gids",
+      "articleLink": "Vergelijk alle {countries} landen: inreisvereisten Latijns-Amerika in één oogopslag",
+      "frontTitle": "Visumregels voor {countries} landen in één tabel",
+      "frontText": "Waar je met een Brits, EU-, Noors, Zwitsers, Amerikaans, Canadees of Australisch paspoort een visum of een onlineformulier nodig hebt, hoe lang je mag blijven en wanneer naar een bewijs van inenting tegen gele koorts wordt gevraagd.",
+      "frontButton": "Vergelijk inreisregels",
+      "officialLink": "Officiële bron"
+    },
+    "da": {
+      "nav": "Indrejseregler i Latinamerika i overblik",
+      "title": "Indrejsekrav i Latinamerika 2027: visumregler for {countries} lande",
+      "description": "Regler om visum, onlineformularer, gul feber og pas for britiske, EU-, norske og schweiziske pas i {countries} lande i Latinamerika samt for amerikanske, canadiske og australske pas. Undtagelser står i hver guide.",
+      "heading": "Indrejsekrav i Latinamerika i overblik",
+      "intro": "Indrejseregler for indehavere af britiske, EU-, norske og schweiziske pas i {countries} lande i Latinamerika: om du skal have visum, hvor længe du må blive, hvad du skal udfylde eller have med, før du flyver, herunder attester for vaccination mod gul feber, og hvor længe passet skal være gyldigt. En anden tabel dækker amerikanske, canadiske og australske pas. Hver række stammer fra vores fulde indrejseguide til landet, kontrolleret mod officielle kilder.",
+      "how": "Indrejsereglerne afhænger af din præcise nationalitet og dit pas, og de ændrer sig. Brug tabellen til at se, hvor du skal gøre noget, åbn derefter landets guide for de fulde regler, gebyrer og undtagelser, og tjek den officielle side, før du booker. Det varierer fra række til række, hvilke pas der er med. Hvis en række ikke dækker dit islandske pas, dit pas fra Liechtenstein eller et andet pas, så begynd med guiden og tjek den officielle liste over nationaliteter.",
+      "kindLabels": {
+        "free": "Visumfrit",
+        "mixed": "Afhænger af passet",
+        "visa": "Visum eller tilladelse kræves"
+      },
+      "kindText": {
+        "free": "Der kræves intet visum for disse pas ved et kort turistbesøg.",
+        "mixed": "Visumfrit for nogle af disse pas; andre skal have visum eller en onlinetilladelse.",
+        "visa": "Alle pas i denne gruppe skal have visum eller en onlinetilladelse."
+      },
+      "colCountry": "Land",
+      "colVisa": "Visum og ophold (britiske pas, EU-pas, norske og schweiziske pas)",
+      "colBefore": "Før du flyver",
+      "colPassport": "Pas",
+      "seeGuide": "Se guiden",
+      "guideLink": "Fuld guide",
+      "articleLink": "Sammenlign alle {countries} lande: indrejsekrav i Latinamerika i overblik",
+      "frontTitle": "Visumregler for {countries} lande i én tabel",
+      "frontText": "Hvor britiske, EU-, norske, schweiziske, amerikanske, canadiske og australske pas skal have visum eller en onlineformular, hvor længe du må blive, og hvornår der kræves en attest for vaccination mod gul feber.",
+      "frontButton": "Sammenlign indrejseregler",
+      "officialLink": "Officiel kilde"
+    },
+    "no": {
+      "nav": "Innreiseregler i Latin-Amerika i korte trekk",
+      "title": "Innreisekrav i Latin-Amerika 2027: visumregler for {countries} land",
+      "description": "Regler om visum, nettskjemaer, gulfeber og pass for britiske, EU-, norske og sveitsiske pass i {countries} land i Latin-Amerika, i tillegg til amerikanske, kanadiske og australske pass. Unntak står i hver guide.",
+      "heading": "Innreisekrav i Latin-Amerika i korte trekk",
+      "intro": "Innreiseregler for innehavere av britiske, EU-, norske og sveitsiske pass i {countries} land i Latin-Amerika: om du trenger visum, hvor lenge du kan bli, hva du må fylle ut eller ha med før du flyr, inkludert attest for gulfebervaksine, og hvor lenge passet må være gyldig. En egen tabell dekker amerikanske, kanadiske og australske pass. Hver rad kommer fra vår fullstendige innreiseguide for landet, kontrollert mot offisielle kilder.",
+      "how": "Innreisereglene avhenger av nøyaktig nasjonalitet og pass, og de endres. Bruk tabellen til å se hvor du må ordne noe, åpne deretter landets guide for de fullstendige reglene, avgiftene og unntakene, og sjekk det offisielle nettstedet før du bestiller. Hvilke pass som er med, varierer fra rad til rad. Hvis en rad ikke dekker det islandske passet ditt, passet ditt fra Liechtenstein eller et annet pass, begynner du med guiden og sjekker den offisielle listen over nasjonaliteter.",
+      "kindLabels": {
+        "free": "Visumfritt",
+        "mixed": "Avhenger av passet",
+        "visa": "Visum eller tillatelse kreves"
+      },
+      "kindText": {
+        "free": "Ingen visumplikt for disse passene ved et kort turistbesøk.",
+        "mixed": "Visumfritt for noen av disse passene; andre trenger visum eller en elektronisk reisetillatelse.",
+        "visa": "Alle pass i denne gruppen trenger visum eller en elektronisk reisetillatelse."
+      },
+      "colCountry": "Land",
+      "colVisa": "Visum og opphold (britiske pass, EU-pass, norske og sveitsiske pass)",
+      "colBefore": "Før du flyr",
+      "colPassport": "Pass",
+      "seeGuide": "Se guiden",
+      "guideLink": "Fullstendig guide",
+      "articleLink": "Sammenlign alle {countries} land: innreisekrav i Latin-Amerika i korte trekk",
+      "frontTitle": "Visumregler for {countries} land i én tabell",
+      "frontText": "Hvor britiske, EU-, norske, sveitsiske, amerikanske, kanadiske og australske pass trenger visum eller et nettskjema, hvor lenge du kan bli, og når det kreves attest for gulfebervaksine.",
+      "frontButton": "Sammenlign innreiseregler",
+      "officialLink": "Offisiell kilde"
+    },
+    "fi": {
+      "nav": "Latinalaisen Amerikan maahantulosäännöt lyhyesti",
+      "title": "Latinalaisen Amerikan maahantulovaatimukset 2027: viisumisäännöt {countries} maahan",
+      "description": "Viisumit, verkkolomakkeet, keltakuume ja passisäännöt Britannian, EU-maiden, Norjan ja Sveitsin passeille {countries} Latinalaisen Amerikan maassa sekä Yhdysvaltain, Kanadan ja Australian passeille. Poikkeukset löytyvät kustakin oppaasta.",
+      "heading": "Latinalaisen Amerikan maahantulovaatimukset lyhyesti",
+      "intro": "Maahantulosäännöt Britannian, EU-maiden, Norjan ja Sveitsin passin haltijoille {countries} Latinalaisen Amerikan maassa: tarvitsetko viisumin, kuinka kauan voit oleskella, mitä sinun pitää täyttää tai ottaa mukaan ennen lentoa, keltakuumerokotustodistukset mukaan lukien, ja kuinka kauan passin on oltava voimassa. Toinen taulukko koskee Yhdysvaltain, Kanadan ja Australian passeja. Jokainen rivi on peräisin maan kattavasta maahantulo-oppaastamme, ja se on tarkistettu virallisista lähteistä.",
+      "how": "Maahantulosäännöt riippuvat tarkasta kansalaisuudestasi ja passistasi, ja ne muuttuvat. Katso taulukosta, missä sinun on hoidettava jotakin, avaa sitten maan opas, josta löydät kaikki säännöt, maksut ja poikkeukset, ja tarkista virallinen sivusto ennen varaamista. Mukana olevat passit vaihtelevat riveittäin. Jos jokin rivi ei käsittele Islannin, Liechtensteinin tai muun maan passiasi, aloita oppaasta ja tarkista virallinen kansalaisuusluettelo.",
+      "kindLabels": {
+        "free": "Viisumivapaa",
+        "mixed": "Riippuu passista",
+        "visa": "Viisumi tai lupa tarvitaan"
+      },
+      "kindText": {
+        "free": "Näillä passeilla ei tarvita viisumia lyhyelle turistimatkalle.",
+        "mixed": "Osa näistä passeista on viisumivapaita; muut tarvitsevat viisumin tai verkossa haettavan matkustusluvan.",
+        "visa": "Tämän ryhmän jokainen passi tarvitsee viisumin tai verkossa haettavan matkustusluvan."
+      },
+      "colCountry": "Maa",
+      "colVisa": "Viisumi ja oleskelu (Britannian, EU-maiden, Norjan ja Sveitsin passit)",
+      "colBefore": "Ennen lentoa",
+      "colPassport": "Passi",
+      "seeGuide": "Katso opas",
+      "guideLink": "Koko opas",
+      "articleLink": "Vertaa kaikkia {countries} maata: Latinalaisen Amerikan maahantulovaatimukset lyhyesti",
+      "frontTitle": "Viisumisäännöt {countries} maahan yhdessä taulukossa",
+      "frontText": "Missä Britannian, EU-maiden, Norjan, Sveitsin, Yhdysvaltain, Kanadan ja Australian passeilla tarvitaan viisumi tai verkkolomake, kuinka kauan saat oleskella ja milloin keltakuumerokotustodistusta kysytään.",
+      "frontButton": "Vertaa maahantulosääntöjä",
+      "officialLink": "Virallinen lähde"
+    },
+    "pl": {
+      "nav": "Zasady wjazdu do Ameryki Łacińskiej w skrócie",
+      "title": "Wymogi wjazdowe w Ameryce Łacińskiej 2027: zasady wizowe w {countries} krajach",
+      "description": "Wizy, formularze online, żółta febra i zasady paszportowe dla paszportów brytyjskich, unijnych, norweskich i szwajcarskich w {countries} krajach Ameryki Łacińskiej, a także dla paszportów USA, Kanady i Australii. Wyjątki opisuje każdy przewodnik.",
+      "heading": "Wymogi wjazdowe w Ameryce Łacińskiej w skrócie",
+      "intro": "Zasady wjazdu dla posiadaczy paszportów brytyjskich, unijnych, norweskich i szwajcarskich w {countries} krajach Ameryki Łacińskiej: czy potrzebujesz wizy, jak długo możesz zostać, co złożyć lub mieć przy sobie przed wylotem, w tym zaświadczenie o szczepieniu przeciw żółtej febrze, i jak długo musi być ważny paszport. Druga tabela obejmuje paszporty USA, Kanady i Australii. Każdy wiersz pochodzi z naszego pełnego przewodnika po zasadach wjazdu do danego kraju, sprawdzonego w oficjalnych źródłach.",
+      "how": "Zasady wjazdu zależą od twojego dokładnego obywatelstwa i paszportu, a do tego się zmieniają. Z tej tabeli dowiesz się, gdzie musisz coś załatwić; potem otwórz przewodnik po danym kraju, by poznać pełne zasady, opłaty i wyjątki, a przed rezerwacją sprawdź oficjalną stronę. To, jakie paszporty uwzględniono, zależy od wiersza. Jeśli twój paszport islandzki, z Liechtensteinu lub inny nie jest uwzględniony w danym wierszu, zacznij od przewodnika i sprawdź oficjalną listę obywatelstw.",
+      "kindLabels": {
+        "free": "Bez wizy",
+        "mixed": "Zależy od paszportu",
+        "visa": "Wiza lub zezwolenie"
+      },
+      "kindText": {
+        "free": "Dla tych paszportów bez wizy na krótki pobyt turystyczny.",
+        "mixed": "Bez wizy dla części tych paszportów; pozostałe potrzebują wizy lub internetowego zezwolenia.",
+        "visa": "Każdy paszport z tej grupy potrzebuje wizy lub internetowego zezwolenia."
+      },
+      "colCountry": "Kraj",
+      "colVisa": "Wiza i pobyt (paszporty brytyjskie, unijne, norweskie i szwajcarskie)",
+      "colBefore": "Przed wylotem",
+      "colPassport": "Paszport",
+      "seeGuide": "Zobacz przewodnik",
+      "guideLink": "Pełny przewodnik",
+      "articleLink": "Porównaj wszystkie kraje ({countries}): wymogi wjazdowe w Ameryce Łacińskiej w skrócie",
+      "frontTitle": "Zasady wizowe w {countries} krajach w jednej tabeli",
+      "frontText": "Gdzie z paszportem brytyjskim, unijnym, norweskim, szwajcarskim, amerykańskim, kanadyjskim lub australijskim potrzebujesz wizy lub formularza online, jak długo możesz zostać i kiedy trzeba okazać zaświadczenie o szczepieniu przeciw żółtej febrze.",
+      "frontButton": "Porównaj zasady wjazdu",
+      "officialLink": "Oficjalne źródło"
+    },
+    "pt": {
+      "nav": "Regras de entrada na América Latina num relance",
+      "title": "Requisitos de entrada na América Latina 2027: regras de visto para {countries} países",
+      "description": "Regras de visto, formulários em linha, febre-amarela e passaporte para passaportes britânicos, da UE, noruegueses e suíços em {countries} países da América Latina, além de passaportes norte-americanos, canadianos e australianos. As exceções estão em cada guia.",
+      "heading": "Requisitos de entrada na América Latina num relance",
+      "intro": "Regras de entrada para titulares de passaportes britânicos, da UE, noruegueses e suíços em {countries} países da América Latina: se precisa de visto, quanto tempo pode ficar, o que tratar ou levar consigo antes de voar, incluindo certificados de febre-amarela, e durante quanto tempo o seu passaporte tem de ser válido. Uma segunda tabela abrange passaportes norte-americanos, canadianos e australianos. Cada linha vem do nosso guia completo de entrada nesse país, verificado em fontes oficiais.",
+      "how": "As regras de entrada dependem da sua nacionalidade e do seu passaporte exatos, e mudam. Use esta tabela para ver onde tem de tratar de alguma formalidade; depois abra o guia do país para conhecer as regras completas, as taxas e as exceções, e consulte o site oficial antes de reservar. Os passaportes abrangidos variam de linha para linha. Se o seu passaporte islandês, do Liechtenstein ou outro não estiver abrangido numa linha, comece pelo guia e consulte a lista oficial de nacionalidades.",
+      "kindLabels": {
+        "free": "Sem visto",
+        "mixed": "Depende do passaporte",
+        "visa": "Visto ou autorização necessários"
+      },
+      "kindText": {
+        "free": "Sem visto para estes passaportes numa curta visita turística.",
+        "mixed": "Sem visto para alguns destes passaportes; outros precisam de visto ou de uma autorização em linha.",
+        "visa": "Todos os passaportes deste grupo precisam de visto ou de uma autorização em linha."
+      },
+      "colCountry": "País",
+      "colVisa": "Visto e estadia (passaportes britânicos, da UE, noruegueses e suíços)",
+      "colBefore": "Antes de voar",
+      "colPassport": "Passaporte",
+      "seeGuide": "Ver o guia",
+      "guideLink": "Guia completo",
+      "articleLink": "Compare os {countries} países: requisitos de entrada na América Latina num relance",
+      "frontTitle": "Regras de visto de {countries} países, numa só tabela",
+      "frontText": "Onde os passaportes britânicos, da UE, noruegueses, suíços, norte-americanos, canadianos e australianos precisam de visto ou de um formulário em linha, quanto tempo pode ficar e quando é pedido um certificado de febre-amarela.",
+      "frontButton": "Comparar regras de entrada",
+      "officialLink": "Fonte oficial"
+    },
+    "cs": {
+      "nav": "Pravidla vstupu do Latinské Ameriky v přehledu",
+      "title": "Podmínky vstupu do Latinské Ameriky 2027: vízová pravidla pro {countries} zemí",
+      "description": "Víza, online formuláře, žlutá zimnice a pasová pravidla pro britské, unijní, norské a švýcarské pasy v {countries} zemích Latinské Ameriky a také pro pasy USA, Kanady a Austrálie. Výjimky najdete v průvodcích k jednotlivým zemím.",
+      "heading": "Podmínky vstupu do Latinské Ameriky v přehledu",
+      "intro": "Pravidla vstupu pro držitele britských, unijních, norských a švýcarských pasů v {countries} zemích Latinské Ameriky: zda potřebujete vízum, jak dlouho můžete zůstat, co je třeba před odletem vyplnit nebo mít s sebou, včetně potvrzení o očkování proti žluté zimnici, a jak dlouho musí být pas platný. Druhá tabulka pokrývá pasy USA, Kanady a Austrálie. Každý řádek pochází z našeho úplného průvodce vstupem do dané země, ověřeného v oficiálních zdrojích.",
+      "how": "Pravidla vstupu závisí na vaší konkrétní státní příslušnosti a pasu a mění se. V této tabulce zjistíte, kde musíte něco zařídit; pak otevřete průvodce danou zemí, kde najdete úplná pravidla, poplatky a výjimky, a před rezervací si ověřte informace na oficiálním webu. Zahrnuté pasy se liší podle řádku. Pokud daný řádek nezahrnuje váš islandský, lichtenštejnský či jiný pas, začněte průvodcem a ověřte si oficiální seznam státních příslušností.",
+      "kindLabels": {
+        "free": "Bez víza",
+        "mixed": "Podle pasu",
+        "visa": "Nutné vízum či povolení"
+      },
+      "kindText": {
+        "free": "Pro tyto pasy bez víza při krátké turistické návštěvě.",
+        "mixed": "Pro některé z těchto pasů bez víza; jiné potřebují vízum nebo online povolení.",
+        "visa": "Každý pas v této skupině potřebuje vízum nebo online povolení."
+      },
+      "colCountry": "Země",
+      "colVisa": "Vízum a pobyt (britské pasy, pasy EU, norské a švýcarské pasy)",
+      "colBefore": "Před odletem",
+      "colPassport": "Pas",
+      "seeGuide": "Zobrazit průvodce",
+      "guideLink": "Úplný průvodce",
+      "articleLink": "Porovnejte všechny země ({countries}): podmínky vstupu do Latinské Ameriky v přehledu",
+      "frontTitle": "Vízová pravidla pro {countries} zemí v jedné tabulce",
+      "frontText": "Kde s britským, unijním, norským, švýcarským, americkým, kanadským nebo australským pasem potřebujete vízum nebo online formulář, jak dlouho můžete zůstat a kdy se vyžaduje potvrzení o očkování proti žluté zimnici.",
+      "frontButton": "Porovnat pravidla vstupu",
+      "officialLink": "Oficiální zdroj"
+    },
+    "hu": {
+      "nav": "Latin-Amerika beutazási szabályai röviden",
+      "title": "Beutazás Latin-Amerikába 2027: vízumszabályok {countries} országban",
+      "description": "Vízum, online űrlapok, sárgaláz és útlevélszabályok brit, uniós, norvég és svájci útlevéllel {countries} latin-amerikai országban, valamint amerikai, kanadai és ausztrál útlevéllel. A kivételek az egyes útmutatókban szerepelnek.",
+      "heading": "Latin-Amerika beutazási feltételei röviden",
+      "intro": "Beutazási szabályok brit, uniós, norvég és svájci útlevéllel rendelkezőknek {countries} latin-amerikai országban: kell-e vízum, meddig maradhat, mit kell kitöltenie vagy magánál tartania a repülés előtt, beleértve a sárgaláz elleni oltási igazolást, és meddig kell érvényesnek lennie az útlevélnek. Egy második táblázat az amerikai, kanadai és ausztrál útlevelekre vonatkozik. Minden sor az adott ország teljes beutazási útmutatójából származik, hivatalos forrásokkal ellenőrizve.",
+      "how": "A beutazási szabályok attól függenek, melyik ország állampolgára, és milyen útlevéllel utazik; a szabályok változnak. A táblázatból láthatja, hol kell valamit elintéznie; ezután a teljes szabályokért, díjakért és kivételekért nyissa meg az adott ország beutazási útmutatóját, és foglalás előtt ellenőrizze a hivatalos oldalt. A feltüntetett útlevelek köre soronként eltér. Ha az adott sor nem tér ki az Ön izlandi, liechtensteini vagy más útlevelére, az útmutatóból induljon ki, és ellenőrizze a hivatalos állampolgársági listát.",
+      "kindLabels": {
+        "free": "Vízummentes",
+        "mixed": "Útlevéltől függ",
+        "visa": "Vízum vagy engedély kell"
+      },
+      "kindText": {
+        "free": "Ezekkel az útlevelekkel rövid turisztikai látogatáshoz nem kell vízum.",
+        "mixed": "Ezen útlevelek egy részével vízummentes; a többihez vízum vagy online engedély kell.",
+        "visa": "Ebben a csoportban minden útlevélhez vízum vagy online engedély kell."
+      },
+      "colCountry": "Ország",
+      "colVisa": "Vízum és tartózkodás (brit, uniós, norvég és svájci útlevél)",
+      "colBefore": "A repülés előtt",
+      "colPassport": "Útlevél",
+      "seeGuide": "Lásd az útmutatót",
+      "guideLink": "Teljes útmutató",
+      "articleLink": "Mind a {countries} ország összehasonlítva: Latin-Amerika beutazási feltételei röviden",
+      "frontTitle": "Vízumszabályok {countries} országban, egy táblázatban",
+      "frontText": "Hol van szüksége brit, uniós, norvég, svájci, amerikai, kanadai vagy ausztrál útlevéllel vízumra vagy online űrlapra, meddig maradhat, és mikor kérnek sárgaláz elleni oltási igazolást.",
+      "frontButton": "Beutazási szabályok összehasonlítása",
+      "officialLink": "Hivatalos forrás"
+    },
+    "ro": {
+      "nav": "Regulile de intrare în America Latină pe scurt",
+      "title": "Condiții de intrare în America Latină 2027: reguli de viză pentru {countries} țări",
+      "description": "Viză, formulare online, febra galbenă și reguli privind pașaportul pentru pașapoartele britanice, din UE, norvegiene și elvețiene în {countries} țări din America Latină, plus pașapoartele americane, canadiene și australiene. Excepțiile sunt în fiecare ghid.",
+      "heading": "Condiții de intrare în America Latină pe scurt",
+      "intro": "Regulile de intrare pentru titularii de pașapoarte britanice, din UE, norvegiene și elvețiene în {countries} țări din America Latină: dacă aveți nevoie de viză, cât timp puteți rămâne, ce trebuie să completați sau să aveți la dumneavoastră înainte de zbor, inclusiv certificatele de vaccinare împotriva febrei galbene, și cât timp trebuie să fie valabil pașaportul. Un al doilea tabel acoperă pașapoartele americane, canadiene și australiene. Fiecare rând provine din ghidul nostru complet de intrare în țara respectivă, verificat în surse oficiale.",
+      "how": "Regulile de intrare depind de cetățenia pe care o aveți și de pașaportul dumneavoastră și se schimbă. Folosiți acest tabel pentru a vedea unde trebuie să îndepliniți formalități, apoi deschideți ghidul țării pentru regulile complete, taxele și excepțiile și verificați site-ul oficial înainte de a rezerva. Pașapoartele vizate diferă de la un rând la altul. Dacă pașaportul dumneavoastră islandez, din Liechtenstein sau din altă țară nu este inclus în rândul respectiv, porniți de la ghid și verificați lista oficială în funcție de cetățenie.",
+      "kindLabels": {
+        "free": "Fără viză",
+        "mixed": "Depinde de pașaport",
+        "visa": "Viză sau autorizație necesară"
+      },
+      "kindText": {
+        "free": "Fără viză cu aceste pașapoarte pentru o vizită turistică scurtă.",
+        "mixed": "Fără viză pentru unele dintre aceste pașapoarte; altele au nevoie de viză sau de o autorizație online.",
+        "visa": "Toate pașapoartele din acest grup au nevoie de viză sau de o autorizație online."
+      },
+      "colCountry": "Țara",
+      "colVisa": "Viză și ședere (pașapoarte britanice, din UE, norvegiene și elvețiene)",
+      "colBefore": "Înainte de zbor",
+      "colPassport": "Pașaport",
+      "seeGuide": "Consultați ghidul",
+      "guideLink": "Ghidul complet",
+      "articleLink": "Comparați toate cele {countries} țări: condiții de intrare în America Latină pe scurt",
+      "frontTitle": "Reguli de viză pentru {countries} țări, într-un singur tabel",
+      "frontText": "Unde aveți nevoie de viză sau de un formular online cu pașaport britanic, din UE, norvegian, elvețian, american, canadian sau australian, cât timp puteți rămâne și când vi se cere un certificat de vaccinare împotriva febrei galbene.",
+      "frontButton": "Comparați regulile de intrare",
+      "officialLink": "Sursă oficială"
+    }
+  },
+  "rows": []
+}
