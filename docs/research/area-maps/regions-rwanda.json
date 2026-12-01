@@ -1,0 +1,135 @@
+{
+  "scale": "country",
+  "country": "rwanda",
+  "cc": "rw",
+  "bbox": [
+    28.82,
+    -2.86,
+    30.92,
+    -1.03
+  ],
+  "pad": 0.03,
+  "simplify": 0.01,
+  "areas": [
+    {
+      "id": "kigali",
+      "name": "Kigali",
+      "color": "a",
+      "provinces": [
+        "RW-01"
+      ],
+      "labelAt": [
+        30.16,
+        -2.04
+      ]
+    },
+    {
+      "id": "north",
+      "name": "Volcanoes National Park and Musanze",
+      "color": "b",
+      "provinces": [
+        "RW-03"
+      ],
+      "labelAt": [
+        29.95,
+        -1.47
+      ]
+    },
+    {
+      "id": "west",
+      "name": "Nyungwe",
+      "color": "c",
+      "provinces": [
+        "RW-05",
+        "RW-04"
+      ],
+      "clip": {
+        "RW-04": [
+          29.15,
+          -2.75,
+          29.7,
+          -2.3
+        ]
+      },
+      "labelAt": [
+        29.5,
+        -2.72
+      ]
+    },
+    {
+      "id": "east",
+      "name": "Akagera",
+      "color": "d",
+      "provinces": [
+        "RW-02"
+      ],
+      "labelAt": [
+        30.45,
+        -2.2
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "kigali",
+      "name": "Kigali",
+      "kind": "gateway",
+      "osm": "relation/1708283",
+      "at": [
+        30.11401,
+        -1.95344
+      ],
+      "label": "n"
+    },
+    {
+      "id": "musanze",
+      "name": "Musanze",
+      "kind": "city",
+      "osm": "relation/1711187",
+      "at": [
+        29.63631,
+        -1.50405
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kinigi",
+      "name": "Kinigi",
+      "kind": "city",
+      "osm": "node/435599461",
+      "at": [
+        29.58935,
+        -1.44882
+      ],
+      "label": "w"
+    },
+    {
+      "id": "huye",
+      "name": "Huye",
+      "kind": "city",
+      "osm": "node/435637541",
+      "at": [
+        29.74015,
+        -2.60534
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kayonza",
+      "name": "Kayonza",
+      "kind": "city",
+      "osm": "way/306137661",
+      "at": [
+        30.51021,
+        -1.90495
+      ],
+      "label": "e"
+    }
+  ],
+  "pages": {
+    "first-trip-rwanda": 0,
+    "best-time-rwanda": 0,
+    "where-to-stay-rwanda": 0
+  },
+  "legend": "nw"
+}

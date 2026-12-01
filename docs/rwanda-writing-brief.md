@@ -54,8 +54,10 @@ fact in a guide comes from an official page re-opened when the guide is written 
   `.work/rwanda/shared-facts.md`; other guides copy them.
 - **Advisory wording (one line, used where it changes a booking).** "The UK advises against all but essential
   travel to the parts of Rusizi District within 10 km of the DRC border, including the Lake Kivu islands and
-  Kamembe Airport, and Germany advises against non-essential travel to the border regions with the DRC, so this
-  edition leaves out Lake Kivu." Canada's high-caution areas (between the NR11/NR2 and the border including Gisenyi;
+  Kamembe Airport; Canada asks for a high degree of caution between the NR11 and NR2 roads and the border, including
+  Gisenyi; and Germany advises against non-essential travel to the border regions with the DRC. For lake time, use
+  Burera and Ruhondo near Musanze or Ihema in Akagera rather than Lake Kivu." Never write "this edition" or "this
+  guide does not use" in reader copy. Canada's high-caution areas (between the NR11/NR2 and the border including Gisenyi;
   Rusizi within 10 km; the section of Volcanoes National Park along the DRC border) and France's whole-country yellow
   go in the health-and-safety guide, once. Germany also notes a terror risk in Nyungwe, on the Rusizi–Nyamagabe road
   and near Volcanoes National Park, and that hikes in both parks are possible only with state-registered guides:

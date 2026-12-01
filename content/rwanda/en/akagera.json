@@ -220,6 +220,7 @@
   "review": {
     "status": "drafted",
     "notes": [
+      "URL check 2026-12-01: visitakagera.org pages answer 403 to the edition_lint client (Cloudflare bot protection) but were read in full with tools/readpage.py the same day; the price-list, FAQ and rack-rate PDFs download normally.",
       "Writer W3, 2026-12-01. africanparks.org park pages answer 403 to scripts; not used. Facts come from visitakagera.org (Akagera Management Company, African Parks with RDB): the 2026-2027 price list, the FAQ PDF (which carries the same 2026-2027 table), the Ruzizi and Karenge 2026-2027 rack-rate PDFs and the site's pages.",
       "Conflict on the park's own site: the home page says 'Self-drive access is through the southern Mutumba Gate only', while the day-visitors page, the Karenge page and the FAQ place Mutumba Gate in the north (opened on request) and the main entrance in the south. The guide follows the FAQ.",
       "Bird count: the park FAQ says more than 480 species; Visit Rwanda's safari page says 525. The guide uses the park's figure.",
