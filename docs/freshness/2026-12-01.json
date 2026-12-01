@@ -1,0 +1,181 @@
+{
+ "today": "2026-12-01",
+ "soonDays": 60,
+ "soonLongDays": 120,
+ "staleDays": 180,
+ "articles": 17,
+ "counts": {
+  "rwanda": {
+   "expired": 0,
+   "soon": 15,
+   "stale": 0
+  }
+ },
+ "items": [
+  {
+   "country": "rwanda",
+   "slug": "musanze",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "hotelBases[0].hotels[2].rate",
+   "long": false,
+   "text": "About USD 600 a night for two, full board, from 1 October to 15 December 2026 and from March to May; USD 850 from 16 Decem…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "musanze",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "sources[23].supports",
+   "long": false,
+   "text": "2026 rates for the hotel: deluxe double USD 600 full board 1 March-31 May and 1 October-15 December 2026; USD 850 January-February, June-September an…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "musanze",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-31",
+   "path": "sources[23].supports",
+   "long": false,
+   "text": "…ch-31 May and 1 October-15 December 2026; USD 850 January-February, June-September and 16-31 December 2026; on the main road to Kinigi, 6 km from the M…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-14",
+   "path": "hotelBases[0].hotels[2].rate",
+   "long": false,
+   "text": "About USD 1,850 a night for two from 1 November to 14 December 2026 and from March to May; USD 2,420 from June t…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-14",
+   "path": "sources[25].supports",
+   "long": false,
+   "text": "2026 rates for the lodge: USD 1,850 double full board with selected drinks 1 November-14 December 2026 and 16 February-31 May 2026; USD 2,420 1 Jun…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "hotelBases[1].hotels[2].rate",
+   "long": false,
+   "text": "About USD 600 a night for two, full board, from 1 October to 15 December 2026 and from March to May; USD 850 from 16 Decem…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "sources[26].supports",
+   "long": false,
+   "text": "2026 rates for the hotel: deluxe double USD 600 full board 1 March-31 May and 1 October-15 December 2026; USD 850 January-February, June-September an…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-31",
+   "path": "sources[26].supports",
+   "long": false,
+   "text": "…ch-31 May and 1 October-15 December 2026; USD 850 January-February, June-September and 16-31 December 2026; on the main road to Kinigi."
+  },
+  {
+   "country": "rwanda",
+   "slug": "volcanoes-national-park",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2027-01-05",
+   "path": "sources[25].supports",
+   "long": false,
+   "text": "…cember 2026 and 16 February-31 May 2026; USD 2,420 1 June-31 October and 15 December 2026-5 January 2027; eight cottages on a seven-acre plot outside…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-14",
+   "path": "hotelBases[3].hotels[2].rate",
+   "long": true,
+   "text": "About USD 1,850 a night for two, full board with house drinks, from 1 November to 14 December 2026 and in March to May; USD 2,420 from June to …"
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-14",
+   "path": "sources[39].supports",
+   "long": true,
+   "text": "…uhabura, Gahinga and Sabinyo; double USD 1,850 full board with selected drinks 1 November-14 December 2026 (and to 31 May 2026), USD 2,420 1 June-31 Oc…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "hotelBases[2].hotels[2].rate",
+   "long": true,
+   "text": "About USD 600 a night for two, full board, from 1 October to 15 December 2026 and in March to May; USD 850 from 16 to 31 D…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-15",
+   "path": "sources[38].supports",
+   "long": true,
+   "text": "On the main road to Kinigi in Musanze; deluxe double USD 600 full board 1 October-15 December 2026 and 1 March-31 May 2026, USD 850 16-31 Decem…"
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2026-12-31",
+   "path": "sources[38].supports",
+   "long": true,
+   "text": "… double USD 600 full board 1 October-15 December 2026 and 1 March-31 May 2026, USD 850 16-31 December 2026 and June-September 2026."
+  },
+  {
+   "country": "rwanda",
+   "slug": "where-to-stay-rwanda",
+   "category": "soon",
+   "kind": "deadline",
+   "cue": "range end",
+   "date": "2027-01-05",
+   "path": "sources[39].supports",
+   "long": true,
+   "text": "…December 2026 (and to 31 May 2026), USD 2,420 1 June-31 October 2026 and 15 December 2026-5 January 2027."
+  }
+ ]
+}
