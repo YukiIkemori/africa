@@ -37,7 +37,8 @@
    "title": "Sandton, Rosebank or the airport: where to spend the night",
    "paragraphs": [
     "**Sandton** is the business district north of the old centre: office towers, hotels and malls around Nelson Mandela Square, with the Gautrain station at its heart and the airport train going straight there. **Rosebank**, one stop south on the north–south line, is smaller, with a pedestrianised shopping street and galleries. Both put you on the train and a short drive from the museums.",
-    "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night, and the terminal on foot. Leave the old centre out of the plan: Germany advises against Johannesburg's central business district at any time of day, and France also names Hillbrow, Berea, Yeoville and the Maboneng Precinct. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa)."
+    "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night, and the terminal on foot. Leave the old centre out of the plan: Germany advises against Johannesburg's central business district at any time of day, and France asks visitors to avoid Hillbrow, Berea and Yeoville and to take care in the Maboneng Precinct. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa).",
+    "With two full days, plan around Mondays, when both the Apartheid Museum and Sterkfontein Caves are closed. On the first day (Tuesday to Sunday), see the Apartheid Museum in the morning and Constitution Hill's 13:00 Full tour in the afternoon. On the second, take a Soweto tour with lunch, or drive out to Sterkfontein and Maropeng; if that day is a Monday, choose Soweto and Maropeng, which opens daily."
    ]
   },
   {
@@ -247,6 +248,18 @@
    "url": "https://www.openstreetmap.org/directions",
    "supports": "Road distances: O.R. Tambo to Hazyview about 385 km (as in the Kruger guide); Sandton to Royal Natal 352 km.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Time Out Johannesburg, Amanda's kotas in Soweto",
+   "url": "https://www.timeout.com/johannesburg/news/inside-sowetos-best-kept-secret-why-amandas-r12-kotas-are-the-real-deal-063026",
+   "supports": "Amanda's Fast Food in Naturena, Soweto: nine kota combinations, the cheapest R14.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Lebo's Soweto, home page",
+   "url": "https://www.sowetobicycletours.com/",
+   "supports": "Breakfast, lunch and dinner served in its outdoor restaurant in a community park in Orlando West; traditional dining.",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -262,7 +275,11 @@
    "Kota, mogodu and vetkoek descriptions come from Time Out Johannesburg (secondary). The beaded flag and the rooftop market were cut.",
    "The two segregated entrances and the pillars come from the museum's exhibition headings and the approved photos johannesburg-2 and -3.",
    "Blind score 7.0 (2026-12-01); fixed: Soweto booking (Lebo's tours with prices, Mandela House fees, Sakhumzi), Gautrain fares/hours/card from Gautrain's own pages, warnings said once with one health-and-safety link, Cradle of Humankind section (Sterkfontein, Maropeng), Pretoria line, food box rebuilt (kota, mogodu, Sakhumzi), beaded flag and rooftop market cut, Kruger and Drakensberg distances.",
-   "Consistency sweep 2026-12-01: Hazyview about 385 km from O.R. Tambo, as in the Kruger guide."
+   "Consistency sweep 2026-12-01: Hazyview about 385 km from O.R. Tambo, as in the Kruger guide.",
+   "Pap and chakalaka at Lebo's: Lebo's says its outdoor restaurant serves traditional meals and that tour lunches are included; the exact dishes are not listed.",
+   "Ride-hailing costs: no fare is published outside the apps, so none is given. Hector Pieterson Museum hours and fee and Mandela House hours remain without an official page.",
+   "Maboneng wording follows France's page ('frequent thefts' in the Maboneng Precinct: take care) to match health-and-safety.",
+   "Second blind score 8.0 (2026-12-01); fixed: two-day plan around the Monday closures, food box with four distinct dishes and Sakhumzi used once, Maboneng wording aligned."
   ]
  },
  "photos": [
@@ -276,26 +293,26 @@
   {
    "name": "Kota (sphatlo)",
    "description": "Johannesburg's street sandwich: a hollowed-out quarter loaf of white bread filled with chips, atchar, cheese, polony and other cold meats and sauces.",
-   "whereToLook": "Township takeaways and street stalls; ask your Soweto guide for the stop on the route.",
+   "whereToLook": "Amanda's Fast Food in Naturena, Soweto, with nine kota combinations from about ZAR 14; go as a stop on a guided Soweto day.",
    "mealPlan": "A cheap, filling lunch on a Soweto tour."
   },
   {
    "name": "Mogodu",
    "description": "Slow-cooked tripe, usually seasoned with little more than salt and eaten with maize meal, samp or steamed bread.",
-   "whereToLook": "The African buffet at Sakhumzi on Vilakazi Street and other township restaurants.",
-   "mealPlan": "Try it at a buffet lunch in Soweto."
+   "whereToLook": "Sakhumzi on Vilakazi Street, whose African buffet costs ZAR 270 per person for two hours, from 11:00 to 21:00.",
+   "mealPlan": "Try it at a buffet lunch after Mandela House."
+  },
+  {
+   "name": "Pap and chakalaka",
+   "description": "Stiff maize porridge with a spicy relish of beans, peppers and carrots, the everyday side dish of Gauteng, eaten with grilled meat or stew.",
+   "whereToLook": "The outdoor restaurant at Lebo's Soweto in Orlando West, where the tours' included lunch is served.",
+   "mealPlan": "Lunch at the end of a walking or bicycle tour."
   },
   {
    "name": "Vetkoek",
    "description": "Deep-fried dough, also called magwinya or fat cakes, eaten plain or stuffed with polony, atchar or mince.",
    "whereToLook": "Street vendors, who often fry them while you wait.",
    "mealPlan": "A hot breakfast or snack between museums."
-  },
-  {
-   "name": "African buffet at Sakhumzi",
-   "description": "Sakhumzi, in an old house on Vilakazi Street since 2001, lays out a buffet of township and traditional dishes for two hours at ZAR 270 per person.",
-   "whereToLook": "Sakhumzi, Vilakazi Street, Orlando West, Soweto, from 11:00 to 21:00.",
-   "mealPlan": "Lunch on a Soweto day."
   }
  ],
  "foodSection": 6,

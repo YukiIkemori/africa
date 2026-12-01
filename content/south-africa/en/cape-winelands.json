@@ -9,7 +9,7 @@
  "answer": "Book two nights in Stellenbosch or Franschhoek, or do one valley as a day trip from Cape Town, and book the Franschhoek Wine Tram first: tickets are limited each day. The tram's hop-on hop-off ticket costs ZAR 370 per person; with Babylonstoren's ZAR 190 day pass and a ZAR 110 tasting at Plaisir, a day comes to ZAR 670 each before lunch. Leave the car at your guesthouse: the legal limit is 0.05 g of alcohol per 100 ml of blood.",
  "duration": "2 nights",
  "base": "Stellenbosch (Dorp Street and the old centre) or Franschhoek village",
- "season": "Franschhoek is at its best from September to April; from mid-May to mid-September the Wine Tram runs only some lines on weekdays.",
+ "season": "All year; winter is chilly and wet, and from mid-May to mid-September the Wine Tram runs only some lines on weekdays. Franschhoek is at its best from September to April.",
  "searchIntent": "Choose between Stellenbosch and Franschhoek as a base in the Cape Winelands, plan a wine-tasting day without driving, and see what tastings cost.",
  "keywords": [
   "Cape Winelands",
@@ -24,6 +24,7 @@
    "title": "Stellenbosch or Franschhoek as a base",
    "paragraphs": [
     "Stellenbosch was founded in 1679 by Simon van der Stel, governor of the Cape, on the banks of the Eerste River, which makes it the second-oldest formal settlement in South Africa. He ordered oaks planted along its streets, and the town is still called Eikestad, the town of oaks; their shade covers Dorp Street, one of the longest rows of surviving old buildings in southern Africa, with Cape Dutch and Victorian fronts. It is a university town with pavement cafés, about 50 km east of central Cape Town and about 45 minutes by car. The Stellenbosch Wine Routes, South Africa's first, opened in 1971 and now represent more than 200 wine and grape producers.",
+    "In town, the Stellenbosch Village Museum keeps four houses furnished in the style of their periods, from the Schreuderhuis of 1709, the oldest restored and documented town house in the country, to Grosvenor House, finished in 1803; it opens Monday to Saturday from 09:00 to 17:00. Nine kilometres up the Jonkershoek valley road, Jonkershoek Nature Reserve climbs into the mountains where four rivers rise, with rock pools, waterfalls and trails from short walks to 18 km; day access is ZAR 80 per adult, and its longer hikes are best done in a group.",
     "Franschhoek, the French corner, lies in a narrower valley under the Groot Drakenstein mountains, about 70 km from Cape Town International, around an hour by car. Its Huguenot heritage dates from 1688, and the Huguenot Memorial Museum tells the story of the French Protestant refugees who settled here, from their flight out of France to their farms at the Cape. About 50 wineries work along the Franschhoek route, and the village is known for its restaurants. Choose Stellenbosch for a larger town with more restaurants and history on foot; choose Franschhoek for a village base with the Wine Tram starting on Main Road."
    ]
   },
@@ -54,7 +55,7 @@
   {
    "title": "Stellenbosch without a car, day trips and Paarl",
    "paragraphs": [
-    "In Stellenbosch, the Vine Hopper runs hop-on hop-off routes to five or six estates each: the northern route on Monday, Wednesday and Friday, the southern route on Tuesday, Thursday, Saturday and Sunday, and the eastern route Monday to Friday. It collects you from guesthouses in central Stellenbosch, or from the tourism office at 141 Dorp Street, and tastings cost extra, from ZAR 90 to ZAR 150 each.",
+    "In Stellenbosch, the Vine Hopper runs hop-on hop-off routes to five or six estates each for ZAR 450 per person a day: the northern route on Monday, Wednesday and Friday, the southern route on Tuesday, Thursday, Saturday and Sunday, and the eastern route Monday to Friday. It collects you from guesthouses in central Stellenbosch, or from the tourism office at 141 Dorp Street, and tastings are paid at each farm. For a day with everything included, the Wine Tram's Flavours of the Vine Stellenbosch costs ZAR 2,700 per adult for tastings at four estates, a two-course lunch with wine pairing and the ride, from the Groot Drakenstein Terminal at 09:35.",
     "Either town works as a day trip from [Cape Town](south-africa/cape-town): Stellenbosch is the shorter drive, and the Wine Tram company collects from addresses in Cape Town, Stellenbosch, Paarl and Strand and brings you back after the tour, at a price quoted on request.",
     "Paarl, about 60 km from Cape Town and 30 km from Franschhoek, makes a third valley for a longer stay. Its Taal Monument on Paarl Mountain honours the Afrikaans language and looks out over the Cape Peninsula and the Boland mountains; international visitors pay ZAR 60, and it opens daily from 08:00 to 20:00 from November to March and to 17:00 from April to October.",
     "Taste the grapes the Cape is known for. Pinotage, a cross of pinot noir and cinsaut bred in 1925, is one of the country's most widely planted red grapes, grown most in Swartland, Stellenbosch, Paarl and Wellington; chenin blanc, locally called steen, makes both single-variety wines and rich white blends; and Cap Classique is sparkling wine fermented in its own bottle in the traditional way."
@@ -92,7 +93,7 @@
   },
   {
    "q": "Can I taste in Stellenbosch without a car?",
-   "a": "Yes. The Vine Hopper runs hop-on hop-off routes from central Stellenbosch, collecting from guesthouses; tastings cost ZAR 90 to ZAR 150 each on top."
+   "a": "Yes. The Vine Hopper runs hop-on hop-off routes from central Stellenbosch for ZAR 450 per person a day, collecting from guesthouses; tastings are paid at each farm."
   }
  ],
  "airport": {
@@ -121,7 +122,7 @@
   {
    "label": "South African Tourism, the Stellenbosch winelands",
    "url": "https://www.southafrica.net/uk/en/travel/article/the-stellenbosch-winelands",
-   "supports": "Van der Stel ordered the oaks; Eikestad; oaks shade Dorp Street; wine route launched in 1971; about a 45-minute drive from Cape Town.",
+   "supports": "Van der Stel ordered the oaks; Eikestad; oaks shade Dorp Street; wine route launched in 1971; about a 45-minute drive from Cape Town; winter chilly and wet.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -297,6 +298,36 @@
    "url": "https://www.openstreetmap.org/directions",
    "supports": "Road distances: Cape Town International to Stellenbosch about 34 km (about 33 minutes) and to Franschhoek about 71 km (about 1 hour); central Cape Town to Stellenbosch about 50 km (about 45 minutes) and to Franschhoek about 76 km (about 1 hour).",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Oude Werf, Stellenbosch: menu on Dineplan",
+   "url": "https://account.dineplan.com/menu/7vf8rPTX/3459",
+   "supports": "Menu updated by the venue 14 May 2024: venison bobotie with yellow rice and chutney R210; ostrich neck potjie with tomato bredie R235.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Stellenbosch Village Museum",
+   "url": "https://stelmus.co.za/",
+   "supports": "Four houses: Schreuderhuis built 1709, the oldest restored and documented town house; Blettermanhuis furnished for 1750-1790; Grosvenor House 1782 to 1803; O.M. Bergh house; open Monday to Saturday 09:00 to 17:00.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "CapeNature, Jonkershoek Nature Reserve",
+   "url": "https://www.capenature.co.za/reserves/jonkershoek-nature-reserve",
+   "supports": "About 9 km from Stellenbosch on the Jonkershoek valley road; four rivers rise in the mountains; rock pools and waterfalls; short walks and hikes of 5.3 to 18 km; day access R80 adults, R55 children.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Vine Hopper, southern route",
+   "url": "https://vinehopper.co.za/southern-route/",
+   "supports": "Price R450 per person; tasting fees not included.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Franschhoek Wine Tram, Flavours of the Vine Stellenbosch",
+   "url": "https://winetram.co.za/flavours-of-the-vine-stellenbosch/",
+   "supports": "Adult R2,700; tastings at four Stellenbosch estates, two-course lunch and wine pairing included; departs Groot Drakenstein Terminal at 09:35.",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -310,7 +341,9 @@
    "Franschhoek's main road: the Wine Tram and Grande Provence give the address as Main Road (R45); the hotel base now says Main Road. where-to-stay-south-africa lists hotels on both Main Road and Huguenot Street.",
    "Paarl distances are OSRM routes on OpenStreetMap data (Gardens to Paarl 61 km, Franschhoek to Paarl 29 km). Stellenbosch '50 km from Cape Town' is South African Tourism's figure; south-africa-10-days gives 52 km from Gardens by OSRM.",
    "Blind score 6.5 (2026-12-01); fixed: book-the-tram-first and a costed tasting day in the answer, Babylonstoren fee and garden, Boschendal, Plaisir, Grande Provence and the Huguenot Monument described, Vine Hopper for Stellenbosch without a car, tram transfers, Main Road naming, Franschhoek trout in place of the farm platter, safety cut to one line, Paarl and the Taal Monument, pinotage, chenin and Cap Classique.",
-   "Consistency sweep 2026-12-01: Stellenbosch distances given by basis (about 35 km from the airport, about 50 km from central Cape Town; OSRM row added) in airport.onward, FAQs and section 1; Plaisir ZAR 110 kept as the edition figure (the other guides' ZAR 80 Wine Tram tasting removed); in this sweep plaisir.co.za/taste/ served only the estate's home content and the tasting-menu link could not be opened, so ZAR 110 rests on this guide's earlier read of 2026-12-01."
+   "Consistency sweep 2026-12-01: Stellenbosch distances given by basis (about 35 km from the airport, about 50 km from central Cape Town; OSRM row added) in airport.onward, FAQs and section 1; Plaisir ZAR 110 kept as the edition figure (the other guides' ZAR 80 Wine Tram tasting removed); in this sweep plaisir.co.za/taste/ served only the estate's home content and the tasting-menu link could not be opened, so ZAR 110 rests on this guide's earlier read of 2026-12-01.",
+   "Vine Hopper: the southern route page gives R450 per person and tastings of R55 to R120 per farm, while its booking page gives R90 to R150; the text gives no tasting range. The page shows one price, assumed to apply to all three routes. Oude Werf's Dineplan menu was last updated by the venue on 14 May 2024, the same menu south-africa-trip-cost uses. No official page gives harvest dates, so the season line covers only winter and the tram timetable.",
+   "Second blind score 7.7 (2026-12-01); fixed: Vine Hopper price and an all-inclusive Stellenbosch day (Wine Tram Flavours of the Vine, ZAR 2,700), food box rebuilt (roosterbrood, braai, venison bobotie, tomato bredie, Franschhoek trout; biltong pairing removed), Stellenbosch Village Museum and Jonkershoek described, season line, stayProfile nature. Still open: no Wine Tram transfer price."
   ]
  },
  "photos": [
@@ -334,10 +367,16 @@
    "mealPlan": "An outdoor lunch with a glass of the estate's wine."
   },
   {
-   "name": "Biltong and droëwors",
-   "description": "Biltong, a kind of dried beef, and droëwors, dried sausage, here paired with the estate's wines.",
-   "whereToLook": "Grande Provence in Franschhoek, Biltong & Droewors Experience at ZAR 230.",
-   "mealPlan": "A tasting snack on a Wine Tram day."
+   "name": "Venison bobotie",
+   "description": "The Cape Malay bake of spiced mince, here made with venison and served with yellow rice and chutney.",
+   "whereToLook": "Oude Werf in Stellenbosch, ZAR 210.",
+   "mealPlan": "Lunch in town before an afternoon at an estate."
+  },
+  {
+   "name": "Tomato bredie",
+   "description": "The Cape's slow stew of meat with tomato, here cooked as a potjie under ostrich neck with mashed potatoes.",
+   "whereToLook": "Oude Werf in Stellenbosch, ostrich neck potjie with tomato bredie, ZAR 235.",
+   "mealPlan": "A dinner main on a cool evening."
   },
   {
    "name": "Franschhoek trout",
@@ -347,7 +386,7 @@
   }
  ],
  "foodSection": 3,
- "stayProfile": "city",
+ "stayProfile": "nature",
  "hotelBases": [
   {
    "name": "Stellenbosch: Dorp Street and the old centre",
