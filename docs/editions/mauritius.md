@@ -14,7 +14,7 @@ Written but with open work (the writer was stopped mid-way; read each before rel
 - `where-to-stay-mauritius`: text written, 2 photos only (4 needed); hotel rates and meal plans partly unverified.
 - `food-mauritius`: text written, 0 photos.
 - `flic-en-flac-and-the-west`: text written, 0 photos.
-- `le-morne`: text written, 1 photo.
+- `le-morne`: text written, 4 photos; one `article_check` problem not looked at.
 - `blue-bay-and-mahebourg`: text written with 5 photos; one `article_check` problem not looked at.
 - `mauritius-10-days`: text and route map written, 4 photos; one `article_check` problem not looked at (probably the missing trip-cost link).
 
