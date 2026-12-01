@@ -40,9 +40,10 @@ dots receives requests through the relay.
 ## B. Accounts and hosting (through dots)
 
 - [x] Firebase project and Hosting site `africavela-d573f` on Blaze (dots, 2026-12-01).
-- [ ] [dots] Workload Identity for the deploy workflows on `main` and the repository variables
-      `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`. Until they exist the
-      hosting workflow skips the deploy.
+- [x] Workload Identity for the deploy workflows on `main` and the repository variables
+      `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT` (dots, 2026-12-01). First
+      deploy run 46563950819 published to https://africavela-d573f.web.app/ (200, `X-Robots-Tag: noindex`); only its
+      "Verify the live site" step failed because africavela.com is not connected yet.
 - [ ] [dots/Yuki] Connect africavela.com and www (www 301 to the bare domain).
 - [x] GA4 G-7VMWXG72S6, Clarity zm16o40hqu, Klook site AID 145903 in `site/partners.json`; africavela.com and www
       added in Stay22 (dots, 2026-12-01).
