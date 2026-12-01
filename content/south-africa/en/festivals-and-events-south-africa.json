@@ -1,229 +1,312 @@
 {
- "slug": "festivals-and-events-south-africa",
- "kind": "planning",
- "region": "",
- "name": "Festivals and events in South Africa",
- "title": "Festivals and events in South Africa in 2027: dates and holidays",
- "description": "The 2027 dates that fill South Africa's rooms: public and school holidays, Cape Town's Cycle Tour and Two Oceans, Comrades, Knysna's Oyster Festival and whale season.",
- "intro": "South Africa's big events cluster around Cape Town in March and April and around the winter school holidays in June and July. Some are worth timing a trip for, such as the Knysna Oyster Festival or the National Arts Festival in Makhanda; others, such as the Cape Town Cycle Tour, close the roads you planned to drive. Add the public holidays and school terms, and you know which weekends to book early and which to avoid.",
- "answer": "The fixed 2027 dates are the Cape Town Cycle Tour on Sunday 14 March, the Easter weekend of 26–29 March, the Two Oceans Marathon on 3–4 April, the Comrades Marathon on Sunday 13 June and the Knysna Oyster Festival from 2 to 11 July. Book rooms and cars for these dates early: Pace Car Rental's automatic car in Cape Town costs ZAR 615 a day for seven days or more outside the Christmas peak, and for the Oyster Festival without a car, Greyhound's average coach fare from Cape Town to Knysna is around ZAR 500.",
- "duration": "One weekend for a race or festival; ten days for Knysna or Makhanda",
- "base": "Cape Town, Knysna, Makhanda, Hermanus and KwaZulu-Natal",
- "season": "March–April in Cape Town, June–July in winter festival towns, late September at Hermanus",
- "searchIntent": "South Africa festivals and events in 2027: public holidays, school holidays, Cape Town Cycle Tour, Two Oceans Marathon, Comrades, Knysna Oyster Festival and the National Arts Festival.",
- "keywords": [
-  "South Africa festivals 2027",
-  "South Africa public holidays 2027",
-  "Cape Town Cycle Tour 2027",
-  "Two Oceans Marathon 2027",
-  "Knysna Oyster Festival 2027",
-  "Comrades Marathon 2027"
- ],
- "province": "South Africa",
- "airport": {
-  "iata": "CPT",
-  "name": "Cape Town International Airport",
-  "address": "Airport Approach Road, Cape Town, South Africa"
- },
- "sections": [
-  {
-   "title": "The 2027 calendar at a glance",
-   "paragraphs": [
-    "These are the events that change a booking in 2027, in date order. Dates come from each organiser; where an organiser has not yet announced 2027 dates, the table says so.",
-    "| Date in 2027 | Event | Where | What it means for your trip |\n| --- | --- | --- | --- |\n| Sunday 14 March | Cape Town Cycle Tour | Cape Peninsula | Roads on the 109 km route close for the race |\n| March, weekends to be announced | Cape Town International Jazz Festival | Cape Town city centre | Two flagship weekends in a month of events |\n| 26–29 March | Easter long weekend | Nationwide | Falls in the school holidays of 20 March–5 April |\n| 31 March–4 April | Two Oceans Marathon event week | Cape Town (UCT) | Half Marathon on 3 April, Ultra on 4 April |\n| Sunday 13 June | Comrades Marathon (centenary race) | Pietermaritzburg and Durban | Entry by ballot; KwaZulu-Natal rooms fill |\n| Late June–early July, not yet announced | National Arts Festival | Makhanda, Eastern Cape | The 2026 festival ran from 25 June to 5 July |\n| 2–11 July | Knysna Oyster Festival | Knysna | Ten days during the winter school holidays |\n| Usually the last weekend of September | Hermanus Whale Festival | Hermanus | Peak whale season |",
-    "The [best-time guide](south-africa/best-time-south-africa) explains what the weather is doing in each of these months."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "festivals-and-events-south-africa",
+  "kind": "planning",
+  "region": "",
+  "name": "Festivals and events in South Africa",
+  "title": "Festivals and events in South Africa in 2027: dates, tickets and holidays",
+  "description": "South Africa's 2027 events month by month: Cape Town's carnival, Cycle Tour and Two Oceans, Comrades, the Durban July, Knysna's Oyster Festival, wildflowers and whales.",
+  "intro": "South Africa's calendar runs all year. Cape Town opens it with the Tweede Nuwe Jaar parade in January and Sunday concerts at Kirstenbosch through the summer, then fills March and April with a cycle race, a carnival, a jazz month and the Two Oceans Marathon. Winter belongs to Comrades, the Durban July and the festivals at Knysna and Makhanda, and spring brings the Namaqualand flowers and the Hermanus whales. Add the public holidays and school terms, and you know which weekends to book early and which roads will be closed.",
+  "answer": "Four 2027 events are worth timing a trip for: the Cape Town Cycle Tour on Sunday 14 March (base in central Cape Town; international entry ZAR 1,815 for the 109 km ride), the Two Oceans Marathon on 3–4 April (Cape Town, near UCT), the Comrades Marathon down run from Pietermaritzburg to Durban on Sunday 13 June (international entry ZAR 4,500; two nights in Durban) and the Knysna Oyster Festival from 2 to 11 July (two or three nights in Knysna). Book rooms as soon as you have a race entry, because the host towns fill that weekend.",
+  "duration": "Two or three nights in the host town for a race or festival weekend",
+  "base": "Cape Town, Durban, Knysna, Oudtshoorn, Makhanda and Hermanus",
+  "season": "All year: summer in Cape Town, March–April races, June–July winter festivals, August–September flowers and whales",
+  "searchIntent": "South Africa festivals and events in 2027: dates, entry fees and where to stay for the Cape Town Cycle Tour, Two Oceans, Comrades, the Durban July, the Knysna Oyster Festival and public and school holidays.",
+  "keywords": [
+    "South Africa festivals 2027",
+    "South Africa public holidays 2027",
+    "Cape Town Cycle Tour 2027",
+    "Two Oceans Marathon 2027",
+    "Comrades Marathon 2027",
+    "Knysna Oyster Festival 2027",
+    "Durban July 2027"
+  ],
+  "province": "South Africa",
+  "airport": {
+    "iata": "CPT",
+    "name": "Cape Town International Airport",
+    "address": "Airport Approach Road, Cape Town, South Africa"
   },
-  {
-   "title": "Public holidays in 2027",
-   "paragraphs": [
-    "South Africa has 12 public holidays, and when one falls on a Sunday the following Monday is also a holiday. In 2027 that happens twice, giving long weekends in March and December. Plan long drives away from those weekends where you can: the UK notes that fatal road accidents are common around weekends and major public holidays.",
-    "The 2027 dates are: New Year's Day, Friday 1 January; Human Rights Day, Sunday 21 March, with Monday 22 March as the holiday; Good Friday, 26 March; Family Day, Monday 29 March; Freedom Day, Tuesday 27 April; Workers' Day, Saturday 1 May; Youth Day, Wednesday 16 June; National Women's Day, Monday 9 August; Heritage Day, Friday 24 September; Day of Reconciliation, Thursday 16 December; Christmas Day, Saturday 25 December; and the Day of Goodwill, Sunday 26 December, with Monday 27 December as the holiday.",
-    "Easter and Human Rights Day sit a week apart in 2027, so the second half of March is one of the busiest stretches of the year in Cape Town, with the Cycle Tour and the Jazz Festival in the same month. Heritage Day gives a three-day weekend at the height of whale season at Hermanus."
-   ],
-   "asOf": "2026-12-01"
+  "sections": [
+    {
+      "title": "The 2027 calendar at a glance",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "These are the events that change a booking in 2027, in date order. Dates come from each organiser; where an organiser has not yet announced 2027 dates, the table says so.",
+        "| When in 2027 | Event | Where | What it means for your trip |\n| --- | --- | --- | --- |\n| Early January, date to be announced | Tweede Nuwe Jaar minstrel parade | Central Cape Town | Free street parade; roads close around Green Point |\n| Sundays, summer to late March | Kirstenbosch Summer Sunset Concerts | Kirstenbosch, Cape Town | Sunday concerts; tickets from Webtickets or the gate |\n| 14–27 March | Cycle Tour (14), Cape Town Carnival (20), KKNK (23–27) | Cape Town and Oudtshoorn | Peninsula roads close on 14 March |\n| 31 March–4 April | Two Oceans Marathon week, the week after Easter | Cape Town (UCT) | Half on 3 April, Ultra on 4 April |\n| 22–23 May | Cape Town Marathon | Cape Town | 2027 ballot closed; charity entries open |\n| 13 June and 3 July | Comrades Marathon; Durban July | Pietermaritzburg, Durban | KwaZulu-Natal rooms fill on both weekends |\n| 2–11 July, plus late June | Knysna Oyster Festival; National Arts Festival | Knysna; Makhanda | Winter school holidays; book rooms early |\n| August–September | Namaqualand flowers; Hermanus Whale Festival | Northern Cape; Hermanus | Flowers peak late August–September |"
+      ]
+    },
+    {
+      "title": "Cape Town's summer: Tweede Nuwe Jaar and Kirstenbosch",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Tweede Nuwe Jaar, the 'second New Year', is the day the Kaapse Klopse minstrel troupes parade through central Cape Town, an event the City calls Africa's largest cultural festival. The parade is free to watch, and tens of thousands line the route. The 2026 parade ran on Monday 5 January from 11:00 until the last troupe reached the stadium around 17:00, with roads around Green Point closed from the morning; the City announces the 2027 date and route in late December.",
+        "Every Sunday through the summer, the Kirstenbosch Summer Sunset Concerts put a stage on the lawns of the botanical garden below Table Mountain. In the 2025/26 season they ran from 23 November to late March, with gates at 16:00 and music from 17:15. Tickets are sold through Webtickets, at Pick n Pay stores and at the garden gate; buy them when you book your flights if a particular Sunday matters to you. The [Cape Town guide](south-africa/cape-town) covers the garden and the rest of the city."
+      ]
+    },
+    {
+      "title": "Public holidays in 2027",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "South Africa has 12 public holidays, and when one falls on a Sunday the following Monday is also a holiday. In 2027 that happens twice, giving long weekends in March and December. Plan long drives away from those weekends where you can: the UK notes that fatal road accidents are common around weekends and major public holidays.",
+        "The 2027 dates are: New Year's Day, Friday 1 January; Human Rights Day, Sunday 21 March, with Monday 22 March as the holiday; Good Friday, 26 March; Family Day, Monday 29 March; Freedom Day, Tuesday 27 April; Workers' Day, Saturday 1 May; Youth Day, Wednesday 16 June; National Women's Day, Monday 9 August; Heritage Day, Friday 24 September; Day of Reconciliation, Thursday 16 December; Christmas Day, Saturday 25 December; and the Day of Goodwill, Sunday 26 December, with Monday 27 December as the holiday.",
+        "The Human Rights Day holiday and Good Friday are four days apart in 2027, so the second half of March is one of the busiest stretches of the year in Cape Town, with the Cycle Tour, the Carnival and the Jazz Festival in the same month. Heritage Day gives a three-day weekend at the height of whale season at Hermanus."
+      ]
+    },
+    {
+      "title": "School holidays in 2027",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "School holidays matter more than public holidays for prices and availability, because families travel for two or three weeks at a time. Under the Department of Basic Education's 2027 calendar, public-school terms run from 13 January to 19 March, 6 April to 25 June, 20 July to 22 September and 5 October to 8 December. That leaves school holidays from 20 March to 5 April, 26 June to 19 July and 23 September to 4 October, and the long summer holiday from 9 December. The 2026 summer holiday runs until schools reopen on 13 January 2027.",
+        "The summer holiday is the expensive one. Pace Car Rental's automatic Group D car in Cape Town costs ZAR 665 a day for seven days or more from 10 December 2026 to 10 January 2027, ZAR 615 from 11 January to 15 April 2027 and ZAR 535 from 16 April 2027, so a winter-festival trip pays the lowest rate. If your dates fall in a school holiday, book the Kruger camp, the hire car and the coastal rooms before the flights."
+      ]
+    },
+    {
+      "title": "March to May: races, carnival and jazz",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The Cape Town Cycle Tour on Sunday 14 March 2027 starts on the Grand Parade and takes riders on a 109 km loop around the Cape Peninsula, past Simon's Town and Misty Cliffs and over Chapman's Peak, on fully closed roads; there is also a 42 km ride. International entry for the 109 km costs ZAR 1,815. If you are not riding, keep that Sunday for the city and the Waterfront rather than the Peninsula drive, and avoid an early flight that needs a road on the route.",
+        "The Cape Town Carnival brings floats, costumes, dance groups and live music to the Green Point Fan Walk for one evening around Human Rights Day (21 March at 18:00 in 2026); the organiser's site points to Saturday 20 March 2027. In the same week the KKNK, the Klein Karoo national arts festival in Afrikaans, runs in Oudtshoorn from 23 to 27 March 2027, with an opening party and evening market on 22 March (in 2026 a six-day festival-market ticket cost ZAR 300). The Cape Town International Jazz Festival spreads across March 2027 as a month of concerts, with two flagship weekends in the city centre and three free community concerts; book a refundable central room until the weekend dates are out.",
+        "The Two Oceans Marathon holds its event week from 31 March to 4 April 2027 at the University of Cape Town, the week after Easter and still in the school holidays: a night run, a friendship run and a trail run, then the 21.1 km Half Marathon on Saturday 3 April and the 56 km Ultra on Sunday 4 April, each for up to 21,000 runners. International entries are sold through Marathon Tours & Travel, its travel partner. On 22–23 May 2027 the Cape Town Marathon, now a World Marathon Major, takes over the city; its 2027 ballot is closed, and charity places are the way in."
+      ]
+    },
+    {
+      "title": "Winter: Comrades, the Durban July, Makhanda and Knysna",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The Comrades Marathon holds its centenary race on Sunday 13 June 2027 as a down run: about 90 km from Pietermaritzburg to Durban, with a 12-hour cut-off. The 2027 ballot was drawn in September 2026; international entry costs ZAR 4,500, and international runners can also enter through the official tour operator's packages, with no ballot. Book two nights in Durban, where the race finishes; the [Durban guide](south-africa/durban) covers where to stay.",
+        "Three weeks later, on Saturday 3 July 2027, the Durban July runs at Hollywoodbets Greyville Racecourse: a ZAR 10 million race in 2026, when racegoers also dressed to a country-style fashion theme. Durban rooms fill again that weekend.",
+        "The National Arts Festival fills Makhanda, in the Eastern Cape, with theatre, dance, music and visual art for about ten days each winter: a curated programme led by the Standard Bank Young Artists, a fringe programme, weekend concerts, talks and free events. The 2026 festival ran from 25 June to 5 July, with tickets on sale from 20 May; the 2027 dates are not yet on the organiser's site. Makhanda is off the usual first-trip routes, so plan three or four nights there as a trip of its own.",
+        "The Knysna Oyster Festival runs from 2 to 11 July 2027 in the Garden Route town on its lagoon: sporting events and fun runs, food markets, cooking competitions and wine tastings, during the winter school holidays; the 2026 programme also had a fish braai and a canoe event. Two or three nights cover a weekend of it; book Knysna rooms early or stay in a nearby town. The [Garden Route guide](south-africa/garden-route) shows the drive from Cape Town."
+      ]
+    },
+    {
+      "title": "Spring: wildflowers and whales",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "From early August to the end of September, Namaqualand daisies and more than 3,500 other species carpet the Northern Cape in one of the world's great flower shows, along the N7 from Nieuwoudtville through Namaqua National Park and Kamieskroon to Springbok. The mass display peaks from late August, and the local information offices say each day where the flowers are best, so plan at least two nights on the route rather than a day trip.",
+        "Southern right whales are in Walker Bay from about June to November, and the Hermanus Whale Festival is usually held on the last weekend of September, at the height of the season. In 2027 Heritage Day falls on Friday 24 September, so the town's rooms fill for a three-day weekend. The [Hermanus guide](south-africa/hermanus) covers the Cliff Path and boat trips."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When is Easter in South Africa in 2027?",
+      "a": "Good Friday is 26 March and Family Day, the Easter Monday holiday, is 29 March 2027. Both fall in the school holidays of 20 March to 5 April, and the Two Oceans Marathon follows on the next weekend, 3–4 April."
+    },
+    {
+      "q": "Is 27 December 2027 a public holiday?",
+      "a": "Yes. The Day of Goodwill falls on Sunday 26 December 2027, and under the Public Holidays Act the following Monday is a holiday."
+    },
+    {
+      "q": "How much does it cost to enter the Cape Town Cycle Tour or Comrades as a foreign entrant?",
+      "a": "International entry for the 109 km Cape Town Cycle Tour on 14 March 2027 costs ZAR 1,815. Comrades charges international runners ZAR 4,500, plus an administration fee from its entry platform; the 2027 ballot has been drawn, so the official tour operator's packages are the remaining route in."
+    },
+    {
+      "q": "Which 2027 events close roads in Cape Town?",
+      "a": "The Tweede Nuwe Jaar parade in early January closes streets around Green Point, the Cape Town Cycle Tour on Sunday 14 March closes its 109 km Peninsula route, and the Two Oceans Half and Ultra Marathons run on 3 and 4 April."
+    },
+    {
+      "q": "When are the National Arts Festival dates for 2027?",
+      "a": "Not yet announced. The festival is held in Makhanda in late June and early July; the 2026 edition ran from 25 June to 5 July."
+    },
+    {
+      "q": "When is the wildflower season in Namaqualand?",
+      "a": "From early August to the end of September, with the mass display from late August. Nieuwoudtville is also worth a visit in March and April for its bulb flowers."
+    }
+  ],
+  "related": [
+    "best-time-south-africa",
+    "cape-town",
+    "durban",
+    "garden-route",
+    "hermanus"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "South African Government · Public holidays",
+      "url": "https://www.gov.za/about-sa/public-holidays",
+      "supports": "12 public holidays; Sunday rule (the Monday following is a holiday); 2027 dates: 1 January, 21 March with 22 March observed, 26 March, 29 March, 27 April, 1 May, 16 June, 9 August, 24 September, 16 December, 25 and 26 December.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Department of Basic Education · 2027 school calendar for public schools (Government Gazette)",
+      "url": "https://www.education.gov.za/portals/0/documents/publications/2025/Published%202027%20School%20Calendar.pdf",
+      "supports": "2027 terms 13 January–19 March, 6 April–25 June, 20 July–22 September, 5 October–8 December; public and school holidays list including 22 March and 27 December 2027 as public holidays and 26 April as a special school holiday.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Government · School calendar",
+      "url": "https://www.gov.za/about-sa/school-calendar",
+      "supports": "2026 term 4 ends on 9 December for learners; 2027 term 1 starts 13 January.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cape Town Cycle Tour · Home",
+      "url": "https://www.capetowncycletour.com/",
+      "supports": "Event date 14 March 2027; 109 km route around the Cape Peninsula with full road closure and Chapman's Peak; 42 km option.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cape Town International Jazz Festival · Home",
+      "url": "https://capetownjazzfest.com/",
+      "supports": "Month of the Mother City, March 2027; 24th edition in a new home in the city centre; two flagship weekends and three free community concerts; venues from District Six to the Company's Garden, Bree Street and Langa.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cape Town International Jazz Festival · Month-long celebration in 2027",
+      "url": "https://capetownjazzfest.com/news/cape-town-s-jazz-festival-will-evolve-into-month-long-cultural-celebration-in-2027",
+      "supports": "The festival becomes a month-long celebration in March 2027 instead of announcing the standard weekend dates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Two Oceans Marathon · 2027 dates announced",
+      "url": "https://www.twooceansmarathon.org.za/?p=9246",
+      "supports": "Event week 31 March–4 April 2027 at UCT; Half Marathon Saturday 3 April, Ultra Marathon Sunday 4 April; Night Run, International Friendship Run and Trail Run; 21,000 places each; 56 km and 21.1 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Comrades Marathon · Home",
+      "url": "https://www.comrades.com/",
+      "supports": "Sunday 13 June 2027, the Centenary Comrades Marathon; ballot entry; qualifying results added from 1 December 2026; Pietermaritzburg and Durban.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Arts Festival · Home",
+      "url": "https://www.nationalartsfestival.co.za/",
+      "supports": "Festival in Makhanda, Eastern Cape; no 2027 dates published.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Knysna Oyster Festival · Home",
+      "url": "https://www.knysnaoysterfestival.co.za/",
+      "supports": "2–11 July 2027; ten days of food, sport and events for all ages in winter: sporting highlights, fun runs, food markets, cooking competitions, wine tastings; fish braai and canoe events in 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism · Come greet the giants",
+      "url": "https://southafrica.net/gl/en/travel/article/come-greet-the-giants-southern-right-whale-conservation",
+      "supports": "Hermanus Whale Festival usually held on the last weekend of September; whale season June to December.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hermanus Tourism · Whale watching",
+      "url": "https://www.hermanus.co.za/popular-activities/whale-watching/index.html",
+      "supports": "Walker Bay breeding grounds from June to November.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Pace Car Rental · Cape Town car hire rates",
+      "url": "https://www.pacecarrental.co.za/rental-rates/cape-town-car-hire-rates/",
+      "supports": "Group D automatic for 7+ days in Cape Town: ZAR 665 a day (10 Dec 2026–10 Jan 2027), ZAR 615 (17 Nov–9 Dec 2026 and 11 Jan–15 Apr 2027), ZAR 535 from 16 Apr 2027.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO · South Africa: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
+      "supports": "Fatal road accidents are common, particularly around weekends and major public holidays.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cape Town Cycle Tour · The Cape Town Cycle Tour (109 km)",
+      "url": "https://www.capetowncycletour.com/events/the-cape-town-cycle-tour",
+      "supports": "Sunday 14 March 2027; entry fees PPA members R745, general R995, international R1,815, African continent R1,225; start on the Grand Parade; route past Simon's Town, Scarborough and Misty Cliffs; 42 km route starts at the same venue.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Comrades Marathon · 2027 race information",
+      "url": "https://www.comrades.com/race-information",
+      "supports": "Sunday 13 June 2027; down run from Pietermaritzburg to Durban; about 90 km; 12 hours from the gun.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Comrades Marathon · 2027 entry schedule",
+      "url": "https://www.comrades.com/2027-entry-schedule",
+      "supports": "Entry fees SA R1,200, rest of Africa R2,000, international R4,500, plus an Easyreg administration fee; ballot applications 9–22 September 2026, draw 23 September 2026; international tour-operator packages with no ballot.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Two Oceans Marathon · 2027 entry windows",
+      "url": "https://enter.twooceansmarathon.org.za/two-oceans-2027/entry-windows",
+      "supports": "International and Rest of Africa entries for all Two Oceans events are managed by Marathon Tours & Travel, the official international travel partner, from 3 August 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sanlam Cape Town Marathon · Home",
+      "url": "https://www.capetownmarathon.com/",
+      "supports": "22–23 May 2027; 2027 ballot closed; run-for-charity entries open; confirmed as an Abbott World Marathon Major (10 June 2026).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cape Town Carnival · Home",
+      "url": "https://www.capetowncarnival.com/",
+      "supports": "Floats, costumes, dance groups and live music on the Green Point Fan Walk; the 2026 carnival was on 21 March (Human Rights Day) at 18:00; the site points to 20 March 2027.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "KKNK · Home",
+      "url": "https://www.kknk.co.za/",
+      "supports": "Klein Karoo Nasionale Kunstefees in Oudtshoorn; KKNK 2027 from 23 to 27 March, opening party and evening market on 22 March; 2026 festival 28 March–4 April; festival-market ticket R300 for six days.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hollywoodbets Durban July · Home",
+      "url": "https://www.hollywoodbetsdurbanjuly.co.za/",
+      "supports": "2027 Hollywoodbets Durban July on 3 July 2027 at Hollywoodbets Greyville Racecourse; the 2026 race was a R10 million race; country fashion theme.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "City of Cape Town · Tweede Nuwe Jaar parade set for historic new heights",
+      "url": "https://www.capetown.gov.za/Media-and-news/Tweede%20Nuwe%20Jaar%20parade%20set%20for%20historic%20new%20heights",
+      "supports": "Official Tweede Nuwe Jaar Festival on Monday 5 January 2026; Kaapse Klopse; described as Africa's largest cultural festival; free street parade; start 11:00, last troupe around 17:00, then DHL Stadium; road impact around Green Point.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SANBI · Kirstenbosch Summer Sunset Concerts 2025/26 line-up",
+      "url": "https://www.sanbi.org/news/kirstenbosch-summer-sunset-concerts-announces-an-explosive-new-season-line-up/",
+      "supports": "Concerts every Sunday from 23 November 2025 into March 2026; gates 16:00, performances from 17:15.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SANBI · The Kirstenbosch Summer Sunset Concerts are back (2023/24)",
+      "url": "https://www.sanbi.org/news/the-kirstenbosch-summer-sunset-concerts-are-back/",
+      "supports": "Tickets through Webtickets (sole online partner), Pick n Pay stores and the garden gate.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Arts Festival · 2026 programme reveal (curated programme)",
+      "url": "https://nationalartsfestival.co.za/?p=119287",
+      "supports": "Curated programme led by the Standard Bank Young Artists; Fringe programme, weekend music, a talks series and free experiences; tickets on sale 20 May 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism · The Wild Flower Route through the Northern Cape",
+      "url": "https://southafrica.net/gl/en/travel/article/the-wild-flower-route-through-northern-cape-feast-your-eyes-and-soul-on-the-pride-of-namaqualand",
+      "supports": "Namaqualand daisies and more than 3,500 species from early August to the end of September; best late August to end September; route via Nieuwoudtville, Namaqua National Park, Kamieskroon, Springbok; autumn bulbs at Nieuwoudtville in March/April; information offices report where flowers bloom.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft 2026-12-01. No Hermanus Whale Festival organiser page found (whalefestival.co.za carries unrelated content); its timing rests on South African Tourism's 'usually the last weekend of September'.",
+      "National Arts Festival: 2027 dates not on the organiser's site; the 2026 dates come from its programme announcement. The festival's 'about ten days' follows the 2026 span.",
+      "Cape Town International Jazz Festival: 2027 weekend dates and venues not announced; the guide says so.",
+      "Montreux Jazz Festival Franschhoek (19–21 March 2027 per Time Out) left out: no organiser page read.",
+      "The gov.za school-calendar page and the DBE gazette disagree on 2027 terms 3 and 4 (see best-time-south-africa notes); the guide follows the gazette.",
+      "Road-closure advice for Two Oceans is general (organiser gives no closure list).",
+      "No coordinates: countrywide guide.",
+      "Comrades 2027 direction now sourced: comrades.com race information gives the down run, about 90 km.",
+      "Left out: AfrikaBurn (afrikaburn.org returns a Cloudflare block) and Diwali in Durban (no organiser page found). The 2027 Tweede Nuwe Jaar date is not yet published; the 2026 official parade (5 January) is given as the pattern. Kirstenbosch's 2026/27 line-up is not on SANBI's site; the 2025/26 season is described. The Cape Town Carnival's 20 March 2027 rests on a line on its home page. The KKNK market-ticket price is labelled 2026 because the page mixes both years. No Jazz Festival, Durban July or Oyster Festival ticket prices are published on the organisers' pages read.",
+      "The Garden Route 'nearby town' advice and the 'about a day's drive' to Springbok are editorial; no distance is given.",
+      "Blind score 6.5 (2026-12-01); fixed: whole-year coverage (Tweede Nuwe Jaar, Kirstenbosch concerts, Cape Town Carnival, KKNK, Cape Town Marathon, Durban July, wildflowers), answer rebuilt with nights, bases and two event prices (Cycle Tour and Comrades entries), events described (Comrades down run, Oyster Festival programme, NAF curated and fringe), 'a week apart' corrected to four days, car rate given for all three Pace seasons."
+    ]
   },
-  {
-   "title": "School holidays in 2027",
-   "paragraphs": [
-    "School holidays matter more than public holidays for prices and availability, because families travel for two or three weeks at a time. Under the Department of Basic Education's 2027 calendar, public-school terms run from 13 January to 19 March, 6 April to 25 June, 20 July to 22 September and 5 October to 8 December. That leaves school holidays from 20 March to 5 April, 26 June to 19 July and 23 September to 4 October, and the long summer holiday from 9 December. The 2026 summer holiday runs until schools reopen on 13 January 2027.",
-    "The summer holiday is the expensive one: Pace Car Rental's automatic Group D car costs ZAR 665 a day for seven days or more from 10 December to 10 January, against ZAR 615 either side of it. Families travel for most of every school holiday, so if your dates fall in one, book the Kruger camp, the hire car and the coastal rooms before the flights."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Cape Town in March and April",
-   "paragraphs": [
-    "The Cape Town Cycle Tour on Sunday 14 March 2027 takes riders on a 109 km loop around the Cape Peninsula, with full road closures and the cliff road over Chapman's Peak as its highlight; there is also a 42 km ride. If you are not riding, keep that Sunday for the city and the Waterfront rather than the Peninsula drive, and avoid an early flight that needs a road on the route.",
-    "In 2027 the Cape Town International Jazz Festival becomes a month: its organiser describes March as the Month of the Mother City, with two flagship weekends at a new home in the city centre, three free community concerts and a programme of music, art, fashion and food from District Six and the Company's Garden to Bree Street and Langa. The weekend dates and line-up are announced on the festival's site; book a refundable room in central Cape Town until they are.",
-    "The Two Oceans Marathon holds an event week from 31 March to 4 April 2027 at the University of Cape Town: a night run, an international friendship run and a trail run, then the 21.1 km Half Marathon on Saturday 3 April and the 56 km Ultra Marathon on Sunday 4 April. Each race takes up to 21,000 runners in 2027, so plan any drive that weekend around the race routes. The [Cape Town guide](south-africa/cape-town) covers where to stay."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Winter festivals: Comrades, Makhanda and Knysna",
-   "paragraphs": [
-    "The Comrades Marathon, the ultra-distance road race between Pietermaritzburg and Durban, holds its centenary race on Sunday 13 June 2027. Places are allocated by ballot, with qualifying results added to the ballot profile from 1 December 2026. Expect rooms in Durban and Pietermaritzburg to be in demand that weekend; the [Durban guide](south-africa/durban) covers the city.",
-    "The National Arts Festival fills Makhanda, in the Eastern Cape, with theatre, dance, music and visual art for about ten days each winter. The 2026 festival ran from 25 June to 5 July; the 2027 dates are not yet on the organiser's site. Makhanda is off the usual first-trip routes, so plan it as a trip of its own.",
-    "The Knysna Oyster Festival runs from 2 to 11 July 2027: ten days of food, sport and family events in Knysna, on its lagoon on the Garden Route, during the winter school holidays. Book Knysna rooms early or stay in a nearby town; the [Garden Route guide](south-africa/garden-route) shows the drive from Cape Town."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Spring at Hermanus",
-   "paragraphs": [
-    "Southern right whales are in Walker Bay from about June to November, and the Hermanus Whale Festival is usually held on the last weekend of September, at the height of the season. In 2027 Heritage Day falls on Friday 24 September, so the town's rooms fill for a three-day weekend. The [Hermanus guide](south-africa/hermanus) covers the Cliff Path and boat trips."
-   ],
-   "asOf": "2026-12-01"
-  }
- ],
- "faqs": [
-  {
-   "q": "When is Easter in South Africa in 2027?",
-   "a": "Good Friday is 26 March and Family Day, the Easter Monday holiday, is 29 March 2027. Both fall in the school holidays of 20 March to 5 April."
-  },
-  {
-   "q": "Is 27 December 2027 a public holiday?",
-   "a": "Yes. The Day of Goodwill falls on Sunday 26 December 2027, and under the Public Holidays Act the following Monday is a holiday."
-  },
-  {
-   "q": "When is the Cape Town International Jazz Festival in 2027?",
-   "a": "In March 2027, as a month-long programme with two flagship weekends. The organiser announces the weekend dates and venues on its site."
-  },
-  {
-   "q": "Which 2027 events close roads in Cape Town?",
-   "a": "The Cape Town Cycle Tour on Sunday 14 March closes its 109 km Peninsula route, and the Two Oceans Half and Ultra Marathons run on 3 and 4 April."
-  },
-  {
-   "q": "When are the National Arts Festival dates for 2027?",
-   "a": "Not yet announced. The festival is held in Makhanda in late June and early July; the 2026 edition ran from 25 June to 5 July."
-  }
- ],
- "related": [
-  "best-time-south-africa",
-  "cape-town",
-  "garden-route",
-  "hermanus",
-  "first-trip-south-africa"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "South African Government · Public holidays",
-   "url": "https://www.gov.za/about-sa/public-holidays",
-   "supports": "12 public holidays; Sunday rule (the Monday following is a holiday); 2027 dates: 1 January, 21 March with 22 March observed, 26 March, 29 March, 27 April, 1 May, 16 June, 9 August, 24 September, 16 December, 25 and 26 December.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Department of Basic Education · 2027 school calendar for public schools (Government Gazette)",
-   "url": "https://www.education.gov.za/portals/0/documents/publications/2025/Published%202027%20School%20Calendar.pdf",
-   "supports": "2027 terms 13 January–19 March, 6 April–25 June, 20 July–22 September, 5 October–8 December; public and school holidays list including 22 March and 27 December 2027 as public holidays and 26 April as a special school holiday.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Government · School calendar",
-   "url": "https://www.gov.za/about-sa/school-calendar",
-   "supports": "2026 term 4 ends on 9 December for learners; 2027 term 1 starts 13 January.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Cape Town Cycle Tour · Home",
-   "url": "https://www.capetowncycletour.com/",
-   "supports": "Event date 14 March 2027; 109 km route around the Cape Peninsula with full road closure and Chapman's Peak; 42 km option.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Cape Town International Jazz Festival · Home",
-   "url": "https://capetownjazzfest.com/",
-   "supports": "Month of the Mother City, March 2027; 24th edition in a new home in the city centre; two flagship weekends and three free community concerts; venues from District Six to the Company's Garden, Bree Street and Langa.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Cape Town International Jazz Festival · Month-long celebration in 2027",
-   "url": "https://capetownjazzfest.com/news/cape-town-s-jazz-festival-will-evolve-into-month-long-cultural-celebration-in-2027",
-   "supports": "The festival becomes a month-long celebration in March 2027 instead of announcing the standard weekend dates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Two Oceans Marathon · 2027 dates announced",
-   "url": "https://www.twooceansmarathon.org.za/?p=9246",
-   "supports": "Event week 31 March–4 April 2027 at UCT; Half Marathon Saturday 3 April, Ultra Marathon Sunday 4 April; Night Run, International Friendship Run and Trail Run; 21,000 places each; 56 km and 21.1 km.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Comrades Marathon · Home",
-   "url": "https://www.comrades.com/",
-   "supports": "Sunday 13 June 2027, the Centenary Comrades Marathon; ballot entry; qualifying results added from 1 December 2026; Pietermaritzburg and Durban.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Arts Festival · 2026 programme reveal",
-   "url": "https://nationalartsfestival.co.za/?p=119287",
-   "supports": "The 2026 festival in Makhanda ran from 25 June to 5 July 2026.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Arts Festival · Home",
-   "url": "https://www.nationalartsfestival.co.za/",
-   "supports": "Festival in Makhanda, Eastern Cape; no 2027 dates published.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Knysna Oyster Festival · Home",
-   "url": "https://www.knysnaoysterfestival.co.za/",
-   "supports": "2–11 July 2027; ten days of food, sport and events for all ages in winter.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism · Come greet the giants",
-   "url": "https://southafrica.net/gl/en/travel/article/come-greet-the-giants-southern-right-whale-conservation",
-   "supports": "Hermanus Whale Festival usually held on the last weekend of September; whale season June to December.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hermanus Tourism · Whale watching",
-   "url": "https://www.hermanus.co.za/popular-activities/whale-watching/index.html",
-   "supports": "Walker Bay breeding grounds from June to November.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Pace Car Rental · Cape Town car hire rates",
-   "url": "https://www.pacecarrental.co.za/rental-rates/cape-town-car-hire-rates/",
-   "supports": "Group D automatic for 7+ days: ZAR 615 a day (17 Nov–9 Dec 2026 and 11 Jan–15 Apr 2027), ZAR 665 a day (10 Dec 2026–10 Jan 2027).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Cape Town to Knysna",
-   "url": "https://greyhound.co.za/bus-tickets/cape-town-to-knysna/",
-   "supports": "Average Cape Town–Knysna fare around R500.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO · South Africa: safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
-   "supports": "Fatal road accidents are common, particularly around weekends and major public holidays.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft 2026-12-01. No Hermanus Whale Festival organiser page found (whalefestival.co.za carries unrelated content); its timing rests on South African Tourism's 'usually the last weekend of September'.",
-   "National Arts Festival: 2027 dates not on the organiser's site; the 2026 dates come from its programme announcement. The festival's 'about ten days' follows the 2026 span.",
-   "Cape Town International Jazz Festival: 2027 weekend dates and venues not announced; the guide says so.",
-   "Montreux Jazz Festival Franschhoek (19–21 March 2027 per Time Out) left out: no organiser page read.",
-   "Comrades: the organiser's home page does not state the 2027 direction (up or down run); the text says only 'between Pietermaritzburg and Durban'.",
-   "The gov.za school-calendar page and the DBE gazette disagree on 2027 terms 3 and 4 (see best-time-south-africa notes); the guide follows the gazette.",
-   "Road-closure advice for Two Oceans is general (organiser gives no closure list).",
-   "No coordinates: countrywide guide."
+  "photos": [
+    "festivals-and-events-south-africa-1",
+    "festivals-and-events-south-africa-2",
+    "festivals-and-events-south-africa-3",
+    "festivals-and-events-south-africa-4"
   ]
- },
- "photos": [
-  "festivals-and-events-south-africa-1",
-  "festivals-and-events-south-africa-2",
-  "festivals-and-events-south-africa-3",
-  "festivals-and-events-south-africa-4"
- ]
 }

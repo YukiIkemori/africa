@@ -1,347 +1,377 @@
 {
- "slug": "transport-south-africa",
- "kind": "planning",
- "region": "",
- "name": "Getting around South Africa",
- "title": "Getting around South Africa: flights, hire cars, coaches and Gautrain",
- "description": "Fly between Cape Town, Johannesburg and Kruger, drive the Garden Route on the left, and know what the Gautrain, MyCiTi and Greyhound coaches cost.",
- "intro": "South Africa is too big to cross by road on a short holiday: Greyhound's coach from Johannesburg to Cape Town covers 1,455 km. Most first trips fly between regions and drive within them, so the real decisions are which airport puts you closest to Kruger, where to collect the hire car, and how to get from the airport to your first night without driving into town after dark.",
- "answer": "Fly between regions and hire a car inside each one. Airlink flies daily from Cape Town to Skukuza, inside Kruger, in about 2 hours 25 minutes; on the Garden Route, collect a car in Cape Town and drive the N2. Pace Car Rental's automatic Group D car costs ZAR 615 a day in Cape Town for seven days or more outside the 10 December to 10 January peak, and the Gautrain from O.R. Tambo airport to Sandton costs ZAR 228.",
- "duration": "One or two domestic flights plus a hire car in each region",
- "base": "Cape Town (CPT), Johannesburg (JNB), Skukuza (SZK), Mbombela (MQP), Hoedspruit (HDS) and George (GRJ)",
- "season": "Book hire cars early for December to February, when demand and daily rates peak.",
- "searchIntent": "How to get around South Africa: domestic flights to Kruger, car hire and driving rules, Greyhound coaches, the Gautrain and Cape Town airport transfers.",
- "keywords": [
-  "Getting around South Africa",
-  "South Africa domestic flights",
-  "Kruger airport",
-  "car hire South Africa",
-  "Gautrain airport",
-  "Greyhound coach South Africa"
- ],
- "province": "South Africa",
- "airport": {
-  "iata": "JNB",
-  "name": "O.R. Tambo International Airport",
-  "address": "O.R. Tambo Airport Road, Kempton Park, South Africa"
- },
- "sections": [
-  {
-   "title": "Fly between regions, drive within them",
-   "paragraphs": [
-    "Cape Town, Johannesburg, Durban and Kruger sit hundreds of kilometres apart, and each road journey between them fills a day or more. A domestic flight turns that day into a morning. Once you land, a hire car is the easiest way to reach the wine farms, the Garden Route towns and the Kruger rest camps, none of which a bus serves door to door.",
-    "The table compares the four ways most visitors move, with one example journey each.",
-    "| Option | Best for | Example journey | What it costs |\n| --- | --- | --- | --- |\n| Domestic flight | Cape Town to Kruger, Johannesburg or Durban | Airlink Cape Town–Skukuza, daily, 10:30–12:55 | Fares change by date; compare on the airlines' booking pages |\n| Hire car | Winelands, Garden Route, Kruger self-drive | Cape Town–George, 378 km on the N2 | Pace Group D automatic ZAR 615 a day for 7+ days (outside the peak) |\n| Long-distance coach | Garden Route towns without driving | Greyhound Cape Town–George, about 6 h 35 min | Greyhound gives an average fare of ZAR 470 |\n| Gautrain | O.R. Tambo to Sandton, Rosebank or Pretoria | Airport–Sandton by rail | ZAR 228 single |",
-    "If the trip joins the Cape and Kruger, plan one flight between them and two separate hire cars rather than one long drive; the [10-day itinerary](south-africa/south-africa-10-days) shows the Cape half by car, and the [14-day itinerary](south-africa/south-africa-14-days) adds the flight to Kruger."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "transport-south-africa",
+  "kind": "planning",
+  "region": "",
+  "name": "Getting around South Africa",
+  "title": "Getting around South Africa: flights, hire cars, coaches and Gautrain",
+  "description": "Fly between Cape Town, Johannesburg and Kruger, drive the Garden Route on the left, and know what the Gautrain, MyCiTi and Greyhound coaches cost.",
+  "intro": "South Africa is too big to cross by road on a short holiday: Greyhound's coach from Johannesburg to Cape Town covers 1,455 km. Most first trips fly between regions and drive within them, so the real decisions are which airport puts you closest to Kruger, where to collect the hire car, and how to get from the airport to your first night.",
+  "answer": "Fly between regions and hire a car inside each one. Airlink flies daily from Cape Town to Skukuza, inside Kruger, in about 2 hours 25 minutes; on the Garden Route, collect a car in Cape Town and drive the N2. Pace Car Rental's automatic Group D car in Cape Town costs ZAR 615 a day for seven days or more until 15 April 2027 (ZAR 665 from 10 December to 10 January) and ZAR 535 from 16 April, and the Gautrain from O.R. Tambo airport to Sandton costs ZAR 228.",
+  "duration": "One or two domestic flights plus a hire car in each region",
+  "base": "Cape Town (CPT), Johannesburg (JNB), Skukuza (SZK), Mbombela (MQP), Hoedspruit (HDS) and George (GRJ)",
+  "season": "Book hire cars early for December to February, when demand and daily rates peak.",
+  "searchIntent": "How to get around South Africa: domestic flights to Kruger, car hire and driving rules, Greyhound coaches, the Gautrain and Cape Town airport transfers.",
+  "keywords": [
+    "Getting around South Africa",
+    "South Africa domestic flights",
+    "Kruger airport",
+    "car hire South Africa",
+    "Gautrain airport",
+    "Greyhound coach South Africa"
+  ],
+  "province": "South Africa",
+  "airport": {
+    "iata": "JNB",
+    "name": "O.R. Tambo International Airport",
+    "address": "O.R. Tambo Airport Road, Kempton Park, South Africa"
   },
-  {
-   "title": "Domestic flights and the right airport for Kruger",
-   "paragraphs": [
-    "The trunk routes link Johannesburg (JNB), Cape Town (CPT) and Durban (DUR): South African Airways sells Johannesburg–Cape Town, Johannesburg–Durban and Cape Town–Durban, and LIFT flies daily between the same three cities. FlySafair and Airlink also serve the smaller airports below.",
-    "Kruger has three airports, and the right one depends on where you sleep. Skukuza Airport (SZK) is inside the park, next to Skukuza Rest Camp. Airlink's published schedule shows one daily flight from Cape Town (10:30, arriving 12:55) and two from Johannesburg (10:05 and 13:05, each about an hour). Avis and Budget hire cars from the terminal, an Avis Point2Point shuttle runs to Skukuza Main Camp, and there is no overnight parking; lodge transfers must be arranged in advance.",
-    "Kruger Mpumalanga International Airport (MQP), outside Mbombela, is the gateway for the southern half of the park. The airport lists flights to Cape Town, Durban and Johannesburg, with Airlink and FlySafair, plus regional routes to Livingstone, Vilanculos and Victoria Falls. Budget, Tempest and First Car Rental have desks there.",
-    "Hoedspruit's Eastgate Airport (HDS) serves the private game reserves on Kruger's western side, more than 70 lodges in its own count, and the park's Orpen Gate. Airlink, Cemair and FlySafair run scheduled flights there; arrange the transfer with your lodge when you book.",
-    "George Airport (GRJ) lies halfway between Cape Town and Gqeberha on the Garden Route, and Airlink, FlySafair and Cemair fly there. It is the airport to use if you drive the Garden Route one way and fly out from its eastern end."
-   ],
-   "asOf": "2026-12-01"
+  "sections": [
+    {
+      "title": "Fly between regions, drive within them",
+      "paragraphs": [
+        "Cape Town, Johannesburg, Durban and Kruger sit hundreds of kilometres apart, and each road journey between them fills a day or more. A domestic flight turns that day into a morning. Once you land, a hire car is the easiest way to reach the wine farms, the Garden Route towns and the Kruger rest camps, none of which a bus serves door to door.",
+        "The table compares the four ways most visitors move, with one example journey each.",
+        "| Option | Best for | Example journey | What it costs |\n| --- | --- | --- | --- |\n| Domestic flight | Cape Town to Kruger, Johannesburg or Durban | Airlink Cape Town–Skukuza, daily, 10:30–12:55 | SAA Johannesburg–Cape Town return from ZAR 3,355 (December–January dates) |\n| Hire car | Winelands, Garden Route, Kruger self-drive | Cape Town–George, 378 km on the N2 | Pace Group D automatic, 7+ days: ZAR 615 a day to 15 April 2027, ZAR 535 from 16 April |\n| Long-distance coach | Garden Route towns without driving | Greyhound Cape Town–George, about 6 h 35 min | Greyhound gives an average fare of ZAR 470 |\n| Gautrain | O.R. Tambo to Sandton, Rosebank or Pretoria | Airport–Sandton by rail | ZAR 228 single |",
+        "If the trip joins the Cape and Kruger, plan one flight between them and two separate hire cars rather than one long drive. The [10-day itinerary](south-africa/south-africa-10-days) shows the Cape by car; the [14-day itinerary](south-africa/south-africa-14-days) spends four nights in Cape Town, four in Knysna and one in Hermanus, then flies Airlink from Cape Town to Skukuza for four nights in Kruger."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Domestic flights and the right airport for Kruger",
+      "paragraphs": [
+        "The trunk routes link Johannesburg (JNB), Cape Town (CPT) and Durban (DUR): South African Airways sells Johannesburg–Cape Town, Johannesburg–Durban and Cape Town–Durban, and LIFT flies daily between the same three cities. FlySafair and Airlink also serve the smaller airports below. Fares move with demand: on 1 December 2026, SAA's fare page showed Johannesburg–Cape Town returns in economy from ZAR 3,355 for travel between 8 December and 4 January, and Johannesburg–Durban returns from ZAR 1,794 around New Year.",
+        "Kruger has three airports, and the right one depends on where you sleep. Skukuza Airport (SZK) is inside the park, next to Skukuza Rest Camp. Airlink's published schedule shows one daily flight from Cape Town (10:30, arriving 12:55) and two from Johannesburg (10:05 and 13:05, each about an hour). Avis and Budget hire cars from the terminal, an Avis Point2Point shuttle runs to Skukuza Main Camp, and there is no overnight parking; lodge transfers must be arranged in advance.",
+        "Kruger Mpumalanga International Airport (MQP), outside Mbombela, is the gateway for the southern half of the park. The airport lists flights to Cape Town, Durban and Johannesburg, with Airlink and FlySafair, plus regional routes to Livingstone, Vilanculos and Victoria Falls. Budget, Tempest and First Car Rental have desks there.",
+        "Hoedspruit's Eastgate Airport (HDS) serves the private game reserves on Kruger's western side, more than 70 lodges in its own count, and the park's Orpen Gate. Airlink, Cemair and FlySafair run scheduled flights there; arrange the transfer with your lodge when you book.",
+        "George Airport (GRJ) lies halfway between Cape Town and Gqeberha on the Garden Route, and Airlink, FlySafair and Cemair fly there. It is the airport to use if you drive the Garden Route one way and fly out from its eastern end."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Hiring a car and driving on the left",
+      "paragraphs": [
+        "Traffic drives on the left. Speed limits are generally 60 km/h in towns, 100 km/h on secondary roads and 120 km/h on national highways. You may drive on a full licence from your country of residence if it is printed in English; any other licence needs an International Driving Permit. Carry an IDP anyway if you can: insurers and rental firms often ask for one when a claim is made.",
+        "Pace Car Rental's Cape Town rates show what a hire costs. A Group D Toyota Starlet automatic, or similar, costs ZAR 735 a day, or ZAR 615 a day for seven days or more, from 17 November to 9 December 2026 and from 11 January to 15 April 2027. Between 10 December and 10 January the same car costs ZAR 795, or ZAR 665 a day for seven days or more; from 16 April 2027 it drops to ZAR 625, or ZAR 535. Each day includes 200 km, extra kilometres cost ZAR 4.60, and the refundable deposit is ZAR 5,000.",
+        "Pace and other firms offer one-way hires, for example collecting in Cape Town and returning at George Airport at the end of the Garden Route. The one-way charge is quoted when you book, so compare it with the cost of driving back. Rental companies often ask for a minimum age and a year of driving experience beyond the legal rules.",
+        "Petrol stations are full service: an attendant fills the tank, and will check tyres, oil and water or clean the windscreen if asked. A tip of about ZAR 5 is common practice, and most stations take major credit cards. Toll plazas accept cards and cash. On the Garden Route the Tsitsikamma plaza on the N2, east of Plettenberg Bay, charges ZAR 73 for a car from 1 March 2026; the N4 from Pretoria to Mbombela, the main road to southern Kruger, is a toll route with six mainline plazas between Tshwane and Maputo.",
+        "Plan every drive to end before dark, and leave the hire car at the hotel rather than returning it at night. From Cape Town airport, the UK advises staying on the M3 and N2 rather than the R300 and using the Airport Approach Road (exit 16 on the N2). For southern Kruger, the UK advises against the Numbi Gate and the R538 that leads to it, so book a camp you can reach through another gate. The [health and safety guide](south-africa/health-and-safety-south-africa) covers the rest of the road advice."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Coaches between cities and towns",
+      "paragraphs": [
+        "Greyhound runs long-distance coaches from Cape Town, Johannesburg, Pretoria and Durban to more than 180 stops, including George, Knysna, Plettenberg Bay, Mossel Bay, Mbombela, Hazyview and Malalane. Its route pages give these averages: Cape Town–George about 6 h 35 min for 378 km (average fare ZAR 470), Cape Town–Plettenberg Bay about 7 h 57 min for 454 km (around ZAR 500), Johannesburg–Mbombela (Nelspruit) about 4 h 45 min for 341 km, Johannesburg–Durban about 8 h 15 min for 502 km, and Johannesburg–Cape Town about 20.6 hours for 1,455 km.",
+        "A ticket includes two pieces of luggage up to 25 kg in total, and Greyhound asks passengers to be at the stop 30 minutes before departure. Cancelling more than 24 hours ahead brings a refund less a ZAR 50 fee; within 24 hours you can only move the ticket, for ZAR 70, and nothing can be changed in the last hour.",
+        "The coach suits a Garden Route trip without a car, but long-distance coaches and their terminals are where luggage gets stolen, so keep bags in sight and book a pickup from the stop to your room before you travel.",
+        "The Baz Bus is the other way along the coast without a car: a hop-on, hop-off minibus between Cape Town and Port Elizabeth (Gqeberha) that collects you at your hotel or hostel and drops you at the next one. You choose a start and finish and stop anywhere in between, or buy a travel pass for a set number of days in any direction; passes are valid for a year.",
+        "Ordinary long-distance passenger trains are not a practical way to travel, and the Gautrain is the only city rail to use. The luxury trains are a different matter: the Blue Train and Rovos Rail run between Pretoria and Cape Town as journeys in themselves, with sleeper suites, dining cars and an observation car on Rovos, so book them as a night or two of the holiday rather than as transport."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "From the airport to your first night",
+      "paragraphs": [
+        "In Johannesburg, the Gautrain's Airport Service runs from O.R. Tambo to Marlboro and Sandton, where you can change for Rosebank, Park, Pretoria and Hatfield. Trains and Gautrain buses run daily from 05:30 to 20:30, every 10 minutes at weekday peaks and every 20 minutes off-peak, so a flight that lands late in the evening needs an airport hotel or a booked transfer instead. From 1 September 2026 a single fare from the airport is ZAR 228 to Sandton or Marlboro, ZAR 240 to Rosebank or Park and ZAR 258 to Pretoria or Hatfield. Tap in and out with a contactless bank card, or buy a Gautrain Card for ZAR 21 and load at least ZAR 38. There is no parking at the airport station.",
+        "The trains are among the safer ways to travel, but do not walk to or from the stations after dark: arrange a hotel shuttle or an app pickup at Sandton or Rosebank. The [Johannesburg guide](south-africa/johannesburg) explains where to stay near the stations.",
+        "In Cape Town, MyCiTi's A01 Airport service runs every 30 minutes between the airport and Civic Centre station in the city centre. You do not need a my connect card for it: single-trip cards are sold at the Airport and Civic Centre stations. MyCiTi is a good choice in the city centre and along the Atlantic Seaboard, but not for trips into the townships.",
+        "Cape Town International names its authorised transport operators: Uber and Bolt through their apps, the shuttle companies Citi Hopper and Centurion Tours, and a walk-in Authorised Airport Taxi service at the transport kiosks from 05:00 to midnight. Do not accept rides from drivers who approach you in the terminal.",
+        "At Durban's King Shaka International Airport, four shuttle companies (Airbus, Margate, Skyways and Southern Shuttle) leave from outside International Arrivals, and seven taxi firms work from the arrivals terminal; ask your hotel which one it uses, or book an app ride."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Ride-hailing and taxis in the cities",
+      "paragraphs": [
+        "For evenings in Cape Town, Johannesburg and Durban, an app-booked ride from an international app is the simplest option. Book only in the app, meet the driver at the marked pick-up area, and match the driver and number plate before you get in: criminals have posed as ride-hail drivers at airports. Set pickups away from taxi ranks, where metered-taxi and app drivers have clashed.",
+        "Minibus taxis are the shared public minibuses that carry commuters between towns and townships. Tourists have been mugged on board and at bus stations, so leave them out of your plans. Outside the big cities, use a licensed taxi that your hotel or a restaurant calls for you rather than one hailed on the street."
+      ],
+      "asOf": "2026-12-01"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which airport should I fly into for Kruger?",
+      "a": "Skukuza (SZK) for Skukuza and the camps around it, with a daily Airlink flight from Cape Town and two from Johannesburg; Kruger Mpumalanga International (MQP) near Mbombela for the southern gates; Hoedspruit (HDS) for the private reserves on the western side."
+    },
+    {
+      "q": "Can I drive in South Africa on my own licence?",
+      "a": "Yes, if it is a full licence from your country of residence printed in English. Any other licence needs an International Driving Permit, and an IDP is worth carrying anyway because insurers and rental firms often ask for one when a claim is made."
+    },
+    {
+      "q": "Is there a train between Johannesburg and Cape Town?",
+      "a": "Not one to plan a holiday around: most visitors fly, and the Greyhound coach takes about 20.6 hours. The luxury Blue Train and Rovos Rail run between Pretoria and Cape Town, but as a trip in themselves rather than transport."
+    },
+    {
+      "q": "How long is Cape Town to the Garden Route without a car?",
+      "a": "Greyhound gives about 6 h 35 min from Cape Town to George and about 7 h 57 min to Plettenberg Bay, with average fares of ZAR 470 and around ZAR 500."
+    },
+    {
+      "q": "How much is the Gautrain from O.R. Tambo airport?",
+      "a": "From 1 September 2026, a single journey costs ZAR 228 to Sandton, ZAR 240 to Rosebank and ZAR 258 to Pretoria. Pay with a contactless bank card or a ZAR 21 Gautrain Card loaded with at least ZAR 38. Trains run daily from 05:30 to 20:30."
+    }
+  ],
+  "related": [
+    "first-trip-south-africa",
+    "south-africa-14-days",
+    "kruger-national-park",
+    "garden-route",
+    "health-and-safety-south-africa"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "Skukuza Airport · Airlink Skukuza schedule",
+      "url": "https://www.skukuzaairport.com/airlink-schedule",
+      "supports": "Airlink flights Cape Town–Skukuza 4Z651 10:30–12:55 daily, Skukuza–Cape Town 11:45–14:35, Johannesburg–Skukuza 10:05–11:05 and 13:05–14:05 daily, and the return flights.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Skukuza Airport · Facilities and shuttles",
+      "url": "https://www.skukuzaairport.com/facilities_and_shuttles",
+      "supports": "Avis and Budget car hire, Avis Point2Point shuttle to Skukuza Main Camp, no overnight parking, lodge transfers to be pre-arranged.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Skukuza Airport · Home",
+      "url": "https://www.skukuzaairport.com/",
+      "supports": "Skukuza Airport is the gateway to Kruger, with scheduled Airlink flights to Johannesburg and Cape Town.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kruger Mpumalanga International Airport · Where can I fly?",
+      "url": "https://www.kmiairport.co.za/where-can-i-fly/",
+      "supports": "Destinations from MQP: Cape Town, Durban, Johannesburg, Livingstone, Vilanculos and Victoria Falls.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kruger Mpumalanga International Airport · Airlines",
+      "url": "https://www.kmiairport.co.za/airlines/",
+      "supports": "Airlink and FlySafair serve the airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kruger Mpumalanga International Airport · Car rentals",
+      "url": "https://www.kmiairport.co.za/car-rental-airport/",
+      "supports": "Budget, Tempest and First Car Rental at the airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Eastgate Airport (Hoedspruit) · Flight information",
+      "url": "https://eastgateairport.co.za/flight-information/",
+      "supports": "Scheduled flights operated by Airlink, Cemair and FlySafair; charter companies using the airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Eastgate Airport (Hoedspruit) · Home",
+      "url": "https://eastgateairport.co.za/",
+      "supports": "Gateway to the private game reserves and Kruger; serves over 70 accommodation providers; entrance through Orpen Gate.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Company South Africa · George Airport, about",
+      "url": "https://www.airports.co.za/airports/george-airport/the-airport/about-george",
+      "supports": "George lies halfway between Cape Town and Port Elizabeth on the Garden Route.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Company South Africa · George Airport, airlines",
+      "url": "https://www.airports.co.za/airports/george-airport/at-the-airport/airlines",
+      "supports": "Airlink, FlySafair and Cemair at George Airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Airways · Flights to South Africa",
+      "url": "https://www.flysaa.com/en/flights-to-south-africa",
+      "supports": "SAA sells Johannesburg–Cape Town, Johannesburg–Durban and Cape Town–Durban; fare page on 1 December 2026: JNB–CPT return economy from ZAR 3,355 (8 Dec 2026–4 Jan 2027), JNB–DUR from ZAR 1,794 (31 Dec 2026–7 Jan 2027); fares marked with an asterisk, last seen 1 day ago or less.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "LIFT · Home",
+      "url": "https://www.lift.co.za/",
+      "supports": "Daily flights between Johannesburg, Cape Town and Durban.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Pace Car Rental · Cape Town car hire rates",
+      "url": "https://www.pacecarrental.co.za/rental-rates/cape-town-car-hire-rates/",
+      "supports": "Group D Toyota Starlet automatic: ZAR 735 daily or ZAR 615 for 7+ days (17 Nov–9 Dec 2026 and 11 Jan–15 Apr 2027), ZAR 795 / 665 (10 Dec 2026–10 Jan 2027), ZAR 625 / 535 from 16 Apr 2027; 200 km a day, ZAR 4.60 per extra km, ZAR 5,000 deposit.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Pace Car Rental · One-way car rental",
+      "url": "https://www.pacecarrental.co.za/one-way-car-rental/",
+      "supports": "One-way hires between Pace branches, including Cape Town Airport and George.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism · Getting around South Africa by car",
+      "url": "https://southafrica.net/gl/en/travel/category/what-you-need-to-know/getting-around-south-africa-by-car",
+      "supports": "Most fuel stations accept major credit cards; attendants fill the car, check tyres, oil and water and clean windows if asked; a small tip of around R5 is customary; toll gates accept credit cards and cash.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "DIRCO (South African Embassy, Paris) · Driving licences",
+      "url": "https://dirco.gov.za/paris/wp-content/uploads/sites/6/2024/12/DRIVING-LICENCES.pdf",
+      "supports": "Foreigners need a full licence from their country of residence; English licences are valid; otherwise an International Driver's Permit.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO · South Africa: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
+      "supports": "UK photocard licence valid for up to 12 months; internationally recognised e-hailing apps among safer transport; hire firms' stricter requirements; M3 and N2 rather than R300 and exit 16 from Cape Town airport; do not drop off a hire car at night; long-distance coaches among higher-risk transport; Gautrain and MyCiTi (CBD and Atlantic Seaboard) among safer transport; do not walk to or from Gautrain stations after dark; do not take MyCiTi to townships.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · Travel advice, South Africa",
+      "url": "https://travel.gc.ca/destinations/south-africa",
+      "supports": "Traffic drives on the left; avoid driving after dark; IDP strongly recommended; avoid public minibuses; Gautrain and Blue Train safe, avoid other rail; taxi and ride-sharing advice; Numbi Gate.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswärtiges Amt · Südafrika: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
+      "supports": "Avoid long-distance drives after dark; left-hand traffic.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SANRAL · Toll tariffs from 1 March 2026",
+      "url": "https://www.nra.co.za/uploads/17/SANRAL%20Toll%20Tariff%202026%20A3%20Poster%20v2.pdf",
+      "supports": "Tsitsikamma plaza (N2) Class 1 ZAR 73.00 from 1 March 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "TRAC N4 · Toll plazas and toll fees",
+      "url": "https://tracn4.co.za/toll-plazas-toll-fees/",
+      "supports": "Six mainline and four ramp plazas on the N4 Toll Route from east of Tshwane to Maputo.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Routes and stops",
+      "url": "https://greyhound.co.za/route-sitemap/",
+      "supports": "Routes from Cape Town and Johannesburg; stops including George, Knysna, Plettenberg Bay, Mossel Bay, Mbombela, Hazyview and Malalane.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · About us",
+      "url": "https://greyhound.co.za/about-us/",
+      "supports": "More than 180 stops nationwide.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Cape Town to George",
+      "url": "https://greyhound.co.za/bus-tickets/cape-town-to-george/",
+      "supports": "About 6 h 35 min and 378 km; average fare R470.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Cape Town to Plettenberg Bay",
+      "url": "https://greyhound.co.za/bus-tickets/cape-town-to-plettenberg-bay/",
+      "supports": "About 7 h 57 min and 454 km; average fare around R500.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Johannesburg to Nelspruit",
+      "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-nelspruit/",
+      "supports": "About 4 h 45 min and 341 km; refund and rebooking fees of R50 and R70.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Johannesburg to Durban",
+      "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/",
+      "supports": "About 8 h 15 min and 502 km; cancellation rules.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Johannesburg to Cape Town",
+      "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/",
+      "supports": "About 20.6 hours and 1,455 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Greyhound · Cape Town to Knysna",
+      "url": "https://greyhound.co.za/bus-tickets/cape-town-to-knysna/",
+      "supports": "Two pieces of baggage up to 25 kg in total; be at the stop 30 minutes before departure.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain · General information",
+      "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
+      "supports": "Airport Service linking O.R. Tambo with Marlboro and Sandton; commuter line to Rosebank, Park, Pretoria and Hatfield; train and bus services daily 05:30–20:30; trains every 10 minutes at peak and every 20 minutes off-peak; Gautrain Card R21; minimum R38 or a contactless bank card; no parking at the airport station.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain · Fares effective 1 September 2026",
+      "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+      "supports": "O.R. Tambo single fares: Sandton and Marlboro R228, Rosebank and Park R240, Pretoria and Hatfield R258; card R21; minimum balance R38.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Company South Africa · O.R. Tambo public transport",
+      "url": "https://www.airports.co.za/airports/or-tambo-international-airport/transport/public-transport",
+      "supports": "Gautrain runs daily from 05h15 to 22h00 approximately every 12 minutes.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "MyCiTi · MyCiTi connects you to the airport",
+      "url": "https://www.myciti.org.za/en/contact/media-releases/myciti-connects-you-to-the-airport/",
+      "supports": "A01 Airport service every 30 minutes from Civic Centre station; no my connect card needed; single-trip cards at Civic Centre and Airport stations.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Company South Africa · Cape Town International public transport",
+      "url": "https://www.airports.co.za/airports/cape-town-international-airport/transport/public-transport",
+      "supports": "Authorised operators: Uber, Bolt, Citi Hopper, Centurion Tours and the Authorised Airport Taxi walk-in service (5am–midnight); do not accept unsolicited rides.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Company South Africa · King Shaka International public transport",
+      "url": "https://www.airports.co.za/airports/king-shaka-international-airport/transport/public-transport",
+      "supports": "Shuttle buses from outside International Arrivals: Airbus Shuttle, Margate Shuttle, Skyways Shuttle, Southern Shuttle; seven taxi companies operate from the arrivals terminal.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Baz Bus · How it works",
+      "url": "https://bazbus.com/how-it-works/",
+      "supports": "Hop-on, hop-off bus service; pickup at your hotel or hostel; get off at any stop; pass valid for one year.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Baz Bus · Passes",
+      "url": "https://bazbus.com/passes/",
+      "supports": "Cape Town and Port Elizabeth start points; hop-on hop-off passes with chosen start and finish; travel passes in any direction with a time limit.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism · Train journeys",
+      "url": "https://southafrica.net/au/en/travel/article/train-journeys-an-unforgettable-experience-with-someone-special",
+      "supports": "The Blue Train and Rovos Rail as luxury train journeys; rail popular for the Johannesburg (Pretoria)–Cape Town sector; Rovos's royal suites and observation car; dining-car service.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer draft 2026-12-01. Blocked or unreadable: flyairlink.com (Incapsula bot wall), flysafair.co.za (pages render only by script), intercape.co.za (HTTP 403), sanparks.org (403), prasa.com and shosholozameyl.co.za (connection reset), bluetrain.co.za (bot wall). Airlink's Skukuza schedule comes from skukuzaairport.com, which Airlink runs.",
+      "Route facts are limited to what airport and airline pages state: KMIA lists its destinations and airlines but not which airline flies which route; Eastgate and George list airlines but no routes. No domestic fares are given because the airline pages show only dynamic prices.",
+      "MyCiTi's undated airport release gives R90 for a single-trip card; the 2026/27 fare table (from 1 July 2026) has no airport line, so no airport fare is given.",
+      "Greyhound fares are the operator's stated averages, not timetable fares; journey times are its stated averages.",
+      "No coordinates: countrywide guide.",
+      "edition_lint WARN 'may be missing spaces' on sources[4], [6], [9] and [16] flags FlySafair and MyCiTi, which are the operators' official names; left as written.",
+      "Photos: hero Chapman's Peak Drive; Garden Route road photo (Commons title gives only 'Garden Route', no exact stretch).",
+      "Intercape is left out: its site returned 403. The Blue Train (bot wall) and Rovos Rail (403) are described only from South African Tourism's train-journeys page; no fares or durations.",
+      "Gautrain hours: gautrain.co.za's general-information page (05:30–20:30 daily; 10 min peak, 20 min off-peak) replaces ACSA's '05:15–22:00, about 12 minutes'. France's 04:50–21:20 (cited in health-and-safety-south-africa) disagrees with Gautrain's own page; the coordinator should align that guide.",
+      "Not given: an Airlink Cape Town–Skukuza fare (flyairlink.com Incapsula block), a MyCiTi A01 fare (only an undated R90 card price), a ride-hail example fare (Uber and Bolt show only live in-app prices), and the one-way drop fee (quoted at booking only).",
+      "Government advice is now named only twice (UK: Cape Town airport route and Numbi Gate); the other safety facts are written as instructions and sourced to the UK, Canada and German pages in sources.",
+      "Blind score 7.5 (2026-12-01); fixed: car rate given per season in the answer and table, dated SAA sample fares, Gautrain hours from gautrain.co.za, safety advice rewritten as plain instructions with 'after dark' once, 14-day itinerary described as CT 4, Knysna 4, Hermanus 1, Kruger 4 with the Airlink flight, Baz Bus, Blue Train and Rovos, minibus taxis explained, King Shaka airport transfers, petrol tip aligned at about ZAR 5 (South African Tourism)."
+    ]
   },
-  {
-   "title": "Hiring a car and driving on the left",
-   "paragraphs": [
-    "Traffic drives on the left. Speed limits are generally 60 km/h in towns, 100 km/h on secondary roads and 120 km/h on national highways. You may drive on a full licence from your country of residence if it is printed in English; any other licence needs an International Driving Permit. The UK accepts a photocard licence for up to 12 months, and Canada strongly recommends an IDP because insurers and rental firms often ask for one when a claim is made.",
-    "Pace Car Rental's Cape Town rates show what a hire costs. A Group D Toyota Starlet automatic, or similar, costs ZAR 735 a day, or ZAR 615 a day for seven days or more, from 17 November to 9 December 2026 and from 11 January to 15 April 2027. Between 10 December and 10 January the same car costs ZAR 795, or ZAR 665 a day for seven days or more; from 16 April 2027 it drops to ZAR 625, or ZAR 535. Each day includes 200 km, extra kilometres cost ZAR 4.60, and the refundable deposit is ZAR 5,000.",
-    "Pace and other firms offer one-way hires, for example collecting in Cape Town and returning at George Airport at the end of the Garden Route. The one-way charge is quoted when you book, so compare it with the cost of driving back. Rental companies often ask for a minimum age and a year of driving experience beyond the legal rules.",
-    "Petrol stations are full service: an attendant fills the tank, and will check tyres, oil and water or clean the windscreen if asked. A tip of around ZAR 5 is customary, and most stations take major credit cards. Toll plazas accept cards and cash. On the Garden Route the Tsitsikamma plaza on the N2, east of Plettenberg Bay, charges ZAR 73 for a car from 1 March 2026; the N4 from Pretoria to Mbombela, the main road to southern Kruger, is a toll route with six mainline plazas between Tshwane and Maputo.",
-    "Plan every drive to end before dark: Canada advises avoiding driving after dark and Germany advises against long-distance drives after nightfall. From Cape Town airport the UK advises staying on the M3 and N2 rather than the R300, and using the Airport Approach Road (exit 16 on the N2); it also advises against returning a hire car at night. For southern Kruger, the UK and Canada advise against the Numbi Gate on the R538, so book a camp you can reach through another gate. The [health and safety guide](south-africa/health-and-safety-south-africa) covers the rest of the road advice."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Coaches between cities and towns",
-   "paragraphs": [
-    "Greyhound runs long-distance coaches from Cape Town, Johannesburg, Pretoria and Durban to more than 180 stops, including George, Knysna, Plettenberg Bay, Mossel Bay, Mbombela, Hazyview and Malalane. Its route pages give these averages: Cape Town–George about 6 h 35 min for 378 km (average fare ZAR 470), Cape Town–Plettenberg Bay about 7 h 57 min for 454 km (around ZAR 500), Johannesburg–Mbombela (Nelspruit) about 4 h 45 min for 341 km, Johannesburg–Durban about 8 h 15 min for 502 km, and Johannesburg–Cape Town about 20.6 hours for 1,455 km.",
-    "A ticket includes two pieces of luggage up to 25 kg in total, and Greyhound asks passengers to be at the stop 30 minutes before departure. Cancelling more than 24 hours ahead brings a refund less a ZAR 50 fee; within 24 hours you can only move the ticket, for ZAR 70, and nothing can be changed in the last hour.",
-    "The coach suits a Garden Route trip without a car, but stops and terminals are not where you want to wait with luggage: the UK lists long-distance coaches among the transport with a greater risk of theft, so book a pickup from the stop to your room before you travel.",
-    "There is no ordinary long-distance train to plan around. Canada names the Gautrain and the luxury Blue Train as the only rail services it considers safe and reliable, and advises avoiding all others."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "From the airport to your first night",
-   "paragraphs": [
-    "In Johannesburg, the Gautrain's Airport Service runs from O.R. Tambo to Marlboro and Sandton, where you can change for Rosebank, Park, Pretoria and Hatfield. Trains run daily from about 05:15 to 22:00, roughly every 12 minutes. From 1 September 2026 a single fare from the airport is ZAR 228 to Sandton or Marlboro, ZAR 240 to Rosebank or Park and ZAR 258 to Pretoria or Hatfield. Tap in and out with a contactless bank card, or buy a Gautrain Card for ZAR 21 and load at least ZAR 38. There is no parking at the airport station.",
-    "The UK lists the Gautrain among the safer ways to travel but advises against walking to or from its stations after dark, so arrange a hotel shuttle or ride-hail pickup at Sandton or Rosebank for a late arrival. The [Johannesburg guide](south-africa/johannesburg) explains where to stay near the stations.",
-    "In Cape Town, MyCiTi's A01 Airport service runs every 30 minutes between the airport and Civic Centre station in the city centre. You do not need a my connect card for it: single-trip cards are sold at the Airport and Civic Centre stations. The UK counts MyCiTi in the city centre and along the Atlantic Seaboard among the safer options, but advises against taking it to the townships.",
-    "Cape Town International names its authorised transport operators: Uber and Bolt through their apps, the shuttle companies Citi Hopper and Centurion Tours, and a walk-in Authorised Airport Taxi service at the transport kiosks from 05:00 to midnight. Do not accept rides from drivers who approach you in the terminal."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Ride-hailing and taxis in the cities",
-   "paragraphs": [
-    "For evenings in Cape Town, Johannesburg and Durban, an app-booked ride is the simplest option; the UK counts internationally recognised e-hailing apps, with the booking confirmed in the app, among the safer ways to travel. Book only in the official app, meet the driver at the marked pick-up area, and match the driver and number plate before getting in; Canada reports criminals posing as ride-hail drivers at airports, and advises against pickups or drop-offs near taxi ranks, where taxi associations and app drivers have clashed.",
-    "Outside the big cities taxis are harder to find. Canada advises using only licensed taxis chosen by a reputable hotel or restaurant, never hailing one on the street, and avoiding the shared public minibuses, after tourists were mugged on board and at bus stations."
-   ],
-   "asOf": "2026-12-01"
-  }
- ],
- "faqs": [
-  {
-   "q": "Which airport should I fly into for Kruger?",
-   "a": "Skukuza (SZK) for Skukuza and the camps around it, with a daily Airlink flight from Cape Town and two from Johannesburg; Kruger Mpumalanga International (MQP) near Mbombela for the southern gates; Hoedspruit (HDS) for the private reserves on the western side."
-  },
-  {
-   "q": "Can I drive in South Africa on my own licence?",
-   "a": "Yes, if it is a full licence from your country of residence printed in English. Any other licence needs an International Driving Permit, and Canada recommends one even for an English-language licence because insurers often ask for it."
-  },
-  {
-   "q": "Is there a train between Johannesburg and Cape Town?",
-   "a": "Not one to plan a holiday around. Canada advises avoiding all rail services except the Gautrain and the luxury Blue Train, so most visitors fly; the Greyhound coach takes about 20.6 hours."
-  },
-  {
-   "q": "How long is Cape Town to the Garden Route without a car?",
-   "a": "Greyhound gives about 6 h 35 min from Cape Town to George and about 7 h 57 min to Plettenberg Bay, with average fares of ZAR 470 and around ZAR 500."
-  },
-  {
-   "q": "How much is the Gautrain from O.R. Tambo airport?",
-   "a": "From 1 September 2026, a single journey costs ZAR 228 to Sandton, ZAR 240 to Rosebank and ZAR 258 to Pretoria. Pay with a contactless bank card or a ZAR 21 Gautrain Card loaded with at least ZAR 38."
-  }
- ],
- "related": [
-  "first-trip-south-africa",
-  "south-africa-14-days",
-  "kruger-national-park",
-  "garden-route",
-  "health-and-safety-south-africa"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "Skukuza Airport · Airlink Skukuza schedule",
-   "url": "https://www.skukuzaairport.com/airlink-schedule",
-   "supports": "Airlink flights Cape Town–Skukuza 4Z651 10:30–12:55 daily, Skukuza–Cape Town 11:45–14:35, Johannesburg–Skukuza 10:05–11:05 and 13:05–14:05 daily, and the return flights.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Skukuza Airport · Facilities and shuttles",
-   "url": "https://www.skukuzaairport.com/facilities_and_shuttles",
-   "supports": "Avis and Budget car hire, Avis Point2Point shuttle to Skukuza Main Camp, no overnight parking, lodge transfers to be pre-arranged.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Skukuza Airport · Home",
-   "url": "https://www.skukuzaairport.com/",
-   "supports": "Skukuza Airport is the gateway to Kruger, with scheduled Airlink flights to Johannesburg and Cape Town.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kruger Mpumalanga International Airport · Where can I fly?",
-   "url": "https://www.kmiairport.co.za/where-can-i-fly/",
-   "supports": "Destinations from MQP: Cape Town, Durban, Johannesburg, Livingstone, Vilanculos and Victoria Falls.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kruger Mpumalanga International Airport · Airlines",
-   "url": "https://www.kmiairport.co.za/airlines/",
-   "supports": "Airlink and FlySafair serve the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kruger Mpumalanga International Airport · Car rentals",
-   "url": "https://www.kmiairport.co.za/car-rental-airport/",
-   "supports": "Budget, Tempest and First Car Rental at the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Eastgate Airport (Hoedspruit) · Flight information",
-   "url": "https://eastgateairport.co.za/flight-information/",
-   "supports": "Scheduled flights operated by Airlink, Cemair and FlySafair; charter companies using the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Eastgate Airport (Hoedspruit) · Home",
-   "url": "https://eastgateairport.co.za/",
-   "supports": "Gateway to the private game reserves and Kruger; serves over 70 accommodation providers; entrance through Orpen Gate.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports Company South Africa · George Airport, about",
-   "url": "https://www.airports.co.za/airports/george-airport/the-airport/about-george",
-   "supports": "George lies halfway between Cape Town and Port Elizabeth on the Garden Route.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports Company South Africa · George Airport, airlines",
-   "url": "https://www.airports.co.za/airports/george-airport/at-the-airport/airlines",
-   "supports": "Airlink, FlySafair and Cemair at George Airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Airways · Flights to South Africa",
-   "url": "https://www.flysaa.com/en/flights-to-south-africa",
-   "supports": "SAA routes Johannesburg–Cape Town, Johannesburg–Durban and Cape Town–Durban.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "LIFT · Home",
-   "url": "https://www.lift.co.za/",
-   "supports": "Daily flights between Johannesburg, Cape Town and Durban.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Pace Car Rental · Cape Town car hire rates",
-   "url": "https://www.pacecarrental.co.za/rental-rates/cape-town-car-hire-rates/",
-   "supports": "Group D Toyota Starlet automatic: ZAR 735 daily or ZAR 615 for 7+ days (17 Nov–9 Dec 2026 and 11 Jan–15 Apr 2027), ZAR 795 / 665 (10 Dec 2026–10 Jan 2027), ZAR 625 / 535 from 16 Apr 2027; 200 km a day, ZAR 4.60 per extra km, ZAR 5,000 deposit.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Pace Car Rental · One-way car rental",
-   "url": "https://www.pacecarrental.co.za/one-way-car-rental/",
-   "supports": "One-way hires between Pace branches, including Cape Town Airport and George.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism · Getting around South Africa by car",
-   "url": "https://southafrica.net/gl/en/travel/category/what-you-need-to-know/getting-around-south-africa-by-car",
-   "supports": "Driving on the left; speed limits 60, 100 and 120 km/h; licence in English with photo; petrol attendants and a tip of around R5; most stations take credit cards; toll gates accept cards and cash; book hire cars in advance for December to February.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "DIRCO (South African Embassy, Paris) · Driving licences",
-   "url": "https://dirco.gov.za/paris/wp-content/uploads/sites/6/2024/12/DRIVING-LICENCES.pdf",
-   "supports": "Foreigners need a full licence from their country of residence; English licences are valid; otherwise an International Driver's Permit.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO · South Africa: safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
-   "supports": "UK photocard licence valid for up to 12 months; internationally recognised e-hailing apps among safer transport; hire firms' stricter requirements; M3 and N2 rather than R300 and exit 16 from Cape Town airport; do not drop off a hire car at night; long-distance coaches among higher-risk transport; Gautrain and MyCiTi (CBD and Atlantic Seaboard) among safer transport; do not walk to or from Gautrain stations after dark; do not take MyCiTi to townships.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · Travel advice, South Africa",
-   "url": "https://travel.gc.ca/destinations/south-africa",
-   "supports": "Traffic drives on the left; avoid driving after dark; IDP strongly recommended; avoid public minibuses; Gautrain and Blue Train safe, avoid other rail; taxi and ride-sharing advice; Numbi Gate.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt · Südafrika: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
-   "supports": "Avoid long-distance drives after dark; left-hand traffic.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "SANRAL · Toll tariffs from 1 March 2026",
-   "url": "https://www.nra.co.za/uploads/17/SANRAL%20Toll%20Tariff%202026%20A3%20Poster%20v2.pdf",
-   "supports": "Tsitsikamma plaza (N2) Class 1 ZAR 73.00 from 1 March 2026.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "TRAC N4 · Toll plazas and toll fees",
-   "url": "https://tracn4.co.za/toll-plazas-toll-fees/",
-   "supports": "Six mainline and four ramp plazas on the N4 Toll Route from east of Tshwane to Maputo.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Routes and stops",
-   "url": "https://greyhound.co.za/route-sitemap/",
-   "supports": "Routes from Cape Town and Johannesburg; stops including George, Knysna, Plettenberg Bay, Mossel Bay, Mbombela, Hazyview and Malalane.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · About us",
-   "url": "https://greyhound.co.za/about-us/",
-   "supports": "More than 180 stops nationwide.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Cape Town to George",
-   "url": "https://greyhound.co.za/bus-tickets/cape-town-to-george/",
-   "supports": "About 6 h 35 min and 378 km; average fare R470.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Cape Town to Plettenberg Bay",
-   "url": "https://greyhound.co.za/bus-tickets/cape-town-to-plettenberg-bay/",
-   "supports": "About 7 h 57 min and 454 km; average fare around R500.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Johannesburg to Nelspruit",
-   "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-nelspruit/",
-   "supports": "About 4 h 45 min and 341 km; refund and rebooking fees of R50 and R70.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Johannesburg to Durban",
-   "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-durban/",
-   "supports": "About 8 h 15 min and 502 km; cancellation rules.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Johannesburg to Cape Town",
-   "url": "https://greyhound.co.za/bus-tickets/johannesburg-to-cape-town/",
-   "supports": "About 20.6 hours and 1,455 km.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Greyhound · Cape Town to Knysna",
-   "url": "https://greyhound.co.za/bus-tickets/cape-town-to-knysna/",
-   "supports": "Two pieces of baggage up to 25 kg in total; be at the stop 30 minutes before departure.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain · General information",
-   "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
-   "supports": "Airport Service linking O.R. Tambo with Marlboro and Sandton; commuter line to Rosebank, Park, Pretoria and Hatfield; Gautrain Card R21; minimum R38 or a contactless bank card; no parking at the airport station.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain · Fares effective 1 September 2026",
-   "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
-   "supports": "O.R. Tambo single fares: Sandton and Marlboro R228, Rosebank and Park R240, Pretoria and Hatfield R258; card R21; minimum balance R38.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports Company South Africa · O.R. Tambo public transport",
-   "url": "https://www.airports.co.za/airports/or-tambo-international-airport/transport/public-transport",
-   "supports": "Gautrain runs daily from 05h15 to 22h00 approximately every 12 minutes.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "MyCiTi · MyCiTi connects you to the airport",
-   "url": "https://www.myciti.org.za/en/contact/media-releases/myciti-connects-you-to-the-airport/",
-   "supports": "A01 Airport service every 30 minutes from Civic Centre station; no my connect card needed; single-trip cards at Civic Centre and Airport stations.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports Company South Africa · Cape Town International public transport",
-   "url": "https://www.airports.co.za/airports/cape-town-international-airport/transport/public-transport",
-   "supports": "Authorised operators: Uber, Bolt, Citi Hopper, Centurion Tours and the Authorised Airport Taxi walk-in service (5am–midnight); do not accept unsolicited rides.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer draft 2026-12-01. Blocked or unreadable: flyairlink.com (Incapsula bot wall), flysafair.co.za (pages render only by script), intercape.co.za (HTTP 403), sanparks.org (403), prasa.com and shosholozameyl.co.za (connection reset), bluetrain.co.za (bot wall). Airlink's Skukuza schedule comes from skukuzaairport.com, which Airlink runs.",
-   "Route facts are limited to what airport and airline pages state: KMIA lists its destinations and airlines but not which airline flies which route; Eastgate and George list airlines but no routes. No domestic fares are given because the airline pages show only dynamic prices.",
-   "Intercape is left out: its site returned 403. Long-distance trains are described only through Canada's rail advice; PRASA's own pages could not be reached.",
-   "MyCiTi's undated airport release gives R90 for a single-trip card; the 2026/27 fare table (from 1 July 2026) has no airport line, so no airport fare is given.",
-   "Greyhound fares are the operator's stated averages, not timetable fares; journey times are its stated averages.",
-   "No coordinates: countrywide guide.",
-   "edition_lint WARN 'may be missing spaces' on sources[4], [6], [9] and [16] flags FlySafair and MyCiTi, which are the operators' official names; left as written.",
-   "Photos: hero Chapman's Peak Drive; Garden Route road photo (Commons title gives only 'Garden Route', no exact stretch)."
+  "photos": [
+    "transport-south-africa-1",
+    "transport-south-africa-2",
+    "transport-south-africa-3",
+    "transport-south-africa-4",
+    "transport-south-africa-5"
   ]
- },
- "photos": [
-  "transport-south-africa-1",
-  "transport-south-africa-2",
-  "transport-south-africa-3",
-  "transport-south-africa-4",
-  "transport-south-africa-5"
- ]
 }

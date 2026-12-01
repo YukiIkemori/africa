@@ -3,14 +3,14 @@
  "kind": "destination",
  "region": "northeast",
  "name": "Johannesburg",
- "title": "Johannesburg as a gateway: the Gautrain, a night in Sandton and two museums",
- "description": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and use one full day for the Apartheid Museum and Constitution Hill before flying on.",
- "intro": "At the Apartheid Museum, your ticket sends you through one of two gates, marked for 'Whites' and 'Non-Whites', and the story of the country starts from there. Johannesburg is where most long-haul flights to South Africa land, and with one or two nights it gives you that museum, the old prison on Constitution Hill and, with a guide, Soweto. The rest of the city's centre is not part of this plan.",
- "answer": "Book one or two nights in **Sandton** or **Rosebank**, both on the Gautrain, or at an **airport hotel** if you land at night. The Gautrain from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank one way. Spend the full day on the Apartheid Museum (ZAR 240 for international adults, audio tour included) and Constitution Hill by car or with a tour, and see Soweto only on an organised tour.",
- "duration": "1–2 nights",
+ "title": "Johannesburg as a gateway: the Gautrain, Sandton, Soweto and two museums",
+ "description": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
+ "intro": "At the Apartheid Museum, your ticket sends you through one of two gates, marked for 'Whites' and 'Non-Whites', and the story of the country starts from there. Johannesburg is where most long-haul flights to South Africa land, and with one to three nights it gives you that museum, the old prison on Constitution Hill, Soweto with a local guide and the fossil caves of the Cradle of Humankind. The old city centre is not part of this plan.",
+ "answer": "Book one or two nights in **Sandton** or **Rosebank**, both on the Gautrain, or at an **airport hotel** if you land after the trains stop (they run from 05:30 to 20:30). The Gautrain from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank. Spend one full day on the Apartheid Museum (ZAR 240 for international adults) and Constitution Hill by car, and see Soweto with a local guide: a three-hour walking tour with lunch costs ZAR 680.",
+ "duration": "1–3 nights",
  "base": "Sandton or Rosebank, near a Gautrain station",
  "season": "Summer (November to February) brings afternoon thunderstorms; winter (June to August) is dry and sunny, with cold nights.",
- "searchIntent": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and use one full day for the Apartheid Museum and Constitution Hill before flying on.",
+ "searchIntent": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
  "keywords": [
   "Johannesburg",
   "O.R. Tambo airport",
@@ -19,24 +19,25 @@
   "Rosebank",
   "Apartheid Museum",
   "Constitution Hill",
-  "Soweto tour"
+  "Soweto tour",
+  "Cradle of Humankind"
  ],
  "province": "Gauteng",
  "sections": [
   {
    "title": "From O.R. Tambo to your hotel",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "O.R. Tambo International Airport (JNB), formerly Johannesburg International, is Africa's busiest airport and the arrival point for most long-haul flights. The safest way into the city is the Gautrain, the rapid rail line between the airport, Johannesburg and Pretoria: the UK lists it among the safer ways to travel, and France advises using it from the airport rather than the roads. Its Airport Service runs from the airport's own station via Rhodesfield and Marlboro to Sandton, where you change to the north–south line for Rosebank.",
-    "A single from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank, at any time of day; these are the fares in force since 1 June 2025, kept for 2026. Pay by tapping a contactless bank card at the gates, or buy a Gautrain Card for ZAR 21 at a machine or ticket office and load at least ZAR 38 more than the fare. Trains run every 10 minutes at weekday peak times and every 20 minutes off-peak, and the Gautrain's trains and buses run daily from 05:30 to 20:30; the Gautrain app has each departure.",
-    "Arrival is the moment to be careful. The UK warns that criminals have followed people from O.R. Tambo to their destinations and robbed them, and asks travellers not to walk to or from Gautrain stations after dark; it also reports violence between e-hailing and metered taxi drivers around Gautrain stations and airports. If you land after the last trains, or tired after a night flight, France advises a night in one of the hotels at the airport, or a transfer arranged by your hotel or a known company before you arrive. Book ride-hailing only through the official app, and ignore drivers who approach you in the terminal."
-   ],
-   "asOf": "2026-12-01"
+    "O.R. Tambo International Airport (JNB) is the arrival point for most long-haul flights. The Gautrain, the rapid rail line between the airport, Johannesburg and Pretoria, is the way into the city: its Airport Service runs from the airport's own station via Rhodesfield and Marlboro to Sandton, where you change to the north–south line for Rosebank, one stop away.",
+    "A single from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank at any time of day (fares from 1 September 2026). Tap a contactless bank card at the gates, or buy a Gautrain Card for ZAR 21 at a machine or ticket office; the card must carry a balance of at least ZAR 38 to travel. Trains and Gautrain buses run daily from 05:30 to 20:30, every 10 minutes at weekday peak times and every 20 minutes off-peak; the Gautrain app has each departure.",
+    "The UK warns that criminals have followed people from O.R. Tambo and robbed them, and asks travellers not to walk to or from Gautrain stations after dark. So if you land after the evening trains, sleep at an airport hotel or book a transfer through your hotel before you fly; our [health and safety guide](south-africa/health-and-safety-south-africa) covers the arrival in full."
+   ]
   },
   {
    "title": "Sandton, Rosebank or the airport: where to spend the night",
    "paragraphs": [
-    "**Sandton** is the business district north of the old centre: office towers, hotels and malls around Nelson Mandela Square, with the Gautrain station at its heart and the airport train going straight there. **Rosebank**, one stop south on the north–south line, is smaller and greener, with a pedestrianised shopping street, galleries and a Sunday rooftop market. Both are convenient for a museum day by car or tour, and both are where most visitors on a short stop sleep.",
-    "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night, and the terminal on foot. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa)."
+    "**Sandton** is the business district north of the old centre: office towers, hotels and malls around Nelson Mandela Square, with the Gautrain station at its heart and the airport train going straight there. **Rosebank**, one stop south on the north–south line, is smaller, with a pedestrianised shopping street and galleries. Both put you on the train and a short drive from the museums.",
+    "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night, and the terminal on foot. Leave the old centre out of the plan: Germany advises against Johannesburg's central business district at any time of day, and France also names Hillbrow, Berea, Yeoville and the Maboneng Precinct. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa)."
    ]
   },
   {
@@ -50,47 +51,58 @@
   {
    "title": "Constitution Hill: an old prison and the highest court",
    "paragraphs": [
-    "Constitution Hill was a fort and then a prison for about a century, and Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela were among those held in its Old Fort, Women's Jail and Number Four prison. In the middle of the precinct stands the Constitutional Court, where you can walk into the courtroom of the highest court in the land, under a South African flag made of beads.",
+    "Constitution Hill was a fort and then a prison for about a century, and Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela were among those held in its Old Fort, Women's Jail and Number Four prison. In the middle of the precinct stands the Constitutional Court, where you can walk into the courtroom of the highest court in the land.",
     "Guided tours leave from the Visitor Centre, at 11 Kotze Street. The one-hour Highlights tour runs every hour from 09:00 to 16:00 (ZAR 150 adults, ZAR 90 children, students and pensioners); the two-hour Full tour leaves at 10:00 and 13:00 (ZAR 200 and ZAR 110). The Visitor Centre opens at 08:45 and stops selling tickets at 16:00; it is cashless, so pay by card or buy online. It closes at 13:00 on 24 and 31 December and is closed on 25 and 26 December and 1 January; entry is free on the national days of 21 March, 27 April, 16 June, 9 August, 24 September and 16 December.",
-    "The hill sits between Braamfontein and Hillbrow, a district France advises visitors to avoid. Arrive by car or with a tour, use the secure underground car park off Joubert Street, and keep to the precinct."
+    "The hill sits between Braamfontein and Hillbrow, so arrive by car or with a tour and use the secure underground car park off Joubert Street."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Soweto with a guide, and the parts of the city to skip",
+   "title": "Soweto with a local guide",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "Soweto, south-west of the city, is where the student uprising of 16 June 1976 began. The Hector Pieterson Museum in Orlando West, a red-brick building with the memorial in its grounds, follows that day through enlarged photographs, including Sam Nzima's picture of the dying Hector Pieterson; a short walk away, Vilakazi Street has the Mandela House and restaurants. Go only on an organised tour: Germany advises visiting townships only with organised tours and local guides, and France limits its advice for Soweto to such tours or to the Mandela and Tutu houses and the Hector Pieterson Museum.",
-    "Skip the old centre. Germany advises against visiting Johannesburg's central business district at any time of day, and France asks visitors to avoid Hillbrow, Berea, Alexandra and Yeoville and warns of frequent, sometimes violent thefts in the Maboneng Precinct. Canada describes the area around Johannesburg's main train station as dangerous; the Gautrain is the only rail service it does not warn against."
+    "Soweto, south-west of the city, is where the student uprising of 16 June 1976 began. The Hector Pieterson Museum in Orlando West, a red-brick building with the memorial in its grounds, follows that day through enlarged photographs, including Sam Nzima's picture of the dying Hector Pieterson. A short walk away on Vilakazi Street, Mandela House, Nelson Mandela's former home, is now a museum: international adults pay ZAR 185, children aged 7 to 18 ZAR 75, and it is cashless and closed on Good Friday, Family Day, 25 and 26 December and 1 January.",
+    "Germany advises visiting townships only with organised tours and local guides, so book one. Lebo's Soweto, a backpackers in Orlando West, runs tours from its door with lunch included: a three-hour walking tour for ZAR 680, bicycle tours of 2.5 hours (ZAR 785), four hours (ZAR 950) or a full day (ZAR 1,500), and tuk-tuk tours from ZAR 860 for two hours. The full-day tours include entry to Mandela House and the Hector Pieterson Museum, and children up to 15 pay half. The tours start in Soweto, so arrange the drive there when you book.",
+    "For lunch on Vilakazi Street, Sakhumzi serves an African buffet at ZAR 270 per person for two hours, from 11:00 to 21:00."
+   ]
+  },
+  {
+   "title": "The Cradle of Humankind: Sterkfontein and Maropeng",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "North-west of the city, the Cradle of Humankind World Heritage Site holds the limestone caves where significant early human fossils were discovered. **Wits Sterkfontein Caves**, about 40 km from Johannesburg near Krugersdorp, run guided tours through the exhibition and the caves every hour from 09:00, the last at 15:00; each takes 1 to 1.5 hours and goes down steps and through tight spaces. Adults pay ZAR 150 and children aged 6 to 18 ZAR 125; the caves open Tuesday to Sunday and close on 25 and 31 December. Buy tickets online through Webtickets or on site.",
+    "**Maropeng**, the official visitor centre of the World Heritage Site a short drive away, has an exhibition on human evolution; it opens daily from 09:00 to 16:00 and costs ZAR 150. Together the two fill a half day by car from Sandton or Rosebank.",
+    "The Gautrain's north–south line also continues from Rosebank and Sandton to Pretoria Central and Hatfield, for the capital."
    ]
   },
   {
    "title": "Weather and onward connections",
    "paragraphs": [
     "Johannesburg's rainy season is the reverse of the Cape's. Summer is the rainy season: January averages 125 mm of rain, mostly in afternoon thunderstorms, with highs of about 26 °C. Winter is dry and sunny, with June and July highs of about 16 °C and nights near 4 °C.",
-    "From O.R. Tambo, domestic flights fan out to Cape Town, Durban and the airports for Kruger; our [transport guide](south-africa/transport-south-africa) compares them. By road, the Drakensberg is about four hours south-east on the N3, and our [Drakensberg guide](south-africa/drakensberg) covers the drive and the bases."
+    "From O.R. Tambo, domestic flights fan out to Cape Town, Durban and the airports for Kruger; our [transport guide](south-africa/transport-south-africa) compares them. By road, Hazyview, outside Kruger's southern gates, is about 380 km from the airport, and Royal Natal in the Drakensberg about 350 km from Sandton: our [Drakensberg guide](south-africa/drakensberg) covers that drive and the bases."
    ]
   }
  ],
  "faqs": [
   {
-   "q": "Is it safe to take the Gautrain from O.R. Tambo airport?",
-   "a": "Yes: the UK lists the Gautrain among the safer ways to travel, and France advises it for the airport transfer. Do not walk to or from stations after dark, and take a car or hotel transfer for the last stretch at night. A single costs ZAR 228 to Sandton and ZAR 240 to Rosebank."
+   "q": "How do I get from O.R. Tambo to Sandton or Rosebank?",
+   "a": "Take the Gautrain from the airport station: ZAR 228 to Sandton and ZAR 240 to Rosebank, paid with a contactless bank card or a ZAR 21 Gautrain Card holding at least ZAR 38. Trains run daily from 05:30 to 20:30."
   },
   {
    "q": "How many nights should I spend in Johannesburg?",
-   "a": "One night is enough to rest after a long flight; two give you a full day for the Apartheid Museum and Constitution Hill, or a guided Soweto tour."
+   "a": "One night is enough to rest after a long flight; two give you a full day for the Apartheid Museum and Constitution Hill; a third adds Soweto or the Cradle of Humankind."
   },
   {
-   "q": "Can I visit Soweto on my own?",
-   "a": "Go with an organised tour. Germany advises visiting townships only with organised tours and local guides, and France's advice for Soweto is limited to tours or the Mandela and Tutu houses and the Hector Pieterson Museum."
+   "q": "How do I visit Soweto?",
+   "a": "With a local guide. Lebo's Soweto in Orlando West runs walking, bicycle and tuk-tuk tours with lunch, from ZAR 680 for a three-hour walk; its full-day tours include Mandela House and the Hector Pieterson Museum."
   },
   {
    "q": "Is the Apartheid Museum open on Mondays?",
    "a": "No. It is open Tuesday to Sunday, 09:00 to 17:00, and on most public holidays. International adults pay ZAR 240, with the audio tour included."
   },
   {
-   "q": "Should I stay near the airport?",
-   "a": "Yes if you land after the evening trains or fly on early the next morning: France advises a night at an airport hotel for night arrivals. Otherwise Sandton or Rosebank put you on the Gautrain and closer to the museums."
+   "q": "Can I see the Cradle of Humankind in a day from Johannesburg?",
+   "a": "Yes, in half a day by car. Sterkfontein Caves, about 40 km away, run hourly guided tours from 09:00 to 15:00, Tuesday to Sunday (ZAR 150), and Maropeng opens daily from 09:00 to 16:00 (ZAR 150)."
   }
  ],
  "airport": {
@@ -98,7 +110,7 @@
   "name": "O.R. Tambo International Airport",
   "address": "O.R. Tambo International Airport, Kempton Park, Gauteng, South Africa",
   "mode": "gateway",
-  "onward": "Take the Gautrain Airport Service from the airport station to Sandton (ZAR 228), changing there for Rosebank (ZAR 240); if you land late, sleep at an airport hotel."
+  "onward": "Take the Gautrain Airport Service to Sandton (ZAR 228), changing there for Rosebank (ZAR 240); trains run from 05:30 to 20:30, so after a late landing sleep at an airport hotel."
  },
  "related": [
   "where-to-stay-south-africa",
@@ -119,19 +131,7 @@
   {
    "label": "Gautrain, general information",
    "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
-   "supports": "Airport Service linking Sandton and Marlboro to O.R. Tambo; commuter service including Park, Rosebank and Sandton; Gautrain Card R21 at a ticket machine or office; minimum R38 value or a contactless bank card; trains every 10 minutes at peak and 20 minutes off-peak; bus and train services daily 05:30 to 20:30; no parking at the airport station.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain, fare guide (fares effective 1 June 2025)",
-   "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/15305+BOMBELA+FARE+GUIDE+BROCHURE+-+2025+Digital.pdf",
-   "supports": "Single fares from O.R. Tambo: R228 to Sandton (also Marlboro and Rhodesfield), R240 to Rosebank and Park, at peak and off-peak; minimum card value R38; card cost R21.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Rekord (Caxton), No increases for Gautrain fares this year",
-   "url": "https://www.citizen.co.za/rekord/news-headlines/2026/05/19/no-increases-for-gautrain-fares-this-year/",
-   "supports": "Gautrain management confirmed fares would not increase in 2026 (19 May 2026).",
+   "supports": "Airport Service linking Sandton and Marlboro to O.R. Tambo; commuter service including Park, Rosebank, Sandton, Pretoria Central and Hatfield; bus and train services daily 05:30 to 20:30; trains every 10 minutes at peak and 20 minutes off-peak.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -167,25 +167,19 @@
   {
    "label": "UK FCDO, South Africa travel advice: safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
-   "supports": "Criminals have followed people from O.R. Tambo and robbed them; Gautrain between Johannesburg, Pretoria and O.R. Tambo listed as generally safer transport; do not walk to or from Gautrain stations after dark; violence between e-hailing and metered taxi drivers around Gautrain stations and airports; book ride-hailing through the official app; only go to a township with a responsible tour guide.",
+   "supports": "Criminals have followed people from O.R. Tambo to their destinations and robbed them; do not walk to or from Gautrain stations after dark.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Auswärtiges Amt, Südafrika: Reise- und Sicherheitshinweise",
    "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
-   "supports": "Advises against visiting the central business districts of Johannesburg, Pretoria, Gqeberha and Durban at any time of day; township visits only on organised tours with local guides; the Gautrain is the exception among unsafe public transport.",
+   "supports": "Advises against visiting the central business districts of Johannesburg, Pretoria, Gqeberha and Durban at any time of day; township visits only on organised tours with local guides.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "France Diplomatie, Afrique du Sud: sécurité",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/conseils-aux-voyageurs-securite",
-   "supports": "Prefer the Gautrain from O.R. Tambo; book a hotel at the airport for night arrivals; arrange the airport transfer in advance; avoid Hillbrow, Berea, Alexandra and Yeoville; avoid the old centre except Newtown; frequent thefts in the Maboneng Precinct; Soweto only on organised tours or for the Mandela and Tutu houses and the Hector Pieterson Museum.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada, South Africa travel advice",
-   "url": "https://travel.gc.ca/destinations/south-africa",
-   "supports": "Johannesburg's train station and its surrounding area are dangerous; all rail services other than the Gautrain should be avoided; townships only with organised tours.",
+   "supports": "Avoid Hillbrow, Berea, Alexandra and Yeoville; frequent, sometimes violent thefts in the Maboneng Precinct.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -195,9 +189,63 @@
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "South African Tourism, uKhahlamba-Drakensberg Park",
-   "url": "https://southafrica.net/gl/en/travel/article/ukhahlamba-drakensberg-park-where-nature-and-culture-converge",
-   "supports": "The Drakensberg is about four hours from Gauteng.",
+   "label": "Gautrain, fares effective 1 September 2026",
+   "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+   "supports": "O.R. Tambo single fares: R228 to Sandton and Marlboro, R240 to Rosebank and Park; Gautrain Card cost R21; minimum card balance R38.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mandela House, Vilakazi Street",
+   "url": "https://www.mandelahouse.com/",
+   "supports": "8115 Vilakazi Street, Orlando West; entrance fees: international adults R185, 7 to 18 years R75; cashless since 1 December 2025; closed Good Friday, Family Day, Christmas Day, Day of Goodwill and New Year's Day.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Lebo's Soweto, walking tour",
+   "url": "https://www.sowetobicycletours.com/activities/walking-tour/",
+   "supports": "Three-hour walking tour R680 per person for day guests, lunch and snacks included; starts at Lebo's Soweto Backpackers; children up to 15 half price.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Lebo's Soweto, bicycle tours",
+   "url": "https://www.sowetobicycletours.com/activities/bicycle-tours/",
+   "supports": "Bicycle tours for day guests: 2.5 hours R785, 4 hours R950, full day R1,500 per person, lunch included; full-day tour includes entry to Mandela House and the Hector Pieterson Museum; start at Soweto Backpackers.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Lebo's Soweto, tuk-tuk tours",
+   "url": "https://www.sowetobicycletours.com/activities/tuk-tuk-tours-2/",
+   "supports": "Tuk-tuk tours for day guests: 2 hours R860, 4 hours R1,050, full day R1,895 per person, lunch included.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sakhumzi Restaurant, Vilakazi Street",
+   "url": "https://www.sakhumzi.co.za/",
+   "supports": "Restaurant on Vilakazi Street since 2001; African cuisine buffet R270 per person for 2 hours, 11:00 to 21:00.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wits Sterkfontein Caves, plan your visit",
+   "url": "https://sterkfonteincaves.wits.ac.za/plan-your-visit/",
+   "supports": "About 40 km north-west of Johannesburg near Krugersdorp; 09:00 to 16:00, tours every hour 09:00 to 15:00, 1 to 1.5 hours; Tuesday to Sunday, closed Mondays; adults R150, children 6 to 18 R125; tickets on Webtickets or on site; closed 25 and 31 December; steps and confined spaces.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Maropeng, Maropeng tour",
+   "url": "https://www.maropeng.co.za/maropeng-tour/maropeng-tour",
+   "supports": "Official visitor centre of the Cradle of Humankind World Heritage Site; open daily 09:00 to 16:00 including weekends and public holidays; general admission R150; tour 45 minutes to an hour.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Time Out Johannesburg, a guide to local street food",
+   "url": "https://www.timeout.com/johannesburg/things-to-do/guide-to-johannesburg-local-street-food",
+   "supports": "Kota (sphatlo): hollowed-out quarter loaf with fries, atchaar, cheese, cold meats and sauces; mogodu (tripe) seasoned with salt, eaten with maize meal, samp or steamed bread; vetkoek or magwinya, plain or with polony, atchaar or mince.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
+   "url": "https://www.openstreetmap.org/directions",
+   "supports": "Road distances: O.R. Tambo to Hazyview 384 km (as in the Kruger guide); Sandton to Royal Natal 352 km.",
    "checkedOn": "2026-12-01"
   }
  ],
@@ -206,12 +254,14 @@
   "notes": [
    "Safety gate (LINEUP): written as a gateway guide. The strictest advice applied: Germany's 'avoid the CBD at any time of day' and France's named districts; Maboneng is named only as an area to skip; Soweto only by organised tour (Germany, France, Canada, UK).",
    "Constitution Hill lies between Braamfontein and Hillbrow (France: avoid Hillbrow); the guide sends readers by car or tour to the secure car park. Its position relative to the CBD that Germany names is not defined on any official page; reviewer may decide whether to keep it.",
-   "Gautrain fares come from the operator's 2025 fare guide (effective 1 June 2025); the 2026 freeze rests on a Rekord (Caxton) news report quoting Gautrain management, not on a Gautrain page. The Airport Service's own first and last train times are not on the general page (France gives 04:50 to 21:20, the general page 05:30 to 20:30 for all trains and buses); the guide gives the operator's general hours and points to the app.",
-   "Gautrain journey times to Sandton and Rosebank are not on a readable Gautrain page and are left out.",
    "The answer that the Gautrain is the safer way from the airport rests on the UK (generally safer transport list), France (to be preferred for the airport transfer), Germany (the Gautrain is its one exception among public transport) and Canada (the only rail service it does not warn against).",
-   "Rosebank's Sunday rooftop market and Nelson Mandela Square are descriptive details from Wikimedia Commons file descriptions and general knowledge, not from an official page; the reviewer may want a city-tourism source.",
-   "The Apartheid Museum's two segregated entrances and the pillars come from the museum's own permanent-exhibition headings (Race Classification, Pillars of the Constitution) and Commons photographs; the beaded flag in the Constitutional Court comes from a Commons file description.",
-   "US State Department page (travel.state.gov) not used: 403 to scripts."
+   "US State Department page (travel.state.gov) not used: 403 to scripts.",
+   "Gautrain: fares from Gautrain's fare sheet effective 1 September 2026 (the newest dated page; same R228 and R240 as the June 2025 brochure). Hours 05:30 to 20:30 from gautrain.co.za general information, as the shared brief requires; ACSA's O.R. Tambo page says 05:15 to 22:00 and France says 04:50 to 21:20, both not used. Card rule: the fare sheet says 'minimum card balance R38' (a balance to hold, not R38 on top of the fare). The airport-to-Sandton journey time and the last Airport Service departure are only in the script-rendered schedule page and the app, so they are left out.",
+   "Hector Pieterson Museum hours and fees: no official page found (City of Joburg page returns navigation only); the guide sends readers there on a tour whose full-day price includes entry. Mandela House opening hours are not on its page; only fees and closed days are used.",
+   "Lebo's Soweto tours start at its backpackers in Orlando West; transfers to the start are not priced on its pages.",
+   "Kota, mogodu and vetkoek descriptions come from Time Out Johannesburg (secondary). The beaded flag and the rooftop market were cut.",
+   "The two segregated entrances and the pillars come from the museum's exhibition headings and the approved photos johannesburg-2 and -3.",
+   "Blind score 7.0 (2026-12-01); fixed: Soweto booking (Lebo's tours with prices, Mandela House fees, Sakhumzi), Gautrain fares/hours/card from Gautrain's own pages, warnings said once with one health-and-safety link, Cradle of Humankind section (Sterkfontein, Maropeng), Pretoria line, food box rebuilt (kota, mogodu, Sakhumzi), beaded flag and rooftop market cut, Kruger and Drakensberg distances."
   ]
  },
  "photos": [
@@ -223,31 +273,31 @@
  ],
  "food": [
   {
-   "name": "Shisa nyama",
-   "description": "Johannesburg's braai culture: you choose raw meat at a butcher's counter, it is grilled over coals, and it comes with pap and relishes.",
-   "whereToLook": "Shisa nyama stops on a guided Soweto tour, and braai restaurants in Rosebank and Sandton.",
-   "mealPlan": "Lunch on a Soweto tour."
+   "name": "Kota (sphatlo)",
+   "description": "Johannesburg's street sandwich: a hollowed-out quarter loaf of white bread filled with chips, atchar, cheese, polony and other cold meats and sauces.",
+   "whereToLook": "Township takeaways and street stalls; ask your Soweto guide for the stop on the route.",
+   "mealPlan": "A cheap, filling lunch on a Soweto tour."
   },
   {
-   "name": "Pap and chakalaka",
-   "description": "Stiff maize porridge with a spicy relish of beans, peppers and carrots, the everyday side dish of Gauteng.",
-   "whereToLook": "Restaurants on Vilakazi Street in Soweto, and South African menus in Rosebank.",
-   "mealPlan": "With grilled meat at lunch or dinner."
+   "name": "Mogodu",
+   "description": "Slow-cooked tripe, usually seasoned with little more than salt and eaten with maize meal, samp or steamed bread.",
+   "whereToLook": "The African buffet at Sakhumzi on Vilakazi Street and other township restaurants.",
+   "mealPlan": "Try it at a buffet lunch in Soweto."
   },
   {
    "name": "Vetkoek",
-   "description": "Deep-fried dough, split and filled with curried mince or with jam and cheese.",
-   "whereToLook": "Cafés and market stalls, including Rosebank's Sunday market.",
-   "mealPlan": "A filling snack between museums."
+   "description": "Deep-fried dough, also called magwinya or fat cakes, eaten plain or stuffed with polony, atchar or mince.",
+   "whereToLook": "Street vendors, who often fry them while you wait.",
+   "mealPlan": "A hot breakfast or snack between museums."
   },
   {
-   "name": "Boerewors roll",
-   "description": "A coil of spiced beef sausage, grilled and served in a bread roll with onion relish.",
-   "whereToLook": "Market stalls and food courts in Rosebank and Sandton.",
-   "mealPlan": "A quick lunch."
+   "name": "African buffet at Sakhumzi",
+   "description": "Sakhumzi, in an old house on Vilakazi Street since 2001, lays out a buffet of township and traditional dishes for two hours at ZAR 270 per person.",
+   "whereToLook": "Sakhumzi, Vilakazi Street, Orlando West, Soweto, from 11:00 to 21:00.",
+   "mealPlan": "Lunch on a Soweto day."
   }
  ],
- "foodSection": 5,
+ "foodSection": 6,
  "stayProfile": "city",
  "hotelBases": [
   {
