@@ -6,7 +6,7 @@
  "title": "Garden Route: Knysna, Plettenberg Bay and Tsitsikamma by car",
  "description": "Drive the N2 from Mossel Bay to Storms River with three nights in Knysna: the Heads, Robberg's trails, Bloukrans Bridge and the Tsitsikamma coast.",
  "intro": "East of Mossel Bay the N2 runs between the Outeniqua mountains and the Indian Ocean, past lagoons, forest and long beaches, for about 200 km to the gorges of Tsitsikamma. Nothing on it is far from the next stop, so the question is less where to go than where to sleep: one base in Knysna covers the lagoon, Plettenberg Bay and Robberg, and a long day east to Bloukrans Bridge and Storms River Mouth.",
- "answer": "Spend three nights in Knysna, which puts Plettenberg Bay 32 km away and Storms River Mouth 94 km away; add a night in Wilderness or Plettenberg Bay if you have time. Book your Knysna room first, since it is the base for every day out, then a Bloukrans Bridge bungy slot (ZAR 1,690) if you plan to jump. Robberg Nature Reserve costs ZAR 75 per adult, paid by card at the gate, and the Tsitsikamma toll plaza on the N2 charges ZAR 73 for a car each way. Knysna is 473 km from Cape Town International, about 5 hours 45 minutes at the wheel, or 71 km from George Airport (GRJ), about 1 hour 10 minutes.",
+ "answer": "Spend three nights in Knysna, which puts Plettenberg Bay 32 km away and Storms River Mouth 94 km away; add a night in Wilderness or Plettenberg Bay if you have time. Book your Knysna room first, since it is the base for every day out, then the Featherbed Eco Experience on the Western Head, which needs booking before you arrive, and a Bloukrans Bridge bungy slot if you plan to jump. Robberg Nature Reserve costs ZAR 75 per adult, paid by card at the gate, and the Tsitsikamma toll plaza on the N2 charges ZAR 73 for a car each way. Knysna is 473 km from Cape Town International, about 5 hours 45 minutes at the wheel, or 71 km from George Airport (GRJ), about 1 hour 10 minutes.",
  "duration": "3–4 nights",
  "base": "Knysna, with Wilderness or Plettenberg Bay as a second base",
  "season": "Any season; southern right and humpback whales pass from June to November, when boats run whale cruises from Plettenberg Bay and whales can be seen from Robberg and Mossel Bay.",
@@ -59,7 +59,7 @@
    "title": "Tsitsikamma: Bloukrans Bridge and Storms River Mouth",
    "paragraphs": [
     "Beyond Plettenberg Bay the N2 crosses the gorges of Tsitsikamma, where rivers have cut deep into the plateau on their way to the sea. The Bloukrans Bridge carries the road 216 m above the Bloukrans River on the border with the Eastern Cape, 37 km east of Plettenberg Bay by road. Face Adrenalin runs the bungy from the bridge for ZAR 1,690, including the SkyWalk to the platform and the winch back up; jumpers must be 14 or older and weigh 35–150 kg, and the SkyWalk alone is open from age 8. It operates daily from 09:00 to 17:00; arrive an hour before your slot, and even if you do not jump, the viewpoint is worth a stop.",
-    "Storms River Mouth, 64 km from Plettenberg Bay, is the heart of the Tsitsikamma section of the Garden Route National Park, part of South Africa's largest marine reserve: a rest camp on the rocky shore where the river meets the sea. A boardwalked trail along the shore leads to the suspension bridge over the mouth, and a 3 km coastal trail continues to a waterfall that drops into a dark freshwater pool just above the sea; the multi-day Otter Trail and the Dolphin Trail start here too. Untouched Adventures, based inside the park, takes groups by kayak under the suspension bridge and up the gorge, then on by lilo, an inflatable mattress, into the deep pools between the cliffs. SANParks charges a daily conservation fee per person at the gate, on top of the kayak trip and every other price here; in peak season the queue at the gate can be long, so arrive an hour before a booked activity.",
+    "Storms River Mouth, 62 km from Plettenberg Bay, is the heart of the Tsitsikamma section of the Garden Route National Park, part of South Africa's largest marine reserve: a rest camp on the rocky shore where the river meets the sea. A boardwalked trail along the shore leads to the suspension bridge over the mouth, and a 3 km coastal trail continues to a waterfall that drops into a dark freshwater pool just above the sea; the multi-day Otter Trail and the Dolphin Trail start here too. Untouched Adventures, based inside the park, takes groups by kayak under the suspension bridge and up the gorge, then on by lilo, an inflatable mattress, into the deep pools between the cliffs. SANParks' daily conservation fee is about ZAR 422 per international adult on the 2026/27 rate card, as reported, paid at the gate on top of the kayak trip; there is no ATM at the rest camp, so bring a bank card, and in peak season the queue at the gate can be long, so arrive an hour before a booked activity.",
     "In the Tsitsikamma forest a walk leads to the Big Tree, an Outeniqua yellowwood about 36.6 m tall, almost 9 m round and estimated at over 800 years old. Storms River village, a small place of big oaks and mown lawns with indigenous forest to the south and east, is the area's adventure base; from there a 22 km mountain-bike route follows the old Storms River Pass down through the forest to the Old Storms River Bridge. From Knysna, Storms River Mouth is a long day of 94 km, about 1 hour 25 minutes, each way, so leave early; to shorten it, stay a night in the village or at the rest camp itself."
    ],
    "asOf": "2026-12-01"
@@ -228,6 +228,12 @@
    "checkedOn": "2026-12-01"
   },
   {
+   "label": "Gecko Tours, Tsitsikamma National Park entrance fee (23 October 2026)",
+   "url": "https://geckotours.co.za/tsitsikamma-national-park-entrance-fee/",
+   "supports": "Report of SANParks' 2026/27 daily conservation fees from 1 November 2026: Storms River Mouth R422 per international (standard) adult; no ATM at Storms River Mouth Rest Camp, a bank card is the safest way to pay.",
+   "checkedOn": "2026-12-01"
+  },
+  {
    "label": "Drydock, Knysna: menu on Dineplan",
    "url": "https://account.dineplan.com/menu/6ZsrwL2R/5440",
    "supports": "Cultivated and wild coastal oysters sold by the piece; fresh hake R178 (menu updated by the venue 20 October 2025).",
@@ -242,7 +248,7 @@
   {
    "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
    "url": "https://www.openstreetmap.org/directions",
-   "supports": "Road distances from Cape Town International: Mossel Bay 373 km, Wilderness 426 km, Knysna 472 km (473 km in the other guides of this edition), Plettenberg Bay 505 km, Storms River Mouth 567 km; Knysna–Plettenberg Bay 32 km; Plettenberg Bay–Storms River Mouth 64 km; Knysna–Storms River Mouth 94 km; George Airport–Wilderness 24 km, –Knysna 71 km. Plettenberg Bay–Bloukrans Bridge 37 km. Driving times without stops from Cape Town International: Mossel Bay about 4 h 25, Wilderness about 5 h, Knysna about 5 h 45 (5 h 41-5 h 43), Plettenberg Bay about 6 h 15, Storms River Mouth about 7 h 05; Knysna-Plettenberg Bay about 30 min, Knysna-Storms River Mouth about 1 h 25, George Airport-Wilderness about 25 min, George Airport-Knysna about 1 h 10.",
+   "supports": "Road distances from Cape Town International: Mossel Bay 373 km, Wilderness 426 km, Knysna 472 km (473 km in the other guides of this edition), Plettenberg Bay 505 km, Storms River Mouth 567 km; Knysna–Plettenberg Bay 32 km; Plettenberg Bay–Storms River Mouth 62 km; Knysna–Storms River Mouth 94 km; George Airport–Wilderness 24 km, –Knysna 71 km. Plettenberg Bay–Bloukrans Bridge 37 km. Driving times without stops from Cape Town International: Mossel Bay about 4 h 25, Wilderness about 5 h, Knysna about 5 h 45 (5 h 41-5 h 43), Plettenberg Bay about 6 h 15, Storms River Mouth about 7 h 05; Knysna-Plettenberg Bay about 30 min, Knysna-Storms River Mouth about 1 h 25, George Airport-Wilderness about 25 min, George Airport-Knysna about 1 h 10.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -320,7 +326,7 @@
   {
    "label": "The Fat Fish Plettenberg Bay: menu on Dineplan",
    "url": "https://account.dineplan.com/menu/nJTqWVR5/4701",
-   "supports": "Parmesan chilli kingklip, filled with smoked chilli butter, Parmesan crumb, with chips, R250 (sample menu updated by the venue 12 February 2026).",
+   "supports": "Karoo lamb bredie, a fragrant and spicy tomato-based South African classic, with garlic jeera rice and sambals, R265 (sample menu updated by the venue 22 July 2026).",
    "checkedOn": "2026-12-01"
   },
   {
@@ -360,7 +366,8 @@
    "Second blind score 7.4 (2026-12-01); fixed: book-first (Knysna room, bungy slot with price) in the answer; Bloukrans distance as 37 km by road; food box made more local (roosterkoek at a Tsitsikamma farm stall replaces the Cape Malay curry).",
    "Third blind score 8.0 (2026-12-01, r3); fixed: Featherbed Eco Experience ZAR 1,200 (ZAR 1,375 with lunch) and the Paddle Cruiser ZAR 520 from Featherbed's own booking pages (featherbed.activitar.com; featherbed.co.za itself shows no tour price); Storms River Mouth fee as one plain 'extra' sentence and Cattle Baron in its own sentence; answer box reworded with drive times; Wilderness described from BirdLife South Africa's Half-collared Kingfisher Trail page; Knysna Forest with the Garden of Eden, Diepwalle's Forest Legends Museum and Jubilee Creek (Visit Knysna, Knysna Museums); Storms River village and the Big Tree walk; OSRM drive-time column; grilled calamari replaced by the Knysna Oyster Company's line fish of the day; roosterkoek framed as the onward-drive breakfast.",
    "Open after r3: Ocean Safaris shows no whale-cruise fare on its site or booking page (only Offshore Adventures' seal trips are priced there), so the whale boats stay unpriced; Featherbed departure times are not published; the Big Tree's exact access point and the Map of Africa viewpoint have no official page found; the Wilderness and Storms River Mouth SANParks fees stay gaps (sanparks.org 403).",
-   "Fourth blind score 8.3 (2026-12-01, r4); fixed: 'extra to every price in this guide' removed, fee sentence tied to the gate and the kayak trip; Cattle Baron cut from the sight paragraph; Untouched Adventures (kayak and lilo, boardwalked trail, gate queue) added; Monkeyland and Birds of Eden with prices (ZAR 440 one, ZAR 704 both); food box now four distinct dishes all on the route (Knysna oysters, hake and chips at Drydock, Cape Malay seafood curry at the Knysna Oyster Company, Parmesan chilli kingklip at The Fat Fish), roosterkoek and the line fish dropped; season field aligned to June-November. Still open: Storms River Mouth and Wilderness SANParks fees (sanparks.org 403; the only readable figures are the 2025/26 South African-resident fees in Time Out and a Plaatbos/Goesa/Big Tree permit to 31 October 2026 in the George Herald, neither for international visitors in 2026/27); Ocean Safaris and Untouched Adventures publish no fares on their booking pages; Nature's Valley and the Cango Caves detour not added (no official page read)."
+   "Fourth blind score 8.3 (2026-12-01, r4); fixed: 'extra to every price in this guide' removed, fee sentence tied to the gate and the kayak trip; Cattle Baron cut from the sight paragraph; Untouched Adventures (kayak and lilo, boardwalked trail, gate queue) added; Monkeyland and Birds of Eden with prices (ZAR 440 one, ZAR 704 both); food box now four distinct dishes all on the route (Knysna oysters, hake and chips at Drydock, Cape Malay seafood curry at the Knysna Oyster Company, Parmesan chilli kingklip at The Fat Fish), roosterkoek and the line fish dropped; season field aligned to June-November. Still open: Storms River Mouth and Wilderness SANParks fees (sanparks.org 403; the only readable figures are the 2025/26 South African-resident fees in Time Out and a Plaatbos/Goesa/Big Tree permit to 31 October 2026 in the George Herald, neither for international visitors in 2026/27); Ocean Safaris and Untouched Adventures publish no fares on their booking pages; Nature's Valley and the Cango Caves detour not added (no official page read).",
+   "Fifth blind score 8.5 (2026-12-01, r5); fixed: Plettenberg Bay-Storms River Mouth now 62 km everywhere (table 567-505 and 94-32); Storms River Mouth fee about ZAR 422 per international adult on the 2026/27 rate card, as reported (Gecko Tours, 23 October 2026), with the no-ATM line, as in south-africa-10-days and south-africa-14-days; Parmesan chilli kingklip replaced by Karoo lamb bredie at The Fat Fish (ZAR 265, current menu updated 22 July 2026; the kingklip was on the venue's old February menu); answer names Featherbed as the first activity booking and the bungy only 'if you plan to jump'. Still open: Wilderness permit amount and Storms River Mouth gate hours (sanparks.org 403); Untouched Adventures and Ocean Safaris fares unpublished; Nature's Valley and Cango Caves not added."
   ]
  },
  "photos": [
@@ -390,10 +397,10 @@
    "mealPlan": "A warming dinner in Knysna after the long Tsitsikamma day."
   },
   {
-   "name": "Kingklip",
-   "description": "A firm white fish of South African waters; in Plettenberg Bay it is filled with smoked chilli butter, crumbed with Parmesan and baked, with chips.",
-   "whereToLook": "The Fat Fish in Plettenberg Bay lists its Parmesan chilli kingklip at ZAR 250.",
-   "mealPlan": "Lunch in Plettenberg Bay after the Robberg walk."
+   "name": "Lamb bredie",
+   "description": "A tomato-based lamb stew and a South African classic; The Fat Fish serves a Karoo lamb version, fragrant and spicy, with garlic jeera rice and sambals.",
+   "whereToLook": "The Fat Fish in Plettenberg Bay lists its Karoo lamb bredie at ZAR 265.",
+   "mealPlan": "Dinner in Plettenberg Bay after the Robberg walk."
   }
  ],
  "foodSection": 5,
