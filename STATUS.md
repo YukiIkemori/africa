@@ -25,7 +25,7 @@ dots receives requests through the relay.
       (`site/geo/land.json`, Natural Earth 1:10m, Namibia to Kenya with Madagascar, Mauritius and Rodrigues) and
       currencies (ZAR, KES, TZS, NAD, RWF, MUR in `tools/translation_currency.json`; aliases to check on the first guides).
 - [x] Data files emptied (calendar rows, entry table rows, Americas cells, official sources, image licences, photo
-      captions). Klook, 12Go, alerts, event markup and Stay22 items were already empty.
+      captions). Alerts, event markup and Stay22 items were already empty.
 - [x] Front page copy (`site/content.json`: headline, title, intro, country names and card lines) and region names
       written for Africa in 15 languages. Written by one agent in every language: needs an independent language check.
 - [x] Site-wide `X-Robots-Tag: noindex` back in `site/firebase.json`; `hosting.site` emptied until dots creates it.
@@ -66,7 +66,8 @@ dots receives requests through the relay.
       deploy run 46563950819 published to https://africavela-d573f.web.app/ (200, `X-Robots-Tag: noindex`); only its
       "Verify the live site" step failed because africavela.com is not connected yet.
 - [ ] [dots/Yuki] Connect africavela.com and www (www 301 to the bare domain).
-- [x] GA4 G-7VMWXG72S6, Clarity zm16o40hqu, Klook site AID 145903 in `site/partners.json`; africavela.com and www
+- [x] GA4 G-7VMWXG72S6, Clarity zm16o40hqu in `site/partners.json` (Stay22 only since 2026-12-01: Viator,
+      GetYourGuide, Klook (site AID 145903, unused) and 12Go removed with `site/klook.json` and `site/twelvego.json`); africavela.com and www
       added in Stay22 (dots, 2026-12-01).
 - [ ] Terms, privacy, contact and editorial policy: copied from LatamVela (same operator); confirm before launch.
 - [ ] Search Console (domain + 15 language prefixes), Bing, IndexNow at launch.
@@ -83,4 +84,4 @@ dots receives requests through the relay.
 | Mauritius | Research and English: second Claude account | `docs/editions/mauritius.md` |
 
 Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
-ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows, 12Go places.
+ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows.

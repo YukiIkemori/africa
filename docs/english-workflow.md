@@ -54,7 +54,7 @@ which cost extra rounds on the Philippines, Taiwan and Cambodia + Laos.
 5. **Advisory**: complete the strictest-of-three record. If one government's page cannot be read, write
    no looser than the other two and record the gap.
 6. **Unverifiable claims**: confirm each one, or soften or remove it.
-7. **Photos, offers and boxes** (step 3).
+7. **Photos and boxes** (step 3; Stay22 boxes only).
 8. **Mark reviewed** (step 4). The country stays `hidden`. Build and validate, open a PR, merge.
 9. **Hand back** (step 5):
    - update `docs/editions/<country>.md` with the stage `english-reviewed`, the merged commit (translation
