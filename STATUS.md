@@ -54,6 +54,9 @@ dots receives requests through the relay.
 - Front photo and licence per public country (`site/image-licenses.json`, `photo-copy.json`), `tools/make_og.py`,
   `tools/make_thumbs.py`; `homeHero` must be a public country.
 - Search Console (domain + 15 prefixes), Bing, sitemap submission through dots.
+- Front-page eyebrow (`site/content.json`): English says "Source-checked travel guides", the other 14 languages
+  say "... in 15 languages". When all 15 languages are live, change English to "Source-checked travel guides in 15
+  languages" (as LatamVela did on 2026-12-01).
 
 ## B. Accounts and hosting (through dots)
 
