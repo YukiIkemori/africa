@@ -1,0 +1,21 @@
+{
+  "stops": [
+    {"id": "arusha", "guide": "arusha", "name": "Arusha", "at": [36.68808, -3.36968], "label": "ne", "nights": 1},
+    {"id": "tarangire", "guide": "tarangire-and-lake-manyara", "name": "Tarangire", "at": [36.0857, -4.1248], "label": "se", "nights": 1},
+    {"id": "serengeti", "guide": "serengeti", "name": "Serengeti", "at": [34.81909, -2.44672], "label": "nw", "nights": 2},
+    {"id": "ngorongoro", "guide": "ngorongoro-crater", "name": "Ngorongoro", "at": [35.67335, -3.33866], "label": "sw", "nights": 2}
+  ],
+  "via": [
+    {"id": "crater", "name": "Ngorongoro Crater", "at": [35.57881, -3.17663], "label": "e", "guide": "ngorongoro-crater", "indexGuide": false}
+  ],
+  "legs": [
+    {"mode": "road", "path": ["arusha", [36.35, -3.75], "tarangire"]},
+    {"mode": "road", "path": ["tarangire", [35.86, -3.38], [35.67, -3.34], [35.45, -3.17], [35.15, -2.85], "serengeti"]},
+    {"mode": "road", "path": ["serengeti", [35.15, -2.85], [35.45, -3.17], "ngorongoro"]},
+    {"mode": "road", "path": ["ngorongoro", "crater"], "daytrip": true},
+    {"mode": "road", "path": ["ngorongoro", [36.0, -3.35], "arusha"]}
+  ],
+  "legend": "sw",
+  "width": 610,
+  "bbox": [34.4, -4.45, 37.2, -2.2]
+}
