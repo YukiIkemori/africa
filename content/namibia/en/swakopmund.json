@@ -1,337 +1,341 @@
 {
-  "slug": "swakopmund",
-  "kind": "destination",
-  "region": "coast",
-  "name": "Swakopmund",
-  "title": "Swakopmund: Sandwich Harbour, the lagoon, desert tours and where to stay",
-  "description": "Two nights on Namibia's coast: Sandwich Harbour by 4x4, seal and dolphin cruises from Walvis Bay, the Living Desert tour, the welwitschias and where to sleep.",
-  "intro": "After days of desert heat, Swakopmund feels like another country. The town sits where the Namib meets the cold Atlantic, a grid of German-era houses, palm-lined streets and a long wooden jetty, and it is often wrapped in sea fog until the sun burns through in the morning. Most road trips give it two nights, and they are busy ones: the tours from here and from Walvis Bay, 35 km south, cover the coast's best sights, from the dunes that drop straight into the sea at Sandwich Harbour to the seals and dolphins of the Walvis Bay lagoon, the small creatures of the Living Desert and the ancient welwitschia plants inland.",
-  "answer": "Give Swakopmund **two nights**, three if you want both a boat cruise and Sandwich Harbour without rushing. Book the Sandwich Harbour 4x4 tour first, because it decides your day: the half-day tour from the Walvis Bay Waterfront costs **NAD 3,095 per adult** in 2026 (minimum two), and Turnstone Tours' full day with pickup from Swakopmund hotels costs NAD 3,520 per person in 2027 plus a NAD 120 concession fee. The Living Desert tour, with hotel pickup, is **NAD 1,100 per person** in 2027. Sleep in the town centre, within walking distance of the beach and the restaurants.",
-  "duration": "2 to 3 nights",
-  "base": "Swakopmund town centre, near the beach and the Mole; boats and Sandwich Harbour tours leave from the Walvis Bay Waterfront, 35 km south",
-  "season": "Cool and often foggy all year: the fog usually lifts during the morning. Whales pass from July to November, and most other tours run daily except on 1 January and 25 December.",
-  "searchIntent": "Plan Swakopmund: Sandwich Harbour 4x4 tours and prices, Walvis Bay dolphin and seal cruises, the Living Desert tour, the Moon Landscape and Welwitschia Drive permit, the coastal fog and where to stay.",
-  "keywords": [
-    "Swakopmund",
-    "Sandwich Harbour tour",
-    "Walvis Bay dolphin cruise",
-    "Living Desert tour",
-    "Welwitschia Drive permit",
-    "Swakopmund hotels"
-  ],
-  "province": "Erongo",
-  "airport": {
-    "iata": "WVB",
-    "name": "Walvis Bay International Airport",
-    "address": "Walvis Bay International Airport, Walvis Bay, Namibia",
-    "mode": "gateway",
-    "onward": "About 45 km by road to Swakopmund; most visitors arrive instead by car from Sesriem (about 345 km) or Windhoek (about 360 km)."
+ "slug": "swakopmund",
+ "kind": "destination",
+ "region": "coast",
+ "name": "Swakopmund",
+ "title": "Swakopmund: Sandwich Harbour, the lagoon, desert tours and where to stay",
+ "description": "Two nights on Namibia's coast: Sandwich Harbour by 4x4, seal and dolphin cruises from Walvis Bay, the Living Desert tour, the welwitschias and where to sleep.",
+ "intro": "After days of desert heat, Swakopmund feels like another country. The town sits where the Namib meets the cold Atlantic, a grid of German-era houses, palm-lined streets and a long wooden jetty, and it is often wrapped in sea fog until the sun burns through in the morning. Most road trips give it two nights, and they are busy ones: the tours from here and from Walvis Bay, 35 km south, cover the coast's best sights, from the dunes that drop straight into the sea at Sandwich Harbour to the seals and dolphins of the Walvis Bay lagoon, the small creatures of the Living Desert and the ancient welwitschia plants inland.",
+ "answer": "Give Swakopmund **two nights**, three if you want both a boat cruise and Sandwich Harbour without rushing. Book the Sandwich Harbour 4x4 tour first, because it decides your day: the half-day tour from the Walvis Bay Waterfront costs **NAD 3,095 per adult** in 2026 (minimum two), and Turnstone Tours' full day with pickup from Swakopmund hotels costs NAD 3,520 per person in 2027 plus a NAD 120 concession fee. The Living Desert tour, with hotel pickup, is **NAD 1,100 per person** in 2027. Sleep in the town centre, within walking distance of the beach and the restaurants.",
+ "duration": "2 to 3 nights",
+ "base": "Swakopmund town centre, near the beach and the Mole; boats and Sandwich Harbour tours leave from the Walvis Bay Waterfront, 35 km south",
+ "season": "Cool and often foggy all year: the fog usually lifts during the morning. Whales pass from July to November, and most other tours run daily except on 1 January and 25 December.",
+ "searchIntent": "Plan Swakopmund: Sandwich Harbour 4x4 tours and prices, Walvis Bay dolphin and seal cruises, the Living Desert tour, the Moon Landscape and Welwitschia Drive permit, the coastal fog and where to stay.",
+ "keywords": [
+  "Swakopmund",
+  "Sandwich Harbour tour",
+  "Walvis Bay dolphin cruise",
+  "Living Desert tour",
+  "Welwitschia Drive permit",
+  "Swakopmund hotels"
+ ],
+ "province": "Erongo",
+ "airport": {
+  "iata": "WVB",
+  "name": "Walvis Bay International Airport",
+  "address": "Walvis Bay International Airport, Walvis Bay, Namibia",
+  "mode": "gateway",
+  "onward": "About 45 km by road to Swakopmund; most visitors arrive instead by car from Sesriem (about 345 km) or Windhoek (about 360 km)."
+ },
+ "sections": [
+  {
+   "title": "A cool town between the dunes and the Atlantic",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Swakopmund's weather is the first thing you notice. Fog forms over the cold Atlantic throughout the year and drifts inland as a low grey ceiling; a 2026 study of the Namib's fog found that the cloud base lifts quickly after sunrise, so the mornings are grey and the afternoons often bright. In winter the layer sits lower, at about 200 m, and in summer at about 400 m, when it can reach more than 60 km inland. Pack a warm layer for the boat and the dunes, whatever the month.",
+    "The town is small enough to walk. The beach runs along its western edge, from the Mole, the old stone breakwater, past the red-and-white lighthouse to the long wooden jetty, where The Tug restaurant stands on the promenade. Prices in this guide are in Namibian dollars (NAD); the South African rand (ZAR) is accepted at par.",
+    "**Walvis Bay**, 35 km south along the coast road, is a working port rather than a resort, but its Waterfront is where the boat cruises and most Sandwich Harbour tours start, and its lagoon draws flocks of flamingos. Its airport (WVB) is about 15 km from the town and about 45 km by road from Swakopmund."
+   ]
   },
-  "sections": [
-    {
-      "title": "A cool town between the dunes and the Atlantic",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Swakopmund's weather is the first thing you notice. Fog forms over the cold Atlantic throughout the year and drifts inland as a low grey ceiling; a 2026 study of the Namib's fog found that the cloud base lifts quickly after sunrise, so the mornings are grey and the afternoons often bright. In winter the layer sits lower, at about 200 m, and in summer at about 400 m, when it can reach more than 60 km inland. Pack a warm layer for the boat and the dunes, whatever the month.",
-        "The town is small enough to walk. The beach runs along its western edge, from the Mole, the old stone breakwater, past the red-and-white lighthouse to the long wooden jetty, where The Tug restaurant stands on the promenade. Prices in this guide are in Namibian dollars (NAD); the South African rand (ZAR) is accepted at par.",
-        "**Walvis Bay**, 35 km south along the coast road, is a working port rather than a resort, but its Waterfront is where the boat cruises and most Sandwich Harbour tours start, and its lagoon draws flocks of flamingos. Its airport (WVB) is about 15 km from the town and about 45 km by road from Swakopmund."
-      ]
-    },
-    {
-      "title": "Sandwich Harbour: where the dunes meet the sea",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "South of Walvis Bay the dunes of the Namib-Naukluft Park run straight into the Atlantic, and the only way along this coast is on the beach at low tide. **Sandwich Harbour** is a lagoon wedged between the sea and dunes that rise straight up from the sand, a wetland of international importance (Ramsar site no. 743) where fresh water seeping from below the dunes feeds reeds at their foot and huge numbers of wading birds. On the way, the tours stop at the Walvis Bay lagoon for the flamingos and cross the dry Kuiseb River delta. Whether the vehicles can drive all the way to the lagoon depends on the tide; when they cannot, you see it from a lookout high on a dune instead.",
-        "**Sandwich Harbour 4x4** runs a half-day tour from its office at the Walvis Bay Waterfront every morning at 08:30 (check-in 08:15) and every afternoon at 13:00 (check-in 12:45). It lasts about 4 hours and stops for fresh Namibian oysters and sparkling wine on top of a dune or on the beach. It costs NAD 3,095 per adult, NAD 2,195 for children aged 4 to 12 and NAD 1,580 under 4, with a minimum of two people (prices valid for 2026); transfers from Swakopmund are not included and cost extra.",
-        "**Turnstone Tours** picks up from Swakopmund hotels for a full day with a picnic lunch and the park permits included. For 2027 it charges NAD 3,520 per person when you book two to four seats, or NAD 3,360 when you book more than four, plus a NAD 120 per person concession fee paid at the Sandwich Harbour gate since April 2026.",
-        "Driving yourself needs a 4x4, sand-driving experience, a tide table and a permit bought beforehand from the Ministry of Environment, Forestry and Tourism (MEFT), whose Swakopmund office is at the corner of Bismarck Street and Sam Nujoma Avenue; Namibia Wildlife Resorts (NWR) issues no permits. The Sandwich Harbour fee is NAD 150 per foreign adult, NAD 100 per child and NAD 50 per car. With soft sand and the tide against you, a guided tour is the better choice."
-      ]
-    },
-    {
-      "title": "Seals, dolphins and flamingos on the Walvis Bay lagoon",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "The morning boat cruises from the Walvis Bay Waterfront follow the same route: across the bay past the oyster farms to **Pelican Point**, a sandspit with a lighthouse and a colony of tens of thousands of Cape fur seals. Heaviside's, bottlenose and dusky dolphins are seen regularly, and from July to November humpback and southern right whales come into the bay. Seals and pelicans often climb on board, and fresh oysters with sparkling wine are part of every trip.",
-        "**Levo Tours** runs a 3-hour dolphin and seal cruise on this route; its page publishes no fare. **Sandwich Harbour 4x4** combines a morning catamaran cruise with its sister company Catamaran Charters (from 09:00, back at about 12:30) with the afternoon 4x4 tour to Sandwich Harbour, back at about 17:00: the Marine Desert Adventure costs NAD 4,545 per adult and NAD 2,995 for children aged 4 to 12 (2026 prices), the best way to see the bay and the dunes in one day. **Mola Mola Safaris** adds kayaking among the seals at Pelican Point and a beach braai (barbecue) after its cruises."
-      ]
-    },
-    {
-      "title": "The Living Desert tour and the dunes south of town",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "The dunes between Swakopmund and Walvis Bay look empty, but the **Living Desert tour** shows what lives in them. A guide drives you into the dunes south of town by 4x4 and tracks chameleons, snakes, lizards, scorpions and geckos in the sand, explaining how each survives in one of the world's oldest deserts, and the tour ends on a dune with a view over the Atlantic.",
-        "Living Desert Tours runs it daily except 1 January and 25 December. It lasts 4 to 5 hours, with pickup from your accommodation at 08:00 (minimum two adults) or a 14:00 departure in good weather (minimum four). In 2027 it costs NAD 1,100 per person aged 13 and over and NAD 600 for children aged 12 and under; places are limited, so book ahead. Cancelling within 24 hours costs the full price.",
-        "For something faster, hotel front desks in town book sandboarding, quad-bike rides on the dunes and skydiving."
-      ]
-    },
-    {
-      "title": "The Moon Landscape and the welwitschia plains",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "East of town, the Swakop River has cut a maze of bare, grey ridges known as the **Moon Landscape**, rock that Turnstone Tours describes as formed over 460 million years. Beyond it lie gravel plains where **welwitschias** grow, a plant found only in the Namib, with two leathery leaves that split into ribbons over the centuries; the oldest here are about 1,500 years old. The same drive passes the green oasis of Goanikontes in the river valley, lithops and lichen fields.",
-        "The Welwitschia Drive lies in the Namib-Naukluft Park, and MEFT says a permit is needed beforehand, from its office in Swakopmund (corner of Bismarck Street and Sam Nujoma Avenue) or in Windhoek (Troskie Building, Uhland Street). The park fee is NAD 280 per foreign visitor aged 16 or over, plus NAD 60 per car. Turnstone Tours runs the route as its half-day Sheltering Desert tour, on a private basis only for a minimum booking of four: NAD 9,450 per tour in 2027, with permits and refreshments included."
-      ]
-    },
-    {
-      "title": "Getting to Swakopmund",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Most travellers arrive by car: Windhoek to Swakopmund is about 360 km, and Sesriem to Swakopmund about 345 km. Swakopmund to Walvis Bay is about 35 km on the coast road. Every government that advises on Namibia says not to drive outside towns after dark: wildlife and livestock wander onto unlit roads, so leave Sesriem early enough to arrive by late afternoon.",
-        "Without a car, Gondwana's Go2 Tourism Shuttle runs from The Delight Swakopmund to Windhoek, Sesriem and Damara Mopane Lodge for NAD 850 per person one way; its page publishes no departure times. Tour operators such as Turnstone and Living Desert Tours pick up from Swakopmund hotels, so a car is not needed in town."
-      ]
-    },
-    {
-      "title": "Where to sleep: the town centre",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Stay in the centre or close to the beach: everything in town is then within walking distance, and the tour operators pick up from the door. The three places below are all a short walk from the sea. **Alte Brücke Resort** has self-catering chalets about 200 m from the beach and 1.2 km from the centre. **Swakopmund Guesthouse**, a five-minute walk from the beach and the main shopping street, offers a free airport shuttle. **The Delight**, a modern 54-room hotel, is a short walk from the Mole and leaves a hot-water bottle on the bed for cold coastal nights.",
-        "December and early January are the coast's busiest weeks, when Namibian families come to escape the inland heat. Alte Brücke, for example, rents its chalets on a self-catering basis only from 19 December 2027 to 8 January 2028. France's travel advice notes that thefts are more frequent towards the end-of-year holidays in Windhoek and Swakopmund, so leave nothing visible in a parked car."
-      ]
-    },
-    {
-      "title": "Two days on the coast, in order",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "With two nights, this order puts the early tours in the mornings and leaves room for the fog to lift."
-      ],
-      "bullets": [
-        "**Arrival afternoon**: a walk from the Mole along the beach to the jetty, and an early dinner in town.",
-        "**Day 1, 08:00**: the Living Desert tour, back by about lunchtime; in the afternoon, the Moon Landscape and the welwitschias with a MEFT permit, or a quiet afternoon in town.",
-        "**Day 2, 08:30**: Sandwich Harbour from the Walvis Bay Waterfront, or the full-day Marine Desert Adventure with the morning cruise first; dinner back in Swakopmund.",
-        "**Day 3**: leave for Damaraland or Etosha after breakfast, so the drive ends in daylight."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Can I drive to Sandwich Harbour myself?",
-      "a": "Only in a 4x4, with sand-driving experience, at low tide and with a permit bought beforehand from MEFT in Swakopmund or Windhoek. The fee is NAD 150 per foreign adult and NAD 50 per car. A guided tour from Walvis Bay or Swakopmund is safer and includes the permit."
-    },
-    {
-      "q": "Is Swakopmund foggy all year?",
-      "a": "Fog forms throughout the year, but its base lifts quickly after sunrise, so mornings are often grey and afternoons brighter. Bring a warm layer in any month."
-    },
-    {
-      "q": "Should I stay in Swakopmund or Walvis Bay?",
-      "a": "Swakopmund has more restaurants and a walkable centre, and Turnstone and Living Desert Tours pick up from its hotels. Walvis Bay, 35 km south, is where the boat cruises and Sandwich Harbour 4x4 start; from Swakopmund, allow for the drive or a transfer."
-    },
-    {
-      "q": "When can I see whales from Walvis Bay?",
-      "a": "Humpback and southern right whales come into the bay from July to November. Seals and dolphins are seen all year."
-    },
-    {
-      "q": "How much is the Living Desert tour?",
-      "a": "NAD 1,100 per person aged 13 and over and NAD 600 for children aged 12 and under in 2027 (NAD 1,000 and NAD 550 in 2026), with pickup from your accommodation in Swakopmund."
-    }
-  ],
-  "food": [
-    {
-      "name": "Walvis Bay oysters",
-      "description": "Fresh oysters from the farms in the bay, served raw on ice with lemon, black pepper and Tabasco; Kücki's Pub calls them a speciality of Swakopmund, and they come with almost every boat trip.",
-      "whereToLook": "On board Levo Tours' dolphin and seal cruise from the Walvis Bay Waterfront, served with sparkling wine, or at breakfast at The Delight Swakopmund.",
-      "mealPlan": "Mid-morning on your boat or Sandwich Harbour day."
-    },
-    {
-      "name": "Grilled kabeljou",
-      "description": "Kabeljou (cob), a firm white fish caught off this coast, grilled and served with lemon or garlic butter.",
-      "whereToLook": "Kücki's Pub, 22 Tobias Hainyeko Street, a Swakopmund pub-restaurant since 1981 that serves it caught locally.",
-      "mealPlan": "Dinner on your arrival evening."
-    },
-    {
-      "name": "Oryx steak",
-      "description": "Lean, dark meat of the oryx (gemsbok), the long-horned antelope of the desert, grilled as a steak or served as a Hunter's Schnitzel with mushroom sauce and bacon.",
-      "whereToLook": "Kücki's Pub, 22 Tobias Hainyeko Street.",
-      "mealPlan": "Dinner on the second night, after a day in the dunes."
-    },
-    {
-      "name": "A seafood braai on the beach",
-      "description": "A braai is a Namibian barbecue; on the coast it means mussels, calamari and fish grilled over coals alongside beef fillet and pork neck steaks, eaten with salads and rolls.",
-      "whereToLook": "Sandwich Harbour 4x4 ends its morning half-day tour with a sit-down barbecue lunch in a tent on the beach at Pelican Point, for groups of ten or more.",
-      "mealPlan": "Lunch on your Sandwich Harbour day."
-    }
-  ],
-  "foodSection": 7,
-  "hotelBases": [
-    {
-      "name": "Swakopmund town centre",
-      "address": "Swakopmund, Namibia",
-      "note": "Walk to the beach, the Mole, the jetty and the restaurants; tour operators pick up from the door.",
-      "hotels": [
-        {
-          "name": "Alte Brücke Resort",
-          "address": "Erf 447, Strand Street South, Swakopmund, Namibia",
-          "band": "budget",
-          "note": "Self-catering chalets 200 m from the beach and 1.2 km from the centre, good for families and longer stays.",
-          "rate": "NAD 2,220 per one-bedroom chalet for two with breakfast (2027 rates, 3 January to 18 December 2027); NAD 1,550 per chalet, self-catering only, 19 December 2027 to 8 January 2028."
-        },
-        {
-          "name": "Swakopmund Guesthouse",
-          "address": "35 Hendrik Witbooi Street, Swakopmund, Namibia",
-          "band": "mid",
-          "note": "A guesthouse five minutes' walk from the beach and the main shopping street, with a free airport shuttle.",
-          "rate": "NAD 1,900 per person sharing, bed and breakfast, in a standard room (2027 rates, 1 January to 31 December 2027); NAD 2,100 in a luxury room."
-        },
-        {
-          "name": "The Delight Swakopmund",
-          "address": "Corner of Theo Ben Gurirab Avenue and Nathaniel Maxuilili Street, Swakopmund, Namibia",
-          "band": "upper",
-          "note": "A bright, modern 54-room hotel a short walk from the Mole, known for its breakfast with oysters and sparkling wine.",
-          "rate": "NAD 2,106 per person sharing, bed and breakfast, in a twin room (Gondwana's rate in December 2026; season not stated)."
-        }
-      ]
-    }
-  ],
-  "staySection": 6,
-  "stayProfile": "city",
-  "stayText": "Sleep within walking distance of the beach, and let the tours pick you up: {places}.",
-  "related": [
-    "sossusvlei",
-    "damaraland",
-    "etosha",
-    "where-to-stay-namibia",
-    "namibia-10-days"
-  ],
-  "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
-  "coordinates": [
-    14.52897,
-    -22.67684
-  ],
-  "sources": [
-    {
-      "label": "Climate of the Past / Copernicus · Fog in the central Namib (vol. 26, 2026)",
-      "url": "https://acp.copernicus.org/articles/26/681/2026/",
-      "supports": "Fog occurs throughout the year on the central Namib coast; the cloud base lifts rapidly after sunrise; the stratus layer is lower in winter (about 200 m) and higher in summer (about 400 m), reaching more than 60 km inland.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Namibia Airports Company · Walvis Bay International Airport",
-      "url": "https://www.airports.com.na/airports/overview/44/",
-      "supports": "Walvis Bay International Airport is about 15 km from Walvis Bay.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Sandwich Harbour 4x4 · Half-day Sandwich Harbour 4x4 excursion",
-      "url": "https://www.sandwich-harbour.com/activities/half-day-sandwich-harbour-4x4-excursion/",
-      "supports": "Departs the Sandwich Harbour 4x4 office at the Walvis Bay Waterfront at 08:30 (check-in 08:15) or 13:00 (check-in 12:45); stop at the Walvis Bay lagoon for flamingos; Kuiseb delta; Sandwich Harbour lagoon (Ramsar site no. 743) if weather and tides allow, otherwise lookouts; oysters and sparkling wine on a dune or the beach; 4 hours; adults NAD 3,095, children 4-12 NAD 2,195, under 4 NAD 1,580, minimum 2; prices valid 1 January-31 December 2026; transfers not included, arranged at extra charge; option of a sit-down barbecue lunch in a marquee on the beach at Pelican Point after the morning tour (mussels, calamari, fish, beef fillet, pork neck steaks; 10 guests minimum).",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Sandwich Harbour 4x4 · Marine Desert Adventure",
-      "url": "https://www.sandwich-harbour.com/activities/marine-dune-day/",
-      "supports": "Catamaran cruise with sister company Catamaran Charters from the Walvis Bay Waterfront at 08:45-09:00, past oyster farms to Pelican Point (lighthouse, about 50,000 Cape fur seals); whales July-November; Heaviside's, bottlenose and dusky dolphins; back about 12:30, then the 4x4 tour, back about 17:00; adults NAD 4,545, children 4-12 NAD 2,995 (2026).",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Turnstone Tours · Rates 2026 and 2027",
-      "url": "https://www.turnstone-tours.com/rates.htm",
-      "supports": "Sandwich Harbour tour: 2027 NAD 3,520 per person for bookings of up to four seats, NAD 3,360 for more than four, including 15% VAT, plus NAD 120 per person concession fee at the Sandwich Harbour gate from April 2026; includes picnic lunch, soft drinks and park permits. Sheltering Desert half-day tour private only, minimum booking four: 2027 NAD 9,450 per exclusive tour including permits.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Turnstone Tours · Day tours",
-      "url": "https://www.turnstone-tours.com/day-tours.htm",
-      "supports": "Pickup from Swakopmund hotels; the Sheltering Desert tour runs via the Swakop River valley and the Moon Landscape, formed over 460 million years, with 1,500-year-old welwitschias, lithops, lichens and the oasis of Goanikontes.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Levo Tours · Dolphin and seal cruise",
-      "url": "https://www.levotours.com/",
-      "supports": "3-hour cruise through the lagoon past oyster farms and the Pelican Point lighthouse; Cape fur seals, Heaviside's and bottlenose dolphins; humpback or southern right whales July-November; oysters and sparkling wine on board.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Mola Mola Safaris · Marine experiences",
-      "url": "https://www.mola-namibia.com/marine-experiences/",
-      "supports": "Cruises from Walvis Bay, kayaking experiences and beach braai combinations at Pelican Point .",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Living Desert Tours",
-      "url": "https://www.livingdeserttours.com.na",
-      "supports": "4-5 hours; morning pickup 08:00 at accommodation in Swakopmund (minimum 2 adults), afternoon 14:00 weather permitting (minimum 4); daily except 1 January and 25 December; 2026 NAD 1,000 aged 13+ and NAD 550 aged 12 and under; 2027 NAD 1,100 and NAD 600; cancellation within 24 hours charged in full; chameleons, snakes, lizards, scorpions and geckos; ends on a dune with a view of the Atlantic.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Ministry of Environment, Forestry and Tourism · Park entry permits",
-      "url": "https://www.meft.gov.na/frequently-asked-questions/what-are-the-entry-permit-requirements-for-the-various-parks-in-namibia-/136/",
-      "supports": "Welwitschia Drive, Sandwich Harbour and other parts of the Namib-Naukluft Park need a permit obtained beforehand from MET: in Swakopmund at the corner of Bismarck Street and Sam Nujoma Avenue, in Windhoek at the Troskie Building, Uhland Street; NWR does not issue permits.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Government Gazette 8877 · Park entry fees from 1 April 2026",
-      "url": "https://www.lac.org.na/laws/2026/8877.pdf",
-      "supports": "Namib-Naukluft Park (except Sandwich Harbour) and others: nationals of other foreign countries aged 16 and above NAD 280 (NAD 140 entrance plus NAD 140 conservation fee); vehicles with 10 seats or less NAD 60. Sandwich Harbour: foreign adult NAD 150, child NAD 100, car NAD 50.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Gondwana Collection · The Delight Swakopmund",
-      "url": "https://gondwana-collection.com/accommodation/the-delight-swakopmund",
-      "supports": "Corner of Theo Ben Gurirab Ave and Nathaniel Maxuilili St; 54 rooms; short walk to the Mole; warm water bottle; breakfast with oysters and sparkling wine; twin room NAD 2,106 per person sharing B&B; Go2 Tourism Shuttle from The Delight to Windhoek, Sesriem and Damara Mopane NAD 850 per person.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Swakopmund Guesthouse · 2027 rack rates",
-      "url": "https://swakopmundguesthouse.com/wp-content/uploads/2026/02/2027-Swakopmund-Guesthouse-RACK-Rates-Published-07022026.pdf",
-      "supports": "2027 B&B rates valid 1 January-31 December 2027: standard room NAD 1,900 per person sharing, luxury room NAD 2,100, suite NAD 2,800.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Swakopmund Guesthouse · How to find us",
-      "url": "https://swakopmundguesthouse.com/wp-content/uploads/2024/06/How-to-find-us-SWK-GH-new.pdf",
-      "supports": "35 Hendrik Witbooi Street; five minutes' walk from the beach and the main shopping area; complimentary airport shuttle.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Alte Brücke Resort · 2027 rack rates",
-      "url": "https://altebrucke.com/wp-content/uploads/2026/02/RACK-Rates-2027.pdf",
-      "supports": "Valid 3 January-18 December 2027: luxury one-bedroom chalet bed and breakfast NAD 1,110 per person sharing (NAD 2,220 for two), including VAT and bed levies; 19 December 2027-8 January 2028 self-catering only, NAD 1,550 per chalet for two.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Alte Brücke Resort",
-      "url": "https://altebrucke.com/",
-      "supports": "Strand Street, Swakopmund; 200 m from the beach and 1.2 km from the centre of town.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Kücki's Pub · Menu",
-      "url": "https://kuckispub.com/menu/",
-      "supports": "Oysters on ice a speciality of Swakopmund; locally caught kabeljou grilled with lemon or garlic butter; Oryx Steak and Hunter's Schnitzel with oryx; seasonal grilled crayfish; Kücki's Garlic Steak served since 1981.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "The Tug",
-      "url": "https://www.the-tug.com",
-      "supports": "Restaurant in a tugboat by the jetty, A. Schad Promenade, Swakopmund.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "France Diplomatie · Namibie: sécurité",
-      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
-      "supports": "Thefts more frequent towards the end-of-year holidays, in Windhoek and Swakopmund; strongly advises against driving at night.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Beach Lodge Swakopmund · Activities",
-      "url": "https://www.beachlodge.com.na/",
-      "supports": "The front desk arranges sandboarding, quad-bike tours and skydiving.",
-      "checkedOn": "2026-12-01"
-    }
-  ],
-  "review": {
-    "status": "drafted",
-    "notes": [
-      "Writer draft 2026-12-01 (writer B).",
-      "Sandwich Harbour 4x4 prices are valid to 31 December 2026; no 2027 prices were published yet. Turnstone and Living Desert Tours give 2027 prices.",
-      "Levo Tours publishes no cruise fare; Mola Mola's fares were not on its pages. Both described without prices.",
-      "Welwitschia Drive permit fee: MEFT says a permit is needed beforehand, and Gazette 8877 gives the Namib-Naukluft Park fee; that the permit costs exactly the park fee is an inference from the two, not stated on one page. lac.org.na may refuse plain clients (406); fee wording copied from the etosha owner's register.",
-      "Seal numbers: Sandwich Harbour 4x4 gives both 60,000 and 50,000 on its pages; written as 'tens of thousands'.",
-      "Town description (German-era houses, the Mole as a breakwater sheltering a swimming beach, the lighthouse, the jetty, The Tug in a tugboat) rests on general knowledge and the photos' Commons descriptions; no municipal page was opened. December family holiday crowding is general knowledge.",
-      "Dish descriptions beyond the menus' wording rest on general knowledge.",
-      "The Delight's rate (Gondwana) has no season stated. The trip-cost register files Swakopmund Guesthouse as 'budget (standard)' and The Delight as 'mid'; in this guide, ranked by price per room for two (Alte Brücke NAD 2,220, Guesthouse NAD 3,800, The Delight NAD 4,212), they are budget, mid and upper.",
-      "The red-and-white lighthouse and the jetty are described from the approved photos; no municipal page was opened."
-    ]
+  {
+   "title": "Sandwich Harbour: where the dunes meet the sea",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "South of Walvis Bay the dunes of the Namib-Naukluft Park run straight into the Atlantic, and the only way along this coast is on the beach at low tide. **Sandwich Harbour** is a lagoon wedged between the sea and dunes that rise straight up from the sand, a wetland of international importance (Ramsar site no. 743) where fresh water seeping from below the dunes feeds reeds at their foot and huge numbers of wading birds. On the way, the tours stop at the Walvis Bay lagoon for the flamingos and cross the dry Kuiseb River delta. Whether the vehicles can drive all the way to the lagoon depends on the tide; when they cannot, you see it from a lookout high on a dune instead.",
+    "**Sandwich Harbour 4x4** runs a half-day tour from its office at the Walvis Bay Waterfront every morning at 08:30 (check-in 08:15) and every afternoon at 13:00 (check-in 12:45). It lasts about 4 hours and stops for fresh Namibian oysters and sparkling wine on top of a dune or on the beach. It costs NAD 3,095 per adult, NAD 2,195 for children aged 4 to 12 and NAD 1,580 under 4, with a minimum of two people (prices valid for 2026); transfers from Swakopmund are not included and cost extra.",
+    "**Turnstone Tours** picks up from Swakopmund hotels for a full day with a picnic lunch and the park permits included. For 2027 it charges NAD 3,520 per person when you book two to four seats, or NAD 3,360 when you book more than four, plus a NAD 120 per person concession fee paid at the Sandwich Harbour gate since April 2026.",
+    "Driving yourself needs a 4x4, sand-driving experience, a tide table and a permit bought beforehand from the Ministry of Environment, Forestry and Tourism (MEFT), whose Swakopmund office is at the corner of Bismarck Street and Sam Nujoma Avenue; Namibia Wildlife Resorts (NWR) issues no permits. The Sandwich Harbour fee is NAD 150 per foreign adult, NAD 100 per child and NAD 50 per car. With soft sand and the tide against you, a guided tour is the better choice."
+   ]
   },
-  "photos": []
+  {
+   "title": "Seals, dolphins and flamingos on the Walvis Bay lagoon",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "The morning boat cruises from the Walvis Bay Waterfront follow the same route: across the bay past the oyster farms to **Pelican Point**, a sandspit with a lighthouse and a colony of tens of thousands of Cape fur seals. Heaviside's, bottlenose and dusky dolphins are seen regularly, and from July to November humpback and southern right whales come into the bay. Seals and pelicans often climb on board, and fresh oysters with sparkling wine are part of every trip.",
+    "**Levo Tours** runs a 3-hour dolphin and seal cruise on this route; its page publishes no fare. **Sandwich Harbour 4x4** combines a morning catamaran cruise with its sister company Catamaran Charters (from 09:00, back at about 12:30) with the afternoon 4x4 tour to Sandwich Harbour, back at about 17:00: the Marine Desert Adventure costs NAD 4,545 per adult and NAD 2,995 for children aged 4 to 12 (2026 prices), the best way to see the bay and the dunes in one day. **Mola Mola Safaris** adds kayaking among the seals at Pelican Point and a beach braai (barbecue) after its cruises."
+   ]
+  },
+  {
+   "title": "The Living Desert tour and the dunes south of town",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "The dunes between Swakopmund and Walvis Bay look empty, but the **Living Desert tour** shows what lives in them. A guide drives you into the dunes south of town by 4x4 and tracks chameleons, snakes, lizards, scorpions and geckos in the sand, explaining how each survives in one of the world's oldest deserts, and the tour ends on a dune with a view over the Atlantic.",
+    "Living Desert Tours runs it daily except 1 January and 25 December. It lasts 4 to 5 hours, with pickup from your accommodation at 08:00 (minimum two adults) or a 14:00 departure in good weather (minimum four). In 2027 it costs NAD 1,100 per person aged 13 and over and NAD 600 for children aged 12 and under; places are limited, so book ahead. Cancelling within 24 hours costs the full price.",
+    "For something faster, hotel front desks in town book sandboarding, quad-bike rides on the dunes and skydiving."
+   ]
+  },
+  {
+   "title": "The Moon Landscape and the welwitschia plains",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "East of town, the Swakop River has cut a maze of bare, grey ridges known as the **Moon Landscape**, rock that Turnstone Tours describes as formed over 460 million years. Beyond it lie gravel plains where **welwitschias** grow, a plant found only in the Namib, with two leathery leaves that split into ribbons over the centuries; the oldest here are about 1,500 years old. The same drive passes the green oasis of Goanikontes in the river valley, lithops and lichen fields.",
+    "The Welwitschia Drive lies in the Namib-Naukluft Park, and MEFT says a permit is needed beforehand, from its office in Swakopmund (corner of Bismarck Street and Sam Nujoma Avenue) or in Windhoek (Troskie Building, Uhland Street). The park fee is NAD 280 per foreign visitor aged 16 or over, plus NAD 60 per car. Turnstone Tours runs the route as its half-day Sheltering Desert tour, on a private basis only for a minimum booking of four: NAD 9,450 per tour in 2027, with permits and refreshments included."
+   ]
+  },
+  {
+   "title": "Getting to Swakopmund",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Most travellers arrive by car: Windhoek to Swakopmund is about 360 km, and Sesriem to Swakopmund about 345 km. Swakopmund to Walvis Bay is about 35 km on the coast road. Every government that advises on Namibia says not to drive outside towns after dark: wildlife and livestock wander onto unlit roads, so leave Sesriem early enough to arrive by late afternoon.",
+    "Without a car, Gondwana's Go2 Tourism Shuttle runs from The Delight Swakopmund to Windhoek, Sesriem and Damara Mopane Lodge for NAD 850 per person one way; its page publishes no departure times. Tour operators such as Turnstone and Living Desert Tours pick up from Swakopmund hotels, so a car is not needed in town."
+   ]
+  },
+  {
+   "title": "Where to sleep: the town centre",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Stay in the centre or close to the beach: everything in town is then within walking distance, and the tour operators pick up from the door. The three places below are all a short walk from the sea. **Alte Brücke Resort** has self-catering chalets about 200 m from the beach and 1.2 km from the centre. **Swakopmund Guesthouse**, a five-minute walk from the beach and the main shopping street, offers a free airport shuttle. **The Delight**, a modern 54-room hotel, is a short walk from the Mole and leaves a hot-water bottle on the bed for cold coastal nights.",
+    "December and early January are the coast's busiest weeks, when Namibian families come to escape the inland heat. Alte Brücke, for example, rents its chalets on a self-catering basis only from 19 December 2027 to 8 January 2028. France's travel advice notes that thefts are more frequent towards the end-of-year holidays in Windhoek and Swakopmund, so leave nothing visible in a parked car."
+   ]
+  },
+  {
+   "title": "Two days on the coast, in order",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "With two nights, this order puts the early tours in the mornings and leaves room for the fog to lift."
+   ],
+   "bullets": [
+    "**Arrival afternoon**: a walk from the Mole along the beach to the jetty, and an early dinner in town.",
+    "**Day 1, 08:00**: the Living Desert tour, back by about lunchtime; in the afternoon, the Moon Landscape and the welwitschias with a MEFT permit, or a quiet afternoon in town.",
+    "**Day 2, 08:30**: Sandwich Harbour from the Walvis Bay Waterfront, or the full-day Marine Desert Adventure with the morning cruise first; dinner back in Swakopmund.",
+    "**Day 3**: leave for Damaraland or Etosha after breakfast, so the drive ends in daylight."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can I drive to Sandwich Harbour myself?",
+   "a": "Only in a 4x4, with sand-driving experience, at low tide and with a permit bought beforehand from MEFT in Swakopmund or Windhoek. The fee is NAD 150 per foreign adult and NAD 50 per car. A guided tour from Walvis Bay or Swakopmund is safer and includes the permit."
+  },
+  {
+   "q": "Is Swakopmund foggy all year?",
+   "a": "Fog forms throughout the year, but its base lifts quickly after sunrise, so mornings are often grey and afternoons brighter. Bring a warm layer in any month."
+  },
+  {
+   "q": "Should I stay in Swakopmund or Walvis Bay?",
+   "a": "Swakopmund has more restaurants and a walkable centre, and Turnstone and Living Desert Tours pick up from its hotels. Walvis Bay, 35 km south, is where the boat cruises and Sandwich Harbour 4x4 start; from Swakopmund, allow for the drive or a transfer."
+  },
+  {
+   "q": "When can I see whales from Walvis Bay?",
+   "a": "Humpback and southern right whales come into the bay from July to November. Seals and dolphins are seen all year."
+  },
+  {
+   "q": "How much is the Living Desert tour?",
+   "a": "NAD 1,100 per person aged 13 and over and NAD 600 for children aged 12 and under in 2027 (NAD 1,000 and NAD 550 in 2026), with pickup from your accommodation in Swakopmund."
+  }
+ ],
+ "food": [
+  {
+   "name": "Walvis Bay oysters",
+   "description": "Fresh oysters from the farms in the bay, served raw on ice with lemon, black pepper and Tabasco; Kücki's Pub calls them a speciality of Swakopmund, and they come with almost every boat trip.",
+   "whereToLook": "On board Levo Tours' dolphin and seal cruise from the Walvis Bay Waterfront, served with sparkling wine, or at breakfast at The Delight Swakopmund.",
+   "mealPlan": "Mid-morning on your boat or Sandwich Harbour day."
+  },
+  {
+   "name": "Grilled kabeljou",
+   "description": "Kabeljou (cob), a firm white fish caught off this coast, grilled and served with lemon or garlic butter.",
+   "whereToLook": "Kücki's Pub, 22 Tobias Hainyeko Street, a Swakopmund pub-restaurant since 1981 that serves it caught locally.",
+   "mealPlan": "Dinner on your arrival evening."
+  },
+  {
+   "name": "Oryx steak",
+   "description": "Lean, dark meat of the oryx (gemsbok), the long-horned antelope of the desert, grilled as a steak or served as a Hunter's Schnitzel with mushroom sauce and bacon.",
+   "whereToLook": "Kücki's Pub, 22 Tobias Hainyeko Street.",
+   "mealPlan": "Dinner on the second night, after a day in the dunes."
+  },
+  {
+   "name": "A seafood braai on the beach",
+   "description": "A braai is a Namibian barbecue; on the coast it means mussels, calamari and fish grilled over coals alongside beef fillet and pork neck steaks, eaten with salads and rolls.",
+   "whereToLook": "Sandwich Harbour 4x4 ends its morning half-day tour with a sit-down barbecue lunch in a tent on the beach at Pelican Point, for groups of ten or more.",
+   "mealPlan": "Lunch on your Sandwich Harbour day."
+  }
+ ],
+ "foodSection": 7,
+ "hotelBases": [
+  {
+   "name": "Swakopmund town centre",
+   "address": "Swakopmund, Namibia",
+   "note": "Walk to the beach, the Mole, the jetty and the restaurants; tour operators pick up from the door.",
+   "hotels": [
+    {
+     "name": "Alte Brücke Resort",
+     "address": "Erf 447, Strand Street South, Swakopmund, Namibia",
+     "band": "budget",
+     "note": "Self-catering chalets 200 m from the beach and 1.2 km from the centre, good for families and longer stays.",
+     "rate": "NAD 2,220 per one-bedroom chalet for two with breakfast (2027 rates, 3 January to 18 December 2027); NAD 1,550 per chalet, self-catering only, 19 December 2027 to 8 January 2028."
+    },
+    {
+     "name": "Swakopmund Guesthouse",
+     "address": "35 Hendrik Witbooi Street, Swakopmund, Namibia",
+     "band": "mid",
+     "note": "A guesthouse five minutes' walk from the beach and the main shopping street, with a free airport shuttle.",
+     "rate": "NAD 1,900 per person sharing, bed and breakfast, in a standard room (2027 rates, 1 January to 31 December 2027); NAD 2,100 in a luxury room."
+    },
+    {
+     "name": "The Delight Swakopmund",
+     "address": "Corner of Theo Ben Gurirab Avenue and Nathaniel Maxuilili Street, Swakopmund, Namibia",
+     "band": "upper",
+     "note": "A bright, modern 54-room hotel a short walk from the Mole, known for its breakfast with oysters and sparkling wine.",
+     "rate": "NAD 2,106 per person sharing, bed and breakfast, in a twin room (Gondwana's rate in December 2026; season not stated)."
+    }
+   ]
+  }
+ ],
+ "staySection": 6,
+ "stayProfile": "city",
+ "stayText": "Sleep within walking distance of the beach, and let the tours pick you up: {places}.",
+ "related": [
+  "sossusvlei",
+  "damaraland",
+  "etosha",
+  "where-to-stay-namibia",
+  "namibia-10-days"
+ ],
+ "publishedAt": "2026-12-01",
+ "modifiedAt": "2026-12-01",
+ "coordinates": [
+  14.52897,
+  -22.67684
+ ],
+ "sources": [
+  {
+   "label": "Climate of the Past / Copernicus · Fog in the central Namib (vol. 26, 2026)",
+   "url": "https://acp.copernicus.org/articles/26/681/2026/",
+   "supports": "Fog occurs throughout the year on the central Namib coast; the cloud base lifts rapidly after sunrise; the stratus layer is lower in winter (about 200 m) and higher in summer (about 400 m), reaching more than 60 km inland.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Airports Company · Walvis Bay International Airport",
+   "url": "https://www.airports.com.na/airports/overview/44/",
+   "supports": "Walvis Bay International Airport is about 15 km from Walvis Bay.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sandwich Harbour 4x4 · Half-day Sandwich Harbour 4x4 excursion",
+   "url": "https://www.sandwich-harbour.com/activities/half-day-sandwich-harbour-4x4-excursion/",
+   "supports": "Departs the Sandwich Harbour 4x4 office at the Walvis Bay Waterfront at 08:30 (check-in 08:15) or 13:00 (check-in 12:45); stop at the Walvis Bay lagoon for flamingos; Kuiseb delta; Sandwich Harbour lagoon (Ramsar site no. 743) if weather and tides allow, otherwise lookouts; oysters and sparkling wine on a dune or the beach; 4 hours; adults NAD 3,095, children 4-12 NAD 2,195, under 4 NAD 1,580, minimum 2; prices valid 1 January-31 December 2026; transfers not included, arranged at extra charge; option of a sit-down barbecue lunch in a marquee on the beach at Pelican Point after the morning tour (mussels, calamari, fish, beef fillet, pork neck steaks; 10 guests minimum).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sandwich Harbour 4x4 · Marine Desert Adventure",
+   "url": "https://www.sandwich-harbour.com/activities/marine-dune-day/",
+   "supports": "Catamaran cruise with sister company Catamaran Charters from the Walvis Bay Waterfront at 08:45-09:00, past oyster farms to Pelican Point (lighthouse, about 50,000 Cape fur seals); whales July-November; Heaviside's, bottlenose and dusky dolphins; back about 12:30, then the 4x4 tour, back about 17:00; adults NAD 4,545, children 4-12 NAD 2,995 (2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Turnstone Tours · Rates 2026 and 2027",
+   "url": "https://www.turnstone-tours.com/rates.htm",
+   "supports": "Sandwich Harbour tour: 2027 NAD 3,520 per person for bookings of up to four seats, NAD 3,360 for more than four, including 15% VAT, plus NAD 120 per person concession fee at the Sandwich Harbour gate from April 2026; includes picnic lunch, soft drinks and park permits. Sheltering Desert half-day tour private only, minimum booking four: 2027 NAD 9,450 per exclusive tour including permits.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Turnstone Tours · Day tours",
+   "url": "https://www.turnstone-tours.com/day-tours.htm",
+   "supports": "Pickup from Swakopmund hotels; the Sheltering Desert tour runs via the Swakop River valley and the Moon Landscape, formed over 460 million years, with 1,500-year-old welwitschias, lithops, lichens and the oasis of Goanikontes.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Levo Tours · Dolphin and seal cruise",
+   "url": "https://www.levotours.com/",
+   "supports": "3-hour cruise through the lagoon past oyster farms and the Pelican Point lighthouse; Cape fur seals, Heaviside's and bottlenose dolphins; humpback or southern right whales July-November; oysters and sparkling wine on board.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mola Mola Safaris · Marine experiences",
+   "url": "https://www.mola-namibia.com/marine-experiences/",
+   "supports": "Cruises from Walvis Bay, kayaking experiences and beach braai combinations at Pelican Point .",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Living Desert Tours",
+   "url": "https://www.livingdeserttours.com.na",
+   "supports": "4-5 hours; morning pickup 08:00 at accommodation in Swakopmund (minimum 2 adults), afternoon 14:00 weather permitting (minimum 4); daily except 1 January and 25 December; 2026 NAD 1,000 aged 13+ and NAD 550 aged 12 and under; 2027 NAD 1,100 and NAD 600; cancellation within 24 hours charged in full; chameleons, snakes, lizards, scorpions and geckos; ends on a dune with a view of the Atlantic.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · Park entry permits",
+   "url": "https://www.meft.gov.na/frequently-asked-questions/what-are-the-entry-permit-requirements-for-the-various-parks-in-namibia-/136/",
+   "supports": "Welwitschia Drive, Sandwich Harbour and other parts of the Namib-Naukluft Park need a permit obtained beforehand from MET: in Swakopmund at the corner of Bismarck Street and Sam Nujoma Avenue, in Windhoek at the Troskie Building, Uhland Street; NWR does not issue permits.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Government Gazette 8877 · Park entry fees from 1 April 2026",
+   "url": "https://www.lac.org.na/laws/2026/8877.pdf",
+   "supports": "Namib-Naukluft Park (except Sandwich Harbour) and others: nationals of other foreign countries aged 16 and above NAD 280 (NAD 140 entrance plus NAD 140 conservation fee); vehicles with 10 seats or less NAD 60. Sandwich Harbour: foreign adult NAD 150, child NAD 100, car NAD 50.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Gondwana Collection · The Delight Swakopmund",
+   "url": "https://gondwana-collection.com/accommodation/the-delight-swakopmund",
+   "supports": "Corner of Theo Ben Gurirab Ave and Nathaniel Maxuilili St; 54 rooms; short walk to the Mole; warm water bottle; breakfast with oysters and sparkling wine; twin room NAD 2,106 per person sharing B&B; Go2 Tourism Shuttle from The Delight to Windhoek, Sesriem and Damara Mopane NAD 850 per person.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Swakopmund Guesthouse · 2027 rack rates",
+   "url": "https://swakopmundguesthouse.com/wp-content/uploads/2026/02/2027-Swakopmund-Guesthouse-RACK-Rates-Published-07022026.pdf",
+   "supports": "2027 B&B rates valid 1 January-31 December 2027: standard room NAD 1,900 per person sharing, luxury room NAD 2,100, suite NAD 2,800.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Swakopmund Guesthouse · How to find us",
+   "url": "https://swakopmundguesthouse.com/wp-content/uploads/2024/06/How-to-find-us-SWK-GH-new.pdf",
+   "supports": "35 Hendrik Witbooi Street; five minutes' walk from the beach and the main shopping area; complimentary airport shuttle.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Alte Brücke Resort · 2027 rack rates",
+   "url": "https://altebrucke.com/wp-content/uploads/2026/02/RACK-Rates-2027.pdf",
+   "supports": "Valid 3 January-18 December 2027: luxury one-bedroom chalet bed and breakfast NAD 1,110 per person sharing (NAD 2,220 for two), including VAT and bed levies; 19 December 2027-8 January 2028 self-catering only, NAD 1,550 per chalet for two.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Alte Brücke Resort",
+   "url": "https://altebrucke.com/",
+   "supports": "Strand Street, Swakopmund; 200 m from the beach and 1.2 km from the centre of town.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kücki's Pub · Menu",
+   "url": "https://kuckispub.com/menu/",
+   "supports": "Oysters on ice a speciality of Swakopmund; locally caught kabeljou grilled with lemon or garlic butter; Oryx Steak and Hunter's Schnitzel with oryx; seasonal grilled crayfish; Kücki's Garlic Steak served since 1981.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Tug",
+   "url": "https://www.the-tug.com",
+   "supports": "Restaurant in a tugboat by the jetty, A. Schad Promenade, Swakopmund.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "France Diplomatie · Namibie: sécurité",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
+   "supports": "Thefts more frequent towards the end-of-year holidays, in Windhoek and Swakopmund; strongly advises against driving at night.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Beach Lodge Swakopmund · Activities",
+   "url": "https://www.beachlodge.com.na/",
+   "supports": "The front desk arranges sandboarding, quad-bike tours and skydiving.",
+   "checkedOn": "2026-12-01"
+  }
+ ],
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Writer draft 2026-12-01 (writer B).",
+   "Sandwich Harbour 4x4 prices are valid to 31 December 2026; no 2027 prices were published yet. Turnstone and Living Desert Tours give 2027 prices.",
+   "Levo Tours publishes no cruise fare; Mola Mola's fares were not on its pages. Both described without prices.",
+   "Welwitschia Drive permit fee: MEFT says a permit is needed beforehand, and Gazette 8877 gives the Namib-Naukluft Park fee; that the permit costs exactly the park fee is an inference from the two, not stated on one page. lac.org.na may refuse plain clients (406); fee wording copied from the etosha owner's register.",
+   "Seal numbers: Sandwich Harbour 4x4 gives both 60,000 and 50,000 on its pages; written as 'tens of thousands'.",
+   "Town description (German-era houses, the Mole as a breakwater sheltering a swimming beach, the lighthouse, the jetty, The Tug in a tugboat) rests on general knowledge and the photos' Commons descriptions; no municipal page was opened. December family holiday crowding is general knowledge.",
+   "Dish descriptions beyond the menus' wording rest on general knowledge.",
+   "The Delight's rate (Gondwana) has no season stated. The trip-cost register files Swakopmund Guesthouse as 'budget (standard)' and The Delight as 'mid'; in this guide, ranked by price per room for two (Alte Brücke NAD 2,220, Guesthouse NAD 3,800, The Delight NAD 4,212), they are budget, mid and upper.",
+   "The red-and-white lighthouse and the jetty are described from the approved photos; no municipal page was opened."
+  ]
+ },
+ "photos": [
+  "swakopmund-1",
+  "swakopmund-2",
+  "swakopmund-3"
+ ]
 }

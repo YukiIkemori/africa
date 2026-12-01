@@ -194,7 +194,14 @@
   ],
   "review": {
     "status": "drafted",
-    "notes": []
+    "notes": [
+      "Writer G, 2026-12-01. Advisory lines are copied from health-and-safety-namibia (same pages re-read 2026-12-01). US travel.state.gov blocked (Cloudflare): not used.",
+      "Guided example: Chameleon Safaris' own pages (tour page, budget-camping listing, FAQ, T&Cs: prices in NAD). The single-supplement amount is not published on the tour page, so it is written as quoted at booking. Wild Dog Safaris (wilddog-safaris.com, HTTP 525) and Namibia Tracks & Trails (unreachable) could not be opened, so only one operator is named.",
+      "GBV Unit details, PEP 72 hours, free treatment and the Windhoek/Walvis Bay unit numbers come from the FCDO 'Information for survivors of rape and sexual assault in Namibia' (published 11 April 2023); the Namibian Police contacts page (mof.gov.na/web/nampol) closed the connection. The page says 'PrEP' in one line where PEP is meant; the guide uses the PEP line. No national GBV helpline number (often given as 106) is included: no official page stating it could be opened (only aggregator listings).",
+      "LEFA, a Windhoek ride-hailing app, appears only in app-store and press pages; not named.",
+      "Dress and photography lines rest on Canada only; no tourism-board page on dress was found.",
+      "Inline link to where-to-stay-namibia depends on that draft existing at build time."
+    ]
   },
   "photos": [
     "solo-female-travel-namibia-1",

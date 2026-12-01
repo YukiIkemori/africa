@@ -238,7 +238,18 @@
   ],
   "review": {
     "status": "drafted",
-    "notes": []
+    "notes": [
+      "Writer G, 2026-12-01. Advisories re-read: UK FCDO (still current 1 Dec 2026, updated 10 Dec 2025), Canada (last updated 15 Oct 2026), Germany (Stand 01.12.2026, unchanged since 17.09.2026), France (updated 15 Sep 2026; zones section 11 Mar 2026). No area advised against by any of them.",
+      "US travel.state.gov returned a Cloudflare block (403-type page); no US level is stated. NHS fitfortravel (fitfortravel.nhs.uk) failed TLS (expired certificate): not cited; malaria wording rests on TravelHealthPro with CDC and Germany.",
+      "Canada lists 'medical assistance: 10177' and 'firefighters: 998'; the FCDO health page gives 211111 (Windhoek) / 10111 for an ambulance. The guide uses the FCDO wording only.",
+      "Emergency evacuation providers (E-Med Rescue 24 and others) could not be opened (emed.com.na, e-medrescue24.com unreachable through the proxy); no provider or membership price is named, the guide advises evacuation cover through insurance.",
+      "Tap water: no official page found that states Windhoek tap water is safe to drink (only press items, some disputing it), so the guide gives only the agencies' food and water hygiene advice.",
+      "Gravel limit 100 km/h and the 80 km/h advice are France's figures (the UK gives 80 km/h for the January-April rains). Roads Authority speed-limit page not read; self-drive-namibia owns the road rules.",
+      "Etosha gate times and park regulations copied from the etosha owner's register entry (NWR 2026 table, NWR park regulations PDF). Windhoek WMO normals copied from best-time-namibia's entry.",
+      "Namib Trails rates (zero excess NAD 450/day, tyre & windscreen NAD 150/day, satellite phone NAD 150/day) read on its own rate page 2026-12-01; used as an example of hire extras only.",
+      "Hospital list from the FCDO list of medical facilities (updated 23 February 2024); Mediclinic Windhoek emergency number from Mediclinic's own page.",
+      "Inline links to windhoek and solo-female-travel-namibia depend on those drafts existing at build time."
+    ]
   },
   "photos": [
     "health-and-safety-namibia-1",
