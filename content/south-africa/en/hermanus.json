@@ -65,7 +65,7 @@
    "title": "Getting there and where to sleep",
    "paragraphs": [
     "Hermanus is about 120 km from central Cape Town. The inland road over Sir Lowry's Pass and through Grabouw takes about 90 minutes; the coastal R44 along False Bay is about the same distance and takes about two hours. From Cape Town International, take the N2 east to join the inland route; from the [Cape Winelands](south-africa/cape-winelands), the drive east joins it too. Drive in daylight. Around Cape Town airport, stay on the N2 and M3 rather than the R300, and use the Airport Approach Road (exit 16 on the N2): the UK government reports a rise in violent attacks on drivers to and from the airport, including visitors in hire cars. Our [health and safety guide](south-africa/health-and-safety-south-africa) covers the rest.",
-    "Without a car, the Baz Bus, a hop-on hop-off minibus that collects from hotels and hostels, leaves Cape Town at 07:00 and reaches Hermanus at about 09:30 on its way east; it runs daily from October to February and five days a week from March to September. Its one-way pass from Cape Town to Port Elizabeth (Gqeberha), good for all 14 stops, costs USD 119, as Baz Bus prices in US dollars. For a day out without a night here, Baz Bus also runs a daily Marine Big 5 tour from Cape Town from USD 225 with hotel pick-up, but its 2.5-hour boat trip sails from Kleinbaai near Gansbaai, not from Hermanus.",
+    "Without a car, the Baz Bus, a hop-on hop-off minibus that collects from hotels and hostels, leaves Cape Town at 07:00 and reaches Hermanus at about 09:30 on its way east; it runs daily from October to February and five days a week from March to September. Its one-way pass from Cape Town to Port Elizabeth (Gqeberha), good for all 14 stops, costs USD 119 on sale (USD 199 at full price), as Baz Bus prices in US dollars. For a day out without a night here, Baz Bus also runs a daily Marine Big 5 tour from Cape Town from USD 225 with hotel pick-up, but its 2.5-hour boat trip sails from Kleinbaai near Gansbaai, not from Hermanus.",
     "Sleep in central Hermanus near the Old Harbour and Marine Drive if you want to walk to the cliff path, restaurants and the New Harbour boats, or in Voëlklip, on the eastern side of town near Grotto Beach. One night is enough for land-based viewing; add a second for a boat trip, a Gansbaai morning or the wine valley."
    ],
    "asOf": "2026-12-01"
@@ -90,7 +90,7 @@
   },
   {
    "q": "Can I get to Hermanus without a car?",
-   "a": "Yes. The Baz Bus leaves Cape Town at 07:00, reaches Hermanus at about 09:30 and collects from hotels and hostels; its one-way pass to Port Elizabeth (Gqeberha) is USD 119. Baz Bus also runs a daily Marine Big 5 day tour from Cape Town from USD 225, with the boat sailing from Kleinbaai near Gansbaai."
+   "a": "Yes. The Baz Bus leaves Cape Town at 07:00, reaches Hermanus at about 09:30 and collects from hotels and hostels; its one-way pass to Port Elizabeth (Gqeberha) is USD 119 on sale (USD 199 at full price). Baz Bus also runs a daily Marine Big 5 day tour from Cape Town from USD 225, with the boat sailing from Kleinbaai near Gansbaai."
   },
   {
    "q": "When is the Hermanus Whale Festival in 2027?",
@@ -325,7 +325,7 @@
   {
    "label": "Baz Bus, Cape Town to Knysna by bus",
    "url": "https://bazbus.com/hop-on-hop-off/cape-town-to-knysna/",
-   "supports": "Cape Town 07:00, Stellenbosch 08:00, Hermanus 09:30; hotel and hostel pickup and drop-off at every stop; USD 119 one-way pass for all 14 stops to Port Elizabeth; daily departures October to February; March to September the Cape Town to Port Elizabeth service runs Monday, Wednesday, Friday, Saturday and Sunday.",
+   "supports": "Cape Town 07:00, Stellenbosch 08:00, Hermanus 09:30; hotel and hostel pickup and drop-off at every stop; USD 119 one-way pass (previously USD 199) for all 14 stops to Port Elizabeth; daily departures October to February; March to September the Cape Town to Port Elizabeth service runs Monday, Wednesday, Friday, Saturday and Sunday.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -358,7 +358,8 @@
    "Food box r3: rebuilt around harbour food at three places: Quayside Cabin (New Harbour; venue's own menu on its Xplorio listing, undated; hake and chips R195, kingklip R265), Bientang's Cave (menu dated August 2025; snoek pâté R145) and Burgundy (own day menu dated September 2026; abalone R160/R320). The West Coast oysters and The Marine Hotel, and the abalone bitterballen, were dropped. heartofabalone.co.za served a 'Checking your request' bot page to a plain fetch, so its farm-tour details are not used.",
    "No car: Baz Bus (bazbus.com) gives Hermanus 09:30 from Cape Town 07:00, the off-season days and USD 119 (same figures as solo-female-travel and transport); its Marine Big 5 day tour (from USD 225) sails from Kleinbaai. No scheduled Cape Town-Hermanus shuttle publishes a fare (Hermanus Shuttle Tours and the transfer firms on whalecoast.info quote on request). Marine Dynamics' shared transport (Cape Town R1,000, Hermanus R700) is from its rates page.",
    "Airport road: the France line was replaced by the edition's shared UK sentence (N2 and M3 rather than the R300, exit 16), the same wording as cape-town; cape-winelands should take the same sentence.",
-   "Third blind score 8.3 (2026-12-01); fixed in r3: food box (above), a no-car paragraph and FAQ, the Gansbaai trip's meeting point, boat time, anchor time, transport prices and high season (Marine Dynamics), Old Harbour Museum rewritten from the museum's own site, Hermanus Whale Cruises' address. Open: no published Hermanus transfer fare; no museum fee published; whale festival 2027 dates unpublished."
+   "Third blind score 8.3 (2026-12-01); fixed in r3: food box (above), a no-car paragraph and FAQ, the Gansbaai trip's meeting point, boat time, anchor time, transport prices and high season (Marine Dynamics), Old Harbour Museum rewritten from the museum's own site, Hermanus Whale Cruises' address. Open: no published Hermanus transfer fare; no museum fee published; whale festival 2027 dates unpublished.",
+   "Consistency sweep (2026-12-01): Baz Bus one-way pass now 'USD 119 on sale (USD 199 at full price)' in the body and FAQ, as transport and solo (same bazbus.com page, supports widened)."
   ]
  },
  "photos": [
