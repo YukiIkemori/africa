@@ -62,6 +62,16 @@
       ],
       "label": "e",
       "guide": "port-louis"
+    },
+    {
+      "id": "trou-d-eau-douce",
+      "name": "Trou d'Eau Douce",
+      "at": [
+        57.78497,
+        -20.23975
+      ],
+      "label": "w",
+      "guide": "belle-mare-and-the-east"
     }
   ],
   "legs": [
@@ -171,6 +181,26 @@
           -20.06651
         ],
         [
+          57.682,
+          -20.105
+        ],
+        [
+          57.74,
+          -20.175
+        ],
+        "trou-d-eau-douce"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "grand-baie",
+        [
+          57.6128,
+          -20.06651
+        ],
+        [
           57.56187,
           -20.15845
         ],
@@ -194,7 +224,7 @@
   "bbox": [
     57.2,
     -20.55,
-    57.8,
+    57.9,
     -19.95
   ]
 }

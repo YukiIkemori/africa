@@ -3,55 +3,78 @@
  "kind": "planning",
  "region": "",
  "name": "Food in Mauritius",
- "title": "What to eat in Mauritius: dholl puri, rougaille and mine frite",
- "description": "Read a Mauritian menu: dholl puri, gateaux piments, mine frite, rougaille and alouda, where to look for each, and one food-safety warning that changes what you order.",
- "intro": "Mauritian lunch comes from four kitchens at once: Indian, Creole, Chinese and French. On one street you can eat a split-pea flatbread, a tomato stew and fried noodles within a few stalls of each other. Start with the street snacks in Port Louis, then use the same names on restaurant menus.",
- "answer": "Lunch is the main meal out, and Port Louis has the most street stalls. A local canteen meal starts at about MUR 100 per person, and the average restaurant meal is about MUR 301. Start with a dholl puri. Germany advises against eating sea fish and seafood in Mauritius, so choose vegetarian or well-cooked meat dishes first.",
- "duration": "A street snack or a seated lunch",
- "base": "Port Louis, Grand Baie and the coastal towns",
- "season": "Lunch is the main meal out for most Mauritians.",
- "searchIntent": "Find dholl puri, rougaille, mine frite and gateaux piments in Mauritius, with prices and a food-safety warning.",
+ "title": "What to eat in Mauritius: dholl puri, rougaille, mine frite and rum",
+ "description": "Read a Mauritian menu before you land: street dholl puri, Port Louis market snacks, rougaille, vindaye, mine frite and alouda, what a meal costs, and the rum to taste.",
+ "intro": "Mauritian food comes from four kitchens at once, Indian, Creole, Chinese and French, and most families mix them without a second thought: croissants for breakfast, dholl puri for lunch, a Chinese-style bol renversé for supper. The best of it is cheap and eaten standing up, from glass-fronted snack stalls in Port Louis, outside markets and beside the public beaches. Learn a dozen names and every menu on the island, from a canteen to a resort, starts to make sense.",
+ "answer": "Start with a pair of dholl puri from a street stall, then walk through Port Louis's Central Market and Chinatown at lunchtime, the main meal out for most Mauritians. A day of street food with two drinks costs about MUR 380 per person, and a day in sit-down restaurants about MUR 1,750; a street dholl puri cost MUR 20 to MUR 25 in Port Louis in October 2025, and the guided distillery visit with tasting at La Rhumerie de Chamarel costs MUR 800 per person.",
+ "duration": "A street lunch in Port Louis, a Creole dinner and a rum tasting",
+ "base": "Port Louis for street food at lunch; Grand Baie and Flic en Flac for restaurants in the evening",
+ "season": "All year; lunch is the main meal out, and many restaurants serve a set lunch.",
+ "searchIntent": "What to eat in Mauritius: dholl puri, gateaux piments, boulettes, rougaille, vindaye, mine frite, bol renversé and alouda, where to find them in Port Louis, meal prices and rum.",
  "keywords": [
   "What to eat in Mauritius",
+  "Mauritian food",
   "dholl puri",
-  "rougaille",
   "Port Louis street food"
  ],
  "province": "Mauritius",
  "sections": [
   {
-   "title": "Street food in Port Louis",
+   "title": "Street snacks: dholl puri, farata and gateaux piments",
    "paragraphs": [
-    "Dholl puri is a soft flatbread filled with yellow split peas, served with curry or tomato sauce, pickles and chilli paste. In Port Louis a queue of locals stands outside Ramsahye Maraz Palace for dholl puri and farata. Gateaux piments are small fried split-pea cakes with chilli, and samosas sit beside them at the same snack stalls.",
-    "Port Louis also has the most stalls selling mine frite, Chinese-influenced fried noodles, and boulettes, small balls of fish, vegetables or meat served in a broth. Our [Port Louis guide](mauritius/port-louis) covers the market and the Caudan Waterfront."
+    "Dholl puri is the snack Mauritians queue for: a soft, thin flatbread cooked on a griddle with a layer of ground yellow split peas inside, folded round a spoonful of curry, tomato sauce, pickles and chilli paste. People eat them in pairs, often with a glass of alouda or tamarind juice. Roti is its plainer cousin, and farata, the soft layered flatbread, is rolled round a vegetable curry. In Port Louis a street dholl puri cost MUR 20 to MUR 25 in October 2025, after vendors raised prices to follow the cost of split peas.",
+    "The same glass-cased stalls, many of them carried on the back of a bicycle or a motorbike, sell gateaux piments, small fried split-pea fritters with chilli, and samosas filled with spiced potato, peas or mince. You will find them in every town, outside markets and beside many public beaches; they cost a few tens of rupees and make a lunch in themselves."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Rougaille and the Creole table",
+   "title": "A lunchtime walk through Port Louis",
    "paragraphs": [
-    "Rougaille is a thick Creole tomato stew, made with fish, sausages or eggs, and eaten with rice or farata, a soft flatbread. From a street stall it is often octopus rougaille in a roll or with chapati or rice. Biryani, the spiced rice dish with lamb, chicken or fish, is the Indian side of the same menu."
+    "Port Louis has more street stalls than anywhere else on the island, and the Central Market is the place to start: it opens Monday to Saturday from 05:00 (05:30 in winter) to 18:00, and on Sundays and public holidays until noon. Behind its green iron gates, the fruit side sells pineapple carved into spirals with chilli salt, the street-food kiosks sell samosas, dholl puri, sweet pastries and alouda, and Coco Cabbanna presses sugar cane juice to order, mixed with other fruit juice such as citrus or guava and poured over ice. Our [Port Louis guide](mauritius/port-louis) covers the market, Aapravasi Ghat and the waterfront.",
+    "A few streets away, Ramsahye Maraz Palace on Rue Bourbon draws a long queue of locals for dholl puri and for farata filled with a tamarind-sharp vegetable curry; you choose the spice level when you order. Chinatown, around Royal Road next to the market, is the place for Chinese cakes and dim sum: B Don B Snack on Léoville l'Homme Street keeps a large pot of steamed boulettes, small dumplings of chicken, fish, cheese or chayote served in a clear broth, and Mister CHU, in business since 1942, sells sesame balls filled with pineapple and nuts. Fried noodles, mine frite, are sold at stalls across the city."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Alouda and other drinks",
+   "title": "Creole, Indian and Chinese plates",
    "paragraphs": [
-    "Alouda is a milky, jelly-like drink made with basil seeds and agar, coloured pink or green. Look for it at Port Louis market. Fresh sugar cane juice is pressed on the spot at the Central Market. Mineral water is sold everywhere."
+    "Rougaille is the Creole dish found on every table: a thick, tangy, spicy tomato sauce cooked with fish, sausages, eggs or octopus and served with rice or farata, dhal and achards, the island's crunchy vegetable pickles. Cari, curry, comes in every version, from cari poule (chicken) to cari poisson (fish). Vindaye is the sharp one: fish, or vegetables such as green banana, in a sauce of mustard seed, turmeric and vinegar.",
+    "Biryani, briani on Mauritian menus, is spiced rice cooked with meat and potato, the dish of the island's Muslim community. From the Chinese side come mine frite and bol renversé, an 'upside-down bowl' of rice with vegetables and meat or prawns, turned out onto the plate and topped with a fried egg. Mine frite is often the cheapest dish on a restaurant menu. French cooking left daube, a slow stew of beef or chicken, and, in season, venison and wild boar from the hunting estates."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "What a meal costs",
+   "title": "Alouda, sweets, tea and rum",
    "paragraphs": [
-    "A meal in a local canteen starts at about MUR 100 per person, and the average restaurant meal comes to about MUR 301 per person. Mine frite is often the cheapest dish on a restaurant menu. Lunch from noon to 15:00 is the main meal out, and many restaurants offer a set lunch."
+    "Alouda is the drink Mauritians love: cold milk with basil seeds and strands of agar jelly, flavoured with vanilla and almond and coloured pink or green, sold at the kiosks of Port Louis market. Tea is grown on the island, often flavoured with vanilla; Bois Chéri and Corson are the brands to look for. Phoenix, named after the town where it is brewed, is the most popular beer.",
+    "For something sweet on a hot afternoon, glaçon rapé is shaved ice drenched in syrup and kulfi a rich, creamy ice cream. Napolitaine, the cake of festivals and family gatherings, is two soft, buttery shortbread biscuits sandwiched with strawberry jam under a layer of sugar icing. Street vendors also sell fresh coconut juice and pineapple in a bag with tamarind and chilli.",
+    "Rum is made from the island's sugar cane. At La Rhumerie de Chamarel, in the hills of the south-west, the guided visit past the copper stills and the ageing cellars ends with a tasting of the house rums; it costs MUR 800 per person and runs Monday to Saturday from 09:30 to 16:30. The estates of Saint Aubin and Château Labourdonnais are known for their agricultural rums, and restaurants often finish a meal with a glass of rum arrangé, rum steeped with fruit or spices. Our [Chamarel guide](mauritius/chamarel-and-black-river-gorges) puts the distillery in a day with the coloured earths."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "One warning before you order",
+   "title": "Eating outside Port Louis",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "Germany's Foreign Office advises against eating sea fish and seafood in Mauritius and names ciguatera, a poisoning from eating fish, and also advises avoiding meat of unclear origin and raw animal products. That is stricter than the UK's advice to take care with food and water hygiene. In practice, begin with vegetarian dishes such as dholl puri, and eat food that is served hot."
+    "Grand Baie and Flic en Flac are the two beach towns with plenty of restaurants open in the evening; outside them, and away from Port Louis, the hotel is often where dinner happens. Grand Baie, in the north, has around 50 cafes and restaurants along the bay and the coastal road to Pereybère; at Pomme d'Amour on Royal Road a prawn rougaille costs MUR 375. In Flic en Flac, on the west coast, street food stands line the beach, and Sunset Garden on Klondike Road serves a Mauritian prawn and chicken curry with rice, pulses and tomato chutney for MUR 650. Elsewhere a hotel meal plan with dinner is worth pricing; our [Grand Baie guide](mauritius/grand-baie-and-the-north) and [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) name the areas to stay.",
+    "Street food is sold in every town and beside many public beaches. The market at Centre de Flacq, in the east, is the largest outdoor market in Mauritius; Wednesdays and Sundays are the days when all its stalls, street-food stalls included, are open. In the hills of Chamarel, in the south-west, tables d'hôtes serve a fixed-price lunch of several courses: Le Chamarel Restaurant, 260 m above the sea at La Crête, serves La Table Créole, with venison curry or wild boar salmi among the main courses, for MUR 2,250 a person including VAT."
+   ]
+  },
+  {
+   "title": "Fish and seafood",
+   "paragraphs": [
+    "Fish and seafood fill Mauritian menus. Octopus turns up curried, in a salad or in rougaille, the Creole tomato sauce, and street stalls sell octopus rougaille in a roll. Fish comes curried, as vindaye in its mustard-seed and vinegar sauce, or grilled: at Sunset Garden in Flic en Flac a grilled fish fillet with lemon sauce costs MUR 625. Smoked marlin is often served with palm heart salad; at L'Alchimiste in Chamarel the palm heart salad with smoked marlin costs MUR 1,025, and Pomme d'Amour in Grand Baie serves an octopus salad for MUR 235.",
+    "Ciguatera, an illness caused by eating fish that have accumulated ciguatoxins in their flesh, is a health risk in Mauritius. The toxins are not destroyed by cooking or freezing; the [health and safety guide](mauritius/health-and-safety-mauritius) covers the symptoms and food and water hygiene."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "What a meal costs, tips and vegetarian eating",
+   "paragraphs": [
+    "Lunch, from noon to 15:00, is the main meal out, and many restaurants offer a good-value set lunch; dinner runs from about 19:00 to 22:00. Chilli is the one surprise on many plates, so ask for it mild when you order.",
+    "A day of eating costs about MUR 380 per person on street food, about MUR 1,750 in sit-down restaurants and about MUR 3,900 with a set lunch and a hotel dinner. Each total covers two meals and two drinks, with breakfast at your hotel, and is priced from menus read on 1 December 2026 (the dholl puri price is from October 2025, the Coral dinner menu from July 2026):",
+    "| Level | Meals | Drinks | Day per person |\n|---|---|---|---|\n| Street food | A pair of dholl puri from a Port Louis stall, MUR 40 to MUR 50; prawn curry with rice at New Ravinale, Port Louis, MUR 250 | A fruit juice MUR 45 and a soft drink MUR 40 | About MUR 380 |\n| Restaurants | Lunch at L'Alchimiste, Chamarel: chicken and shrimp curry, MUR 850; prawn and chicken curry with rice at Sunset Garden, Flic en Flac, MUR 650 | Two soft drinks at about MUR 125 each | About MUR 1,750 |\n| Set lunch and hotel dinner | La Table Créole at Le Chamarel Restaurant, MUR 2,250; dinner at Coral, Lagoon Attitude, north coast: white fish carpaccio MUR 400, grilled fish MUR 575 and fruit dessert MUR 225, plus 10% service | Two Phoenix beers at about MUR 175 each | About MUR 3,900 |",
+    "At the Attitude hotels, the Mauritian dish of the day at lunch costs MUR 500. Tips are not mandatory but are welcome; some high-end restaurants add a 10–15% service charge, so check the bill first. Vegetarians eat well: the split-pea street snacks and farata with vegetable curry are meat-free, and the Attitude lunch menu has a vegetarian local dish of the day at MUR 480. Our [money guide](mauritius/money-mauritius) covers cards, cash and ATMs."
    ],
    "asOf": "2026-12-01"
   }
@@ -59,19 +82,27 @@
  "faqs": [
   {
    "q": "What is the first dish to try in Mauritius?",
-   "a": "Dholl puri, a split-pea flatbread served with curry or tomato sauce and pickles."
+   "a": "Dholl puri: a thin flatbread filled with ground yellow split peas, served with curry, tomato sauce, pickles and chilli paste, usually eaten in pairs."
   },
   {
-   "q": "What is rougaille served with?",
-   "a": "Rice or farata, a soft flatbread; street stalls also serve octopus rougaille in a roll or with chapati."
+   "q": "How much does street food cost in Mauritius?",
+   "a": "In Port Louis a dholl puri cost MUR 20 to MUR 25 from street vendors in October 2025. A day of street food with two drinks comes to about MUR 380 per person; a day in sit-down restaurants about MUR 1,750."
   },
   {
    "q": "Where is the best street food?",
-   "a": "Port Louis has the most stalls, including at the Central Market."
+   "a": "Port Louis at lunchtime: the Central Market (Monday to Saturday from 05:00 or 05:30 to 18:00, Sundays until noon), Rue Bourbon and Chinatown. Outside the capital, the market at Centre de Flacq on Wednesdays and Sundays and the stands beside Flic en Flac beach."
   },
   {
-   "q": "Should I avoid seafood?",
-   "a": "Germany's Foreign Office advises against eating sea fish and seafood in Mauritius."
+   "q": "What is the difference between rougaille and vindaye?",
+   "a": "Rougaille is a thick Creole tomato sauce cooked with fish, sausages, eggs or octopus; vindaye is a sharp mustard-seed, turmeric and vinegar sauce, usually with fish."
+  },
+  {
+   "q": "Is it safe to eat seafood in Mauritius?",
+   "a": "Ciguatera, an illness caused by eating fish that have accumulated ciguatoxins in their flesh, is a health risk in Mauritius. The toxins survive cooking and freezing; the health and safety guide covers the symptoms."
+  },
+  {
+   "q": "Do you tip in Mauritian restaurants?",
+   "a": "Tips are not mandatory but are welcome. Some high-end restaurants add a 10–15% service charge, so check the bill before you leave a tip."
   }
  ],
  "airport": {
@@ -79,102 +110,233 @@
   "name": "Sir Seewoosagur Ramgoolam International Airport",
   "address": "Plaine Magnien, Mauritius"
  },
- "offers": [],
  "related": [
-  "first-trip-mauritius",
   "port-louis",
   "grand-baie-and-the-north",
-  "health-and-safety-mauritius",
-  "money-mauritius"
+  "chamarel-and-black-river-gorges",
+  "flic-en-flac-and-the-west",
+  "health-and-safety-mauritius"
  ],
  "publishedAt": "2026-12-01",
  "modifiedAt": "2026-12-01",
  "sources": [
   {
-   "label": "Air Mauritius · A culinary tour of Mauritius",
+   "label": "Government of Mauritius · Explore Mauritius, Mauritian cuisine",
+   "url": "https://govmu.org/EN/Pages/exploremauritius.aspx",
+   "supports": "French, Indian, Chinese and African roots of Mauritian cuisine; dhollpuri and roti among the favourite foods; biryani of Mughal origin prepared by the Muslim community; fried noodles and rice; rougaille served with achards, dhals and rice; daube; a pair of dhollpuri with alouda or tamarind juice.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Air Mauritius · Sweet and spicy: a culinary tour of Mauritius",
    "url": "https://my.airmauritius.com/en/blog/food-culture/sweet-and-spicy-a-culinary-tour-of-mauritius",
-   "supports": "Dholl puri with curry and chilli paste, gateaux piments, boulettes, biryani, rougaille with fish, sausages or eggs and farata, and alouda as a basil-seed drink; Port Louis as the street-food centre.",
+   "supports": "Port Louis as the place to start for street food; dholl puri with curry and chilli paste; gateaux piments and samosas; boulettes in broth; biryani with lamb, chicken or fish; vindaye with fish, mustard and vinegar; cari poule and cari poisson; rougaille with fish, sausages or eggs, with rice or farata; alouda; kulfi, a rich creamy ice cream; Glasson Rapé, shaved ice drenched in syrup; Napolitan, two soft buttery shortbread cookies filled with strawberry jam and covered with sugar icing, served at festivals and family gatherings.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Rough Guides · Eating and drinking in Mauritius",
    "url": "https://www.roughguides.com/destinations/africa/mauritius/food-drink",
-   "supports": "Dholl puri with tomato sauce and pickles, mines frites as often the cheapest restaurant dish, Port Louis stalls for mines frites and boulettes, octopus rougaille with chapati, rice or a roll, alouda and where to look for it, lunch as the main meal out.",
+   "supports": "Croissants, dholl puri and bol renversé in one day; vindaye with turmeric and mustard seeds; octopus curry and smoked marlin with palm heart salad; daube, venison and wild boar; mines frites often the cheapest dish; bol renversé with a fried egg; lunch as the main meal out; restaurant hours noon to 3pm and 7 to 10pm; set lunches; few evening restaurants outside Flic en Flac, Grand Baie and Port Louis; street food in towns, markets and beside some public beaches, in glass cases on bicycles and motorcycles; Port Louis stalls for mines frites and boulettes; octopus rougaille with chapati, rice or in a roll; pineapple in a bag with tamarind and chilli, fresh coconut juice; alooda in Port Louis market; Bois Chéri and Corson tea; Phoenix the most popular beer, named after the town where it is produced; rum arrangé; tables d'hôtes with a fixed-price multi-course lunch, most of them in Chamarel. The domaines of Saint Aubin and Château Labourdonnais praised for their agricultural rums.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Taste · Street food in Port Louis",
+   "label": "Woolworths TASTE · 5 street foods to try in Port Louis",
    "url": "https://taste.co.za/5-street-foods-to-try-in-port-louis-mauritius/",
-   "supports": "A queue of locals at Ramsahye Maraz Palace for dholl puri and farata; sugar cane juice at the Central Market.",
+   "supports": "A long line of locals outside Ramsahye Maraz Palace for dholl puri and farata with vegetarian tamarind curry; spice level chosen when ordering; Mister CHU in Chinatown since 1942 with sesame balls filled with pineapple and nuts; boulettes of chicken, cheese and chayote in clear broth at B Don B Snack; pineapple with chilli salt and sugar cane juice mixed with citrus and guava at Coco Cabbanna in the Central Market.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Lonely Planet France · Où manger à l'île Maurice",
    "url": "https://www.lonelyplanet.fr/article/ou-manger-lile-maurice",
-   "supports": "Street snacks including mine frite from vendors; local canteen meals from about Rs 100 per person; mineral water sold everywhere.",
+   "supports": "Street snacks for a few tens of rupees, sold in small towns and beside public beaches; a local canteen meal for barely MUR 100 per person and gastronomic set menus above MUR 900; chilli as the one thing to ask about.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Combien-coute.net · Restaurant meal price in Mauritius",
-   "url": "https://www.combien-coute.net/restaurant/ile-maurice/",
-   "supports": "Average restaurant meal of Rs 301 per person, from Numbeo data, updated 1 December 2026.",
+   "label": "L'Express (Port Louis), via allAfrica · Les consommateurs digèrent mal la hausse des prix (7 October 2025)",
+   "url": "https://fr.allafrica.com/stories/202510070474.html",
+   "supports": "From 1 October 2025 roti and dholl puri prices rose at several outlets because of the cost of split peas; in Port Louis one vendor kept MUR 20, another raised from MUR 20 to MUR 25.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Auswärtiges Amt · Mauritius Sicherheit",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "Advice to avoid sea fish and seafood, meat of unclear origin and raw animal products; ciguatera named as fish poisoning; diarrhoea from poor water, food and hand hygiene.",
+   "label": "La Rhumerie de Chamarel · guided tour",
+   "url": "https://www.rhumeriedechamarel.com/en/la-visite-guidee/",
+   "supports": "Guided visit past the stills and cellars with a tasting of the house rums; MUR 800 per person; Monday to Saturday 9:30 a.m. to 4:30 p.m.; closed on Sundays.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "TravelHealthPro · Mauritius",
    "url": "https://travelhealthpro.org.uk/country/145/mauritius",
-   "supports": "All travellers should take care with personal, food and water hygiene; hepatitis A is spread through contaminated food and water.",
+   "supports": "Hepatitis A spreads through contaminated food and water; all travellers should take care with food and water hygiene.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Attitude Hotels · lunch menu (2025)",
+   "url": "https://hotels-attitude.com/menu/wp-content/uploads/2021/09/Lunch-A-la-carte-2025-EN-V1.pdf",
+   "supports": "Lunch 12:30 to 14:30; local dish of the day MUR 500; vegetarian local dish of the day MUR 480.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City Council of Port Louis · Markets and fairs",
+   "url": "https://mccpl.mu/?p=257",
+   "supports": "Central Market working hours: Mondays to Saturdays 05.00 to 18.00 (summer) and 05.30 to 18.00 (winter); Sundays and public holidays 05.00 or 05.30 to 12.00.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Port Louis market",
+   "url": "https://mauritiusnow.com/blog/things-to-do/port-louis-market/",
+   "supports": "Central Market, also called Bazaar Port Louis; fruit and vegetable stalls; street-food kiosks with samosas and dholl puri, sweet pastries and alouda; next to Chinatown.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Chinatown in Port Louis",
+   "url": "https://mauritiusnow.com/blog/things-to-do/chinatown-in-port-louis/",
+   "supports": "Chinatown around Royal Road, near the waterfront and the Central Market; Chinese cakes and dim sum.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap · Ramsahye Maraz Palace",
+   "url": "https://www.openstreetmap.org/node/4875889118",
+   "supports": "Ramsahye Maraz Palace on Rue Bourbon, Port Louis.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap · B Don B",
+   "url": "https://www.openstreetmap.org/node/2168993870",
+   "supports": "B Don B on Léoville l'Homme Street, Chinatown, Port Louis.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Central Flacq Market",
+   "url": "https://mauritiusnow.com/blog/things-to-do/central-flacq-market/",
+   "supports": "Central Flacq (Centre de Flacq) market: largest outdoor market in Mauritius; street food, souvenirs and clothing; Wednesdays and Sundays the best days, when all stalls are open.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Grand Baie",
+   "url": "https://mauritiusnow.com/blog/things-to-do/grand-baie/",
+   "supports": "Around 50 cafes and restaurants along the bay and the coastal road to Pereybère; beach clubs and bars.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Flic en Flac beach",
+   "url": "https://mauritiusnow.com/blog/things-to-do/flic-en-flac/",
+   "supports": "Street food stands near Flic en Flac beach.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · useful tips",
+   "url": "https://mauritiusnow.com/useful-tips/",
+   "supports": "Tips not mandatory but welcome; some high-end restaurants add a 10-15% service charge.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "ECDC · Facts about ciguatera fish poisoning",
+   "url": "https://www.ecdc.europa.eu/en/infectious-disease-topics/ciguatera-fish-poisoning/facts-ciguatera-fish-poisoning",
+   "supports": "Ciguatera poisoning is caused by eating fish that have accumulated ciguatoxins in their flesh; endemic in the Indian Ocean; the toxins are not destroyed by cooking or freezing.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ordermanzer · New Ravinale, Port Louis (menu)",
+   "url": "https://www.ordermanzer.mu/en/restaurant/102/new-ravinale/",
+   "supports": "Corner of Léoville L'Homme and Rue Bourbon, Port Louis; prawn curry MUR 200; white rice MUR 50; soft drink MUR 40; fruit juice MUR 45 (menu read 1 December 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ordermanzer · Sunset Garden, Flic en Flac (menu)",
+   "url": "https://www.ordermanzer.mu/en/restaurant/48/sunset-garden/",
+   "supports": "Klondike Road, Flic en Flac; Mauritian prawns and chicken in curry with plain rice, tomato chutney and pulses MUR 650; grilled fish fillet with lemon sauce MUR 625 (menu read 1 December 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ordermanzer · Pomme D'amour Restaurant, Grand Baie (menu)",
+   "url": "https://www.ordermanzer.mu/en/restaurant/53/pomme-damour-restaurant/",
+   "supports": "Royal Road, Grand Baie; prawn rougaille (rougaille de crevettes) MUR 375; octopus salad MUR 235; octopus in creole tomato sauce and smoked marlin salad on the menu (menu read 1 December 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "La Rhumerie de Chamarel · L'Alchimiste menu",
+   "url": "https://www.rhumeriedechamarel.com/en/menu/",
+   "supports": "Chicken and shrimps curry with coconut milk, pickles, lentils and rice MUR 850; palm heart salad with smoked marlin MUR 1,025; soft drinks MUR 125; Phoenix beer MUR 175 (menu read 1 December 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Le Chamarel Restaurant · La Table Créole menu",
+   "url": "https://cdn.bfldr.com/NTN55KGB/as/xmmcb72883jp6qfq827hxwq/LCR_TABLE_CREOLE",
+   "supports": "Set lunch MUR 2,250 per person, prices in Mauritian rupees including 15% VAT; venison curry and wild boar salmi among the main courses.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Le Chamarel Restaurant",
+   "url": "https://lechamarelrestaurant.com/",
+   "supports": "La Crête, Main Road, Chamarel; 260 metres above sea level; Creole cuisine; La Table Créole menu.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Attitude Hotels · Coral à la carte dinner menu (July 2026)",
+   "url": "https://hotels-attitude.com/menu/wp-content/uploads/2022/06/LA-Coral-Dinner-Jul-2026-EN-V1-2.pdf",
+   "supports": "Coral à la carte dinner: white fish carpaccio MUR 400; grilled fish with sweet potato purée MUR 575; exotic fresh fruits dessert MUR 225; prices in Mauritian rupees including 15% government tax and excluding 10% discretionary service.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Attitude Hotels · Lagoon Attitude",
+   "url": "https://hotels-attitude.com/en/lagoon-attitude/",
+   "supports": "Four-star adults-only hotel facing Anse la Raie on Mauritius' north coast; restaurants include Kot Nou and Coral, for seafood.",
    "checkedOn": "2026-12-01"
   }
  ],
  "review": {
   "status": "drafted",
   "notes": [
-   "No Mauritian tourism-authority or venue menu page could be used: tourism-mauritius.mu pages returned nothing, mautourco.com returned 403, and no stall or restaurant has its own page. Dishes rest on the Air Mauritius blog and Rough Guides (published guides), plus a Taste magazine walking-tour article for Ramsahye Maraz Palace.",
-   "Prices are a Lonely Planet France line (canteen meal from about Rs 100, undated page) and a Numbeo-based average (Rs 301, updated 1 December 2026); no dated menu was found, so no dish price is given.",
-   "'Chinatown' and 'Central Market' stall locations come from Rough Guides, Taste and search snippets; Alouda Pillay stall (search snippets only) is not named. Hours and stall locations are not stated.",
-   "Vindaye is left out: Air Mauritius calls it a curry, Rough Guides a deep-fried fish. Germany's seafood advice is the strictest of the four governments read; UK, Canada and France pages were not found to carry the same line (Canada and France pages were read only for sea safety).",
-   "Food photos: see photo approvals."
+   "M3 rework 2026-12-01 (took over from the first writer). Every source re-opened on 2026-12-01. No Mauritian tourism-authority food page could be used (tourism-mauritius.mu returned nothing); the government's Explore Mauritius cuisine text is the official anchor, with Air Mauritius, Rough Guides, Lonely Planet France and TASTE for dishes and named places. The Numbeo-based average (combien-coute.net) was dropped as an aggregator.",
+   "Prices: the dholl puri price (MUR 20 to MUR 25, Port Louis) is from an L'Express article of 7 October 2025, read on allAfrica (the rest of the article is behind a subscription); the canteen 'about MUR 100' and 'above MUR 900' lines are Lonely Planet France's (undated); the hotel dish of the day (MUR 500, vegetarian MUR 480) is from Attitude's 2025 lunch menu PDF, which replaces the 2024 Kot Nou menu. No street stall publishes a price list; restaurant prices come from menus read on 1 December 2026. A 2025 consumer-association survey (roti MUR 15 to MUR 25) was seen on allAfrica but the page did not load a second time, so it is not used.",
+   "Named places (Ramsahye Maraz Palace, B Don B Snack, Mister CHU, Coco Cabbanna) rest on the TASTE article of a sponsored street-food walk; none has its own page or published hours. Ramsahye Maraz Palace (Rue Bourbon) and B Don B (Léoville l'Homme Street, Chinatown) are placed by their OpenStreetMap nodes; Mister CHU and Coco Cabbanna have no map entry, so only 'Chinatown' and 'in the Central Market' (TASTE) are given. Alouda stall names seen only in search snippets are not used.",
+   "Photos: dholl puri at Blue Bay, samosas at Pamplemousses, a bol renversé, the Central Market gate in Port Louis and a snack van at Flic en Flac (Commons titles and categories place each in Mauritius). Coordinator: festivals/food keywords may need a fifth entry if the check asks; the Port Louis link resolves once port-louis is written.",
+   "Not added: gato patate (no source read), a Mahébourg market day (MTPA's Mahébourg page now redirects to the museum page; Lonely Planet's page returned only navigation). Day-of-eating total (about MUR 150) is the sum of the guide's own street and canteen prices.",
+   "Blind score 8.0 (2026-12-01); fixed: priced day of eating in three levels, Central Market hours (City Council) and street locations for the named stalls, new section on eating outside Port Louis (Grand Baie, Flic en Flac, Central Flacq, Chamarel tables d'hôtes), sweets paragraph, seafood section reduced to one ciguatera line plus the health link, food-box lines now all sourced (Chinatown street via OpenStreetMap, octopus roll and Phoenix town via Rough Guides), 2024 Kot Nou price replaced by Attitude's 2025 lunch menu, tipping and vegetarian lines, double 'ask' removed.",
+   "Ciguatera: the edition line, worded from the ECDC factsheet ('fish that have accumulated ciguatoxins in their flesh'), identical to health-and-safety-mauritius; Germany's page is no longer cited here.",
+   "Day totals: street = 2 dholl puri (MUR 40-50, L'Express Oct 2025) + New Ravinale prawn curry MUR 200 + rice MUR 50 + juice MUR 45 + soft drink MUR 40 = MUR 375-385; restaurants = L'Alchimiste MUR 850 + Sunset Garden MUR 650 + two soft drinks at L'Alchimiste's MUR 125 (Sunset Garden's menu lists no drinks) = MUR 1,750; set menus = MUR 2,250 + 'more than MUR 900' (Lonely Planet France, undated) + two Phoenix at L'Alchimiste's MUR 175 = from about MUR 3,500. Ordermanzer menus (a delivery platform) carry no date, so they are dated by the day read. New Ravinale lists no biryani price now, so prawn curry is used.",
+   "Blind score 2 8.2 (2026-12-01); fixed: three all-in day totals per person in a table (lunch, dinner, two drinks) from menus on the route; one named place and dish for Grand Baie (Pomme d'Amour), Flic en Flac (Sunset Garden) and Chamarel (Le Chamarel Restaurant), Port Louis added to the evening list; seafood section now describes the dishes and places first, then the edition ciguatera line (ECDC wording, same as health-and-safety); 'Rs' replaced by 'MUR' in every supports line; the hotel-group name taken out of the sentence.",
+   "Round 3: tipping kept as the MTPA useful-tips page states it ('Tips are not mandatory in Mauritius but are welcome based on your appreciation'); first-trip-mauritius says 'Tipping is not expected', which the source does not say, so first-trip may want this wording. The Coral dinner menu also states prices exclude 10% discretionary service. Evenings line now matches where-to-stay ('outside Grand Baie and Flic en Flac the hotel is often where dinner happens'). Ordermanzer pages show no opening hours, so the table columns are 'Meals' rather than lunch and dinner; only L'Alchimiste (lunch) and Coral (dinner) state the meal. Top level: 2,250 + 400 + 575 + 225 + 10% service on 1,200 (120) + 2 x 175 = MUR 3,920. Lagoon Attitude is adults-only; the page does not say whether non-guests may book Coral.",
+   "Blind score 3 8.4 (2026-12-01); fixed: top-level dinner now Coral at Lagoon Attitude from its July 2026 dinner menu; day totals in the answer box in place of the canteen line; evenings line aligned with where-to-stay; market named Centre de Flacq; seafood section moved before costs; hotel lunch line made a plain fact; one rum line on Saint Aubin and Château Labourdonnais; tipping kept to the MTPA wording."
   ]
  },
- "photos": [],
+ "photos": [
+  "food-mauritius-1",
+  "food-mauritius-2",
+  "food-mauritius-3",
+  "food-mauritius-4",
+  "food-mauritius-5"
+ ],
  "foodSection": 2,
  "food": [
   {
    "name": "Dholl puri",
-   "description": "A soft flatbread filled with yellow split peas, served with curry or tomato sauce, pickles and chilli paste.",
-   "whereToLook": "Street stalls in Port Louis, such as Ramsahye Maraz Palace.",
-   "mealPlan": "A lunch snack."
+   "description": "A thin flatbread filled with ground yellow split peas, folded round curry, tomato sauce, pickles and chilli paste.",
+   "whereToLook": "Ramsahye Maraz Palace on Rue Bourbon, Port Louis, where locals queue at lunchtime.",
+   "mealPlan": "Order a pair for lunch."
   },
   {
    "name": "Gateaux piments",
-   "description": "Small fried split-pea cakes with chilli.",
-   "whereToLook": "Street snack stalls in Port Louis.",
-   "mealPlan": "A snack beside a dholl puri."
+   "description": "Small fried split-pea fritters with chilli.",
+   "whereToLook": "Glass-cased snack stalls in Port Louis and beside the public beaches.",
+   "mealPlan": "A snack with the dholl puri."
   },
   {
-   "name": "Mine frite",
-   "description": "Chinese-influenced fried noodles.",
-   "whereToLook": "Port Louis has the most mine frite stalls.",
-   "mealPlan": "Often the cheapest dish on a restaurant menu."
+   "name": "Boulettes",
+   "description": "Steamed dumplings of chicken, fish, cheese or chayote in a clear broth.",
+   "whereToLook": "B Don B Snack on Léoville l'Homme Street, in Port Louis's Chinatown.",
+   "mealPlan": "A light lunch or a starter."
   },
   {
    "name": "Rougaille",
-   "description": "A Creole tomato stew made with fish, sausages, eggs or octopus.",
-   "whereToLook": "Served with rice or farata; street stalls sell octopus rougaille in a roll or with chapati.",
-   "mealPlan": "A lunch or dinner main."
+   "description": "A thick, tangy Creole tomato sauce cooked with fish, sausages, eggs or octopus, served with rice or farata and achards.",
+   "whereToLook": "Local restaurants across the island; at street stalls, octopus rougaille also comes in a roll.",
+   "mealPlan": "A dinner main."
   },
   {
    "name": "Alouda",
-   "description": "A milky, jelly-like drink made with basil seeds and agar, coloured pink or green.",
-   "whereToLook": "Port Louis market.",
-   "mealPlan": "A drink after lunch."
+   "description": "Cold milk with basil seeds and agar jelly, coloured pink or green.",
+   "whereToLook": "The street-food kiosks of Port Louis Central Market.",
+   "mealPlan": "A cold drink after lunch."
   }
  ]
 }

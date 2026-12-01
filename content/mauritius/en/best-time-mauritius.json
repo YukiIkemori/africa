@@ -3,19 +3,20 @@
  "kind": "planning",
  "region": "",
  "name": "Best time to visit Mauritius",
- "title": "When to visit Mauritius: dry months, cyclone season and the wetter coasts",
- "description": "Compare monthly rain on the west, south-east and central plateau, see when the official cyclone season runs and what the 2026-2027 summer outlook expects.",
- "intro": "Mauritius has no bad month for the beach, but it has a wet, hot and cyclone-prone half of the year and a cooler, drier half. Which half you pick matters most on the south-east coast and the central plateau, where it rains far more than around Port Louis.",
- "answer": "For the driest weather, travel between June and November. Port Louis, on the north-west coast, averages 15 to 24 mm of rain a month in those months, against 160 mm in February. The official cyclone season runs from 1 November to 15 May, and the hottest, most humid weather falls between December and April. The central plateau stays wetter than the coast all year: Vacoas averages 400 mm in February and still 63 mm in October.",
- "duration": "Any length; the month matters more than the number of nights",
- "base": "Around Port Louis, the north and the west for the driest beach weather; the south-east and the plateau are wetter",
- "season": "Dry and cooler from June to November; hot, humid and wetter from December to April; cyclone season 1 November to 15 May.",
- "searchIntent": "Find the best month to visit Mauritius, compare rainfall by coast and see when the cyclone season runs.",
+ "title": "Best time to visit Mauritius: rain, wind, whales and cyclone season",
+ "description": "Rain by region and month, the windy months for kitesurfing, humpback whale season, sea temperatures, the busiest hotel months and the cyclone season in Mauritius.",
+ "intro": "Mauritius has no bad month for the beach, but it has a hot, wet and cyclone-prone half of the year and a cooler, drier, windier half. Which half suits you depends on what you came for: calm lagoons and warm sea, trade winds for kitesurfing, humpback whales off the west coast, or dry trails on the plateau.",
+ "answer": "For dry beach days, stay on the west or north-west coast between June and November, when the west gets under 30 mm of rain a month. Book Christmas and New Year first, then September to November, when 78 to 82% of hotel rooms were taken in 2025. Every guest aged 12 and over pays a tourist fee of EUR 3 per night. A two-hour group kitesurf lesson at Le Morne costs MUR 4,500. The cyclone season runs from 1 November to 15 May.",
+ "duration": "A week or more for a beach stay; the month matters more than the number of nights",
+ "base": "The west and north-west coasts for the driest beach weather; Le Morne on the south-west tip for kitesurfing; the east for a big lagoon with a breeze most of the year",
+ "season": "Summer November to April, winter June to September, with May and October as the transition months; driest from June to November on the west and north-west coasts; cyclone season 1 November to 15 May.",
+ "searchIntent": "Find the best month to visit Mauritius: rain by coast, wind and kitesurf season, whale season, sea temperature, busy hotel months and the cyclone season.",
  "keywords": [
   "Best time to visit Mauritius",
   "Mauritius weather by month",
   "Mauritius cyclone season",
-  "Mauritius dry season"
+  "Mauritius whale season",
+  "Mauritius kitesurfing season"
  ],
  "province": "Mauritius",
  "airport": {
@@ -27,41 +28,53 @@
   {
    "title": "June to November is the dry stretch",
    "paragraphs": [
-    "The Mauritius Meteorological Services describe two seasons: a warm, humid summer from November to April and a cooler, drier winter from June to September, with October and May as the transition months. October is the driest month on average and February and March the wettest. Island-wide, the mean temperature is 24.7°C in summer and 20.4°C in winter, so the gap between seasons is small.",
-    "At Port Louis the gap shows in the daily range: a typical July day reaches 26.7°C and falls to 19.3°C at night, while February reaches 31.4°C and stays at 24.0°C overnight. Port Louis records 3 to 5 rain days a month from June to November and 6 to 10 from December to April. Winter also brings more sun to the coast than to the plateau: the coast gets above 7.5 hours of bright sunshine a day, the Central Plateau around 5.0."
+    "Mauritius has two seasons: a warm, humid summer from November to April and a relatively cool, dry winter from June to September, with May and October as the transition months. October is the driest month on average, and February and March are the wettest. Island-wide, the mean temperature is 24.7°C in summer and 20.4°C in winter, only 4.3°C apart.",
+    "At Port Louis the gap shows in the daily range: a typical July day reaches 26.7°C and falls to 19.3°C at night, while February reaches 31.4°C and stays at 24.0°C overnight. Port Louis records 3 to 5 rain days a month from June to November and 6 to 10 from December to April. Winter also brings more sun to the coast than to the plateau: the coast gets above 7.5 hours of bright sunshine a day, the central plateau around 5.0.",
+    "On the west and north-west coasts the dry stretch runs from June to November. November is already a warm summer month, but its rain stays low there, 24 mm at Port Louis and 26 mm at Medine, and it opens the cyclone season."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Rain by month and coast",
+   "title": "Month by month: sea, wind, whales and busy hotels",
    "paragraphs": [
-    "The table gives average monthly rain in millimetres at three stations of the Meteorological Services: Port Louis on the north-west coast, Plaisance beside the airport in the south-east, and Vacoas on the central plateau.",
-    "| Month | Port Louis | Plaisance | Vacoas |\n|---|---:|---:|---:|\n| Jan | 131 | 237 | 292 |\n| Feb | 160 | 267 | 400 |\n| Mar | 83 | 203 | 247 |\n| Apr | 87 | 211 | 210 |\n| May | 48 | 153 | 120 |\n| Jun | 24 | 95 | 96 |\n| Jul | 18 | 100 | 114 |\n| Aug | 19 | 88 | 119 |\n| Sep | 17 | 60 | 73 |\n| Oct | 15 | 60 | 63 |\n| Nov | 24 | 77 | 65 |\n| Dec | 85 | 172 | 197 |",
-    "The figures cover 1971 to 2000. The pattern is plain: Port Louis is the driest of the three in every month, while the airport in the south-east gets 60 to 100 mm even from June to November and 14 to 16 rain days a month from June to August. No station covers Grand Baie or Flic en Flac, so Port Louis is the nearest guide to the north and west; if dry beach days matter most, base yourself there rather than in the south-east."
+    "| Months | Weather | Sea and wind | On and in the water | Hotels | Main festivals (2027) |\n|---|---|---|---|---|---|\n| December to February | Hottest and most humid; rain rises from December and peaks in February | Sea 26 to 30°C; calm mornings with little wind | Diving season, which runs from November to April | December: 78% of rooms full and the most visitors of the year (161,440 in 2025); January: 70%; February: 66% | Christmas and New Year; Thaipoosam Cavadee 22 January; Abolition of Slavery 1 February; Chinese Spring Festival 6 February |\n| March and April | Still hot and humid; on the west coast about half the rain of February | Sea still 26 to 30°C, warmed through the summer | Kitesurf season opens in April | 66% full in March, 75% in April (2025) | Maha Shivaratree 6 March, with the roads to Grand Bassin busy in the days before; Eid-ul-Fitr 10 March, set by the moon; Independence and Republic Day 12 March |\n| May and June | May is the transition month; winter starts in June and rain falls away on the west coast | Sea 22 to 25°C from May; the breeze picks up | Cooler hiking weather from May; kitesurfing | 74% full in May, 67% in June (2025) | Labour Day 1 May |\n| July and August | Coolest months; dry on the west coast, still showery on the plateau | August is the windiest month at Medine and Plaisance, July at Fuel | Kitesurfing; humpback whales arrive in July | 73 to 76% full (2025) | None |\n| September and October | Driest months: September at Medine (13 mm), October island-wide; October is the transition back to summer | Wind easing; sea still 22 to 25°C | Humpback whales; kitesurfing; the best months for plateau walks begin | 78% full (2025) | Ganesh Chaturthi 5 September (Monday 6 September also off); Père Laval pilgrimage 8 and 9 September; Divali (Diwali) 29 October |\n| November | Dry on the west coast; the first summer month and the start of the cyclone season | Sea warming again into the summer range of 26 to 30°C | Diving season opens; last month of the humpback and kitesurf seasons | Fullest month: 82% of rooms in 2025 | All Saints' Day 1 November; Arrival of Indentured Labourers 2 November |",
+    "The table lists the main festivals; the [festivals guide](mauritius/festivals-and-events-mauritius) has every 2027 public holiday.",
+    "Summer days start with blazing sunshine and barely any wind on most mornings, the best time for a lagoon swim; rain tends to come in the afternoon, and most showers pass quickly before the sun returns.",
+    "Winter days are milder, around 23°C, with a breeze that makes a jumper welcome in the evening, and the beaches are quieter. Of the weather stations, the west (Medine) and the south-east (Plaisance, by the airport) record the highest winter winds, and Le Morne on the south-west tip is the kitesurfing centre. Along the south coast the waves break on volcanic cliffs, while the east coast has a huge, clear lagoon with a cooling breeze for most of the year but several times the west's winter rain.",
+    "Christmas and New Year draw many of December's visitors, and resorts put on their own dinners and fireworks, so book those weeks first. The months with the widest choice of rooms are February, March and June, when 66 to 67% of hotel rooms were taken in 2025, against 78 to 82% from September to December. Our [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the bases and their rates."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Rain by month and region",
+   "paragraphs": [
+    "Average monthly rain in millimetres (1971-2000 normals) at Port Louis and at the five stations that stand for the regions of the island:",
+    "| Month | Port Louis | Medine (west) | Pamplemousses (north) | Fuel (east) | Plaisance, south-east (the airport) | Vacoas (centre) |\n|---|---:|---:|---:|---:|---:|---:|\n| Jan | 131 | 153 | 206 | 261 | 237 | 292 |\n| Feb | 160 | 182 | 240 | 334 | 267 | 400 |\n| Mar | 83 | 86 | 159 | 231 | 203 | 247 |\n| Apr | 87 | 88 | 158 | 240 | 211 | 210 |\n| May | 48 | 43 | 99 | 168 | 153 | 120 |\n| Jun | 24 | 29 | 68 | 104 | 95 | 96 |\n| Jul | 18 | 15 | 73 | 103 | 100 | 114 |\n| Aug | 19 | 15 | 75 | 105 | 88 | 119 |\n| Sep | 17 | 13 | 46 | 70 | 60 | 73 |\n| Oct | 15 | 17 | 48 | 62 | 60 | 63 |\n| Nov | 24 | 26 | 50 | 82 | 77 | 65 |\n| Dec | 85 | 116 | 128 | 202 | 172 | 197 |",
+    "The west coast is the driest part of the island: Medine gets 13 to 29 mm a month from June to November, with only 2 to 4 rain days a month. The east and south-east coasts stay showery even in winter, with 60 to 105 mm a month at Fuel and Plaisance from June to November and 14 to 16 rain days a month at both from June to August. If dry beach days matter most, base yourself on the west or north-west coast."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Cyclone season runs from November to May",
    "paragraphs": [
-    "The Meteorological Services put the official cyclone season from 1 November to 15 May, the period when tropical cyclones are most likely to form. Storms can form outside it, and a named storm does not necessarily hit Mauritius. The UK and Germany also give the season as November to May.",
-    "Warnings are issued in four classes. Class I comes 36 to 48 hours before gusts of 120 km/h, class III about six hours of daylight before, and class IV when those gusts are being recorded. During a cyclone you are not allowed to leave your accommodation, and car insurance often becomes invalid, so a hire car is no use then. Cyclones and torrential rain can also cause floods and landslides that disrupt roads and travel, and heavy swell from a storm near the island can reach the shores. Our [transport guide](mauritius/transport-mauritius) covers cars and transfers."
+    "The official cyclone season runs from 1 November to 15 May, the period when tropical cyclones are most likely to form. Storms can form outside it, and a named storm does not necessarily hit Mauritius. If you travel in these months, book rooms you can cancel and leave a spare day before your flight home.",
+    "Warnings are issued in four classes. Class I comes 36 to 48 hours before gusts of 120 km/h, class II about 12 hours of daylight before, class III about six hours of daylight before, and class IV when those gusts are being recorded. During a cyclone you are not allowed to leave your accommodation, and car insurance often becomes invalid, so a hire car is no use then. Cyclones and torrential rain can also cause floods and landslides that disrupt roads and travel, and heavy swell from a storm near the island can reach the shores. Our [transport guide](mauritius/transport-mauritius) covers cars and transfers."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "The 2026-2027 summer outlook",
+   "title": "Summer 2026-2027: hotter and drier than usual",
    "paragraphs": [
-    "For the 2026-2027 summer, the Meteorological Services expect temperatures above normal, with daytime highs around 36°C on the western coasts on some days. Prolonged high humidity and light winds between December 2026 and March 2027 could make conditions oppressive. Rain is expected to start in the last week of November 2026 and to total about 1,100 mm, 80% of the long-term mean. They expect five to seven named storms over the south-west Indian Ocean basin, and say these will not necessarily affect the islands directly. The outlook may be updated, so the Meteorological Services’ site has the current version."
+    "Summer 2026-2027 is forecast to be hotter and drier than normal, with a very strong El Niño under way. Temperatures are expected to run above normal, with daytime highs around 36°C on the western coasts on some days, and prolonged high humidity and light winds between December 2026 and March 2027 could make conditions oppressive. The summer rains were forecast to start in the last week of November 2026 and to total about 1,100 mm, 80% of the long-term mean. Five to seven named storms are expected over the south-west Indian Ocean basin; the first, Agueda, was named on 20 October 2026."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Match the month to the outing",
    "paragraphs": [
-    "Walks on the central plateau and in the Black River Gorges are the outings that suffer most from the weather. Vacoas, the plateau station, has 10 to 18 rain days a month all year and cools to a typical night low of 15.1°C in August, so pack a layer and a rain jacket even in winter. The coast stays warm: Port Louis never falls below 19.1°C at night on average.",
-    "Chamarel Seven Coloured Earth opens 08:30 to 17:30 from October to May, with the last ticket at 17:00, and 08:30 to 17:00 from June to September, including Sundays and public holidays. Our [Chamarel guide](mauritius/chamarel-and-black-river-gorges) has the access details.",
-    "Dolphin watching for a fee is only allowed between 06:00 and noon, and swimming with dolphins only between 06:00 and 09:00, in every month, so book the early boat. Our [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) covers the west-coast trips. For festival dates and public holidays that fill hotels, see the [festivals guide](mauritius/festivals-and-events-mauritius)."
+    "For walks on the central plateau and in the Black River Gorges, choose September to November. Vacoas, the plateau station, has 10 to 13 rain days a month then, against 17 to 18 in July and August, and the cooler months from May onwards make the climbs easier. Nights on the plateau fall to a typical 15.1°C in August, so pack a layer and a rain jacket. Our [Chamarel guide](mauritius/chamarel-and-black-river-gorges) covers the trails and viewpoints.",
+    "For kitesurfing, the season runs from April to November, with the steadiest wind from May to October and the strongest in July and August. Le Morne on the south-west tip is the most popular spot: its kite lagoon gets 15 to 30 knots from the south-east, with flat water for learners and big swells beyond the reef, and our [Le Morne guide](mauritius/le-morne) covers the schools. For diving and snorkelling, the summer months from November to April are the most popular, when the water is calm and warm over the island's 100 or so dive sites.",
+    "Humpback whales pass Mauritius from July to November, mostly off the west coast, and sperm whales can be seen all year. Paid whale and dolphin watching is only allowed between 06:00 and noon, and swimming with dolphins only between 06:00 and 09:00, so book the early boat; our [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) covers the west-coast trips and the rules on the water."
    ],
    "asOf": "2026-12-01"
   }
@@ -69,41 +82,50 @@
  "faqs": [
   {
    "q": "Which month is driest in Mauritius?",
-   "a": "October on average: the Meteorological Services call it the driest month, and Port Louis averages 15 mm of rain in it."
+   "a": "October is the driest month island-wide, with 15 mm of rain at Port Louis. On the west coast September is drier still, with 13 mm at Medine, against 182 mm there in February."
   },
   {
    "q": "When does the cyclone season start and end?",
    "a": "The official season runs from 1 November to 15 May. Storms can form outside those dates."
   },
   {
-   "q": "Which coast is driest?",
-   "a": "Of the three stations, Port Louis on the north-west coast. At Plaisance in the south-east the same months get several times as much rain."
+   "q": "When is the best time for kitesurfing and whale watching?",
+   "a": "Kitesurfing from April to November, humpback whales from July to November."
+  },
+  {
+   "q": "Where is it windiest in winter?",
+   "a": "The west and the south-east record the highest winter winds, and Le Morne on the south-west tip is the kitesurfing centre."
+  },
+  {
+   "q": "When is it cheapest to go?",
+   "a": "February, March and June are the quietest months, with 66 to 67% of hotel rooms taken in 2025 and the widest choice of rooms. The fullest were September to December, at 78 to 82%, with Christmas and New Year drawing many of December's visitors."
   },
   {
    "q": "Is Mauritius cold in winter?",
-   "a": "Not on the coast: Port Louis averages 26.7°C by day and 19.3°C at night in July. The plateau is cooler, with a typical July night low of 15.3°C at Vacoas."
+   "a": "Not on the coast: Port Louis averages 26.7°C by day and 19.3°C at night in July. The plateau is cooler, with a typical August night low of 15.1°C at Vacoas."
   }
  ],
  "offers": [],
  "related": [
   "first-trip-mauritius",
-  "transport-mauritius",
   "where-to-stay-mauritius",
+  "le-morne",
+  "flic-en-flac-and-the-west",
   "festivals-and-events-mauritius"
  ],
  "publishedAt": "2026-12-01",
  "modifiedAt": "2026-12-01",
  "photos": [
   "best-time-mauritius-1",
+  "best-time-mauritius-5",
   "best-time-mauritius-2",
-  "best-time-mauritius-3",
-  "best-time-mauritius-4"
+  "best-time-mauritius-3"
  ],
  "sources": [
   {
    "label": "Mauritius Meteorological Services, climate of Mauritius",
    "url": "https://metservice.intnet.mu/climate-services/climate-of-mauritius.php",
-   "supports": "Summer November to April and winter June to September, October and May as transition months, mean summer 24.7°C and winter 20.4°C, wettest months February and March, driest month October, sunshine on the coast and the Central Plateau.",
+   "supports": "Summer November to April and winter June to September, October and May as transition months; mean summer 24.7°C and winter 20.4°C, 4.3°C apart; wettest months February and March, driest month October; sunshine on the coast and the Central Plateau; Medine, Pamplemousses, Fuel, Plaisance and Vacoas represent the West, North, East, South and Centre.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -121,54 +143,161 @@
   {
    "label": "WMO World Weather Information Service, Vacoas",
    "url": "https://worldweather.wmo.int/en/json/1220_en.json",
-   "supports": "Monthly temperature, rain days and rainfall for Vacoas; rainfall 1971 to 2000.",
+   "supports": "Monthly rain days and rainfall for Vacoas; rainfall 1971 to 2000.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Mauritius Meteorological Services, seasonal outlook 2026-2027",
    "url": "http://metservice.intnet.mu/climate-services/seasonal-climate-forecast.php",
-   "supports": "Official cyclone season 1 November to 15 May; the 2026-2027 summer outlook for temperature, humidity, rainfall and named storms; storms not necessarily affecting the islands; heavy swells and storm surge from nearby cyclones (dated 27 October 2026).",
+   "supports": "Summer 1 November to 30 April; official cyclone season 1 November to 15 May; the 2026-2027 outlook: very strong El Niño, above-normal temperatures up to about 36°C on the western coasts, high humidity and light winds December 2026 to March 2027, onset of rain in the last week of November 2026, about 1,100 mm (80% of LTM), five to seven named storms, storm Agueda named 20 October 2026, storms not necessarily affecting the islands, heavy swells from nearby cyclones.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Mauritius Meteorological Services, cyclone warning system",
    "url": "http://metservice.intnet.mu/tropical-cyclone/warning-system.php",
-   "supports": "Cyclone warning classes I to IV, their timing before gusts of 120 km/h.",
+   "supports": "Cyclone warning classes I to IV and their timing before gusts of 120 km/h (class I 36 to 48 hours, class II 12 hours of daylight, class III 6 hours of daylight, class IV when gusts are recorded).",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK FCDO, Mauritius safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "Cyclone season November to May; no leaving accommodation during a cyclone and car insurance often invalid.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt, Mauritius Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "Cyclones mainly from November to May, with floods, landslides and disruption to infrastructure and travel.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Chamarel Seven Coloured Earth, FAQ",
-   "url": "https://www.chamarel7colouredearth.com/faq",
-   "supports": "Opening hours October to May and June to September, last ticket purchase, open on Sundays and public holidays.",
+   "supports": "During a cyclone you are not allowed to leave your accommodation and car insurance often becomes invalid; landslides during cyclones and torrential rain.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Tourism Authority (Dolphin and Whale Watching) Regulations 2012",
    "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
-   "supports": "Paid dolphin and whale watching only from 06.00 hours to noon; with swimming with dolphins only 06.00 to 09.00.",
+   "supports": "Paid dolphin and whale watching only from 06.00 hours to noon; trips with swimming with dolphins only 06.00 to 09.00.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, climate summary West (Medine)",
+   "url": "https://metservice.intnet.mu/pdfs/West.pdf",
+   "supports": "Medine (representative of the West) monthly rainfall 1971-2000 (12.5 to 29.0 mm June to November, 12.5 mm in September), rain days, mean wind speed (15.2 to 17.1 km/h June to September, 7.6 to 9.5 km/h November to April); its windiest month is August.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, climate summary North (Pamplemousses)",
+   "url": "https://metservice.intnet.mu/pdfs/North.pdf",
+   "supports": "Pamplemousses monthly rainfall 1971-2000.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, climate summary East (Fuel)",
+   "url": "https://metservice.intnet.mu/pdfs/East.pdf",
+   "supports": "Fuel (representative of the East) monthly rainfall 1971-2000, rain days, mean wind speed 10.8 to 12.3 km/h June to September, highest in July (12.3 km/h).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, climate summary South (Plaisance)",
+   "url": "https://metservice.intnet.mu/pdfs/South.pdf",
+   "supports": "Plaisance (representative of the South; beside the airport in the south-east) mean wind speed by month (15.2 km/h in August, 9.5 km/h February to April) and rain days.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, climate summary Centre (Vacoas)",
+   "url": "https://metservice.intnet.mu/pdfs/Centre.pdf",
+   "supports": "Vacoas rain days over 1 mm (10 to 13 September to November, 17 to 18 July and August) and mean minimum 15.1°C in August, the lowest month.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, Mauritius weather",
+   "url": "https://mauritiusnow.com/mauritius-weather/",
+   "supports": "Water temperature 26-30°C in summer (November to April) and 22-25°C in winter (May to October); calm summer mornings with barely any wind; April less rain and warm sea; diving most popular November to April, around 100 dive sites; many guests for Christmas and New Year; hiking more pleasant May to October; kitesurf season April to November, breeze picks up in winter around the east and south coasts, July and August windiest, Le Morne most popular spot. Summer mornings with blazing sunshine and barely any wind, possible afternoon rain; a daily microclimate in which rain usually passes quickly and overcast skies soon turn to sunshine; winter daytime temperatures around 23°C, a bit windy, a jumper for the evenings; beaches quieter in winter.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, whale watching",
+   "url": "https://mauritiusnow.com/blog/things-to-do/whalewatching/",
+   "supports": "Whale spotting especially along the west coast; sperm whales year-round; humpback whales migrate through from July to November.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Statistics Mauritius, International travel and tourism, January to September 2026",
+   "url": "https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1966/Tourism_Jan-Sep26_271126.pdf",
+   "supports": "Tourist arrivals by month 2024-2026 (December 2025: 161,440, the highest month); hotel room occupancy by month 2025 (February and March 66%, April 75%, June 67%, July 73%, August 76%, September, October and December 78%, November 82%).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Revenue Authority, notice to tourists",
+   "url": "https://www.mra.mu/download/NoticeTourists061025.pdf",
+   "supports": "Tourist fee of EUR 3 per night from 1 October 2025 for each tourist aged 12 and above in tourist accommodation, collected by the accommodation.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, festivals in Mauritius",
+   "url": "https://mauritiusnow.com/blog/things-to-do/festivals-in-mauritius/",
+   "supports": "Many hotels and resorts hold New Year's Eve dinners and their own fireworks.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, kitesurfing in Mauritius",
+   "url": "https://mauritiusnow.com/blog/things-to-do/kitesurfing-in-mauritius/",
+   "supports": "Strong and consistent trade winds in the south, especially between April and November; One Eye at Pointe du Morne among the most famous kitesurfing areas.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Le Morne Kite School, about us",
+   "url": "https://www.lemorne-kiteschool.com/about-us.html",
+   "supports": "Kite Lagoon at Le Morne: best winds May to October, 15 to 30 knots from the south-east.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, east Mauritius",
+   "url": "https://mauritiusnow.com/mauritius-map/east-mauritius/",
+   "supports": "A huge lagoon with clear water and a cooling breeze for most of the year.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, west Mauritius",
+   "url": "https://mauritiusnow.com/mauritius-map/west-mauritius/",
+   "supports": "Le Morne a kitesurfing hotspot with flat lagoons, easy waves and big swells, strong consistent trade winds.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority, south coast",
+   "url": "https://mauritiusnow.com/south-coast-mauritius/",
+   "supports": "The south coast is wild and rugged, with waves crashing against volcanic rock cliffs.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Le Morne Kite School, cours et tarifs",
+   "url": "https://www.lemorne-kiteschool.com/cours.html",
+   "supports": "Prices for the season 1 July 2026 to 30 June 2027: two-hour group kitesurf lesson MUR 4,500 per person.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Prime Minister's Office, Mauritius · Cabinet highlights, 28 August 2026",
+   "url": "https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2028%20August%20%202026.pdf",
+   "supports": "The list of public holidays for 2027 (Thaipoosam Cavadee 22 January, Chinese Spring Festival 6 February, Maha Shivaratree 6 March, Eid-Ul-Fitr 10 March subject to the moon, Labour Day 1 May, Ganesh Chaturthi 5 September, Divali 29 October, All Saints Day 1 November, Arrival of Indentured Labourers 2 November, Christmas 25 December).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "allAfrica (L'Express) · Père Laval pilgrimage 2025",
+   "url": "https://fr.allafrica.com/stories/202509090399.html",
+   "supports": "Every year on 8 and 9 September Mauritians travel to Sainte-Croix to honour Père Laval.",
    "checkedOn": "2026-12-01"
   }
  ],
  "review": {
   "status": "drafted",
   "notes": [
-   "Could not open: tourismmauritius.mu (proxy 502). No official source for sea temperature or seasonal wind direction was found, so the guide gives neither. The plan asked to match coast winds: this is a gap for the coordinator, and the remark in country.json that the east takes the trade winds is unsourced.",
-   "Rain figures are 1971-2000 station normals; the WMO temperature and rain-day normals state no period. Station locations (Port Louis north-west coast, Plaisance beside the airport, Vacoas on the plateau) come from the research file, not from the WMO data. No station exists for Grand Baie, Flic en Flac or Le Morne; Port Louis stands in for the north and west.",
-   "France gives the cyclone season as November to April; the guide follows the Meteorological Services (1 November to 15 May) and says the UK and Germany give November to May. Canada's page does not mention the cyclone season in the text read, so it is not cited.",
-   "The 2026-2027 outlook (dated 27 October 2026) may be updated by the Meteorological Services; the page says so. It is the only dated forecast in the guide.",
-   "Germany's page also reports October 2026 unrest and a curfew that ended 19 October 2026; not mentioned here because it does not change the choice of month (see transport-mauritius)."
+   "Blind score 7.5 (2026-12-01); fixed: added a month-by-month section (sea temperature, wind by station, kitesurf and humpback seasons, hotel occupancy and arrivals), answer now gives what to book first, occupancy and the EUR 3 tourist fee, rain table extended to the five regional stations of the Meteorological Services, S5 now pairs months with outings (Chamarel hours dropped), source-led sentences rewritten, 'may be updated' line cut, November made the shoulder month.",
+   "Blind score 2 8.0 (2026-12-01); fixed: repeats cut (occupancy now in the table plus one figure in the answer, cancellable rooms once in the cyclone section, storm caveat once, no restated sea temperatures), wind advice now follows the station data (west and south windiest in winter), kite season aligned (April to November, steadiest May to October, strongest July and August), per-coast winter and summer conditions added, November worded as part of the June to November dry stretch to match first-trip and mauritius-10-days, cyclone class II added, rain-table lead-in shortened.",
+   "Blind score 3 8.0 (2026-12-01); fixed: driest-month, quietest-month and transition-month contradictions resolved against the tables (October driest island-wide, September at Medine; June 67% no longer called the quietest; May and October named as transitions), every superlative checked against the tables, answer now leads with the base for dry days, whale and kite months and a second price (Le Morne Kite School two-hour group lesson MUR 4,500), December occupancy (78%) given, sperm whales moved out of the December row, station labels Medine west, Fuel east, Plaisance south-east (the airport), wind limited to what the station data show, aerial Flic en Flac photo replaced by a kitesurfing photo.",
+   "Blind score 4 8.0 (2026-12-01); fixed: the 2026 rain-onset forecast now appears once, in S4, in the past tense; 'windiest' limited to the stations that show it (August at Medine and Plaisance, July at Fuel); one plateau night low (Vacoas 15.1°C in August) in S5 and the FAQ; wind and rain sentences now lead with the coast; kite season written in full once (S5), months only elsewhere; 'paid in Mauritian rupee' aside removed from the answer (now '4,500 Mauritian rupees (MUR 4,500)'); January occupancy (70%) added. first-trip's April to December window left to the coordinator.",
+   "Blind score 5 8.2 (2026-12-01); fixed: diving (November to April), hiking (cooler from May, best plateau months from September) and November wording made consistent (edition sentence: June to November is the driest and coolest stretch; November is also the first summer month), sea step smoothed, festival and holiday column added to the month table (2027 Cabinet list), answer cut to three sentences with 'MUR 4,500', descriptive lines per season added from the tourism authority's weather page.",
+   "Blind score 6 8.3 (2026-12-01); fixed: wind now leads with Le Morne Kite School's figure (best May to October, 15 to 30 knots from the south-east) and keeps one station line without km/h; 'when is it cheapest' answered from occupancy and named holiday periods only (no rates); month-table column renamed 'Main festivals (2027)' with 1 February, 12 March and Monday 6 September added and a line pointing to the full list; answer lightened to base, book-first, two prices and cyclone dates; S1 split into summer days, winter by coast and hotels. European and Réunion school-holiday demand is not on any official page read and is left out.",
+   "Blind score 7 8.4 (2026-12-01); fixed: season split written once from the Meteorological Services page (edition sentence), 'coolest' and 'north' removed from the November line (now west and north-west, warm summer month), 'every coast' changed to 'most mornings', kite line in full only in S5 and whale line in full only in S5 (months only elsewhere; duration trimmed), answer split into separate decisions without the 'busiest' claim. The sunshine figures (coast above 7.5 h, plateau about 5.0 h) are the page's winter figures, as the guide states.",
+   "Sea temperature, the kitesurf season, the windier east and south coasts and the humpback season come from the Mauritius Tourism Promotion Authority (mauritiusnow.com), the official tourism promotion body; the Meteorological Services publish no sea temperature. The authority counts winter as May to October and calls September to November the driest months; the guide follows the Meteorological Services (winter June to September, October driest) for climate and uses the authority's May to October grouping only for sea temperature.",
+   "Wind figures are mean wind speeds from the Meteorological Services' regional climate tables (no period stated for wind). The guide follows the station data: winter wind is highest at Medine (west, 15.2 to 17.1 km/h June to September) and Plaisance (south, 15.2 km/h in August), gentler at Fuel (east). The tourism authority's lines that the breeze picks up 'particularly around the east and south coasts' and that west-coast beaches are 'more sheltered' are not used, because the station data do not support them.",
+   "Not found on any official or operator page read: diving visibility by month, peak and low hotel rates by season, European school-holiday or Easter demand. The guide uses Statistics Mauritius occupancy and arrivals for busy months instead and gives no seasonal rate.",
+   "Could not open: tourismmauritius.mu (proxy 502). The 2026-2027 outlook (dated 27 October 2026) may be updated by the Meteorological Services. France gives the cyclone season as November to April; the guide follows the Meteorological Services.",
+   "Rain figures are 1971-2000 normals; Port Louis, Plaisance and Vacoas from the WMO service (data from the Meteorological Services), Medine, Pamplemousses and Fuel from the Meteorological Services' regional tables, rounded to the nearest millimetre (half up). Station locations for Port Louis and Plaisance come from the research file.",
+   "Germany's page reports October 2026 unrest and a curfew that ended 19 October 2026; not mentioned here because it does not change the choice of month (see transport-mauritius).",
+   "Kite season wording shared with le-morne: April to November (Mauritius Tourism Promotion Authority, kitesurfing and weather pages), steadiest May to October at 15 to 30 knots (Le Morne Kite School), strongest in July and August (authority's weather page).",
+   "Coordinator: the Cabinet highlights of 2 October 2026 record the temporary closure of Section 2 of Le Morne Brabant Mountain for safety reasons; le-morne may need to reflect it.",
+   "best-time-mauritius-4 (aerial Flic en Flac) is no longer used by the article but stays in photos.json; photos.py has no remove command, and the ledger is not edited by hand."
   ]
  }
 }

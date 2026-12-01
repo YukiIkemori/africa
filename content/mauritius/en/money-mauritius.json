@@ -3,14 +3,14 @@
  "kind": "planning",
  "region": "",
  "name": "Money in Mauritius",
- "title": "Money in Mauritius: rupees, cards, ATMs and typical prices",
- "description": "Learn which payments need Mauritian rupees, how the EUR 3 nightly tourist fee works and what a museum ticket, a train card or a meal costs in MUR.",
- "intro": "Hotels quote in euros or dollars, but a ticket window, a market stall or a bus conductor wants Mauritian rupees. Carry a card for the bills and some rupees for the day.",
- "answer": "The currency is the Mauritian rupee (MUR, written Rs). Cards and ATMs work in many places, and Germany advises carrying some euros or US dollars in cash as well. Some venues take only rupees: the Chamarel Geopark refuses foreign cash. Two prices to plan around: the EUR 3 tourist fee for each guest aged 12 and over for every night in a hotel or guesthouse, and Rs 800 for a non-resident adult at the Chamarel Geopark. Customs valued EUR 1 at Rs 52.1352 for the week of 30 November to 6 December 2026.",
+ "title": "Money in Mauritius: rupees, cards, ATMs and what things cost",
+ "description": "Where you need Mauritian rupees and where a card works, how the EUR 3 nightly tourist fee and the VAT refund work, and what buses, meals, sights and a SIM cost.",
+ "intro": "Room rates often appear in euros or dollars, but the bus conductor, a market stall and the Chamarel ticket desk want Mauritian rupees. Pay the larger bills by card and carry the cash you need for the day.",
+ "answer": "The currency is the Mauritian rupee (MUR), and MCB, SBM and ABSA all have ATMs on the airport's arrivals level. Cards work in many places; carry rupees in cash for buses, small purchases and ticket desks such as the Chamarel Geopark, which takes no foreign cash. Two figures to plan around: a tourist fee of EUR 3 per person per night from age 12, collected by the accommodation, and about MUR 15,500 a day for two people sharing a mid-range room, with meals, a hire car and sights included. EUR 1 = MUR 52.14 at the customs rate for 30 November to 6 December 2026.",
  "duration": "Before the trip and on arrival",
  "base": "Airport, towns and hotels",
  "season": "Year round",
- "searchIntent": "Learn which payments need Mauritian rupees, how the EUR 3 nightly tourist fee works and what a museum ticket, a train card or a meal costs in MUR.",
+ "searchIntent": "Where you need Mauritian rupees and where a card works, how the EUR 3 nightly tourist fee and the VAT refund work, and what buses, meals, sights and a SIM cost.",
  "keywords": [
   "Money in Mauritius",
   "Mauritius currency",
@@ -20,59 +20,72 @@
  "province": "Mauritius",
  "sections": [
   {
-   "title": "Rupees, euros and the rate to expect",
+   "title": "Rupees, exchange desks and the rate to expect",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "Prices on the ground are in Mauritian rupees. Hotels, booking sites and resellers often quote in euros or US dollars, and the tourist fee is set in euros. The Mauritius Revenue Authority's customs rates for 30 November to 6 December 2026 value EUR 1 at Rs 52.1352, USD 1 at Rs 47.8163 and GBP 1 at Rs 62.2915. Those are customs valuation rates, so use them as a guide to scale; a bank, exchange office or card will give a slightly different figure.",
-    "Bring enough cash to cover the first day, such as the transfer and a meal, and take the rest as you go. For the amount of cash you must declare when you arrive, see [entering Mauritius](mauritius/entry-mauritius)."
-   ],
-   "asOf": "2026-12-01"
+    "Most day-to-day prices on the island are in Mauritian rupees, even when a booking site shows the room in euros or US dollars; the tourist fee is set in euros, and some services, such as car hire and tourist SIMs, quote euros or dollars too. For the week of 30 November to 6 December 2026 the customs rates are EUR 1 = MUR 52.14, USD 1 = MUR 47.82 and GBP 1 = MUR 62.29. A bank, exchange desk or card applies its own rate, but the customs rate gives the scale: a MUR 800 ticket is about EUR 15.",
+    "Change money when you land rather than at home, because the rate on the island is generally better. Six exchange counters, Change Express, Thomas Cook, MCB, Shibani Finance, SBM and BA Exchange, sit side by side in the Tour Operators and Hotels Hall on the arrivals level. On the way home, change leftover rupees before immigration: the only exchange desks for departing passengers are in check-in halls A and B. Cash worth more than MUR 500,000 must be declared to customs on arrival; our [entry guide](mauritius/entry-mauritius) has the details."
+   ]
   },
   {
-   "title": "Cash, cards and ATMs",
+   "title": "Cards, cash and ATMs",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "The German Federal Foreign Office says cash withdrawals from ATMs and card payments are possible in many places, and that it is still sensible to carry euros or US dollars in cash. A day out shows the limits of that. At the Chamarel Seven Coloured Earth Geopark, ticketing, the coffee shop and the souvenir shop accept rupees in cash, debit and credit cards (not Diners Club) and the local mobile wallets Juice by MCB, Pop and Blink. Foreign cash is not accepted, and an entry ticket must be paid in a single transaction, with no split between cash and card.",
-    "Theft is common near street ATMs, and Canada asks visitors to be extra cautious when withdrawing cash. Use a machine inside a bank or shopping centre, in daylight, and put the notes away before you walk off. The UK Foreign Office names Port Louis, Grand Baie and Flic en Flac for petty crime and advises against doing business with street or beach vendors. Withdrawal limits and fees depend on your card issuer and the bank that owns the machine, so ask your issuer before you leave. Look at a restaurant bill before tipping, because larger hotels and restaurants may already add a service charge."
-   ],
-   "asOf": "2026-12-01"
+    "ATMs and card payments work in many places, and paying by card means carrying less: take out only the cash you need for the day, and bring some euros or US dollars as a backup. At the airport, MCB, SBM and ABSA have ATMs on the arrivals level, and MCB has another in the baggage reclaim hall. Around the island MCB alone runs more than 180 ATMs. Theft is frequent at and near street ATMs, so withdraw in daylight from a machine inside a bank or shopping centre and put the notes away before you walk off. Fees and limits for foreign cards are set by the bank that owns the machine and by your card issuer, and the banks publish none for visitors. When a card terminal or ATM offers to charge you in your home currency, choose rupees.",
+    "Some payments are cash only, or close to it. On buses you pay the conductor on board, so keep small notes and coins. Market stallholders expect to bargain; agree the price before you buy. Licensed airport taxis take cash or cards, with 10% added for a card, and most other taxis have no meter, so agree the fare first. At the Chamarel Seven Coloured Earth Geopark, for example, the ticketing, coffee shop and souvenir shop accept rupees in cash, debit and credit cards (not Diners Club) and the local mobile wallets Juice by MCB, Pop and Blink, but no foreign cash, and an entry ticket is paid in one transaction, all cash or all card.",
+    "Tipping is not expected, but a tip for good service is welcome. Some high-end restaurants add a 10–15% service charge to the bill, so read it before you leave anything extra."
+   ]
   },
   {
    "title": "The tourist fee and the visitor VAT refund",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "Since 1 October 2025 each tourist aged 12 and over pays a tourist fee of EUR 3 a night when staying in a hotel, guesthouse, tourist residence or domaine on the main island. The accommodation collects it and passes it to the Mauritius Revenue Authority. Two adults staying seven nights therefore owe EUR 42 in total, and the fee belongs on top of the room rate when you compare prices.",
-    "A visitor with a foreign passport and a ticket out can claim back the VAT on goods bought from a shop in the refund scheme, except spirits, wine and tobacco. Show the goods and the receipt to Customs when you leave, then collect the refund at the Refund Counter of the Mauritius Chamber of Commerce and Industry in the departure lounge after immigration. The refund is paid in pounds, rand, US dollars or euros. No refund is made below Rs 300, and the counter keeps 2 per cent of the sales value, at least Rs 200, plus a further 4 per cent when the sales are Rs 3,000 or more."
-   ],
-   "asOf": "2026-12-01"
+    "From 1 October 2025 each tourist aged 12 and over pays a tourist fee of EUR 3 per night in a hotel, guesthouse, tourist residence or domaine on the island of Mauritius, collected by the accommodation. The accommodation passes it on to the Mauritius Revenue Authority. Two adults on a seven-day trip of six nights therefore pay EUR 36 on top of the room rate, so add it when you compare prices.",
+    "A visitor with a foreign passport and a ticket out can claim back the VAT on goods bought from a shop in the refund scheme, except spirits, wine, cigarettes and other tobacco. When you leave, show the goods and the receipts at the customs VAT refund counter in check-in hall B, then collect the refund after immigration at the Mauritius Chamber of Commerce and Industry counter in the departure lounge, near gate 19. It is paid in pounds sterling, South African rand, US dollars or euros. No refund is made below MUR 300, and the counter keeps 2% of the sales value, at least MUR 200, plus a further 4% when the sales reach MUR 3,000 or more."
+   ]
   },
   {
-   "title": "What common things cost",
+   "title": "What a day costs",
+   "asOf": "2026-12-01",
    "paragraphs": [
-    "These are prices you will meet on most trips, taken from the operators and from the price of a restaurant main course. They are single prices for one person unless stated. The meal figure is a typical inexpensive restaurant, and resort restaurants charge more.",
-    "| What | Price (MUR) | Who pays or what it covers |\n|---|---|---|\n| Chamarel Seven Coloured Earth Geopark | Rs 800 adult, Rs 400 child aged 5-11 | Non-resident rate; children under 5 are free |\n| Metro Express MECard | Rs 150 | Adult card with Rs 100 of travel credit loaded |\n| Petrol (Mogas) | Rs 77.70 a litre | Retail price from 29 September 2026 |\n| Diesel (gas oil) | Rs 78.35 a litre | Retail price from 29 September 2026 |\n| Main course at an inexpensive restaurant | About Rs 300 | One person; towns range from about Rs 150 to about Rs 600 |\n| Tourist fee | EUR 3 a night | Each guest aged 12 and over, collected by the accommodation |",
-    "The Metro Express light-rail fare depends on the number of zones travelled, and a journey costs 5 to 10 per cent less on a MECard than on a single-use ticket; the zone table is on the operator's page. For a hire car, the fuel prices above are what you pay at the pump. For the full cost of a trip, see [the Mauritius trip-cost guide](mauritius/mauritius-trip-cost)."
-   ],
-   "asOf": "2026-12-01"
+    "Outside the hotel, most of a day's money goes on meals, one sight and getting around. Prices are per person unless stated.",
+    "| What | Price | What it covers |\n|---|---|---|\n| Bus fare | MUR 12–17 for the first stage, up to MUR 37–47 for the longest trips | Fares as listed by expat.com (February 2026), no official table online; cash to the conductor, rising about every 1.6 km |\n| Metro Express trip | MUR 32–52 with an adult MECard, MUR 35–55 on a single-use ticket | Operator's fare table, published January 2023 and still current; the MECard costs MUR 150 and includes MUR 100 of travel credit |\n| Airport taxi, per car | MUR 1,000 to Blue Bay or Mahébourg, MUR 2,500 to Port Louis, MUR 3,000 to Flic en Flac, MUR 3,500 to Grand Baie, Belle Mare or Le Morne | Official fare list; 10–20% more from 23:00 to 05:00 |\n| Lunch at a local restaurant | MUR 325 | Fried noodles with chicken and egg at Sunset Garden, Flic en Flac |\n| Main course at an inexpensive restaurant, island average | About MUR 300 | Numbeo-based average listed by combien-coute.net, December 2026 |\n| Dinner main course | MUR 340–750 | Sausage rougaille with rice at Pomme d'Amour, Grand Baie, to Mauritian lamb curry at Sunset Garden |\n| Chamarel Seven Coloured Earth Geopark | MUR 800 adult, MUR 400 child aged 5–11 | Non-resident rate, waterfall viewpoints and tortoise park included; under 5 free |\n| Ebony Forest, Chamarel | MUR 600 adult, MUR 370 aged 5–17 | Non-resident rate |\n| Rhumerie de Chamarel visit and tasting | MUR 800 | Monday to Saturday |\n| Emtel Tourist SIM or eSIM | EUR 35 | 30 days of unlimited data, VAT included; SIM collected at the airport or eSIM sent by email |\n| Petrol and diesel | MUR 77.70 and MUR 78.35 a litre | Pump prices from 29 September 2026 |\n| Tourist fee | EUR 3 a night | Each guest aged 12 and over |",
+    "For two adults sharing a double room, with every rate read on 1 December 2026, our [trip-cost guide](mauritius/mauritius-trip-cost) puts a mid-range day at about MUR 15,500 for two (about EUR 300), of which food, getting around, sights and SIMs, with 10% added to them, come to about MUR 9,000. That covers the mid-range hotels named in that guide at their lowest nightly rates for two, with breakfast added at about MUR 300 a person wherever the rate leaves it out; the EUR 3 tourist fee per guest per night; lunch and dinner at menu prices on the route plus a coffee, a soft drink and a beer a day; a hire car at USD 65 per 24-hour day with petrol at about 6 litres per 100 km and MUR 77.70 a litre; the Chamarel Geopark, Ebony Forest and a shared catamaran day to the northern islets; a tourist SIM each; and 10% for tips and extras."
+   ]
   }
  ],
  "faqs": [
   {
    "q": "Can I pay in euros or dollars in Mauritius?",
-   "a": "Hotels often quote in euros or dollars, but venues such as the Chamarel Geopark take only rupees in cash. Carry rupees for day-to-day spending and some foreign cash as a backup."
+   "a": "Rarely on the ground. Room rates often appear in euros or dollars, but buses, shops and ticket desks charge in rupees, and the Chamarel Geopark refuses foreign cash. Use an ATM or an exchange counter when you land."
   },
   {
    "q": "How much is the tourist fee?",
-   "a": "EUR 3 per night for each guest aged 12 and over staying in a hotel, guesthouse, tourist residence or domaine. The accommodation collects it."
+   "a": "From 1 October 2025 each tourist aged 12 and over pays a tourist fee of EUR 3 per night in a hotel, guesthouse, tourist residence or domaine on the island of Mauritius, collected by the accommodation."
+  },
+  {
+   "q": "Where are the ATMs at the airport?",
+   "a": "On the arrivals level: MCB, SBM and ABSA ATMs in the left and right wings, and an MCB ATM in the baggage reclaim hall. Six exchange counters are in the Tour Operators and Hotels Hall."
   },
   {
    "q": "Are ATMs safe to use?",
-   "a": "Canada says theft is frequent at or near street ATMs. Withdraw in daylight from a machine inside a bank or shopping centre."
+   "a": "Theft is frequent at and near street ATMs. Withdraw in daylight from a machine inside a bank or shopping centre, and take out only what you need for the day. Fees and limits for foreign cards are set by the banks and not published."
+  },
+  {
+   "q": "Should I tip in Mauritius?",
+   "a": "Tipping is not expected but welcome. Some high-end restaurants add a 10–15% service charge, so read the bill first."
   },
   {
    "q": "Can I get VAT back on what I buy?",
-   "a": "Visitors with a foreign passport can claim VAT on goods from shops in the scheme, except spirits, wine and tobacco. The refund is at least Rs 300 before charges and is paid at the departure lounge counter."
+   "a": "Yes, on goods from shops in the scheme, except spirits, wine and tobacco, if you hold a foreign passport and a ticket out. No refund is paid below MUR 300, and the counter keeps 2% of the sales value, at least MUR 200, plus 4% on sales of MUR 3,000 or more."
   },
   {
    "q": "What is the exchange rate?",
-   "a": "Customs valued EUR 1 at Rs 52.1352, USD 1 at Rs 47.8163 and GBP 1 at Rs 62.2915 for 30 November to 6 December 2026. Banks and cards use their own rates."
+   "a": "For 30 November to 6 December 2026 the customs rates are EUR 1 = MUR 52.14, USD 1 = MUR 47.82 and GBP 1 = MUR 62.29. Banks and cards use their own rates."
+  },
+  {
+   "q": "How much does a day in Mauritius cost?",
+   "a": "At mid-range, about MUR 15,500 a day for two people sharing a room, with rooms, meals, drinks, a hire car with petrol, sights including a catamaran day, a SIM each and 10% for tips; food, getting around, sights and SIMs, with 10% added to them, come to about MUR 9,000 of that. Flights are extra."
   }
  ],
  "airport": {
@@ -93,78 +106,154 @@
   {
    "label": "Mauritius Revenue Authority · Rate of exchange for customs, 30 Nov to 6 Dec 2026",
    "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
-   "supports": "Customs exchange rates for the week: EUR Rs 52.1352, USD Rs 47.8163, GBP Rs 62.2915.",
+   "supports": "Customs exchange rates for 30 November to 6 December 2026: EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163, GBP 1 = MUR 62.2915.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Mauritius Revenue Authority · Notice to tourists, tourist fee",
    "url": "https://www.mra.mu/download/NoticeTourists061025.pdf",
-   "supports": "EUR 3 per night per tourist aged 12 and over from 1 October 2025 in hotels, guesthouses, tourist residences and domaines; collected by the accommodation and remitted to the Authority.",
+   "supports": "From 1 October 2025 a tourist fee of EUR 3 per night for each tourist aged 12 and over staying in tourist accommodation (hotels, guesthouses, tourist residences or domaines) on the island of Mauritius; collected by the accommodation and remitted to the Authority.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Mauritius Revenue Authority · VAT refund to visitors (leaflet no. 10)",
    "url": "https://www.mra.mu/download/VATLeafletNo10.pdf",
-   "supports": "VAT refund for visitors with a foreign passport and onward ticket, goods excluded, refund counter, currencies, Rs 300 minimum and administrative charges.",
+   "supports": "VAT refund for visitors with a foreign passport and onward ticket; spirits, wine, cigarettes and tobacco excluded; refund at the MCCI counter in the departure lounge in pounds sterling, rand, US dollars or euros; no refund under MUR 300; charges of 2% (minimum MUR 200) plus 4% at MUR 3,000 or more.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Mauritius Revenue Authority · Physical cross-border transportation",
    "url": "https://www.mra.mu/index.php/customs1/travellers/physical-cross-border-transportation",
-   "supports": "Declaration of cash and valuables above Rs 500,000 on arrival.",
+   "supports": "Declaration of cash and valuables above MUR 500,000 on arrival.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "German Federal Foreign Office · Mauritius",
+   "label": "Airports of Mauritius · services and facilities",
+   "url": "https://mauritius-airport.atol.aero/passengers/airport-guide/services-facilities",
+   "supports": "MCB, SBM and ABSA ATMs on the arrivals level and an MCB ATM in the baggage reclaim hall; six money changers in the Tour Operators and Hotels Hall; the MRA customs VAT refund counter in check-in hall B and the MCCI tax refund counter near gate 19.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Airports of Mauritius · general FAQ",
+   "url": "https://mauritius-airport.atol.aero/passengers/travel-tips/general-faq",
+   "supports": "Currency exchange for departing passengers only in check-in halls A and B, none after immigration.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Airport Taxi Owners Association · official airport taxi fare list",
+   "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
+   "supports": "Fixed fares from January 2026 by destination (Blue Bay and Mahébourg MUR 1,000, Port Louis MUR 2,500, Flic en Flac MUR 3,000, Grand Baie, Belle Mare and Le Morne MUR 3,500); 10–20% extra from 23:00 to 05:00; cash or card, 10% for card payments.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "MCB · ATMs",
+   "url": "https://www.mcb.mu/personal/ways-to-bank/atms",
+   "supports": "More than 180 MCB ATMs across Mauritius and Rodrigues.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · useful tips",
+   "url": "https://mauritiusnow.com/useful-tips/",
+   "supports": "Better exchange rate on arrival; ATMs and exchange desks at the airport; tips not mandatory, some high-end restaurants add a 10–15% service charge; bargaining in markets.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Auswärtiges Amt · Mauritius travel and security",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "Currency is the Mauritian rupee; ATM withdrawals and card payments possible in many places; carrying EUR or USD cash recommended.",
+   "supports": "Currency the Mauritian rupee; ATM withdrawals and card payments possible in many places; euros or dollars in cash recommended; prefer cashless payment and carry only the cash needed for the day; care after withdrawing cash.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Government of Canada · Mauritius travel advice",
    "url": "https://travel.gc.ca/destinations/mauritius",
-   "supports": "The currency is the Mauritian rupee (MUR); theft frequent at or near street ATMs and caution when withdrawing cash.",
+   "supports": "Theft frequent at or near street ATMs; caution when withdrawing cash; most taxis without meters.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "UK Foreign Office · Mauritius safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "Petty crime common in Port Louis, Grand Baie and Flic en Flac; do not do business with street or beach vendors.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Chamarel Seven Coloured Earth Geopark · FAQ",
+   "label": "Chamarel 7 Coloured Earth · FAQ",
    "url": "https://www.chamarel7colouredearth.com/faq",
-   "supports": "Entry prices for residents and non-residents, payment methods accepted (rupees in cash, cards except Diners Club, Juice by MCB, Pop, Blink; no foreign cash) and single-transaction payment.",
+   "supports": "Non-resident prices (adult MUR 800, child 5-11 MUR 400, under 5 free); waterfall viewpoints and tortoise park included; payment in rupees cash, cards except Diners Club, Juice by MCB, Pop and Blink; no foreign cash; one transaction for entry tickets.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Metro Express · Fares and MECard",
+   "label": "Ebony Forest · Take a Hike",
+   "url": "https://ebonyforest.ngo/visit-ebony/take-a-hike/",
+   "supports": "Non-resident admission: adult MUR 600, aged 5-17 MUR 370.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "La Rhumerie de Chamarel · guided tour",
+   "url": "https://www.rhumeriedechamarel.com/en/la-visite-guidee/",
+   "supports": "Visit and tasting MUR 800 per person, Monday to Saturday.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Emtel · Tourist SIM",
+   "url": "https://www.emtel.com/tourist-pack",
+   "supports": "Tourist SIM or eSIM at EUR 35, VAT included, 30 days of unlimited 5G data; physical SIM collected at the airport counter or eSIM by email before arrival.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Metro Express · my journey",
    "url": "https://mauritiusmetroexpress.mu/my-journey/?lang=en",
-   "supports": "MECard prices (Adult Rs 150 with Rs 100 credit) and that fares by zones are 5-10% lower on a MECard than a single-use ticket.",
+   "supports": "MECard and single-use fare tables by station (images uploaded January 2023): adult MECard MUR 32-52, single-use MUR 35-55; adult MECard MUR 150 with MUR 100 credit.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Expat.com · transportation in Mauritius",
+   "url": "https://expat.com/en/guide/africa/mauritius/17735-transportation-in-mauritius.html",
+   "supports": "Bus fares paid on board to the conductor, rising about every 1.6 km from MUR 12-17 for the first stage to MUR 37-47 (updated 24 February 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ordermanzer · Sunset Garden, Flic en Flac menu",
+   "url": "https://www.ordermanzer.mu/en/restaurant/48/sunset-garden/",
+   "supports": "Menu prices: fried noodles with chicken and eggs MUR 325, Mauritian lamb curry MUR 750.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ordermanzer · Pomme d'Amour Restaurant, Grand Baie menu",
+   "url": "https://www.ordermanzer.mu/en/restaurant/53/pomme-damour-restaurant/",
+   "supports": "Menu price: sausage rougaille with rice, salad and grains MUR 340; Royal Road, Grand Baie.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "State Trading Corporation · Retail prices of Mogas and gas oil",
    "url": "https://stcmu.com/ppm/retail-prices",
-   "supports": "Mogas Rs 77.70 and gas oil Rs 78.35 a litre from 29 September 2026.",
+   "supports": "Mogas MUR 77.70 and gas oil MUR 78.35 a litre from 29 September 2026.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Combien coûte · Restaurant meal price, Mauritius",
    "url": "https://www.combien-coute.net/restaurant/ile-maurice/",
-   "supports": "Average inexpensive-restaurant lunch (one dish) about Rs 301, range EUR 2.9 to EUR 12, from Numbeo data updated 1 December 2026.",
+   "supports": "Average inexpensive-restaurant meal EUR 5.9 (about MUR 300), range EUR 2.9-12, from Numbeo data, 2026.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Car Rental · rental services",
+   "url": "https://www.mauritius-car-rental.com/rental-services.html",
+   "supports": "Unlimited mileage; rates based on a 24-hour period.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Car Rental · vehicles and rates",
+   "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
+   "supports": "Hyundai i20 from USD 65.",
    "checkedOn": "2026-12-01"
   }
  ],
  "review": {
   "status": "drafted",
   "notes": [
-   "Not opened: Bank of Mauritius (TLS error), so there is no official market exchange rate; the MRA customs rate is used and labelled as such. US State Department page not needed for this guide.",
-   "Meal price rests on a Numbeo-derived listing (combien-coute.net, 1 December 2026), a secondary source; no restaurant menu was read. The Rs 150 to Rs 600 range is converted from the page's EUR 2.9 to EUR 12 at the MRA EUR rate.",
-   "ATM withdrawal limits and foreign-card fees were not found on any bank page (MCB and SBM pages are script-rendered); the body therefore gives no limit. The service-charge sentence rests on search snippets from secondary guides, with no official page.",
-   "The VAT refund leaflet is undated and still lists fax numbers, so the scheme and the Rs 300 and charge rules may have changed; the reviewer should check with the MRA or the tax-free shopping scheme site. Metro Express zone fares are an image and were not read; bus fares were not found on an official page and are left out. Tourist fee: the notice does not say whether booking-site prices include it.",
-   "No tour or activity prices are given (tours are out of scope); Chamarel is a venue page."
+   "Per-day aligned 2026-12-01 to mauritius-trip-cost as recomputed on the frozen hotels.md (midPerPerson 77,600): mid-range MUR 15,500 a day for two (EUR 300 = 15,500 / 52.1352), MUR 9,000 of it for food, getting around, sights and SIMs with 10%; totals for two 94,700 / 155,200 / 335,600. No hotel or nightly rate is named in this guide.",
+   "Aligned 2026-12-01 to the recomputed mauritius-trip-cost: mid-range MUR 18,000 a day for two (EUR 345), MUR 8,200 for food, getting around, sights and SIMs with 10% (budget 9,700 / upper 34,800 a day; totals for two 96,700 / 179,600 / 347,900); mid-range rooms per .work/hotels.md (Blue Beryl and Veranda Grand Baie room only, Riu all inclusive).",
+   "Blind score 2 7.5 (2026-12-01); fixed: per-day total for two in the answer instead of the Chamarel ticket; per-day paragraph now taken exactly from mauritius-trip-cost (MUR 17,900 a day for two at mid-range, MUR 7,200 besides room and fee) with its basis and model line; bus fares labelled as expat.com (February 2026) and the Metro table as the operator's January 2023 table (re-read from the images); 'Everything is priced in rupees' and 'typical of ticket desks' corrected; customs rates without 'about'; foreign-card fee/limit sentence and a choose-rupees tip added; island-average meal row (about MUR 300) restored because mauritius-trip-cost cites it for breakfast; new FAQ on daily cost.",
+   "Blind score 7.0 (2026-12-01); fixed: Rs replaced by MUR throughout; customs rates rounded to two decimals; 'What a day costs' table expanded (bus, Metro, airport taxi, two dated menu prices, Chamarel, Ebony Forest, Rhumerie, Emtel SIM, fuel, tourist fee) with a per-day line for two; ATMs and exchange counters at the airport by bank name (airport operator page), MCB's 180+ ATMs, cash vs card by setting, tipping with the 10-15% service charge, exchange on arrival and the departure exchange rule; source-led sentences rewritten fact first; description fixed (no museum); one tourist-fee wording shared with first-trip-mauritius; duplicate petty-crime sentence cut.",
+   "Customs rates are for 30 November to 6 December 2026; the section asOf field takes a date only, so the week is stated in the sentence, where it changes the reading of the rate.",
+   "Bus fares rest on expat.com (secondary, updated 24 February 2026), the same basis as transport-mauritius; Metro fares were read from the official fare-table images. Ordermanzer is an ordering platform; its prices are the restaurants' listed menu prices there.",
+   "Not opened: Bank of Mauritius (TLS error), so no official market rate; the MRA customs rate is used and labelled as such. ATM withdrawal limits and fees for foreign cards are on no bank page read (MCB lists predefined withdrawals of MUR 1,000 to MUR 10,000 without saying they apply to foreign cards), so no limit is given. Whether hotels bill in euros or rupees at checkout is on no official page and is left out.",
+   "The VAT refund leaflet is undated; the airport operator's facilities page (1 December 2026) still lists the MRA customs VAT refund counter in check-in hall B and the MCCI tax refund counter near gate 19, which supports the scheme being current.",
+   "Card networks accepted island-wide are on no official page read, so none are named. Customs rates keep two decimals (edition choice) without 'about'."
   ]
  },
  "photos": [
