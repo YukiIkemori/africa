@@ -1,0 +1,807 @@
+{
+  "label": {
+    "en": "Browse by theme",
+    "de": "Nach Thema stöbern",
+    "fr": "Explorer par thème",
+    "it": "Esplora per tema",
+    "es": "Explorar por tema",
+    "sv": "Utforska efter tema",
+    "nl": "Ontdek per thema",
+    "da": "Udforsk efter tema",
+    "no": "Utforsk etter tema",
+    "fi": "Selaa teemoittain",
+    "pl": "Przeglądaj według tematu",
+    "pt": "Explorar por tema",
+    "cs": "Procházet podle tématu",
+    "hu": "Böngészés téma szerint",
+    "ro": "Explorează după temă"
+  },
+  "nav": {
+    "en": "Themes",
+    "de": "Themen",
+    "fr": "Thèmes",
+    "it": "Temi",
+    "es": "Temas",
+    "sv": "Teman",
+    "nl": "Thema's",
+    "da": "Temaer",
+    "no": "Temaer",
+    "fi": "Teemat",
+    "pl": "Tematy",
+    "pt": "Temas",
+    "cs": "Témata",
+    "hu": "Témák",
+    "ro": "Teme"
+  },
+  "themes": [
+    {
+      "id": "first-trip",
+      "path": "africa-first-trip-guides",
+      "match": {
+        "prefix": "first-trip-"
+      },
+      "langs": {
+        "en": {
+          "label": "First trip",
+          "title": "First-trip guides to Africa, country by country",
+          "description": "Where to start in each country on a first visit: how long to stay, which places to choose and what to sort out before you fly."
+        },
+        "de": {
+          "label": "Erste Reise",
+          "title": "Erste Reise nach Lateinamerika: Reiseführer Land für Land",
+          "description": "Wo Sie bei einem ersten Besuch in jedem Land beginnen: wie lange Sie bleiben, welche Orte Sie wählen und was Sie vor dem Abflug klären sollten."
+        },
+        "fr": {
+          "label": "Premier voyage",
+          "title": "Premier voyage en Amérique latine : les guides pays par pays",
+          "description": "Par où commencer dans chaque pays lors d’une première visite : combien de temps rester, quels lieux choisir et quoi régler avant de partir."
+        },
+        "it": {
+          "label": "Primo viaggio",
+          "title": "Primo viaggio in America Latina: le guide paese per paese",
+          "description": "Da dove cominciare in ogni paese alla prima visita: quanto fermarsi, quali luoghi scegliere e cosa sistemare prima di partire."
+        },
+        "es": {
+          "label": "Primer viaje",
+          "title": "Primer viaje a América Latina: guías país por país",
+          "description": "Por dónde empezar en cada país en una primera visita: cuánto tiempo quedarse, qué lugares elegir y qué resolver antes de volar."
+        },
+        "sv": {
+          "label": "Första resan",
+          "title": "Första resan till Latinamerika: guider land för land",
+          "description": "Var du ska börja i varje land vid ett första besök: hur länge du ska stanna, vilka platser du ska välja och vad du ska ordna före avresan."
+        },
+        "nl": {
+          "label": "Eerste reis",
+          "title": "Eerste reis naar Latijns-Amerika: gidsen per land",
+          "description": "Waar u in elk land begint bij een eerste bezoek: hoe lang u blijft, welke plaatsen u kiest en wat u vóór vertrek regelt."
+        },
+        "da": {
+          "label": "Første rejse",
+          "title": "Første rejse til Latinamerika: guider land for land",
+          "description": "Hvor du skal starte i hvert land på et første besøg: hvor længe du skal blive, hvilke steder du skal vælge, og hvad du skal ordne før afrejsen."
+        },
+        "no": {
+          "label": "Første reise",
+          "title": "Første reise til Latin-Amerika: guider land for land",
+          "description": "Hvor du bør begynne i hvert land på et første besøk: hvor lenge du bør bli, hvilke steder du bør velge, og hva du må ordne før avreise."
+        },
+        "fi": {
+          "label": "Ensimmäinen matka",
+          "title": "Ensimmäinen matka Latinalaiseen Amerikkaan: oppaat maittain",
+          "description": "Mistä aloittaa kussakin maassa ensimmäisellä käynnillä: kuinka kauan viipyä, mitkä paikat valita ja mitä hoitaa ennen lähtöä."
+        },
+        "pl": {
+          "label": "Pierwsza podróż",
+          "title": "Pierwsza podróż do Ameryki Łacińskiej: przewodniki po krajach",
+          "description": "Od czego zacząć w każdym kraju przy pierwszej wizycie: ile czasu zostać, które miejsca wybrać i co załatwić przed wylotem."
+        },
+        "pt": {
+          "label": "Primeira viagem",
+          "title": "Primeira viagem à América Latina: guias país a país",
+          "description": "Por onde começar em cada país numa primeira visita: quanto tempo ficar, que lugares escolher e o que tratar antes de partir."
+        },
+        "cs": {
+          "label": "První cesta",
+          "title": "První cesta do Latinské Ameriky: průvodci podle zemí",
+          "description": "Kde v každé zemi začít při první návštěvě: jak dlouho zůstat, která místa vybrat a co zařídit před odletem."
+        },
+        "hu": {
+          "label": "Első utazás",
+          "title": "Első utazás Latin-Amerikába: útikalauzok országonként",
+          "description": "Hol érdemes kezdeni az egyes országokban az első látogatáskor: mennyi ideig maradjon, mely helyeket válassza, és mit intézzen el indulás előtt."
+        },
+        "ro": {
+          "label": "Prima călătorie",
+          "title": "Prima călătorie în America Latină: ghiduri pe țări",
+          "description": "De unde să începeți în fiecare țară la o primă vizită: cât să stați, ce locuri să alegeți și ce să rezolvați înainte de plecare."
+        }
+      }
+    },
+    {
+      "id": "itineraries",
+      "path": "africa-itineraries",
+      "match": {
+        "kind": "itineraries"
+      },
+      "langs": {
+        "en": {
+          "label": "Itineraries",
+          "title": "Africa itineraries: day-by-day routes by country",
+          "description": "Day-by-day routes through Southern and East Africa and the Indian Ocean islands, from a week in one country to longer trips, with the transport between each stop."
+        },
+        "de": {
+          "label": "Reiserouten",
+          "title": "Reiserouten für Lateinamerika: Tag für Tag, nach Land",
+          "description": "Tag-für-Tag-Routen durch Südamerika, Mexiko und Mittelamerika, von einer Woche in einem Land bis zu längeren Reisen, mit den Verbindungen zwischen den Stationen."
+        },
+        "fr": {
+          "label": "Itinéraires",
+          "title": "Itinéraires en Amérique latine : jour par jour, pays par pays",
+          "description": "Des itinéraires jour par jour en Amérique du Sud, au Mexique et en Amérique centrale, d’une semaine dans un pays à des voyages plus longs, avec les transports entre chaque étape."
+        },
+        "it": {
+          "label": "Itinerari",
+          "title": "Itinerari in America Latina: giorno per giorno, paese per paese",
+          "description": "Itinerari giorno per giorno in Sud America, Messico e America Centrale, da una settimana in un paese a viaggi più lunghi, con i trasporti tra una tappa e l’altra."
+        },
+        "es": {
+          "label": "Itinerarios",
+          "title": "Itinerarios por América Latina: día a día, país por país",
+          "description": "Rutas día a día por Sudamérica, México y Centroamérica, desde una semana en un país hasta viajes más largos, con el transporte entre cada parada."
+        },
+        "sv": {
+          "label": "Resrutter",
+          "title": "Resrutter i Latinamerika: dag för dag, land för land",
+          "description": "Rutter dag för dag genom Sydamerika, Mexiko och Centralamerika, från en vecka i ett land till längre resor, med transporterna mellan varje stopp."
+        },
+        "nl": {
+          "label": "Reisroutes",
+          "title": "Reisroutes door Latijns-Amerika: dag voor dag, per land",
+          "description": "Routes dag voor dag door Zuid-Amerika, Mexico en Midden-Amerika, van een week in één land tot langere reizen, met het vervoer tussen elke stop."
+        },
+        "da": {
+          "label": "Rejseruter",
+          "title": "Rejseruter i Latinamerika: dag for dag, land for land",
+          "description": "Ruter dag for dag gennem Sydamerika, Mexico og Mellemamerika, fra en uge i ét land til længere rejser, med transporten mellem hvert stop."
+        },
+        "no": {
+          "label": "Reiseruter",
+          "title": "Reiseruter i Latin-Amerika: dag for dag, land for land",
+          "description": "Ruter dag for dag gjennom Sør-Amerika, Mexico og Mellom-Amerika, fra en uke i ett land til lengre reiser, med transporten mellom hvert stopp."
+        },
+        "fi": {
+          "label": "Reittiehdotukset",
+          "title": "Reittiehdotukset Latinalaiseen Amerikkaan: päivä päivältä, maittain",
+          "description": "Päivä päivältä etenevät reitit Etelä-Amerikassa, Meksikossa ja Keski-Amerikassa viikon matkasta yhdessä maassa pidempiin matkoihin, kulkuyhteydet pysähdysten välillä mukana."
+        },
+        "pl": {
+          "label": "Plany podróży",
+          "title": "Plany podróży po Ameryce Łacińskiej: dzień po dniu, kraj po kraju",
+          "description": "Trasy dzień po dniu po Ameryce Południowej, Meksyku i Ameryce Środkowej, od tygodnia w jednym kraju po dłuższe podróże, z transportem między kolejnymi przystankami."
+        },
+        "pt": {
+          "label": "Roteiros",
+          "title": "Roteiros pela América Latina: dia a dia, país a país",
+          "description": "Roteiros dia a dia pela América do Sul, México e América Central, de uma semana num país a viagens mais longas, com o transporte entre cada paragem."
+        },
+        "cs": {
+          "label": "Itineráře",
+          "title": "Itineráře po Latinské Americe: den po dni, podle zemí",
+          "description": "Trasy den po dni po Jižní Americe, Mexiku a Střední Americe, od týdne v jedné zemi po delší cesty, včetně dopravy mezi jednotlivými zastávkami."
+        },
+        "hu": {
+          "label": "Útvonalak",
+          "title": "Latin-amerikai útvonalak: napról napra, országonként",
+          "description": "Napról napra haladó útvonalak Dél-Amerikában, Mexikóban és Közép-Amerikában, az egy országban töltött héttől a hosszabb utakig, a megállók közötti közlekedéssel."
+        },
+        "ro": {
+          "label": "Itinerarii",
+          "title": "Itinerarii în America Latină: zi de zi, pe țări",
+          "description": "Itinerarii zi de zi prin America de Sud, Mexic și America Centrală, de la o săptămână într-o singură țară la călătorii mai lungi, cu transportul dintre opriri."
+        }
+      }
+    },
+    {
+      "id": "budget",
+      "path": "africa-trip-costs",
+      "match": {
+        "suffix": "-trip-cost"
+      },
+      "langs": {
+        "en": {
+          "label": "Budget",
+          "title": "What a trip to Africa costs, country by country",
+          "description": "Sample all-in trip budgets for each country, with the prices behind them: rooms, food, transport and sights."
+        },
+        "de": {
+          "label": "Budget",
+          "title": "Was eine Reise nach Lateinamerika kostet, nach Land",
+          "description": "Beispielbudgets mit allen Kosten für jedes Land, mit den Preisen dahinter: Zimmer, Essen, Verkehrsmittel und Sehenswürdigkeiten."
+        },
+        "fr": {
+          "label": "Budget",
+          "title": "Le coût d’un voyage en Amérique latine, pays par pays",
+          "description": "Des exemples de budgets tout compris pour chaque pays, avec les prix qui les composent : hébergement, repas, transports et visites."
+        },
+        "it": {
+          "label": "Budget",
+          "title": "Quanto costa un viaggio in America Latina, paese per paese",
+          "description": "Esempi di budget tutto compreso per ogni paese, con i prezzi su cui si basano: alloggio, pasti, trasporti e visite."
+        },
+        "es": {
+          "label": "Presupuesto",
+          "title": "Cuánto cuesta un viaje a América Latina, país por país",
+          "description": "Presupuestos de ejemplo con todos los gastos para cada país, con los precios en que se basan: alojamiento, comida, transporte y visitas."
+        },
+        "sv": {
+          "label": "Budget",
+          "title": "Vad en resa till Latinamerika kostar, land för land",
+          "description": "Exempelbudgetar med alla kostnader för varje land, med priserna bakom dem: boende, mat, transporter och sevärdheter."
+        },
+        "nl": {
+          "label": "Budget",
+          "title": "Wat een reis naar Latijns-Amerika kost, per land",
+          "description": "Voorbeeldbudgetten met alle kosten voor elk land, met de prijzen erachter: kamers, eten, vervoer en bezienswaardigheden."
+        },
+        "da": {
+          "label": "Budget",
+          "title": "Hvad en rejse til Latinamerika koster, land for land",
+          "description": "Eksempler på samlede rejsebudgetter for hvert land med priserne bag dem: overnatning, mad, transport og seværdigheder."
+        },
+        "no": {
+          "label": "Budsjett",
+          "title": "Hva en reise til Latin-Amerika koster, land for land",
+          "description": "Eksempler på totalbudsjetter for hvert land, med prisene bak dem: overnatting, mat, transport og severdigheter."
+        },
+        "fi": {
+          "label": "Budjetti",
+          "title": "Mitä matka Latinalaiseen Amerikkaan maksaa, maittain",
+          "description": "Esimerkkibudjetit kaikkine kuluineen kullekin maalle ja niiden taustalla olevat hinnat: majoitus, ruoka, liikkuminen ja nähtävyydet."
+        },
+        "pl": {
+          "label": "Budżet",
+          "title": "Ile kosztuje podróż do Ameryki Łacińskiej, kraj po kraju",
+          "description": "Przykładowe budżety z wszystkimi kosztami dla każdego kraju wraz z cenami, na których się opierają: noclegi, jedzenie, transport i zwiedzanie."
+        },
+        "pt": {
+          "label": "Orçamento",
+          "title": "Quanto custa uma viagem à América Latina, país a país",
+          "description": "Exemplos de orçamentos com todos os custos para cada país, com os preços em que se baseiam: alojamento, comida, transportes e visitas."
+        },
+        "cs": {
+          "label": "Rozpočet",
+          "title": "Kolik stojí cesta do Latinské Ameriky, podle zemí",
+          "description": "Ukázkové rozpočty se všemi náklady pro každou zemi a ceny, ze kterých vycházejí: ubytování, jídlo, doprava a památky."
+        },
+        "hu": {
+          "label": "Költségek",
+          "title": "Mennyibe kerül egy latin-amerikai utazás, országonként",
+          "description": "Minden költséget tartalmazó mintakeretek az egyes országokra, a mögöttük álló árakkal: szállás, étkezés, közlekedés és látnivalók."
+        },
+        "ro": {
+          "label": "Buget",
+          "title": "Cât costă o călătorie în America Latină, pe țări",
+          "description": "Exemple de bugete cu toate costurile pentru fiecare țară, cu prețurile pe care se bazează: cazare, mâncare, transport și obiective."
+        }
+      }
+    },
+    {
+      "id": "food",
+      "path": "africa-food-guides",
+      "match": {
+        "prefix": "food-"
+      },
+      "langs": {
+        "en": {
+          "label": "Food",
+          "title": "What to eat in Africa, country by country",
+          "description": "Food guides for each country: the regional dishes, where to eat them, how to order and what a meal costs."
+        },
+        "de": {
+          "label": "Essen",
+          "title": "Was man in Lateinamerika isst, Land für Land",
+          "description": "Kulinarische Reiseführer für jedes Land: regionale Gerichte, wo man sie isst, wie man bestellt und was eine Mahlzeit kostet."
+        },
+        "fr": {
+          "label": "Cuisine",
+          "title": "Que manger en Amérique latine, pays par pays",
+          "description": "Des guides culinaires pour chaque pays : les plats régionaux, où les manger, comment commander et combien coûte un repas."
+        },
+        "it": {
+          "label": "Cucina",
+          "title": "Cosa mangiare in America Latina, paese per paese",
+          "description": "Guide gastronomiche per ogni paese: i piatti regionali, dove mangiarli, come ordinare e quanto costa un pasto."
+        },
+        "es": {
+          "label": "Comida",
+          "title": "Qué comer en América Latina, país por país",
+          "description": "Guías gastronómicas de cada país: los platos regionales, dónde comerlos, cómo pedir y cuánto cuesta una comida."
+        },
+        "sv": {
+          "label": "Mat",
+          "title": "Vad man äter i Latinamerika, land för land",
+          "description": "Matguider för varje land: de regionala rätterna, var man äter dem, hur man beställer och vad en måltid kostar."
+        },
+        "nl": {
+          "label": "Eten",
+          "title": "Wat u eet in Latijns-Amerika, per land",
+          "description": "Culinaire gidsen voor elk land: de regionale gerechten, waar u ze eet, hoe u bestelt en wat een maaltijd kost."
+        },
+        "da": {
+          "label": "Mad",
+          "title": "Hvad man spiser i Latinamerika, land for land",
+          "description": "Madguider for hvert land: de regionale retter, hvor man spiser dem, hvordan man bestiller, og hvad et måltid koster."
+        },
+        "no": {
+          "label": "Mat",
+          "title": "Hva man spiser i Latin-Amerika, land for land",
+          "description": "Matguider for hvert land: de regionale rettene, hvor man spiser dem, hvordan man bestiller, og hva et måltid koster."
+        },
+        "fi": {
+          "label": "Ruoka",
+          "title": "Mitä syödä Latinalaisessa Amerikassa, maittain",
+          "description": "Ruokaoppaat kullekin maalle: alueelliset ruoat, missä niitä syödään, miten tilata ja mitä ateria maksaa."
+        },
+        "pl": {
+          "label": "Jedzenie",
+          "title": "Co jeść w Ameryce Łacińskiej, kraj po kraju",
+          "description": "Przewodniki kulinarne po każdym kraju: regionalne dania, gdzie je zjeść, jak zamawiać i ile kosztuje posiłek."
+        },
+        "pt": {
+          "label": "Comida",
+          "title": "O que comer na América Latina, país a país",
+          "description": "Guias gastronómicos de cada país: os pratos regionais, onde comê-los, como pedir e quanto custa uma refeição."
+        },
+        "cs": {
+          "label": "Jídlo",
+          "title": "Co jíst v Latinské Americe, podle zemí",
+          "description": "Gastronomičtí průvodci po každé zemi: regionální jídla, kde je ochutnat, jak objednávat a kolik stojí jídlo."
+        },
+        "hu": {
+          "label": "Gasztronómia",
+          "title": "Mit egyen Latin-Amerikában, országonként",
+          "description": "Gasztronómiai útikalauzok minden országhoz: a regionális ételek, hol kóstolhatók, hogyan rendeljen, és mennyibe kerül egy étkezés."
+        },
+        "ro": {
+          "label": "Mâncare",
+          "title": "Ce să mâncați în America Latină, pe țări",
+          "description": "Ghiduri culinare pentru fiecare țară: preparatele regionale, unde să le mâncați, cum să comandați și cât costă o masă."
+        }
+      }
+    },
+    {
+      "id": "cities",
+      "path": "africa-city-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "city"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Cities",
+          "title": "Africa city guides, country by country",
+          "description": "Guides to the region's cities: how many days to give each one, which area to stay in and how to get around."
+        },
+        "de": {
+          "label": "Städte",
+          "title": "Städteführer für Lateinamerika, nach Land",
+          "description": "Reiseführer zu den Städten der Region: wie viele Tage jede Stadt verdient, in welchem Viertel Sie übernachten und wie Sie sich fortbewegen."
+        },
+        "fr": {
+          "label": "Villes",
+          "title": "Les villes d’Amérique latine, pays par pays",
+          "description": "Des guides des villes de la région : combien de jours accorder à chacune, dans quel quartier loger et comment se déplacer."
+        },
+        "it": {
+          "label": "Città",
+          "title": "Guide alle città dell’America Latina, paese per paese",
+          "description": "Guide alle città della regione: quanti giorni dedicare a ciascuna, in quale zona alloggiare e come spostarsi."
+        },
+        "es": {
+          "label": "Ciudades",
+          "title": "Guías de ciudades de América Latina, país por país",
+          "description": "Guías de las ciudades de la región: cuántos días dedicar a cada una, en qué zona alojarse y cómo moverse."
+        },
+        "sv": {
+          "label": "Städer",
+          "title": "Stadsguider till Latinamerika, land för land",
+          "description": "Guider till regionens städer: hur många dagar varje stad behöver, vilket område du ska bo i och hur du tar dig runt."
+        },
+        "nl": {
+          "label": "Steden",
+          "title": "Stedengidsen voor Latijns-Amerika, per land",
+          "description": "Gidsen voor de steden van de regio: hoeveel dagen elke stad verdient, in welke wijk u overnacht en hoe u zich verplaatst."
+        },
+        "da": {
+          "label": "Byer",
+          "title": "Byguider til Latinamerika, land for land",
+          "description": "Guider til regionens byer: hvor mange dage hver by fortjener, hvilket område du skal bo i, og hvordan du kommer rundt."
+        },
+        "no": {
+          "label": "Byer",
+          "title": "Byguider til Latin-Amerika, land for land",
+          "description": "Guider til regionens byer: hvor mange dager hver by fortjener, hvilket område du bør bo i, og hvordan du kommer deg rundt."
+        },
+        "fi": {
+          "label": "Kaupungit",
+          "title": "Kaupunkioppaat Latinalaiseen Amerikkaan, maittain",
+          "description": "Oppaat alueen kaupunkeihin: kuinka monta päivää kullekin kannattaa varata, millä alueella yöpyä ja miten liikkua."
+        },
+        "pl": {
+          "label": "Miasta",
+          "title": "Przewodniki po miastach Ameryki Łacińskiej, kraj po kraju",
+          "description": "Przewodniki po miastach regionu: ile dni poświęcić każdemu z nich, w której okolicy się zatrzymać i jak się poruszać."
+        },
+        "pt": {
+          "label": "Cidades",
+          "title": "Guias das cidades da América Latina, país a país",
+          "description": "Guias das cidades da região: quantos dias dedicar a cada uma, em que zona ficar e como se deslocar."
+        },
+        "cs": {
+          "label": "Města",
+          "title": "Průvodci po městech Latinské Ameriky, podle zemí",
+          "description": "Průvodci po městech regionu: kolik dní každému věnovat, ve které čtvrti se ubytovat a jak se pohybovat."
+        },
+        "hu": {
+          "label": "Városok",
+          "title": "Latin-amerikai városkalauzok, országonként",
+          "description": "Útikalauzok a régió városaihoz: hány napot érdemes szánni mindegyikre, melyik környéken szálljon meg, és hogyan közlekedjen."
+        },
+        "ro": {
+          "label": "Orașe",
+          "title": "Ghiduri ale orașelor din America Latină, pe țări",
+          "description": "Ghiduri ale orașelor din regiune: câte zile să acordați fiecăruia, în ce zonă să vă cazați și cum să vă deplasați."
+        }
+      }
+    },
+    {
+      "id": "nature",
+      "path": "africa-nature-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "nature"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Nature",
+          "title": "Safari parks, deserts and mountains in Africa",
+          "description": "Guides to the region's national parks, game reserves, deserts and mountains: when to go, how to get there, park fees and where to stay nearby."
+        },
+        "de": {
+          "label": "Natur",
+          "title": "Berge, Regenwald und Natur in Lateinamerika",
+          "description": "Reiseführer zu den Bergen, Vulkanen, Regenwäldern, Salzseen und Nationalparks der Region: wann Sie fahren, wie Sie hinkommen und wo Sie in der Nähe übernachten."
+        },
+        "fr": {
+          "label": "Nature",
+          "title": "Montagnes, forêt tropicale et nature en Amérique latine",
+          "description": "Des guides des montagnes, volcans, forêts tropicales, salars et parcs nationaux de la région : quand y aller, comment s’y rendre et où dormir à proximité."
+        },
+        "it": {
+          "label": "Natura",
+          "title": "Montagne, foresta pluviale e natura in America Latina",
+          "description": "Guide a montagne, vulcani, foreste pluviali, saline e parchi nazionali della regione: quando andare, come arrivare e dove dormire nei dintorni."
+        },
+        "es": {
+          "label": "Naturaleza",
+          "title": "Montañas, selva y naturaleza en América Latina",
+          "description": "Guías de las montañas, volcanes, selvas, salares y parques nacionales de la región: cuándo ir, cómo llegar y dónde dormir cerca."
+        },
+        "sv": {
+          "label": "Natur",
+          "title": "Berg, regnskog och natur i Latinamerika",
+          "description": "Guider till regionens berg, vulkaner, regnskogar, saltöknar och nationalparker: när du ska åka, hur du tar dig dit och var du kan bo i närheten."
+        },
+        "nl": {
+          "label": "Natuur",
+          "title": "Bergen, regenwoud en natuur in Latijns-Amerika",
+          "description": "Gidsen voor de bergen, vulkanen, regenwouden, zoutvlakten en nationale parken van de regio: wanneer u gaat, hoe u er komt en waar u in de buurt overnacht."
+        },
+        "da": {
+          "label": "Natur",
+          "title": "Bjerge, regnskov og natur i Latinamerika",
+          "description": "Guider til regionens bjerge, vulkaner, regnskove, saltsletter og nationalparker: hvornår du skal tage af sted, hvordan du kommer derhen, og hvor du kan bo i nærheden."
+        },
+        "no": {
+          "label": "Natur",
+          "title": "Fjell, regnskog og natur i Latin-Amerika",
+          "description": "Guider til regionens fjell, vulkaner, regnskoger, saltsletter og nasjonalparker: når du bør reise, hvordan du kommer deg dit, og hvor du kan bo i nærheten."
+        },
+        "fi": {
+          "label": "Luonto",
+          "title": "Vuoret, sademetsät ja luonto Latinalaisessa Amerikassa",
+          "description": "Oppaat alueen vuoristoihin, tulivuorille, sademetsiin, suola-aavikoille ja kansallispuistoihin: milloin mennä, miten sinne pääsee ja missä yöpyä lähellä."
+        },
+        "pl": {
+          "label": "Przyroda",
+          "title": "Góry, las deszczowy i przyroda Ameryki Łacińskiej",
+          "description": "Przewodniki po górach, wulkanach, lasach deszczowych, solniskach i parkach narodowych regionu: kiedy jechać, jak dojechać i gdzie nocować w pobliżu."
+        },
+        "pt": {
+          "label": "Natureza",
+          "title": "Montanhas, floresta tropical e natureza na América Latina",
+          "description": "Guias das montanhas, vulcões, florestas tropicais, salares e parques nacionais da região: quando ir, como chegar e onde dormir por perto."
+        },
+        "cs": {
+          "label": "Příroda",
+          "title": "Hory, deštný prales a příroda Latinské Ameriky",
+          "description": "Průvodci po horách, sopkách, deštných pralesích, solných pláních a národních parcích regionu: kdy jet, jak se tam dostat a kde se ubytovat poblíž."
+        },
+        "hu": {
+          "label": "Természet",
+          "title": "Hegyek, esőerdő és természet Latin-Amerikában",
+          "description": "Útikalauzok a régió hegyeihez, vulkánjaihoz, esőerdeihez, sósivatagaihoz és nemzeti parkjaihoz: mikor menjen, hogyan jut el oda, és hol szállhat meg a közelben."
+        },
+        "ro": {
+          "label": "Natură",
+          "title": "Munți, pădure tropicală și natură în America Latină",
+          "description": "Ghiduri despre munții, vulcanii, pădurile tropicale, deșerturile de sare și parcurile naționale din regiune: când să mergeți, cum ajungeți și unde vă cazați în apropiere."
+        }
+      }
+    },
+    {
+      "id": "heritage",
+      "path": "africa-heritage-guides",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "heritage"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Heritage",
+          "title": "Heritage in Africa: old towns, museums and historic sites",
+          "description": "Guides to the region's old towns, museums and historic sites: how long to stay, when to visit and how to avoid the crowds."
+        },
+        "de": {
+          "label": "Kulturerbe",
+          "title": "Kulturerbe in Lateinamerika: antike Stätten, Kolonialstädte und Altstädte",
+          "description": "Reiseführer zu den archäologischen Stätten, Kolonialstädten und historischen Zentren der Region: wie lange Sie bleiben, wann Sie hingehen und wie Sie den Andrang meiden."
+        },
+        "fr": {
+          "label": "Patrimoine",
+          "title": "Patrimoine d’Amérique latine : sites anciens, villes coloniales et vieux quartiers",
+          "description": "Des guides des sites archéologiques, villes coloniales et centres historiques de la région : combien de temps rester, quand visiter et comment éviter la foule."
+        },
+        "it": {
+          "label": "Patrimonio",
+          "title": "Patrimonio dell’America Latina: siti antichi, città coloniali e centri storici",
+          "description": "Guide ai siti archeologici, alle città coloniali e ai centri storici della regione: quanto fermarsi, quando visitarli e come evitare la folla."
+        },
+        "es": {
+          "label": "Patrimonio",
+          "title": "Patrimonio de América Latina: sitios antiguos, ciudades coloniales y cascos históricos",
+          "description": "Guías de los sitios arqueológicos, ciudades coloniales y centros históricos de la región: cuánto tiempo quedarse, cuándo visitarlos y cómo evitar las multitudes."
+        },
+        "sv": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Latinamerika: fornlämningar, kolonialstäder och gamla stadskärnor",
+          "description": "Guider till regionens arkeologiska platser, kolonialstäder och historiska centrum: hur länge du ska stanna, när du ska besöka dem och hur du undviker trängseln."
+        },
+        "nl": {
+          "label": "Erfgoed",
+          "title": "Erfgoed in Latijns-Amerika: oude vindplaatsen, koloniale steden en oude stadskernen",
+          "description": "Gidsen voor de archeologische vindplaatsen, koloniale steden en historische centra van de regio: hoe lang u blijft, wanneer u gaat en hoe u de drukte vermijdt."
+        },
+        "da": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Latinamerika: oldtidsminder, kolonibyer og gamle bykvarterer",
+          "description": "Guider til regionens arkæologiske steder, kolonibyer og historiske centre: hvor længe du skal blive, hvornår du skal besøge dem, og hvordan du undgår trængslen."
+        },
+        "no": {
+          "label": "Kulturarv",
+          "title": "Kulturarv i Latin-Amerika: oldtidsminner, kolonibyer og gamle bydeler",
+          "description": "Guider til regionens arkeologiske steder, kolonibyer og historiske sentrum: hvor lenge du bør bli, når du bør besøke dem, og hvordan du unngår trengselen."
+        },
+        "fi": {
+          "label": "Kulttuuriperintö",
+          "title": "Latinalaisen Amerikan kulttuuriperintö: muinaiskohteet, siirtomaakaupungit ja vanhat keskustat",
+          "description": "Oppaat alueen arkeologisiin kohteisiin, siirtomaa-ajan kaupunkeihin ja historiallisiin keskustoihin: kuinka kauan viipyä, milloin käydä ja miten välttää ruuhkat."
+        },
+        "pl": {
+          "label": "Dziedzictwo",
+          "title": "Dziedzictwo Ameryki Łacińskiej: starożytne stanowiska, miasta kolonialne i stare dzielnice",
+          "description": "Przewodniki po stanowiskach archeologicznych, miastach kolonialnych i zabytkowych centrach regionu: ile czasu zostać, kiedy je odwiedzić i jak uniknąć tłumów."
+        },
+        "pt": {
+          "label": "Património",
+          "title": "Património da América Latina: sítios antigos, cidades coloniais e centros históricos",
+          "description": "Guias dos sítios arqueológicos, cidades coloniais e centros históricos da região: quanto tempo ficar, quando visitar e como evitar as multidões."
+        },
+        "cs": {
+          "label": "Památky",
+          "title": "Památky Latinské Ameriky: starověká místa, koloniální města a stará centra",
+          "description": "Průvodci po archeologických lokalitách, koloniálních městech a historických centrech regionu: jak dlouho zůstat, kdy je navštívit a jak se vyhnout davům."
+        },
+        "hu": {
+          "label": "Örökség",
+          "title": "Latin-Amerika öröksége: ősi helyszínek, gyarmati városok és óvárosok",
+          "description": "Útikalauzok a régió régészeti lelőhelyeihez, gyarmati városaihoz és történelmi központjaihoz: mennyi ideig maradjon, mikor látogassa meg őket, és hogyan kerülje el a tömeget."
+        },
+        "ro": {
+          "label": "Patrimoniu",
+          "title": "Patrimoniul Americii Latine: situri antice, orașe coloniale și centre istorice",
+          "description": "Ghiduri despre siturile arheologice, orașele coloniale și centrele istorice din regiune: cât să stați, când să le vizitați și cum să evitați aglomerația."
+        }
+      }
+    },
+    {
+      "id": "islands",
+      "path": "africa-beaches-and-coast",
+      "match": {
+        "kind": "destination",
+        "profile": [
+          "island",
+          "beach"
+        ]
+      },
+      "langs": {
+        "en": {
+          "label": "Beaches & coast",
+          "title": "Beaches and coast in Africa",
+          "description": "Guides to the region's beach towns, islands and coastline: the best season, how to get there and where to stay."
+        },
+        "de": {
+          "label": "Strände & Küste",
+          "title": "Strände und Küsten in Lateinamerika",
+          "description": "Reiseführer zu den Badeorten, Inseln und Küsten der Region: die beste Reisezeit, die Anreise und wo Sie übernachten."
+        },
+        "fr": {
+          "label": "Plages et côtes",
+          "title": "Plages et côtes d’Amérique latine",
+          "description": "Des guides des stations balnéaires, îles et côtes de la région : la meilleure saison, comment s’y rendre et où dormir."
+        },
+        "it": {
+          "label": "Spiagge e coste",
+          "title": "Spiagge e coste dell’America Latina",
+          "description": "Guide alle località balneari, alle isole e alle coste della regione: la stagione migliore, come arrivare e dove dormire."
+        },
+        "es": {
+          "label": "Playas y costa",
+          "title": "Playas y costa en América Latina",
+          "description": "Guías de los pueblos de playa, islas y costas de la región: la mejor temporada, cómo llegar y dónde alojarse."
+        },
+        "sv": {
+          "label": "Stränder och kust",
+          "title": "Stränder och kust i Latinamerika",
+          "description": "Guider till regionens badorter, öar och kuster: bästa säsongen, hur du tar dig dit och var du ska bo."
+        },
+        "nl": {
+          "label": "Stranden en kust",
+          "title": "Stranden en kust in Latijns-Amerika",
+          "description": "Gidsen voor de badplaatsen, eilanden en kusten van de regio: het beste seizoen, hoe u er komt en waar u overnacht."
+        },
+        "da": {
+          "label": "Strande og kyst",
+          "title": "Strande og kyst i Latinamerika",
+          "description": "Guider til regionens badebyer, øer og kyster: den bedste sæson, hvordan du kommer derhen, og hvor du skal bo."
+        },
+        "no": {
+          "label": "Strender og kyst",
+          "title": "Strender og kyst i Latin-Amerika",
+          "description": "Guider til regionens badebyer, øyer og kyster: beste sesong, hvordan du kommer deg dit, og hvor du kan bo."
+        },
+        "fi": {
+          "label": "Rannat ja rannikko",
+          "title": "Rannat ja rannikko Latinalaisessa Amerikassa",
+          "description": "Oppaat alueen rantakohteisiin, saariin ja rannikoille: paras kausi, miten sinne pääsee ja missä yöpyä."
+        },
+        "pl": {
+          "label": "Plaże i wybrzeże",
+          "title": "Plaże i wybrzeże Ameryki Łacińskiej",
+          "description": "Przewodniki po miejscowościach plażowych, wyspach i wybrzeżach regionu: najlepsza pora, jak dojechać i gdzie nocować."
+        },
+        "pt": {
+          "label": "Praias e costa",
+          "title": "Praias e costa na América Latina",
+          "description": "Guias das localidades de praia, ilhas e costas da região: a melhor época, como chegar e onde ficar."
+        },
+        "cs": {
+          "label": "Pláže a pobřeží",
+          "title": "Pláže a pobřeží Latinské Ameriky",
+          "description": "Průvodci po přímořských městech, ostrovech a pobřeží regionu: nejlepší sezóna, jak se tam dostat a kde se ubytovat."
+        },
+        "hu": {
+          "label": "Strandok és tengerpart",
+          "title": "Strandok és tengerpart Latin-Amerikában",
+          "description": "Útikalauzok a régió tengerparti városaihoz, szigeteihez és partvidékeihez: a legjobb időszak, a megközelítés és a szállás."
+        },
+        "ro": {
+          "label": "Plaje și litoral",
+          "title": "Plaje și litoral în America Latină",
+          "description": "Ghiduri despre stațiunile de pe litoral, insulele și coastele regiunii: cel mai bun sezon, cum ajungeți și unde vă cazați."
+        }
+      }
+    },
+    {
+      "id": "solo-female",
+      "path": "africa-solo-female-travel",
+      "match": {
+        "prefix": "solo-female-travel-"
+      },
+      "langs": {
+        "en": {
+          "label": "Solo female travel",
+          "title": "Solo female travel in Africa, country by country",
+          "description": "Practical guides for women travelling alone: transport at night, where to stay, official advice and what to do if something goes wrong."
+        },
+        "de": {
+          "label": "Allein reisende Frauen",
+          "title": "Als Frau allein durch Lateinamerika, Land für Land",
+          "description": "Praktische Reiseführer für Frauen, die allein reisen: Verkehrsmittel bei Nacht, Unterkünfte, offizielle Hinweise und was zu tun ist, wenn etwas schiefgeht."
+        },
+        "fr": {
+          "label": "Voyager seule",
+          "title": "Voyager seule en Amérique latine, pays par pays",
+          "description": "Des guides pratiques pour les femmes qui voyagent seules : transports de nuit, hébergement, conseils officiels et que faire en cas de problème."
+        },
+        "it": {
+          "label": "Viaggiare da sola",
+          "title": "Viaggiare da sola in America Latina, paese per paese",
+          "description": "Guide pratiche per le donne che viaggiano da sole: trasporti di notte, alloggio, indicazioni ufficiali e cosa fare se qualcosa va storto."
+        },
+        "es": {
+          "label": "Viajar sola",
+          "title": "Viajar sola por América Latina, país por país",
+          "description": "Guías prácticas para mujeres que viajan solas: transporte de noche, alojamiento, recomendaciones oficiales y qué hacer si algo sale mal."
+        },
+        "sv": {
+          "label": "Resa ensam som kvinna",
+          "title": "Resa ensam som kvinna i Latinamerika, land för land",
+          "description": "Praktiska guider för kvinnor som reser ensamma: transporter nattetid, boende, officiella råd och vad du gör om något går fel."
+        },
+        "nl": {
+          "label": "Alleen reizen als vrouw",
+          "title": "Alleen reizen als vrouw in Latijns-Amerika, per land",
+          "description": "Praktische gidsen voor vrouwen die alleen reizen: vervoer 's nachts, overnachten, officieel reisadvies en wat u doet als er iets misgaat."
+        },
+        "da": {
+          "label": "Rejse alene som kvinde",
+          "title": "Rejse alene som kvinde i Latinamerika, land for land",
+          "description": "Praktiske guider til kvinder, der rejser alene: transport om natten, overnatning, officielle råd og hvad du gør, hvis noget går galt."
+        },
+        "no": {
+          "label": "Reise alene som kvinne",
+          "title": "Reise alene som kvinne i Latin-Amerika, land for land",
+          "description": "Praktiske guider for kvinner som reiser alene: transport om natten, overnatting, offisielle råd og hva du gjør hvis noe går galt."
+        },
+        "fi": {
+          "label": "Naisena yksin matkalla",
+          "title": "Naisena yksin Latinalaisessa Amerikassa, maittain",
+          "description": "Käytännön oppaat yksin matkustaville naisille: liikkuminen yöllä, majoitus, viralliset ohjeet ja mitä tehdä, jos jokin menee pieleen."
+        },
+        "pl": {
+          "label": "Kobieta w podróży solo",
+          "title": "Kobieta w podróży solo po Ameryce Łacińskiej, kraj po kraju",
+          "description": "Praktyczne przewodniki dla kobiet podróżujących samotnie: transport nocą, noclegi, oficjalne zalecenia i co zrobić, gdy coś pójdzie nie tak."
+        },
+        "pt": {
+          "label": "Viajar sozinha",
+          "title": "Viajar sozinha pela América Latina, país a país",
+          "description": "Guias práticos para mulheres que viajam sozinhas: transportes à noite, alojamento, recomendações oficiais e o que fazer se algo correr mal."
+        },
+        "cs": {
+          "label": "Žena na cestách sama",
+          "title": "Žena na cestách sama po Latinské Americe, podle zemí",
+          "description": "Praktičtí průvodci pro ženy cestující samy: doprava v noci, ubytování, oficiální doporučení a co dělat, když se něco pokazí."
+        },
+        "hu": {
+          "label": "Nőként egyedül",
+          "title": "Nőként egyedül Latin-Amerikában, országonként",
+          "description": "Gyakorlati útikalauzok egyedül utazó nőknek: éjszakai közlekedés, szállás, hivatalos tanácsok, és mi a teendő, ha valami nem megy jól."
+        },
+        "ro": {
+          "label": "Călătorii solo pentru femei",
+          "title": "Călătorii solo pentru femei în America Latină, pe țări",
+          "description": "Ghiduri practice pentru femeile care călătoresc singure: transport noaptea, cazare, recomandări oficiale și ce să faceți dacă ceva nu merge bine."
+        }
+      }
+    }
+  ]
+}

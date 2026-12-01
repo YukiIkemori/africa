@@ -1,0 +1,114 @@
+{
+  "countries": {
+    "south-africa": "hidden",
+    "kenya": "hidden",
+    "tanzania": "hidden",
+    "namibia": "hidden",
+    "rwanda": "hidden",
+    "mauritius": "hidden"
+  },
+  "countriesNote": "hidden until an edition is reviewed and published (skill africavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
+  "liveLanguages": [
+    "en"
+  ],
+  "liveLanguagesNote": "Languages whose pages are indexed. Set at launch (LatamVela went English first, then added the other 14 once translations were reviewed). Pages in a language not listed here are built noindex and stay out of hreflang and the sitemaps.",
+  "homeHero": "south-africa",
+  "homeHeroCardGuide": null,
+  "homeRegionsNote": "Display order and region headings for the home page country cards, the header and footer country lists and the 404 page. SLUGS order in generate.py stays the creation order: card colours depend on it.",
+  "homeRegions": [
+    {
+      "id": "southern-africa",
+      "countries": [
+        "south-africa",
+        "namibia"
+      ],
+      "name": {
+        "en": "Southern Africa",
+        "de": "Südliches Afrika",
+        "fr": "Afrique australe",
+        "it": "Africa australe",
+        "es": "África austral",
+        "sv": "Södra Afrika",
+        "nl": "Zuidelijk Afrika",
+        "da": "Det sydlige Afrika",
+        "no": "Sørlige Afrika",
+        "fi": "Eteläinen Afrikka",
+        "pl": "Afryka Południowa",
+        "pt": "África Austral",
+        "cs": "Jižní Afrika",
+        "hu": "Dél-Afrika",
+        "ro": "Africa australă"
+      }
+    },
+    {
+      "id": "east-africa",
+      "countries": [
+        "kenya",
+        "tanzania",
+        "rwanda"
+      ],
+      "name": {
+        "en": "East Africa",
+        "de": "Ostafrika",
+        "fr": "Afrique de l’Est",
+        "it": "Africa orientale",
+        "es": "África oriental",
+        "sv": "Östafrika",
+        "nl": "Oost-Afrika",
+        "da": "Østafrika",
+        "no": "Øst-Afrika",
+        "fi": "Itä-Afrikka",
+        "pl": "Afryka Wschodnia",
+        "pt": "África Oriental",
+        "cs": "Východní Afrika",
+        "hu": "Kelet-Afrika",
+        "ro": "Africa de Est"
+      }
+    },
+    {
+      "id": "indian-ocean",
+      "countries": [
+        "mauritius"
+      ],
+      "name": {
+        "en": "Indian Ocean islands",
+        "de": "Inseln im Indischen Ozean",
+        "fr": "Îles de l’océan Indien",
+        "it": "Isole dell’Oceano Indiano",
+        "es": "Islas del océano Índico",
+        "sv": "Öar i Indiska oceanen",
+        "nl": "Eilanden in de Indische Oceaan",
+        "da": "Øer i Det Indiske Ocean",
+        "no": "Øyer i Indiahavet",
+        "fi": "Intian valtameren saaret",
+        "pl": "Wyspy Oceanu Indyjskiego",
+        "pt": "Ilhas do oceano Índico",
+        "cs": "Ostrovy Indického oceánu",
+        "hu": "Az Indiai-óceán szigetei",
+        "ro": "Insulele din Oceanul Indian"
+      }
+    }
+  ],
+  "regionPagesNote": "Region-wide guides (content/africa/, served at /<lang>/africa/<slug>/ with a hub at /<lang>/africa/); AsiaVela's content/asia/. Not a country: no card, no count. name is the breadcrumb label; monthPrefix + month slug is the monthly where-to-go guide.",
+  "regionPages": {
+    "slug": "africa",
+    "monthPrefix": "where-to-go-in-africa-",
+    "name": {
+      "en": "Africa",
+      "de": "Afrika",
+      "fr": "Afrique",
+      "it": "Africa",
+      "es": "África",
+      "sv": "Afrika",
+      "nl": "Afrika",
+      "da": "Afrika",
+      "no": "Afrika",
+      "fi": "Afrikka",
+      "pl": "Afryka",
+      "pt": "África",
+      "cs": "Afrika",
+      "hu": "Afrika",
+      "ro": "Africa"
+    }
+  }
+}
