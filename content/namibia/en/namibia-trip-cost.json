@@ -1,0 +1,411 @@
+{
+ "slug": "namibia-trip-cost",
+ "kind": "planning",
+ "region": "",
+ "name": "What ten days in Namibia cost",
+ "title": "Namibia trip cost: ten days by hire car for two, all in",
+ "description": "Three all-in budgets for the ten-day Sossusvlei, Swakopmund and Etosha self-drive for two sharing: rooms, meals, car, fuel, park fees, tours, visas and a flight.",
+ "intro": "These budgets price one trip exactly: our ten-day self-drive loop from Windhoek, with a night in the capital, two at the Sossusvlei dunes, two in Swakopmund, three in Etosha and a last night in Windhoek, for two people sharing a room in the dry season of 2027. Each level counts every night, every meal, the hire car with its diesel, the park fees, the Deadvlei shuttle, the tours the itinerary recommends, visas, a SIM card each and 10% for drinks, tips and small extras. Only the flight to Namibia sits on a line of its own. Prices are in Namibian dollars (NAD), pegged to the South African rand (ZAR), which is accepted at par.",
+ "answer": "For **ten days and nine nights**, two people sharing spend about **NAD 35,850 each on a budget, NAD 51,000 at mid-range or NAD 68,350 at comfort level**; a couple at mid-range spends about **NAD 102,000**. That covers the rooms, all meals, a hire car with diesel, the park fees (**NAD 280 per adult** plus NAD 60 for the car, at Sossusvlei and again at Etosha), the Deadvlei shuttle, a desert tour and an Etosha night drive, visas at **NAD 1,600** each, a SIM each and 10% for drinks and tips. A Frankfurt return flight adds about NAD 32,000 per person. Book the hire car and the Etosha camps first; the route is in [Namibia in 10 days](namibia/namibia-10-days).",
+ "searchIntent": "How much ten days in Namibia cost for two: all-in budget, mid-range and comfort totals for the Sossusvlei, Swakopmund and Etosha self-drive, with car hire, park fees and a flight from Frankfurt.",
+ "keywords": [
+  "Namibia trip cost",
+  "Namibia 10 day budget",
+  "how much is a self-drive in Namibia"
+ ],
+ "province": "Namibia",
+ "duration": "10 days, nine nights",
+ "base": "Windhoek, Sesriem, Swakopmund, Okaukuejo and Namutoni",
+ "season": "July to October 2027, the dry high season; January to June costs less",
+ "staySection": 5,
+ "stayText": "Compare rooms for the five stops of the budget in {places}.",
+ "related": [
+  "namibia-10-days",
+  "namibia-14-days",
+  "money-namibia",
+  "self-drive-namibia",
+  "where-to-stay-namibia"
+ ],
+ "publishedAt": "2026-12-01",
+ "modifiedAt": "2026-12-01",
+ "airport": {
+  "iata": "WDH",
+  "name": "Hosea Kutako International Airport",
+  "address": "Hosea Kutako International Airport, Windhoek, Namibia"
+ },
+ "hotelBases": [
+  {
+   "name": "Windhoek",
+   "address": "Windhoek, Namibia",
+   "note": "Nights 1 and 9: Hotel Uhland at the budget level, Hotel Heinitzburg at mid-range and comfort."
+  },
+  {
+   "name": "Sesriem",
+   "address": "Sesriem, Namibia",
+   "note": "Nights 2-3 at the Sossusvlei gate: Desert Quiver Camp, Sossusvlei Lodge, or Sossus Dune Lodge inside the park."
+  },
+  {
+   "name": "Swakopmund",
+   "address": "Swakopmund, Namibia",
+   "note": "Nights 4-5 near the beach: Alte Brücke, The Delight or a suite at Swakopmund Guesthouse."
+  },
+  {
+   "name": "Okaukuejo",
+   "address": "Okaukuejo Camp, Etosha National Park, Namibia",
+   "note": "Nights 6-7 in NWR's camp by the floodlit waterhole: double room, bush chalet or waterhole chalet."
+  },
+  {
+   "name": "Namutoni",
+   "address": "Namutoni Camp, Etosha National Park, Namibia",
+   "note": "Night 8 in NWR's camp at the old fort in eastern Etosha: double room or bush chalet."
+  }
+ ],
+ "costSummary": {
+  "days": 10,
+  "months": [
+   [
+    7,
+    10
+   ]
+  ],
+  "currency": "NAD",
+  "midPerPerson": 51000,
+  "eurRate": 18.9137,
+  "rateSource": [
+   "https://data-api.ecb.europa.eu/service/data/EXR/D.ZAR.EUR.SP00.A?lastNObservations=1&format=csvdata"
+  ],
+  "rateCheckedOn": "2026-12-01"
+ },
+ "coordinates": [
+  17.08372,
+  -22.56913
+ ],
+ "photos": [
+  "namibia-trip-cost-1",
+  "namibia-trip-cost-2",
+  "namibia-trip-cost-3",
+  "namibia-trip-cost-4",
+  "namibia-trip-cost-5"
+ ],
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Exact arithmetic before rounding is in .work/namibia/namibia-trip-cost/ledger.txt (script .work/namibia/gen-a/ledger.py). Rooms are NAD 31,040 / 51,356 / 72,845.56 for two; food NAD 7,868 / 9,462 / 13,368; totals with 10% NAD 71,683 / 102,032 / 136,743.",
+   "Estimates labelled 'about': the day-1 Windhoek lunch (NAD 160/220/300, from Joe's menu prices) and the day-5 Swakopmund lunch (NAD 170/200/250, from Kücki's and The Tug menu prices, both evening restaurants); no lunch menu with prices opened in Swakopmund. Diesel about NAD 31 a litre from The Namibian's report of the November 2026 Walvis Bay price; the gazette (lac.org.na, mme.gov.na) did not open.",
+   "Budget-level fuel uses the Hilux figure for the Corolla Cross; Namibia2Go publishes no consumption figure.",
+   "The Delight (NAD 2,106 pp) and Hotel Uhland ('from NAD 1,460') show no season or year on their pages; both are rates shown on 1 Dec 2026.",
+   "Namib Trails publishes no season dates ('request a quote'); the high-season rate is applied to July-October. Its 'Airport Pickup' tick does not say whether the return to the airport is included; Asco's free shuttle covers both directions.",
+   "Self-catering budget meals could not be priced: Shoprite, Checkers and Woermann Brock sites returned 403, so every level eats from menus or NWR/lodge meal rates.",
+   "The Deadvlei concession shuttle fare (about NAD 260 per person) rests on Namibian.org's report of April 2026; no operator page was found.",
+   "Flight line: South African Airways fare pages only; Lufthansa, Condor, Eurowings, Discover and Edelweiss pages were behind bot walls; Qatar, KLM, Air France, Emirates and Turkish did not load.",
+   "The January-June figure: rooms 44,436 (Heinitzburg 11,232, Sossusvlei Lodge 11,620, Delight 8,424, Okaukuejo 8,840, Namutoni 4,320), car 16,560; total (92,756 - 6,920 - 1,600) x 1.1 = 92,660."
+  ]
+ },
+ "sections": [
+  {
+   "title": "The ten-day totals",
+   "paragraphs": [
+    "| Level | Per person (NAD) | For two (NAD) |\n|---|---:|---:|\n| Budget | 35,850 | 71,700 |\n| Mid-range | 51,000 | 102,000 |\n| Comfort | 68,350 | 136,700 |",
+    "The model is two adults sharing a room for nine nights on the route of our [ten-day itinerary](namibia/namibia-10-days): Windhoek, Sesriem at the Sossusvlei gate, Swakopmund, Okaukuejo and Namutoni in Etosha, and Windhoek again before the flight on day 10. Rates are for July to October 2027, the dry high season, and every level follows the same plan, with the same drives and tours; only the rooms, the car and the restaurants change. Totals and subtotals are rounded to the nearest NAD 100.",
+    "| For two (NAD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Rooms · nine nights | 31,000 | 51,400 | 72,800 |\n| Food · lunches and dinners | 7,900 | 9,500 | 13,400 |\n| Getting around · car and diesel | 17,300 | 23,000 | 26,600 |\n| Parks, shuttle and tours | 5,500 | 5,500 | 7,700 |\n| Visas and SIM cards | 3,500 | 3,500 | 3,800 |\n| 10% for drinks, tips and extras | 6,500 | 9,300 | 12,400 |\n| **Total** | **71,700** | **102,000** | **136,700** |",
+    "Per day, that is about NAD 3,600 per person on a budget, NAD 5,100 at mid-range and NAD 6,800 at comfort level. The rest of this page shows where each figure comes from."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Rooms: one place per stop at each level",
+   "paragraphs": [
+    "| Per night, July-October 2027 (NAD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Windhoek × 2, room for two | 1,460 | 5,616 | 7,183 |\n| Sesriem × 2, per person, dinner and breakfast | 2,385 | 3,905 | 7,000 |\n| Swakopmund × 2 | 2,220 for two | 2,106 per person | 2,800 per person |\n| Okaukuejo × 2, per person | 2,380 | 2,680 | 3,480 |\n| Namutoni × 1, per person | 2,310 | 2,680 | 2,680 |\n| **Nine nights for two** | **31,040** | **51,356** | **72,846** |",
+    "The mid-range places are the hotels of the itinerary. **Hotel Heinitzburg**, 22 Heinitzburg Street, Windhoek, charges NAD 5,616 a night for a Twin Standard Deluxe room for two with breakfast at its 2027 rates. **Sossusvlei Lodge**, beside the park gate at Sesriem, charges NAD 3,905 per person sharing with dinner, bed and breakfast from 1 July to 30 November 2027. **The Delight Swakopmund** lists its twin room at NAD 2,106 per person sharing with breakfast. In Etosha, Namibia Wildlife Resorts (NWR) charges NAD 2,680 per person sharing with breakfast for a bush chalet at **Okaukuejo** and at **Namutoni** from July to October 2027.",
+    "At the budget level, **Hotel Uhland**, 147 Dr Kenneth David Kaunda Street in Windhoek, has double rooms from NAD 1,460 for two with breakfast. **Desert Quiver Camp**, 5 km from the Sesriem gate, costs NAD 2,385 per person sharing with dinner and breakfast taken at Sossusvlei Lodge. **Alte Brücke**, Strand Street South in Swakopmund, charges NAD 2,220 for a one-bedroom chalet for two with breakfast in 2027, and NWR's double rooms cost NAD 2,380 per person at Okaukuejo and NAD 2,310 at Namutoni.",
+    "The comfort level takes Heinitzburg's Double Superior Deluxe (NAD 7,182.78 for two), two nights at NWR's **Sossus Dune Lodge** inside the park, whose guests reach the pans before sunrise (NAD 7,000 per person sharing with dinner and breakfast), a suite at **Swakopmund Guesthouse**, 35 Hendrik Witbooi Street (NAD 2,800 per person with breakfast in 2027), and a waterhole chalet at Okaukuejo (NAD 3,480 per person). Namutoni's bush chalet is the same at mid-range and comfort level. The [where-to-stay guide](namibia/where-to-stay-namibia) names other places at each stop."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Food: every lunch and dinner on the route",
+   "paragraphs": [
+    "Breakfast is included everywhere, and at Sesriem dinner too. The other meals are priced from the menus where the route puts you on each day, with a drink at dinner in the towns. On the dune morning and the long drives the plan takes the lodges' lunch packs.",
+    "| Per person (NAD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Windhoek · 1 lunch, 2 dinners | 496 | 864 | 2,086 |\n| Sesriem · 2 lunches, 1 lunch pack | 730 | 730 | 865 |\n| Swakopmund · 1 lunch, 2 dinners | 598 | 957 | 1,403 |\n| Etosha · 4 lunches, 3 dinners | 2,110 | 2,180 | 2,330 |\n| **Ten days, per person** | **3,934** | **4,731** | **6,684** |",
+    "**Windhoek.** At Joe's Beerhouse, 160 Nelson Mandela Avenue, kapana and pap costs NAD 135, a burger NAD 135, a game loin NAD 289 and a large Hansa draught NAD 33: a budget dinner is kapana with a beer (NAD 168), a mid-range one the game loin with a beer (NAD 322). The comfort level eats at Leo's at the Castle in Hotel Heinitzburg: springbok carpaccio (NAD 275), oryx loin (NAD 510) and a glass of Cap Classique (NAD 108), NAD 893 a head. The day-1 lunch is counted at about NAD 160, 220 and 300 from Joe's lunch dishes.",
+    "**Sesriem.** Sossusvlei Lodge's 2027 meal rates are NAD 290 for lunch and NAD 150 for a lunch pack; the comfort level pays NWR's rates at Sossus Dune Lodge, NAD 300 for lunch and NAD 265 for a lunch pack.",
+    "**Swakopmund.** At Kücki's Pub, 22 Tobias Hainyeko Street, the burger costs NAD 163, Atlantic sole NAD 322, beef fillet NAD 387 and garlic snails NAD 121. At The Tug by the jetty, hake costs NAD 235, Skeleton Coast kabeljou NAD 395, kingklip NAD 375 and six Walvis Bay oysters NAD 270, with a Windhoek Lager at NAD 30 and a 500 ml Hansa draught at NAD 40. Both are evening restaurants (The Tug opens at noon on Sundays only), so the lunch after the Living Desert tour is counted at about NAD 170, 200 and 250 from the same menus.",
+    "**Etosha.** The NWR camps charge NAD 300 for lunch, NAD 350 for the set dinner, NAD 400 for the braai and NAD 265 for a lunch pack. The budget level takes lunch packs on all four Etosha days; mid-range and comfort eat lunch in the camp restaurant on days 6 and 7 and take packs on days 8 and 9; the comfort level has the braai every evening."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Getting around: the hire car and diesel",
+   "paragraphs": [
+    "The car is collected on the morning of day 2 and returned on day 10: eight days of hire. Namib Trails 4x4 in Windhoek charges NAD 2,270 a day in high season (NAD 2,070 in low season) for a Toyota Hilux Double Cab 4x4 hired for 7 to 14 days, with insurance and unlimited kilometres included and a standard excess of NAD 30,000. The mid-range level takes that Hilux (NAD 18,160), the comfort level adds Namib Trails' zero-excess cover at NAD 450 a day (NAD 21,760), and the budget level takes Namibia2Go's 2x4 Toyota Corolla Cross from NAD 1,560 a day with zero excess included (NAD 12,480), enough for the loop in the dry months.",
+    "The loop is about 2,100 km, counting the drive into the Sossusvlei dunes and the game drives in Etosha. Namib Trails lists its Hilux at 7.3 litres per 100 km, so it needs about 155 litres: about NAD 4,800 at about NAD 31 a litre for diesel, the November 2026 price at Walvis Bay plus a little for the inland pumps. The same figure stands for the budget car. Pay for fuel in cash.",
+    "Airport transfers on day 1 and day 10 cost nothing extra: Asco Car Hire runs a free shuttle between the airport, its depot and your Windhoek hotel, and Namib Trails includes an airport pickup with its rentals."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Park fees, the Deadvlei shuttle and the tours",
+   "paragraphs": [
+    "| For two (NAD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Park fees, Namib-Naukluft and Etosha | 1,240 | 1,240 | 1,240 |\n| Deadvlei shuttle | about 520 | about 520 | – |\n| Sossus Dune Lodge guided drive to the vlei | – | – | 1,500 |\n| Living Desert tour, Swakopmund | 2,200 | 2,200 | 2,200 |\n| Etosha night drive | 1,500 | 1,500 | 1,500 |\n| Etosha morning guided drive | – | – | 1,300 |\n| **Total** | **5,460** | **5,460** | **7,740** |",
+    "Both parks charge the same fee: NAD 280 per person aged 16 and over from outside the Southern African Development Community (SADC) and NAD 60 for a car with ten seats or fewer, so two adults and their car pay NAD 620 when they enter at Sesriem and again at Etosha. The budget counts each park once, as the itinerary enters each one only once.",
+    "Since 1 May 2026 no private car may drive beyond the 2x4 parking at the end of the Sossusvlei tar road; the concession shuttle to Deadvlei costs about NAD 260 per person. At the comfort level, Sossus Dune Lodge's guided drive to the vlei (NAD 750 per person) replaces it. The Living Desert tour from Swakopmund costs NAD 1,100 per person in 2027, and NWR's guided drives in Etosha NAD 750 per person at night and NAD 650 in the morning."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Visas, SIM cards and the 10%",
+   "paragraphs": [
+    "Most visitors need a visa, bought online before travel or at the counter at Hosea Kutako airport: NAD 1,600 for adults and children over 11, NAD 3,200 for two. Brazilian passport holders need none and can take NAD 3,200 off the totals. A higher counter fee of NAD 2,000 has been approved and applies once it is published in the Government Gazette, so apply online.",
+    "MTC's 10 GB data bundle, valid for 30 days, costs NAD 159; the budget and mid-range levels take one each (NAD 318), the comfort level the 20 GB bundle at NAD 299 each (NAD 598). Coverage stops in much of Etosha and the desert, so download offline maps.",
+    "The 10% on top covers drinks at the camps and lodges, coffee and snacks on the road, and tips: about NAD 6,500 for two on a budget, NAD 9,300 at mid-range and NAD 12,400 at comfort level. The [money guide](namibia/money-namibia) gives the usual tips, such as NAD 300 a day for a lodge's safari guide."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "One day at mid-range: day 7 in Etosha",
+   "paragraphs": [
+    "| Day 7 at Okaukuejo, for two (NAD) | |\n|---|---:|\n| Bush chalet with breakfast, 2 × NAD 2,680 | 5,360 |\n| Lunch in the camp restaurant, 2 × NAD 300 | 600 |\n| NWR set dinner, 2 × NAD 350 | 700 |\n| Night drive, 2 × NAD 750 | 1,500 |\n| Hilux, one day | 2,270 |\n| Diesel for about 120 km of game drives | about 300 |\n| **The day for two** | **about 10,700** |",
+    "A day in the park is one of the dearer days of the trip, because the night drive comes on top of the room. Driving days cost less on the ground but burn more diesel: the 515 km from Swakopmund to Okaukuejo use about NAD 1,200 of it."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "The flight from Frankfurt, and the totals in euros",
+   "paragraphs": [
+    "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for late June to late July 2027 and from EUR 1,795 (about NAD 34,000) for May 2027. With the July fare, the ten days come to about NAD 67,850 per person on a budget, NAD 83,000 at mid-range and NAD 100,350 at comfort level.",
+    "At the European Central Bank's rate of 1 December 2026, ZAR 18.9137 to the euro (the Namibian dollar is pegged to the rand at par), the mid-range trip on the ground, NAD 51,000 per person, is about EUR 2,700."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Travelling from January to June instead",
+   "paragraphs": [
+    "Outside July to October the same trip costs less. NWR's rooms drop to NAD 2,210 per person for an Okaukuejo bush chalet and NAD 2,160 at Namutoni, and Sossusvlei Lodge to NAD 2,905 per person from January to June 2027, so the mid-range rooms fall from about NAD 51,400 to NAD 44,400 for two. Namib Trails' low-season rate of NAD 2,070 a day saves another NAD 1,600 on the car; it quotes the season with each booking. With the 10%, the mid-range trip comes to about NAD 92,700 for two, NAD 46,300 each.",
+    "The trade-off is the weather and the animals. The main rains fall from December to April, when gravel roads can turn slippery and Etosha's animals spread away from the waterholes; game viewing is best from May to October. May and June combine the lower rates with dry roads."
+   ],
+   "asOf": "2026-12-01"
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much does ten days in Namibia cost per day?",
+   "a": "About NAD 3,600 per person a day on a budget, NAD 5,100 at mid-range and NAD 6,800 at comfort level, with two sharing a room, everything on the ground included and the flight on top."
+  },
+  {
+   "q": "What is the biggest cost?",
+   "a": "The rooms, close to half of every level, then the hire car: NAD 2,270 a day for a Namib Trails Hilux in high season, about NAD 18,200 for eight days."
+  },
+  {
+   "q": "Is the park fee charged every day?",
+   "a": "The fee is charged when you enter: NAD 280 per adult from outside SADC plus NAD 60 for the car. This budget counts it once at Sossusvlei and once at Etosha, the way the itinerary enters each park."
+  },
+  {
+   "q": "Can a budget trip be cheaper still?",
+   "a": "Yes, by camping: NWR's Sesriem Campsite costs NAD 670 per person and Okaukuejo's campsite NAD 560 from July to October, with a camping-equipped 4x4 from Namib Trails at NAD 2,370 a day for one or two people. Meals then depend on what you cook."
+  },
+  {
+   "q": "Does the total include the flight?",
+   "a": "No. A Frankfurt-Windhoek return on South African Airways was advertised from EUR 1,693, about NAD 32,000 per person, for late June to late July 2027; with it, the mid-range trip comes to about NAD 83,000 per person."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hotel Heinitzburg · Rates",
+   "url": "https://heinitzburg.com/en/booking/rates",
+   "supports": "Per room per night with breakfast: Twin Standard Deluxe NAD 5,616.00 and Double Superior Deluxe NAD 7,182.78 (2027, 1 January-31 December).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Hotel Uhland",
+   "url": "https://www.hoteluhland.com/",
+   "supports": "147 Dr Kenneth David Kaunda Street, Windhoek; double room from NAD 1,460 for two with breakfast buffet.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Desert Quiver Camp · Rates",
+   "url": "https://www.desertquivercamp.com/rates.html",
+   "supports": "2027 high season (1 July-30 November): NAD 2,385 per person sharing with dinner, bed and breakfast at Sossusvlei Lodge; Sossusvlei Lodge meals 2027: breakfast NAD 200, lunch NAD 290, dinner NAD 460, lunch pack NAD 150; 5 km from the park gate.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sossusvlei Lodge · Rates",
+   "url": "https://www.sossusvleilodge.com/rates.html",
+   "supports": "2027 standard unit NAD 3,905 per person sharing, dinner, bed and breakfast (1 July-30 November) and NAD 2,905 (1 January-30 June and December).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Sossus Dune Lodge",
+   "url": "https://www.nwr.com.na/resorts/sossus-dune-lodge/",
+   "supports": "Inside the Namib-Naukluft Park; guests can reach Sossusvlei before sunrise and stay until after sunset.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Alte Brücke · Rack rates 2027",
+   "url": "https://altebrucke.com/wp-content/uploads/2026/02/RACK-Rates-2027.pdf",
+   "supports": "Erf 447, Strand Street South, Swakopmund; luxury one-bedroom chalet NAD 2,220 per chalet per night for two with breakfast, 3 January-18 December 2027.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Gondwana Collection · The Delight Swakopmund",
+   "url": "https://gondwana-collection.com/accommodation/the-delight-swakopmund",
+   "supports": "Corner of Theo Ben Gurirab Ave and Nathaniel Maxuilili St; 54 rooms; a short walk to the Mole; secure parking; twin room NAD 2,106 per person sharing with breakfast.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Swakopmund Guesthouse · Rack rates 2027",
+   "url": "https://swakopmundguesthouse.com/wp-content/uploads/2026/02/2027-Swakopmund-Guesthouse-RACK-Rates-Published-07022026.pdf",
+   "supports": "Bed and breakfast per person sharing, 2027: standard NAD 1,900, luxury NAD 2,100, suite NAD 2,800.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Rack rates 1 November 2026-31 October 2027",
+   "url": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
+   "supports": "Per person sharing with breakfast: Okaukuejo double NAD 1,900/2,380, bush chalet NAD 2,210/2,680, waterhole chalet NAD 2,380/3,480; Namutoni double NAD 1,840/2,310, bush chalet NAD 2,160/2,680 (November-June/July-October); Sossus Dune Lodge NAD 4,030/7,000 with dinner, bed and breakfast and guided drive NAD 750; Etosha guided drives NAD 650, night drives NAD 750 per person; no pre-bookings for activities in the rainy season.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Meal rates 2026-2027",
+   "url": "https://www.nwr.com.na/wp-content/uploads/2026/09/Meal-Rates-2026-2027.pdf",
+   "supports": "Standard prepaid meals per person: breakfast NAD 200, lunch NAD 300, dinner NAD 350, braai NAD 400, lunch pack NAD 265.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Joe's Beerhouse · Menu",
+   "url": "https://joesbeerhouse.com/lekker-menu/",
+   "supports": "160 Nelson Mandela Avenue, Windhoek; Kapana & Pap NAD 135; Classic Burger NAD 135; Namibian Bobotie NAD 195; Springbok Medallions NAD 265; Game Loin NAD 289; Hansa Draught large NAD 33.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Hotel Heinitzburg · Leo's at the Castle menu",
+   "url": "https://www.heinitzburg.com/en/menus/leos-at-the-castle-menu",
+   "supports": "Oryx loin NAD 510; springbok carpaccio NAD 275; fresh Walvis Bay oysters NAD 225.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kücki's Pub · Menu",
+   "url": "https://kuckispub.com/menu/",
+   "supports": "22 Tobias Hainyeko Street, Swakopmund, since 1981; Atlantic sole NAD 322; Kücki's burger NAD 163; beef fillet NAD 387; garlic snails NAD 121; locally caught kabeljou.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Tug · Restaurant",
+   "url": "https://www.the-tug.com/",
+   "supports": "A. Schad Promenade, Molen Road, jetty area, Swakopmund; seafood restaurant.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Tug · Menu (19 November 2026)",
+   "url": "https://www.the-tug.com/menu/The-Tug-Menu-Digital.pdf",
+   "supports": "Six Walvis Bay oysters NAD 270; Skeleton Coast kabeljou NAD 395; hake NAD 235; kingklip NAD 375; Monday-Saturday 17:00-22:00, Sunday 12:00-22:00.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namib Trails 4x4 · Vehicles and rates",
+   "url": "https://namibia4x4.rentals/landing-pages/namibtrails4x4-vehicles-rates.html",
+   "supports": "Toyota Hilux Double Cab 4x4, no camping, 7-14 days: NAD 2,270 a day high season, NAD 2,070 low season; insurance and unlimited kilometres included; airport pickup listed with all rentals; standard excess NAD 30,000, zero excess NAD 450 a day; 7.3 l/100 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namib Trails 4x4 · Terms and conditions",
+   "url": "https://namibia4x4.rentals/assets/documents/Terms-and-Conditions.pdf",
+   "supports": "80 km/h on gravel, 120 km/h on tar; vehicle tracker; speeding voids all insurance and reduced excesses; no driving on long-distance roads between sunset and sunrise.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Fleet",
+   "url": "https://namibia2go.com/fleet",
+   "supports": "2x4 Toyota Corolla Cross from NAD 1,560 a day with unlimited kilometres, zero-excess insurance and no deposit.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Asco Car Hire · Services",
+   "url": "https://www.ascocarhire.com/services.html",
+   "supports": "Free airport shuttle seven days a week to the depot or to your accommodation in the city; flight details 7 days ahead; first bus to the airport 07:30, last 15:30.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Namibian · Holiday fuel budget (26 November 2026)",
+   "url": "https://www.namibian.com.na/this-december-start-your-holiday-budget-with-fuel",
+   "supports": "Walvis Bay pump prices in November 2026: petrol NAD 28.58, diesel NAD 30.86 a litre.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OSRM car routing on OpenStreetMap data · Windhoek to Sesriem",
+   "url": "https://router.project-osrm.org/route/v1/driving/17.07727,-22.57761;15.79849,-24.48713?overview=false",
+   "supports": "Road distance about 340 km; the same router gives the other legs: Sesriem-Swakopmund about 345 km, Swakopmund-Okaukuejo about 515 km, Okaukuejo-Namutoni via Halali about 155 km, Namutoni-Windhoek about 515 km, Swakopmund-Twyfelfontein about 330 km, Twyfelfontein-Okaukuejo about 340 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Park entrance and conservation fees from 1 April 2026",
+   "url": "https://www.nwr.com.na/wp-content/uploads/2026/10/Namibia-Park-Entrance-Fees-April-2026.pdf",
+   "supports": "Etosha and Namib-Naukluft: foreign adults from outside SADC aged 16 and over NAD 140 entrance plus NAD 140 conservation fee; ages 9-15 NAD 180; 8 and under free; car with 10 seats or fewer NAD 60.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "ATTA · Sossusvlei shuttle services and Deadvlei access (ministry notice of 14 April 2026)",
+   "url": "https://atta.travel/resource/information-on-sossusvlei-shuttle-services-and-deadvlei-access.html",
+   "supports": "From 1 May 2026 only the concession shuttle (About Adelt Sossusvlei Management) and lodge guides with their own guests go beyond the 2x4 parking; no self-driving beyond it.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibian.org · Access to Sossusvlei for self-drivers prohibited",
+   "url": "https://namibian.org/blog/access-to-sossusvlei-for-self-drivers-prohibited",
+   "supports": "The concession shuttle was reported at NAD 260 per person, children half price; about 5 km of partly deep sand from the 2x4 parking.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Living Desert Tours",
+   "url": "https://livingdeserttours.com.na/",
+   "supports": "4-5 hours; pickup 08:00 at Swakopmund accommodation (minimum two adults); daily except 1 January and 25 December; 2027 NAD 1,100 per person aged 13 and over, NAD 600 aged 12 and under; chameleons, snakes, lizards, scorpions and geckos; ends on a dune above the Atlantic.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibian High Commission London · Visa requirements fact sheet (Ministry of Home Affairs, 28 May 2025)",
+   "url": "https://www.namibiahc.org.uk/perch/resources/factsheetvisarequirementstonamibia-1.pdf",
+   "supports": "Holiday visa on arrival or e-visa NAD 1,600 for adults and children aged 11 and over from non-African countries; Brazil visa-exempt.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "MTC · Prepaid data bundles",
+   "url": "https://www.mtc.com.na/prepaid/databundle/1767",
+   "supports": "Giga data bundles valid 30 days: 10 GB NAD 159, 20 GB NAD 299.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "South African Airways · Flights to Windhoek",
+   "url": "https://www.flysaa.com/en/flights-to-windhoek",
+   "supports": "Frankfurt-Windhoek round trip, economy, from EUR 1,693 for 28 June-28 July 2027; fares collected within the last 48 hours.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "South African Airways · Flights from Frankfurt to Windhoek",
+   "url": "https://www.flysaa.com/en/flights-from-frankfurt-to-windhoek",
+   "supports": "Round trip, economy, from EUR 1,795 for May 2027; listed with flights from Johannesburg.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "European Central Bank · ZAR reference rate",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.ZAR.EUR.SP00.A?lastNObservations=1&format=csvdata",
+   "supports": "ZAR 18.9137 per EUR on 1 December 2026; the Namibian dollar is pegged to the rand at par.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Tourism Board · Northern region",
+   "url": "https://visitnamibia.com.na/2022/03/northern-region/",
+   "supports": "Etosha game viewing best May to October; Fischer's Pan with greater and lesser flamingos in the rainy season; Lake Otjikoto outside Tsumeb, used to dispose of German armaments in the First World War; tarred access via Andersson and Von Lindequist gates.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Tourism Board · Climate",
+   "url": "https://visitnamibia.com.na/climate/",
+   "supports": "Winter May to September; main rains December to April; the coast is cool and mostly dry, with fog that lifts mid-morning.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Sesriem Campsite",
+   "url": "https://www.nwr.com.na/resorts/sesriem-campsite/",
+   "supports": "Sesriem Canyon about 1 km long and 30-40 m deep; filling station and shop at Sesriem; Sossusvlei 60 km.",
+   "checkedOn": "2026-12-01"
+  }
+ ]
+}
