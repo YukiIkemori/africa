@@ -5,11 +5,11 @@
  "name": "Hermanus",
  "title": "Hermanus whale watching: the cliff path, boat trips and when to go",
  "description": "When southern right whales are in Walker Bay, where to watch them free from the Hermanus cliff path, and what a licensed boat trip from the New Harbour costs.",
- "intro": "Every winter and spring, southern right whales come close to the rocks of Walker Bay, close enough to be watched from a bench on the cliff path with a coffee in hand. Hermanus has built its year around them: viewing terraces at the Old Harbour, licensed boats in the New Harbour and a whale festival in September. The town is an easy drive from Cape Town, but whales keep their own hours, so a night here gives you an evening and an early morning on the cliffs.",
- "answer": "Come between June and November; the whales are easiest to see from August to October, and almost all have left by December. Stay one or two nights in central Hermanus near the Old Harbour, and book your boat seat and, for the festival weekend at the end of September, your room before the trip. Watching from the cliff path is free; a two-hour boat trip from the New Harbour costs ZAR 1,500 per adult with Hermanus Whale Cruises or ZAR 1,580 with Southern Right Charters.",
+ "intro": "Every winter and spring, southern right whales come close to the rocks of Walker Bay, close enough to be watched from a bench on the cliff path with a coffee in hand. Hermanus has built its year around them: viewing terraces at the Old Harbour, licensed boats in the New Harbour and a whale festival at the turn of September and October. The town is an easy drive from Cape Town, but whales keep their own hours, so a night here gives you an evening and an early morning on the cliffs.",
+ "answer": "Come between June and November; the whales are easiest to see from August to October, and almost all have left by December. Stay one or two nights in central Hermanus near the Old Harbour, and book your boat seat and, for the whale festival weekend in late September or early October, your room before the trip. Watching from the cliff path is free; a two-hour boat trip from the New Harbour costs ZAR 1,500 per adult with Hermanus Whale Cruises or ZAR 1,580 with Southern Right Charters.",
  "duration": "1–2 nights",
  "base": "Central Hermanus near the Old Harbour, or Voëlklip near Grotto Beach",
- "season": "Southern right whales from June to November, easiest to see in August, September and October; the whale festival is usually on the last weekend of September.",
+ "season": "Southern right whales from June to November, easiest to see in August, September and October; the whale festival falls in late September or early October.",
  "searchIntent": "Time a Hermanus visit for the southern right whale season and choose between free land-based viewing on the cliff path and a licensed whale-watching boat.",
  "keywords": [
   "Hermanus",
@@ -24,7 +24,7 @@
    "title": "When the whales are in Walker Bay",
    "paragraphs": [
     "Southern right whales spend the summer feeding in Antarctic waters and swim north to the sheltered bays of the southern Cape, where their calves are born. The first arrive between Cape Town and Gqeberha (Port Elizabeth) every June and July; numbers build through the winter, August and September are the peak, when most pregnant females have arrived, and by December almost all have left. They are easiest to see in August, September and October, when dozens can sometimes be counted from one viewpoint. Adults are about the size of a bus and weigh up to 60 tonnes, and they move slowly near the surface, which is why they were once the right whale to hunt.",
-    "Plan around the season rather than a date. Hermanus Whale Cruises and Southern Right Charters, two of the licensed boat operators, run whale-watching trips from June to the end of November. The Hermanus Whale Festival is usually held on the last weekend of September; in 2027 that is 25 and 26 September, straight after Heritage Day, a public holiday on Friday 24 September, so book rooms early for the long weekend. Outside the season the cliff path is still a fine walk, but there are no whales to promise."
+    "Plan around the season rather than a date. Hermanus Whale Cruises and Southern Right Charters, two of the licensed boat operators, run whale-watching trips from June to the end of November. The Hermanus Whale Festival is held over a weekend in late September or early October (in 2026, from 2 to 4 October), and its website gives each year's dates; once the 2027 dates are out, book rooms early for that weekend. Outside the season the cliff path is still a fine walk, but there are no whales to promise."
    ],
    "asOf": "2026-12-01"
   },
@@ -85,7 +85,7 @@
   },
   {
    "q": "When is the Hermanus Whale Festival in 2027?",
-   "a": "It is usually held on the last weekend of September, which in 2027 is 25 and 26 September, after Heritage Day on Friday 24 September. Book rooms early for that long weekend."
+   "a": "The festival is held over a weekend in late September or early October; in 2026 it ran from 2 to 4 October. The 2027 dates appear on the festival's website; book a room as soon as they are out."
   },
   {
    "q": "Will I see a great white shark at Gansbaai?",
@@ -97,7 +97,7 @@
   "name": "Cape Town International Airport",
   "address": "Cape Town International Airport, Matroosfontein, Cape Town, South Africa",
   "mode": "gateway",
-  "onward": "Drive the N2 east from Cape Town International over Sir Lowry's Pass and through Grabouw; Hermanus is about 120 km from central Cape Town, about 90 minutes."
+  "onward": "Drive the N2 east from Cape Town International over Sir Lowry's Pass and through Grabouw; Hermanus is about 103 km from the airport (about 120 km from central Cape Town), about 90 minutes."
  },
  "related": [
   "cape-town",
@@ -246,6 +246,18 @@
    "url": "https://www.gov.za/about-sa/public-holidays",
    "supports": "Heritage Day on 24 September; 2027 public holiday dates.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Hermanus Whale Festival",
+   "url": "https://www.hermanuswhalefestival.co.za/",
+   "supports": "Hermanus Whale Festival 2026 held from 2 to 4 October 2026; the festival has run for 35 years.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
+   "url": "https://www.openstreetmap.org/directions",
+   "supports": "Road distance from Cape Town International to Hermanus about 103 km, about 90 minutes.",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -259,7 +271,8 @@
    "Distances: 120 km / 90 minutes from Cape Town is South African Tourism's figure; Gansbaai 45 km / 54 min and Stony Point 50 km / 45 min are OSRM routes on OpenStreetMap data. south-africa-14-days gives 103 km from Cape Town airport (OSRM).",
    "The 2027 festival dates assume the usual last weekend of September; no 2027 programme is published (whalefestival.co.za no longer belongs to the festival). where-to-stay-south-africa does not cover Hermanus, so the link to it was removed.",
    "Restaurants are named only for their own menus: Bientang's Cave (menu dated August 2025) and The Marine Hotel (Dineplan menu updated 15 June 2026). Creation Wines publishes no tasting price on its home page.",
-   "Blind score 6.5 (2026-12-01); fixed: base and book-first in the answer, food box rebuilt (five items, two per restaurant at most, no 'fish of the day'), cliff path length, new Hemel-en-Aarde and Stony Point section, Gansbaai great-white wording from the operator's dated page, Hermanus Whale Cruises times and eco-cruise price, Fernkloof fee and hours, 2027 festival weekend, distance anchored to central Cape Town."
+   "Blind score 6.5 (2026-12-01); fixed: base and book-first in the answer, food box rebuilt (five items, two per restaurant at most, no 'fish of the day'), cliff path length, new Hemel-en-Aarde and Stony Point section, Gansbaai great-white wording from the operator's dated page, Hermanus Whale Cruises times and eco-cruise price, Fernkloof fee and hours, 2027 festival weekend, distance anchored to central Cape Town.",
+   "Consistency sweep 2026-12-01: Whale festival: the assumed 25-26 September 2027 date removed; organiser page (hermanuswhalefestival.co.za) shows the 2026 festival on 2-4 October, so intro, answer, season, section 1 and FAQ now say late September or early October, 2026 dates given, 2027 dates on the festival's website (source added); airport distance given as about 103 km from Cape Town International (OSRM row added)."
   ]
  },
  "photos": [

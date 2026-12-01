@@ -56,7 +56,7 @@
   {
    "title": "Fitting the route before or after Kruger",
    "paragraphs": [
-    "The route sits between Johannesburg and Kruger. Graskop is 377 km by road from O.R. Tambo, about six hours' drive by South African Tourism's estimate, and 90 km from Kruger Mpumalanga International Airport (MQP). Hazyview is 39 km from Graskop, 13 km from Phabeni Gate and 42 km from Paul Kruger Gate, so it works as a base for both: a day on the escarpment, then an early start in the park. From Graskop, Paul Kruger Gate is 81 km away.",
+    "The route sits between Johannesburg and Kruger. Graskop is about 380 km by road from O.R. Tambo airport, about six hours' drive from Johannesburg by South African Tourism's estimate, and 90 km from Kruger Mpumalanga International Airport (MQP). Hazyview is 39 km from Graskop, 13 km from Phabeni Gate and 42 km from Paul Kruger Gate, so it works as a base for both: a day on the escarpment, then an early start in the park. From Graskop, Paul Kruger Gate is 81 km away.",
     "**Graskop** puts you a few minutes from God's Window and has the restaurants and pancake houses of a small tourist town. **Hazyview** is the better base if Kruger is the main event and the escarpment a day trip. The [Kruger guide](south-africa/kruger-national-park) explains which gate suits which camp.",
     "Germany notes repeated violent protests around Emalahleni, on the main road from Johannesburg east to the canyon and Kruger, so plan that stretch for daylight. Mist on the high road can close in quickly in summer. The lowveld below the escarpment, including Hazyview, is in a malaria area; the [health and safety guide](south-africa/health-and-safety-south-africa) explains the advice by season."
    ],
@@ -164,7 +164,7 @@
   {
    "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
    "url": "https://www.openstreetmap.org/directions",
-   "supports": "Road distances from Graskop: God's Window 9 km, Pilgrim's Rest 15 km, Bourke's Luck Potholes 35 km, Three Rondavels 52 km, Hazyview 39 km, Paul Kruger Gate 81 km, Kruger Mpumalanga International 90 km, Johannesburg O.R. Tambo 377 km; loop legs God's Window–Lisbon Falls 11 km, Lisbon–Berlin 3 km, Berlin–Bourke's Luck 26 km, Bourke's Luck–Three Rondavels 17 km, Three Rondavels–Pilgrim's Rest 47 km, Pilgrim's Rest–Graskop 15 km (about 2.5 hours' driving); Hazyview to Phabeni Gate 13 km and Paul Kruger Gate 42 km; the airport to Hazyview 46 km.",
+   "supports": "Road distances from Graskop: God's Window 9 km, Pilgrim's Rest 15 km, Bourke's Luck Potholes 35 km, Three Rondavels 52 km, Hazyview 39 km, Paul Kruger Gate 81 km, Kruger Mpumalanga International 90 km, Johannesburg O.R. Tambo about 380 km; loop legs God's Window–Lisbon Falls 11 km, Lisbon–Berlin 3 km, Berlin–Bourke's Luck 26 km, Bourke's Luck–Three Rondavels 17 km, Three Rondavels–Pilgrim's Rest 47 km, Pilgrim's Rest–Graskop 15 km (about 2.5 hours' driving); Hazyview to Phabeni Gate 13 km and Paul Kruger Gate 42 km; the airport to Hazyview 46 km.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -218,7 +218,8 @@
    "Mac Mac: South African Tourism places picnic tables, pines and rock pools at Mac Mac Falls and a curio market there; the Mac Mac Pools are a separately gated stop on the R532 by some accounts, so the text says the pools are 'nearby' rather than at the viewpoint.",
    "The sample day's times are editorial; the drive times are OSRM. 'Sunrise at the viewpoints' was removed because the viewpoint gate hours could not be confirmed.",
    "Johannesburg distance: Graskop 377 km from O.R. Tambo (OSRM); kruger-national-park gives Hazyview 384 km. Different towns, so both kept.",
-   "Blind score 6.0 (2026-12-01); fixed: research narrative on MTPA tariffs removed, answer now with the Blyde Dam cruise and pancake prices and the loop distance, sample day table with legs and times, Blyde Dam cruise, Pilgrim's Rest rewritten (Alanglade, Royal Hotel, tours), Berlin/Lisbon/Mac Mac described, food box rebuilt (four items, two from Harrie's, no biltong shared with Kruger), Emalahleni line from Germany, 39 km base distance clarified, sunrise claims removed."
+   "Blind score 6.0 (2026-12-01); fixed: research narrative on MTPA tariffs removed, answer now with the Blyde Dam cruise and pancake prices and the loop distance, sample day table with legs and times, Blyde Dam cruise, Pilgrim's Rest rewritten (Alanglade, Royal Hotel, tours), Berlin/Lisbon/Mac Mac described, food box rebuilt (four items, two from Harrie's, no biltong shared with Kruger), Emalahleni line from Germany, 39 km base distance clarified, sunrise claims removed.",
+   "Consistency sweep 2026-12-01: Graskop about 380 km from O.R. Tambo; six hours attributed to South African Tourism's estimate from Johannesburg."
   ]
  },
  "photos": [

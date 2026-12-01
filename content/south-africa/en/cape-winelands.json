@@ -23,7 +23,7 @@
   {
    "title": "Stellenbosch or Franschhoek as a base",
    "paragraphs": [
-    "Stellenbosch was founded in 1679 by Simon van der Stel, governor of the Cape, on the banks of the Eerste River, which makes it the second-oldest formal settlement in South Africa. He ordered oaks planted along its streets, and the town is still called Eikestad, the town of oaks; their shade covers Dorp Street, one of the longest rows of surviving old buildings in southern Africa, with Cape Dutch and Victorian fronts. It is a university town with pavement cafés, 50 km east of Cape Town and about 45 minutes by car. The Stellenbosch Wine Routes, South Africa's first, opened in 1971 and now represent more than 200 wine and grape producers.",
+    "Stellenbosch was founded in 1679 by Simon van der Stel, governor of the Cape, on the banks of the Eerste River, which makes it the second-oldest formal settlement in South Africa. He ordered oaks planted along its streets, and the town is still called Eikestad, the town of oaks; their shade covers Dorp Street, one of the longest rows of surviving old buildings in southern Africa, with Cape Dutch and Victorian fronts. It is a university town with pavement cafés, about 50 km east of central Cape Town and about 45 minutes by car. The Stellenbosch Wine Routes, South Africa's first, opened in 1971 and now represent more than 200 wine and grape producers.",
     "Franschhoek, the French corner, lies in a narrower valley under the Groot Drakenstein mountains, about 70 km from Cape Town International, around an hour by car. Its Huguenot heritage dates from 1688, and the Huguenot Memorial Museum tells the story of the French Protestant refugees who settled here, from their flight out of France to their farms at the Cape. About 50 wineries work along the Franschhoek route, and the village is known for its restaurants. Choose Stellenbosch for a larger town with more restaurants and history on foot; choose Franschhoek for a village base with the Wine Tram starting on Main Road."
    ]
   },
@@ -76,11 +76,11 @@
   },
   {
    "q": "Should I stay in Stellenbosch or Franschhoek?",
-   "a": "Stellenbosch is a larger university town about 50 km from Cape Town with more evening life and the Vine Hopper; Franschhoek is a village with the Wine Tram on Main Road. Both work for two nights."
+   "a": "Stellenbosch is a larger university town about 50 km from central Cape Town with more evening life and the Vine Hopper; Franschhoek is a village with the Wine Tram on Main Road. Both work for two nights."
   },
   {
    "q": "Can I visit the Winelands as a day trip from Cape Town?",
-   "a": "Yes. Stellenbosch is about 45 minutes by car and Franschhoek about an hour from the airport; the Wine Tram company collects from Cape Town addresses, so nobody has to drive after tasting."
+   "a": "Yes. Stellenbosch is about half an hour by car from the airport and 45 minutes from central Cape Town, and Franschhoek about an hour from either; the Wine Tram company collects from Cape Town addresses, so nobody has to drive after tasting."
   },
   {
    "q": "What is the drink-driving limit in South Africa?",
@@ -100,7 +100,7 @@
   "name": "Cape Town International Airport",
   "address": "Cape Town International Airport, Matroosfontein, Cape Town, South Africa",
   "mode": "gateway",
-  "onward": "Drive the N2 and R310 to Stellenbosch, about 50 km from Cape Town, or arrange a transfer; Franschhoek is about 70 km from the airport."
+  "onward": "Drive the N2 and R310 to Stellenbosch, about 35 km from the airport, or arrange a transfer; Franschhoek is about 70 km from the airport."
  },
  "related": [
   "cape-town",
@@ -291,6 +291,12 @@
    "url": "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Wine-Styles/",
    "supports": "Steen as a local name for chenin blanc; chenin-led white blends; Cap Classique as sparkling wine made by second fermentation in the bottle in which it is sold.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
+   "url": "https://www.openstreetmap.org/directions",
+   "supports": "Road distances: Cape Town International to Stellenbosch about 34 km (about 33 minutes) and to Franschhoek about 71 km (about 1 hour); central Cape Town to Stellenbosch about 50 km (about 45 minutes) and to Franschhoek about 76 km (about 1 hour).",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -303,7 +309,8 @@
    "The Wine Tram publishes no transfer price (quote on request) and the Vine Hopper no ticket price; both are described without one. The Huguenot Memorial Museum publishes no hours or fee on the Huguenot Society site, so none are given.",
    "Franschhoek's main road: the Wine Tram and Grande Provence give the address as Main Road (R45); the hotel base now says Main Road. where-to-stay-south-africa lists hotels on both Main Road and Huguenot Street.",
    "Paarl distances are OSRM routes on OpenStreetMap data (Gardens to Paarl 61 km, Franschhoek to Paarl 29 km). Stellenbosch '50 km from Cape Town' is South African Tourism's figure; south-africa-10-days gives 52 km from Gardens by OSRM.",
-   "Blind score 6.5 (2026-12-01); fixed: book-the-tram-first and a costed tasting day in the answer, Babylonstoren fee and garden, Boschendal, Plaisir, Grande Provence and the Huguenot Monument described, Vine Hopper for Stellenbosch without a car, tram transfers, Main Road naming, Franschhoek trout in place of the farm platter, safety cut to one line, Paarl and the Taal Monument, pinotage, chenin and Cap Classique."
+   "Blind score 6.5 (2026-12-01); fixed: book-the-tram-first and a costed tasting day in the answer, Babylonstoren fee and garden, Boschendal, Plaisir, Grande Provence and the Huguenot Monument described, Vine Hopper for Stellenbosch without a car, tram transfers, Main Road naming, Franschhoek trout in place of the farm platter, safety cut to one line, Paarl and the Taal Monument, pinotage, chenin and Cap Classique.",
+   "Consistency sweep 2026-12-01: Stellenbosch distances given by basis (about 35 km from the airport, about 50 km from central Cape Town; OSRM row added) in airport.onward, FAQs and section 1; Plaisir ZAR 110 kept as the edition figure (the other guides' ZAR 80 Wine Tram tasting removed); in this sweep plaisir.co.za/taste/ served only the estate's home content and the tasting-menu link could not be opened, so ZAR 110 rests on this guide's earlier read of 2026-12-01."
   ]
  },
  "photos": [

@@ -6,7 +6,7 @@
   "title": "When to go to South Africa: Cape summer, Kruger winter and whale season",
   "description": "South Africa's seasons pull in opposite directions: the Cape is dry in summer, Kruger in winter. Month-by-month rain, whale season and the 2027 school holidays.",
   "intro": "The two halves of a first trip have opposite seasons. Cape Town gets most of its rain in winter, with June to August the wettest months, while the lowveld around Kruger gets almost all of its rain in summer and is dry from May to September. Each season also brings something of its own: whales and wildflowers in spring, young animals and migrant birds at Kruger in summer, the sardine run and Drakensberg snow in winter. School holidays decide when rooms and hire cars cost the most, so choose the month by which half matters more to you.",
-  "answer": "For Cape Town and Kruger in one trip, go in September: Cape Town's long-term average is 40 mm of rain that month against 93 mm in June, Mbombela near Kruger averages 23 mm, and southern right whales are in Walker Bay at Hermanus. For the Cape alone, November to March is driest; for Kruger alone, the dry season runs from May to September. Avoid the summer school holidays if you can: Pace Car Rental's automatic car in Cape Town costs ZAR 665 a day for seven days or more from 10 December to 10 January, against ZAR 615 either side of it until 15 April 2027. In any school holiday, book the Kruger camp and the hire car before the flights.",
+  "answer": "For Cape Town and Kruger in one trip, go in September: Cape Town's long-term average is 40 mm of rain that month against 93 mm in June, Mbombela near Kruger averages 23 mm, and southern right whales are in Walker Bay at Hermanus. For the Cape alone, November to March is driest; for Kruger alone, the dry season runs from May to September. Avoid the summer school holidays if you can: Pace Car Rental's Group D automatic in Cape Town costs ZAR 665 a day for seven days or more from 10 December to 10 January, against ZAR 615 from 17 November to 9 December and from 11 January to 15 April 2027. In any school holiday, book the Kruger camp and the hire car before the flights.",
   "duration": "Choose the month before the route; book school-holiday dates first",
   "base": "Cape Town, Kruger, Johannesburg and Durban",
   "season": "September suits a Cape-and-Kruger trip; November to March suits the Cape; May to September suits Kruger.",
@@ -57,7 +57,7 @@
       "title": "Kruger: the dry winter and the green summer",
       "paragraphs": [
         "In the lowveld, most of the rain falls between October and March: Mbombela averages 132 mm in January and 115 mm in December. From May to September it averages 8–23 mm a month. As the grass dies back and the leaves fall, the bush opens up and views from the road reach further; this is the main game-viewing season. Winter days are warm, with mean highs of 22.2–23.6°C from June to August, but early-morning drives are cold: the mean low in July is 7.4°C at Mbombela, so pack a warm layer for an open vehicle.",
-        "Summer brings green bush, afternoon storms and heat, with mean highs near 28°C at Mbombela. It is also the high season for malaria: around Kruger there is some risk all year, and the highest from September to May, while Cape Town, the Garden Route and the rest of the country have none. The [health and safety guide](south-africa/health-and-safety-south-africa) says which tablets to discuss with a travel clinic.",
+        "Summer brings green bush, afternoon storms and heat, with mean highs near 28°C at Mbombela. It is also the high season for malaria: around Kruger there is some risk all year, and the highest from September to May, while Cape Town, the Garden Route, Johannesburg and Durban have none. The [health and safety guide](south-africa/health-and-safety-south-africa) says which tablets to discuss with a travel clinic.",
         "The [Kruger guide](south-africa/kruger-national-park) explains how to choose between a rest camp and a private reserve in each season."
       ],
       "asOf": "2026-12-01"
@@ -66,7 +66,7 @@
       "title": "Whale season at Hermanus",
       "paragraphs": [
         "Southern right whales come to Walker Bay at Hermanus to calve and mate from about June to November. They are almost certain from September to November and easiest to see from August to October; in July and August numbers vary from year to year, and almost all have left by December.",
-        "The 12 km Cliff Path runs along the shore from one end of Hermanus to the other, and whales can come within a few metres of the rocks. Whale-watching cruises leave from the town and seats sell quickly in season, so book a cruise before the trip if you want one. The Hermanus Whale Festival is usually held on the last weekend of September. The [Hermanus guide](south-africa/hermanus) covers the viewpoints and a day trip from Cape Town."
+        "The 12 km Cliff Path runs along the shore from one end of Hermanus to the other, and whales can come within a few metres of the rocks. Whale-watching cruises leave from the town and seats sell quickly in season, so book a cruise before the trip if you want one. The Hermanus Whale Festival is held over a weekend in late September or early October; in 2026 it ran from 2 to 4 October. The [Hermanus guide](south-africa/hermanus) covers the viewpoints and a day trip from Cape Town."
       ],
       "asOf": "2026-12-01"
     },
@@ -226,6 +226,12 @@
       "url": "https://southafrica.net/gl/en/travel/article/the-wild-flower-route-through-northern-cape-feast-your-eyes-and-soul-on-the-pride-of-namaqualand",
       "supports": "Namaqualand daisies and more than 3,500 species from early August to the end of September, best from late August; N7 via Namaqua National Park, Kamieskroon and Springbok; Nieuwoudtville bulbs in March and April.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hermanus Whale Festival",
+      "url": "https://www.hermanuswhalefestival.co.za/",
+      "supports": "Hermanus Whale Festival 2026 held from 2 to 4 October 2026.",
+      "checkedOn": "2026-12-01"
     }
   ],
   "review": {
@@ -242,7 +248,8 @@
       "Malaria wording follows health-and-safety-south-africa (some risk all year around Kruger, highest September to May; UK TravelHealthPro and US CDC in sources). Kruger dry season is 'May to September' with the Mbombela WMO figures (8–23 mm), as in the Kruger and first-trip guides.",
       "Not added: Cape sea temperatures (no official page found; only commercial sea-temperature sites) and how far ahead Kruger camps open for booking (sanparks.org 403).",
       "Blind score 7.5 (2026-12-01); fixed: new 'What each season brings' section (Kruger summer birds and young animals, sardine run, Drakensberg snow, Namaqualand flowers), answer compares the ZAR 665 peak with the ZAR 615 shoulder and says what to book first in school holidays, whale section rewritten with the whales as subject, intro rain months aligned (June–August), malaria line aligned with the health guide, Kruger dry season May–September.",
-      "edition_lint WARN 'may be missing spaces' on the sardine-run source flags KwaZulu-Natal, the province's official name; left as written."
+      "edition_lint WARN 'may be missing spaces' on the sardine-run source flags KwaZulu-Natal, the province's official name; left as written.",
+      "Consistency sweep 2026-12-01: Whale festival sentence aligned with the organiser's 2026 dates (source added); malaria line no longer says 'the rest of the country' has none (north-east KwaZulu-Natal has low risk), now Cape Town, Garden Route, Johannesburg and Durban; Pace dates given in full."
     ]
   },
   "photos": [

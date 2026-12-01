@@ -47,7 +47,7 @@
   {
    "title": "Bunny chow, kota, Gatsby and biltong",
    "paragraphs": [
-    "Durban's contribution is the bunny chow: a half or quarter loaf of white bread hollowed out and filled with mutton, chicken or bean curry, with the scooped-out bread on top for dipping. The curry may be mild, medium or hot; start mild, because your idea of hot may be quite different from that of cooks who eat chilli every day. It is eaten with the hands, starting with the bread lid. Durban's Indian kitchens also make samoosas, deep-fried triangles of pastry filled with mince, potato, sweetcorn and cheese or spinach; our [Durban guide](south-africa/durban) covers where to eat in the city.",
+    "Durban's contribution is the bunny chow: a quarter or half loaf of white bread hollowed out and filled with mutton, lamb or bean curry, with the scooped-out bread on top for dipping. The curry may be mild, medium or hot; start mild, because your idea of hot may be quite different from that of cooks who eat chilli every day. It is eaten with the hands, starting with the bread lid. Durban's Indian kitchens also make samoosas, deep-fried triangles of pastry filled with mince, potato, sweetcorn and cheese or spinach; our [Durban guide](south-africa/durban) covers where to eat in the city.",
     "Two more bread-and-chips meals belong to other cities. In Cape Town, the Gatsby is a foot-long sandwich packed with hot chips, sauce and fillings, an icon of the city's fast-food outlets. In Soweto, the kota is a quarter loaf stuffed with meat and cheese, the township's favourite street food.",
     "Biltong, dried and spiced beef, and droëwors, dried sausage, go back to the Afrikaans-speaking settlers who left the Cape Colony in the 1830s and 1840s and needed food that kept on the road, as did beskuit, the dried rusks still sold everywhere. In the Winelands, Grande Provence in Franschhoek pairs biltong and droëwors with its wines for ZAR 230. You are also likely to be offered vetkoek, a deep-fried dough ball filled with mince or eaten sweet with jam."
    ],
@@ -86,11 +86,11 @@
   },
   {
    "q": "Where should I eat a bunny chow?",
-   "a": "In Durban, where it comes from: a half or quarter loaf filled with mutton, chicken or bean curry. Ask for a mild curry if you are not used to chilli."
+   "a": "In Durban, where it comes from: a quarter or half loaf filled with mutton, lamb or bean curry. Ask for a mild curry if you are not used to chilli."
   },
   {
    "q": "Can I visit a shisa nyama in a township?",
-   "a": "Yes, on a guided township tour, such as one in Soweto. Do not go to the Cape Flats townships of Cape Town on your own."
+   "a": "Yes, on a guided township tour, such as one in Soweto. France advises against the Cape Flats townships of Cape Town except for work."
   },
   {
    "q": "How much does a meal cost in Cape Town?",
@@ -293,6 +293,12 @@
    "url": "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Wine-Styles/",
    "supports": "Steen as a local name for chenin blanc; chenin-led white blends; Cap Classique as sparkling wine made by second fermentation in the bottle in which it is sold.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "South African Tourism, the must-visit restaurants in Durban",
+   "url": "https://southafrica.net/gl/en/travel/article/the-must-visit-restaurants-in-durban",
+   "supports": "Bunny chow a hollowed-out quarter or half loaf of bread filled with curry; mutton curry and broad bean curry bunnies at the Hollywood Bets Bunny Bar in Springfield Park.",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -304,7 +310,8 @@
    "Bunny chow: South African Tourism describes a half-loaf; 'half or quarter loaf' and 'mutton, chicken or bean curry' follow the edition's shared wording with durban (the kota, a quarter loaf, is sourced separately). No Durban restaurant is named, because none with a readable own menu was found.",
    "The meal-cost table reuses south-africa-trip-cost's per-person estimates, which are built from the dated Dineplan menus cited here; they are estimates, so each carries 'about'.",
    "Bo-Kaap Kombuis now supplies two prices only (bobotie and malva pudding); the other prices come from Kalky's, Our Local, Drydock, the Knysna Oyster Company, Grande Provence and Spier.",
-   "Blind score 6.5 (2026-12-01); fixed: seafood section (snoek, fish and chips, oysters, line fish), meal-cost table, sources spread beyond one restaurant, shisa nyama advice stated once with its scope and one health-guide link, Gatsby, kota and Durban samoosas, wine section rewritten around pinotage, chenin blanc and Cap Classique, bunny chow wording aligned with durban, koesister and koeksister named correctly, seafood in the food box in place of a sweet."
+   "Blind score 6.5 (2026-12-01); fixed: seafood section (snoek, fish and chips, oysters, line fish), meal-cost table, sources spread beyond one restaurant, shisa nyama advice stated once with its scope and one health-guide link, Gatsby, kota and Durban samoosas, wine section rewritten around pinotage, chenin blanc and Cap Classique, bunny chow wording aligned with durban, koesister and koeksister named correctly, seafood in the food box in place of a sweet.",
+   "Consistency sweep 2026-12-01: Bunny chow described as a quarter or half loaf with mutton, lamb or bean curry, as in the Durban guide (SA Tourism Durban restaurants row added); township FAQ now gives France's Cape Flats advice in the health guide's wording."
   ]
  },
  "photos": [
@@ -335,7 +342,7 @@
   },
   {
    "name": "Bunny chow",
-   "description": "A half or quarter loaf of white bread hollowed out and filled with mutton, chicken or bean curry, with the bread lid for dipping.",
+   "description": "A quarter or half loaf of white bread hollowed out and filled with mutton, lamb or bean curry, with the bread lid for dipping.",
    "whereToLook": "Curry restaurants and takeaways in Durban.",
    "mealPlan": "A filling lunch; the bread makes it a full meal."
   },

@@ -6,7 +6,7 @@
  "title": "Kruger National Park: rest camp, guided drive or private lodge",
  "description": "Choose between a self-drive from a SANParks rest camp, guided drives, or an all-inclusive lodge in the Sabi Sand, then pick the gate and the airport that fit.",
  "intro": "Kruger runs 352 km from north to south, but a first visit of three or four nights works best in the south, where Skukuza, Lower Sabie, the southern gates and the private reserves of the Sabi Sand sit within an hour or two of each other. The real choice is how you want to spend the day: driving your own car at your own pace, sitting in an open vehicle with a guide, or handing the whole day to a lodge.",
- "answer": "Give Kruger three nights, or four if you drive in from Johannesburg, 384 km to Hazyview. For self-drive days, sleep in a SANParks rest camp such as Skukuza or in Hazyview, 13 km from Phabeni Gate, where Little Pilgrims Boutique Hotel charges ZAR 2,050 a night for two with breakfast. Each day in the park adds a conservation fee of about ZAR 692 per international adult, the 2026/27 rate reported in the travel press. Fly into Kruger Mpumalanga International (MQP) or Skukuza (SZK).",
+ "answer": "Give Kruger three nights, or four if you drive in from Johannesburg: Hazyview is about 385 km from O.R. Tambo airport. For self-drive days, sleep in a SANParks rest camp such as Skukuza or in Hazyview, 13 km from Phabeni Gate, where Little Pilgrims Boutique Hotel charges ZAR 2,050 a night for two with breakfast. Each day in the park adds a conservation fee of about ZAR 692 per international adult, the 2026/27 rate reported in the travel press. Fly into Kruger Mpumalanga International (MQP) or Skukuza (SZK).",
  "duration": "3–4 nights",
  "base": "A SANParks rest camp (Skukuza and the south), Hazyview outside Phabeni Gate, or a lodge in the Sabi Sand",
  "season": "May to September is dry and mild; August to November, before the rains, is the best spell for animals; December to March is hot and wet.",
@@ -70,7 +70,7 @@
    "paragraphs": [
     "Kruger Mpumalanga International (MQP), outside Mbombela, is the gateway for the southern half of the park: its own list of destinations is Johannesburg, Cape Town and Durban, with regional flights to Livingstone, Victoria Falls and Vilanculos. Airlink and FlySafair serve it, and Budget, Tempest and First Car Rental have desks there. Hazyview is 46 km away by road, which makes it the natural first night for a self-drive.",
     "Skukuza Airport (SZK) is inside the park beside Skukuza Rest Camp. Airlink's published schedule shows one daily flight from Cape Town (10:30, arriving 12:55) and two from Johannesburg (10:05 and 13:05, each about an hour). Avis and Budget hire cars at the terminal, but there is no overnight parking, and lodges arrange their own transfers. Hoedspruit Eastgate Airport (HDS), 75 km by road from Orpen Gate, serves the private reserves on Kruger's western side, with scheduled flights by Airlink, Cemair and FlySafair; FlySafair's Cape Town route, launched in October 2025, runs three times a week, on Tuesdays, Thursdays and Saturdays.",
-    "Driving from Johannesburg is 384 km to Hazyview, about five hours depending on the gate you use, by South African Tourism's estimate. The [transport guide](south-africa/transport-south-africa) compares flying and driving across the whole trip."
+    "By road, Hazyview is about 385 km from O.R. Tambo airport; South African Tourism allows five to seven hours from Johannesburg, depending on the gate you use. The [transport guide](south-africa/transport-south-africa) compares flying and driving across the whole trip."
    ],
    "asOf": "2026-12-01"
   },
@@ -111,7 +111,7 @@
   },
   {
    "q": "Do I need malaria tablets for Kruger?",
-   "a": "The CDC recommends them for Kruger, and the risk is highest from September to May. Discuss them with a doctor or travel clinic before you go, and use repellent from dusk to dawn whatever you decide."
+   "a": "Around Kruger there is some malaria risk all year, highest from September to May, and the US CDC recommends tablets for the park. Discuss them with a doctor or travel clinic before you go, and use repellent from dusk to dawn whatever you decide."
   }
  ],
  "airport": {
@@ -248,7 +248,7 @@
   {
    "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
    "url": "https://www.openstreetmap.org/directions",
-   "supports": "Road distances: Hoedspruit Eastgate Airport–Orpen Gate 75 km; Johannesburg O.R. Tambo–Hazyview 384 km; Kruger Mpumalanga International–Hazyview 46 km, –Phabeni Gate 58 km, –Malelane Gate 66 km, –Paul Kruger Gate 88 km; Hazyview–Phabeni Gate 13 km; Paul Kruger Gate–Skukuza 13 km; Phabeni Gate–Skukuza 48 km; Crocodile Bridge Gate–Lower Sabie 32 km; Orpen Gate–Satara 48 km; Hazyview–Graskop 39 km.",
+   "supports": "Road distances: Hoedspruit Eastgate Airport–Orpen Gate 75 km; Johannesburg O.R. Tambo–Hazyview about 385 km; Kruger Mpumalanga International–Hazyview 46 km, –Phabeni Gate 58 km, –Malelane Gate 66 km, –Paul Kruger Gate 88 km; Hazyview–Phabeni Gate 13 km; Paul Kruger Gate–Skukuza 13 km; Phabeni Gate–Skukuza 48 km; Crocodile Bridge Gate–Lower Sabie 32 km; Orpen Gate–Satara 48 km; Hazyview–Graskop 39 km.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -328,7 +328,8 @@
    "Self-drive budget: room rate from SA-Venues (the same source as where-to-stay-south-africa for Little Pilgrims); conservation fee from the ATTA press report; the 'about seventeen times' comparison is arithmetic: Sabi Sabi Bush Lodge ZAR 177,600 for two for three nights against ZAR 10,650. Car hire and fuel have no sourced figure and are named as extra.",
    "Cattle Baron Skukuza: SANParks has announced a refurbishment of the restaurant with temporary limited menus (Time Out South Africa, 20 October 2026, a press report); the food box names the restaurant without menu prices.",
    "Johannesburg–Hazyview 384 km (OSRM from O.R. Tambo); panorama-route gives Graskop 377 km. South-africa-14-days and transport may use other pairs; coordinator to settle any mismatch.",
-   "Blind score 6.5 (2026-12-01); fixed: conservation fee in answer and gates section, day-visitor quota and pre-booking, booking channels, self-drive budget table, new 'Where to drive in the south' section (H4-1, H10/S29, Satara loops, waterholes, rest-camp types), 1894 date removed, Malelane nearest-gate claim corrected, Numbi attributed to SANParks via the UK, France's Phabeni warning at the Hazyview base, food box with a park restaurant and five items, Sabi Sabi moved out of the answer."
+   "Blind score 6.5 (2026-12-01); fixed: conservation fee in answer and gates section, day-visitor quota and pre-booking, booking channels, self-drive budget table, new 'Where to drive in the south' section (H4-1, H10/S29, Satara loops, waterholes, rest-camp types), 1894 date removed, Malelane nearest-gate claim corrected, Numbi attributed to SANParks via the UK, France's Phabeni warning at the Hazyview base, food box with a park restaurant and five items, Sabi Sabi moved out of the answer.",
+   "Consistency sweep 2026-12-01: Hazyview about 385 km from O.R. Tambo in the answer and section 6, with South African Tourism's five to seven hours from Johannesburg (its Sabi Sand page) instead of 'about five hours'; malaria FAQ now says some risk all year, highest September to May."
   ]
  },
  "photos": [
