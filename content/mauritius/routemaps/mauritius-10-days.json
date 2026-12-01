@@ -1,0 +1,199 @@
+{
+  "stops": [
+    {
+      "id": "blue-bay",
+      "guide": "blue-bay-and-mahebourg",
+      "name": "Blue Bay",
+      "at": [
+        57.71815,
+        -20.44324
+      ],
+      "label": "se",
+      "nights": 3
+    },
+    {
+      "id": "le-morne",
+      "guide": "le-morne",
+      "name": "Le Morne",
+      "at": [
+        57.34511,
+        -20.46845
+      ],
+      "label": "sw",
+      "nights": 3
+    },
+    {
+      "id": "grand-baie",
+      "guide": "grand-baie-and-the-north",
+      "name": "Grand Baie",
+      "at": [
+        57.58463,
+        -20.01302
+      ],
+      "label": "ne",
+      "nights": 3
+    }
+  ],
+  "via": [
+    {
+      "id": "mru",
+      "name": "Airport (MRU)",
+      "at": [
+        57.68495,
+        -20.43256
+      ],
+      "label": "w"
+    },
+    {
+      "id": "mahebourg",
+      "name": "Mahébourg",
+      "at": [
+        57.70606,
+        -20.4111
+      ],
+      "label": "ne",
+      "guide": "blue-bay-and-mahebourg"
+    },
+    {
+      "id": "chamarel",
+      "name": "Chamarel",
+      "at": [
+        57.39127,
+        -20.42531
+      ],
+      "label": "ne",
+      "guide": "chamarel-and-black-river-gorges"
+    },
+    {
+      "id": "port-louis",
+      "name": "Port Louis",
+      "at": [
+        57.5028,
+        -20.16245
+      ],
+      "label": "w",
+      "guide": "port-louis"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "mru",
+        "blue-bay"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "blue-bay",
+        "mahebourg"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "blue-bay",
+        [
+          57.66642,
+          -20.42965
+        ],
+        [
+          57.59363,
+          -20.47676
+        ],
+        [
+          57.53077,
+          -20.51701
+        ],
+        [
+          57.45576,
+          -20.50132
+        ],
+        [
+          57.38858,
+          -20.49895
+        ],
+        "le-morne"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "le-morne",
+        "chamarel"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "le-morne",
+        [
+          57.38175,
+          -20.39077
+        ],
+        [
+          57.40375,
+          -20.28151
+        ],
+        [
+          57.48112,
+          -20.20638
+        ],
+        [
+          57.52967,
+          -20.1291
+        ],
+        [
+          57.61053,
+          -20.07077
+        ],
+        "grand-baie"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "grand-baie",
+        "port-louis"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "grand-baie",
+        [
+          57.6128,
+          -20.06651
+        ],
+        [
+          57.56187,
+          -20.15845
+        ],
+        [
+          57.54129,
+          -20.25061
+        ],
+        [
+          57.536,
+          -20.29782
+        ],
+        [
+          57.5976,
+          -20.40566
+        ],
+        "mru"
+      ]
+    }
+  ],
+  "legend": "se",
+  "bbox": [
+    57.2,
+    -20.6,
+    57.9,
+    -19.95
+  ]
+}
