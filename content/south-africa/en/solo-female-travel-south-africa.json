@@ -1,186 +1,231 @@
 {
- "slug": "solo-female-travel-south-africa",
- "kind": "planning",
- "region": "",
- "name": "Solo female travel in South Africa",
- "title": "Solo female travel in South Africa: arrival rides, rooms and evenings out",
- "description": "How women travelling alone arrive safely, choose staffed rooms, use Uber or Bolt instead of street and minibus taxis, hike and go on safari, and where to get help.",
- "intro": "Women travel alone through South Africa every year, along the Garden Route, on Cape Town's mountain trails and on safari, but the country asks for more planning than most. Gender-based violence is common, and governments single out late arrivals, app rides at night and lone hikes. Settle those three before you go and the trip itself becomes much simpler.",
- "answer": "Land in daylight and have your hotel or the Gautrain take you from O. R. Tambo; at Cape Town, book Uber or Bolt in the app and ignore touts. Stay where reception is staffed around the clock, in an area where you can take a car to dinner and back. Use ride-hailing apps rather than street taxis, never minibus taxis, and hike only in a group of 4 or more. Help: police **10111**, **112** from a mobile, and the 24-hour Gender-Based Violence Command Centre on **0800 428 428**.",
- "duration": "When booking flights and rooms, and on each evening out",
- "base": "Cape Town, Johannesburg and the Garden Route",
- "season": "Applies all year; plan arrivals and drives in daylight.",
- "searchIntent": "Plan a safe solo trip to South Africa as a woman: airport transfers, choosing accommodation, Uber and Bolt versus taxis, nights out, hiking, safaris alone and where to get help.",
- "keywords": [
-  "solo female travel South Africa",
-  "is South Africa safe for women travelling alone",
-  "Uber Cape Town safety women",
-  "South Africa GBV helpline",
-  "solo safari South Africa"
- ],
- "province": "South Africa",
- "sections": [
-  {
-   "title": "What the advisories say to women",
-   "paragraphs": [
-    "The UK warns that solo and women travellers in South Africa have received unwanted attention and have been assaulted, and lists rape and sexual assault among the country's common violent crimes. Canada says women travelling alone may face harassment and verbal abuse, and that violent crimes targeting women, including rape and murder, occur across the country, particularly in cities. Germany says gender-based violence is common and reports several cases of women travelling alone being drugged or sexually assaulted during rides booked through an app.",
-    "Their advice points to the same few habits: choose accommodation with good security, be wary of strangers who approach you in person or online, never accept a lift from someone you have just met, and let someone you trust know your plans, ideally by sharing your live location. The general advice on cities, driving and townships is in our [health and safety guide](south-africa/health-and-safety-south-africa)."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "solo-female-travel-south-africa",
+  "kind": "planning",
+  "region": "",
+  "name": "Solo female travel in South Africa",
+  "title": "Solo female travel in South Africa: arrival rides, rooms and evenings out",
+  "description": "A solo route for women in South Africa: arrival rides, staffed rooms and hostels, Uber over street taxis, guided days out, evenings, safari single rates and help lines.",
+  "intro": "Cape Town, the Garden Route and a lodge safari make a first solo trip in South Africa straightforward: each stage has staffed places to sleep, door-to-door transport and guided ways to see the sights. The country still asks for more planning than most. Gender-based violence is common, and the risks concentrate in late arrivals, rides at night and lone hikes, so settle those before you go.",
+  "answer": "Land in daylight. From O. R. Tambo take the Gautrain by day (daily 05:30 to 20:30, **ZAR 228** to Sandton) and a hotel car from the station; at Cape Town, book Uber or Bolt in the app and ignore touts. Stay where reception is staffed around the clock, take app rides rather than street or minibus taxis, and hike only in a group. On safari, Sabi Sabi charges no single supplement on up to two suites, so a solo night at its Bush Lodge costs **ZAR 29,600** with drives, meals and most drinks, plus a ZAR 450 levy. Help: police **10111**, **112** from a mobile, and the 24-hour Gender-Based Violence Command Centre on **0800 428 428**.",
+  "duration": "When booking flights and rooms, and on each evening out",
+  "base": "Cape Town, Johannesburg and the Garden Route",
+  "season": "Applies all year; plan arrivals and drives in daylight.",
+  "searchIntent": "Plan a safe solo trip to South Africa as a woman: airport transfers, choosing accommodation, Uber and Bolt versus taxis, nights out, hiking, safaris alone and where to get help.",
+  "keywords": [
+    "solo female travel South Africa",
+    "is South Africa safe for women travelling alone",
+    "Uber Cape Town safety women",
+    "South Africa GBV helpline",
+    "solo safari South Africa"
+  ],
+  "province": "South Africa",
+  "sections": [
+    {
+      "title": "The risks, and the habits that answer them",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Gender-based violence is common in South Africa. Women travelling alone have received unwanted attention, harassment and verbal abuse, and some have been assaulted; rape and sexual assault are among the country's common violent crimes, and violent crimes against women happen across the country, particularly in cities.",
+        "The answer is a few fixed habits: choose accommodation with good security, be wary of strangers who approach you in person or online, never accept a lift from someone you have just met, and let someone you trust know your plans, ideally by sharing your live location. The general advice on cities, driving and townships is in our [health and safety guide](south-africa/health-and-safety-south-africa)."
+      ]
+    },
+    {
+      "title": "A route that suits travelling alone",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Cape Town and the Garden Route are the easiest first trip alone: a few nights in Cape Town, then east along the coast to Knysna and Plettenberg Bay, with a lodge safari near Kruger at the end if the budget allows. Without a car, the Baz Bus hop-on hop-off service runs between Cape Town and Port Elizabeth (Gqeberha) along the Garden Route and picks you up and drops you off at the door of your hotel or hostel, so there is no walk to or from a bus station. Our [where-to-stay guide](south-africa/where-to-stay-south-africa) names hotels in Cape Town, Knysna and around Kruger.",
+        "Guided and group options cover the day trips that are awkward alone. In Cape Town, the City Sightseeing open-top bus runs three routes past Table Mountain, Camps Bay, Kirstenbosch and Constantia, with a guided walking tour included; an adult one-day ticket costs ZAR 375 to 395. In the Winelands, the Franschhoek Wine Tram's hop-on hop-off lines link wine estates with no driving, and tastings are optional. See Soweto on an organised tour rather than on your own."
+      ]
+    },
+    {
+      "title": "Arriving: have the ride arranged before you land",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Choose a flight that lands in daylight if you can. At O. R. Tambo in Johannesburg, take the Gautrain airport train, which runs daily from 05:30 to 20:30 (ZAR 228 to Sandton), and have a hotel car or an app ride meet you at the station rather than walking; landing late, sleep at a hotel at the airport and travel on in the morning. At Cape Town, touts in the arrivals hall wear fake ride-hailing badges: book Uber or Bolt in the app, walk to the marked pickup point and ignore anyone who approaches you, or have your hotel send a driver with your name. The full airport advice is in our [health and safety guide](south-africa/health-and-safety-south-africa)."
+      ]
+    },
+    {
+      "title": "Choosing a room or a hostel bed",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Check a guesthouse's or hotel's security before you book: a reception staffed around the clock or a host who lives on site, a gate or front door locked at night, and secure parking if you drive. In a hostel, look for the same staffed reception plus a female-only dorm and lockers. Ask how late you can check in and whether someone will be there when you arrive.",
+        "Inside, keep the door and windows locked, and if someone knocks claiming to be staff, call reception before opening. Choose a district where the evening can happen close by: in Cape Town that means the V&A Waterfront, Sea Point or a busy part of the City Bowl rather than a quiet street you would have to walk back along at night."
+      ]
+    },
+    {
+      "title": "Uber and Bolt rather than street taxis or minibus taxis",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Uber and Bolt both operate in Cape Town and Johannesburg. Book only through the app, wait inside a restaurant or hotel rather than on the street, and check the number plate and the driver's photo against the app before you get in. Sit in the back with the doors locked and your phone out of sight. Germany reports several cases of women travelling alone being drugged or sexually assaulted during app-booked rides, and advises using the app's safety features at night and staying on the phone or a messaging app with someone for the whole ride.",
+        "Do not hail taxis on the street; if you use a metered taxi, take one your hotel or restaurant calls. Avoid minibus taxis, the shared minibuses that run on fixed routes: tourists have been robbed and assaulted on board and at the ranks. For journeys between towns, our [transport guide](south-africa/transport-south-africa) compares flights, hire cars and coaches."
+      ]
+    },
+    {
+      "title": "Evenings out, dress and dating apps",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Drinks are spiked to rob or sexually assault victims, women and men, and GHB cases have been reported especially in Cape Town. Keep your glass with you, do not accept drinks, snacks or cigarettes from new acquaintances, and if you feel suddenly unwell, get medical help and tell the police. On your own at night, take an app ride door to door, even for a few hundred metres.",
+        "Criminals use dating apps to lure people into robberies and sexual assaults, the UK warns. Meet only in busy, well-lit public places, tell a friend where you are going, and never invite a new acquaintance to your room.",
+        "South Africans are generally relaxed about clothing: light, comfortable clothes for summer, a couple of neutral-toned items for game drives, smart-casual for an upmarket restaurant, and a hat and sunblock all year."
+      ]
+    },
+    {
+      "title": "Hiking and going on safari alone",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Hikers have been robbed on Table Mountain, Lion's Head and Signal Hill, so never hike there alone: join a guided hike or a group from your guesthouse and keep to busy, marked trails.",
+        "A safari works well alone if someone else does the driving: private lodges run ranger-led game drives with other guests. Their rates are quoted per person sharing, so ask each lodge for its single rate. Sabi Sabi in the Sabi Sand charges no single supplement on up to two suites per booking, so a solo guest at Bush Lodge pays its 2026–27 rate of ZAR 29,600 a night, with game drives, meals and most drinks, plus the reserve levy of ZAR 450; tips are extra.",
+        "In a park, follow the rangers and camp staff and leave the vehicle only when the guide says it is safe. Self-driving through Kruger alone is possible, but plan every drive to be back in camp before the gates close and never drive between towns after dark. Our [Kruger guide](south-africa/kruger-national-park) explains the camps and lodges."
+      ]
+    },
+    {
+      "title": "If something happens: who to call",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "In danger, call the police on 10111, or 112 from a mobile. The Department of Social Development runs a free 24-hour Gender-Based Violence Command Centre with social workers on 0800 428 428 or by SMS: send \"HELP\" to 31531.",
+        "After a sexual assault, a Thuthuzela Care Centre provides police, medical care, a social worker and counselling in one place, 24 hours a day. Treatment at a Thuthuzela centre or a designated government hospital is free; a private hospital charges, so check what your travel insurance covers. HIV prevention medicine (PEP) must start as soon as possible and no later than 72 hours after the assault. If you report to the police, keep the clothes you wore, ask to speak to a female officer and leave with a written case (CAS) number; a survivors' guide published by the UK government explains each step, and your embassy or consulate can help with the process."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is South Africa safe for a woman travelling alone?",
+      "a": "Yes, with planning. Harassment, assault and gender-based violence are real risks, so arrive in daylight, stay somewhere staffed, use app rides at night and hike in groups. Cape Town, the Garden Route and a lodge safari are the easiest first route."
+    },
+    {
+      "q": "Should I use Uber or Bolt at night?",
+      "a": "Yes, rather than a street taxi or a minibus taxi. Book in the app, check the plate and driver before getting in, and use the app's safety features; Germany advises staying in phone or message contact with someone for the whole ride at night."
+    },
+    {
+      "q": "Can I travel the Garden Route alone without a car?",
+      "a": "Yes. The Baz Bus hop-on hop-off service runs between Cape Town and Port Elizabeth (Gqeberha) along the Garden Route and picks you up and drops you off at your hotel or hostel."
+    },
+    {
+      "q": "Can I hike Lion's Head alone?",
+      "a": "No. Hikers have been robbed there: join a guided hike or a group from your guesthouse, on a busy, marked trail."
+    },
+    {
+      "q": "Will I pay more for a safari lodge as a solo traveller?",
+      "a": "Often, because rates are quoted per person sharing a room, so ask for the single rate. Sabi Sabi charges no single supplement on up to two suites per booking: ZAR 29,600 a night at Bush Lodge in 2026–27, plus a ZAR 450 levy."
+    },
+    {
+      "q": "Is there a helpline for women in South Africa?",
+      "a": "Yes. The Gender-Based Violence Command Centre answers 24 hours a day on 0800 428 428, free of charge. For immediate danger, call the police on 10111 or 112 from a mobile."
+    }
+  ],
+  "related": [
+    "health-and-safety-south-africa",
+    "where-to-stay-south-africa",
+    "transport-south-africa",
+    "cape-town"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "UK FCDO · South Africa safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
+      "supports": "Solo and women travellers have received unwanted attention and been assaulted; rape and sexual assault among crimes; O. R. Tambo follow-home robberies; no walking to or from Gautrain stations after dark; ride-hailing advice; drink spiking; dating apps; Table Mountain attacks and groups of 4 or more.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · South Africa travel advice",
+      "url": "https://travel.gc.ca/destinations/south-africa",
+      "supports": "Harassment of women travelling alone; violent crimes targeting women; accommodation security; verify staff with reception; no lifts from strangers; avoid public minibuses and street taxis; drugged food and drinks; park safety.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "German Federal Foreign Office · Südafrika: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
+      "supports": "Gender-based violence is common; women travelling alone drugged or assaulted in app-booked rides; use app safety features and stay in contact during rides after dark; share live location; fake ride-hailing touts at Cape Town airport; no minibus taxis; join groups for excursions.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "France Diplomatie · Afrique du Sud, sécurité",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/conseils-aux-voyageurs-securite",
+      "supports": "Gautrain recommended from O. R. Tambo; airport hotel for night arrivals; GHB drugging cases in Cape Town; no walking alone at night in Cape Town; never hike alone on Table Mountain or Lion's Head; go out in groups.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Department of Social Development (via gov.za) · GBV Command Centre records increase in calls, 18 September 2026",
+      "url": "https://www.gov.za/news/media-statements/social-development-urges-communities-report-abuse-gbv-command-centre-records",
+      "supports": "24-hour Gender-Based Violence Command Centre on 0800 428 428 or SMS \"HELP\" to 31531, with professional social workers.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO · Information for survivors of rape and sexual assault in South Africa",
+      "url": "https://www.gov.uk/government/publications/south-africa-information-for-survivors-of-rape-and-sexual-assault/information-for-survivors-of-rape-and-sexual-assault-in-south-africa",
+      "supports": "Thuthuzela Care Centres open 24 hours; free treatment at designated government facilities and TCCs, costs at private facilities; PEP no later than 72 hours; forensic evidence and clothes; female officer on request; CAS number; 10111 and 112.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain · General information",
+      "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
+      "supports": "Airport Service between O. R. Tambo and Sandton; commuter line through Rosebank and Park; bus and train services daily 05:30 to 20:30.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sabi Sabi · Rates",
+      "url": "https://www.sabisabi.com/rates",
+      "supports": "2026–27 Bush Lodge luxury suite ZAR 29,600 per person sharing per night, including game drives, meals and most drinks; no single supplement for up to 2 suites per booking; Sabie Game Reserve levy R450 per person per night; gratuities not included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain (Bombela) · Fares effective 1 September 2026",
+      "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+      "supports": "O.R. Tambo single fare to Sandton R228.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Baz Bus · Hop-on hop-off bus passes",
+      "url": "https://bazbus.com/",
+      "supports": "Hop-on hop-off service between Cape Town and Port Elizabeth along the Garden Route; pickup and drop-off at the door of your hotel or hostel.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "City Sightseeing South Africa · Cape Town hop-on hop-off bus tour",
+      "url": "https://www.citysightseeing.co.za/",
+      "supports": "Open-top bus with 3 Cape Town routes past Table Mountain, Camps Bay, Kirstenbosch and Constantia; guided walking tour included; adult one-day ticket R395, offered at R375.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Franschhoek Wine Tram · Hop-on hop-off",
+      "url": "https://winetram.co.za/",
+      "supports": "Hop-on hop-off colour lines between wine estates by tram and tram-bus; tastings and meals optional extras.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism · What should you wear when travelling in South Africa?",
+      "url": "https://southafrica.net/gl/en/travel/article/what-should-you-wear-when-traveling-in-south-africa",
+      "supports": "South Africans generally laid back about clothing; light clothes for summer; neutral-toned items for game viewing; smart-casual for upmarket restaurants; hat, sunglasses and sunblock all year.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Writer A, 2026-12-01. No advisory among the four read (UK, Canada, Germany, France) gives sexual-assault statistics, so none are quoted; the US page (which does) returns 403 and is not used.",
+      "GBV Command Centre number and SMS line from the Department of Social Development statement of 18 September 2026 on gov.za; the 'please call me' USSD code is shown inconsistently there (1207867# vs *120*7867# elsewhere) and is left out.",
+      "Uber and Bolt safety-feature pages were not readable (Uber page renders by script, Bolt URL 404); in-app advice comes from the UK and German advisories only.",
+      "article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review).",
+      "Solo safari figure: Sabi Sabi rates page (re-read 2026-12-01) states no single supplement for up to 2 suites per booking; Bush Lodge 2026-27 ZAR 29,600 pps/pn and the R450 SGR levy match the figures in kruger-national-park.",
+      "City Sightseeing Cape Town adult one-day ticket shown as 'Was R395 Now R375' on its site, given as ZAR 375 to 395. Baz Bus and the Franschhoek Wine Tram are described from their own pages; no price is given for them. No hostel page with a dated female-dorm rate was readable (booking platforms only), so hostels get a choosing rule, not a named hostel or price. No official or tourism-board page covers dress or attention in rural or conservative areas; only South African Tourism's general clothing lines are used.",
+      "The district examples for evenings (V&A Waterfront, Sea Point, City Bowl) match the Cape Town districts in where-to-stay-south-africa.",
+      "Blind score 6.8 (2026-12-01); fixed: repeated arrival, hiking and Long Street text cut to single lines with links, new solo route section (Cape Town, Garden Route by Baz Bus, lodge safari) with guided options for the Peninsula, Winelands and Soweto, hostel and staffed-room advice, two prices in the answer box (Gautrain ZAR 228, Sabi Sabi solo ZAR 29,600), Gautrain hours from the operator, government attributions cut to Germany's app-ride and the UK's dating-app warnings, clothing paragraph, new Garden Route FAQ."
+    ]
   },
-  {
-   "title": "Arriving: have the ride arranged before you land",
-   "paragraphs": [
-    "At O. R. Tambo International Airport in Johannesburg, criminals have followed arriving passengers to their hotels and robbed them. Choose a flight that lands in daylight if you can. The Gautrain airport train runs to Sandton, which connects with the Gautrain line through Rosebank to Johannesburg Park Station, and France recommends it over the road; it gives the hours as 04:50 to 21:20 every day. The UK advises against walking to or from Gautrain stations after dark, so arrange a hotel car or an app ride to meet you at the station. Landing late, book a night at a hotel at the airport and travel on in the morning, as France suggests.",
-    "At Cape Town International Airport, Germany warns of people in the arrivals hall wearing fake ride-hailing badges who talk travellers into cancelling their app booking. Book Uber or Bolt in the app, walk to the marked pickup point and ignore anyone who approaches you in the terminal, or have your hotel send a driver with your name."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Choosing a room: staffed, secure and close to dinner",
-   "paragraphs": [
-    "Canada advises checking a guesthouse's or hotel's security before you book and choosing accommodation with good security measures. In practice that means a reception staffed around the clock or a host who lives on site, a gate or front door that is locked at night, and secure parking if you drive. Ask how late you can check in and whether someone will be there when you arrive.",
-    "Inside, keep the door and windows locked, and if someone knocks claiming to be staff, call reception before opening, as Canada advises. Choose a district where the evening can happen close by: in Cape Town that means the V&A Waterfront, Sea Point or a busy part of the City Bowl rather than a quiet street you would have to walk back along after dark. Our [where-to-stay guide](south-africa/where-to-stay-south-africa) compares the districts."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Uber and Bolt rather than street taxis or minibus taxis",
-   "paragraphs": [
-    "Uber and Bolt both operate in Cape Town and Johannesburg, and Germany names both as services to use. Book only through the app, wait inside a restaurant or hotel rather than on the street, and check the number plate and the driver's photo against the app before you get in. Sit in the back with the doors locked and your phone out of sight. Germany advises women travelling alone to use the app's safety features after dark and to stay on the phone or a messaging app with someone for the whole ride.",
-    "Do not hail taxis on the street; if you use a metered taxi, take one your hotel or restaurant calls. Canada and Germany both advise against minibus taxis, the shared minibuses that run on fixed routes, because tourists have been robbed and assaulted on board and at the ranks. For journeys between towns, our [transport guide](south-africa/transport-south-africa) compares flights, hire cars and coaches."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Evenings out, drinks and dating apps",
-   "paragraphs": [
-    "France reports several cases of travellers being drugged with GHB, especially in Cape Town, and the UK and Canada describe drinks spiked to rob or sexually assault victims, both women and men. Keep your glass with you, do not accept drinks, snacks or cigarettes from new acquaintances, and if you feel suddenly unwell, get medical help and tell the police.",
-    "Criminals use dating apps to lure people into robberies and sexual assaults, the UK warns. Meet only in busy, well-lit public places, tell a friend where you are going, and never invite a new acquaintance to your room. France advises against walking alone anywhere in Cape Town after dark, Long Street in particular, and recommends going out in a group; on your own, take an app ride door to door even for a few hundred metres."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Hiking and going on safari alone",
-   "paragraphs": [
-    "Hikers have been robbed on Table Mountain, Lion's Head and Signal Hill. The UK advises groups of 4 or more on busy, marked trails, ideally at weekends and not in the quiet early mornings or evenings; France says never to hike alone there. As a solo traveller, join a guided hike or a group from your guesthouse. Germany suggests joining larger groups for excursions in general when you travel alone.",
-    "A safari works well alone if someone else does the driving. Private lodges include ranger-led game drives with other guests, and their rates are quoted per person sharing, so ask for the single rate when you enquire. In a park, follow the rangers and camp staff, do not walk around camp at night, and leave the vehicle only when the guide says it is safe, as Canada advises. Self-driving through Kruger alone is possible, but plan every drive to be back in camp before the gates close and never drive between towns after dark. Our [Kruger guide](south-africa/kruger-national-park) explains the camps and lodges."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "If something happens: who to call",
-   "paragraphs": [
-    "In danger, call the police on 10111, or 112 from a mobile. The Department of Social Development runs a free 24-hour Gender-Based Violence Command Centre with social workers on 0800 428 428 or by SMS: send \"HELP\" to 31531.",
-    "After a sexual assault, a Thuthuzela Care Centre provides police, medical care, a social worker and counselling in one place, 24 hours a day. Treatment at a Thuthuzela centre or a designated government hospital is free; a private hospital charges, so check what your travel insurance covers. HIV prevention medicine (PEP) must start as soon as possible and no later than 72 hours after the assault. If you report to the police, keep the clothes you wore, ask to speak to a female officer and leave with a written case (CAS) number; the UK's guide for survivors explains each step, and your embassy or consulate can help with the process."
-   ],
-   "asOf": "2026-12-01"
+  "photos": [
+    "solo-female-travel-south-africa-1",
+    "solo-female-travel-south-africa-2",
+    "solo-female-travel-south-africa-3",
+    "solo-female-travel-south-africa-4"
+  ],
+  "coordinates": [
+    18.4241,
+    -33.9249
+  ],
+  "airport": {
+    "iata": "CPT",
+    "name": "Cape Town International Airport",
+    "address": "Matroosfontein, Cape Town, South Africa"
   }
- ],
- "faqs": [
-  {
-   "q": "Is South Africa safe for a woman travelling alone?",
-   "a": "Many women travel alone there, but the UK, Canada and Germany all warn of harassment, assault and gender-based violence. Arriving in daylight, staying somewhere staffed, using app rides at night and hiking in groups are what their advice comes down to."
-  },
-  {
-   "q": "Should I use Uber or Bolt at night?",
-   "a": "Yes, rather than a street taxi or a minibus taxi. Book in the app, check the plate and driver before getting in, and use the app's safety features; Germany advises staying in phone or message contact with someone for the whole ride after dark."
-  },
-  {
-   "q": "Can I hike Lion's Head alone?",
-   "a": "France says never to hike alone there, and the UK advises groups of 4 or more on busy, marked trails. Join a guided hike or a group from your guesthouse."
-  },
-  {
-   "q": "Is there a helpline for women in South Africa?",
-   "a": "Yes. The Gender-Based Violence Command Centre answers 24 hours a day on 0800 428 428, free of charge. For immediate danger, call the police on 10111 or 112 from a mobile."
-  },
-  {
-   "q": "Will I pay more for a safari lodge as a solo traveller?",
-   "a": "Usually: private-lodge rates are quoted per person sharing a room, so ask the lodge for its single rate when you enquire."
-  }
- ],
- "related": [
-  "health-and-safety-south-africa",
-  "where-to-stay-south-africa",
-  "transport-south-africa",
-  "cape-town"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "UK FCDO · South Africa safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
-   "supports": "Solo and women travellers have received unwanted attention and been assaulted; rape and sexual assault among crimes; O. R. Tambo follow-home robberies; no walking to or from Gautrain stations after dark; ride-hailing advice; drink spiking; dating apps; Table Mountain attacks and groups of 4 or more.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · South Africa travel advice",
-   "url": "https://travel.gc.ca/destinations/south-africa",
-   "supports": "Harassment of women travelling alone; violent crimes targeting women; accommodation security; verify staff with reception; no lifts from strangers; avoid public minibuses and street taxis; drugged food and drinks; park safety.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "German Federal Foreign Office · Südafrika: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
-   "supports": "Gender-based violence is common; women travelling alone drugged or assaulted in app-booked rides; use app safety features and stay in contact during rides after dark; share live location; fake ride-hailing touts at Cape Town airport; no minibus taxis; join groups for excursions.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "France Diplomatie · Afrique du Sud, sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/conseils-aux-voyageurs-securite",
-   "supports": "Gautrain recommended from O. R. Tambo, hours 04:50 to 21:20; airport hotel for night arrivals; GHB drugging cases in Cape Town; no walking alone after dark in Cape Town, especially Long Street; never hike alone on Table Mountain or Lion's Head; go out in groups.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Department of Social Development (via gov.za) · GBV Command Centre records increase in calls, 18 September 2026",
-   "url": "https://www.gov.za/news/media-statements/social-development-urges-communities-report-abuse-gbv-command-centre-records",
-   "supports": "24-hour Gender-Based Violence Command Centre on 0800 428 428 or SMS \"HELP\" to 31531, with professional social workers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO · Information for survivors of rape and sexual assault in South Africa",
-   "url": "https://www.gov.uk/government/publications/south-africa-information-for-survivors-of-rape-and-sexual-assault/information-for-survivors-of-rape-and-sexual-assault-in-south-africa",
-   "supports": "Thuthuzela Care Centres open 24 hours; free treatment at designated government facilities and TCCs, costs at private facilities; PEP no later than 72 hours; forensic evidence and clothes; female officer on request; CAS number; 10111 and 112.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain · General information",
-   "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
-   "supports": "Airport Service between O. R. Tambo and Sandton; commuter line through Rosebank and Park.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sabi Sabi · Rates",
-   "url": "https://www.sabisabi.com/rates",
-   "supports": "Lodge rates per person sharing per night, including game drives with rangers.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Writer A, 2026-12-01. No advisory among the four read (UK, Canada, Germany, France) gives sexual-assault statistics, so none are quoted; the US page (which does) returns 403 and is not used.",
-   "GBV Command Centre number and SMS line from the Department of Social Development statement of 18 September 2026 on gov.za; the 'please call me' USSD code is shown inconsistently there (1207867# vs *120*7867# elsewhere) and is left out.",
-   "Uber and Bolt safety-feature pages were not readable (Uber page renders by script, Bolt URL 404); in-app advice comes from the UK and German advisories only.",
-   "The single-rate advice for lodges rests on Sabi Sabi quoting rates 'per person sharing'; no single-supplement figure is given. SANParks (403) could not be read for Kruger gate times or guided-drive options, so the text points to the Kruger guide.",
-   "The district examples for evenings (V&A Waterfront, Sea Point, City Bowl) are editorial, matching the plan's where-to-stay districts; precheck should align them with that guide.",
-   "article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review)."
-  ]
- },
- "photos": [
-  "solo-female-travel-south-africa-1",
-  "solo-female-travel-south-africa-2",
-  "solo-female-travel-south-africa-3",
-  "solo-female-travel-south-africa-4"
- ],
- "coordinates": [
-  18.4241,
-  -33.9249
- ],
- "airport": {
-  "iata": "CPT",
-  "name": "Cape Town International Airport",
-  "address": "Matroosfontein, Cape Town, South Africa"
- }
 }

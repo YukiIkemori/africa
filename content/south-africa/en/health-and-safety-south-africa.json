@@ -236,13 +236,16 @@
     "status": "drafted",
     "notes": [
       "Writer A, 2026-12-01. The US State Department advisory returns 403 to scripts and is not used or mentioned in reader copy. NHS fitfortravel returned an empty page to the script; TravelHealthPro (NaTHNaC) and the US CDC traveller page carry the malaria advice instead.",
-      "Germany's malaria paragraph opens with 'high risk year-round in the whole country including the cities', which contradicts its own regional breakdown and every other source; only the regional breakdown (Kruger high September-May, medium June-August) is used.",
       "SANParks (www.sanparks.org) returns 403; the Numbi Gate advice is attributed to SANParks through the UK and Canada pages that report it.",
       "UK/US malaria difference for uMkhanyakude district (north-east KwaZulu-Natal) is shown in the table and the reader is sent to a travel clinic. The table's 'iSimangaliso, Hluhluwe-iMfolozi' labels are the writer's placement of those parks in that area (Germany names them in its low-risk KwaZulu-Natal list).",
       "Tap-water drinkability has no source and is not stated; only the FCDO line on following local water restrictions is used. Sun and heat: only the FCDO Table Mountain 'start early to avoid peak summer heat' line.",
       "Shark Spotters flag colours: the flag page shows its labels as images, so only the text lines (spotting conditions, shark spotted with siren, no flag = no spotter) and France's white-flag/siren line are used.",
       "'None of the four advises against travel to any part' rests on the absence of any such warning on the FCDO, Canadian, German and French pages read on 2026-12-01 (Germany: 'Stand 01.12.2026', Canada updated 10 November 2026, France 4 November 2026).",
-      "Lint WARNs 'MyCiTi' and 'KwaZulu' in sources: official names, kept."
+      "Lint WARNs 'MyCiTi' and 'KwaZulu' in sources: official names, kept.",
+      "Germany's malaria paragraph opens with 'high risk year-round in the whole country including the cities', which contradicts its own regional breakdown and every other source; it is not used. Malaria wording now follows the NICD Kruger advisory (some risk throughout the year, high season September to May) with TravelHealthPro's tablets September to May and the CDC's year-round recommendation for Kruger.",
+      "Gautrain hours 05:30 to 20:30 daily from gautrain.co.za general information (re-read 2026-12-01), replacing France's 04:50 to 21:20; ZAR 228 from the Bombela fare sheet effective 1 September 2026. Speed limits copied from transport-south-africa's South African Tourism source. The Numbi Gate line ('SANParks advises against that gate') rests on the UK and Canadian pages, since sanparks.org is 403.",
+      "Medical care, tick-bite fever and wildlife lines come from FCDO health, France santé, TravelHealthPro and Canada; no source names private hospitals near Kruger, so none is named.",
+      "Blind score 7.5 (2026-12-01); fixed: sections rewritten fact-first (government named only for Germany's CBD line, France's Cape Flats line and the advisory table; 13 mentions including the table), 'after dark' cut to 4, Gautrain hours from the operator, malaria answer box/table/FAQ aligned with NICD (some risk all year, high season September to May), new medical care, insurance and pharmacies section, tick-bite fever, park wildlife note, speed limits from transport, insurance FAQ."
     ]
   },
   "photos": [

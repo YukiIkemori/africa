@@ -228,13 +228,15 @@
   "review": {
     "status": "drafted",
     "notes": [
-      "Writer A, 2026-12-01. Tipping amounts come from South African Tourism's trade page 'Tipping culture in South Africa' (undated). Its car-guard figure of R1 to R5 looks out of date, so the reader copy says 'a few coins' with no amount.",
       "Filling-station tipping and lodges' suggested ranger/tracker/staff-box amounts are stated as common practice without an official source (brief allowed this if worded carefully); Sabi Sabi's rates page is cited only for 'gratuities not included, at the guest's discretion'.",
-      "Exchange-rate reference (16.55 ZAR per USD) is the period average in the Department of Mineral and Petroleum Resources fuel-price statement of 3 November 2026; no SARB rate page was readable as text.",
-      "Meal prices come from the Drydock (Knysna) menu on Dineplan, last updated by the venue on 20 October 2025, which is over a year old. The research pack's Pigalle 'R390' was wrong (the menu shows line fish with lemon butter at R290) and is not used. No casual Cape Town menu was priced.",
       "Kirstenbosch ZAR 270 is from SANBI's visitor page; that page gives no validity period. The Table Mountain Cableway ticket page is rendered by script and could not be read as text, so it is not used.",
       "Card acceptance ('hotels, restaurants, supermarkets and most shops') is stated generally on the strength of Germany's 'Zahlung mit Kreditkarte ist üblich'. No bank or ATM fee is quoted.",
-      "article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review)."
+      "article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review).",
+      "Writer A, 2026-12-01. Tipping amounts come from South African Tourism's trade page 'Tipping culture in South Africa' (undated), including its car-guard guideline of R1 to R5, now given in reader copy attributed to South African Tourism; the fuel-attendant tip of around R5 and card/toll acceptance come from South African Tourism's 'Getting around South Africa by car' page, matching transport-south-africa.",
+      "Exchange rates: European Central Bank reference rates of 1 December 2026 (EUR 1 = ZAR 18.9137, USD 1.0907, GBP 0.83543); the ZAR-per-USD (17.3) and ZAR-per-GBP (22.6) figures are derived from them.",
+      "Price table: cappuccino ZAR 50 from the 126 Cape Kitchen & Cafe (Hyatt Regency Cape Town) online menu, which carries no date; MyCiTi from the City's 1 July 2026 fare release (the airport single-trip card R90 is on an older undated release and is not used); Gautrain ZAR 228 from the Bombela fare sheet effective 1 September 2026; Cape Point ZAR 595 from capepoint.co.za as the edition decision requires. No official retail fuel price per litre was readable (the DMPR November statement gives only adjustments; the DMRE/DMPR fuel-price pages returned nothing), so fuel is left out. No dated casual-meal menu in Cape Town was found; meal costs are left to the trip-cost guide. The Drydock rows were removed.",
+      "The dynamic currency conversion sentence (choose rand; your bank converts instead of the merchant's provider) describes how card terminals work and has no South African official source. Park-gate payment methods (card or cash) are not stated: sanparks.org is 403.",
+      "Blind score 7.0 (2026-12-01); fixed: price table rebuilt from operators and venues (no restaurant twice), exchange rate given plainly with EUR/GBP/USD, foreign-ministry attributions removed from card/ATM/skimming advice, airport paragraph cut to two sentences with a link, tips firmed up (ZAR 5 fuel, ZAR 1-5 car guards, safari plain sentence), new paragraph on paying in rand, fuel and tolls by card and park gates, cash sentence identical to the entry guide, new FAQ."
     ]
   },
   "photos": [
