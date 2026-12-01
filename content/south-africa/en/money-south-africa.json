@@ -8,7 +8,7 @@
   "intro": "South Africa is an easy country to pay in: cards are taken in hotels, restaurants, shops and wine estates, and contactless payment is common. What takes planning is cash. Where you withdraw it, and whom you hand coins to in a car park or at a filling station, shapes a day more than the exchange rate does.",
   "answer": "Pay in rand (ZAR) by card, choose rand when a card machine offers your home currency, and keep only the day's cash. Withdraw it from ATMs inside banks, malls or supermarkets, in daylight, never in the airport arrivals hall. Tip **10 to 20%** in restaurants, about **ZAR 50 a day** for hotel housekeeping and around ZAR 5 to a petrol attendant. Goods you take home with more than **ZAR 250** spent in total qualify for a refund of the 15% VAT at Cape Town, O. R. Tambo or King Shaka airport.",
   "duration": "Before departure, at each withdrawal and at the airport on the way home",
-  "base": "Cape Town, Johannesburg and the Garden Route",
+  "base": "Cape Town, Johannesburg, the Garden Route and Kruger",
   "season": "Applies all year; tipping amounts and prices change with inflation.",
   "searchIntent": "Plan how to pay in South Africa: the rand, card use, safe ATM withdrawals, tipping in restaurants, car parks and safari lodges, and the VAT refund for visitors.",
   "keywords": [
@@ -24,8 +24,8 @@
       "title": "The rand, and what everyday things cost",
       "paragraphs": [
         "South Africa's currency is the rand (ZAR), written with an R before the figure on menus and price tags: R135 means ZAR 135. On 1 December 2026 the euro was worth about ZAR 18.9, the US dollar about ZAR 17.3 and the pound about ZAR 22.6 at the European Central Bank's reference rates. Your bank converts at its own rate on the day, so use these figures only to read prices.",
-        "Prices from the operators and venues themselves give a feel for a day's spending:",
-        "| Item | Price | Where |\n|---|---|---|\n| Cappuccino in a city-centre hotel café | ZAR 50 | 126 Cape Kitchen & Cafe, Cape Town |\n| Fish and chips at a neighbourhood café | ZAR 165 | Our Local, Kloof Street, Cape Town |\n| Pan-fried kob, a small plate at a wine bar | ZAR 160 | Tannin, Bree Street, Cape Town |\n| Five-wine tasting at a wine estate | ZAR 90 | Neethlingshof, Stellenbosch |\n| MyCiTi bus one-day pass, unlimited trips | ZAR 130 | Cape Town |\n| Gautrain single, O. R. Tambo airport to Sandton | ZAR 228 | Johannesburg |\n| Kirstenbosch garden, adult from outside Africa and SADC | ZAR 270 | Cape Town |\n| Cape Point (Cape of Good Hope gate), international adult | ZAR 595 | Cape Peninsula |\n| Vodacom Travel Bundle (3 GB, airtime, 30 days) | ZAR 299 | Vodacom airport stores |",
+        "Published prices from the venues, operators and the fuel regulator give a feel for a day's spending:",
+        "| Item | Price | Where |\n|---|---|---|\n| Cappuccino in a city-centre hotel café | ZAR 50 | 126 Cape Kitchen & Cafe, Cape Town |\n| Fish and chips at a neighbourhood café | ZAR 165 | Our Local, Kloof Street, Cape Town |\n| Pan-fried kob, a small plate at a wine bar | ZAR 160 | Tannin, Bree Street, Cape Town |\n| Five-wine tasting at a wine estate | ZAR 90 | Neethlingshof, Stellenbosch |\n| African buffet for two hours, lunch or dinner | ZAR 270 | Sakhumzi, Vilakazi Street, Soweto |\n| MyCiTi bus one-day pass, unlimited trips | ZAR 130 | Cape Town |\n| Gautrain single, O. R. Tambo airport to Sandton | ZAR 228 | Johannesburg |\n| Kirstenbosch garden, adult from outside Africa and SADC | ZAR 270 | Cape Town |\n| Cape Point (Cape of Good Hope gate), international adult | ZAR 595 | Cape Peninsula |\n| Petrol, 95 unleaded, per litre in November 2026 | ZAR 29.37 on the coast, ZAR 30.24 inland | Filling stations nationwide |\n| Vodacom Travel Bundle (3 GB, airtime, 30 days) | ZAR 299 | Vodacom airport stores |",
         "Taken together, a self-drive trip along the Cape and the Garden Route costs about ZAR 2,000 per person a day on a budget, ZAR 2,900 at mid-range and ZAR 5,100 at the upper level, with two sharing a room, covering rooms, meals, a hire car with fuel and tolls, sights, a SIM and tips. The breakdown is in [what ten days in South Africa cost](south-africa/south-africa-trip-cost)."
       ],
       "asOf": "2026-12-01"
@@ -34,9 +34,9 @@
       "title": "Pay by card, carry little cash",
       "paragraphs": [
         "Credit cards are usual and welcome, and cards on the international networks work in the many international ATMs. Hotels, restaurants, supermarkets and most shops take them, so pay by card wherever you can and carry only the cash the day needs, for car guards, small market stalls and tips.",
-        "When a card machine or ATM offers to charge you in your home currency, choose rand: your own bank then does the conversion, instead of the shop's or the ATM's provider at a rate it sets. Most filling stations take major credit cards, and toll plazas on the national roads take cards and cash. National-park conservation fees, such as the ZAR 595 at Cape Point, are paid at the park gate.",
+        "When a card machine or ATM offers to charge you in your home currency, choose rand: your own bank then does the conversion, instead of the shop's or the ATM's provider at a rate it sets. Most filling stations take major credit cards, and toll plazas on the national roads take cards and cash. National-park conservation fees, such as the ZAR 595 at Cape Point, are paid at the park gate. In Kruger, pay by card: the southern gates (Paul Kruger, Phabeni, Numbi, Malelane and Crocodile Bridge) and the fuel stations in the south of the park are cash-free.",
         "Card skimming is common. Keep the card in sight when you pay: in restaurants the waiter brings a portable card machine to the table rather than taking the card to the till, and you can ask for one. Keep the receipts and check your statement; if a card is copied, block it with your bank at once and report it at a police station.",
-        "Exchanging cash is simplest at a bank or exchange counter, with your passport and a second form of identification. Bring a second card kept apart from the first: power cuts are now rare, but when they happen they can take ATMs and card machines offline."
+        "Exchanging cash is simplest at a bank or exchange counter, with your passport and a second form of identification. Bring a second card kept apart from the first, and a little cash in reserve: a power cut can take ATMs and card machines offline."
       ],
       "asOf": "2026-12-01"
     },
@@ -54,22 +54,16 @@
         "In restaurants, 10 to 20% of the bill is the usual tip; tables of more than six often have a 10% service charge added to the bill, so read it before adding more. In hotels, about ZAR 50 a day for housekeeping and ZAR 15 to 20 per bag for a porter are the norm. In a small guesthouse or B&B, the front desk will tell you how staff are tipped.",
         "Car guards, formal or informal, watch parked cars wherever there is parking. Those employed by a mall earn a wage but are often tipped. You are not obliged to tip an informal guard unless the service was worth it; ZAR 1 to 5 is the usual guideline for one who was. In city centres, parking marshals with handheld meters collect the parking fee itself, by the half-hour.",
         "Filling stations are staffed: an attendant fills the tank and will check the tyres, oil and water or clean the windscreen if you ask. A tip of around ZAR 5 is customary.",
-        "On safari, private-lodge rates usually include meals and game drives but not gratuities: Sabi Sabi, for example, leaves them to the guest's discretion. Guests usually tip the ranger, the tracker and a shared staff box at the end of the stay, so keep rand notes for the last morning; the lodge will give its suggested amounts if you ask when you book."
+        "On safari, private-lodge rates usually include meals and game drives but not gratuities: Sabi Sabi, for example, leaves them to the guest's discretion. Guests usually tip the ranger, the tracker and the camp staff at the end of the stay. As a guide, Shumbalala Game Lodge, in the Thornybush Private Nature Reserve by Kruger, suggests ZAR 200 to 300 per guest per day for the field guide, ZAR 100 to 150 for the tracker and ZAR 200 to 300 for the camp staff; it takes the tip in cash or on the final bill by card. For two guests over three days that comes to about ZAR 3,000 to 4,500, an amount to set aside alongside the lodge rate."
       ],
       "asOf": "2026-12-01"
     },
     {
-      "title": "Claiming back VAT on goods you take home",
+      "title": "Claiming back VAT, and declaring cash",
       "paragraphs": [
         "South Africa charges VAT at 15%, and tourists can reclaim it on goods, not on services such as hotels, meals or tours. The total of the goods you take out at the end of the visit must be more than ZAR 250, the goods must leave the country within 90 days of the tax invoice, and the claim must reach the VAT Refund Administrator within 90 days of export.",
         "When you buy, say that you are a foreign tourist and ask for a full tax invoice showing the VAT, a description and quantity of the goods, a unique invoice number and your name and address. List the goods on your SARS traveller declaration before you fly out, then show them with the original invoices to customs at the airport. The VAT Refund Administrator has offices only at Cape Town, King Shaka (Durban) and O. R. Tambo airports. Goods going in the hold need the customs and VAT Refund Administrator stamps before you check the bag in, so go to the refund counter first.",
-        "Leaving by road, the claim can be made at designated land border posts such as Beitbridge, Lebombo, Oshoek or Vioolsdrift, where you present the goods to customs in the same way."
-      ],
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "Cash at the border",
-      "paragraphs": [
+        "Leaving by road, the claim can be made at designated land border posts such as Beitbridge, Lebombo, Oshoek or Vioolsdrift, where you present the goods to customs in the same way.",
         "Cash goes on the same SARS online declaration as goods, with ZAR 100,000 as the most you may carry in or out without prior approval; the full rule is in our [entry guide](south-africa/entry-south-africa)."
       ],
       "asOf": "2026-12-01"
@@ -91,6 +85,10 @@
     {
       "q": "Do I have to tip car guards?",
       "a": "No. Guards employed by a mall earn a wage, and an informal guard is tipped only if the service was worth it; ZAR 1 to 5 is the usual guideline."
+    },
+    {
+      "q": "How much should I tip on safari?",
+      "a": "Many lodges publish a guideline. Shumbalala in the Thornybush reserve suggests ZAR 200 to 300 per guest per day for the field guide, ZAR 100 to 150 for the tracker and ZAR 200 to 300 for the camp staff, in cash or on the final bill."
     },
     {
       "q": "Can I get the VAT back on my safari or hotel?",
@@ -241,6 +239,36 @@
       "url": "https://neethlingshof.co.za/experiences/",
       "supports": "Estate Range tasting of five wines ZAR 90.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Department of Mineral and Petroleum Resources · Fuel prices (November 2026 adjustment documents)",
+      "url": "https://www.dmpr.gov.za/Branches/Petroleum-Resources/Fuel-Prices",
+      "supports": "Fuel prices effective from 4 November 2026; the linked 'Breakdown of Prices November 2026' gives 95 unleaded at 2,937.00 cents a litre in the coastal region and 3,024.00 cents in the inland region.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sakhumzi Restaurant, Vilakazi Street",
+      "url": "https://www.sakhumzi.co.za/",
+      "supports": "Restaurant on Vilakazi Street since 2001; African cuisine buffet R270 per person for 2 hours, 11:00 to 21:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SAnews (South African Government News Agency) · Kruger National Park implements gate quotas (18 December 2025)",
+      "url": "https://www.sanews.gov.za/index.php/node/78845",
+      "supports": "Cash-free payment at the Paul Kruger, Phabeni, Numbi, Malelane and Crocodile Bridge gates and at the fuel stations in the southern part of the park; conservation fee payable at the gate.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Shumbalala Game Lodge (Thornybush) · Gratuity guideline",
+      "url": "https://b-cdn.springnest.com/media/doc/4m/shumbalala_game_lodge_gratuity_guideline.pdf",
+      "supports": "Gratuities at the guest's discretion; field guide R200-R300, tracker R100-R150 and camp staff R200-R300 per day per guest; paid in cash, major foreign currency or by credit card on the check-out account.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Shumbalala Game Lodge · Home",
+      "url": "https://www.shumbalala.co.za/",
+      "supports": "Lodge in the heart of the Thornybush Private Nature Reserve, presented as Kruger National Park accommodation in Limpopo.",
+      "checkedOn": "2026-12-01"
     }
   ],
   "review": {
@@ -257,7 +285,8 @@
       "Blind score 7.0 (2026-12-01); fixed: price table rebuilt from operators and venues (no restaurant twice), exchange rate given plainly with EUR/GBP/USD, foreign-ministry attributions removed from card/ATM/skimming advice, airport paragraph cut to two sentences with a link, tips firmed up (ZAR 5 fuel, ZAR 1-5 car guards, safari plain sentence), new paragraph on paying in rand, fuel and tolls by card and park gates, cash sentence identical to the entry guide, new FAQ.",
       "Consistency sweep 2026-12-01: Vioolsdrift spelt as on the SARS VAT-refund page.",
       "Second blind score 7.5 (2026-12-01); fixed: price table now carries a Cape Town lunch (Our Local fish and chips ZAR 165, menu updated by the venue 24 April 2025), a wine-bar plate (Tannin kob ZAR 160, updated 18 September 2025) and an estate tasting (Neethlingshof ZAR 90), the same venues and prices as south-africa-trip-cost; per-day line ZAR 2,100 / 2,900 / 5,200 from the trip-cost guide's ten-day totals (ZAR 20,650 / 29,250 / 51,650) divided by ten; source names cut from the tipping sentences; cash section cut to one sentence and a link. Open: no lodge or SANParks page with a ranger/tracker tipping figure was found (only tour-operator blogs), so the safari tip stays a plain sentence; no beer, bottle-of-wine or supermarket price from an official or venue page.",
-      "Coordinator 2026-12-01: per-day costs updated to the trip-cost guide's final totals (ZAR 20,450 / 28,950 / 51,050 per person over ten days)."
+      "Coordinator 2026-12-01: per-day costs updated to the trip-cost guide's final totals (ZAR 20,450 / 28,950 / 51,050 per person over ten days).",
+      "Third blind score 8.0 (2026-12-01); fixed: Kruger's cash-free southern gates and fuel stations (Kruger guide wording, SAnews 18 December 2025); price table gains the official November 2026 fuel price (DMPR breakdown: 95 unleaded ZAR 29.37 coastal, ZAR 30.24 inland, same figures the itineraries and the Kruger guide use) and Sakhumzi's ZAR 270 Soweto buffet (as johannesburg and food); safari tip now a lodge's published guideline (Shumbalala, Thornybush: guide ZAR 200-300, tracker 100-150, camp staff 200-300 per guest per day; the ZAR 3,000-4,500 for two over three nights is arithmetic on it); 'Cash at the border' folded into the VAT section; unsourced 'power cuts are now rare' cut (FCDO supports only that power cuts can affect ATMs); base widened. Open: no ATM-fee sentence - South African banks' pricing guides cover their own account holders, not foreign cards, so no fee is quoted; the Shumbalala guideline PDF is undated and hosted on the lodge website's own file store (not linked from its FAQ page)."
     ]
   },
   "photos": [
