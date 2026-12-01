@@ -1,0 +1,138 @@
+{
+  "scale": "country",
+  "country": "south-africa",
+  "cc": "za",
+  "bbox": [
+    16.4,
+    -34.9,
+    32.95,
+    -22.1
+  ],
+  "pad": 0.03,
+  "simplify": 0.02,
+  "areas": [
+    {
+      "id": "western-cape",
+      "name": "Cape Town and the Western Cape",
+      "color": "a",
+      "provinces": [
+        "ZA-WC"
+      ]
+    },
+    {
+      "id": "northeast",
+      "name": "Johannesburg and Kruger",
+      "color": "b",
+      "provinces": [
+        "ZA-GT",
+        "ZA-MP",
+        "ZA-LP"
+      ]
+    },
+    {
+      "id": "kwazulu-natal",
+      "name": "KwaZulu-Natal",
+      "color": "c",
+      "provinces": [
+        "ZA-NL"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "cape-town",
+      "name": "Cape Town",
+      "kind": "gateway",
+      "osm": "node/32675806",
+      "at": [
+        18.41722,
+        -33.92883
+      ]
+    },
+    {
+      "id": "stellenbosch",
+      "name": "Stellenbosch",
+      "kind": "city",
+      "osm": "relation/20601962",
+      "at": [
+        18.86917,
+        -33.93444
+      ]
+    },
+    {
+      "id": "hermanus",
+      "name": "Hermanus",
+      "kind": "city",
+      "osm": "node/29162331",
+      "at": [
+        19.23611,
+        -34.4175
+      ]
+    },
+    {
+      "id": "knysna",
+      "name": "Knysna",
+      "kind": "city",
+      "osm": "node/1490089707",
+      "at": [
+        23.04848,
+        -34.03573
+      ]
+    },
+    {
+      "id": "johannesburg",
+      "name": "Johannesburg",
+      "kind": "gateway",
+      "osm": "node/261833893",
+      "at": [
+        28.04972,
+        -26.205
+      ]
+    },
+    {
+      "id": "skukuza",
+      "name": "Skukuza",
+      "kind": "city",
+      "osm": "way/521049369",
+      "at": [
+        31.59456,
+        -24.99526
+      ]
+    },
+    {
+      "id": "graskop",
+      "name": "Graskop",
+      "kind": "city",
+      "osm": "node/262706785",
+      "at": [
+        30.84139,
+        -24.93111
+      ]
+    },
+    {
+      "id": "durban",
+      "name": "Durban",
+      "kind": "gateway",
+      "osm": "node/27564996",
+      "at": [
+        31.00991,
+        -29.86181
+      ]
+    },
+    {
+      "id": "bergville",
+      "name": "Bergville",
+      "kind": "city",
+      "osm": "way/302243775",
+      "at": [
+        29.35167,
+        -28.73111
+      ]
+    }
+  ],
+  "pages": {
+    "first-trip-south-africa": 0,
+    "best-time-south-africa": 0,
+    "where-to-stay-south-africa": 0
+  }
+}
