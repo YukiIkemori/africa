@@ -285,7 +285,8 @@
    "Akagera drive time given as a range: the park says two hours (110 km), Visit Rwanda's packages 2 h 30.",
    "Distances 105 km Kigali-Kinigi and 12 km airport-centre are OSRM/OpenStreetMap road distances; edition_lint flags 'OpenStreetMap' and 'MoMo' in supports as missing spaces: these are official names, kept.",
    "Region map: spec docs/research/area-maps/regions-rwanda.json (after section 0); areamaps file not built, since validate rejects it for unpublished guides.",
-   "Advisory line is the shared brief's wording (UK Rusizi 10 km zone, Canada NR11/NR2 area incl. Gisenyi, Germany DRC border regions; lakes Burera, Ruhondo, Ihema instead of Kivu), used once where it changes the route."
+   "Advisory line is the shared brief's wording (UK Rusizi 10 km zone, Canada NR11/NR2 area incl. Gisenyi, Germany DRC border regions; lakes Burera, Ruhondo, Ihema instead of Kivu), used once where it changes the route.",
+   "edition_lint --urls (1 Dec 2026): visitakagera.org and visitnyungwe.org home pages return 403 to the URL checker: bot protection, not a dead page."
   ]
  },
  "photos": [

@@ -319,7 +319,8 @@
    "Visit Rwanda priced packages PDF is dated March 2024 (4x4 USD 350, transfer USD 60, road times, helicopter prices).",
    "Distances are OSRM/OpenStreetMap road figures (shared-facts.md); edition_lint flags 'OpenStreetMap' and 'RwandAir' as missing spaces: official names, kept.",
    "Photo captions transport-rwanda-2 ('buy the ticket at the company's counter before boarding') and transport-rwanda-3 ('who wears the helmet the rider provides') carry details no source supports; photos.json may only be written by photos.py approve, so the coordinator should change them to 'Nyabugogo bus park in Kigali' and 'Moto-taxis carry one passenger and are common in every Rwandan town'.",
-   "Advisory line is the shared brief's wording (UK Rusizi 10 km zone, Canada NR11/NR2 area incl. Gisenyi, Germany DRC border regions; lakes Burera, Ruhondo, Ihema instead of Kivu), used once where it changes the route."
+   "Advisory line is the shared brief's wording (UK Rusizi 10 km zone, Canada NR11/NR2 area incl. Gisenyi, Germany DRC border regions; lakes Burera, Ruhondo, Ihema instead of Kivu), used once where it changes the route.",
+   "edition_lint --urls (1 Dec 2026): visitakagera.org home page return 403 to the URL checker: bot protection, not a dead page."
   ]
  },
  "photos": [

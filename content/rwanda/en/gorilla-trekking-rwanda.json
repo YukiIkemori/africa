@@ -109,7 +109,7 @@
       "title": "Getting to Kinigi and where to sleep",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Kinigi is about 117 km by road from Kigali International Airport and about 109 km from the Kigali Genocide Memorial in central Kigali. Musanze town is a 90-minute drive from Kigali, and operators allow two and a half hours from Kigali to the park, so a same-day trek from Kigali means leaving around 04:30. One night near the park is the minimum: arrive the afternoon before and leave after lunch on the trek day. Two nights are better, giving a rested start, time for golden monkeys or the Dian Fossey hike, and a spare morning if the trek has to move.",
+        "Kinigi is about 117 km by road from Kigali International Airport and about 105 km from central Kigali. Musanze town is a 90-minute drive from Kigali, and operators allow two and a half hours from Kigali to the park, so a same-day trek from Kigali means leaving around 04:30. One night near the park is the minimum: arrive the afternoon before and leave after lunch on the trek day. Two nights are better, giving a rested start, time for golden monkeys or the Dian Fossey hike, and a spare morning if the trek has to move.",
         "Most travellers go with a driver-guide and a 4x4 from a licensed operator, which also solves the trailhead transfer: about USD 350 a day for a 4x4 with driver, and USD 60 per vehicle each way for an airport transfer, on Visit Rwanda's March 2024 priced packages. By bus, RURA's intercity fare table from 6 April 2026 sets RWF 3,821 from Nyabugogo bus station in Kigali to Musanze and RWF 436 from Musanze to Kinigi, but you still need a hired car from Kinigi to the trailhead. On the last Saturday of each month, Umuganda community work closes most services from 07:00 to 11:00, so avoid that morning for the drive up. Our [transport guide](rwanda/transport-rwanda) compares the options.",
         "Lodges around Kinigi put you a few minutes from the briefing; Musanze town, 13 km away, has cheaper hotels, restaurants and ATMs. Our [Volcanoes National Park guide](rwanda/volcanoes-national-park) compares the two and names lodges, and the [Musanze guide](rwanda/musanze) covers the town as a base.",
         "For two people, the trek day itself comes to about **USD 3,360**: two permits at USD 3,000, a 4x4 with driver at about USD 350, and tips of about USD 10 for the driver-guide and USD 2 for each porter, plus the porters' own charge. With the November to May discount the permits fall to USD 2,100 and the day to about **USD 2,460**. Rooms come on top; the [trip cost guide](rwanda/rwanda-trip-cost) prices whole routes."
@@ -319,6 +319,12 @@
       "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;29.59528,-1.43165?overview=false",
       "supports": "About 117 km by road from Kigali International Airport to the Volcanoes National Park headquarters at Kinigi (OSM data, read 1 December 2026).",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap routing (OSRM) · Central Kigali to Kinigi",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;29.59528,-1.43165?overview=false",
+      "supports": "About 105 km by road from Kigali City Tower to the Volcanoes National Park headquarters at Kinigi (OSM data, read 1 December 2026).",
+      "checkedOn": "2026-12-01"
     }
   ],
   "review": {
@@ -330,7 +336,8 @@
       "Indemnity agreement PDF not opened (linked from the portal).",
       "Kwita Izina 2027 date not announced on kwitaizina.rw (1 Dec 2026).",
       "No independent blind score was run by the writer (no worker available in this session); the guide was reread against rules section 14 and the four finish-gate questions. The acceptor should score it with briefs/editor.md.",
-      "Round 1 fixes (2026-12-01, score 8.3): nights made consistent (one minimum, two recommended); Visit Rwanda tipping guide added with money-rwanda's wording and source; source-as-subject sentences rewritten as facts (attribution kept for government advisories and the tipping guide); trek-day cost for two added (permits, 4x4 day rate from the March 2024 packages, tips; porter charge unpublished); Germany's registered-guides sentence moved into the advisory paragraph; OSRM source added for the 117 km airport-Kinigi figure and the 109 km memorial-Kinigi figure from rwanda-5-days; golden monkey range matched to the RDB wording. Uganda/DRC comparison skipped (no UWA fee read)."
+      "Round 1 fixes (2026-12-01, score 8.3): nights made consistent (one minimum, two recommended); Visit Rwanda tipping guide added with money-rwanda's wording and source; source-as-subject sentences rewritten as facts (attribution kept for government advisories and the tipping guide); trek-day cost for two added (permits, 4x4 day rate from the March 2024 packages, tips; porter charge unpublished); Germany's registered-guides sentence moved into the advisory paragraph; OSRM source added for the 117 km airport-Kinigi figure and the 109 km memorial-Kinigi figure from rwanda-5-days; golden monkey range matched to the RDB wording. Uganda/DRC comparison skipped (no UWA fee read).",
+      "Round 1 consistency (2026-12-01): Kigali distance set to about 105 km from central Kigali (OSRM from Kigali City Tower, as first-trip and transport); the earlier 109 km was memorial to Mountain Gorilla View Lodge, not to the park office (memorial to HQ is about 107 km)."
     ]
   }
 }
