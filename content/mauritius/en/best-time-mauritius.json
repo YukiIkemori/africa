@@ -1,169 +1,171 @@
 {
-  "slug": "best-time-mauritius",
-  "kind": "planning",
-  "region": "",
-  "name": "Best time to visit Mauritius",
-  "title": "When to visit Mauritius: dry months, cyclone season and the wetter coasts",
-  "description": "Compare monthly rain on the west, south-east and central plateau, see when the official cyclone season runs and what the 2026-2027 summer outlook expects.",
-  "intro": "Mauritius has no bad month for the beach, but it has a wet, hot and cyclone-prone half of the year and a cooler, drier half. Which half you pick matters most on the south-east coast and the central plateau, where it rains far more than around Port Louis.",
-  "answer": "For the driest weather, travel between June and November. Port Louis, on the north-west coast, averages 15 to 24 mm of rain a month in those months, against 160 mm in February. The official cyclone season runs from 1 November to 15 May, and the hottest, most humid weather falls between December and April. The central plateau stays wetter than the coast all year: Vacoas averages 400 mm in February and still 63 mm in October.",
-  "duration": "Any length; the month matters more than the number of nights",
-  "base": "Around Port Louis, the north and the west for the driest beach weather; the south-east and the plateau are wetter",
-  "season": "Dry and cooler from June to November; hot, humid and wetter from December to April; cyclone season 1 November to 15 May.",
-  "searchIntent": "Find the best month to visit Mauritius, compare rainfall by coast and see when the cyclone season runs.",
-  "keywords": [
-    "Best time to visit Mauritius",
-    "Mauritius weather by month",
-    "Mauritius cyclone season",
-    "Mauritius dry season"
-  ],
-  "province": "Mauritius",
-  "airport": {
-    "iata": "MRU",
-    "name": "Sir Seewoosagur Ramgoolam International Airport",
-    "address": "Plaine Magnien, Mauritius"
+ "slug": "best-time-mauritius",
+ "kind": "planning",
+ "region": "",
+ "name": "Best time to visit Mauritius",
+ "title": "When to visit Mauritius: dry months, cyclone season and the wetter coasts",
+ "description": "Compare monthly rain on the west, south-east and central plateau, see when the official cyclone season runs and what the 2026-2027 summer outlook expects.",
+ "intro": "Mauritius has no bad month for the beach, but it has a wet, hot and cyclone-prone half of the year and a cooler, drier half. Which half you pick matters most on the south-east coast and the central plateau, where it rains far more than around Port Louis.",
+ "answer": "For the driest weather, travel between June and November. Port Louis, on the north-west coast, averages 15 to 24 mm of rain a month in those months, against 160 mm in February. The official cyclone season runs from 1 November to 15 May, and the hottest, most humid weather falls between December and April. The central plateau stays wetter than the coast all year: Vacoas averages 400 mm in February and still 63 mm in October.",
+ "duration": "Any length; the month matters more than the number of nights",
+ "base": "Around Port Louis, the north and the west for the driest beach weather; the south-east and the plateau are wetter",
+ "season": "Dry and cooler from June to November; hot, humid and wetter from December to April; cyclone season 1 November to 15 May.",
+ "searchIntent": "Find the best month to visit Mauritius, compare rainfall by coast and see when the cyclone season runs.",
+ "keywords": [
+  "Best time to visit Mauritius",
+  "Mauritius weather by month",
+  "Mauritius cyclone season",
+  "Mauritius dry season"
+ ],
+ "province": "Mauritius",
+ "airport": {
+  "iata": "MRU",
+  "name": "Sir Seewoosagur Ramgoolam International Airport",
+  "address": "Plaine Magnien, Mauritius"
+ },
+ "sections": [
+  {
+   "title": "June to November is the dry stretch",
+   "paragraphs": [
+    "The Mauritius Meteorological Services describe two seasons: a warm, humid summer from November to April and a cooler, drier winter from June to September, with October and May as the transition months. October is the driest month on average and February and March the wettest. Island-wide, the mean temperature is 24.7°C in summer and 20.4°C in winter, so the gap between seasons is small.",
+    "At Port Louis the gap shows in the daily range: a typical July day reaches 26.7°C and falls to 19.3°C at night, while February reaches 31.4°C and stays at 24.0°C overnight. Port Louis records 3 to 5 rain days a month from June to November and 6 to 10 from December to April. Winter also brings more sun to the coast than to the plateau: the coast gets above 7.5 hours of bright sunshine a day, the Central Plateau around 5.0."
+   ],
+   "asOf": "2026-12-01"
   },
-  "sections": [
-    {
-      "title": "June to November is the dry stretch",
-      "paragraphs": [
-        "The Mauritius Meteorological Services describe two seasons: a warm, humid summer from November to April and a cooler, drier winter from June to September, with October and May as the transition months. October is the driest month on average and February and March the wettest. Island-wide, the mean temperature is 24.7°C in summer and 20.4°C in winter, so the gap between seasons is small.",
-        "At Port Louis the gap shows in the daily range: a typical July day reaches 26.7°C and falls to 19.3°C at night, while February reaches 31.4°C and stays at 24.0°C overnight. Port Louis records 3 to 5 rain days a month from June to November and 6 to 10 from December to April. Winter also brings more sun to the coast than to the plateau: the coast gets above 7.5 hours of bright sunshine a day, the Central Plateau around 5.0."
-      ],
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "Rain by month and coast",
-      "paragraphs": [
-        "The table gives average monthly rain in millimetres at three stations of the Meteorological Services: Port Louis on the north-west coast, Plaisance beside the airport in the south-east, and Vacoas on the central plateau.",
-        "| Month | Port Louis | Plaisance | Vacoas |\n|---|---:|---:|---:|\n| Jan | 131 | 237 | 292 |\n| Feb | 160 | 267 | 400 |\n| Mar | 83 | 203 | 247 |\n| Apr | 87 | 211 | 210 |\n| May | 48 | 153 | 120 |\n| Jun | 24 | 95 | 96 |\n| Jul | 18 | 100 | 114 |\n| Aug | 19 | 88 | 119 |\n| Sep | 17 | 60 | 73 |\n| Oct | 15 | 60 | 63 |\n| Nov | 24 | 77 | 65 |\n| Dec | 85 | 172 | 197 |",
-        "The figures cover 1971 to 2000. The pattern is plain: Port Louis is the driest of the three in every month, while the airport in the south-east gets 60 to 100 mm even from June to November and 14 to 16 rain days a month from June to August. No station covers Grand Baie or Flic en Flac, so Port Louis is the nearest guide to the north and west; if dry beach days matter most, base yourself there rather than in the south-east."
-      ],
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "Cyclone season runs from November to May",
-      "paragraphs": [
-        "The Meteorological Services put the official cyclone season from 1 November to 15 May, the period when tropical cyclones are most likely to form. Storms can form outside it, and a named storm does not necessarily hit Mauritius. The UK and Germany also give the season as November to May.",
-        "Warnings are issued in four classes. Class I comes 36 to 48 hours before gusts of 120 km/h, class III about six hours of daylight before, and class IV when those gusts are being recorded. During a cyclone you are not allowed to leave your accommodation, and car insurance often becomes invalid, so a hire car is no use then. Cyclones and torrential rain can also cause floods and landslides that disrupt roads and travel, and heavy swell from a storm near the island can reach the shores. Our [transport guide](mauritius/transport-mauritius) covers cars and transfers."
-      ],
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "The 2026-2027 summer outlook",
-      "paragraphs": [
-        "For the 2026-2027 summer, the Meteorological Services expect temperatures above normal, with daytime highs around 36°C on the western coasts on some days. Prolonged high humidity and light winds between December 2026 and March 2027 could make conditions oppressive. Rain is expected to start in the last week of November 2026 and to total about 1,100 mm, 80% of the long-term mean. They expect five to seven named storms over the south-west Indian Ocean basin, and say these will not necessarily affect the islands directly. The outlook may be updated, so the Meteorological Services’ site has the current version."
-      ],
-      "asOf": "2026-12-01"
-    },
-    {
-      "title": "Match the month to the outing",
-      "paragraphs": [
-        "Walks on the central plateau and in the Black River Gorges are the outings that suffer most from the weather. Vacoas, the plateau station, has 10 to 18 rain days a month all year and cools to a typical night low of 15.1°C in August, so pack a layer and a rain jacket even in winter. The coast stays warm: Port Louis never falls below 19.1°C at night on average.",
-        "Chamarel Seven Coloured Earth opens 08:30 to 17:30 from October to May, with the last ticket at 17:00, and 08:30 to 17:00 from June to September, including Sundays and public holidays. Our [Chamarel guide](mauritius/chamarel-and-black-river-gorges) has the access details.",
-        "Dolphin watching for a fee is only allowed between 06:00 and noon, and swimming with dolphins only between 06:00 and 09:00, in every month, so book the early boat. Our [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) covers the west-coast trips. For festival dates and public holidays that fill hotels, see the [festivals guide](mauritius/festivals-and-events-mauritius)."
-      ],
-      "asOf": "2026-12-01"
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Which month is driest in Mauritius?",
-      "a": "October on average: the Meteorological Services call it the driest month, and Port Louis averages 15 mm of rain in it."
-    },
-    {
-      "q": "When does the cyclone season start and end?",
-      "a": "The official season runs from 1 November to 15 May. Storms can form outside those dates."
-    },
-    {
-      "q": "Which coast is driest?",
-      "a": "Of the three stations, Port Louis on the north-west coast. At Plaisance in the south-east the same months get several times as much rain."
-    },
-    {
-      "q": "Is Mauritius cold in winter?",
-      "a": "Not on the coast: Port Louis averages 26.7°C by day and 19.3°C at night in July. The plateau is cooler, with a typical July night low of 15.3°C at Vacoas."
-    }
-  ],
-  "offers": [],
-  "related": [
-    "first-trip-mauritius",
-    "transport-mauritius",
-    "where-to-stay-mauritius",
-    "festivals-and-events-mauritius"
-  ],
-  "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
-  "photos": [],
-  "sources": [
-    {
-      "label": "Mauritius Meteorological Services, climate of Mauritius",
-      "url": "https://metservice.intnet.mu/climate-services/climate-of-mauritius.php",
-      "supports": "Summer November to April and winter June to September, October and May as transition months, mean summer 24.7°C and winter 20.4°C, wettest months February and March, driest month October, sunshine on the coast and the Central Plateau.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "WMO World Weather Information Service, Port Louis",
-      "url": "https://worldweather.wmo.int/en/json/1219_en.json",
-      "supports": "Monthly maximum and minimum temperature, rain days and rainfall for Port Louis; rainfall 1971 to 2000; data from Mauritius Meteorological Services.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "WMO World Weather Information Service, Plaisance",
-      "url": "https://worldweather.wmo.int/en/json/247_en.json",
-      "supports": "Monthly temperature, rain days and rainfall for Plaisance; rainfall 1971 to 2000.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "WMO World Weather Information Service, Vacoas",
-      "url": "https://worldweather.wmo.int/en/json/1220_en.json",
-      "supports": "Monthly temperature, rain days and rainfall for Vacoas; rainfall 1971 to 2000.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Mauritius Meteorological Services, seasonal outlook 2026-2027",
-      "url": "http://metservice.intnet.mu/climate-services/seasonal-climate-forecast.php",
-      "supports": "Official cyclone season 1 November to 15 May; the 2026-2027 summer outlook for temperature, humidity, rainfall and named storms; storms not necessarily affecting the islands; heavy swells and storm surge from nearby cyclones (dated 27 October 2026).",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Mauritius Meteorological Services, cyclone warning system",
-      "url": "http://metservice.intnet.mu/tropical-cyclone/warning-system.php",
-      "supports": "Cyclone warning classes I to IV, their timing before gusts of 120 km/h.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "UK FCDO, Mauritius safety and security",
-      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-      "supports": "Cyclone season November to May; no leaving accommodation during a cyclone and car insurance often invalid.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Auswärtiges Amt, Mauritius Reise- und Sicherheitshinweise",
-      "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-      "supports": "Cyclones mainly from November to May, with floods, landslides and disruption to infrastructure and travel.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Chamarel Seven Coloured Earth, FAQ",
-      "url": "https://www.chamarel7colouredearth.com/faq",
-      "supports": "Opening hours October to May and June to September, last ticket purchase, open on Sundays and public holidays.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Tourism Authority (Dolphin and Whale Watching) Regulations 2012",
-      "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
-      "supports": "Paid dolphin and whale watching only from 06.00 hours to noon; with swimming with dolphins only 06.00 to 09.00.",
-      "checkedOn": "2026-12-01"
-    }
-  ],
-  "review": {
-    "status": "drafted",
-    "notes": [
-      "Could not open: tourismmauritius.mu (proxy 502). No official source for sea temperature or seasonal wind direction was found, so the guide gives neither. The plan asked to match coast winds: this is a gap for the coordinator, and the remark in country.json that the east takes the trade winds is unsourced.",
-      "Rain figures are 1971-2000 station normals; the WMO temperature and rain-day normals state no period. Station locations (Port Louis north-west coast, Plaisance beside the airport, Vacoas on the plateau) come from the research file, not from the WMO data. No station exists for Grand Baie, Flic en Flac or Le Morne; Port Louis stands in for the north and west.",
-      "France gives the cyclone season as November to April; the guide follows the Meteorological Services (1 November to 15 May) and says the UK and Germany give November to May. Canada's page does not mention the cyclone season in the text read, so it is not cited.",
-      "The 2026-2027 outlook (dated 27 October 2026) may be updated by the Meteorological Services; the page says so. It is the only dated forecast in the guide.",
-      "Germany's page also reports October 2026 unrest and a curfew that ended 19 October 2026; not mentioned here because it does not change the choice of month (see transport-mauritius)."
-    ]
+  {
+   "title": "Rain by month and coast",
+   "paragraphs": [
+    "The table gives average monthly rain in millimetres at three stations of the Meteorological Services: Port Louis on the north-west coast, Plaisance beside the airport in the south-east, and Vacoas on the central plateau.",
+    "| Month | Port Louis | Plaisance | Vacoas |\n|---|---:|---:|---:|\n| Jan | 131 | 237 | 292 |\n| Feb | 160 | 267 | 400 |\n| Mar | 83 | 203 | 247 |\n| Apr | 87 | 211 | 210 |\n| May | 48 | 153 | 120 |\n| Jun | 24 | 95 | 96 |\n| Jul | 18 | 100 | 114 |\n| Aug | 19 | 88 | 119 |\n| Sep | 17 | 60 | 73 |\n| Oct | 15 | 60 | 63 |\n| Nov | 24 | 77 | 65 |\n| Dec | 85 | 172 | 197 |",
+    "The figures cover 1971 to 2000. The pattern is plain: Port Louis is the driest of the three in every month, while the airport in the south-east gets 60 to 100 mm even from June to November and 14 to 16 rain days a month from June to August. No station covers Grand Baie or Flic en Flac, so Port Louis is the nearest guide to the north and west; if dry beach days matter most, base yourself there rather than in the south-east."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Cyclone season runs from November to May",
+   "paragraphs": [
+    "The Meteorological Services put the official cyclone season from 1 November to 15 May, the period when tropical cyclones are most likely to form. Storms can form outside it, and a named storm does not necessarily hit Mauritius. The UK and Germany also give the season as November to May.",
+    "Warnings are issued in four classes. Class I comes 36 to 48 hours before gusts of 120 km/h, class III about six hours of daylight before, and class IV when those gusts are being recorded. During a cyclone you are not allowed to leave your accommodation, and car insurance often becomes invalid, so a hire car is no use then. Cyclones and torrential rain can also cause floods and landslides that disrupt roads and travel, and heavy swell from a storm near the island can reach the shores. Our [transport guide](mauritius/transport-mauritius) covers cars and transfers."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "The 2026-2027 summer outlook",
+   "paragraphs": [
+    "For the 2026-2027 summer, the Meteorological Services expect temperatures above normal, with daytime highs around 36°C on the western coasts on some days. Prolonged high humidity and light winds between December 2026 and March 2027 could make conditions oppressive. Rain is expected to start in the last week of November 2026 and to total about 1,100 mm, 80% of the long-term mean. They expect five to seven named storms over the south-west Indian Ocean basin, and say these will not necessarily affect the islands directly. The outlook may be updated, so the Meteorological Services’ site has the current version."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Match the month to the outing",
+   "paragraphs": [
+    "Walks on the central plateau and in the Black River Gorges are the outings that suffer most from the weather. Vacoas, the plateau station, has 10 to 18 rain days a month all year and cools to a typical night low of 15.1°C in August, so pack a layer and a rain jacket even in winter. The coast stays warm: Port Louis never falls below 19.1°C at night on average.",
+    "Chamarel Seven Coloured Earth opens 08:30 to 17:30 from October to May, with the last ticket at 17:00, and 08:30 to 17:00 from June to September, including Sundays and public holidays. Our [Chamarel guide](mauritius/chamarel-and-black-river-gorges) has the access details.",
+    "Dolphin watching for a fee is only allowed between 06:00 and noon, and swimming with dolphins only between 06:00 and 09:00, in every month, so book the early boat. Our [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) covers the west-coast trips. For festival dates and public holidays that fill hotels, see the [festivals guide](mauritius/festivals-and-events-mauritius)."
+   ],
+   "asOf": "2026-12-01"
   }
+ ],
+ "faqs": [
+  {
+   "q": "Which month is driest in Mauritius?",
+   "a": "October on average: the Meteorological Services call it the driest month, and Port Louis averages 15 mm of rain in it."
+  },
+  {
+   "q": "When does the cyclone season start and end?",
+   "a": "The official season runs from 1 November to 15 May. Storms can form outside those dates."
+  },
+  {
+   "q": "Which coast is driest?",
+   "a": "Of the three stations, Port Louis on the north-west coast. At Plaisance in the south-east the same months get several times as much rain."
+  },
+  {
+   "q": "Is Mauritius cold in winter?",
+   "a": "Not on the coast: Port Louis averages 26.7°C by day and 19.3°C at night in July. The plateau is cooler, with a typical July night low of 15.3°C at Vacoas."
+  }
+ ],
+ "offers": [],
+ "related": [
+  "first-trip-mauritius",
+  "transport-mauritius",
+  "where-to-stay-mauritius",
+  "festivals-and-events-mauritius"
+ ],
+ "publishedAt": "2026-12-01",
+ "modifiedAt": "2026-12-01",
+ "photos": [
+  "best-time-mauritius-1"
+ ],
+ "sources": [
+  {
+   "label": "Mauritius Meteorological Services, climate of Mauritius",
+   "url": "https://metservice.intnet.mu/climate-services/climate-of-mauritius.php",
+   "supports": "Summer November to April and winter June to September, October and May as transition months, mean summer 24.7°C and winter 20.4°C, wettest months February and March, driest month October, sunshine on the coast and the Central Plateau.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "WMO World Weather Information Service, Port Louis",
+   "url": "https://worldweather.wmo.int/en/json/1219_en.json",
+   "supports": "Monthly maximum and minimum temperature, rain days and rainfall for Port Louis; rainfall 1971 to 2000; data from Mauritius Meteorological Services.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "WMO World Weather Information Service, Plaisance",
+   "url": "https://worldweather.wmo.int/en/json/247_en.json",
+   "supports": "Monthly temperature, rain days and rainfall for Plaisance; rainfall 1971 to 2000.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "WMO World Weather Information Service, Vacoas",
+   "url": "https://worldweather.wmo.int/en/json/1220_en.json",
+   "supports": "Monthly temperature, rain days and rainfall for Vacoas; rainfall 1971 to 2000.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, seasonal outlook 2026-2027",
+   "url": "http://metservice.intnet.mu/climate-services/seasonal-climate-forecast.php",
+   "supports": "Official cyclone season 1 November to 15 May; the 2026-2027 summer outlook for temperature, humidity, rainfall and named storms; storms not necessarily affecting the islands; heavy swells and storm surge from nearby cyclones (dated 27 October 2026).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Meteorological Services, cyclone warning system",
+   "url": "http://metservice.intnet.mu/tropical-cyclone/warning-system.php",
+   "supports": "Cyclone warning classes I to IV, their timing before gusts of 120 km/h.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "UK FCDO, Mauritius safety and security",
+   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
+   "supports": "Cyclone season November to May; no leaving accommodation during a cyclone and car insurance often invalid.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Auswärtiges Amt, Mauritius Reise- und Sicherheitshinweise",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
+   "supports": "Cyclones mainly from November to May, with floods, landslides and disruption to infrastructure and travel.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Chamarel Seven Coloured Earth, FAQ",
+   "url": "https://www.chamarel7colouredearth.com/faq",
+   "supports": "Opening hours October to May and June to September, last ticket purchase, open on Sundays and public holidays.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tourism Authority (Dolphin and Whale Watching) Regulations 2012",
+   "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
+   "supports": "Paid dolphin and whale watching only from 06.00 hours to noon; with swimming with dolphins only 06.00 to 09.00.",
+   "checkedOn": "2026-12-01"
+  }
+ ],
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Could not open: tourismmauritius.mu (proxy 502). No official source for sea temperature or seasonal wind direction was found, so the guide gives neither. The plan asked to match coast winds: this is a gap for the coordinator, and the remark in country.json that the east takes the trade winds is unsourced.",
+   "Rain figures are 1971-2000 station normals; the WMO temperature and rain-day normals state no period. Station locations (Port Louis north-west coast, Plaisance beside the airport, Vacoas on the plateau) come from the research file, not from the WMO data. No station exists for Grand Baie, Flic en Flac or Le Morne; Port Louis stands in for the north and west.",
+   "France gives the cyclone season as November to April; the guide follows the Meteorological Services (1 November to 15 May) and says the UK and Germany give November to May. Canada's page does not mention the cyclone season in the text read, so it is not cited.",
+   "The 2026-2027 outlook (dated 27 October 2026) may be updated by the Meteorological Services; the page says so. It is the only dated forecast in the guide.",
+   "Germany's page also reports October 2026 unrest and a curfew that ended 19 October 2026; not mentioned here because it does not change the choice of month (see transport-mauritius)."
+  ]
+ }
 }
