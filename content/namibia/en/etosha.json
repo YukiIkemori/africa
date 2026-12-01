@@ -66,7 +66,7 @@
    "paragraphs": [
     "The park's own regulations set the rules of the day. It is against the law to leave a rest camp before sunrise or reach one after sunset, to cross the park boundary between sunset and sunrise, to stay overnight anywhere but a rest camp, and to drive off roads marked by official signs. You may not get out of the car or hang out of it anywhere except inside a camp or an assigned campsite, so plan toilet stops at the camps. Open vehicles without a protective cage are not allowed in, nor is hitch-hiking, and you must keep to the speed limit. Report your arrival at the first park office you pass.",
     "Gate times follow the light, and NWR's table changes every Monday. In 2026 the gates opened at 06:09 and closed at 19:22 in early December, and opened at 07:29 and closed at 18:30 in early July; the camps open and close at sunrise and sunset under the same rule. That makes the morning short in winter and the midday heat long in summer, so plan two drives a day, out at the gate opening and back in mid-morning, then out again from about 15:00 until you need to turn for camp.",
-    "Fill up before you enter at Outjo or Tsumeb. Okaukuejo, Halali and Namutoni each have a filling station, but Germany's Foreign Office warns that fuel at NWR camps is not guaranteed, and game drives use more than the distances suggest. The drive from Okaukuejo to Namutoni through the park via Halali is about 155 km of gravel; with stops at waterholes it fills a day."
+    "Fill up before you enter at Outjo or Tsumeb. Okaukuejo, Halali and Namutoni each have a filling station, but fuel at the NWR camps is not guaranteed, and game drives use more than the distances suggest. The drive from Okaukuejo to Namutoni through the park via Halali is about 155 km of gravel; with stops at waterholes it fills a day."
    ],
    "asOf": "2026-12-01"
   },
@@ -110,7 +110,7 @@
   {
    "title": "Getting there, seasons and malaria",
    "paragraphs": [
-    "Okaukuejo is about 435 km from Windhoek by road and Namutoni about 515 km; from Swakopmund, Okaukuejo is about 515 km. Each is a full day's drive, and every government that advises on Namibia says not to drive outside towns after dark: wildlife and livestock wander onto unlit roads. Without a car, Gondwana's Go2 Tourism Shuttle runs from Windhoek to Etosha Safari Camp for NAD 850 per person one way, and the lodges' guided drives do the rest. Etosha is the last stop on our [ten-day self-drive loop](namibia/namibia-10-days).",
+    "Okaukuejo is about 435 km from Windhoek by road and Namutoni about 515 km; from Swakopmund, Okaukuejo is about 515 km. Each is a full day's drive, so leave in the morning and arrive before dark: outside the towns, wildlife and livestock wander onto unlit roads at night. Without a car, Gondwana's Go2 Tourism Shuttle runs from Windhoek to Etosha Safari Camp for NAD 850 per person one way, and the lodges' guided drives do the rest. Etosha is the last stop on our [ten-day self-drive loop](namibia/namibia-10-days).",
     "The dry winter, from about May to October, is the classic time: the grass dies back, the natural water dries up and the animals have to come to the waterholes. December to April is hot and green, with storms; the pans may hold water, flamingos gather near Onkoshi, and with water and grazing everywhere the animals have less reason to come to the waterholes. In the rains the roads between the Etosha pan and the Angolan border, north of the park, can flood.",
     "Etosha and Damaraland are in a malaria area: high risk December to April, low May to November; Windhoek, Sossusvlei and the coast are very low risk. Our [health and safety guide](namibia/health-and-safety-namibia) covers tablets and bite avoidance."
    ],
@@ -356,6 +356,15 @@
  ],
  "review": {
   "status": "drafted",
-  "notes": []
+  "notes": [
+   "Park fee: Government Gazette 8877 (GN 115, in force 1 April 2026) and MEFT's letter of 15 January 2026 published by NWR set fees 'per person for permission to enter'; no NWR or MEFT page says per day or per entry, so the guide uses the gazette wording and the budget counts the fee once, on entry.",
+   "Gate times: NWR's 2026 table (image-only PDF, read visually). The 2027 table is not yet published; the guide quotes early December and early July 2026 only.",
+   "NWR online booking showed 'currently unavailable, email reservations@nwr.com.na' on 2026-12-01; rack rates come from NWR's 2026-2027 rate PDF (valid 1 Nov 2026-31 Oct 2027).",
+   "Gondwana rates (Etosha Safari Camp, Etosha Safari Lodge, King Nehale) are 'from' rates on the lodge pages without a stated season; Onguma Bush Camp from its 2027 rack sheet (1 Nov 2026-31 Oct 2027) plus NAD 350 levy.",
+   "Diesel price (about NAD 31 a litre) rests on news reports of the ministry's monthly announcement (The Namibian, November 2026); lac.org.na/mme.gov.na gazette not re-read (shared register owner: self-drive-namibia).",
+   "Fuel 'not guaranteed' at NWR camps rests on Germany's Auswärtiges Amt travel advice; NWR fact sheets list filling stations at Okaukuejo, Halali and Namutoni.",
+   "Malaria wording copied from the shared register (owner health-and-safety-namibia); night-driving caution rephrased without naming governments.",
+   "NWR meal rates and the times and fee tables are image-only PDFs, rendered with pdftoppm and read visually."
+  ]
  }
 }
