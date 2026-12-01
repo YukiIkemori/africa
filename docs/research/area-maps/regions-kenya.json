@@ -1,0 +1,290 @@
+{
+  "scale": "country",
+  "country": "kenya",
+  "cc": "ke",
+  "bbox": [
+    33.8,
+    -4.9,
+    41.9,
+    2.6
+  ],
+  "pad": 0.03,
+  "simplify": 0.02,
+  "areas": [
+    {
+      "id": "nairobi",
+      "name": "Nairobi",
+      "color": "a",
+      "provinces": [
+        "KE-110"
+      ],
+      "names": {
+        "de": "Nairobi",
+        "fr": "Nairobi",
+        "it": "Nairobi",
+        "es": "Nairobi",
+        "sv": "Nairobi",
+        "nl": "Nairobi",
+        "da": "Nairobi",
+        "no": "Nairobi",
+        "fi": "Nairobi",
+        "pl": "Nairobi",
+        "pt": "Nairobi",
+        "cs": "Nairobi",
+        "hu": "Nairobi",
+        "ro": "Nairobi"
+      },
+      "labelAt": [
+        37.5,
+        -0.95
+      ],
+      "fixed": true
+    },
+    {
+      "id": "rift-valley",
+      "name": "The Maasai Mara and the Rift Valley",
+      "color": "b",
+      "provinces": [
+        "KE-700"
+      ],
+      "clip": {
+        "KE-700": [
+          34.7,
+          -1.95,
+          36.5,
+          0.1
+        ]
+      },
+      "names": {
+        "de": "Die Masai Mara und das Rift Valley",
+        "fr": "Le Masai Mara et la vallée du Rift",
+        "it": "Il Masai Mara e la Rift Valley",
+        "es": "El Masái Mara y el Valle del Rift",
+        "sv": "Masai Mara och Rift Valley",
+        "nl": "De Masai Mara en de Riftvallei",
+        "da": "Masai Mara og Rift Valley",
+        "no": "Masai Mara og Rift Valley",
+        "fi": "Masai Mara ja Riftlaakso",
+        "pl": "Masai Mara i Wielki Rów Wschodnioafrykański",
+        "pt": "O Masai Mara e o Vale do Rift",
+        "cs": "Masai Mara a Východoafrická příkopová propadlina",
+        "hu": "A Masai Mara és a Nagy-hasadékvölgy",
+        "ro": "Masai Mara și Valea Riftului"
+      }
+    },
+    {
+      "id": "south",
+      "name": "Amboseli",
+      "color": "c",
+      "provinces": [
+        "KE-700"
+      ],
+      "clip": {
+        "KE-700": [
+          36.5,
+          -3.2,
+          38.1,
+          -1.0
+        ]
+      },
+      "names": {
+        "de": "Amboseli",
+        "fr": "Amboseli",
+        "it": "Amboseli",
+        "es": "Amboseli",
+        "sv": "Amboseli",
+        "nl": "Amboseli",
+        "da": "Amboseli",
+        "no": "Amboseli",
+        "fi": "Amboseli",
+        "pl": "Amboseli",
+        "pt": "Amboseli",
+        "cs": "Amboseli",
+        "hu": "Amboseli",
+        "ro": "Amboseli"
+      }
+    },
+    {
+      "id": "central",
+      "name": "Laikipia, Ol Pejeta and Samburu",
+      "color": "d",
+      "provinces": [
+        "KE-700"
+      ],
+      "clip": {
+        "KE-700": [
+          36.5,
+          -0.35,
+          38.1,
+          2.2
+        ]
+      },
+      "names": {
+        "de": "Laikipia, Ol Pejeta und Samburu",
+        "fr": "Laikipia, Ol Pejeta et Samburu",
+        "it": "Laikipia, Ol Pejeta e Samburu",
+        "es": "Laikipia, Ol Pejeta y Samburu",
+        "sv": "Laikipia, Ol Pejeta och Samburu",
+        "nl": "Laikipia, Ol Pejeta en Samburu",
+        "da": "Laikipia, Ol Pejeta og Samburu",
+        "no": "Laikipia, Ol Pejeta og Samburu",
+        "fi": "Laikipia, Ol Pejeta ja Samburu",
+        "pl": "Laikipia, Ol Pejeta i Samburu",
+        "pt": "Laikipia, Ol Pejeta e Samburu",
+        "cs": "Laikipia, Ol Pejeta a Samburu",
+        "hu": "Laikipia, Ol Pejeta és Samburu",
+        "ro": "Laikipia, Ol Pejeta și Samburu"
+      }
+    },
+    {
+      "id": "coast",
+      "name": "The coast",
+      "color": "e",
+      "provinces": [
+        "KE-300"
+      ],
+      "clip": {
+        "KE-300": [
+          39.0,
+          -4.7,
+          40.5,
+          -3.0
+        ]
+      },
+      "names": {
+        "de": "Die Küste",
+        "fr": "La côte",
+        "it": "La costa",
+        "es": "La costa",
+        "sv": "Kusten",
+        "nl": "De kust",
+        "da": "Kysten",
+        "no": "Kysten",
+        "fi": "Rannikko",
+        "pl": "Wybrzeże",
+        "pt": "A costa",
+        "cs": "Pobřeží",
+        "hu": "A tengerpart",
+        "ro": "Litoralul"
+      }
+    }
+  ],
+  "points": [
+    {
+      "id": "nairobi",
+      "name": "Nairobi",
+      "kind": "gateway",
+      "osm": "relation/9185096",
+      "at": [
+        36.81728,
+        -1.289
+      ],
+      "label": "sw"
+    },
+    {
+      "id": "maasai-mara",
+      "name": "Maasai Mara",
+      "kind": "city",
+      "osm": "relation/15467577",
+      "at": [
+        35.10541,
+        -1.48814
+      ],
+      "label": "w"
+    },
+    {
+      "id": "naivasha",
+      "name": "Lake Naivasha",
+      "kind": "city",
+      "osm": "relation/5609597",
+      "at": [
+        36.35538,
+        -0.75864
+      ],
+      "label": "w"
+    },
+    {
+      "id": "amboseli",
+      "name": "Amboseli",
+      "kind": "city",
+      "osm": "relation/19372831",
+      "at": [
+        37.23623,
+        -2.64114
+      ],
+      "label": "e"
+    },
+    {
+      "id": "ol-pejeta",
+      "name": "Ol Pejeta",
+      "kind": "city",
+      "osm": "relation/13764596",
+      "at": [
+        36.86009,
+        0.00458
+      ],
+      "label": "w"
+    },
+    {
+      "id": "samburu",
+      "name": "Samburu",
+      "kind": "city",
+      "osm": "relation/20574204",
+      "at": [
+        37.53716,
+        0.61557
+      ],
+      "label": "e"
+    },
+    {
+      "id": "mombasa",
+      "name": "Mombasa",
+      "kind": "gateway",
+      "osm": "node/44927060",
+      "at": [
+        39.66717,
+        -4.05052
+      ],
+      "label": "e"
+    },
+    {
+      "id": "diani",
+      "name": "Diani",
+      "kind": "city",
+      "osm": "node/2093454051",
+      "at": [
+        39.58581,
+        -4.29058
+      ],
+      "label": "w"
+    },
+    {
+      "id": "watamu",
+      "name": "Watamu",
+      "kind": "city",
+      "osm": "way/678389611",
+      "at": [
+        40.0166,
+        -3.35
+      ],
+      "label": "e"
+    },
+    {
+      "id": "malindi",
+      "name": "Malindi",
+      "kind": "city",
+      "osm": "way/239289174",
+      "at": [
+        40.10005,
+        -3.22086
+      ],
+      "label": "e"
+    }
+  ],
+  "pages": {
+    "first-trip-kenya": 0,
+    "best-time-kenya": 0,
+    "where-to-stay-kenya": 0
+  },
+  "legend": "nw"
+}
