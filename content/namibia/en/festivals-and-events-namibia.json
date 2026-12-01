@@ -225,7 +225,7 @@
   {
    "label": "The Namibian · /Ae//Gams festival to elevate local talent, cultural expression (26 April 2025)",
    "url": "https://www.namibian.com.na/ae-gams-festival-to-elevate-local-talent-cultural-expression",
-   "supports": "Festival organised by the City of Windhoek on 26 and 27 April 2025; opening parade from the TransNamib railway station to the City of Windhoek parking area; traditional dance groups and bands; held since 2001.",
+   "supports": "Festival organised by the City of Windhoek on 26 and 27 April 2025; opening parade from the railway station to the City of Windhoek parking area; traditional dance groups and bands; held since 2001.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -340,7 +340,7 @@
    "Lüderitz Crayfish Festival: no organiser website found; dates and programme from Namibian newspapers (Namibian Sun/Aitsa). 'German-era houses' is descriptive, not sourced.",
    "Herero Day: Namibian newspaper and NAMPA reports; 'Red Flag troops' from a NAMPA photo caption (2002). 'About 70 km' is OSRM (72.7 km, central Windhoek to Okahandja).",
    "Oktoberfest: no organiser website opened (windhoekoktoberfest.com unreachable); dates from Windhoek Express. 'Held since the 1960s' is derived from the 66th edition in 2026. Launch timing (late August 2026, early October 2025) from the same articles.",
-   "edition_lint warns on 'KiKaWi' and 'JuKa' in sources: these are the organiser's own names for the children's and youth carnivals, kept with an English gloss.",
+   "edition_lint warns on 'KiKaWi' and 'JuKa' in sources: these are the organiser's own names for the children's and youth carnivals, kept with an English gloss. 'NamEvents' is the ticket platform's own name.",
    "Fix round 1 timing: only WIKA 2027 dates are announced (organiser). Public holidays follow from the Act (Easter 2027 = 28 March), stated as such. All other events are given as 'usually ...' with the last dated editions from sources. Desert Dash 2026 (11-12 Dec) is not stated in the body because it passes within 30 days.",
    "Fix round 1 derived dates: Windhoek Show 2025 (30 Sep-4 Oct) and 2026 (29 Sep-3 Oct) are worked out from each article's date plus 'today/tomorrow until Saturday'; the allAfrica page was read through WebFetch (curl got no page). Gaob festival 2023 (3-5 Nov) from NBC's publication time (Sunday 5 Nov 2023, metadata) plus 'started on Friday and ended on Sunday'. No later Gibeon edition was found; the coordinator's 'Nama Heroes' Day in Gibeon' is reported by NBC as the |Khowese 'Gaob Festival'.",
    "Fix round 1: Küska's latest dated edition found is 2023 (36th); no 2024-2026 report was found (Allgemeine Zeitung not searched in depth). WIKA parade: no time or route on the organiser's site; 'Saturday morning, Independence Avenue' from namibian.org (Gondwana's news site). Distances: OSRM, Keetmanshoop-Lüderitz 337 km, Fish River Canyon main viewpoint-Lüderitz 429 km (Hobas 416 km).",
