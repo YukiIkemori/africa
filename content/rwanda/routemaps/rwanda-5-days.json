@@ -1,0 +1,83 @@
+{
+  "stops": [
+    {
+      "id": "kigali",
+      "guide": "kigali",
+      "name": "Kigali",
+      "at": [
+        30.11401,
+        -1.95344
+      ],
+      "label": "e",
+      "nights": 1
+    },
+    {
+      "id": "kinigi",
+      "guide": "volcanoes-national-park",
+      "name": "Kinigi",
+      "at": [
+        29.55599,
+        -1.42818
+      ],
+      "label": "n",
+      "nights": 3
+    }
+  ],
+  "via": [
+    {
+      "id": "musanze",
+      "guide": "musanze",
+      "name": "Musanze",
+      "at": [
+        29.63631,
+        -1.50405
+      ],
+      "label": "e"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "kigali",
+        [
+          30.022,
+          -1.949
+        ],
+        [
+          29.942,
+          -1.823
+        ],
+        [
+          29.919,
+          -1.718
+        ],
+        [
+          29.809,
+          -1.656
+        ],
+        [
+          29.75,
+          -1.587
+        ],
+        "musanze",
+        "kinigi"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "kinigi",
+        "musanze"
+      ],
+      "daytrip": true
+    }
+  ],
+  "legend": "se",
+  "bbox": [
+    29.3,
+    -2.15,
+    30.4,
+    -1.2
+  ]
+}
