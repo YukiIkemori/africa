@@ -43,6 +43,18 @@ dots receives requests through the relay.
       editions are accepted (the pages appear when rows exist).
 - [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
 
+## Launch day (when the first country is published)
+
+- Sister sites: add `('africavela', 'africavela.com', 'Africa', <AfricaVela's live languages>)` to `SISTER_SITES` in
+  `site/generate.py` of `YukiIkemori/mononippon` (`asiavela/`), `YukiIkemori/menavela` and `YukiIkemori/latamvela`.
+  The AfricaVela line is already in each site's `ui.json` `sisterSites` in 15 languages (mononippon #662, menavela #62,
+  latamvela #66, 2026-12-01), so the block appears with that one line. AfricaVela's own footer already shows the
+  other three.
+- `site/firebase.json`: replace the site-wide `X-Robots-Tag: noindex` with the per-path header (as LatamVela PR #31).
+- Front photo and licence per public country (`site/image-licenses.json`, `photo-copy.json`), `tools/make_og.py`,
+  `tools/make_thumbs.py`; `homeHero` must be a public country.
+- Search Console (domain + 15 prefixes), Bing, sitemap submission through dots.
+
 ## B. Accounts and hosting (through dots)
 
 - [x] Firebase project and Hosting site `africavela-d573f` on Blaze (dots, 2026-12-01).
