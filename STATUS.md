@@ -39,13 +39,13 @@ dots receives requests through the relay.
 
 ## B. Accounts and hosting (through dots)
 
-- [ ] [dots] Firebase project and Hosting site on Blaze; site ID into `site/firebase.json` `hosting.site`.
+- [x] Firebase project and Hosting site `africavela-d573f` on Blaze (dots, 2026-12-01).
 - [ ] [dots] Workload Identity for the deploy workflows on `main` and the repository variables
       `FIREBASE_PROJECT_ID`, `FIREBASE_SITE_ID`, `GCP_WIF_PROVIDER`, `GCP_SERVICE_ACCOUNT`. Until they exist the
       hosting workflow skips the deploy.
 - [ ] [dots/Yuki] Connect africavela.com and www (www 301 to the bare domain).
-- [ ] [dots] GA4 property and measurement ID, Clarity project, Klook site AID for africavela.com; declare
-      africavela.com (with www) in Stay22. Put the IDs in `site/partners.json`.
+- [x] GA4 G-7VMWXG72S6, Clarity zm16o40hqu, Klook site AID 145903 in `site/partners.json`; africavela.com and www
+      added in Stay22 (dots, 2026-12-01).
 - [ ] Terms, privacy, contact and editorial policy: copied from LatamVela (same operator); confirm before launch.
 - [ ] Search Console (domain + 15 language prefixes), Bing, IndexNow at launch.
 
