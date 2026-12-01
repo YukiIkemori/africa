@@ -7,7 +7,7 @@
     {"id": "diani", "at": [39.5968261, -4.2686140], "guide": "diani-beach", "name": "Diani Beach", "nights": 3, "label": "e"}
   ],
   "via": [
-    {"id": "jkia", "at": [36.9288569, -1.3169486], "name": "Nairobi JKIA", "label": "ne"}
+    {"id": "jkia", "at": [36.9288569, -1.3169486], "name": "Nairobi JKIA", "label": "se"}
   ],
   "legs": [
     {"mode": "road", "path": ["jkia", [37.2, -1.75], [37.4755210, -2.0819150], "amboseli"]},
@@ -16,6 +16,6 @@
     {"mode": "road", "path": ["maasai-mara", [35.8714916, -1.0886931], [36.55, -1.05], "nairobi"]},
     {"mode": "flight", "path": ["nairobi", "diani"]}
   ],
-  "legend": "nw",
+  "legend": "ne",
   "width": 630
 }

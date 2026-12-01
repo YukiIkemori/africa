@@ -1,366 +1,392 @@
 {
- "slug": "safari-kenya",
- "kind": "planning",
- "region": "",
- "name": "How to plan a safari in Kenya",
- "title": "How to plan a Kenya safari: parks, operators and prices",
- "description": "Choose between the Maasai Mara, Amboseli, Ol Pejeta and Samburu, check an operator's licence, and compare real road and fly-in prices with park fees.",
- "intro": "A Kenya safari comes down to four choices that move the price more than anything else: where you go, who takes you, whether you share a vehicle, and whether you drive or fly. The Maasai Mara is the classic grassland safari, with lions, cheetah and, from July, wildebeest on the Mara River. Amboseli puts elephants in front of Kilimanjaro, and Ol Pejeta and Samburu add rhinos and northern species. Decide the place first, then the operator, then the vehicle and the way in.",
- "answer": "Give a first safari **three nights in the Maasai Mara**, add two in Amboseli if you have a week, and book through an operator that holds a Tourism Regulatory Authority licence. The Mara reserve fee is **USD 200** per adult per day from July to December and USD 100 from January to June, and a shared three-day road safari from Nairobi starts at **USD 390** per person for 2027 with the park fees included. Choose the operator first; the flights, if you want them, come second.",
- "duration": "Three nights in the Mara; five to seven nights for two parks",
- "base": "A camp in or beside the park, with Nairobi for the first and last night",
- "season": "July to October is the Mara's high season and its most expensive; January to June costs less, with the long rains in April and May.",
- "searchIntent": "plan a Kenya safari: which park or conservancy, how to check a licensed operator, shared or private vehicle, fly-in or road, what the price includes and what real packages cost",
- "keywords": [
-  "Kenya safari",
-  "Kenya safari planning",
-  "Maasai Mara safari cost",
-  "Kenya safari operator licence",
-  "fly-in safari Kenya",
-  "Kenya park fees",
-  "Mara conservancies"
- ],
- "province": "Nairobi",
- "airport": {
-  "iata": "NBO",
-  "name": "Jomo Kenyatta International Airport",
-  "address": "Embakasi, Nairobi, Kenya",
-  "mode": "gateway",
-  "onward": "Safari flights leave from Wilson Airport, about 5 km from central Nairobi; road safaris collect you from your hotel."
- },
- "sections": [
-  {
-   "title": "Choose the place before anything else",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The place decides the fee, the flight and the number of nights, so settle it first. The Maasai Mara is the safari most visitors book first: open grassland where lions, cheetah and elephants are easy to find, and from July to about October the wildebeest herds on the Mara River. Our [Maasai Mara guide](kenya/maasai-mara) covers its three sides, its fees and three camps. Amboseli, 35 minutes by air or about 215 km by road from Nairobi, is where large elephant herds feed with Kilimanjaro behind them; the [Amboseli guide](kenya/amboseli) has the detail.",
-    "Farther north, Ol Pejeta on the Laikipia plateau has rhinos and a chimpanzee sanctuary, and Samburu has Grevy's zebra, reticulated giraffe and beisa oryx. The table gives the fee, the way in and what each place does best.",
-    "| Place | Fee for a non-resident adult | From Nairobi | Best for |\n|---|---|---|---|\n| Maasai Mara National Reserve | USD 200 a day July–December; USD 100 a day January–June | About 220 km by road to the Sekenani Gate; 30–45 minutes by air to the first airstrip | Lions, cheetah, elephants and, in the high season, river crossings |\n| Mara conservancies | USD 130–150 per night, collected by your camp | By air to a conservancy airstrip, or by road with your camp's transfer | Fewer vehicles at a sighting, night drives and guided walks |\n| Amboseli National Park | USD 90 per entry | About 215 km by road; the daily AirKenya flight takes 35 minutes | Elephant herds with Kilimanjaro behind them |\n| Ol Pejeta Conservancy | USD 110 per entry | About 220 km by road, 4 to 4.5 hours | Rhinos, the Sweetwaters chimpanzee sanctuary and night drives |\n| Samburu National Reserve | Quoted by your operator | AirKenya's 09:45 flight from Wilson; about 298 km to Archers Post by road | Grevy's zebra, reticulated giraffe and beisa oryx |\n| Nairobi National Park | USD 80 per entry | In the city, entered at the Mbagathi (Workshop) Gate on Magadi Road | A half day before or after a flight |\n| Hell's Gate, Naivasha | USD 50 per entry | About 87 km by road | A night or two on the way to or from the Mara |",
-    "Kenya Wildlife Service parks charge per entry, and the ticket is valid for up to 24 hours. The fee is paid online through the eCitizen KWSpay page, and an operator's package normally pays it for you. The Mara reserve belongs to Narok County and sets its own fee, which doubles from USD 100 to USD 200 in July.",
-    "For a second trip, the [Laikipia and Ol Pejeta guide](kenya/laikipia-and-ol-pejeta) and the [Samburu guide](kenya/samburu) cover the north.",
-    "The lake and gorge close to Nairobi are in the [Naivasha and Hell's Gate guide](kenya/lake-naivasha-and-hells-gate), and the national park, the elephant orphanage and the Giraffe Centre are in the [Nairobi guide](kenya/nairobi)."
-   ]
+  "slug": "safari-kenya",
+  "kind": "planning",
+  "region": "",
+  "name": "How to plan a safari in Kenya",
+  "title": "How to plan a Kenya safari: parks, operators and prices",
+  "description": "Choose between the Maasai Mara, Amboseli, Ol Pejeta and Samburu, check an operator's licence, and compare real road and fly-in prices with park fees.",
+  "intro": "A Kenya safari comes down to four choices that move the price more than anything else: where you go, who takes you, whether you share a vehicle, and whether you drive or fly. The Maasai Mara is the classic grassland safari, with lions, cheetah and, from July, wildebeest on the Mara River. Amboseli puts elephants in front of Kilimanjaro, and Ol Pejeta and Samburu add rhinos and northern species. Decide the place first, then the operator, then the vehicle and the way in.",
+  "answer": "Give a first safari **three nights in the Maasai Mara**, in a camp near the Talek or Sekenani gates or in a conservancy such as Mara North, and add two nights in Amboseli if you have a week. Choose the place first, then book the camp and a Tourism Regulatory Authority-licensed operator or the flight. The Mara reserve fee is **USD 200** per adult per day from July to December and USD 100 from January to June, and a shared three-day road safari from Nairobi starts at **USD 390** per person for 2027, park fees included.",
+  "duration": "Three nights in the Mara; five to seven nights for two parks",
+  "base": "A camp in or beside the park, with Nairobi for the first and last night",
+  "season": "July to October is the Mara's high season and its most expensive; January to June costs less, with the long rains in April and May.",
+  "searchIntent": "plan a Kenya safari: which park or conservancy, how to check a licensed operator, shared or private vehicle, fly-in or road, what the price includes and what real packages cost",
+  "keywords": [
+    "Kenya safari",
+    "Kenya safari planning",
+    "Maasai Mara safari cost",
+    "Kenya safari operator licence",
+    "fly-in safari Kenya",
+    "Kenya park fees",
+    "Mara conservancies"
+  ],
+  "province": "Nairobi",
+  "airport": {
+    "iata": "NBO",
+    "name": "Jomo Kenyatta International Airport",
+    "address": "Embakasi, Nairobi, Kenya",
+    "mode": "gateway",
+    "onward": "Safari flights leave from Wilson Airport, about 5 km from central Nairobi; road safaris collect you from your hotel."
   },
-  {
-   "title": "The Mara reserve or a private conservancy",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The reserve is public land with a daily fee, and every licensed operator can drive in it. The conservancies around it are private land leased from Maasai landowners. Mara North Conservancy is a partnership between 12 tourism partners (six camps, three lodges and three riding outfits) and more than 1,000 landowners, and Naboisho, at 60,000 acres, has eight camps and a limit of 150 beds. Camps collect a conservancy fee per night, listed at USD 130 per adult and USD 65 per child on one Naboisho camp's 2026 sheet and at USD 150 per adult and USD 75 per child on Kicheche's 2027 sheet. A conservancy stay does not include the reserve fee, which applies on days you enter the reserve.",
-    "What you get for the higher cost is room. Mara North allows no more than five vehicles at a sighting, asks the others to wait 100 metres back, gives each vehicle 10 minutes, and sets a speed limit of 40 km/h. Night drives run only in designated areas with red filters and end by 22:00, and Naboisho lists guided walks, bush meals, fly camping and night drives among its activities. In the reserve's Mara Triangle, visitors may not leave the vehicle except at designated points, the gates close at 19:00, and the speed limit is 50 km/h on graded roads and 30 km/h on other tracks.",
-    "A common pattern is two nights in a conservancy and a full day in the reserve for the river, because a conservancy camp can drive into the reserve on a day you choose. That day triggers the reserve fee."
-   ]
+  "sections": [
+    {
+      "title": "Choose the place before anything else",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The place decides the fee, the flight and the number of nights, so settle it first. The Maasai Mara is the safari most visitors book first: open grassland where lions, cheetah and elephants are easy to find, and from July to about October the wildebeest herds on the Mara River. Our [Maasai Mara guide](kenya/maasai-mara) covers its three sides, its fees and three camps. Amboseli, 35 minutes by air or about 215 km by road from Nairobi, is where large elephant herds feed with Kilimanjaro behind them; the [Amboseli guide](kenya/amboseli) has the detail.",
+        "Farther north, Ol Pejeta on the Laikipia plateau has rhinos and a chimpanzee sanctuary, and Samburu has River reserves where Grevy's zebra, reticulated giraffe and beisa oryx come to drink. The table gives the fee, the way in and what each place does best.",
+        "| Place | Fee for a non-resident adult | From Nairobi | Best for |\n|---|---|---|---|\n| Maasai Mara National Reserve | USD 200 a day July–December; USD 100 a day January–June | About 220 km by road to the Sekenani Gate; 30–45 minutes by air to the first airstrip | Open grassland of 1,510 km² with lions, cheetah, elephants and, in the high season, wildebeest crossing the Mara River |\n| Mara conservancies | USD 130–150 per night, collected by your camp | By air to a conservancy airstrip, or by road with your camp's transfer | Private Maasai-leased land with fewer vehicles at a sighting, night drives and guided walks |\n| Amboseli National Park | USD 90 per entry | About 215 km by road; the daily AirKenya flight takes 35 minutes | A 392 km² park where swamp-fed elephant herds graze with Kilimanjaro behind them |\n| Ol Pejeta Conservancy | USD 110 per entry | About 220 km by road, 4 to 4.5 hours | A plateau conservancy with rhinos, the Sweetwaters chimpanzee sanctuary and night drives |\n| Samburu National Reserve | USD 85 an adult for 24 hours, as listed by an operator guide; Buffalo Springs and Shaba, in Isiolo County, are charged separately | AirKenya's 09:45 flight from Wilson; about 298 km to Archers Post by road | Grevy's zebra, reticulated giraffe and beisa oryx |\n| Nairobi National Park | USD 80 per entry | In the city, entered at the Mbagathi (Workshop) Gate on Magadi Road | A half day before or after a flight |\n| Hell's Gate, Naivasha | USD 50 per entry | About 87 km by road | A night or two on the way to or from the Mara |\n| Tsavo East and West | USD 80 per entry | The Madaraka Express stops at Voi, the usual gateway | Red-earth plains between Nairobi and the coast, for a second trip |\n| Lake Nakuru National Park | USD 90 per entry | North of Naivasha on the Rift Valley road | A soda lake and its birdlife, between the Mara and Naivasha |",
+        "Kenya Wildlife Service parks charge per entry, and the ticket is valid for up to 24 hours. The fee is paid online through the eCitizen KWSpay page, and an operator's package normally pays it for you. The Mara reserve belongs to Narok County and sets its own fee, which doubles from USD 100 to USD 200 in July.",
+        "For a second trip, the [Laikipia and Ol Pejeta guide](kenya/laikipia-and-ol-pejeta) and the [Samburu guide](kenya/samburu) cover the north.",
+        "The lake and gorge close to Nairobi are in the [Naivasha and Hell's Gate guide](kenya/lake-naivasha-and-hells-gate), and the national park, the elephant orphanage and the Giraffe Centre are in the [Nairobi guide](kenya/nairobi)."
+      ]
+    },
+    {
+      "title": "What the recommended trip costs",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Totals for two adults on the classic first trip, three nights in the Mara and two in Amboseli, with a 10% buffer. The fly version uses the 1 to 19 December 2026 rates; the road version is a private six-day safari with a different mix of stops.",
+        "| Version | What it covers | Total for two with 10% buffer | Per person |\n|---|---|---|---|\n| Fly, 3 Mara nights and 2 Amboseli nights, 1–19 December 2026 | Basecamp Masai Mara USD 1,800, reserve fees USD 1,200, Mara flights USD 820, Amboseli Serena two-night fly-in package USD 1,920, Amboseli park fees USD 540, one Nairobi night about USD 150 | USD 7,073 | USD 3,537 |\n| Road, private six-day safari, 1 October–19 December 2026 | Masai Mara Travel's Amboseli 2, Naivasha 1 and Mara 2 nights at USD 2,210 per person, park fees included | USD 4,862 | USD 2,431 |\n| Road, Mara only, shared three-day group departure, January–June 2027 | Wild Springs at USD 390 per person, reserve entries included | USD 780, no buffer needed | USD 390 |",
+        "The fly version is priced from the camps' and Serena's published rates and Mombasa Air Safari's 2026 fares: USD 410 return per person to the Mara, and the Amboseli package includes its own flight. Add the international flight on top; the [trip-cost guide](kenya/kenya-trip-cost) prices it from a European hub. No operator or camp publishes a tip figure."
+      ]
+    },
+    {
+      "title": "The Mara reserve or a private conservancy",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The reserve is public land with a daily fee, and every licensed operator can drive in it. The conservancies around it are private land leased from Maasai landowners. Mara North Conservancy is a partnership between 12 tourism partners (six camps, three lodges and three riding outfits) and more than 1,000 landowners, and Naboisho, at 60,000 acres, has eight camps and a limit of 150 beds. Camps collect a conservancy fee per night, listed at USD 130 per adult and USD 65 per child on one Naboisho camp's 2026 sheet and at USD 150 per adult and USD 75 per child on Kicheche's 2027 sheet. A conservancy stay does not include the reserve fee, which applies on days you enter the reserve.",
+        "What you get for the higher cost is room. Mara North allows no more than five vehicles at a sighting, asks the others to wait 100 metres back, gives each vehicle 10 minutes, and sets a speed limit of 40 km/h. Night drives run only in designated areas with red filters and end by 22:00, and Naboisho lists guided walks, bush meals, fly camping and night drives among its activities. In the reserve's Mara Triangle, visitors may not leave the vehicle except at designated points, the gates close at 19:00, and the speed limit is 50 km/h on graded roads and 30 km/h on other tracks.",
+        "A common pattern is two nights in a conservancy and a full day in the reserve for the river, because a conservancy camp can drive into the reserve on a day you choose. That day triggers the reserve fee."
+      ]
+    },
+    {
+      "title": "Check the operator's licence before you pay",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Tour and safari operators in Kenya are licensed by the Tourism Regulatory Authority (TRA) in Class C, and the licence is renewed every year. Operating without one is an offence, with a penalty of up to KES 100,000 or 18 months in prison, and the TRA revoked the licences of four companies working in the Maasai Mara in late 2025 after complaints about fraudulent charges. The TRA's Verify a Licence page looks up a company by its licence file number. The same regulator says to expect a licence number, a registered Kenyan office address and an itemised written quote before any deposit, and safaris should never be bought from touts.",
+        "The Kenya Association of Tour Operators (KATO) is a voluntary trade body. It publishes a members' directory and a list of suspended members, and its KATO Bonded scheme covers fully paid-up members and is designed to protect visitors who book packaged tours. Guides can hold a Bronze, Silver or Gold badge from the Kenya Professional Safari Guides Association; some camps state their guides' level, such as Elewana (Bronze or Silver) and Kicheche (Silver)."
+      ]
+    },
+    {
+      "title": "Shared or private vehicle, minibus or Land Cruiser",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Most budget packages put you in a shared vehicle, which splits the cost and the schedule with other guests. Group-joining departures sell a single seat: Wild Springs runs a departure itself when five guests have booked, and otherwise places you on another licensed company's vehicle and names it at booking. Camps in the conservancies use open-sided 4x4 Land Cruisers with three rows of seats and share them between guests unless you add exclusive use. A private vehicle costs USD 400 a day at Basecamp Masai Mara and Hemingways Ol Seki and USD 230 a day at Enchoro.",
+        "Road packages use either a safari minibus or a 4x4 Land Cruiser that carries up to seven guests. Minibuses cost less, and Land Cruisers make rough tracks more comfortable. Both have a roof hatch for standing to look and photograph."
+      ]
+    },
+    {
+      "title": "Fly in or drive",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The Mara is about 220 km from Nairobi to the Sekenani Gate, and Mara North puts the drive to its camps at five to six hours. A group-joining departure leaves Nairobi at 07:30 and reaches camp for lunch. Visitors driving overland to game parks have been attacked by armed criminals on the routes from Nairobi to the Masai Mara, Amboseli, Nakuru and Tsavo, according to Canada, so book road transfers with a licensed operator that drives in daylight, or fly, and check your own government's advice.",
+        "Safari flights leave from Wilson Airport. AirKenya flies to the Mara at 07:30, 10:30 and 14:15, reaching the first airstrip 30 to 45 minutes later, and Mombasa Air Safari lists flights at 10:00 and 14:15. Mombasa Air Safari's 2026 fares are USD 200 one way from Wilson to the Mara plus a USD 20 fuel surcharge, or USD 370 plus USD 40 return, and USD 190 plus USD 20 one way to Amboseli. Safarilink also flies from Wilson to the Mara, Amboseli, Samburu, Tsavo West and Laikipia. Luggage is limited to 15 kg in soft bags on AirKenya; the [transport guide](kenya/transport-kenya) has the baggage rules and the other airlines.",
+        "A flight saves most of a day each way and drops you at the camp's own airstrip. A road package costs less and lets you see the Rift Valley on the way, but it spends a day of a short trip on the road."
+      ]
+    },
+    {
+      "title": "What a safari price includes",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Packages and camp rate sheets draw the line in different places, so compare what each one covers rather than the headline number."
+      ],
+      "bullets": [
+        "**Park fees.** An operator's package usually builds in the reserve fee; Wild Springs includes two entries in its three-day price. A camp's own rate sheet leaves it out, so a fly-in adds USD 100 to USD 200 per adult for each day in the reserve.",
+        "**Paying the Mara fee yourself.** Camps and operators normally pay it for you. The Mara Triangle takes only M-Pesa or a card, and you show your passport.",
+        "**Meals and drinks.** Camp rates are full board. Hemingways Ol Seki, Kicheche and Elewana include drinks; Basecamp Masai Mara includes only water, tea and coffee in its ground package.",
+        "**Game drives and transfers.** Shared drives and airstrip transfers are in the rates at Kicheche and Basecamp Masai Mara. Elewana sells drives and transfers as a Game Package on top of full board.",
+        "**Extras.** A balloon safari is USD 480 with Wild Springs and from USD 485 with Masai Mara Travel, and a Maasai village visit costs USD 20 to USD 85 per person depending on the camp, as the [Maasai Mara guide](kenya/maasai-mara) shows. Masai Mara Travel adds 5 to 7% to a card payment.",
+        "**Tips and cover.** Operators and camps list gratuities as extra. Hemingways Ol Seki requires temporary Amref Flying Doctors membership, and Kenya's government travel health insurance, bought with the eTA, has applied to most visitors since 5 October 2026; the [entry guide](kenya/entry-kenya) explains it."
+      ]
+    },
+    {
+      "title": "Three real prices to compare",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The three examples use published 2027 prices per person sharing, with the reserve fee shown where it is built in.",
+        "| Example | When | Price per person | What it covers |\n|---|---|---|---|\n| Wild Springs three-day group-joining road safari, two nights | January–June 2027; July–December 2027 | USD 390; USD 630, two sharing | Return road transport from Nairobi, two nights' camp accommodation, meals as listed (breakfast only on day three), shared Land Cruiser drives and two reserve entries |\n| Masai Mara Travel four-day private road safari, three nights | 3 January–30 June 2027; 1 July–30 September 2027 | USD 1,240; USD 2,065, 2–3 sharing | Full-board camp, a private minibus with a roof hatch, five private game drives, driver-guide and park entry fees |\n| Fly-in, conservancy-only stay: three nights at Kicheche Mara North plus the flight | 3 January–28 February 2027 | About USD 3,110 | USD 2,250 for three nights at USD 750, USD 450 in conservancy fees and USD 410 for the return flight at the 2026 fare; no reserve fee applies inside the conservancy, and the camp rate includes drinks, shared game drives, bush walks and airstrip transfers |",
+        "The Wild Springs figure is its cheapest camp for two people sharing, and most of its camps sit outside the reserve. The same trip costs more at its other camps."
+      ]
+    },
+    {
+      "title": "Malaria, camp rules and the north",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Malaria is a risk all year in every part of Kenya below 2,500 metres, the game parks included, so ask a doctor or travel clinic about tablets four to eight weeks before you go and use repellent at dusk and dawn; the [health and safety guide](kenya/health-and-safety-kenya) has the detail. Wild animals walk through unfenced camps, so do not walk around camp at night, stay in the vehicle unless your guide says it is safe to get out, and do not swim in rivers or lakes in national parks, which is illegal. Aggressive driving, tired drivers and minibuses unsuited to rough ground cause serious accidents on safaris with local operators, so pick the operator on the driver, not the price.",
+        "Samburu and the Laikipia–Meru–Isiolo area carry extra government cautions, which the [Samburu guide](kenya/samburu) and the [Laikipia guide](kenya/laikipia-and-ol-pejeta) set out; fly in or travel with an operator in daylight."
+      ]
+    },
+    {
+      "title": "A day on safari",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Game drives run from dawn to dusk. At a Mara camp a full day starts with breakfast before 06:30 and a picnic lunch on the plain, and the Mara reserve ticket covers 06:00 to 18:00, so the morning and late afternoon drives are the ones that find the cats and the light. Midday is for the camp's shade.",
+        "Pack for a cold start and a hot middle: Narok nights fall to about 9 °C from June to September. A safari flight takes 15 kg in a soft bag, hand luggage included, so leave the hard case in Nairobi. Children aged 8 and under enter the Mara free and children aged 5 and under are exempt in the KWS parks."
+      ]
+    },
+    {
+      "title": "Season and price",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Price follows the migration. The Mara's reserve fee doubles in July, camps charge their highest rates from July to October, and the long rains in April and May bring the lowest rates and the closure of some camps. The [best-time guide](kenya/best-time-kenya) sets the months out for the whole country."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many nights does a first Kenya safari need?",
+      "a": "Three nights in the Maasai Mara give you five or six game drives, which is enough to find lions, elephants and cheetah. Add two nights in Amboseli if you have a week."
+    },
+    {
+      "q": "Is a shared safari worth it?",
+      "a": "It halves the cost for two people, and a group-joining seat starts at USD 390 per person for a three-day Mara trip in 2027. A private vehicle lets you set the hours, and it costs USD 230 to USD 400 a day on the camp rate sheets."
+    },
+    {
+      "q": "How do I check that a safari operator is licensed?",
+      "a": "Ask for the Tourism Regulatory Authority licence file number and look it up on the regulator's Verify a Licence page. KATO members also appear in the association's members' directory."
+    },
+    {
+      "q": "What is usually not in a safari price?",
+      "a": "Tips, the reserve fee on a camp-only rate, extras such as a balloon safari or a village visit, and flights on a camp rate. Check the line for drinks too."
+    },
+    {
+      "q": "Can I do a Kenya safari without a private vehicle?",
+      "a": "Yes. Group-joining departures sell single seats on a daily schedule, and camps in the conservancies share their open Land Cruisers between guests."
+    }
+  ],
+  "related": [
+    "maasai-mara",
+    "amboseli",
+    "laikipia-and-ol-pejeta",
+    "samburu",
+    "transport-kenya",
+    "best-time-kenya",
+    "entry-kenya"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "Parliament of Kenya · Legal Notice 160 of 2025, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations",
+      "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
+      "supports": "Non-resident adult fees per entry for Amboseli (USD 90), Nairobi National Park (USD 80) and Hell's Gate (USD 50); a daily fee is valid for up to 24 hours.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sheldrick Wildlife Trust · Nairobi Nursery visiting",
+      "url": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+      "supports": "KWS park entry fees are paid on the eCitizen platform; the KWS Mbagathi (Workshop) Gate is on Magadi Road.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Narok County Government · Masai Mara National Reserve park fees and charges",
+      "url": "https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-SQ.pdf",
+      "supports": "Non-resident adult fee of USD 200 in July–December and USD 100 in January–June; children 9–17 USD 50; children 8 and under free.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara Conservancy · Conservation fees",
+      "url": "https://www.maratriangle.org/conservation-fees-1",
+      "supports": "Mara Triangle tickets are paid according to where visitors stay; 12-hour ticket; no cash.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara Conservancy · Driving to the Mara Triangle",
+      "url": "https://www.maratriangle.org/driving-to-the-mara-triangle-2",
+      "supports": "Speed limits of 50 and 30 km/h; no leaving the vehicle except at designated points.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara Conservancy · Experience Mara Triangle",
+      "url": "https://www.maratriangle.org/experience-mara-triangle",
+      "supports": "Gates open 06:00 and close 19:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara North Conservancy · About us",
+      "url": "https://maranorth.org/about-us/our-story/",
+      "supports": "Partnership of 12 tourism partners and more than 1,000 landowners; conservancy fees collected by camps.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara North Conservancy · Game drive etiquette",
+      "url": "https://maranorth.org/reference/game-drive-etiquette/",
+      "supports": "Five vehicles at a sighting, 100 metres, 10 minutes, 40 km/h, night drive rules.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara North Conservancy · How to get there",
+      "url": "https://maranorth.org/reference/how-to-get-there/",
+      "supports": "Five to six hours by road from Nairobi; airlines that serve the Mara North airstrip.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Naboisho Conservancy · Responsible tourism",
+      "url": "https://naboisho.com/responsible-tourism/",
+      "supports": "Eight camps, 150 beds; guided walking, bush meals, fly camping and night game drives.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Naboisho Conservancy · Get in touch",
+      "url": "https://naboisho.com/get-in-touch/",
+      "supports": "A conservancy fee applies and is managed by the tourism partners at booking.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hemingways Collection · 2026 rack rates, Ol Seki Mara",
+      "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/2026-Rack-Rates-New-Flyers-09.2025-rev7.pdf",
+      "supports": "Naboisho conservancy fee USD 130 per adult and USD 65 per child per night; reserve fee where applicable; USD 400 private vehicle; temporary Flying Doctors membership.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kicheche Camps · 2027 rack rates",
+      "url": "https://kicheche.com/wp-content/uploads/2026/11/2027-Kicheche-Camps-RACK-Rates.pdf",
+      "supports": "Kicheche Mara North rates, inclusions, conservancy fee of USD 150 per adult per night and USD 75 per child.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Saruni Basecamp · 2026 rack rates, Basecamp Masai Mara",
+      "url": "https://sarunibasecamp.com/wp-content/uploads/2025/05/2026-Saruni-Basecamp-Rack-Rates-Basecamp-Masai-Mara-Ground-Package.pdf",
+      "supports": "Ground package inclusions and exclusions; USD 400 per day exclusive vehicle; gratuities extra.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Enchoro Wildlife Camp · Accommodation rates 2026",
+      "url": "https://www.enchorowildlifecamp.com/accommodation-rates.html",
+      "supports": "Seven-seater vehicle with roof hatches at USD 230 per day; park fees extra.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Elewana · Elephant Pepper Camp rates and seasons",
+      "url": "https://elewanacollection.com/elephant-pepper-camp/rates-and-seasons",
+      "supports": "Game Package on top of full board; exclusions include reserve and conservancy fees and gratuities.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Elewana · Elephant Pepper Camp activities",
+      "url": "https://elewanacollection.com/elephant-pepper-camp/activities",
+      "supports": "Open 4x4 Land Cruisers with three rows; shared unless exclusive use is pre-booked; guides at Bronze or Silver level.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Elewana · Tortilis Camp Amboseli",
+      "url": "https://elewanacollection.com/tortilis-camp-amboseli/at-a-glance",
+      "supports": "Amboseli's elephants and views of Kilimanjaro.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Tourism Regulatory Authority · What makes a Kenya safari company trustworthy",
+      "url": "https://tra.go.ke/?p=5913",
+      "supports": "Class C licensing, annual renewal, penalty, 2025 revocations, itemised quote, KPSGA badges.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Tourism Regulatory Authority · Verify a licence",
+      "url": "https://verify.tra.go.ke/",
+      "supports": "Licence file-number lookup.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Association of Tour Operators · KATO Bonded scheme",
+      "url": "https://katokenya.org/kato-bonding-scheme/",
+      "supports": "KATO Bonded scheme from October 2011 and its purpose; members' directory and suspended members listed on the site.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wild Springs Adventures · Three-day Masai Mara group-joining safari",
+      "url": "https://www.wildsprings.co.ke/tours/masai-mara-group-safari-from-nairobi-budget",
+      "supports": "2027 prices, inclusions, shared Land Cruiser, 07:30 pick-up, balloon price, who runs each departure.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Masai Mara Travel · Four-day Masai Mara safari",
+      "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
+      "supports": "2027 per-adult prices, private microbus with roof hatch, inclusions, balloon and card-surcharge details.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "AirKenya · 2026 flight schedule",
+      "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
+      "supports": "Wilson–Mara and Wilson–Amboseli times; Samburu flight; first-stop arrival times.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "AirKenya · Baggage policy",
+      "url": "https://airkenya.com/baggage-policy/",
+      "supports": "15 kg limit in soft-sided bags.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mombasa Air Safari · Flight schedule and 2026 fares",
+      "url": "https://mombasaairsafari.com/flight-information/schedule",
+      "supports": "Wilson–Mara and Wilson–Amboseli fares with fuel surcharge; Mara departures at 10:00 and 14:15.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ol Pejeta Conservancy · Daily entry fee",
+      "url": "https://www.olpejetaconservancy.org/our_team-2-2/",
+      "supports": "USD 110 non-resident adult fee; the fee includes Sweetwaters Chimpanzee Sanctuary; night drives; 4 to 4.5 hours from Nairobi.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Samburu County Government · Tourism",
+      "url": "https://www.samburu.go.ke/index.php/tourism-trade-enterprise-development-co-operatives/",
+      "supports": "Samburu National Reserve and its Grevy's zebra, reticulated giraffe and beisa oryx.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK Foreign, Commonwealth & Development Office · Kenya safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security",
+      "supports": "Use reputable operators, arrive in daylight, no safaris from touts, swimming in park rivers and lakes is illegal.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · Kenya travel advice",
+      "url": "https://travel.gc.ca/destinations/kenya",
+      "supports": "Armed attacks on overland routes to game parks; animals in camps; do not walk at night.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswaertiges Amt · Kenia: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058",
+      "supports": "Special caution for Samburu and the Laikipia–Meru–Isiolo tri-border area; safari minibus accidents.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "France Diplomatie · Kenya, conseils aux voyageurs",
+      "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/",
+      "supports": "Curfew from 18:00 to 06:00 in parts of Laikipia and Samburu counties.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "TravelHealthPro · Kenya",
+      "url": "https://travelhealthpro.org.uk/countries/kenya",
+      "supports": "Malaria risk below 2,500 metres including game parks.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Safarilink · Flights to Diani Beach",
+      "url": "https://www.flysafarilink.com/destinations/flights-to-dianibeach",
+      "supports": "Safarilink sells flights to Diani Beach and lists Mombasa, Malindi, Mara, Amboseli, Samburu and Tsavo West routes.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Blocked pages (403 or bot wall, not bypassed): porinicamps.com PDFs and nation.africa; sopalodges.com had no readable Mara rates page, so Sopa is not used.",
+      "No tipping figure is given because no operator or authority page publishes one.",
+      "Fly-in example uses Mombasa Air Safari 2026 fares with Kicheche 2027 rack rates; the fare for 2027 is not yet published.",
+      "Samburu fee USD 85 adult is the operator-guide figure used in the Samburu guide; no county fee table is published online.",
+      "libraryir.parliament.go.ke (Legal Notice 160 of 2025) answers the link checker with 000 but opens in a browser; kws.go.ke itself fails TLS from the research environment and was not bypassed.",
+      "Tsavo and Lake Nakuru rows give only the KWS fee and a plain description; their distances are not stated because no readable source gives them."
+    ]
   },
-  {
-   "title": "Check the operator's licence before you pay",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Tour and safari operators in Kenya are licensed by the Tourism Regulatory Authority (TRA) in Class C, and the licence is renewed every year. Operating without one is an offence, with a penalty of up to KES 100,000 or 18 months in prison, and the TRA revoked the licences of four companies working in the Maasai Mara in late 2025 after complaints about fraudulent charges. The TRA's Verify a Licence page looks up a company by its licence file number. The same regulator says to expect a licence number, a registered Kenyan office address and an itemised written quote before any deposit, and the UK government advises against buying safaris from touts.",
-    "The Kenya Association of Tour Operators (KATO) is a voluntary trade body. It publishes a members' directory and a list of suspended members, and its KATO Bonded scheme, started in October 2011, covers fully paid-up members and is designed to protect visitors who book packaged tours. Guides can hold a Bronze, Silver or Gold badge from the Kenya Professional Safari Guides Association; some camps state their guides' level, such as Elewana (Bronze or Silver) and Kicheche (Silver)."
-   ]
-  },
-  {
-   "title": "Shared or private vehicle, minibus or Land Cruiser",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Most budget packages put you in a shared vehicle, which splits the cost and the schedule with other guests. Group-joining departures sell a single seat: Wild Springs runs a departure itself when five guests have booked, and otherwise places you on another licensed company's vehicle and names it at booking. Camps in the conservancies use open-sided 4x4 Land Cruisers with three rows of seats and share them between guests unless you add exclusive use. The camp rate sheets price a private vehicle at USD 400 a day at Basecamp Masai Mara and at Hemingways Ol Seki, and at USD 230 a day at Enchoro.",
-    "Road packages use either a safari minibus or a 4x4 Land Cruiser that carries up to seven guests. Minibuses cost less, and Land Cruisers make rough tracks more comfortable. Both kinds, on the Wild Springs, Enchoro and Masai Mara Travel pages, have a roof hatch for standing to look and photograph."
-   ]
-  },
-  {
-   "title": "Fly in or drive",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The Mara is about 220 km from Nairobi to the Sekenani Gate, and Mara North puts the drive to its camps at five to six hours. A group-joining departure leaves Nairobi at 07:30 and reaches camp for lunch. Canada reports that visitors travelling overland to certain game parks and reserves have been attacked by armed criminals, naming the routes from Nairobi to the Masai Mara, Amboseli, Nakuru and Tsavo, and the UK government advises reaching your destination in daylight. Book road transfers with a licensed operator that drives in daylight, or fly.",
-    "Safari flights leave from Wilson Airport. AirKenya flies to the Mara at 07:30, 10:30 and 14:15, reaching the first airstrip 30 to 45 minutes later, and Mombasa Air Safari lists flights at 10:00 and 14:15. Mombasa Air Safari publishes USD 200 one way from Wilson to the Mara plus a USD 20 fuel surcharge, or USD 370 plus USD 40 return, and USD 190 plus USD 20 one way to Amboseli. AirKenya limits luggage to 15 kg in soft bags; the [transport guide](kenya/transport-kenya) has the baggage rules and the other airlines.",
-    "A flight saves most of a day each way and drops you at the camp's own airstrip. A road package costs less and lets you see the Rift Valley on the way, but it spends a day of a short trip on the road."
-   ]
-  },
-  {
-   "title": "What a safari price includes",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Packages and camp rate sheets draw the line in different places, so compare what each one covers rather than the headline number."
-   ],
-   "bullets": [
-    "**Park fees.** An operator's package usually builds in the reserve fee; Wild Springs includes two entries in its three-day price. A camp's own rate sheet leaves it out, so a fly-in adds USD 100 to USD 200 per adult for each day in the reserve.",
-    "**Meals and drinks.** Camp rates are full board. Hemingways Ol Seki, Kicheche and Elewana include drinks; Basecamp Masai Mara includes only water, tea and coffee in its ground package.",
-    "**Game drives and transfers.** Shared drives and airstrip transfers are in the rates at Kicheche and Basecamp Masai Mara. Elewana sells drives and transfers as a Game Package on top of full board.",
-    "**Extras.** A balloon safari is USD 480 with Wild Springs and from USD 485 with Masai Mara Travel, and a Maasai village visit runs costs USD 20 to USD 85 per person depending on the camp, as the [Maasai Mara guide](kenya/maasai-mara) shows. Masai Mara Travel adds 5 to 7% to a card payment.",
-    "**Tips and cover.** Operators and camps list gratuities as extra. Hemingways Ol Seki requires temporary Amref Flying Doctors membership, and Kenya's government travel health insurance, bought with the eTA, has applied to most visitors since 5 October 2026; the [entry guide](kenya/entry-kenya) explains it."
-   ]
-  },
-  {
-   "title": "Three real prices to compare",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The three examples below use published 2027 prices per person sharing, with the reserve fee shown where it is built in.",
-    "| Example | When | Price per person | What it covers |\n|---|---|---|---|\n| Wild Springs three-day group-joining road safari, two nights | January–June 2027 and July–December 2027 | USD 390 and USD 630 for two sharing | Return road transport from Nairobi, two nights' camp accommodation, meals as listed (breakfast only on day three), shared Land Cruiser drives and two reserve entries |\n| Masai Mara Travel four-day private road safari, three nights | 3 January–30 June 2027 and 1 July–30 September 2027 | USD 1,240 and USD 2,065 for 2–3 sharing | Full-board camp, a private minibus with a roof hatch, five private game drives, driver-guide and park entry fees |\n| Fly-in: three nights at Kicheche Mara North plus the flight | 3 January–28 February 2027 | About USD 3,110 | USD 2,250 for three nights at USD 750, USD 450 in conservancy fees and USD 410 for the return flight at the 2026 fare; the camp rate includes drinks, shared game drives, bush walks and airstrip transfers |",
-    "The Wild Springs figure is its cheapest camp for two people sharing; the same trip costs more at its other camps, and most of its camps sit outside the reserve. The fly-in price is built from the camp's published 2027 rate sheet and Mombasa Air Safari's published fare, and it leaves the reserve fee out because the camp rate does not include it."
-   ]
-  },
-  {
-   "title": "Malaria, camp rules and the north",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Malaria is a risk all year in every part of Kenya below 2,500 metres, the game parks included, so ask a doctor or travel clinic about tablets four to eight weeks before you go and use repellent at dusk and dawn; the [health and safety guide](kenya/health-and-safety-kenya) has the detail. Wild animals walk through unfenced camps, so do not walk around camp at night, stay in the vehicle unless your guide says it is safe to get out, and do not swim in rivers or lakes in national parks, which is illegal. Germany's foreign office adds that aggressive driving, driver fatigue and the limited off-road suitability of minibuses regularly lead to serious accidents on safaris with local operators.",
-    "For Samburu and Laikipia, Germany asks for special caution in Samburu and in the area where Laikipia, Meru and Isiolo meet, and France reports curfews from 18:00 to 06:00 in parts of both counties. Fly in or travel with an operator in daylight, and stay inside the reserve and its camp."
-   ]
-  },
-  {
-   "title": "Season and price",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Price follows the migration. The Mara's reserve fee doubles in July, camps charge their highest rates from July to October, and the long rains in April and May bring the lowest rates and the closure of some camps. The [best-time guide](kenya/best-time-kenya) sets the months out for the whole country."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "How many nights does a first Kenya safari need?",
-   "a": "Three nights in the Maasai Mara give you five or six game drives, which is enough to find lions, elephants and cheetah. Add two nights in Amboseli if you have a week."
-  },
-  {
-   "q": "Is a shared safari worth it?",
-   "a": "It halves the cost for two people, and a group-joining seat starts at USD 390 per person for a three-day Mara trip in 2027. A private vehicle lets you set the hours, and it costs USD 230 to USD 400 a day on the camp rate sheets."
-  },
-  {
-   "q": "How do I check that a safari operator is licensed?",
-   "a": "Ask for the Tourism Regulatory Authority licence file number and look it up on the regulator's Verify a Licence page. KATO members also appear in the association's members' directory."
-  },
-  {
-   "q": "What is usually not in a safari price?",
-   "a": "Tips, the reserve fee on a camp-only rate, extras such as a balloon safari or a village visit, and flights on a camp rate. Check the line for drinks too."
-  },
-  {
-   "q": "Can I do a Kenya safari without a private vehicle?",
-   "a": "Yes. Group-joining departures sell single seats on a daily schedule, and camps in the conservancies share their open Land Cruisers between guests."
-  }
- ],
- "related": [
-  "maasai-mara",
-  "amboseli",
-  "laikipia-and-ol-pejeta",
-  "samburu",
-  "transport-kenya",
-  "best-time-kenya",
-  "entry-kenya"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "Parliament of Kenya · Legal Notice 160 of 2025, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations",
-   "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
-   "supports": "Non-resident adult fees per entry for Amboseli (USD 90), Nairobi National Park (USD 80) and Hell's Gate (USD 50); a daily fee is valid for up to 24 hours.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sheldrick Wildlife Trust · Nairobi Nursery visiting",
-   "url": "https://www.sheldrickwildlifetrust.org/nursery-visit",
-   "supports": "KWS park entry fees are paid on the eCitizen platform; the KWS Mbagathi (Workshop) Gate is on Magadi Road.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Narok County Government · Masai Mara National Reserve park fees and charges",
-   "url": "https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-SQ.pdf",
-   "supports": "Non-resident adult fee of USD 200 in July–December and USD 100 in January–June; children 9–17 USD 50; children 8 and under free.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Conservation fees",
-   "url": "https://www.maratriangle.org/conservation-fees-1",
-   "supports": "Mara Triangle tickets are paid according to where visitors stay; 12-hour ticket; no cash.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Driving to the Mara Triangle",
-   "url": "https://www.maratriangle.org/driving-to-the-mara-triangle-2",
-   "supports": "Speed limits of 50 and 30 km/h; no leaving the vehicle except at designated points.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Experience Mara Triangle",
-   "url": "https://www.maratriangle.org/experience-mara-triangle",
-   "supports": "Gates open 06:00 and close 19:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara North Conservancy · About us",
-   "url": "https://maranorth.org/about-us/our-story/",
-   "supports": "Partnership of 12 tourism partners and more than 1,000 landowners; conservancy fees collected by camps.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara North Conservancy · Game drive etiquette",
-   "url": "https://maranorth.org/reference/game-drive-etiquette/",
-   "supports": "Five vehicles at a sighting, 100 metres, 10 minutes, 40 km/h, night drive rules.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara North Conservancy · How to get there",
-   "url": "https://maranorth.org/reference/how-to-get-there/",
-   "supports": "Five to six hours by road from Nairobi; airlines that serve the Mara North airstrip.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Naboisho Conservancy · Responsible tourism",
-   "url": "https://naboisho.com/responsible-tourism/",
-   "supports": "Eight camps, 150 beds; guided walking, bush meals, fly camping and night game drives.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Naboisho Conservancy · Get in touch",
-   "url": "https://naboisho.com/get-in-touch/",
-   "supports": "A conservancy fee applies and is managed by the tourism partners at booking.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hemingways Collection · 2026 rack rates, Ol Seki Mara",
-   "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/2026-Rack-Rates-New-Flyers-09.2025-rev7.pdf",
-   "supports": "Naboisho conservancy fee USD 130 per adult and USD 65 per child per night; reserve fee where applicable; USD 400 private vehicle; temporary Flying Doctors membership.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kicheche Camps · 2027 rack rates",
-   "url": "https://kicheche.com/wp-content/uploads/2026/11/2027-Kicheche-Camps-RACK-Rates.pdf",
-   "supports": "Kicheche Mara North rates, inclusions, conservancy fee of USD 150 per adult per night and USD 75 per child.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Saruni Basecamp · 2026 rack rates, Basecamp Masai Mara",
-   "url": "https://sarunibasecamp.com/wp-content/uploads/2025/05/2026-Saruni-Basecamp-Rack-Rates-Basecamp-Masai-Mara-Ground-Package.pdf",
-   "supports": "Ground package inclusions and exclusions; USD 400 per day exclusive vehicle; gratuities extra.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Enchoro Wildlife Camp · Accommodation rates 2026",
-   "url": "https://www.enchorowildlifecamp.com/accommodation-rates.html",
-   "supports": "Seven-seater vehicle with roof hatches at USD 230 per day; park fees extra.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Elewana · Elephant Pepper Camp rates and seasons",
-   "url": "https://elewanacollection.com/elephant-pepper-camp/rates-and-seasons",
-   "supports": "Game Package on top of full board; exclusions include reserve and conservancy fees and gratuities.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Elewana · Elephant Pepper Camp activities",
-   "url": "https://elewanacollection.com/elephant-pepper-camp/activities",
-   "supports": "Open 4x4 Land Cruisers with three rows; shared unless exclusive use is pre-booked; guides at Bronze or Silver level.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Elewana · Tortilis Camp Amboseli",
-   "url": "https://elewanacollection.com/tortilis-camp-amboseli/at-a-glance",
-   "supports": "Amboseli's elephants and views of Kilimanjaro.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tourism Regulatory Authority · What makes a Kenya safari company trustworthy",
-   "url": "https://tra.go.ke/?p=5913",
-   "supports": "Class C licensing, annual renewal, penalty, 2025 revocations, itemised quote, KPSGA badges.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tourism Regulatory Authority · Verify a licence",
-   "url": "https://verify.tra.go.ke/",
-   "supports": "Licence file-number lookup.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kenya Association of Tour Operators · KATO Bonded scheme",
-   "url": "https://katokenya.org/kato-bonding-scheme/",
-   "supports": "KATO Bonded scheme from October 2011 and its purpose; members' directory and suspended members listed on the site.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wild Springs Adventures · Three-day Masai Mara group-joining safari",
-   "url": "https://www.wildsprings.co.ke/tours/masai-mara-group-safari-from-nairobi-budget",
-   "supports": "2027 prices, inclusions, shared Land Cruiser, 07:30 pick-up, balloon price, who runs each departure.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Masai Mara Travel · Four-day Masai Mara safari",
-   "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
-   "supports": "2027 per-adult prices, private microbus with roof hatch, inclusions, balloon and card-surcharge details.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "AirKenya · 2026 flight schedule",
-   "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
-   "supports": "Wilson–Mara and Wilson–Amboseli times; Samburu flight; first-stop arrival times.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "AirKenya · Baggage policy",
-   "url": "https://airkenya.com/baggage-policy/",
-   "supports": "15 kg limit in soft-sided bags.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mombasa Air Safari · Flight schedule and 2026 fares",
-   "url": "https://mombasaairsafari.com/flight-information/schedule",
-   "supports": "Wilson–Mara and Wilson–Amboseli fares with fuel surcharge; Mara departures at 10:00 and 14:15.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ol Pejeta Conservancy · Daily entry fee",
-   "url": "https://www.olpejetaconservancy.org/our_team-2-2/",
-   "supports": "USD 110 non-resident adult fee; the fee includes Sweetwaters Chimpanzee Sanctuary; night drives; 4 to 4.5 hours from Nairobi.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Samburu County Government · Tourism",
-   "url": "https://www.samburu.go.ke/index.php/tourism-trade-enterprise-development-co-operatives/",
-   "supports": "Samburu National Reserve and its Grevy's zebra, reticulated giraffe and beisa oryx.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK Foreign, Commonwealth & Development Office · Kenya safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security",
-   "supports": "Use reputable operators, arrive in daylight, no safaris from touts, swimming in park rivers and lakes is illegal.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · Kenya travel advice",
-   "url": "https://travel.gc.ca/destinations/kenya",
-   "supports": "Armed attacks on overland routes to game parks; animals in camps; do not walk at night.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswaertiges Amt · Kenia: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058",
-   "supports": "Special caution for Samburu and the Laikipia–Meru–Isiolo tri-border area; safari minibus accidents.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "France Diplomatie · Kenya, conseils aux voyageurs",
-   "url": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/kenya/",
-   "supports": "Curfew from 18:00 to 06:00 in parts of Laikipia and Samburu counties.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "TravelHealthPro · Kenya",
-   "url": "https://travelhealthpro.org.uk/countries/kenya",
-   "supports": "Malaria risk below 2,500 metres including game parks.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Blocked pages (403 or bot wall, not bypassed): porinicamps.com PDFs and nation.africa; sopalodges.com had no readable Mara rates page, so Sopa is not used.",
-   "No tipping figure is given because no operator or authority page publishes one.",
-   "Samburu reserve fee is left to the operator because no current Samburu County fee schedule was readable.",
-   "Fly-in example uses Mombasa Air Safari 2026 fares with Kicheche 2027 rack rates; the fare for 2027 is not yet published."
+  "photos": [
+    "safari-kenya-1",
+    "safari-kenya-2",
+    "safari-kenya-3",
+    "safari-kenya-4",
+    "safari-kenya-5"
   ]
- },
- "photos": [
-  "safari-kenya-1",
-  "safari-kenya-2",
-  "safari-kenya-3",
-  "safari-kenya-4",
-  "safari-kenya-5"
- ]
 }

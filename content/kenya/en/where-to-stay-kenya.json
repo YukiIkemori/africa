@@ -1,484 +1,549 @@
 {
- "slug": "where-to-stay-kenya",
- "kind": "planning",
- "region": "",
- "name": "Where to stay in Kenya",
- "title": "Where to stay in Kenya: Karen, Westlands, the Mara and Diani Beach",
- "description": "Compare 18 named hotels and camps in Nairobi, the Maasai Mara and Diani with dated rates, and what each rate includes.",
- "intro": "In Kenya the district you choose decides the day. A bed in Karen puts the giraffes and the elephant nursery a short ride away, a tent in a conservancy trades a lower-traffic game drive for a nightly fee, and a hotel on Diani Beach is a long way from both. Choose the place first, then the room, because the rates below mean different things in each: some include game drives, some leave out the park fee.",
- "answer": "Sleep in **Karen** or **Westlands** for the nights around a safari. In the Mara, choose a camp **inside the reserve** for the open plains or a **conservancy** camp for fewer vehicles, and add **Diani Beach** for the sea. A double costs from KES 12,000 in Westlands and from USD 205 full board in a budget Mara camp, with the park fee extra.",
- "duration": "Choose a base for one to three nights",
- "base": "Six bases: Karen, Westlands, Kilimani and the centre, the Mara reserve, the Mara conservancies and Diani Beach",
- "season": "The Mara reserve fee doubles from July to December, and several camps and Diani hotels charge more over Christmas and New Year.",
- "searchIntent": "Where to stay in Kenya: compare Karen, Westlands, Kilimani, the Maasai Mara reserve against a conservancy and Diani Beach, with three named hotels and a dated rate for each.",
- "keywords": [
-  "where to stay in Kenya",
-  "where to stay in Nairobi",
-  "Maasai Mara camps",
-  "Mara conservancy or reserve",
-  "Diani Beach hotels",
-  "Kenya safari lodge rates"
- ],
- "province": "Kenya",
- "sections": [
-  {
-   "title": "Six places to sleep, compared",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Start with the table, which gives the cheapest of the three hotels in each district, then read the section for the district you are weighing. Rates are for two sharing, in US dollars or Kenyan shillings as each hotel publishes them, and every row says its meal plan, because bed and breakfast, half board and full board are not comparable.",
-    "| District | Suits | From, for two | How to get there |\n| --- | --- | --- | --- |\n| Karen | Giraffes, elephants and a quiet start | USD 150 a night, bed and breakfast | JKIA by car; Wilson Airport for safari flights |\n| Westlands | Restaurants and an easy first or last night | KES 12,000 a night, bed and breakfast | JKIA by car or the Nairobi Expressway |\n| Kilimani and the city centre | Short stays near the museums | KES 15,000 a night, bed and breakfast | JKIA by car; Wilson Airport is about 5 km from the centre |\n| Maasai Mara reserve | Open plains and the river crossings | USD 205 a night, full board | Wilson to the Mara airstrips in 30 to 45 minutes, or about 220 km by road to Sekenani Gate |\n| Maasai Mara conservancies | Fewer vehicles, walks and night drives | USD 195 a night, full board | The same flights, with airstrip transfers at the camps that include them |\n| Diani Beach | Beach days after a safari | USD 160 a night, bed and breakfast | Safarilink from Wilson to Ukunda, or the Madaraka Express to Mombasa and a road transfer |",
-    "Nairobi, the Mara and the coast are different trips, so most travellers combine two of them. The usual pairing is Nairobi for a night, the Mara for three, and the coast for the end; our [first-trip guide](kenya/first-trip-kenya) shows how the nights add up."
-   ]
+  "slug": "where-to-stay-kenya",
+  "kind": "planning",
+  "region": "",
+  "name": "Where to stay in Kenya",
+  "title": "Where to stay in Kenya: Karen, Westlands, the Mara and Diani Beach",
+  "description": "Compare 21 named hotels and camps in Nairobi, the Mara, Laikipia and Diani with dated rates, and what each rate includes.",
+  "intro": "In Kenya the district you choose decides the day. A bed in Karen puts the giraffes and the elephant nursery a short ride away, a tent in a conservancy trades a lower-traffic game drive for a nightly fee, and a hotel on Diani Beach is a long way from both. Choose the place first, then the room, because the rates below mean different things in each: some include game drives, some leave out the park fee.",
+  "answer": "Book **one night in Nairobi, three in the Mara and three on the coast**, and reserve the Mara camp and its flight or road transfer first, early for July to October. The Mara reserve fee is **USD 200 per adult a day from July to December (USD 100 from January to June)**, on top of the camp rate. A Nairobi double starts at KES 12,000 in Westlands with breakfast.",
+  "duration": "Choose a base for one to three nights",
+  "base": "Seven bases: Karen, Westlands, Kilimani and the centre, the Mara reserve, the Mara conservancies, Diani Beach and Laikipia",
+  "season": "The Mara reserve fee doubles from July to December, and several camps and Diani hotels charge more over Christmas and New Year.",
+  "searchIntent": "Where to stay in Kenya: compare Karen, Westlands, Kilimani, the Maasai Mara reserve against a conservancy and Diani Beach, with three named hotels and a dated rate for each.",
+  "keywords": [
+    "where to stay in Kenya",
+    "where to stay in Nairobi",
+    "Maasai Mara camps",
+    "Mara conservancy or reserve",
+    "Diani Beach hotels",
+    "Kenya safari lodge rates"
+  ],
+  "province": "Kenya",
+  "sections": [
+    {
+      "title": "Seven places to sleep, compared",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Start with the table, which gives the cheapest of the three hotels in each district, then read the section for the district you are weighing. Rates are for two sharing, in US dollars or Kenyan shillings as each hotel publishes them, and every row says its meal plan, because bed and breakfast, half board and full board are not comparable.",
+        "| District | Suits | From, for two | How to get there |\n| --- | --- | --- | --- |\n| Karen | Giraffes, elephants and a quiet start | USD 150 a night, bed and breakfast | JKIA by car; Wilson Airport for safari flights |\n| Westlands | Restaurants and an easy first or last night | KES 12,000 a night, bed and breakfast | JKIA by car or the Nairobi Expressway |\n| Kilimani and the city centre | Short stays near the museums | KES 15,000 a night, bed and breakfast | JKIA by car; Wilson Airport is about 5 km from the centre |\n| Maasai Mara reserve | Open plains and the river crossings | USD 205 a night, full board | Wilson to the Mara airstrips in 30 to 45 minutes, or about 220 km by road to Sekenani Gate |\n| Maasai Mara conservancies | Fewer vehicles, walks and night drives | USD 195 a night, full board | The same flights, with airstrip transfers at the camps that include them |\n| Diani Beach | Beach days after a safari | USD 160 a night, bed and breakfast | Safarilink from Wilson to Ukunda, or the Madaraka Express to Mombasa and a road transfer |\n| Laikipia and Ol Pejeta | Rhinos and a quieter safari | USD 140 a night, full board | About 195 km by road to Nanyuki, or AirKenya from Wilson |",
+        "Nairobi, the Mara and the coast are different trips, so most travellers combine two of them. The usual pairing is Nairobi for a night, the Mara for three, and the coast for the end; our [first-trip guide](kenya/first-trip-kenya) shows how the nights add up."
+      ]
+    },
+    {
+      "title": "Nairobi: Karen, Westlands or Kilimani",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Karen is a leafy suburb on the slopes below the Ngong Hills, built on old coffee-farm plots; the Giraffe Centre, the Karen Blixen Museum and the nursery's gate are all within a short ride, and you take a car to dinner. Westlands is the restaurant and mall district, with the Sarit Centre and Westgate a few minutes apart and an Expressway exit that makes a first or last night easy. Kilimani is a residential area closer to Wilson Airport and the National Museum, and the city centre has the old grand hotels but is a daytime district; our [Nairobi guide](kenya/nairobi) has the distances, the airport rides and the area advice.",
+        "Rates in Nairobi are per room per night with breakfast, from KES 12,000 at Lotos Inn & Suites in Westlands to USD 865 for a Deluxe Suite at Hemingways Nairobi."
+      ]
+    },
+    {
+      "title": "The Maasai Mara: inside the reserve or in a conservancy",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The reserve is the open plains you picture, lion and cheetah country, and from about June or July to November the wildebeest herds arrive and the river crossings begin, frequent but impossible to time. A camp inside the reserve or at a gate puts you on the plains at first light. Non-resident adults pay USD 200 a day for the reserve from July to December and USD 100 from January to June; children aged 9 to 17 pay USD 50 and children aged 8 and under enter free.",
+        "A conservancy is private land beside the reserve where camps limit the number of vehicles. Naboisho and Siana lie on the reserve's northern edge and Mara North beyond them, and each charges its own fee for every night you stay: USD 130 per adult plus USD 5 for a reserve fund in Naboisho (Hemingways, 2026) and USD 150 in Mara North (Kicheche, 2027). A conservancy camp can drive off-road, walk and drive at night, which the reserve does not allow;",
+        "Compare camps by the day, with the fee added. The table prices a night for two adults in the first three weeks of December 2026, with the reserve fee at USD 200 each.",
+        "| Camp | Rate for two | Fee for two | Day total | Drives |\n| --- | --- | --- | --- | --- |\n| Fisi Camp, reserve edge | USD 205 | USD 400 | USD 605 | Extra |\n| Sarova Mara Game Camp, inside the reserve | USD 380 | USD 400 | USD 780 | Extra |\n| Enkorok Mara Camp, Siana | USD 195 | Siana fee, amount not listed | USD 195 plus fee | Extra |\n| Elewana Sand River, inside the reserve | USD 2,194 | USD 400 | USD 2,594 | Shared drives and drinks included |\n| Hemingways Ol Seki, Naboisho | USD 1,620 | USD 270 | USD 1,890 | Shared drives included |\n| Saruni Eagle View, Naboisho (November 2027 rate) | USD 1,100 | Not listed | USD 1,100 plus fee | Shared day and night drives and drinks included |",
+        "Camps that include drives and drinks cost more a night, but they leave fewer extras to add: the Ol Seki day above is USD 1,890 for two with its drives, against USD 605 at Fisi before any drive is paid for. The Mara Triangle, the western part of the reserve run by the Mara Conservancy, sells 12-hour tickets valid from 06:00 to 18:00 and accepts only cards or M-Pesa. The road to the Sekenani Gate is about 220 km and fills most of a day, and AirKenya's scheduled flights from Wilson reach the first Mara airstrip in 30 to 45 minutes; see our [safari guide](kenya/safari-kenya) and [Maasai Mara guide](kenya/maasai-mara) for the choice."
+      ]
+    },
+    {
+      "title": "Diani Beach: pick the meal plan first",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Diani is a long white beach about 35 km south of Mombasa, with a marine reserve offshore; a non-resident adult pays USD 25 and a child USD 15 to enter the Diani-Chale marine reserve. Southern Palms Beach Resort lists its rates on half board, PrideInn on bed and breakfast and Almanara on full board with house drinks, so compare what a day costs with lunch and drinks rather than the room alone.",
+        "Safarilink flies from Wilson Airport to Ukunda, the airstrip for the beach, and the Madaraka Express runs from Nairobi to Mombasa Terminus. From Mombasa, take the Dongo Kundu bypass from Miritini to Diani (about 49 km from the terminus) rather than the Likoni ferry, which Canada advises avoiding for crime and overcrowding. Do not walk on the beach after dark outside the hotel grounds."
+      ]
+    },
+    {
+      "title": "Laikipia: sleep inside Ol Pejeta",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Laikipia is the highland plateau north of Mount Kenya, and Ol Pejeta is the conservancy most visitors sleep in, for its black rhinos and the Sweetwaters Chimpanzee Sanctuary. It is quieter than the Mara and cheaper at the bottom end: The Stables, the conservancy's old horse stables, charges USD 70 per person on full board, with shared bathrooms, and provides no vehicle; entrance fees are extra. Sweetwaters Serena Camp's Adventure Air Package includes the flight, transfers, full board and two game drives a day, and Kicheche Laikipia puts night drives and bush walks into its nightly rate, with a USD 187 conservancy fee added on top.",
+        "Reach it by road from Nairobi to Nanyuki, about 195 km, or on the AirKenya flight from Wilson. The [Laikipia and Ol Pejeta guide](kenya/laikipia-and-ol-pejeta) has the park fee, the rhino sanctuary and the safety advice for the wider Laikipia area."
+      ]
+    },
+    {
+      "title": "Amboseli, Naivasha, Watamu and Samburu",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Amboseli, under Kilimanjaro and about 215 km from Nairobi, has three stays with dated rates: Ol Tukai Lodge at USD 580 for a double on full board (1 November to 23 December 2026), Amboseli Serena Safari Lodge with a two-night Adventure Air Package at USD 960 per person (1 October to 20 December 2026), and Tortilis Camp's game package at USD 691 per person sharing (1 November to 19 December 2026). Park fees are extra at Ol Tukai; the [Amboseli guide](kenya/amboseli) has the rest.",
+        "[Lake Naivasha](kenya/lake-naivasha-and-hells-gate) and [Watamu](kenya/watamu) have their own guides with stays and rates, and so does Samburu in the north. Elewana Sand River, Hemingways Ol Seki and Almanara price per person sharing, so double the figure for two; Saruni's USD 1,100 is already for two."
+      ]
+    }
+  ],
+  "staySection": 5,
+  "stayProfile": "route",
+  "hotelBases": [
+    {
+      "name": "Westlands",
+      "address": "Westlands, Nairobi, Kenya",
+      "note": "Restaurants, malls and an Expressway exit; take a car after dark.",
+      "hotels": [
+        {
+          "name": "Lotos Inn & Suites",
+          "address": "19 Mpaka Road, Westlands, Nairobi, Kenya",
+          "band": "budget",
+          "note": "Suits a cost-conscious first night: self-contained suites with a kitchenette, a few minutes' walk from the Sarit Centre and Westgate malls.",
+          "rate": "KES 12,000 per night for two in a Standard Suite, bed and breakfast, VAT and catering levy included (KES 10,000 for one)."
+        },
+        {
+          "name": "Crossroads Hotel",
+          "address": "Crossroads Plaza, Westlands Road, Westlands, Nairobi, Kenya",
+          "band": "mid",
+          "note": "Suits a short stay in the middle of Westlands: 34 rooms and a terrace bar over the district.",
+          "rate": "USD 120 per night for two in a Superior Room, bed and breakfast, 2026 non-resident rate (USD 90 for one)."
+        },
+        {
+          "name": "Villa Rosa Kempinski",
+          "address": "Chiromo Road, off Waiyaki Way, Westlands, Nairobi, Kenya",
+          "band": "upper",
+          "note": "Suits a full-service night before or after a safari: 200 rooms and suites on Waiyaki Way.",
+          "rate": "USD 370 per night for two in a Superior Room, bed and breakfast, 2026 rate (USD 280 for one)."
+        }
+      ]
+    },
+    {
+      "name": "Karen",
+      "address": "Karen, Nairobi, Kenya",
+      "note": "Green, low-rise and quiet, close to the Giraffe Centre, the Karen Blixen Museum and the nursery's gate; allow a car for every dinner.",
+      "hotels": [
+        {
+          "name": "Acacia Tree Lodge",
+          "address": "Marula Lane, Karen, Nairobi, Kenya",
+          "band": "budget",
+          "note": "Suits a quiet budget night in Karen: 15 rooms and one suite, about 2 km from the Karen Blixen Museum.",
+          "rate": "USD 150 per night for two in a double or twin room, bed and breakfast, 2026 rate (USD 85 for one)."
+        },
+        {
+          "name": "Karen Blixen Coffee Garden & Cottages",
+          "address": "Karen Road, Karen, Nairobi, Kenya",
+          "band": "mid",
+          "note": "Suits readers who want the museum on foot: cottages in the garden of the old coffee farm.",
+          "rate": "USD 350 per night for two in a Classic Room, bed and breakfast, 2027 non-resident table (USD 240 for one)."
+        },
+        {
+          "name": "Hemingways Nairobi",
+          "address": "Mbagathi Ridge, Karen, Nairobi, Kenya",
+          "band": "upper",
+          "note": "Suits a splurge night: a 45-suite plantation-style hotel with its own JKIA and Wilson transfers.",
+          "rate": "USD 865 per night for two in a Deluxe Suite, bed and breakfast, taxes and service charge included, 1 November to 17 December 2026 (USD 645 for one)."
+        }
+      ]
+    },
+    {
+      "name": "Kilimani and the city centre",
+      "address": "Kilimani, Nairobi, Kenya",
+      "note": "Close to Wilson Airport and the museums; the centre is a daytime district, so arrive and leave by car after dark.",
+      "hotels": [
+        {
+          "name": "The Monarch Hotel",
+          "address": "Rose Avenue, Kilimani, Nairobi, Kenya",
+          "band": "budget",
+          "note": "Suits a simple base for Wilson Airport and the museums: a 3-star hotel in Kilimani, about 3 km from the central business district.",
+          "rate": "KES 15,000 per night for two, bed and breakfast, all taxes included, 2026 (KES 14,000 bed only)."
+        },
+        {
+          "name": "Sarova Stanley",
+          "address": "Kimathi Street at Kenyatta Avenue, Nairobi, Kenya",
+          "band": "mid",
+          "note": "Suits history lovers: the old corner hotel with the Thorn Tree Cafe on the pavement, in the middle of the centre.",
+          "rate": "USD 200 per night for two in a Stanley Room, bed and breakfast, 2026 rate (USD 175 for one)."
+        },
+        {
+          "name": "Fairmont The Norfolk",
+          "address": "Harry Thuku Road, Nairobi, Kenya",
+          "band": "upper",
+          "note": "Suits a colonial-style night near the museums: a grand hotel on Harry Thuku Road, at the edge of the centre.",
+          "rate": "USD 330 per night for two in a Fairmont Room, bed and breakfast, 16 September to 19 December 2026 (USD 260 for one)."
+        }
+      ]
+    },
+    {
+      "name": "Maasai Mara National Reserve and its gates",
+      "address": "Maasai Mara National Reserve, Narok County, Kenya",
+      "note": "The open plains and the river crossings, with the reserve fee charged per person per day.",
+      "hotels": [
+        {
+          "name": "Fisi Camp",
+          "address": "Near Oloolaimutia Gate, Maasai Mara National Reserve, Kenya",
+          "band": "budget",
+          "note": "Suits a first Mara trip on a budget: a small family-run tented camp 1 km from Oloolaimutia Gate, with views over the plains.",
+          "rate": "USD 205 per night for two in a tent, full board with tea, coffee and water, 1 December 2026 to 2 January 2027 (USD 160 in November); park fees and game drives are extra."
+        },
+        {
+          "name": "Sarova Mara Game Camp",
+          "address": "Inside Maasai Mara National Reserve, Keekorok side, Kenya",
+          "band": "mid",
+          "note": "Suits a first-timer who wants to be inside the reserve: a large tented camp, with scheduled flights landing at Keekorok, a 20-minute game drive away.",
+          "rate": "USD 380 per night for two in a Standard tent, full board, 1 November to 22 December 2026; park fees and game drives are extra."
+        },
+        {
+          "name": "Elewana Sand River Masai Mara",
+          "address": "Sand River, southern Maasai Mara National Reserve, Kenya",
+          "band": "upper",
+          "note": "Suits the crossing season in comfort: sixteen tents on the Sand River near the Tanzanian border; Keekorok airstrip is a 45-minute drive.",
+          "rate": "USD 1,097 per person per night sharing on the Game Package, 1 November to 19 December 2026: full board, drinks, scheduled shared game drives and airstrip transfers; park fees are extra."
+        }
+      ]
+    },
+    {
+      "name": "Maasai Mara conservancies",
+      "address": "Maasai Mara conservancies, Narok County, Kenya",
+      "note": "Private land beside the reserve with a per-night conservancy fee.",
+      "hotels": [
+        {
+          "name": "Enkorok Mara Camp",
+          "address": "Siana Conservancy, Ololaimutia area, Maasai Mara, Kenya",
+          "band": "budget",
+          "note": "Suits a budget conservancy stay: twenty-one permanent tents on 30 acres, 2.5 km from Ololaimutia Gate.",
+          "rate": "USD 195 per night for two, full board and government taxes, 1 November to 21 December 2026 (USD 380 from 22 December); game drives and fees are extra."
+        },
+        {
+          "name": "Saruni Eagle View Camp",
+          "address": "Naboisho Conservancy, Maasai Mara, Kenya",
+          "band": "mid",
+          "note": "Suits walks and night drives: nine tents on a hilltop over a waterhole in Naboisho.",
+          "rate": "USD 1,100 per night for two, 1 to 30 November 2027 (USD 1,450 from July to September 2027): full board, soft drinks, house wine, beer and spirits, shared day and night game drives and airstrip transfers."
+        },
+        {
+          "name": "Hemingways Ol Seki Mara",
+          "address": "Naboisho Conservancy, Maasai Mara, Kenya",
+          "band": "upper",
+          "note": "Suits those who want drives, a bush walk and drinks in the price: tented suites in Naboisho.",
+          "rate": "USD 810 per person per night sharing in a Nina Tent, 1 November to 17 December 2026, full board; the Naboisho fee of USD 130 per adult per night and USD 5 reserve fund are extra."
+        }
+      ]
+    },
+    {
+      "name": "Diani Beach",
+      "address": "Diani Beach, Kwale County, Kenya",
+      "note": "White sand south of Mombasa; the three hotels differ most in meal plan and in how far you walk to the water.",
+      "hotels": [
+        {
+          "name": "PrideInn Hotel Diani Beach",
+          "address": "Diani Beach, Ukunda, Kwale County, Kenya",
+          "band": "budget",
+          "note": "Suits a simple beach stay: 47 air-conditioned rooms right on the sand.",
+          "rate": "USD 160 per night for two, bed and breakfast, 3 January to 22 December 2026 (USD 250 on half board from 23 December)."
+        },
+        {
+          "name": "Southern Palms Beach Resort",
+          "address": "Diani Beach Road, Gombato, Diani Beach, Kwale County, Kenya",
+          "band": "mid",
+          "note": "Suits families and pool days: 298 rooms in about 10 acres of gardens with two pools, 20 minutes from Ukunda airstrip.",
+          "rate": "USD 240 per night for two in a Superior Room, half board, 1 September to 15 December 2026; five-night minimum from 24 December 2026 to 3 January 2027."
+        },
+        {
+          "name": "Almanara Luxury Boutique Hotel & Villas",
+          "address": "Diani Beach Road, Diani Beach, Kwale County, Kenya",
+          "band": "upper",
+          "note": "Suits couples and adults only: eleven rooms, suites and villas, no children under 12.",
+          "rate": "USD 350 per person per night sharing in a Deluxe Ocean View Room, 1 October to 19 December 2026: full board with house drinks and airport transfer to and from Ukunda or Mombasa."
+        }
+      ]
+    },
+    {
+      "name": "Laikipia and Ol Pejeta",
+      "address": "Ol Pejeta Conservancy, Nanyuki, Laikipia County, Kenya",
+      "note": "Rhino and chimpanzee country about 195 km north of Nairobi.",
+      "hotels": [
+        {
+          "name": "The Stables, Ol Pejeta",
+          "address": "The Stables, Ol Pejeta Conservancy, Nanyuki, Kenya",
+          "note": "Suits a budget stay with your own wheels or an operator: shared bathrooms, and no vehicle is provided.",
+          "band": "budget",
+          "rate": "USD 70 per person on full board (USD 140 for a double), 1 December 2026; conservancy entrance fees extra and no vehicle provided."
+        },
+        {
+          "name": "Sweetwaters Serena Camp",
+          "address": "Sweetwaters Serena Camp, Ol Pejeta Conservancy, Nanyuki, Kenya",
+          "note": "Suits a short fly-in stay: 56 ensuite tents with a pool and a waterhole restaurant.",
+          "band": "mid",
+          "rate": "Two-night Adventure Air Package USD 1,010 per person, 1 October to 20 December 2026, with the flight, transfers, full board and two game drives a day (USD 295 for each extra night)."
+        },
+        {
+          "name": "Kicheche Laikipia",
+          "address": "Kicheche Laikipia, Ol Pejeta Conservancy, Nanyuki, Kenya",
+          "note": "Suits those who want night drives and bush walks: six tents in indigenous forest.",
+          "band": "upper",
+          "rate": "USD 675 per adult per night plus USD 187 conservancy fee, 3 January to 28 February 2027."
+        }
+      ]
+    }
+  ],
+  "stayText": "Compare Kenya stays in {places}, three hotels in each, from simple to top end.",
+  "faqs": [
+    {
+      "q": "Is it cheaper to stay inside the Mara reserve or in a conservancy?",
+      "a": "Reserve-edge camps cost least before drives: Fisi Camp is USD 605 a day for two with the December reserve fee, and Enkorok in Siana is USD 195 plus the Siana fee. Naboisho camps cost more, USD 1,890 a day for two at Hemingways Ol Seki with the conservancy fee, but their rates include the shared drives."
+    },
+    {
+      "q": "Do Mara camp rates include the park fee?",
+      "a": "Not unless the rate says so. Fisi Camp, Elewana Sand River and Hemingways Ol Seki all list park, reserve or conservancy fees as extra. The reserve fee for a non-resident adult is USD 200 a day from July to December and USD 100 from January to June."
+    },
+    {
+      "q": "Which Nairobi district is best for the elephant nursery and the Giraffe Centre?",
+      "a": "Karen. The Karen Blixen Museum is about 5 km and the Giraffe Centre about 10 km from the suburb's centre, and the nursery's gate is on the same side of the city."
+    },
+    {
+      "q": "Which Diani hotel has the most included?",
+      "a": "Almanara. Its rate is full board with house drinks and the airport transfer to and from Ukunda or Mombasa, priced per person sharing at USD 350."
+    }
+  ],
+  "related": [
+    "nairobi",
+    "maasai-mara",
+    "diani-beach",
+    "safari-kenya",
+    "kenya-trip-cost",
+    "transport-kenya"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "Hemingways Collection · 2026 rack rates, Nairobi and Ol Seki Mara",
+      "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/2026-Rack-Rates-New-Flyers-09.2025-rev7.pdf",
+      "supports": "Hemingways Nairobi suite rates, bed and breakfast, taxes included, transfer prices; Ol Seki Nina Tent rate, inclusions, the Naboisho fee USD 130 per adult per night plus USD 5, and the Mara reserve fee listed as USD 100-200 where applicable.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Elewana Collection · Sand River Masai Mara rates and seasons",
+      "url": "https://elewanacollection.com/sand-river-masai-mara/rates-and-seasons",
+      "supports": "Game Package rates for 2026 and what the Full Board and Game Package rates include and exclude.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Elewana Collection · Sand River Masai Mara, getting there",
+      "url": "https://elewanacollection.com/sand-river-masai-mara/getting-there",
+      "supports": "The camp lies within the Masai Mara National Reserve; Keekorok airstrip is a 45-minute drive.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Narok County Government · Maasai Mara National Reserve 2025/26 park fees and charges",
+      "url": "https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-SQ.pdf",
+      "supports": "Non-resident adult USD 200 in July-December and USD 100 in January-June; children 9-17 USD 50; children 8 and under free.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara Conservancy · Conservation fees",
+      "url": "https://www.maratriangle.org/conservation-fees-1",
+      "supports": "Mara Triangle tickets: cashless only, 12-hour ticket valid 06:00-18:00, fees paid according to where visitors stay, Purungat Bridge payment point.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mara Conservancy · Wildebeest migration",
+      "url": "https://www.maratriangle.org/maratriangle/wildebeest-migration",
+      "supports": "The migration usually starts around June-July and lasts to November; crossings happen often but cannot be predicted.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Parliament of Kenya library · Legal Notice 160 of 2025, wildlife access, entry and conservation fees",
+      "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
+      "supports": "Marine reserve fee for Diani-Chale of USD 25 per non-resident adult and USD 15 per child.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "AirKenya · 2026 flight schedule",
+      "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
+      "supports": "Wilson to the Masai Mara flights with first-stop arrivals 30 to 45 minutes after departure.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Safarilink · Flights",
+      "url": "https://www.flysafarilink.com/",
+      "supports": "Flights from Wilson Airport to Masai Mara and to Diani Beach (Ukunda).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Masai Mara Travel · 4 days Masai Mara Safari",
+      "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
+      "supports": "About 5.5 hours by road from Nairobi to the Mara on a private operator safari.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Railways · Madaraka Express schedule and fares",
+      "url": "https://metickets.krc.co.ke/MADARAKA-EXPRESS-SCHEDUL_E-FARE-REVISION.pdf",
+      "supports": "Daily Madaraka Express trains between Nairobi Terminus and Mombasa Terminus.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · Kenya travel advice",
+      "url": "https://travel.gc.ca/destinations/kenya",
+      "supports": "Avoid the Likoni ferry; caution in Nairobi's central business district.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswärtiges Amt · Kenia: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058",
+      "supports": "Beach walks after dark outside hotel grounds carry increased danger.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "France Diplomatie · Kenya, sécurité",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/conseils-aux-voyageurs-securite",
+      "supports": "Avoid beaches at night except private hotel beaches.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Giraffe Centre · FAQs",
+      "url": "https://giraffecentre.org/faqs/",
+      "supports": "The Giraffe Centre's location 15 km from the city centre.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Museums of Kenya · Karen Blixen",
+      "url": "https://museums.or.ke/karen-blixen/",
+      "supports": "The Karen Blixen Museum lies 10 km from the city centre.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Gazette · Notice 17419, Nairobi Expressway base toll rates",
+      "url": "https://nairobiexpressway.ke/downloads/NAIROBI_EXPRESSWAY_RATES_GAZETTE_071223.pdf",
+      "supports": "Expressway exit at Westlands.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Lotos Inn & Suites Westlands",
+      "url": "https://africanspicesafaris.com/tour/lotos-inn-suites-westlands-nairobi/",
+      "supports": "Lotos Inn & Suites: 19 Mpaka Road and rates (a booking-site page for this hotel).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Crossroads Hotel Westlands",
+      "url": "https://africanspicesafaris.com/tour/crossroads-hotel-nairobi-westlands/",
+      "supports": "Crossroads Hotel: Westlands Road and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Villa Rosa Kempinski",
+      "url": "https://africanspicesafaris.com/tour/villa-rosa-kempinski-nairobi/",
+      "supports": "Villa Rosa Kempinski: Waiyaki Way and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Acacia Tree Lodge",
+      "url": "https://africanspicesafaris.com/tour/acacia-tree-lodge-nairobi/",
+      "supports": "Acacia Tree Lodge: Marula Lane and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Karen Blixen Coffee Garden & Cottages",
+      "url": "https://africanspicesafaris.com/tour/karen-blixen-coffee-garden-and-cottages-nairobi/",
+      "supports": "Karen Blixen Coffee Garden & Cottages: Karen Road and non-resident rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · The Monarch Hotel",
+      "url": "https://africanspicesafaris.com/tour/the-monarch-hotel-nairobi/",
+      "supports": "The Monarch Hotel: Kilimani and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Sarova Stanley",
+      "url": "https://africanspicesafaris.com/tour/sarova-stanley-hotel-nairobi/",
+      "supports": "Sarova Stanley: Kimathi Street at Kenyatta Avenue and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Fairmont The Norfolk",
+      "url": "https://africanspicesafaris.com/tour/fairmont-norfolk-hotel-nairobi/",
+      "supports": "Fairmont The Norfolk: Harry Thuku Road and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Fisi Camp",
+      "url": "https://africanspicesafaris.com/tour/fisi-camp-masai-mara/",
+      "supports": "Fisi Camp: location near Oloolaimutia Gate, full board rates and the park fee exclusion.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Sarova Mara Game Camp",
+      "url": "https://africanspicesafaris.com/tour/sarova-mara-game-camp/",
+      "supports": "Sarova Mara Game Camp: location inside the reserve, Keekorok airstrip and full board rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Enkorok Mara Camp",
+      "url": "https://africanspicesafaris.com/tour/enkorok-mara-camp/",
+      "supports": "Enkorok Mara Camp: Siana Conservancy location, tents and full board rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Saruni Eagle View Camp",
+      "url": "https://africanspicesafaris.com/tour/eagle-view-camp-mara-naboisho-conservancy/",
+      "supports": "Saruni Eagle View Camp: Naboisho Conservancy, inclusions and 2027 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · PrideInn Hotel Diani Beach",
+      "url": "https://africanspicesafaris.com/tour/prideinn-hotel-diani-beach-mombasa/",
+      "supports": "Pride Inn Hotel Diani Beach: rooms, location and 2026 rates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Southern Palms Beach Resort",
+      "url": "https://africanspicesafaris.com/tour/southern-palms-beach-resort-diani-beach-ukunda-mombasa-south-coast/",
+      "supports": "Southern Palms Beach Resort: 298 rooms, 35 km south of Mombasa, half board rates and minimum stay.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Almanara Luxury Boutique Hotel & Villas",
+      "url": "https://africanspicesafaris.com/tour/almanara-luxury-boutique-hotel-villas-diani/",
+      "supports": "Almanara: rooms and villas, inclusions, rates and children's policy.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap · Nominatim",
+      "url": "https://nominatim.openstreetmap.org/",
+      "supports": "Street locations of Southern Palms and Almanara on Diani Beach Road.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ol Pejeta Conservancy · The Stables",
+      "url": "https://www.olpejetaconservancy.org/stables/",
+      "supports": "Full board USD 70 single, USD 140 double, USD 35 child sharing; shared bathrooms; generator hours; no vehicles provided; entrance fees not included; cashless.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Serena Hotels · Adventure Air Packages",
+      "url": "https://www.serenahotels.com/offers/serena-adventure-air-package",
+      "supports": "Sweetwaters Serena Camp two nights USD 1,010 per person and extra night USD 295 for 1 October to 20 December 2026; inclusions.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kicheche Safari Camps · 2027 rack rates",
+      "url": "https://kicheche.com/wp-content/uploads/2026/11/2027-Kicheche-Camps-RACK-Rates.pdf",
+      "supports": "Kicheche Laikipia USD 675 per adult for 3 January to 28 February 2027, conservancy fee USD 187; inclusions; closes 1 April to 23 May 2027; northern white rhino enclosure visit excluded.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Hotel rates come from African Spice Safaris pages (a booking-site page for each hotel) read on 2026-12-01, except Hemingways Nairobi and Hemingways Ol Seki (the group's own 2026 rack-rate PDF) and Elewana Sand River (the camp's own page). Fisi Camp, Sarova Mara Game Camp and Enkorok pages do not give street addresses; the location is as the page states it. Saruni Eagle View's page lists only 2027 rates, so the dated rate is a November 2027 one. The Karen Blixen Coffee Garden rate is from its 2027 table.",
+      "Watamu, Amboseli and Naivasha are not given hotel rows: no budget, mid and upper trio with dated rates could be read for each (Amboseli has two mid-range lodges and one upper camp). The Laikipia rows repeat laikipia-and-ol-pejeta exactly. PrideInn is the hotel's own spelling. Booking-site pages for Booking.com-type aggregators were not used.",
+      "kws.go.ke fails TLS from here: the Diani-Chale marine fee comes from the Parliament library copy of Legal Notice 160 of 2025 via the shared facts. The Narok fee PDF is headed 2025/26; no 2026/27 notice was found. The Mara Triangle fee amounts are images and are not quoted. maraconservancies.org looks compromised and is not cited, so the description of a conservancy rests on the camps' own pages.",
+      "The statement that a conservancy camp that includes drives and drinks can come out cheaper per day than a reserve camp that charges for each drive is an arithmetic observation from the rates shown, not a published claim; the editor may soften it.",
+      "Almanara was closed for May 2026 and has no children under 12, per its page. The Madaraka Express to Mombasa Terminus and a road transfer to Diani: no transfer price or duration was readable; the Likoni ferry advice is Canada's and no alternative route is named by any government page opened.",
+      "The 5.5-hour Nairobi-Mara road time is the operator's (Masai Mara Travel) and is repeated across guides.",
+      "Mara day totals multiply published per-person fees by two; the Siana fee is not on the Enkorok page and Saruni's only published rate is for November 2027, so both are flagged in the table. Amboseli has two mid-range lodges and one upper camp, so it appears as a paragraph, not a hotel box."
+    ]
   },
-  {
-   "title": "Nairobi: Karen, Westlands or Kilimani",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Karen is the choice for a traveller who wants the Giraffe Centre, the Karen Blixen Museum and the Sheldrick elephant nursery within a short ride. It is quiet and leafy, and you will take a car to dinner. Westlands is the choice for restaurants, and its Expressway exit makes the first and last nights easy. Kilimani and the city centre are closer to Wilson Airport and the National Museum; the centre is a daytime district, so see the area advice in our [Nairobi guide](kenya/nairobi) before booking there.",
-    "Rates in Nairobi are quoted per room per night with breakfast, from KES 12,000 at Lotos Inn & Suites in Westlands to USD 865 for a Deluxe Suite at Hemingways Nairobi. Hemingways, the Karen upper pick, also publishes transfer prices of USD 100 from JKIA, Expressway fees included, and USD 60 from Wilson, per vehicle for up to three guests."
-   ]
-  },
-  {
-   "title": "The Maasai Mara: inside the reserve or in a conservancy",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The reserve is the open plains you picture: lion and cheetah country, and from about June or July to November the wildebeest herds arrive and the river crossings begin, frequent but impossible to time. A camp inside or at a gate puts you on the plains at first light, and the camps below price the room and charge the entry fee separately. Non-resident adults pay USD 200 a day for the reserve from July to December and USD 100 from January to June; children aged 9 to 17 pay USD 50 and children aged 8 and under enter free. Fisi Camp and Elewana Sand River state outright that their rates leave the park fee out.",
-    "A conservancy is private land beside the reserve where camps limit the number of vehicles. The conservancy charges its own fee for every night you stay. Hemingways Ol Seki lists the Naboisho fee at USD 130 per adult per night plus USD 5 for a reserve fund, and lists the reserve fee of USD 100 to 200 per person as payable only where it applies, for example on a day you drive into the reserve. In return its rate includes two shared game drives a day, and Saruni Eagle View's includes shared day and night drives. A conservancy camp that includes drives and drinks can come out cheaper per day than a room at a reserve camp that charges for each drive.",
-    "The Mara Triangle, the western part of the reserve run by the Mara Conservancy, sells 12-hour tickets valid from 06:00 to 18:00 and accepts only cards or M-Pesa. Its fee is paid according to where you sleep, and a visitor staying in the Triangle who enters through Sekenani Gate pays on reaching Purungat Bridge. Road transfers from Nairobi to the Mara take about 5.5 hours with an operator, and AirKenya's scheduled flights from Wilson reach the first Mara airstrip in 30 to 45 minutes; see our [safari guide](kenya/safari-kenya) and [Maasai Mara guide](kenya/maasai-mara) for the choice between them."
-   ]
-  },
-  {
-   "title": "Diani Beach: pick the meal plan first",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Diani is a long white beach about 35 km south of Mombasa, with a marine reserve offshore; a non-resident adult pays USD 25 and a child USD 15 to enter the Diani-Chale marine reserve. Southern Palms Beach Resort lists its rates on half board, PrideInn on bed and breakfast and Almanara on full board with house drinks, so compare what a day costs with lunch and drinks rather than the room alone.",
-    "To reach Diani, Safarilink flies from Wilson Airport to Ukunda, the airstrip for the beach, and the Madaraka Express runs from Nairobi to Mombasa Terminus. From Mombasa the transfer south crosses the Likoni area; Canada advises avoiding the Likoni ferry because of crime, overcrowding and poor safety equipment, so ask your hotel to arrange the road transfer. Both Germany and France advise against walking on the beach after dark outside the hotel grounds."
-   ]
-  },
-  {
-   "title": "What the room rate leaves out",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The Mara and conservancy rates above are per night and leave out park or conservancy fees unless the rate says otherwise. Compare camps by adding the fee for each night, then the game drives if they are extra. Almanara and the Naboisho camps price per person sharing, so double the figure for two. Watamu, Amboseli, Lake Naivasha and Laikipia have their own guides: [Amboseli](kenya/amboseli), [Lake Naivasha](kenya/lake-naivasha-and-hells-gate), [Laikipia and Ol Pejeta](kenya/laikipia-and-ol-pejeta) and [Watamu](kenya/watamu)."
-   ]
+  "photos": [
+    "where-to-stay-kenya-1",
+    "where-to-stay-kenya-2",
+    "where-to-stay-kenya-3",
+    "where-to-stay-kenya-4"
+  ],
+  "airport": {
+    "iata": "NBO",
+    "name": "Jomo Kenyatta International Airport",
+    "address": "Jomo Kenyatta International Airport, Nairobi, Kenya",
+    "onward": "Arrange the first ride to your Nairobi hotel before you land; Hemingways Nairobi sells a JKIA transfer.",
+    "mode": "gateway"
   }
- ],
- "staySection": 3,
- "stayProfile": "city",
- "hotelBases": [
-  {
-   "name": "Westlands",
-   "address": "Westlands, Nairobi, Kenya",
-   "note": "Restaurants and an Expressway exit; Germany reports bag-snatching from motorbikes in Westlands, so take a car after dark.",
-   "hotels": [
-    {
-     "name": "Lotos Inn & Suites",
-     "address": "19 Mpaka Road, Westlands, Nairobi, Kenya",
-     "band": "budget",
-     "note": "Self-contained suites with a kitchenette a few minutes' walk from the Sarit Centre and Westgate malls.",
-     "rate": "KES 12,000 per night for two in a Standard Suite, bed and breakfast, VAT and catering levy included (KES 10,000 for one)."
-    },
-    {
-     "name": "Crossroads Hotel",
-     "address": "Crossroads Plaza, Westlands Road, Westlands, Nairobi, Kenya",
-     "band": "mid",
-     "note": "A 34-room hotel in the middle of Westlands with a terrace bar looking over the district.",
-     "rate": "USD 120 per night for two in a Superior Room, bed and breakfast, 2026 non-resident rate (USD 90 for one)."
-    },
-    {
-     "name": "Villa Rosa Kempinski",
-     "address": "Chiromo Road, off Waiyaki Way, Westlands, Nairobi, Kenya",
-     "band": "upper",
-     "note": "A five-star hotel of 200 rooms and suites on Waiyaki Way for a full-service night on the way in or out of a safari.",
-     "rate": "USD 370 per night for two in a Superior Room, bed and breakfast, 2026 rate (USD 280 for one)."
-    }
-   ]
-  },
-  {
-   "name": "Karen",
-   "address": "Karen, Nairobi, Kenya",
-   "note": "Green, low-rise and quiet, close to the Giraffe Centre, the Karen Blixen Museum and the nursery's gate; allow a car for every dinner.",
-   "hotels": [
-    {
-     "name": "Acacia Tree Lodge",
-     "address": "Marula Lane, Karen, Nairobi, Kenya",
-     "band": "budget",
-     "note": "A 3-star lodge of 15 rooms and one suite, about 2 km from the Karen Blixen Museum.",
-     "rate": "USD 150 per night for two in a double or twin room, bed and breakfast, 2026 rate (USD 85 for one)."
-    },
-    {
-     "name": "Karen Blixen Coffee Garden & Cottages",
-     "address": "Karen Road, Karen, Nairobi, Kenya",
-     "band": "mid",
-     "note": "Cottages in the garden of the old coffee farm, a short walk from the museum.",
-     "rate": "USD 350 per night for two in a Classic Room, bed and breakfast, 2027 non-resident table (USD 240 for one)."
-    },
-    {
-     "name": "Hemingways Nairobi",
-     "address": "Mbagathi Ridge, Karen, Nairobi, Kenya",
-     "band": "upper",
-     "note": "A 45-suite plantation-style hotel; its own rate sheet lists a JKIA transfer at USD 100 per vehicle, Expressway fees included, and Wilson at USD 60.",
-     "rate": "USD 865 per night for two in a Deluxe Suite, bed and breakfast, taxes and service charge included, 1 November to 17 December 2026 (USD 645 for one)."
-    }
-   ]
-  },
-  {
-   "name": "Kilimani and the city centre",
-   "address": "Kilimani, Nairobi, Kenya",
-   "note": "Close to Wilson Airport and the museums; the centre is a daytime district, so arrive by car and leave by car after dark.",
-   "hotels": [
-    {
-     "name": "The Monarch Hotel",
-     "address": "Rose Avenue, Kilimani, Nairobi, Kenya",
-     "band": "budget",
-     "note": "A 3-star hotel in Kilimani, about 3 km from the central business district.",
-     "rate": "KES 15,000 per night for two, bed and breakfast, all taxes included, 2026 (KES 14,000 bed only)."
-    },
-    {
-     "name": "Sarova Stanley",
-     "address": "Kimathi Street at Kenyatta Avenue, Nairobi, Kenya",
-     "band": "mid",
-     "note": "The historic corner hotel with the Thorn Tree Café on the pavement, in the middle of the centre.",
-     "rate": "USD 200 per night for two in a Stanley Room, bed and breakfast, 2026 rate (USD 175 for one)."
-    },
-    {
-     "name": "Fairmont The Norfolk",
-     "address": "Harry Thuku Road, Nairobi, Kenya",
-     "band": "upper",
-     "note": "A colonial-style hotel on Harry Thuku Road, at the edge of the centre.",
-     "rate": "USD 330 per night for two in a Fairmont Room, bed and breakfast, 16 September to 19 December 2026 (USD 260 for one)."
-    }
-   ]
-  },
-  {
-   "name": "Maasai Mara National Reserve and its gates",
-   "address": "Maasai Mara National Reserve, Narok County, Kenya",
-   "note": "The open plains and the river crossings; the reserve fee is charged per person per day on top of every rate below.",
-   "hotels": [
-    {
-     "name": "Fisi Camp",
-     "address": "Near Oloolaimutia Gate, Maasai Mara National Reserve, Kenya",
-     "band": "budget",
-     "note": "A small family-run tented camp 1 km from Oloolaimutia Gate with views over the Mara plains.",
-     "rate": "USD 205 per night for two in a tent, full board with tea, coffee and water, 1 December 2026 to 2 January 2027 (USD 160 in November); park fees and game drives are extra."
-    },
-    {
-     "name": "Sarova Mara Game Camp",
-     "address": "Inside Maasai Mara National Reserve, Keekorok side, Kenya",
-     "band": "mid",
-     "note": "A large tented camp inside the reserve; scheduled flights land at Keekorok airstrip, a 20-minute game drive away.",
-     "rate": "USD 380 per night for two in a Standard tent, full board, 1 November to 22 December 2026; park fees and game drives are extra."
-    },
-    {
-     "name": "Elewana Sand River Masai Mara",
-     "address": "Sand River, southern Maasai Mara National Reserve, Kenya",
-     "band": "upper",
-     "note": "Sixteen tents on the Sand River inside the reserve near the Tanzanian border; Keekorok airstrip is a 45-minute drive.",
-     "rate": "USD 1,097 per person per night sharing on the Game Package, 1 November to 19 December 2026: full board, drinks, scheduled shared game drives and airstrip transfers; park fees are extra."
-    }
-   ]
-  },
-  {
-   "name": "Maasai Mara conservancies",
-   "address": "Maasai Mara conservancies, Narok County, Kenya",
-   "note": "Private land beside the reserve with a per-night conservancy fee, which the three camps below price in different ways.",
-   "hotels": [
-    {
-     "name": "Enkorok Mara Camp",
-     "address": "Siana Conservancy, Ololaimutia area, Maasai Mara, Kenya",
-     "band": "budget",
-     "note": "Twenty-one permanent tents on 30 acres above the Oloirigynyisho River, 2.5 km from Ololaimutia Gate.",
-     "rate": "USD 195 per night for two, full board and government taxes, 1 November to 21 December 2026 (USD 380 from 22 December); game drives and fees are extra."
-    },
-    {
-     "name": "Saruni Eagle View Camp",
-     "address": "Naboisho Conservancy, Maasai Mara, Kenya",
-     "band": "mid",
-     "note": "Nine viewpoint tents on a hilltop over a waterhole, with walking safaris and night drives among the activities.",
-     "rate": "USD 1,100 per night for two, 1 to 30 November 2027 (USD 1,450 from July to September 2027): full board, soft drinks, house wine, beer and spirits, shared day and night game drives and airstrip transfers."
-    },
-    {
-     "name": "Hemingways Ol Seki Mara",
-     "address": "Naboisho Conservancy, Maasai Mara, Kenya",
-     "band": "upper",
-     "note": "Tented suites in Naboisho with two shared game drives a day, a guided bush walk and drinks included.",
-     "rate": "USD 810 per person per night sharing in a Nina Tent, 1 November to 17 December 2026, full board; the Naboisho fee of USD 130 per adult per night and USD 5 reserve fund are extra."
-    }
-   ]
-  },
-  {
-   "name": "Diani Beach",
-   "address": "Diani Beach, Kwale County, Kenya",
-   "note": "White sand south of Mombasa; the three hotels differ most in meal plan and in how far you walk to the water.",
-   "hotels": [
-    {
-     "name": "PrideInn Hotel Diani Beach",
-     "address": "Diani Beach, Ukunda, Kwale County, Kenya",
-     "band": "budget",
-     "note": "A 3.5-star hotel with 47 air-conditioned rooms on the beach.",
-     "rate": "USD 160 per night for two, bed and breakfast, 3 January to 22 December 2026 (USD 250 on half board from 23 December)."
-    },
-    {
-     "name": "Southern Palms Beach Resort",
-     "address": "Diani Beach Road, Gombato, Diani Beach, Kwale County, Kenya",
-     "band": "mid",
-     "note": "A beach resort of 298 rooms in about 10 acres of gardens, with two free-form pools; 20 minutes from Ukunda airstrip.",
-     "rate": "USD 240 per night for two in a Superior Room, half board, 1 September to 15 December 2026; five-night minimum from 24 December 2026 to 3 January 2027."
-    },
-    {
-     "name": "Almanara Luxury Boutique Hotel & Villas",
-     "address": "Diani Beach Road, Diani Beach, Kwale County, Kenya",
-     "band": "upper",
-     "note": "Five ocean-view rooms and suites and six garden villas; no children under 12, and the hotel closed for May in 2026.",
-     "rate": "USD 350 per person per night sharing in a Deluxe Ocean View Room, 1 October to 19 December 2026: full board with house drinks and airport transfer to and from Ukunda or Mombasa."
-    }
-   ]
-  }
- ],
- "stayText": "Compare Kenya stays in {places}, three hotels in each, from budget to upper band.",
- "faqs": [
-  {
-   "q": "Is it cheaper to stay inside the Mara reserve or in a conservancy?",
-   "a": "The cheapest camps sit at the reserve's edge or in the Siana Conservancy: Fisi Camp is USD 205 and Enkorok Mara Camp USD 195 for two, full board. Naboisho camps cost more per night, USD 1,100 for two at Saruni Eagle View, but include game drives, and the conservancy fee comes on top."
-  },
-  {
-   "q": "Do Mara camp rates include the park fee?",
-   "a": "Not unless the rate says so. Fisi Camp, Elewana Sand River and Hemingways Ol Seki all list park, reserve or conservancy fees as extra. The reserve fee for a non-resident adult is USD 200 a day from July to December and USD 100 from January to June."
-  },
-  {
-   "q": "Which Nairobi district is best for the elephant nursery and the Giraffe Centre?",
-   "a": "Karen. The Giraffe Centre is 15 km and the Karen Blixen Museum 10 km from the city centre, in the same part of town."
-  },
-  {
-   "q": "Which Diani hotel has the most included?",
-   "a": "Almanara. Its rate is full board with house drinks and the airport transfer to and from Ukunda or Mombasa, priced per person sharing at USD 350."
-  }
- ],
- "related": [
-  "nairobi",
-  "maasai-mara",
-  "diani-beach",
-  "safari-kenya",
-  "kenya-trip-cost",
-  "transport-kenya"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "Hemingways Collection · 2026 rack rates, Nairobi and Ol Seki Mara",
-   "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/2026-Rack-Rates-New-Flyers-09.2025-rev7.pdf",
-   "supports": "Hemingways Nairobi suite rates, bed and breakfast, taxes included, transfer prices; Ol Seki Nina Tent rate, inclusions, the Naboisho fee USD 130 per adult per night plus USD 5, and the Mara reserve fee listed as USD 100-200 where applicable.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Elewana Collection · Sand River Masai Mara rates and seasons",
-   "url": "https://elewanacollection.com/sand-river-masai-mara/rates-and-seasons",
-   "supports": "Game Package rates for 2026 and what the Full Board and Game Package rates include and exclude.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Elewana Collection · Sand River Masai Mara, getting there",
-   "url": "https://elewanacollection.com/sand-river-masai-mara/getting-there",
-   "supports": "The camp lies within the Masai Mara National Reserve; Keekorok airstrip is a 45-minute drive.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Narok County Government · Maasai Mara National Reserve 2025/26 park fees and charges",
-   "url": "https://narok.go.ke/wp-content/uploads/2026/06/FS-25-26-MM-NC-FT-Final-SQ.pdf",
-   "supports": "Non-resident adult USD 200 in July-December and USD 100 in January-June; children 9-17 USD 50; children 8 and under free.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Conservation fees",
-   "url": "https://www.maratriangle.org/conservation-fees-1",
-   "supports": "Mara Triangle tickets: cashless only, 12-hour ticket valid 06:00-18:00, fees paid according to where visitors stay, Purungat Bridge payment point.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Wildebeest migration",
-   "url": "https://www.maratriangle.org/maratriangle/wildebeest-migration",
-   "supports": "The migration usually starts around June-July and lasts to November; crossings happen often but cannot be predicted.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Parliament of Kenya library · Legal Notice 160 of 2025, wildlife access, entry and conservation fees",
-   "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
-   "supports": "Marine reserve fee for Diani-Chale of USD 25 per non-resident adult and USD 15 per child.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "AirKenya · 2026 flight schedule",
-   "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
-   "supports": "Wilson to the Masai Mara flights with first-stop arrivals 30 to 45 minutes after departure.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Safarilink · Flights",
-   "url": "https://www.flysafarilink.com/",
-   "supports": "Flights from Wilson Airport to Masai Mara and to Diani Beach (Ukunda).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Masai Mara Travel · 4 days Masai Mara Safari",
-   "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
-   "supports": "About 5.5 hours by road from Nairobi to the Mara on a private operator safari.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kenya Railways · Madaraka Express schedule and fares",
-   "url": "https://metickets.krc.co.ke/MADARAKA-EXPRESS-SCHEDUL_E-FARE-REVISION.pdf",
-   "supports": "Daily Madaraka Express trains between Nairobi Terminus and Mombasa Terminus.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · Kenya travel advice",
-   "url": "https://travel.gc.ca/destinations/kenya",
-   "supports": "Avoid the Likoni ferry; caution in Nairobi's central business district.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt · Kenia: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058",
-   "supports": "Beach walks after dark outside hotel grounds carry increased danger.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "France Diplomatie · Kenya, sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/conseils-aux-voyageurs-securite",
-   "supports": "Avoid beaches at night except private hotel beaches.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Giraffe Centre · FAQs",
-   "url": "https://giraffecentre.org/faqs/",
-   "supports": "The Giraffe Centre's location 15 km from the city centre.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Museums of Kenya · Karen Blixen",
-   "url": "https://museums.or.ke/karen-blixen/",
-   "supports": "The Karen Blixen Museum lies 10 km from the city centre.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Kenya Gazette · Notice 17419, Nairobi Expressway base toll rates",
-   "url": "https://nairobiexpressway.ke/downloads/NAIROBI_EXPRESSWAY_RATES_GAZETTE_071223.pdf",
-   "supports": "Expressway exit at Westlands.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Lotos Inn & Suites Westlands",
-   "url": "https://africanspicesafaris.com/tour/lotos-inn-suites-westlands-nairobi/",
-   "supports": "Lotos Inn & Suites: 19 Mpaka Road and rates (a booking-site page for this hotel).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Crossroads Hotel Westlands",
-   "url": "https://africanspicesafaris.com/tour/crossroads-hotel-nairobi-westlands/",
-   "supports": "Crossroads Hotel: Westlands Road and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Villa Rosa Kempinski",
-   "url": "https://africanspicesafaris.com/tour/villa-rosa-kempinski-nairobi/",
-   "supports": "Villa Rosa Kempinski: Waiyaki Way and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Acacia Tree Lodge",
-   "url": "https://africanspicesafaris.com/tour/acacia-tree-lodge-nairobi/",
-   "supports": "Acacia Tree Lodge: Marula Lane and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Karen Blixen Coffee Garden & Cottages",
-   "url": "https://africanspicesafaris.com/tour/karen-blixen-coffee-garden-and-cottages-nairobi/",
-   "supports": "Karen Blixen Coffee Garden & Cottages: Karen Road and non-resident rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · The Monarch Hotel",
-   "url": "https://africanspicesafaris.com/tour/the-monarch-hotel-nairobi/",
-   "supports": "The Monarch Hotel: Kilimani and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Sarova Stanley",
-   "url": "https://africanspicesafaris.com/tour/sarova-stanley-hotel-nairobi/",
-   "supports": "Sarova Stanley: Kimathi Street at Kenyatta Avenue and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Fairmont The Norfolk",
-   "url": "https://africanspicesafaris.com/tour/fairmont-norfolk-hotel-nairobi/",
-   "supports": "Fairmont The Norfolk: Harry Thuku Road and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Fisi Camp",
-   "url": "https://africanspicesafaris.com/tour/fisi-camp-masai-mara/",
-   "supports": "Fisi Camp: location near Oloolaimutia Gate, full board rates and the park fee exclusion.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Sarova Mara Game Camp",
-   "url": "https://africanspicesafaris.com/tour/sarova-mara-game-camp/",
-   "supports": "Sarova Mara Game Camp: location inside the reserve, Keekorok airstrip and full board rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Enkorok Mara Camp",
-   "url": "https://africanspicesafaris.com/tour/enkorok-mara-camp/",
-   "supports": "Enkorok Mara Camp: Siana Conservancy location, tents and full board rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Saruni Eagle View Camp",
-   "url": "https://africanspicesafaris.com/tour/eagle-view-camp-mara-naboisho-conservancy/",
-   "supports": "Saruni Eagle View Camp: Naboisho Conservancy, inclusions and 2027 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · PrideInn Hotel Diani Beach",
-   "url": "https://africanspicesafaris.com/tour/prideinn-hotel-diani-beach-mombasa/",
-   "supports": "PrideInn Hotel Diani Beach: rooms, location and 2026 rates.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Southern Palms Beach Resort",
-   "url": "https://africanspicesafaris.com/tour/southern-palms-beach-resort-diani-beach-ukunda-mombasa-south-coast/",
-   "supports": "Southern Palms Beach Resort: 298 rooms, 35 km south of Mombasa, half board rates and minimum stay.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "African Spice Safaris · Almanara Luxury Boutique Hotel & Villas",
-   "url": "https://africanspicesafaris.com/tour/almanara-luxury-boutique-hotel-villas-diani/",
-   "supports": "Almanara: rooms and villas, inclusions, rates and children's policy.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap · Nominatim",
-   "url": "https://nominatim.openstreetmap.org/",
-   "supports": "Street locations of Southern Palms and Almanara on Diani Beach Road.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Hotel rates come from African Spice Safaris pages (a booking-site page for each hotel) read on 2026-12-01, except Hemingways Nairobi and Hemingways Ol Seki (the group's own 2026 rack-rate PDF) and Elewana Sand River (the camp's own page). Fisi Camp, Sarova Mara Game Camp and Enkorok pages do not give street addresses; the location is as the page states it. Saruni Eagle View's page lists only 2027 rates, so the dated rate is a November 2027 one. The Karen Blixen Coffee Garden rate is from its 2027 table.",
-   "Watamu, Amboseli, Naivasha and Laikipia are not given hotel rows: no three hotels with dated rates could be read for each; the Amboseli and Samburu rows in the research pack lacked a stated meal basis. Booking-site pages for Booking.com-type aggregators were not used.",
-   "kws.go.ke fails TLS from here: the Diani-Chale marine fee comes from the Parliament library copy of Legal Notice 160 of 2025 via the shared facts. The Narok fee PDF is headed 2025/26; no 2026/27 notice was found. The Mara Triangle fee amounts are images and are not quoted. maraconservancies.org looks compromised and is not cited, so the description of a conservancy rests on the camps' own pages.",
-   "The statement that a conservancy camp that includes drives and drinks can come out cheaper per day than a reserve camp that charges for each drive is an arithmetic observation from the rates shown, not a published claim; the editor may soften it.",
-   "Almanara was closed for May 2026 and has no children under 12, per its page. The Madaraka Express to Mombasa Terminus and a road transfer to Diani: no transfer price or duration was readable; the Likoni ferry advice is Canada's and no alternative route is named by any government page opened.",
-   "The 5.5-hour Nairobi-Mara road time is the operator's (Masai Mara Travel) and is repeated across guides."
-  ]
- },
- "photos": [
-  "where-to-stay-kenya-1",
-  "where-to-stay-kenya-2",
-  "where-to-stay-kenya-3",
-  "where-to-stay-kenya-4"
- ]
 }
