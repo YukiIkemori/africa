@@ -38,7 +38,7 @@
         "Most visitors need the standard eTA, which allows one entry. The fees below are for the authorisation alone; the insurance is bought during the same application.",
         "| eTA | Fee | What it allows |\n|---|---|---|\n| Standard eTA | USD 30 | One entry into Kenya |\n| Expedited processing | USD 100 on top of the fee | Immediate processing instead of the usual three working days |\n| Transit eTA | USD 20 | A connection through Kenya for passengers who leave the airport between flights |\n| One-year multi-entry eTA | USD 300 | Multiple entries for one year |\n| Five-year multi-entry eTA | USD 185 | Multiple entries for five years; American nationals only |\n| East African Tourist eTA | Not yet on sale | Listed as \"coming soon\" |",
         "Changing planes at Jomo Kenyatta International Airport without passing immigration needs no eTA at all: you go straight to the transit lounge and wait for the connecting flight. The USD 20 transit eTA is for passengers on a connection through Kenya who pass immigration and leave the airport before flying on.",
-        "The East African Tourist eTA, a single document planned for Kenya, Rwanda and Uganda, cannot be bought on Kenya's portal yet, so for a trip to Kenya buy the standard eTA. A visitor with an approved eTA who goes on to Tanzania or Uganda and returns to Kenya within its validity does not need a second one, even on the single-entry eTA, according to Kenya's High Commission in London.",
+        "The East African Tourist eTA, a single document planned for Kenya, Rwanda and Uganda, cannot be bought on Kenya's portal yet, so for a trip to Kenya buy the standard eTA. A visitor with an approved eTA who goes on to Tanzania or Uganda and returns to Kenya within its validity does not need a second one, even on the single-entry eTA, according to Kenya's High Commission in London. Kenya's embassy in Vienna says the same for every East African Community state, and that coming back from any other country needs a new eTA.",
         "The fee is not refunded if the application is refused or your plans change, and it cannot be transferred to another person. Every traveller needs an eTA of their own; couples, families and groups can apply together by choosing \"Apply as a Group\"."
       ]
     },
@@ -50,7 +50,7 @@
         "Have these ready before you start:",
         "A passport valid for six months beyond the end of your stay, with at least two blank pages; a selfie or passport-style photo; an email address and phone number; your arrival and departure itinerary; an accommodation booking confirmation; and a credit or debit card.",
         "Approval arrives by email as a PDF. Print it or save it on your phone or in the app: the airline checks it before boarding and it is shown again at arrival and departure. The eTA is permission to travel, not a guarantee of entry; immigration decides at the border.",
-        "No maximum stay is published for the standard eTA, so apply for your exact arrival and departure dates and check that the approval matches them. To stay longer, ask for an extension in person at a Kenyan immigration office before the eTA expires; overstaying can lead to fines, arrest or deportation."
+        "Once issued, the eTA is valid for 90 days, and you must enter Kenya within that time; the immigration officer at the border then sets how long you may stay, according to Kenya's embassies in Washington and Vienna. Apply for your exact arrival and departure dates and check that the approval matches them. To stay longer, ask for an extension in person at a Kenyan immigration office before your permitted stay ends; the embassy in Vienna says a visitor's pass can be extended to 180 days in all. Overstaying can lead to fines, arrest or deportation."
       ]
     },
     {
@@ -59,7 +59,7 @@
       "paragraphs": [
         "Since 5 October 2026, most travellers who visit Kenya for less than 12 months must hold travel health insurance provided by the Kenyan government. If you need an eTA, you buy the insurance as part of the application. If your eTA was issued before that date, you buy the insurance on Kenya's eCitizen insurance portal before you travel. The cover is valid for 90 days and can be used for several entries in that time.",
         "A foreign travel insurance policy does not replace it, and every non-exempt traveller needs individual cover. Exempt are Kenyan citizens and residents, citizens of East African Community states, holders of diplomatic, service and official passports, crew, and transit passengers who do not pass immigration. Nationals of African countries outside the East African Community who are exempt from the eTA still have to buy the insurance, unless they fall into one of those exempt groups.",
-        "On the eCitizen insurance portal you choose an insurer, review its offer and see a quote before checkout; Kenya publishes no fixed premium or cover limits in advance. Keep your own travel insurance as well, with medical evacuation cover if you go far from Nairobi; our [health and safety guide](kenya/health-and-safety-kenya) says what a safari trip needs."
+        "On the eCitizen insurance portal you choose an insurer, review its offer and see the price and cover in a quote before checkout, so you know the premium before you pay. Keep your own travel insurance as well, with medical evacuation cover if you go far from Nairobi; our [health and safety guide](kenya/health-and-safety-kenya) says what a safari trip needs."
       ]
     },
     {
@@ -75,7 +75,7 @@
       "title": "On arrival: health screening and the declaration form",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Since the Ebola case confirmed in Nairobi in October 2026, travellers arriving at Jomo Kenyatta International Airport in Nairobi and Moi International Airport in Mombasa pass a body-temperature scan. Passengers arriving from Uganda or the Democratic Republic of the Congo also complete an electronic traveller surveillance form. Travellers from Uganda, Ethiopia and the Democratic Republic of the Congo may face enhanced screening.",
+        "Because of the Ebola outbreak centred in the Democratic Republic of the Congo, which reached Nairobi with an imported case in October 2026, travellers arriving at Jomo Kenyatta International Airport in Nairobi and Moi International Airport in Mombasa pass a body-temperature scan. Passengers arriving from Uganda or the Democratic Republic of the Congo also complete Kenya's electronic traveller surveillance form before leaving the aircraft. Travellers from Uganda, Ethiopia and the Democratic Republic of the Congo may face enhanced screening. If your trip continues to another country, check that country's health rules for arrivals from Kenya before you go.",
         "Every passenger completes the Kenya Revenue Authority's passenger declaration form (Form F88) before arrival and hands it to customs. Answer yes, and use the red channel, if you carry cash or monetary instruments worth more than USD 10,000, goods worth USD 500 or more that will stay in Kenya, or filming equipment. Declare valuable electronics too.",
         "Passengers aged 18 and over may bring in, duty free: 1 litre of spirits or 2 litres of wine; perfumes and toiletries up to 1 litre in total, of which no more than 250 ml may be perfume; and up to 250 grams of cigarettes, cigars or tobacco. Temporary visitors for up to three months may also bring personal items they will take home and food and non-alcoholic drinks for their stay. Giving false information to customs is an offence."
       ]
@@ -185,14 +185,14 @@
     {
       "label": "Government of Canada · Kenya travel advice",
       "url": "https://travel.gc.ca/destinations/kenya",
-      "supports": "eTA instead of a visa; use the official site; eTA dates should match the planned stay; no eTA when transiting an airport without passing border controls; extension in person before the eTA expires; overstay penalties; yellow fever spot checks.",
-      "checkedOn": "2026-12-01"
+      "supports": "eTA instead of a visa; use the official site; eTA dates should match the planned stay; no eTA when transiting an airport without passing border controls; extension in person before the eTA expires; overstay penalties; yellow fever spot checks. Kenyan Ministry of Health confirmed an Ebola case in Nairobi linked to the outbreak in the Democratic Republic of the Congo, with further cases among contacts.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Auswärtiges Amt · Kenia: Reise- und Sicherheitshinweise",
       "url": "https://www.auswaertiges-amt.de/de/service/laender/kenia-node/keniasicherheit-208058",
-      "supports": "eTA application window; travel documents valid at entry for at least six months beyond the end of the stay; return or onward ticket; insurance rule; yellow fever from 12 months; Ebola screening; cash and electronics declaration; plastic bags; no special rules known for minors, a notarised English consent letter signed by the guardians recommended; banned imports.",
-      "checkedOn": "2026-12-01"
+      "supports": "eTA application window; travel documents valid at entry for at least six months beyond the end of the stay; return or onward ticket; insurance rule; yellow fever from 12 months; Ebola screening; cash and electronics declaration; plastic bags; no special rules known for minors, a notarised English consent letter signed by the guardians recommended; banned imports. Body-temperature screening of arrivals at Jomo Kenyatta and Mombasa airports; after a stay in Kenya, check the next country's entry conditions.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "France Diplomatie · Kenya, entrée et séjour",
@@ -283,6 +283,24 @@
       "url": "https://travelhealthpro.org.uk/country/220/tanzania",
       "supports": "Yellow fever certificate required from travellers over 1 year arriving from risk countries or after more than 12 hours' airport transit in one; mandatory Zanzibar Insurance Corporation travel insurance for visitors to Zanzibar.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Civil Aviation Authority · AIC 07/26, travel advisory on Ebola (PDF)",
+      "url": "https://kcaa.or.ke/sites/default/files/articles/documents/AIC.07.26.pdf",
+      "supports": "Published 21 May 2026: temperature screening of all travellers at points of entry; travellers originating from the Democratic Republic of the Congo or Uganda complete the Electronic Traveler Surveillance Form before disembarkation.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Embassy of the Republic of Kenya, Washington · eTA",
+      "url": "https://kenyaembassydc.org/eta/",
+      "supports": "The eTA is valid for travel within 90 days from the date of issuance; the duration of stay is determined at the point of entry.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Embassy of the Republic of Kenya, Vienna · Electronic Travel Authorisation",
+      "url": "https://kenyaembassyvienna.at/services/electronic-travel-authorisation-eta/",
+      "supports": "Once issued, the eTA is valid for 90 days and the visitor must enter within them; a visitor's pass may be extended for up to 90 days and a further 90, at most 180 days in total; the eTA remains valid for re-entry after a visit to another East African Community partner state, while travel outside these countries requires a new eTA.",
+      "checkedOn": "2026-12-02"
     }
   ],
   "review": {
@@ -302,6 +320,7 @@
     "entry-kenya-2",
     "entry-kenya-3",
     "entry-kenya-4",
-    "entry-kenya-5"
+    "entry-kenya-5",
+    "entry-kenya-6"
   ]
 }
