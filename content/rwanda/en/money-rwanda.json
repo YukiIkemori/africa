@@ -284,15 +284,15 @@
  "review": {
   "status": "drafted",
   "notes": [
-   "Round 2 (1 Dec): per-day costs quote rwanda-trip-cost's round-2 final totals (W5 'trip-cost final (round 2)' block in shared-facts: ten days, two sharing, all-in except the international flight; low season USD 4,830/5,520/6,560 pp, June-September 5,430/6,190/7,680 pp; October and mid-Dec-Feb about USD 990 for two either way). Internal figures, no external source; recheck if trip-cost changes.",
+   "Per-day season table recomputed from W5's 'trip-cost final (round 2)' block (unchanged on 2 Dec), ten days: low 4,830/5,520/6,560 pp = 480/550/660 a day; June-Sep 5,430/6,190/7,680 = 540/620/770; mid-Dec-Feb = June-Sep minus USD 495 pp (990 for two) = 490/570/720; October = low plus USD 495 pp = 530/600/710; rounded to 10. Internal figures; recheck if trip-cost changes.",
    "Francs table: RURA City of Kigali tariff (April 2026) and moto-taxi announcement (August 2022, the latest moto document on rura.rw) are scans read as page images; SipStack menu and MTN bundles read with readpage. No bottled-water price found on the SipStack menu, so a soft drink is used.",
-   "VAT: no RRA page with the rate was readable; the 18% figure and the lodge example were removed.",
    "No readable Airtel Money page (airtel.co.rw renders by script), so only MTN MoMo is described; Airtel named as the second network from Visit Rwanda's connectivity page.",
    "No official page gives a tipping figure for restaurant or lodge staff; said once in the guide.",
-   "Old-note rule written as 2009 or later (Germany); Canada says notes printed before 2006 are refused: kept here, not in copy.",
+   "Note rule uses entry-rwanda's wording (2009 onwards change most easily, Germany; pre-2006 dollars refused, Canada).",
    "Exchange rate from fxrates.bnr.rw behind bnr.rw/exchange-rate (1 Dec 2026: USD 1 = RWF 1,478.27).",
    "edition_lint flags 'MoMo' and 'DirectPay' as missing spaces: official names, kept.",
-   "No advisory line: nothing here routes a reader near the DRC border."
+   "No advisory line: nothing here routes a reader near the DRC border.",
+   "VAT caution cut (no RRA page readable). MoMo: MTN's MoMo page gives cash-in at agents and free deposits; no page explains visitor registration, so the guide says the wallet comes with an MTN SIM. Afrika Bite buffet price from its own site. Driver allowance USD 40 from Rwanda Car Rental."
   ]
  },
  "photos": [
