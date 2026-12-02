@@ -1,4 +1,4 @@
-# Tanzania English — paused state (2026-12-02 06:45 UTC)
+# Tanzania English — paused state (updated 2026-12-02 07:35 UTC)
 
 Paused on Yuki's instruction (one country at a time after the usage reset). Resume only when the coordinator says so.
 
@@ -32,3 +32,8 @@ Loop: blind score (score-brief.md, scorer never reads old scores) -> fixer (fix-
 Guides whose fixer was cut off may hold half-applied edits: rerun article_check and edition_lint, and restart the fix from the latest score file.
 
 Then: coordinator sweep (_coordinator-sweep.md), finish gate (article_check all, edition_lint, edition_lint --urls, build + validate, unit tests), edition log and handoff runbook, PR #10 body. No translation (Yuki, 2026-12-01).
+
+## Update 07:35 UTC (resumed 07:27, paused again at 07:28 on Yuki's instruction)
+Fix passes finished since 06:45 (need rescoring): best-time (r10 edits, photo 2 -> best-time-tanzania-5), food (r5), tanzania-trip-cost (r3; totals 5,090 / 7,270 / 14,400 for two), ngorongoro-crater (round-13 corrections; Karatu 1,770, rim 2,220 for two), where-to-stay (Ahadi on its own rates page).
+Stopped mid-pass (rerun checks, then redo from the latest score): arusha (r4), kilimanjaro (r7), tanzania-10-days (r2), tarangire (r4), safari (r12).
+All scorers were stopped before writing; no new score files. Rounds to run next: festivals r9, health r8, serengeti r9, transport r9, tanzania-7-days r4, stone town r7, beaches r8, money r10, solo r6, best-time r11, food r6, trip-cost r4, ngorongoro r6, where-to-stay r5.

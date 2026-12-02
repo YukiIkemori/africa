@@ -41,7 +41,7 @@
    "title": "Karatu and the parks: lunch on the crater road, picnics in the park",
    "paragraphs": [
     "In Karatu, on the road from Lake Manyara to the crater, Lilac Café sits on the main road next to Exim Bank and is open daily from 08:00 to 20:00. Lunch here is wali nyama, rice with a beef stew, with a samosa or a chapati on the side and a fresh juice or a beer; its menu, dated April 2025, prices them at TZS 12,000, TZS 2,000, TZS 8,000 and TZS 5,000.",
-    "Earlier on the same road, Mto wa Mbu lies among banana farms below the Rift Valley wall, and its community tourism enterprise serves lunch at a mama's home in the village, cooked by local women's groups, with vegan and vegetarian diets catered for; our [Tarangire and Lake Manyara guide](tanzania/tarangire-and-lake-manyara) explains how to book it.",
+    "Earlier on the same road, Mto wa Mbu lies among irrigated banana farms, and its community tourism enterprise serves lunch at a mama's home in the village, cooked by local women's groups, with vegan and vegetarian diets catered for; our [Tarangire and Lake Manyara guide](tanzania/tarangire-and-lake-manyara) explains how to book it.",
     "On the operator safaris priced in our [safari guide](tanzania/safari-tanzania), lunch on a game-drive day is a lunch box eaten at a suitable spot inside the park, with dinner at the lodge or camp. On the Ngorongoro Crater floor the lunch is a picnic too, because hot meals may be served there only under a permit from the Conservator."
    ],
    "asOf": "2026-12-02"
@@ -76,7 +76,7 @@
   {
    "title": "What a meal costs, from Arusha to Nungwi",
    "paragraphs": [
-    "A meal at the local restaurants in this guide costs about TZS 14,000 to 20,000 per person, or about USD 5 to 7.50, and a main course on a Stone Town hotel rooftop costs about three times as much. Worked examples from the menus cited here, at TZS 2,681 per US dollar:",
+    "A meal at the local restaurants in this guide costs about TZS 14,000 to 20,000 per person, or about USD 5 to 7.50; a hotel-rooftop lunch in Stone Town costs more. Worked examples from the menus cited here, at TZS 2,681 per US dollar:",
     "Lukmaan, Passing Show and the Forodhani stalls publish no prices. On safari, a full-board camp rate covers breakfast, lunch and dinner."
    ],
    "bullets": [
@@ -162,6 +162,12 @@
    "label": "Lilac Tanzania · home page",
    "url": "https://www.lilactanzania.com/",
    "supports": "Lilac's cafés in Karatu, including the one on the main road near Exim Bank, and its locally grown Karatu coffee.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Mto wa Mbu Cultural Tourism · Farm tour",
+   "url": "https://mtowambuculturaltourism.org/tour/farm-tour-1-4-hours/",
+   "supports": "The irrigated banana farms of Mto wa Mbu; the farm tour's visit to a Chagga family that makes banana beer.",
    "checkedOn": "2026-12-02"
   },
   {
@@ -342,26 +348,26 @@
  "food": [
   {
    "name": "Mishkaki",
-   "description": "Small pieces of beef or chicken threaded on thin skewers and chargrilled over charcoal, the grill-house staple of Arusha. Eat them hot from the skewer with chips or naan and a cup of karak chai.",
+   "description": "Small pieces of beef or chicken threaded on thin skewers and chargrilled over charcoal. Eat them hot from the skewer with a side of chips or naan and a cup of karak chai.",
    "whereToLook": "Kaka's Barbecue, Navrat Street, Arusha: beef TZS 10,000, chicken TZS 12,000.",
    "mealPlan": "Dinner on your first night in Arusha, before the safari.",
    "caution": "Closed on Mondays."
   },
   {
    "name": "Nyama choma (kuku choma)",
-   "description": "Meat roasted slowly over charcoal and ordered by the piece or the kilogram; kuku choma is the chicken version. Kaka's grills it by the half chicken, and you tear it apart by hand with the chips and kachumbari beside it.",
+   "description": "Meat roasted slowly over charcoal, the dish Tanzanians order by the kilogram; kuku choma is the chicken version. Kaka's grills it by the half chicken, a good size to share between two.",
    "whereToLook": "Kaka's Barbecue, Navrat Street, Arusha: half a choma chicken TZS 10,000.",
    "mealPlan": "Share it with the mishkaki at the same dinner."
   },
   {
    "name": "Ndizi nyama with ugali",
-   "description": "Green bananas stewed with meat until soft, the Chagga's everyday plate, served with a block of ugali. Tear off a piece of ugali, roll it, press a dent in it with your thumb and scoop up the stew.",
+   "description": "Green bananas stewed with meat until soft, the Chagga's everyday plate, served with ugali, the firm maize porridge you eat with your right hand.",
    "whereToLook": "The East Point Hotel's rooftop restaurant, Swahili Street, Moshi: TZS 15,000, with ugali, rice or chapati.",
    "mealPlan": "Lunch in Moshi before or after the climb, with Kilimanjaro in view on a clear day."
   },
   {
    "name": "Chipsi mayai",
-   "description": "Chips cooked into beaten eggs in a small pan until they set like an omelette, turned out onto a plate and eaten with chopped chilli, onion and pili pili sauce.",
+   "description": "The street-stall favourite: chips set in beaten egg in a small pan and turned out onto a plate. Add pili pili sauce and chopped chilli and onion.",
    "whereToLook": "The East Point Hotel's rooftop restaurant, Moshi, as chips yai: TZS 5,000.",
    "mealPlan": "A cheap lunch on the day you come down from the mountain."
   },
@@ -373,14 +379,14 @@
   },
   {
    "name": "Urojo (Zanzibar mix)",
-   "description": "A sour turmeric broth sharpened with mango or tamarind, poured over bhajia fritters, fried cassava, potato and boiled egg, with coconut chutney. It started as street food and is eaten from a bowl with a spoon.",
+   "description": "Zanzibar's own street-food soup: a sour turmeric broth with mango or tamarind, ladled into a bowl over bhajia fritters, fried cassava, potato and boiled egg, with coconut chutney.",
    "whereToLook": "The stalls of the Forodhani Gardens night market, Stone Town, from sunset.",
    "mealPlan": "A first bowl before the seafood grills.",
    "caution": "It comes with boiled egg and often meat, and hot chilli sauce goes on top; say if you want it without."
   },
   {
    "name": "Grilled octopus",
-   "description": "Octopus grilled until tender and served with rice, chips and salad, the plainest way to eat Zanzibar's catch.",
+   "description": "Octopus grilled and served with rice, chips and salad at a table beside Nungwi's fish market.",
    "whereToLook": "Fish Market Local Restaurant, beside the fish market in Nungwi: TZS 20,000.",
    "mealPlan": "Dinner on a beach night, with your own drinks.",
    "caution": "What is on the grill depends on the day's catch."

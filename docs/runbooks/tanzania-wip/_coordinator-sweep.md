@@ -25,6 +25,6 @@
 - (2026-12-02) Zanzibar Serena is at Kelele Square (OSM), not Mizingani Road: fix where-to-stay and hotels.md. Jozani distance: align zanzibar-beaches with stone-town figure.
 - (2026-12-02) Solo-female total now about USD 4,700 (Stone Town meals from Tea House menu).
 - (2026-12-02) Kilimanjaro all-in is now about USD 4,320 per climber / 8,650 for two (was 4,330/8,660): sweep money, first-trip, trip-cost, solo.
-- (2026-12-02) Festivals r7: add dated Stay22 boxes / calendar rows for the Zanzibar marathon (5-7 Feb 2027, Zanzibar) and Sauti za Busara (19-22 Mar 2027, Stone Town) in site/stay-boxes.json and site/calendar.json if the format supports it.
+- (2026-12-02) Festivals r7: add dated Stay22 boxes / calendar rows for the Kilimanjaro Marathon (5-7 Feb 2027, Moshi) and Sauti za Busara (19-22 Mar 2027, Stone Town) in site/stay-boxes.json and site/calendar.json if the format supports it.
 - (2026-12-02) Ahadi Lodge: arusha cites the hotel page with lower prices (USD 110-150) than hotels.md/where-to-stay (180/150): reconcile in where-to-stay after its r5 score. Kahawa House has no page of its own (arusha dropped it): check which source safari/solo/trip-cost use for USD 310.
 - (2026-12-02) where-to-stay + hotels.md + trip-cost: switch Ahadi Lodge to its own rates page (ahadilodge.com/rates) after where-to-stay r5 score.
