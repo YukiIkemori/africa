@@ -487,3 +487,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 392 pages, 0 indexable, and 22 overlays for each of the
   12 translated languages. The country remains hidden. The source queries above also apply to Czech.
 - Next language in delivery order: Hungarian (`hu`). Independent translation precheck and review are pending.
+
+## Stage: translated (Hungarian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Hungarian (`hu`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  146 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Hungarian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 46 WARNING**.
+  Warning candidates: 4 English words, 30 negation or limitation, 12 numeric forms. `translation_qa.py`: short 0, register 289,
+  other-language 0, identical across languages 0 in the Hungarian run. The Hungarian register scan candidates are proper names, codes and ordinary words with matching endings. Rephrased informal cross-references as formal address before the final run. Verified two-person and double-bed labels, per-person sharing, return fares, priority booking, neutral airport transfers, post-dark restrictions and regional and seasonal malaria advice.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 414 pages, 0 indexable, and 22 overlays for each of the
+  13 translated languages. The country remains hidden. The source queries above also apply to Hungarian.
+- Next language in delivery order: Romanian (`ro`). Independent translation precheck and review are pending.
