@@ -124,3 +124,32 @@ Kigali–Kinigi road transfer 2 h 30 (Visit Rwanda priced packages, March 2024) 
   - The 10% buffer stays "for drinks and extras"; do not say it covers the meals.
   - Recompute totals, per-day figures and the answer boxes; post the new trip-cost totals in the hand-back so money-rwanda and first-trip-rwanda can follow.
 Solo five-day all-in (W1, final after polish; supersedes earlier solo lines): alone with driver-guide about USD 4,770; each of two about USD 3,450 (= rwanda-5-days); alone by bus about USD 3,030; Kigali meals only (SipStack dinner RWF 14,000 day 1, Afrika Bite buffet lunch RWF 7,000 day 5); Musanze and road meals extra (no published prices); all include visa USD 50, MTN data, tips, +10% for drinks and extras; no low-season discount on this route. RURA diesel cap RWF 2,205/L and petrol RWF 2,303/L from 4 April 2026 (communiqué, image PDF) | https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Applicaple_pump_prices_and_Public_Transport_tariffs.pdf | W1
+
+## Coordinator rulings, round 7 (2026-12-02 evening, after the consistency audit `audit-consistency.md`)
+- **No pre-dawn chimpanzee start in any plan.** Nyungwe's chimpanzee tracking starts at 05:30, before sunrise (about
+  06:00), and reaching the trailhead means a vehicle on the NR6 forest road, which the edition's own advisory line says
+  to drive only in daylight. So: rwanda-9-days, rwanda-trip-cost and first-trip-rwanda (and any plan) drop chimpanzee
+  tracking and use daytime Uwinka activities instead (colobus walk and/or canopy walkway, USD 40 each per person,
+  started after sunrise); totals follow. Destination and practical guides (nyungwe, best-time, transport, money, solo,
+  where-to-stay) may still describe chimpanzee tracking and its USD 150 fee, but must state plainly once, at the booking:
+  the 05:30 start means driving the forest road before sunrise, which the advisory advice rules out, so the edition's
+  itineraries use the daytime walks. Never write that an operator or ranger "gets you there without driving in the dark".
+- **No arrival after dark.** A transfer day reaches its lodge before sunset (about 18:00; plan arrival by 17:00). No
+  morning activity before a long transfer if the drive would end after 17:00 (volcanoes day 4: caves then ~310 km to
+  Nyungwe is not allowed).
+- **Uwinka** is in Nyamasheke District, Western Province (OSM locality Uwinka, Rangiro; Nominatim 2 Dec 2026). Health's
+  review note "Nyamagabe, Southern Province" is wrong; reader wording "Western Province, on the Lake Kivu side" stays.
+- **Drive times (one wording everywhere):** Kigali centre–Kinigi about 105 km, about two and a half hours (Visit Rwanda
+  priced packages); Musanze–Kinigi 13 km; MGVL about 6 km, about 10 minutes from the park office; Kigali (City Tower /
+  memorial)–Ruzizi 109 km, Ruzizi about 6 km inside the south gate; Musanze caves about 4 km west of Musanze centre,
+  so about 17 km from Kinigi (check on OSM/OSRM before writing).
+- **Every activity the plan uses is in its total** (boat trip USD 35 pp, night drive USD 40 pp where the plan has it).
+- **Lunches on road days:** follow the lodge's own rate sheet: if the full-board rate states a packed lunch, it is in;
+  otherwise the lunch is out under the meal ruling. rwanda-9-days and rwanda-trip-cost must say the same.
+- **Labels (Kenya acceptance lesson):** each reseller or operator rate names whose rate it is in the prose (African Spice
+  Safaris, Visit Rwanda priced packages (2024), KAYAK route page, UN hotel list...), once per guide where first used; a
+  2026 rate used for a 2027 trip says "2026 rate" once. VAT only where the page states it.
+- **Low-season permit condition** always in full where given: two paid nights in Akagera and/or Nyungwe (or one in
+  each, consecutive) plus one paid activity there; a September date pays USD 1,500.
+- **Uwinka campsite:** USD 50 per person plus the USD 15 per person camping fee, so USD 130 for two, as nyungwe and
+  trip-cost give.
