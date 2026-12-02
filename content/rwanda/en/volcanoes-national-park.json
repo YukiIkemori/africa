@@ -195,7 +195,7 @@
           "address": "Opposite the Musanze District headquarters, Musanze, Rwanda",
           "band": "budget",
           "note": "A volcanic-stone hotel from the 1950s in the town centre, where Dian Fossey stayed on visits down from Karisoke.",
-          "rate": "About USD 80 a night for a twin room with breakfast (Karibu Rwanda directory listing)"
+          "rate": "No dated rate is published; ask the hotel for a quote."
         },
         {
           "name": "La Palme Hotel",
@@ -419,7 +419,7 @@
     {
       "label": "Karibu Rwanda · Muhabura Hotel, Musanze",
       "url": "https://kariburwanda.com/directory/accommodation-in-rwanda/rwanda-hotels/muhabura-hotel-musanze",
-      "supports": "Twin room USD 80 with breakfast; built 1954-1956 of volcanic stone; Dian Fossey stayed in room 12.",
+      "supports": "Built 1954-1956 of volcanic stone; Dian Fossey stayed in room 12.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -500,10 +500,11 @@
       "Musanze caves: RDB's caves page says visits start at 07:00 from 'the Park Headquarters in Musanze' but also calls it an afternoon add-on; covered in the musanze guide.",
       "edition_lint --urls (2026-12-01): kariburwanda.com answered 406 to the lint's client (bot protection); tools/readpage.py read the page the same day.",
       "No independent blind score was run by the writer (no worker available in this session); the guide was reread against rules section 14 and the four finish-gate questions. The acceptor should score it with briefs/editor.md.",
-      "Lodge rates for Mountain Gorilla View Lodge, Amakoro Songa Lodge and Five Volcanoes come from the African Spice Safaris operator rate tables (hotels' own sites not read for rates); the tables list 2026 to early-2027 periods only, so the guide quotes 2026 ranges; 2027 low-season rates were not listed on 1 December 2026. Hotel Muhabura's rate is from the Karibu Rwanda directory (undated listing). Kinigi Guest House was dropped from the box: no published rate (W7's hotels.json also has none).",
+      "Lodge rates for Mountain Gorilla View Lodge, Amakoro Songa Lodge and Five Volcanoes come from the African Spice Safaris operator rate tables (hotels' own sites not read for rates); the tables list 2026 to early-2027 periods only, so the guide quotes 2026 ranges; 2027 low-season rates were not listed on 1 December 2026. Hotel Muhabura carries no rate: the Karibu Rwanda listing is undated and is used for the hotel's history only. Kinigi Guest House was dropped from the box: no published rate (W7's hotels.json also has none).",
       "Round 1 fixes (2026-12-01, score 8.4): one Kigali–Kinigi planning time (2.5 h; 90 min is Kigali–Musanze); 105 km from central Kigali (OSRM, Kigali City Tower, as first-trip and transport) and 117 km from the airport; driver USD 350/day on its March 2024 basis; cost paragraph for two (about USD 5,600, about USD 4,700 with the discount); trek-morning paragraph (clothing, gear hire from the Bisoke page, porters, tipping); hotel rates moved to current and year-end periods; source-as-subject sentences rewritten (attribution kept for advisories, 'most difficult climb' and the tipping guide); caves priced on day 4 (07:00 start, so moved off the gorilla afternoon); Sabyinyo 12 / Gahinga 15 in the children FAQ. No Musanze restaurant page names dishes (Lonely Planet POI pages redirect, aggregators not used); La Palme Hotel's restaurant is named from its own site for local cooking only.",
       "Round 3 fixes (2026-12-01, score 8.3): edition decisions applied (13 km; MGVL about USD 350 for two full board; Sabyinyo; porter charge unpublished, stated once; discount sentence as given). All-in for two about USD 6,300 = 3,000 permits + 200 golden monkeys + 1,050 MGVL (3 nights) + 1,400 driver (4 days) + tips 40 driver + 20 trek guides + 8 porters = 5,718, plus 10% buffer. Gorilla hour paragraph from the RDB permit page (7 m, low voice, no flash, illness, no refund for no-show). Drive time rewritten as a condition. Hotel 'not yet listed' wording removed; Amakoro and Five Volcanoes given as 2026 ranges. Golden monkeys: portal wording used; no page read gives the time allowed with the troop, so none is stated. Food box: tea dropped, matoke renamed ibitoki, ibishyimbo added; real places named are La Palme Hotel's restaurant (own site, local cooking) and the Musanze Agri Market (Gorilla Highlands Experts page, August 2025). No Musanze restaurant page names a dish; Lonely Planet place pages redirect and review aggregators were not used.",
-      "Round 4 polish (2026-12-02, score 8.5): budget adds the driver's room and meals (USD 40 a day x 4, rwanda-trip-cost basis from rwandacarrental.com) and two cave permits (USD 100): 5,718 + 160 + 100 = 5,978 x 1.1 = 6,575.8, about USD 6,580; discount sentence in section 2 uses the exact round-3 rule; Amakoro plus code (Trip.com, read 1 Dec 2026) and seasonal wording, Five Volcanoes seasonal wording, La Palme dated; 'Rwandan francs (RWF)' at first mention, fare as subject; golden monkeys: gorilla comparison dropped, Gishwati added (Visit Rwanda primate page); Karisimbi in the children FAQ; 'check your own government's advice' line added; airport address per the coordinator's ruling."
+      "Round 4 polish (2026-12-02, score 8.5): budget adds the driver's room and meals (USD 40 a day x 4, rwanda-trip-cost basis from rwandacarrental.com) and two cave permits (USD 100): 5,718 + 160 + 100 = 5,978 x 1.1 = 6,575.8, about USD 6,580; discount sentence in section 2 uses the exact round-3 rule; Amakoro plus code (Trip.com, read 1 Dec 2026) and seasonal wording, Five Volcanoes seasonal wording, La Palme dated; 'Rwandan francs (RWF)' at first mention, fare as subject; golden monkeys: gorilla comparison dropped, Gishwati added (Visit Rwanda primate page); Karisimbi in the children FAQ; 'check your own government's advice' line added; airport address per the coordinator's ruling.",
+      "Consistency (2026-12-02, W7 ruling in shared-facts): Hotel Muhabura's undated USD 80 (Karibu Rwanda) removed from text, box and source summary; box uses where-to-stay's 'No dated rate is published; ask the hotel for a quote.' No budget or plan in this guide used it, so no arithmetic changed."
     ]
   }
 }
