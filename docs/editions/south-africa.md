@@ -269,3 +269,28 @@ Three findings, all accepted:
   from the rest camp, not a continuation of the suspension-bridge walk. SANParks stays blocked, so no length or time
   beyond South African Tourism's 3 km is given.
 Translations start from the merge commit of this follow-up instead of `150c3aa`.
+
+## Stage: translated (German) — 2026-12-03
+
+- Reviewed English baseline on `main`: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`.
+- Translation branch: `codex/south-africa-translation`.
+- German (`de`): all 22 guides and the country page, 4,282 stable IDs. The country description is 157
+  characters. All 22 overlays are stamped `translated`. German labels were added to the three area
+  maps and the airport labels on the ten-day route map.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 116 WARNING**. The
+  warnings are 62 number-form candidates (including repeated years at range boundaries, written-out
+  quantities and unit or time formatting), 46 negation or limitation candidates, and eight English-word
+  candidates. `translation_qa.py`: short 0, register 0, other-language 4 (two cited English titles
+  and two German strings classified as another language), identical across languages 0 in the German run.
+- Booking and safety terminology checked for German: advisory scope, admission tickets, shared-room
+  prices per person, return fares, booking priority, decimals, times, deadlines, nights, airport-transfer
+  direction, daylight travel, walking in parks and malaria seasons and areas.
+- Local build and validation passed: 150 pages, 0 indexable, and 22 German overlays. South Africa
+  remains hidden and the publication policy is unchanged.
+- English copy queries for a later source update: the yellow-fever age in the entry body and source 8;
+  the Gautrain sequence vs the transport photo 4 caption; the six to nine vs seven to nine Wine Tram
+  stops; the Hermanus cliff path at about 12 km vs 11 km; the Drakensberg source notes on the Sani tour
+  child rate, ladder lengths and Game Pass walk duration; the Robberg fee in the costs photo 4 caption
+  vs its table; and Kruger's 31 November date in source 33 and 47 km vs 46 km for Skukuza–Lower Sabie.
+  The translations follow the source where these figures differ.
+- Next language in delivery order: French (`fr`). Independent translation precheck and review are pending.

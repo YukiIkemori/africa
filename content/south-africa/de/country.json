@@ -1,0 +1,43 @@
+{
+ "title": "Südafrika-Reiseführer: Kapstadt, Garden Route und Kruger",
+ "description": "Planen Sie Kapstadt, die Weinregionen, die Garden Route, eine Kruger-Safari oder beides. Mit Tipps zu Einreise, Autofahren, Kosten, Reisezeit und Sicherheit.",
+ "heading": "Südafrika",
+ "intro": "Die meisten ersten Südafrikareisen verbinden zwei sehr unterschiedliche Gegenden: Kapstadt mit dem Tafelberg über der Stadt und den Weintälern eine Stunde landeinwärts, und die Buschlandschaft des Kruger-Nationalparks im Nordosten, wo der Tag vor Sonnenaufgang am Parktor beginnt. Ein Inlandsflug verbindet beide in etwa zwei Stunden. Entscheiden Sie, welche der beiden Gegenden Sie besuchen möchten, oder ob es beide sein sollen. Stimmen Sie darauf die Übernachtungen, den Mietwagen und die Reisezeit ab.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kapstadt und das Westkap",
+   "intro": "Kapstadt, die Weintäler von Stellenbosch und Franschhoek, die Walsaison in Hermanus und die Fahrt auf der Garden Route ostwärts nach Knysna und Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger und die Panorama Route",
+   "intro": "Johannesburg als Ausgangspunkt, Restcamps und private Wildreservate am Kruger-Nationalpark und die Aussichtspunkte über der Schlucht an der Panorama Route unterwegs."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban und KwaZulu-Natal",
+   "intro": "Durbans Strandpromenade und indische Küche sowie die Basaltwände und Wanderwege der uKhahlamba-Drakensberge."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Welche Orte sich verbinden lassen",
+   "description": "Wählen Sie zwischen der Kapregion, dem Buschland rund um Kruger und den Bergen von KwaZulu-Natal. Dazu finden Sie jeweils einen passenden Ausgangspunkt und die nötige Fahrstrecke."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Was Sie vor der Buchung klären sollten",
+   "description": "Klären Sie Einreise, Geld, Reisezeit, Autofahren und Sicherheit sowie die Kosten einer zehntägigen Reise zu zweit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Folgen Sie der Route von Nacht zu Nacht",
+   "description": "Zehn Tage ab Kapstadt entlang der Garden Route oder vierzehn Tage mit einem Flug zum Kruger-Nationalpark."
+  }
+ ]
+}

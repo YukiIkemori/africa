@@ -36,6 +36,7 @@
     {
       "id": "cpt",
       "name": "Cape Town airport",
+      "names": {"de": "Flughafen Kapstadt"},
       "at": [
         18.60211,
         -33.97185
@@ -99,6 +100,7 @@
     {
       "id": "grj",
       "name": "George Airport",
+      "names": {"de": "Flughafen George"},
       "at": [
         22.37536,
         -34.00507
