@@ -4,10 +4,10 @@
   "region": "",
   "name": "Getting around Kenya",
   "title": "Getting around Kenya: safari flights, the SGR train and road transfers",
-  "description": "Safari flights from Wilson to the Mara and Diani, the Madaraka Express to Mombasa from KES 1,500, and the road transfers and taxis worth booking.",
-  "intro": "Kenya is bigger and slower on the ground than the map suggests. A morning flight puts you on a Mara airstrip in 30 to 60 minutes, while the road to the same reserve takes most of a day, and the train to the coast spends five to six hours crossing the Tsavo plains, in full daylight if you take the 08:00. Pick the mode for each leg, then book the seat that matters first: the light-aircraft flight in high season, the train as soon as your dates are fixed.",
-  "answer": "Fly to the parks, ride the train to the coast, and keep the road for daylight transfers with a licensed driver-guide. A Wilson–Mara flight reaches the first airstrip in 30 to 60 minutes and costs **USD 200 plus a USD 20 surcharge** one way on Mombasa Air Safari; bags go in soft holdalls, **15 kg** each on AirKenya. The Madaraka Express from Nairobi to Mombasa costs **KES 1,500** in Economy and **KES 4,500** in First Class one way, three times a day; book it up to 60 days ahead and pay with M-Pesa. For Diani, Safarilink flies Wilson to Ukunda twice a day.",
-  "duration": "Plan each leg when you book your nights",
+  "description": "Safari flights from Wilson to the Mara and the coast, the Madaraka Express to Mombasa from KES 1,500, and the road transfers and taxis worth booking.",
+  "intro": "Kenya is bigger and slower on the ground than the map suggests. A morning flight puts you on a Mara airstrip in about an hour, while the road to the same reserve takes most of a day, and the train to the coast spends about six hours crossing the Tsavo plains, by day if you take the 08:00. Pick the mode for each leg, then book the seat that matters first: the light-aircraft flight in high season, the train as soon as your dates are fixed.",
+  "answer": "Fly to the parks, ride the train to the coast, and keep the road for daylight transfers with a licensed driver-guide. Safari flights leave from Wilson Airport, not from Jomo Kenyatta International (JKIA) where long-haul flights land: the two are about 17 km apart, so allow for the drive, rush-hour traffic and the 60-minute check-in. Mombasa Air Safari flies Wilson to the Mara in about an hour for **USD 200 plus a USD 20 surcharge** one way, with 15 kg per passenger in soft bags. The Madaraka Express from Nairobi to Mombasa costs **KES 1,500** in Economy one way; book it up to 60 days ahead and pay with M-Pesa.",
+  "duration": "Flights of 35 minutes to 2 hours 15 minutes; the train 5 hours 18 minutes to 6 hours 10 minutes; the Mara road about 5.5 to 6 hours",
   "base": "Nairobi: Wilson Airport for the parks, Nairobi Terminus for the coast",
   "season": "All year. The long rains of March to May (heaviest in April, and in May on the coast) and the short rains from October can make park and minor roads impassable; the AirKenya timetable below runs to 31 December 2026.",
   "searchIntent": "Choose between safari flights from Wilson Airport, coast flights to Diani and Malindi, the Madaraka Express train from Nairobi to Mombasa, road transfers, matatus and taxis in Kenya, with times, fares and baggage rules.",
@@ -23,30 +23,33 @@
   "sections": [
     {
       "title": "Which mode for which route",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
         "Most trips are built from three legs: Nairobi to the parks, game drives inside them with a driver-guide, and a train or a flight to the coast. The table sets out the choices on the routes people ask about most.",
-        "| Route and mode | Journey time | One-way fare | Who it suits |\n|---|---|---|---|\n| Wilson to the Mara, scheduled flight | 30 to 45 minutes to the first airstrip on AirKenya, 1 hour on Mombasa Air Safari | USD 200 plus a USD 20 surcharge on Mombasa Air Safari | Anyone with limited days; camps meet the plane |\n| Nairobi to the Mara by road with a driver-guide | About 220 km to the Sekenani Gate; 5 to 6 hours with stops | USD 250 to 275 a day per 4x4 Land Cruiser, or USD 80 a day each for two sharing a safari van | Smaller budgets, and travellers who want the Rift Valley views |\n| Nairobi to Amboseli | 35 minutes by air; 1 hour 27 minutes by train to Emali, then a lodge transfer; about 215 km by road | USD 190 plus USD 20 by air; KES 390 in Economy to Emali | Train: a cheap, scenic start; air: the most time in the park |\n| Nairobi to Mombasa, Madaraka Express | 5 hours 18 minutes to 6 hours, by service | KES 1,500 Economy, KES 4,500 First Class, KES 12,000 Premium | Anyone with a day to give to the journey |\n| Wilson to Diani (Ukunda), Safarilink | 1 hour 10 minutes to 1 hour 15 minutes, twice a day | From USD 121, typically USD 123 to 245, on a comparison site | Beach stays with few days to spare |\n| The Mara to the coast, Mombasa Air Safari | 11:30 to 13:45, daily | USD 420 plus a USD 35 surcharge | Safari, then beach, without going back to Nairobi |",
-        "The rule of thumb: fly when the leg would cost you a day of the holiday, take the train when the journey can be part of it, and drive only with a licensed driver-guide, in daylight."
+        "| Route and mode | Journey time | One-way fare | Who it suits |\n|---|---|---|---|\n| Wilson to the Mara, scheduled flight | 30 to 45 minutes to the first airstrip on AirKenya; about 1 hour on Mombasa Air Safari and Safarilink | USD 200 plus a USD 20 surcharge on Mombasa Air Safari; USD 260 before taxes on Safarilink | Anyone with limited days |\n| Nairobi to the Mara by road with a driver-guide | About 220 km to the Sekenani Gate; about 5.5 to 6 hours with stops | Masai Mara Travel lists USD 250 to 275 a day per 4x4 Land Cruiser, or USD 80 a day each for two sharing a safari van | Travellers who want the Rift Valley views on the way |\n| Nairobi to Amboseli | 35 minutes by air; 1 hour 27 minutes by train to Emali, then about 90 km by lodge transfer (allow about 2 hours 30 minutes); about 215 km by road, 4 to 5 hours | USD 190 plus USD 20 by air; KES 390 in Economy to Emali | Train: a cheap, scenic start; air: the most time in the park |\n| Nairobi to Nanyuki, for Ol Pejeta | 1 hour by air; about 195 km by road, allow about 3 hours; Friday train from Nairobi Central 09:00 to 16:49 | USD 205 before taxes on Safarilink; KES 400 Economy or KES 1,000 First Class by train | Laikipia stays; the train suits a weekend |\n| Nairobi to Samburu | About 1 to 1.5 hours by air, depending on stops; about 298 km by road through Nanyuki and Isiolo, allow 5 to 6 hours | USD 289 before taxes on Safarilink (USD 473 return) | Northern reserves; the road suits a combined Laikipia trip |\n| Nairobi to Lake Naivasha | About 87 km by road; allow about 2 hours 30 minutes from central Nairobi | By car with your lodge or operator | A first or last night near Nairobi |\n| Lake Naivasha to the Mara | About 211 km by road to the Sekenani Gate; allow about 5 hours with stops | By car with your operator | Road safaris that link the lake and the reserve |\n| Nairobi to Mombasa, Madaraka Express | 5 hours 30 minutes to 6 hours | KES 1,500 Economy, KES 4,500 First Class, KES 12,000 Premium | Anyone with a day to give to the journey |\n| Mombasa to Nairobi, Madaraka Express | 5 hours 18 minutes to 6 hours 10 minutes | KES 1,500 Economy, KES 4,500 First Class, KES 12,000 Premium | The same, northbound |\n| JKIA to Mombasa, Jambojet or Kenya Airways | About 1 hour 10 minutes, several flights a day | Typically about USD 60 to 95 | Coast-only trips flying in and out of JKIA |\n| Mombasa Terminus to Diani by car | About 49 km by the Dongo Kundu bypass; allow about 1 hour 30 minutes | From USD 50 per car (Airports Taxi Transfers) | Train travellers heading south |\n| Wilson to Diani (Ukunda), Safarilink | 1 hour 10 minutes to 1 hour 15 minutes, twice a day | USD 215 before taxes (USD 350 return) | Beach stays with few days to spare |\n| Wilson to Malindi, for Watamu, Safarilink | 1 hour 15 minutes, daily | USD 215 before taxes (USD 350 return) | Watamu stays |\n| The Mara to the coast, without Nairobi | 2 hours 15 minutes on Mombasa Air Safari, daily; 1 hour 50 minutes on Safarilink in the high season | USD 420 plus a USD 35 surcharge (Mombasa Air Safari); USD 435 before taxes (Safarilink) | Safari, then beach |",
+        "The rule of thumb: fly when the leg would cost you a day of the holiday, take the train when the journey can be part of it, and keep the road for the shorter legs and the landscapes you want to see."
       ]
     },
     {
       "title": "Safari flights from Wilson Airport",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
-        "Wilson Airport is Nairobi's second airport, a field of small propeller aircraft built for flights to the parks and the coast, and a separate airfield from Jomo Kenyatta International (JKIA), where long-haul flights land. The two are 17.4 km apart by road, about 27 minutes in light traffic, and a private car between them costs from USD 24.52 per vehicle on a transfer company's site. Mombasa Road is very busy at rush hour and a vehicle security check outside JKIA adds time, so for a same-day connection add the drive, the traffic and the 60-minute check-in at Wilson to the time it takes to clear arrivals.",
-        "AirKenya Express has its own terminal at Wilson. Its 2026 timetable, valid to 31 December 2026, lists a daily flight to Amboseli at 07:30, arriving 08:05, and Maasai Mara flights at 07:30, 10:30 and 14:15 whose first stop is reached at 08:00, 11:10 and 15:00. A Mara flight can call at several airstrips, so the times shown are for the first stop; the airline's own list covers nine strips, among them Olkiombo, Musiara, Keekorok, Mara North and Mara Serena. Mara flights back to Wilson leave at 08:05, 11:15 and 15:10 and land at 09:35, 13:00 and 16:30. One morning flight at 09:45 serves Nanyuki, Lewa Downs, Loisaba, Meru and Samburu. A flight operates with at least two passengers, and check-in at Wilson closes 60 minutes before departure.",
-        "Mombasa Air Safari flies Wilson to the Mara every day at 10:00 and 14:15, about an hour to the first strip, with flights back at 11:15 and 15:30, and Wilson to Amboseli at 07:30, landing at 08:05. Its 2026 fares are USD 200 plus a USD 20 fuel surcharge one way to the Mara (USD 370 plus USD 40 return) and USD 190 plus USD 20 to Amboseli (USD 340 plus USD 40 return). Safarilink, the third Wilson airline, flies to the Mara, Amboseli, Samburu, Nanyuki, Lewa Downs, Loisaba, Naivasha and Tsavo West, as well as to the coast.",
-        "Pack in a soft bag. AirKenya allows **15 kg** per passenger in soft-sided bags on every service, hand luggage included; as a guideline a checked bag measures about 60 by 45 by 33 cm, and carry-on items stay under 5 kg within the 15 kg. Excess baggage costs USD 5 a kilo and is carried only if the aircraft has room, and a bundle of 5 kg (USD 30) or 10 kg (USD 50) can be bought in advance. Leave the hard suitcase at your Nairobi hotel; AirKenya also offers free storage for return passengers."
+        "Wilson Airport is Nairobi's second airport, a field of small propeller aircraft built for flights to the parks and the coast, and a separate airfield from Jomo Kenyatta International (JKIA), where long-haul flights land. The two are about 17 km apart by road, about 27 minutes in light traffic, and Airports Taxi Transfers lists a private car between them from USD 25 per vehicle. Mombasa Road is very busy at rush hour and a vehicle security check outside JKIA adds time, so for a same-day connection add the drive, the traffic and the 60-minute check-in at Wilson to the time it takes to clear arrivals.",
+        "The flight itself is part of the safari. The workhorse is a single-engine turboprop such as the Cessna Grand Caravan, which seats up to 13 behind large windows, carries no cabin attendant and is built to land on short bush runways. A Mara flight drops and collects guests at several airstrips, up to four on one run, so your landing may be the second or third; if your camp's rate includes airstrip transfers, its driver-guide meets the plane at the strip.",
+        "Three airlines fly from Wilson to the parks on the 2026 timetables, valid to 31 December 2026. AirKenya, with its own terminal at Wilson, reaches its first Mara strip fastest; Mombasa Air Safari has the lowest published Mara fare; Safarilink flies to the most places, including Samburu and the coast.",
+        "| Airline | Route | Departures and flight time | One-way fare | Bags |\n|---|---|---|---|---|\n| AirKenya | Wilson–Maasai Mara | 07:30, 10:30, 14:15; first strip in 30 to 45 minutes; back 08:05, 11:15, 15:10 | Quoted at booking | 15 kg in soft bags, hand luggage included |\n| AirKenya | Wilson–Amboseli | 07:30, landing 08:05 | Quoted at booking | 15 kg in soft bags |\n| AirKenya | Wilson–Nanyuki, Lewa Downs, Loisaba, Meru, Samburu | 09:45, shown landing 10:45 at each strip | Quoted at booking | 15 kg in soft bags |\n| Mombasa Air Safari | Wilson–Maasai Mara | 10:00 and 14:15, about 1 hour; back 11:15 and 15:30 | USD 200 plus USD 20 surcharge (return USD 370 plus 40) | 15 kg in soft bags, hand luggage and cameras included |\n| Mombasa Air Safari | Wilson–Amboseli | 07:30, landing 08:05 | USD 190 plus USD 20 (return USD 340 plus 40) | 15 kg in soft bags |\n| Safarilink | Wilson–Maasai Mara | 07:15, 10:00, 14:15, about 1 hour | USD 260 before taxes (return USD 425) | 15 kg in soft bags, hand luggage included |\n| Safarilink | Wilson–Amboseli | 07:15 and 14:00 | USD 205 before taxes | 15 kg in soft bags |\n| Safarilink | Wilson–Samburu | 08:00 and 10:20, about 1 to 1.5 hours with stops | USD 289 before taxes (return USD 473) | 15 kg in soft bags |",
+        "AirKenya serves nine Mara strips, among them Olkiombo, Musiara, Keekorok, Mara North and Mara Serena, and its flights back land at Wilson at 09:35, 13:00 and 16:30; later stops on a multi-strip run take up to about an hour. Every airline needs at least two passengers for a flight to operate. Safarilink adds taxes at booking, sells non-refundable tickets and charges children aged 2 to 11 three quarters of the adult fare; it also flies to Nanyuki for USD 205, Lewa Downs, Loisaba, Naivasha and Tsavo West.",
+        "Pack in a soft bag. All three airlines allow **15 kg** per passenger on safari routes, hand luggage and cameras included, in soft-sided bags; Safarilink raises this to 20 kg on its coast routes. As a guideline a bag measures no more than about 60 by 45 by 30 cm. Excess baggage flies only if the aircraft has room: AirKenya charges USD 5 a kilo and sells a 5 kg (USD 30) or 10 kg (USD 50) bundle in advance, and on Safarilink a 10 kg advance bundle costs USD 50. Leave the hard suitcase at your Nairobi hotel; AirKenya also stores luggage free for return passengers."
       ]
     },
     {
       "title": "Flights to the coast: Diani, Malindi and Mombasa",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
-        "Safarilink flies from Wilson to Ukunda airstrip, also called Diani Beach Airport, twice a day. The morning flight leaves at 09:45 and lands at 10:55, the afternoon flight leaves at 14:00 and lands at 15:15, and the flights back leave Ukunda at 11:10 (landing at Wilson at 12:50) and 15:30 (landing at 16:45). A comparison site lists the route from USD 121 one way, typically USD 123 to 245. The strip lies just inland from Diani Beach, a few minutes by taxi from the beach hotels.",
-        "For Watamu, Safarilink flies to Malindi every day, leaving Wilson at 13:50 and landing at 16:00 after a stop at Lamu, and returning at 16:25 to land at Wilson at 17:30; Mombasa is on its route list too. From Jomo Kenyatta International, Jambojet flies jets to Mombasa and Malindi and Kenya Airways flies to Mombasa, each sold on the airline's own site.",
-        "Mombasa Air Safari links the parks with the coast without a return to Nairobi. A daily flight leaves the Mara at 11:30 and reaches the coast (Mombasa, Diani or Malindi) at 13:45, for USD 420 plus a USD 35 surcharge one way, and Amboseli to the coast costs USD 295 plus USD 20, leaving at 12:45; Malindi is served when at least four passengers book. The same airline hops from Mombasa to Ukunda at 07:30, landing at 07:45, for USD 35 plus USD 5 one way."
+        "Safarilink flies from Wilson to Ukunda airstrip, also called Diani Beach Airport, twice a day. The morning flight leaves at 09:45 and lands at 10:55, the afternoon flight leaves at 14:00 and lands at 15:15, and the flights back leave Ukunda at 11:10 (landing at Wilson at 12:50) and 15:30 (landing at 16:45); extra flights are added in the high season. The fare is USD 215 one way or USD 350 return before taxes, the same in every season, and the coast allowance is 20 kg. The strip lies just inland from Diani Beach, about 3 km by road from the beach hotels.",
+        "For Watamu, Safarilink flies to Malindi every day, leaving Wilson at 14:00 and landing at 15:15, and returning from Malindi at 18:00 to land at Wilson at 19:15; between the two, the aircraft hops on to Lamu and back. The fare is USD 215 one way before taxes. Mombasa is on its route list too, at 06:45 and 14:00 from Wilson for the same fare.",
+        "Travellers flying in and out of JKIA can reach the coast without crossing to Wilson. Jambojet and Kenya Airways fly from JKIA to Mombasa several times a day in about 1 hour 10 minutes, with one-way fares typically about USD 60 to 95, and Jambojet and Skyward fly from JKIA to Malindi, Skyward every day at 09:45.",
+        "Mombasa Air Safari links the parks with the coast without a return to Nairobi. A daily flight leaves the Mara at 11:30 and reaches the coast (Mombasa, Diani or Malindi) at 13:45, for USD 420 plus a USD 35 surcharge one way, and Amboseli to the coast costs USD 295 plus USD 20, leaving at 12:45; Malindi is served when at least four passengers book. In the high season Safarilink flies the Mara to Diani or Mombasa at 11:00, landing at 12:50, for USD 435 before taxes. Mombasa Air Safari also hops from Mombasa to Ukunda at 07:30, landing at 07:45, for USD 35 plus USD 5 one way."
       ]
     },
     {
@@ -56,7 +59,7 @@
         "The Madaraka Express is Kenya Railways' standard-gauge train between Nairobi Terminus and Mombasa Terminus, and on the day services the journey is part of the holiday. The line runs through Tsavo National Park around Mtito Andei and Voi: on the 08:00 Inter-County from Nairobi that stretch falls between 10:50 and 12:02, in full daylight, with open bush outside and, with luck, wildlife from the window, so keep to your seat by the glass. The 15:00 Express reaches Voi at 18:48, late in the day, and the 22:00 Night Train crosses Tsavo in the dark.",
         "All three classes ride the same train. Economy has well-ventilated coaches with assigned seats, and caterers come through the carriages with meals and drinks to buy. First Class gives wider seats, more legroom, a calmer coach and free access to the dining car, where you pay for what you eat. Premium is a quiet lounge coach with deep, fully reclining and rotating seats, Wi-Fi and a meal included: breakfast on the Inter-County, a full meal on the afternoon and night trains.",
         "| Service | Leaves Nairobi | Arrives Mombasa | Leaves Mombasa | Arrives Nairobi | Stops |\n|---|---|---|---|---|---|\n| Inter-County | 08:00 | 14:00 | 08:00 | 14:10 | Athi River, Emali, Kibwezi, Mtito Andei, Voi, Miasenyi, Mariakani |\n| Express | 15:00 | 20:30 | 15:00 | 20:18 | Voi only |\n| Night Train | 22:00 | 03:55 | 22:00 | 03:55 | Voi only |",
-        "That makes the Inter-County about 6 hours, the Express 5 hours 30 minutes towards Mombasa and 5 hours 18 minutes towards Nairobi, and the Night Train 5 hours 55 minutes. From Nairobi the Inter-County reaches Emali at 09:27 and Voi at 12:02; from Mombasa it reaches Voi at 09:49. Take the 08:00 for the best light; the Express arrives in Mombasa after dark.",
+        "From Nairobi, the Inter-County takes 6 hours, the Express 5 hours 30 minutes and the Night Train 5 hours 55 minutes. Towards Nairobi the Express is quicker at 5 hours 18 minutes, the Night Train again 5 hours 55 minutes and the 08:00 Inter-County 6 hours 10 minutes. From Nairobi the Inter-County reaches Emali at 09:27 and Voi at 12:02; from Mombasa it reaches Voi at 09:49. Take the 08:00 for the best light; the Express arrives in Mombasa after dark.",
         "One-way fares from Nairobi:",
         "| To | Economy | First Class | Premium |\n|---|---|---|---|\n| Mombasa | KES 1,500 (return KES 3,000) | KES 4,500 (return KES 9,000) | KES 12,000 (return KES 20,000) |\n| Voi, the usual stop for Tsavo | KES 1,050 | KES 3,200 | KES 8,540 |\n| Mtito Andei | KES 740 | KES 2,240 | KES 5,980 |\n| Emali, the stop for Amboseli | KES 390 | KES 1,190 | KES 3,180 |",
         "Children aged 3 to 11 pay half fare, anyone from 12 pays the full fare and children under 3 travel free without a seat of their own. The railway publishes the full fare grid between every pair of stations. Pets are not allowed."
@@ -64,56 +67,60 @@
     },
     {
       "title": "Booking the train, Emali for Amboseli and the Nanyuki line",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
         "Tickets are sold on the Kenya Railways booking site, by dialling *639# on a Safaricom line, and at the counter of any Madaraka Express station, up to 60 days before travel. Online and USSD payment is by M-Pesa, and cards are not accepted. A visitor without a Safaricom SIM registered for M-Pesa can follow the [money guide](kenya/money-kenya) to set one up. Each ticket is issued to one named passenger and cannot be transferred; carry the original passport you booked with, because copies are not accepted at boarding.",
-        "Reach the station 60 minutes before departure, since security screening comes first and the platform gates close 10 minutes before the train leaves. Each passenger may bring up to 30 kg of luggage within 1 by 1 by 1 metre, with a name tag. A cancelled ticket loses 30% of the fare and a changed date costs 10%, both handled at a station with original ID at least 48 hours before departure. Keep valuables with you on the train and on the platform, and take them along when you leave your seat: bag-snatching is common at railway stations.",
+        "Reach the station 60 minutes before departure, since security screening comes first and the platform gates close 10 minutes before the train leaves. Each passenger may bring up to 30 kg of luggage within 1 by 1 by 1 metre, with a name tag. A cancelled ticket loses 30% of the fare and a changed date costs 10%, both handled at a station with original ID at least 48 hours before departure. Keep valuables with you on the train and on the platform, and take them along when you leave your seat.",
         "Nairobi Terminus is in Syokimau, on the southern edge of the city, about 14 km by road from Jomo Kenyatta International Airport and about 20 km from the city centre. Mombasa Terminus is at Miritini on the mainland, about 11 km from Mombasa Island. A link train runs from Nairobi Central Station at 06:40, 12:50 and 20:10, and a commuter train from Mombasa Railway Station at 06:25, 12:35 and 19:20; for the last leg with luggage, a hotel-booked taxi or a ride-hailing app is the easier choice.",
-        "The Inter-County is also the train to Amboseli. It stops at Emali at 09:27, an hour and a half out of Nairobi, and lodges collect guests at the station: Ol Tukai Lodge, inside the park, sells a package with the Emali transfer. The [Amboseli guide](kenya/amboseli) prices that route against the flight.",
-        "On the old metre-gauge line, Kenya Railways runs a Nanyuki Safari Train from Nairobi on Friday at 09:00, returning from Nanyuki on Sunday at 09:00. The line was completed to Nanyuki in 1931 and climbs through Thika, Murang'a, Karatina and Naro Moru to the town that is the base for Ol Pejeta Conservancy, whose gate lies about 23 km further on by road. The [Laikipia guide](kenya/laikipia-and-ol-pejeta) covers the conservancy and the weekend timing."
+        "The Inter-County is also the train to Amboseli. It stops at Emali at 09:27, an hour and a half out of Nairobi, and the Inter-County from Mombasa calls there at 12:36 on the way back, reaching Nairobi at 14:10. Ol Tukai Lodge, inside the park, sells a package that collects guests at Emali station and drives them about 90 km to the lodge, allowing about 2 hours 30 minutes; the station pickup is part of that package, so guests of other Amboseli lodges book a car through their lodge or operator for the same road. The [Amboseli guide](kenya/amboseli) prices that route against the flight.",
+        "On the old metre-gauge line, Kenya Railways runs a Nanyuki Safari Train from Nairobi Central Station, not the Madaraka Express terminus at Syokimau. It leaves on Friday at 09:00 and reaches Nanyuki at 16:49, and comes back on Sunday at 09:00, arriving in Nairobi at 16:46. The line was completed to Nanyuki in 1931 and climbs through Thika, Murang'a, Karatina and Naro Moru to the town that is the base for Ol Pejeta Conservancy, whose gate lies about 23 km further on by road. On Kenya Railways' March 2025 schedule and fare sheet, Nairobi to Nanyuki costs KES 400 in Economy and KES 1,000 in First Class. Children pay half or travel free on the same rule as the Madaraka Express. The [Laikipia guide](kenya/laikipia-and-ol-pejeta) covers the conservancy and the weekend timing."
       ]
     },
     {
       "title": "Road transfers, 4x4s and driving yourself",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
-        "Road transfers suit short hops between a gateway and a camp, and the Mara road is the long one: about 143 km to Narok and about 220 km to the Sekenani Gate, tarred all the way through the Rift Valley. Operators allow 5 to 6 hours, with a fuel and washroom stop in Narok. Amboseli is about 215 km from Nairobi and Naivasha about 87 km.",
-        "The road advice of the UK Foreign, Commonwealth & Development Office and Global Affairs Canada shapes how these legs are booked. Canada reports armed attacks on visitors travelling overland between Nairobi and the Amboseli, Masai Mara, Nakuru and Tsavo parks and reserves; the UK asks visitors to game reserves to use reputable tour operators, never touts, and to arrive in daylight. Both warn that long-distance buses and minibuses (matatus) are involved in serious accidents, with frequent minibus hijackings and robberies, and Canada says the Likoni Ferry between Mombasa and the south coast should be avoided because of petty crime, overcrowding and poor maintenance. Other governments draw their own lines, so read your own government's advice as well. In practice: book road transfers with a licensed operator that drives in daylight, take a hotel car or a ride-hailing app rather than a matatu, and reach Diani by the Dongo Kundu bypass.",
-        "A vehicle with a driver-guide usually comes inside a safari package. Booked as transport alone, a 4x4 Land Cruiser with a pop-up roof costs USD 250 to 275 per vehicle a day with one Mara operator, depending on season, and a safari van costs USD 80 a day per person when two share it. Both seat six in comfort, which is why the price per head falls as the group grows.",
-        "Self-drive is possible but demanding. A UK photocard licence is valid for three months, after which you also need the 1968 International Driving Permit, and a Canadian licence is valid for 90 days. Drive in daylight with the doors locked and windows closed, because carjackers may set up bogus checkpoints. On-the-spot fines from traffic police are common but illegal; if an officer stops you, ask for the correct paperwork. Major highways are generally in good condition, minor roads are poorly maintained, and a four-wheel-drive vehicle may be needed off the main highways and in the rainy season. Inside a park, keep to the park's rules and the wardens' advice.",
-        "From JKIA into the city, take Mombasa Road or the Nairobi Expressway; carjacking risk is higher on the old Airport South Road and on Jogoo Road. A private sedan from JKIA to central Nairobi, 16.5 km, costs from USD 20.08 one way for up to three people on a transfer company's site, taxes and tolls included. On a late arrival, a car your hotel books is the easiest start."
+        "Road transfers suit short hops between a gateway and a camp, and the Mara road is the long one: about 143 km to Narok and about 220 km to the Sekenani Gate, tarred all the way through the Rift Valley. Masai Mara Travel allows about 5.5 to 6 hours to the Narok-side gates, with a fuel and washroom stop in Narok. Amboseli is about 215 km from Nairobi, 4 to 5 hours on mostly tarred road, and Nanyuki about 195 km, about 2 hours 30 minutes in free-flowing traffic, so allow about 3 hours. Lake Naivasha is the short one, about 87 km from Nairobi on the floor of the Rift Valley, about 2 hours 30 minutes by private transfer once Nairobi traffic is counted; coaches and matatus run to Naivasha town, but the lake lodges lie 9 to 22 km beyond it along the shore, so a car booked through your lodge or operator is the simple way. From Naivasha the Sekenani Gate is about 211 km, a little over 3 hours at free-flow and about 5 hours with stops, which is why road safaris pair the lake with the reserve. For Samburu, the road continues past Nanyuki for about 118 km to Archers Post, about 298 km from Nairobi through Isiolo: about 4 hours at free-flow, 5 to 6 hours in practice, most of a day.",
+        "These road legs are where the travel advice of the UK Foreign, Commonwealth & Development Office and Global Affairs Canada applies. Canada reports armed attacks on visitors travelling overland between Nairobi and the Amboseli, Masai Mara, Nakuru and Tsavo parks and reserves; the UK asks visitors to game reserves to use reputable tour operators, never touts, and to arrive in daylight. Long-distance buses and minibuses (matatus) are involved in serious accidents, and minibus hijackings and robberies are frequent. Other governments draw their own lines, so read your own government's advice as well. Book road transfers with a licensed operator that drives in daylight.",
+        "A vehicle with a driver-guide usually comes inside a safari package. Booked as transport alone, Masai Mara Travel lists a 4x4 Land Cruiser with a pop-up roof at USD 250 to 275 per vehicle a day, depending on season, and a safari van at USD 80 a day per person when two share it. Both carry up to seven passengers, which is why the price per head falls as the group grows.",
+        "Self-drive is possible but demanding. A UK photocard licence is valid for three months, after which you also need the 1968 International Driving Permit, and a Canadian licence is valid for 90 days. Keep the doors locked and the windows closed in towns. Major highways are generally in good condition, minor roads are poorly maintained, and a four-wheel-drive vehicle may be needed off the main highways and in the rainy season.",
+        "From JKIA into the city, take Mombasa Road or the Nairobi Expressway rather than the old Airport South Road or Jogoo Road. Airports Taxi Transfers lists a private sedan from JKIA to central Nairobi, 16.5 km, from USD 20 one way for up to three people, taxes and tolls included. On a late arrival, a car your hotel books is the easiest start."
       ]
     },
     {
       "title": "Matatus, taxis and ride-hailing in Nairobi",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Matatus are the privately run minibuses that carry most Kenyans, painted and loud, with fixed routes and no timetable. They and the long-distance buses are the vehicles the road advice above warns about, so visitors leave them out, along with boda-boda motorbike taxis and tuk-tuks, which are frequently involved in accidents.",
-        "In Nairobi, use a ride-hailing app or a licensed taxi that your hotel or restaurant calls; Bolt operates in the city. Check that the number plate matches the one in the app before you get in, never share a taxi with strangers and do not hail cabs in the street: express kidnappings in Nairobi have sometimes involved taxi or ride-share drivers."
+        "Matatus are the privately run minibuses that carry most Kenyans to work and between towns: brightly painted, often with music playing and a conductor calling the stops from the door, they run fixed routes with no timetable and leave when they are full. Boda-boda motorbike taxis and three-wheeled tuk-tuks fill the gaps on short hops. All three are part of the street scene rather than a way for visitors to travel, for the reasons in the road section above.",
+        "For getting around the city, Bolt operates in Nairobi, and hotels and restaurants call taxis they know. Commuter trains link Nairobi Central Station with Syokimau for the Madaraka Express. Check that a ride-hailing car's number plate matches the one in the app before you get in, and do not hail cabs in the street: express kidnappings in Nairobi have sometimes involved taxi or ride-share drivers."
       ]
     },
     {
       "title": "From Mombasa to Diani and Watamu",
-      "asOf": "2026-12-01",
+      "asOf": "2026-12-02",
       "paragraphs": [
-        "Diani lies south of Mombasa Island across the Likoni channel. The way round the water is the Dongo Kundu bypass, a southern road around the harbour that opened to traffic in August 2024. It runs from Miritini, beside the SGR terminus and on the way to Moi International Airport, over the Mwache and Mteza bridges (the Mwache span is 660 metres) to Kibundani on the south coast, so a transfer from the train or the airport never queues for the ferry. Mombasa Terminus to Diani is about 49 km by road.",
-        "Hotels arrange transfers from the terminus, the airport and Ukunda airstrip; tell them you want the bypass. A private car from Moi International Airport to Diani Beach, 45.4 km, costs from USD 49.66 one way on a transfer company's site. The quickest door-to-door option from Nairobi is still the Safarilink flight to Ukunda.",
-        "Watamu is about 107 km north-east of Mombasa Island by road, and Malindi Airport, with Safarilink's daily flight from Wilson, is the closest airport; hotels arrange the transfer. The [Diani Beach guide](kenya/diani-beach) and the [Watamu guide](kenya/watamu) describe the beaches and what to book."
+        "Diani lies south of Mombasa Island across the Likoni channel. The old road south crosses the channel by ferry, and Canada advises against the Likoni ferry because of petty crime, overcrowding and poor safety equipment. The way round the water is the Dongo Kundu bypass, a southern road around the harbour that opened to traffic in August 2024. It runs from Miritini, beside the SGR terminus and on the way to Moi International Airport, over the Mwache and Mteza bridges (the Mwache span is 660 metres) to Kibundani on the south coast, so a transfer from the train or the airport never queues for the ferry. Mombasa Terminus to Diani is about 49 km by road.",
+        "Hotels arrange transfers from the terminus, the airport and Ukunda airstrip by the bypass. Airports Taxi Transfers lists a private car from Mombasa Terminus to Diani from USD 50 one way; allow about 1 hour 30 minutes. The quickest door-to-door option from Nairobi is still the Safarilink flight to Ukunda.",
+        "Watamu is about 123 km by road from Mombasa Terminus, the station train travellers arrive at, and about 107 km from Mombasa Island; and Malindi Airport, with daily flights from both Wilson and JKIA, is the closest airport, about 21 km away. Watamu hotels arrange the transfer: a car from Malindi costs about USD 40 for up to three people one way, and from Moi International Airport about USD 190. The [Diani Beach guide](kenya/diani-beach) and the [Watamu guide](kenya/watamu) describe the beaches and what to book."
       ]
     }
   ],
   "faqs": [
     {
       "q": "How much luggage can I take on a Mara safari flight?",
-      "a": "AirKenya allows 15 kg in soft-sided bags on every service, hand luggage included. Excess is carried only if there is room, at USD 5 a kilo."
+      "a": "15 kg per passenger on AirKenya, Mombasa Air Safari and Safarilink, hand luggage and cameras included, in soft-sided bags; Safarilink allows 20 kg on its coast routes. Excess flies only if the aircraft has room."
     },
     {
       "q": "How much is a flight from Nairobi to the Maasai Mara?",
-      "a": "Mombasa Air Safari charges USD 200 plus a USD 20 fuel surcharge one way from Wilson, or USD 370 plus USD 40 return. The first airstrip is 30 minutes to an hour away."
+      "a": "Mombasa Air Safari charges USD 200 plus a USD 20 fuel surcharge one way from Wilson, or USD 370 plus USD 40 return, and takes about an hour; Safarilink charges USD 260 one way before taxes. AirKenya reaches its first Mara airstrip in 30 to 45 minutes."
+    },
+    {
+      "q": "How do I get to Samburu?",
+      "a": "Fly from Wilson in about an hour: AirKenya leaves daily at 09:45 for the Samburu Buffalo and Kalama airstrips, and Safarilink charges USD 289 one way before taxes. By road, Archers Post is about 298 km from Nairobi through Nanyuki and Isiolo."
     },
     {
       "q": "How long does the train from Nairobi to Mombasa take?",
-      "a": "The Inter-County is about 6 hours, the Express 5 hours 30 minutes towards Mombasa and 5 hours 18 minutes towards Nairobi, and the Night Train 5 hours 55 minutes."
+      "a": "From Nairobi, 6 hours on the Inter-County, 5 hours 30 minutes on the Express and 5 hours 55 minutes on the Night Train. Towards Nairobi the Express takes 5 hours 18 minutes and the Inter-County 6 hours 10 minutes."
     },
     {
       "q": "How much is the Madaraka Express?",
@@ -129,19 +136,23 @@
     },
     {
       "q": "How do I get from Nairobi to Diani?",
-      "a": "Fly from Wilson to Ukunda with Safarilink, twice a day in about 1 hour 10 minutes, from USD 121 one way on a comparison site; or take the Madaraka Express to Mombasa and drive about 49 km by the Dongo Kundu bypass."
+      "a": "Fly from Wilson to Ukunda with Safarilink, twice a day in about 1 hour 10 minutes, for USD 215 one way before taxes; or take the Madaraka Express to Mombasa and drive about 49 km by the Dongo Kundu bypass."
+    },
+    {
+      "q": "Is there a train to Nanyuki for Ol Pejeta?",
+      "a": "Yes, at weekends on Kenya Railways' March 2025 schedule: the Nanyuki Safari Train leaves Nairobi Central Station (not Syokimau) on Friday at 09:00 and reaches Nanyuki at 16:49, returning on Sunday at 09:00. The fare is KES 400 in Economy and KES 1,000 in First Class."
     },
     {
       "q": "How far is Wilson Airport from Jomo Kenyatta?",
-      "a": "17.4 km by road, about 27 minutes in light traffic; a private car costs from USD 24.52 per vehicle. Allow extra time at rush hour on Mombasa Road."
+      "a": "About 17 km by road, about 27 minutes in light traffic; a private car costs from USD 25 per vehicle. Allow extra time at rush hour on Mombasa Road."
     },
     {
       "q": "Can I take the train to Amboseli?",
-      "a": "Yes. The 08:00 Inter-County reaches Emali at 09:27 for KES 390 in Economy, and lodges such as Ol Tukai collect guests at the station."
+      "a": "Yes. The 08:00 Inter-County reaches Emali at 09:27 for KES 390 in Economy, and Ol Tukai Lodge's package collects guests at the station for the drive of about 90 km to the park; the train back calls at Emali at 12:36."
     },
     {
       "q": "Should I use matatus?",
-      "a": "No. Minibuses and long-distance buses have a record of serious accidents, and minibus hijackings and robberies are frequent; use a hotel-booked taxi or a ride-hailing app."
+      "a": "They are better watched than ridden. For your own journeys, use a taxi your hotel calls or a ride-hailing app; the road section explains why."
     }
   ],
   "airport": {
@@ -157,12 +168,12 @@
     "diani-beach"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "Kenya Railways · Madaraka Express Passenger Service train schedule and fares (PDF)",
       "url": "https://metickets.krc.co.ke/MADARAKA-EXPRESS-SCHEDUL_E-FARE-REVISION.pdf",
-      "supports": "Timetable of the Inter-County, Express and Night trains in both directions with stops and intermediate times (Emali 09:27, Mtito Andei 10:50, Voi 12:02; Voi 18:48 on the Express); one-way fares by class between stations, including Emali; Premium return KES 20,000.",
+      "supports": "Timetable of the Inter-County, Express and Night trains in both directions with stops and intermediate times (Emali 09:27, Mtito Andei 10:50, Voi 12:02; Voi 18:48 on the Express; Emali 12:36 on the Inter-County from Mombasa); one-way fares by class between stations, including Emali; Premium return KES 20,000.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -186,8 +197,8 @@
     {
       "label": "AirKenya · Flight schedule 2026 (PDF)",
       "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
-      "supports": "Wilson to Amboseli, Maasai Mara and northern flights with times, minimum passengers, 60-minute check-in, validity to 31 December 2026.",
-      "checkedOn": "2026-12-01"
+      "supports": "Wilson to Amboseli, Maasai Mara and the 09:45 northern flight (Nanyuki, Lewa Downs, Loisaba, Meru, Samburu Buffalo and Kalama, each shown arriving 10:45, times varying with routing) with return times, minimum passengers, 60-minute check-in, validity to 31 December 2026.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "AirKenya · Baggage policy",
@@ -204,8 +215,8 @@
     {
       "label": "Safarilink · Flights to Diani Beach",
       "url": "https://www.flysafarilink.com/destinations/flights-to-dianibeach",
-      "supports": "Twice-daily Wilson–Ukunda flights 09:45–10:55 and 14:00–15:15, returns 11:10–12:50 and 15:30–16:45; route list including the Mara, Amboseli, Samburu, Nanyuki, Lewa Downs, Loisaba, Naivasha, Tsavo West, Mombasa and Malindi.",
-      "checkedOn": "2026-12-01"
+      "supports": "Twice-daily Wilson–Ukunda flights 09:45–10:55 and 14:00–15:15, returns 11:10–12:50 and 15:30–16:45; Ukunda airstrip a five-minute taxi ride from Diani Beach.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Bolt · Bolt in Nairobi",
@@ -234,8 +245,8 @@
     {
       "label": "OpenStreetMap contributors · Driving distances (OSRM)",
       "url": "https://router.project-osrm.org/",
-      "supports": "Road distances of about 143 km Nairobi to Narok, 220 km to the Sekenani Gate, 215 km to Amboseli, 87 km to Naivasha, 14 km Jomo Kenyatta to Nairobi Terminus, 20 km to the city centre, 11 km Miritini to Mombasa Island, 49 km Mombasa Terminus to Diani, 107 km Mombasa Island to Watamu, and 23 km Nanyuki to the Ol Pejeta gate.",
-      "checkedOn": "2026-12-01"
+      "supports": "Road distances of about 143 km Nairobi to Narok, 220 km to the Sekenani Gate, 215 km to Amboseli, 87 km to Naivasha, 211 km Naivasha to the Sekenani Gate, 298 km Nairobi to Archers Post (118 km beyond Nanyuki), 195 km to Nanyuki, 14 km Jomo Kenyatta to Nairobi Terminus, 20 km to the city centre, 11 km Miritini to Mombasa Island, 49 km Mombasa Terminus to Diani, 107 km Mombasa Island and 123 km Mombasa Terminus to Watamu, 90 km Emali station to Ol Tukai Lodge, 21 km Malindi Airport to Watamu, and 23 km Nanyuki to the Ol Pejeta gate. Free-flow driving times: about 2 hours 30 minutes Nairobi to Nanyuki, about 4 hours to Archers Post, a little over 3 hours Naivasha to the Sekenani Gate, about 2 hours 10 minutes Emali to Ol Tukai.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Mombasa Air Safari · Flight schedule and fares",
@@ -264,55 +275,43 @@
     {
       "label": "Kenya Railways · Nairobi to Nanyuki Service",
       "url": "https://krc.co.ke/nairobi-to-nanyuki-service/",
-      "supports": "The metre-gauge branch line to Nanyuki, completed in 1931, and its stations including Thika, Murang'a, Karatina and Naro Moru.",
-      "checkedOn": "2026-12-01"
+      "supports": "The metre-gauge branch line from Nairobi Central Railway Station to Nanyuki, completed in 1931, and its stations including Thika, Murang'a, Karatina and Naro Moru.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Kenya Railways · Nanyuki Safari Train schedule and fares (PDF)",
       "url": "https://krc.co.ke/wp-content/uploads/2025/03/Nanyuki-Safari-Train-Schedule-and-Fares.pdf",
-      "supports": "Departure on Friday at 09:00, return on Sunday at 09:00.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Safarilink · Flights to Malindi",
-      "url": "https://www.flysafarilink.com/destinations/flights-to-malindi",
-      "supports": "Daily Wilson–Malindi flight 13:50–16:00 via Lamu and Malindi–Wilson 16:25–17:30.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Expedia · Flights from Ukunda to Nairobi (Wilson)",
-      "url": "https://www.expedia.com/lp/flights/uka/wil/ukunda-to-nairobi",
-      "supports": "Comparison-site one-way fares from USD 121, typically USD 123 to 245.",
-      "checkedOn": "2026-12-01"
+      "supports": "Departure from Nairobi on Friday at 09:00, arriving Nanyuki 16:49; return on Sunday at 09:00, arriving Nairobi 16:46; Nairobi–Nanyuki fares KES 400 Economy and KES 1,000 First Class; child fares.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Airports Taxi Transfers · Wilson Airport to Jomo Kenyatta Airport",
       "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Wilson-Airport-to-Nairobi-Jomo-Kenyatta-Airport",
-      "supports": "17.4 km and about 27 minutes between the two airports; private transfer from USD 24.52 per vehicle.",
+      "supports": "17.4 km and about 27 minutes between the two airports; private transfer from about USD 25 (USD 24.52) per vehicle.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Airports Taxi Transfers · Jomo Kenyatta Airport to Nairobi",
       "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Jomo-Kenyatta-Airport-to-Nairobi",
-      "supports": "16.5 km; sedan for up to three passengers from USD 20.08 one way, taxes and tolls included.",
+      "supports": "16.5 km; sedan for up to three passengers from about USD 20 (USD 20.08) one way, taxes and tolls included.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Airports Taxi Transfers · Moi Airport to Diani Beach",
       "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Mombasa-Moi-Airport-to-Diani-Beach",
-      "supports": "45.4 km; private transfer from USD 49.66 one way.",
+      "supports": "45.4 km; private transfer from about USD 50 (USD 49.66) one way.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Masai Mara Travel · Masai Mara safari cost",
       "url": "https://www.masaimara.travel/calculate-masai-mara-safari-cost.php",
-      "supports": "Its road-safari transport prices: Land Cruiser USD 250 to 275 per vehicle a day by season, safari van USD 80 per person a day for two people; drive from Nairobi about 5 to 6 hours, tarred to the main gate.",
+      "supports": "Its road-safari transport prices: Land Cruiser USD 250 to 275 per vehicle a day by season, safari van USD 80 per person a day for two people; both vehicle types carry up to 7 persons.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Masai Mara Travel · Getting there",
       "url": "https://www.masaimara.travel/getting-there.php",
-      "supports": "Road tarred to the Sekenani Gate; fuel and washroom stop in Narok; vans and Land Cruisers seat six ideally.",
+      "supports": "Road tarred to the Sekenani Gate; about 5.5 hours to the Narok-side gates (Sekenani, Talek, Oloolaimutia) and up to 6 hours with brief stops; fuel and washroom stop in Narok.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -330,20 +329,74 @@
     {
       "label": "Ol Tukai Lodge · 2026 SGR package (PDF)",
       "url": "https://oltukailodge.com/rates-and-packages/SGR-Train-Package.pdf",
-      "supports": "The lodge's package with transfers from Emali station.",
-      "checkedOn": "2026-12-01"
+      "supports": "The lodge's 2026 package with return transfers between Emali station and Ol Tukai, full board and one game drive a day, minimum two nights.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Wikipedia · Moi International Airport",
       "url": "https://en.wikipedia.org/wiki/Moi_International_Airport",
-      "supports": "Airlines and destinations: Jambojet and Kenya Airways fly Mombasa–Nairobi Jomo Kenyatta.",
-      "checkedOn": "2026-12-01"
+      "supports": "Jambojet and Kenya Airways fly Mombasa–Nairobi Jomo Kenyatta.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "Wikipedia · Malindi Airport",
       "url": "https://en.wikipedia.org/wiki/Malindi_Airport",
-      "supports": "Airlines and destinations: Jambojet flies Malindi–Nairobi Jomo Kenyatta; Safarilink flies Nairobi–Wilson and Lamu.",
+      "supports": "Jambojet flies Malindi–Nairobi Jomo Kenyatta.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Safarilink · Timetable and fares 2026 (PDF)",
+      "url": "https://storage.aerocrs.com/4/system/2026%20Timetable.pdf",
+      "supports": "Valid to 31 December 2026: Wilson–Mara 07:15, 10:00 and 14:15 (about 1 hour), USD 260 one way / 425 return; Wilson–Amboseli 07:15 and 14:00, USD 205; Wilson–Nanyuki USD 205; Wilson–Samburu USD 289 one way / 473 return, times varying 40 minutes or more with routing; Wilson–Diani 09:45, 14:00 and a high-season 15:45, USD 215 / 350; Wilson–Malindi 14:00–15:15 and Malindi–Wilson 18:00–19:15 daily, routed Wilson–Malindi–Lamu–Malindi–Wilson, USD 215 / 350; Wilson–Mombasa 06:45 and 14:00, USD 215 / 350; Mara–Diani/Mombasa 11:00–12:50 in high seasons, USD 435; fares exclude taxes; children 2–11 pay 75%; 15 kg soft baggage, 20 kg on coast routes, 60 × 45 × 30 cm; excess bundle 0–10 kg USD 50; at most four landings per Mara aircraft; tickets non-refundable and non-transferable; 60-minute check-in at Wilson.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Safarilink · Baggage allowance",
+      "url": "https://www.flysafarilink.com/travel-information/baggageallowance",
+      "supports": "15 kg per person inclusive of hand baggage in soft bags, 20 kg for Diani, Malindi, Mombasa, Lamu, Kisumu, Zanzibar and Entebbe; excess carried at the captain's discretion; advance excess bundles.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mombasa Air Safari · Terms and conditions",
+      "url": "https://mombasaairsafari.com/terms-and-conditions",
+      "supports": "Total baggage allowance 15 kg per passenger including hand baggage and cameras; excess at the captain's discretion.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mombasa Air Safari · Packing guide",
+      "url": "https://mombasaairsafari.com/travel-tips/packing-guide",
+      "supports": "Soft-sided duffel bags or rucksacks are mandatory on light-aircraft flights; maximum 15 kg including hand luggage.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mombasa Air Safari · Our fleet",
+      "url": "https://mombasaairsafari.com/about-us/our-fleet",
+      "supports": "Cessna 208B Grand Caravans: short take-off and landing on bush runways, up to 13 passengers, large windows, no cabin attendants.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Skyward Airlines · Flights to Malindi",
+      "url": "https://www.skywardexpress.co.ke/cheap-flights-to-malindi/",
+      "supports": "Daily departures from Nairobi (JKIA) to Malindi at 09:45.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Hemingways Watamu · 2026 rack rates (PDF)",
+      "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/2026-Rack-Rates-New-Flyers-09.2025-rev7.pdf",
+      "supports": "The hotel's airport transfers one way: Malindi Airport USD 40 per vehicle (1 to 3 people), Moi International Airport USD 190 per vehicle.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "KAYAK · Flights from Nairobi Jomo Kenyatta to Mombasa",
+      "url": "https://www.kayak.com/flight-routes/Nairobi-Jomo-Kenyatta-Intl-NBO/Mombasa-Moi-Intl-MBA",
+      "supports": "Comparison-site route page: direct flights with Jambojet, Kenya Airways and others; average duration 1 h 09 min; typical one-way prices USD 62 to 95.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Airports Taxi Transfers · Mombasa SGR Terminus to Diani Beach",
+      "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Mombasa-SGR-Terminus-to-Diani-Beach",
+      "supports": "Private sedan from Mombasa SGR Terminus (Miritini) to Diani Beach from USD 50 one way.",
+      "checkedOn": "2026-12-02"
     }
   ],
   "review": {
@@ -355,7 +408,10 @@
       "Nairobi Terminus in Syokimau from the metickets FAQ (Q13); the distances to JKIA, city centre and Miritini to Mombasa Island come from OSRM routes (about, road distances), no official figure. Dongo Kundu bypass supported only by a news article of 8 August 2024; no KeNHA page opened.",
       "Mara return flights land at Wilson 1 h 20 min to 1 h 45 min after departure (08:05-09:35, 11:15-13:00, 15:10-16:30), outbound first stop 30-45 min; both from the AirKenya 2026 timetable. The timetable is valid to 31 December 2026; the 2027 timetable is not yet read.",
       "Comparison table: the AirKenya and Safarilink fares are not readable, so the Mara cell quotes Mombasa Air Safari's published fare and says the others show fares at booking; the coast flight cell says the same. Self-drive park rules (KWS) not readable; copy says follow park rules only.",
-      "Round 2 (coordinator): Jambojet/Kenya Airways route sentence narrowed to what the Moi and Malindi airport route tables show (jambojet.com and kenya-airways.com blocked); no times or fares given."
+      "Round 2 (coordinator): Jambojet/Kenya Airways route sentence narrowed to what the Moi and Malindi airport route tables show (jambojet.com and kenya-airways.com blocked); no times or fares given.",
+      "Round 3 fixer, 2026-12-02: answer box now pairs Mombasa Air Safari's fare with its own 15 kg rule; Safarilink fares, children's rate and baggage from its 2026 Timetable and Fares PDF (image text, read 2026-12-02) and baggage page; Expedia dropped. Safarilink's Diani page gives returns 11:10 and 15:30 while the PDF gives 11:25/15:45 (+17:30 high season): the web page times are used. Malindi times now follow the PDF (14:00-15:15, back 18:00-19:15; the Malindi web page returned Incapsula today). JKIA jets added as a table row with no time or fare: kaa.go.ke and kenya-airways.com show a Cloudflare challenge, jambojet.com an empty shell; Skyward's own page gives the 09:45 JKIA-Malindi. Mara flight times per airline (AirKenya 30-45 min first strip; Mombasa Air Safari and Safarilink about 1 h); vehicle capacity up to seven (operator page); transfer prices rounded; new legs Emali-Ol Tukai about 90 km (OSRM), Nanyuki about 195 km, Malindi Airport-Watamu about 21 km with Hemingways' own transfer price, Nanyuki Safari Train fares and arrival times (KRC PDF, March 2025 edition); light-aircraft paragraph from Mombasa Air Safari's fleet page and Safarilink's four-landing note; road advisory once in the road section; Likoni reason in diani-beach's wording.",
+      "Round 3 fixer, second pass (2026-12-02, after r3 score 8.2): Samburu air and road (Safarilink USD 289/473 PDF; AirKenya 09:45 shows 10:45 at every northern strip), Naivasha and Naivasha-Mara (211 km OSRM) legs added; no coach operator page readable (easycoach.co.ke empty), so coaches to Naivasha town are one unsourced general sentence; JKIA table row cut (no readable duration or fare); vehicle and airport-car prices attributed to Masai Mara Travel and Airports Taxi Transfers; Mara road 5.5 to 6 h as the operator states; daylight/licensed kept to answer box and road section; matatu section rewritten as description; Nanyuki schedule dated March 2025; Watamu given from both Mombasa Terminus (123 km) and the island (107 km); real duration.",
+      "Round 4 fixer (2026-12-02, after r4 8.4): Nanyuki train from Nairobi Central (krc.co.ke Nanyuki page); JKIA–Mombasa row from KAYAK's route page (1 h 09 min, typical USD 62–95; airline and KAA pages still blocked); road legs timed (operator 5.5–6 h Mara, amboseli 4–5 h, Naivasha 2 h 30 settled, OSRM free-flow for Nanyuki/Samburu/Naivasha–Mara/Emali–Ol Tukai with an 'allow' figure); Terminus–Diani from USD 50, about 1 h 30 (as diani-beach); Emali return 12:36; Wilson flights as a table; answer box cut to one Mara and one train fare plus the JKIA/Wilson warning; matatu warning once; Hemingways name dropped (its PDF stays as the source for the Watamu transfer); Bolt page gives no fare, so none is printed."
     ]
   },
   "photos": [

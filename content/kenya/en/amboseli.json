@@ -4,12 +4,12 @@
   "region": "south",
   "name": "Amboseli",
   "title": "Amboseli travel guide: elephants, Kilimanjaro, fees and lodges",
-  "description": "Plan two nights in Amboseli: the elephant swamps, Kilimanjaro views, the USD 90 park fee, flights from Wilson, the road and three lodges with rates.",
-  "intro": "Amboseli is flat, dusty and open, and that is why it works. The park covers 392 square kilometres at the centre of an 8,000 square kilometre landscape that runs across the Tanzanian border, and its swamps are fed by water from the forests of Mount Kilimanjaro. Elephants, buffalo, hippos and pelicans gather on those green patches while pale dry lake bed and grey plain stretch around them, and the 5,895-metre mountain stands over the border to the south, a flat-topped, snow-streaked wall behind every herd. Elephants with Kilimanjaro behind them is the classic Amboseli picture, and two nights are enough to get it.",
-  "answer": "Book two nights, flying from Wilson Airport if you can: the daily AirKenya flight leaves at 07:30 and lands at 08:05, so the first drive is the same morning, and it means a night in Nairobi before it. The two prices to plan around are the park fee, USD 90 per adult for each 24-hour entry (about USD 270 a person over the three days of a two-night stay), and the flight, USD 190 plus a USD 20 surcharge one way if you book it alone. Two people spend about USD 2,950 all in on the fly-in version and about USD 2,450 on the train-and-road version (table below). Book the lodge package first, then the flight.",
+  "description": "Two nights in Amboseli: the elephant swamps, Observation Hill, Kilimanjaro at dawn, the USD 90 park fee, Wilson flights, the Emali train and four lodges.",
+  "intro": "Amboseli is flat, dusty and open, and that is why it works. The park covers 392 square kilometres at the heart of an 8,000 square kilometre Maasai landscape that runs to the Tanzanian border, and water from the snows and forests of Kilimanjaro rises inside it as a chain of swamps. Elephants, buffalo and hippos gather on that green while pale plains shimmer around them, and the 5,895-metre mountain stands just over the border, a snow-streaked wall behind the herds at first light. Two nights are enough to watch some of the most closely studied wild elephants in Africa at the swamps and to catch the mountain at dawn.",
+  "answer": "Book two nights, and fly if you can. Mombasa Air Safari and AirKenya both leave Nairobi's Wilson Airport daily at 07:30 and land at Amboseli at 08:05, so sleep beside Wilson the night before. The two prices to plan around are the park fee, USD 90 per adult for each 24-hour entry (three entries each on the fly-in timings, two by train), and the flight, which Mombasa Air Safari sells at USD 340 return plus a USD 40 fuel surcharge. Book the Amboseli Serena air package, flight included, or Ol Tukai Lodge's train package from Emali station; for two people in July to September the trip costs about USD 3,320 all in by air and about USD 2,830 by train, before international flights.",
   "duration": "2 nights",
-  "base": "A lodge or camp in or beside Amboseli National Park, such as Ol Tukai Lodge, Amboseli Serena Safari Lodge or Tortilis Camp",
-  "season": "The dry seasons are late June to September and December to early March; short rains fall in October and November and the main rains from March to May.",
+  "base": "A lodge in the park's Ol Tukai area, such as Ol Tukai Lodge or Amboseli Serena Safari Lodge, or a camp beside it such as Tortilis Camp or Kibo Safari Camp",
+  "season": "June to October is the driest time, with 3 mm to 26 mm of rain a month at Voi, the nearest weather station, and January to February a shorter dry spell; the rains peak in November and December and in March and April.",
   "searchIntent": "plan a trip to Amboseli National Park: how many nights, how to get there from Nairobi, park fees, Kilimanjaro views and where to stay",
   "keywords": [
     "Amboseli National Park",
@@ -22,86 +22,104 @@
   "province": "Kajiado County",
   "sections": [
     {
-      "title": "Elephants, swamps and a mountain behind them",
+      "title": "Elephants, swamps and a dry lake bed",
       "paragraphs": [
-        "Amboseli is small and its swamps are the reason. The park protects two of the five main swamps of the ecosystem, and the water in them comes down from the Kilimanjaro forest catchment, which is why a place with modest rainfall holds some 1,500 elephants, the biggest and most visible animals in the system. The herds have been studied here since 1972, and the park sits inside a landscape of about 8,000 square kilometres that the Maasai still graze and that stays largely unfenced, so animals move out across the border country with the rains and come back to the swamps when the plain dries.",
-        "A morning drive crosses three kinds of ground. The first is the bed of a dried-up lake from the Pleistocene, a pale, flat expanse; the name Empusel, the Maasai place name that European visitors wrote down in 1883, means salty, dusty place. The second is acacia woodland and a palm forest, where zebra and wildebeest graze between the trees. The third is the swamp, a belt of green sedge and open water where elephants wade in up to the shoulders, buffalo graze the edges, hippos sit in the pools and pelicans, kingfishers, Egyptian geese and hamerkops work the shallows. The park lists some 400 bird species, among them 47 birds of prey, and the plains also hold lions, cheetah, spotted hyenas and jackals.",
-        "Observation Hill is a low rise that gives an overview of the whole park: the swamp lies below with its elephants, buffalo and hippos, and the mountain closes the view. Amboseli Serena Safari Lodge ends an evening drive there with sundowners facing Kilimanjaro; ask your guide whether you may step out of the vehicle. Around the park, group ranches and private conservancies hold Maasai grazing land and camps; Tawi Lodge, for example, sits on a 3,000-acre private conservancy five minutes from Kimana Gate, the park's eastern entrance."
+        "Amboseli means salty dust in Maa, and the dust is volcanic ash from ancient eruptions of Kilimanjaro. In the dry season the plains it covers throw up heat-haze mirages, yet the water never runs out: snowmelt and rain sink into the mountain and rise as springs at its foot, feeding the swamps that keep the whole ecosystem alive. The park itself is small, 392 square kilometres, at the heart of an unfenced landscape of about 8,000 square kilometres that the Maasai still graze. The ecosystem became a UNESCO biosphere reserve in 1991, with the park as its core and six Maasai group ranches around it, and animals move out across that country with the rains and come back to the swamps as the plain dries.",
+        "The elephants are the reason to come. Some 1,500 live in the ecosystem, and the Amboseli Trust for Elephants has followed their families since 1972, which makes them among the best-known wild elephants anywhere. Decades of close study have left them easy to approach, so herds feed and cross the tracks within easy sight of the vehicles. In the heat of the day they go to the swamps, where buffalo and hippos share the water.",
+        "Three swamps run through the centre and south of the park: Enkongo Narok, Ol Tukai Orok and Longinye. With the Ol Tukai area between them, where the lodges stand, they make up the busy heart of Amboseli, about a quarter of its area, and in the dry season they hold the densest gatherings of animals. Around them lie acacia woodland, where zebra, wildebeest and giraffe feed, and open grassland where lions, cheetahs and spotted hyenas hunt; leopard and caracal live here too. More than 400 bird species are recorded across the ecosystem, 40 of them birds of prey, and from October to December European storks and other migrants join them around the swamps.",
+        "The west of the park is quieter. The seasonal Lake Amboseli lies there, a pale, flat bed for most of the year that partly fills in the rains and briefly draws flamingos and pelicans; few tracks and no lodges reach it, and the low Kitirua hills on the south-western boundary look back across the whole plain. Beyond the boundary the land belongs to Maasai group ranches, and on the Olgulului group ranch to the south-west the Kitirua concession is set aside for wildlife and tented camps."
+      ]
+    },
+    {
+      "title": "Observation Hill and how a game drive runs",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Observation Hill, the highest point in the park, is where you step out of the vehicle. A walking trail climbs it to a picnic site on top, and from there the park lies open below you: the green ribbon of the swamps with elephants moving along it, the pale plain beyond, and Kilimanjaro rising over the border to the south. Imerishari hill in the south and the Kitirua hills on the south-western boundary have picnic spots of their own. Elsewhere you stay in the vehicle on the tracks, because the open plain and the density of animals do not suit walking; walks belong to the group-ranch land outside the park, where camps such as Tortilis sell guided walking safaris.",
+        "A day here follows the light. Breakfast at Amboseli Serena starts at 06:00, and the first drive leaves at first light, the hour when Kilimanjaro most often shows itself. A drive lasts about two hours, and some lodges stop for a bush breakfast between 08:00 and 09:00 before driving back. The hot middle of the day is for the lodge and the pool. The second drive goes out in the late afternoon and often ends on Observation Hill: Serena's sundowner there runs from 17:00 to 18:15, in safari chairs facing the mountain.",
+        "Packages include their drives. Booked separately at Serena, a day drive costs USD 70 per person and a night drive USD 95, each about two hours. Ol Tukai Lodge also runs night drives inside the park, from 19:00 to 21:00 or from 21:00 to 23:00, with a park warden on board."
       ]
     },
     {
       "title": "Seeing Kilimanjaro",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Kilimanjaro is in Tanzania, and Amboseli is where Kenya looks at it. Be on the plain at first light, when the dawn drive leaves. Tanzania's national park authority gives the dry seasons as late June to September and December to early March, when days are completely clear, with short rains in October and November and the main wet season from March to May, when snow builds on the summit.",
-        "The herds move across the wider landscape in response to rainfall and food, so the swamps are the dependable place to find elephants when the plain is dry. The dry months are the better choice for a clear summit."
+        "Kilimanjaro is in Tanzania, and Amboseli is where Kenya looks at it. Its highest peak, Kibo, reaches 5,895 metres and carries snow all year, and from the park the mountain rises straight out of the plain, with the swamps and their elephants in the foreground.",
+        "It is often hidden. The summit is most likely to show at sunrise and sunset, and for much of the day it sits under a thick band of cloud. In the dry season dust and haze can blur it even under a blue sky, while after rain the air is at its clearest and fresh snow builds on the peak. Make the dawn drive your Kilimanjaro drive, and be on the plain or on Observation Hill for the last hour of light.",
+        "Choose the season by what matters more to you. June to October is the driest time: Voi, the nearest weather station, records 3 mm to 26 mm of rain a month, and the animals crowd the swamps. January and February are a shorter dry spell, with about 30 mm a month. November and December (106 mm and 119 mm) and March and April (79 mm and 100 mm) are the wet months: greener, with the lake bed partly full and the clearest air for the mountain, but with rain on some drives."
       ]
     },
     {
       "title": "Flying, driving or taking the train to Emali",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "**By air.** AirKenya flies Wilson Airport to Amboseli daily at 07:30, landing at 08:05, and back at 08:15, landing at 08:50; the timetable runs to 31 December 2026 and a flight operates with at least two passengers. Check-in at Wilson closes 60 minutes before departure, so sleep near the airport: the Aero Club of East Africa beside Wilson charges USD 185 a night for a double with breakfast. Soft bags are limited to 15 kg. Booked alone, the flight is USD 190 plus a USD 20 surcharge one way with Mombasa Air Safari, which flies the route too, as does Safarilink. The [transport guide](kenya/transport-kenya) compares Wilson with the road and the train.",
-        "**By road.** The park gate near Iremito is about 215 km from Nairobi, and Amboseli Serena Safari Lodge is about 270 km, a drive of 4 to 5 hours on mostly tarred road. Go with a licensed operator, leave early and arrive in daylight: Canada warns of armed attacks on overland routes between Nairobi and Amboseli, and Germany reports sporadic crime around Namanga and Amboseli on the Tanzanian border. Other governments may draw a wider line, so read your own government's advice before you book. The [safari planning guide](kenya/safari-kenya) explains how to choose an operator.",
-        "**By train and road.** The Madaraka Express Inter-County train leaves Nairobi Terminus at 08:00 and reaches Emali at 09:27; economy costs KES 390 and first class KES 1,190. Ol Tukai Lodge sells a package that collects you at Emali station and takes you to the lodge, with full board and one game drive a day, for a minimum of two nights."
+        "**By air.** Two airlines fly from Wilson Airport to Amboseli every day. Mombasa Air Safari leaves at 07:30 and lands at 08:05, and its return leaves at 08:30 and reaches Wilson at 09:05; its 2026 fares are USD 190 one way or USD 340 return, plus a fuel surcharge of USD 20 one way or USD 40 return. AirKenya flies at the same hour, 07:30 to 08:05, returns at 08:15 to land at 08:50, operates with at least two passengers and closes check-in at Wilson 60 minutes before departure; both timetables run to the end of 2026. Bags are limited to 15 kg per person in soft-sided bags. Safarilink flies the route too. The airstrip lies inside the park and serves as one of its gates, so the lodge car meets you on the strip.",
+        "The early departure means a night in Nairobi close to Wilson. The Aero Club of East Africa, founded in 1927 beside the airport, has double rooms at USD 185 a night with breakfast and taxes, and its restaurant is run by Java House. The [transport guide](kenya/transport-kenya) compares Wilson with the road and the train.",
+        "**By train.** The Madaraka Express Inter-County train leaves Nairobi Terminus at 08:00 and reaches Emali at 09:27; economy costs KES 390 and first class KES 1,190. The terminus is about 17 km by road from the Aero Club. Ol Tukai Lodge sells a package that meets you at Emali station, about 90 km by road from the lodge through Iremito Gate, with full board and one game drive a day, for at least two nights. Going back, the train leaves Emali at 12:36 and reaches Nairobi at 14:10.",
+        "**By road.** Two roads lead in. The usual one follows the Nairobi–Mombasa highway to Emali and turns south to Iremito Gate, about 215 km from Nairobi. The other runs down the Kitengela–Namanga road towards the Tanzanian border, about 165 km to Namanga, and enters at Meshanani Gate on the west side; the Kenya Wildlife Service sent visitors that way when a crash blocked the highway near Emali in May 2025. Either way it is a long morning, so go with a licensed operator, leave early and arrive in daylight. Canada reports armed attacks on visitors travelling overland between Nairobi and Amboseli, and Germany reports sporadic crime in the border country around Namanga and Amboseli; other governments may draw a wider line, so read your own government's advice before you book. The [safari planning guide](kenya/safari-kenya) explains how to choose an operator."
       ]
     },
     {
-      "title": "The park fee and the gates",
+      "title": "The park fee, the gates and how to pay",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "The park fee is USD 90 per non-resident adult and USD 45 per child, for a single entry valid for up to 24 hours; children aged five and under are exempt. A vehicle under six seats pays KES 600 a day on top. A two-night stay covers three calendar days in the park, so budget three entries: USD 270 a person.",
-        "Kimana Gate is the eastern entrance, and the road from Nairobi reaches the park near Iremito. Lodge and package rates are quoted without the park fee: Ol Tukai's and Tortilis Camp's published rates exclude it, and Serena's air package does not list it."
+        "The park fee is USD 90 per non-resident adult and USD 45 per child for one entry, valid for up to 24 hours; children aged five and under are free. A vehicle with fewer than six seats pays KES 600 a day on top. Pay online through the Kenya Wildlife Service's eCitizen page (KWSpay) before the day, which spares you a queue at the gate. None of the lodge rates or packages in this guide include the fee.",
+        "Count entries by the clock, not by nights. On the fly-in timings you enter at the airstrip soon after 08:05 on day 1 and leave on the 08:15 or 08:30 flight on day 3, a little over 48 hours later, so each person needs three entries: USD 540 for two. By train you reach Iremito Gate, about 80 km from Emali, in the late morning and leave after breakfast on day 3 for the 12:36 train, inside 48 hours: two entries each, USD 360 for two.",
+        "Iremito on the Emali road, Meshanani on the Namanga side and Ol Kelunyiet are the busiest road gates, and curio sellers wait at all three. Kimana Gate lies on the south-eastern side by the camps along the Kimana road, and Kitirua on the far south-western boundary. Fly-in guests enter at the airstrip gate, Empusel."
       ]
     },
     {
       "title": "What two nights cost",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "| Two people, two nights | Fly-in | Train and road |\n|---|---|---|\n| Lodge | USD 1,920 (Serena air package, USD 960 each) | USD 1,680 (Ol Tukai package: USD 880 first night, USD 400 each for the extra night) |\n| Flights or train | in the package | KES 1,560 return for two, economy (about USD 12) |\n| Park fees | USD 540 (three entries for two adults) | USD 540 |\n| Nairobi night before the 07:30 flight, Aero Club | USD 185 | none |\n| Nairobi meals around the flight | about USD 40 (two burgers and two curries at Java House menu prices, with water) | none |\n| 10% buffer for drinks, tips, taxis and a Safaricom SIM | about USD 269 | about USD 223 |\n| **Total for two** | **about USD 2,950** | **about USD 2,450** |",
-        "Rates are for 1 October to 20 December 2026 for Serena and 1 November to 22 December 2026 for Ol Tukai, and shillings convert at KES 129.96 to the dollar, the Central Bank of Kenya's indicative rate for 12 November 2026. The fly-in version gives two game drives a day and the train version one, which is why it costs about USD 500 more for two. For the road, a private driver-guide car with an operator costs more than the train: Masai Mara Travel's six-day Mara, Naivasha and Amboseli safari, which opens with these two nights, is USD 2,210 per person for two or three people. Add the London-Nairobi flight on top; the [seven-day itinerary](kenya/kenya-7-days) and the [trip-cost guide](kenya/kenya-trip-cost) price it from a European hub."
+        "| Two people, two nights, July to September | Fly-in | Train and road |\n|---|---|---|\n| Lodge, meals and drives | USD 2,250 (Serena air package, USD 1,125 each, return flight and two drives a day included) | USD 1,980 (Ol Tukai train package: USD 1,025 for the first night for two, USD 475 each for the second, one drive a day) |\n| Train, economy return for two | none | about USD 10 (KES 1,560) |\n| Park fees | USD 540 (three 24-hour entries each) | USD 360 (two entries each) |\n| Nairobi night before, Aero Club double with breakfast | USD 185 | USD 185 |\n| Supper the night before and lunch on day 3 at Java House | about USD 40 | about USD 40 |\n| 10% for drinks, tips, taxis and a Safaricom SIM | about USD 300 | about USD 260 |\n| **Total for two** | **about USD 3,320** | **about USD 2,830** |\n| Return flights London–Nairobi, about USD 730 each | USD 1,460 | USD 1,460 |\n| **Total with international flights** | **about USD 4,780** | **about USD 4,290** |",
+        "The model is two adults sharing a room for two nights in July to September, on the latest dry-season rates the lodges publish: Serena's for 16 June to 30 September 2026 and Ol Tukai's peak rate for 1 June to 31 October 2026, since neither has 2027 prices out yet. Meals are Java House's 2026 menu prices for two chicken stews with mukimo, a beef burger, a chicken curry and four bottles of water, KES 5,400, and shillings convert at KES 129.96 to the dollar, the Central Bank of Kenya's rate for 12 November 2026. Taxis from the Aero Club to Wilson or to Nairobi Terminus sit in the 10%.",
+        "The fly-in version costs about USD 490 more for two. Its package carries the return flight, worth USD 760 for two at Mombasa Air Safari's published fare, and a second drive every day, while the morning flight times add a third park entry each; Serena's room and board alone come out cheaper than Ol Tukai's train package.",
+        "Rates are lower in the short rains. From 1 November to 20 December 2026 the same trip costs about USD 2,960 for two by air (Serena USD 960 each) and about USD 2,510 by train (Ol Tukai USD 880 for the first night for two and USD 400 each for the second).",
+        "A London–Nairobi economy return costs about GBP 550 per person on a comparison page for February and March 2027 departures, about USD 730 at the Central Bank of Kenya's pound rate; fares for your own dates will differ."
       ]
     },
     {
-      "title": "Three places to sleep",
+      "title": "Four places to sleep",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Rates below are stated per room or per person sharing as marked, all full board. Ol Tukai Lodge sits inside the park and publishes 2026 rack rates for non-residents: USD 580 for a double room from 1 November to 23 December and USD 650 from 24 December to 2 January 2027, per room. Its ground package, with airstrip transfers and two game drives a day, is USD 430 per person for the first night and USD 385 for each extra night.",
-        "Amboseli Serena Safari Lodge, also inside the park, has 92 rooms and one suite with balconies facing the mountain. A double is USD 390 a night, per room, for 1 October to 22 December 2026, and the two-night Adventure Air Package is USD 960 per person for 1 October to 20 December (USD 675 for one night, USD 285 for each extra night); it covers the return flight, airstrip transfers, two game drives a day and a guided green tour.",
-        "Tortilis Camp, run by Elewana, lists full board at USD 491 per person sharing for 1 November to 19 December 2026 and its game package, with shared drives twice a day, a sundowner and airstrip transfers, at USD 691 per person sharing. House wines, beer and soft drinks are in the rate. The camp lists a Maasai cultural visit at USD 85 per person and a two-hour guided walking safari at USD 90 as extras."
+        "All four rates below are full board, and the park fee is extra everywhere.",
+        "Ol Tukai Lodge stands in the Ol Tukai area at the centre of the park, between the swamps. Its 2026 non-resident rate for a double room is USD 650 a night from 1 June to 31 October and USD 580 from 3 January to 31 March and from 1 November to 23 December. The ground package, with airstrip transfers and two game drives a day, is USD 485 per person for the first night and USD 385 for each extra night from June to October (USD 430 and USD 385 in the other high-season months).",
+        "Amboseli Serena Safari Lodge sits beside a spring south of Ol Tukai, its Maasai-styled buildings set in water gardens around a palm-shaded pool. A double room is USD 390 a night for 1 October to 22 December 2026 on a booking-site page. The two-night Adventure Air Package is USD 1,125 per person for 16 June to 30 September 2026 and USD 960 for 1 October to 20 December (one night USD 805 or USD 675), and covers the return flight, airstrip transfers, two game drives a day and a guided green tour.",
+        "Tortilis Camp, run by Elewana, is a tented camp on the Kitirua concession just outside the park's south-western edge. Its game package, with shared drives twice a day, a sundowner and airstrip transfers, is USD 915 per person sharing from 1 July to 31 October 2026 and USD 691 from 1 November to 19 December; full board alone is USD 715 or USD 491. House wines, beer and soft drinks are in the rate, and a two-hour guided walking safari costs USD 90 per person and a Maasai cultural visit USD 85.",
+        "Kibo Safari Camp is the lower-priced choice: 110 tents about 1 km outside Kimana Gate, with views of the mountain and vegetables from the camp's own farm. A double tent costs USD 320 a night from 1 November to 22 December 2026 and USD 470 from 15 June to 30 September 2026 on a booking-site page. Game drives are not in the rate, so book a vehicle with your operator."
       ]
     },
     {
       "title": "Day by day, and camp rules",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "**Day 1.** Fly from Wilson at 07:30 and land at 08:05; the lodge transfer brings you in for a late-morning arrival, lunch and a first afternoon drive across the plain and the swamps. By train, take the 08:00 from Nairobi to Emali for 09:27 and add the lodge transfer from the station. By road, expect 4 to 5 hours from Nairobi.",
-        "**Day 2.** Leave at first light for the mountain and the elephants coming out of the swamps; return for breakfast and the middle of the day at the lodge. Go out again in the late afternoon, finishing at Observation Hill at sunset.",
-        "**Day 3.** The 08:15 flight lands at Wilson at 08:50, and the car to a city hotel or Jomo Kenyatta follows; by road, leave after breakfast and arrive in Nairobi in daylight. Amboseli pairs with the [Maasai Mara](kenya/maasai-mara) on a longer safari.",
-        "Wild animals walk through camps at night: do not walk around after dark, and leave the vehicle only where your guide says it is safe. Germany advises independent travellers to sleep in national parks only in lodges or guarded campsites. Malaria risk applies below 2,500 metres all year, which includes Amboseli; the [health and safety guide](kenya/health-and-safety-kenya) covers tablets and repellent."
+        "**Day 1.** Fly from Wilson at 07:30 and land at 08:05; the lodge car brings you in for lunch, and the first full drive goes out in the late afternoon, ending at Observation Hill. By train, the 08:00 from Nairobi Terminus reaches Emali at 09:27 and the lodge transfer has you in the park by late morning.",
+        "**Day 2.** Leave at first light along the Enkongo Narok and Longinye swamps, with the mountain at its clearest behind the herds, and come back for a late breakfast and the middle of the day at the lodge. Go out again in the late afternoon for the swamps and the last light on Kilimanjaro.",
+        "**Day 3.** Breakfast from 06:00 facing the mountain, then the 08:15 AirKenya or 08:30 Mombasa Air Safari flight back to Wilson, landing at 08:50 or 09:05. By train, leave after breakfast for the 12:36 from Emali, in Nairobi at 14:10. Amboseli pairs with the [Maasai Mara](kenya/maasai-mara) on a longer safari, and Mombasa Air Safari flies from Amboseli to the Mara daily at 09:15.",
+        "Wild animals walk through the lodges and camps at night, so do not walk around after dark. Germany advises independent travellers to sleep in national parks only in lodges or guarded campsites. Malaria risk applies below 2,500 metres all year, which includes Amboseli; the [health and safety guide](kenya/health-and-safety-kenya) covers tablets and repellent."
       ]
     }
   ],
   "faqs": [
     {
       "q": "How many nights do I need in Amboseli?",
-      "a": "Two nights give four game drives, enough for the elephants, the swamps and a morning on Kilimanjaro. One night is possible with the morning flight, but leaves one drive."
+      "a": "Two. On the fly-in packages they give three full game drives, the afternoon of day 1 and both drives on day 2; Ol Tukai's train package includes one drive a day. One night gives the afternoon drive and, at most, a short dawn drive before the morning flight back."
     },
     {
       "q": "How much is the Amboseli park fee?",
-      "a": "USD 90 per non-resident adult and USD 45 per child for one entry, valid up to 24 hours. Children aged five and under are exempt. A two-night stay needs three entries, USD 270 a person, and most lodge rates leave the fee out."
+      "a": "USD 90 per non-resident adult and USD 45 per child for one entry valid up to 24 hours; children aged five and under are free. Count by the clock: the morning flights in and out need three entries each, the train two. Pay online on the Kenya Wildlife Service's eCitizen page before you go."
     },
     {
       "q": "Can I see Kilimanjaro from Amboseli all year?",
-      "a": "Not always. The summit is clearest at dawn and in the dry seasons set out above; the main rains, March to May, are the poorest bet."
+      "a": "Not every day. The summit shows most often at sunrise and sunset and hides in cloud for much of the day; dry-season haze can blur it, and the air is clearest after rain."
     },
     {
       "q": "Is it safe to drive from Nairobi to Amboseli?",
-      "a": "Most of the road is tarred, but Canada warns of armed attacks on overland routes to Amboseli, so go with a licensed operator, in daylight, or fly or take the train to Emali."
+      "a": "Go with a licensed operator and arrive in daylight; the road section above gives the government advisories. Flying, or the train to Emali, cuts out most of the drive."
     },
     {
       "q": "Can I do Amboseli without flying?",
-      "a": "Yes. The Madaraka Express reaches Emali at 09:27 and Ol Tukai Lodge collects you there; the all-in cost for two is about USD 2,450 against about USD 2,950 for the fly-in version."
+      "a": "Yes. The Madaraka Express reaches Emali at 09:27 and Ol Tukai Lodge collects you there; two people spend about USD 2,830 all in for two nights in July to September, against about USD 3,320 flying in."
     }
   ],
   "airport": {
@@ -109,7 +127,7 @@
     "name": "Jomo Kenyatta International Airport",
     "address": "Jomo Kenyatta International Airport, Nairobi, Kenya",
     "mode": "gateway",
-    "onward": "Cross Nairobi to Wilson Airport for the 07:30 AirKenya flight to Amboseli (landing 08:05), or go by road with an operator.",
+    "onward": "Cross Nairobi to Wilson Airport for the 07:30 Mombasa Air Safari or AirKenya flight to Amboseli (landing 08:05), or take the 08:00 train from Nairobi Terminus to Emali.",
     "alternative": {
       "iata": "WIL",
       "name": "Wilson Airport",
@@ -132,90 +150,135 @@
     -2.64114
   ],
   "stayProfile": "nature",
-  "stayText": "Choose a lodge inside the park for dawn drives, or a camp beside it for a quieter evening; flight packages bundle drives and airstrip transfers.",
+  "stayText": "Sleep in the Ol Tukai area at Ol Tukai Lodge or Amboseli Serena for the shortest drives to the swamps, at Tortilis on the Kitirua concession for a quieter camp, or at Kibo by Kimana Gate for a lower rate.",
   "hotelBases": [
     {
       "name": "Ol Tukai Lodge",
       "address": "Ol Tukai Lodge, Amboseli National Park, Kenya",
-      "note": "Inside the park, rooms facing Kilimanjaro or the plains; sells a train package from Emali.",
+      "note": "Inside the park between the swamps; sells the train package from Emali station.",
       "hotel": false,
       "band": "mid",
-      "rate": "Double room per room, full board, USD 580 for 1 November to 23 December 2026; park fee extra."
+      "rate": "Double room per room, full board, USD 650 for 1 June to 31 October 2026 and USD 580 for 1 November to 23 December 2026; park fee extra."
     },
     {
       "name": "Amboseli Serena Safari Lodge",
       "address": "Amboseli Serena Safari Lodge, Amboseli National Park, Kenya",
-      "note": "92 rooms inside the park, with balconies facing the mountain; fly-in package includes the flight.",
+      "note": "Inside the park beside a spring; its two-night air package includes the flight from Wilson.",
       "hotel": false,
       "band": "mid",
-      "rate": "Double per room, full board, USD 390 for 1 October to 22 December 2026; two-night Adventure Air Package USD 960 per person for 1 October to 20 December 2026."
+      "rate": "Double per room, full board, USD 390 for 1 October to 22 December 2026; two-night Adventure Air Package USD 960 per person (1 October to 20 December 2026) or USD 1,125 (16 June to 30 September 2026)."
     },
     {
       "name": "Tortilis Camp",
       "address": "Tortilis Camp, Amboseli, Kenya",
-      "note": "Camp whose game package includes shared drives twice a day, a sundowner and airstrip transfers.",
+      "note": "Tented camp on the Kitirua concession; its game package includes shared drives twice a day and airstrip transfers.",
       "hotel": false,
       "band": "upper",
-      "rate": "Game package USD 691 per person sharing, 1 November to 19 December 2026."
+      "rate": "Game package USD 691 per person sharing, 1 November to 19 December 2026; USD 915, 1 July to 31 October 2026."
+    },
+    {
+      "name": "Kibo Safari Camp",
+      "address": "Kibo Safari Camp, Kimana, Amboseli, Kenya",
+      "note": "Tents about 1 km outside Kimana Gate; drives are booked separately.",
+      "hotel": false,
+      "band": "budget",
+      "rate": "Double tent per room, full board, USD 320 for 1 November to 22 December 2026; USD 470 for 15 June to 30 September 2026."
     }
   ],
-  "staySection": 5,
+  "staySection": 6,
   "food": [
     {
+      "name": "Mukimo with chicken stew",
+      "description": "A Kikuyu mash of potato, green maize, spinach and lentils, served with chicken in tomato gravy and sautéed cabbage and carrots.",
+      "whereToLook": "Java House, which runs the restaurant at the Aero Club beside Wilson Airport: KES 1,190.",
+      "mealPlan": "Supper the night before the 07:30 flight."
+    },
+    {
+      "name": "Chapati with sukuma wiki",
+      "description": "Soft, layered flatbread fried on a griddle, eaten with sukuma wiki, collard greens cooked with onion and spices.",
+      "whereToLook": "Java House at the Aero Club: two chapatis KES 200 and a side of sukuma wiki KES 260.",
+      "mealPlan": "Beside the stew, or with lunch back in Nairobi on day 3.",
+      "caution": "Chapati is made with wheat flour. In the park, Amboseli Serena Safari Lodge caters for vegetarian, gluten-free and kosher diets."
+    },
+    {
       "name": "Nyama choma",
-      "description": "Goat or beef roasted over charcoal and cut at the table, eaten with kachumbari (tomato and onion salad) and ugali, a stiff maize-flour porridge.",
-      "whereToLook": "Nyama choma bars in Emali and Kimana towns, on the roads towards the park.",
-      "mealPlan": "Lunch on the road or train day."
+      "description": "Meats roasted on Maasai swords over a charcoal pit and carved at the table onto hot iron plates, with salads, sides and sauces; a vegetarian menu is served too.",
+      "whereToLook": "Carnivore, about 4 km from the Aero Club on the Lang'ata side of Wilson: the fixed Beast of a Feast is KES 4,950 with soup, dessert and tea or coffee, open daily from midday to 22:00.",
+      "mealPlan": "A long dinner the night before the flight or the train."
     },
     {
-      "name": "Ugali with sukuma wiki",
-      "description": "Ugali served with sukuma wiki, collard greens fried with onion and tomato, the everyday Kenyan plate.",
-      "whereToLook": "Local eateries (hotelis) in Emali, beside the Madaraka Express station, and in Kimana.",
-      "mealPlan": "A cheap lunch for train and road travellers."
-    },
-    {
-      "name": "Githeri",
-      "description": "Maize and beans boiled together and often fried with onion and tomato, a filling stew eaten on its own or with chapati.",
-      "whereToLook": "Hotelis in Emali and Kimana.",
-      "mealPlan": "Lunch between the train and the lodge transfer."
-    },
-    {
-      "name": "Chapati with beans or stew",
-      "description": "Flat wheat bread fried on a griddle, eaten with a bean or meat stew.",
-      "whereToLook": "Hotelis in Emali and Kimana.",
-      "mealPlan": "Quick breakfast or lunch."
-    },
-    {
-      "name": "Mandazi with chai",
-      "description": "Lightly sweet fried dough triangles served with milky spiced tea.",
-      "whereToLook": "Roadside tea stalls in Emali and Kimana.",
-      "mealPlan": "Morning stop on the drive."
+      "name": "Mutura",
+      "description": "Kenya's own sausage of minced mutton, liver and tripe, roasted slowly over wood until the skin crisps.",
+      "whereToLook": "Amaica at Jomo Kenyatta International Airport, Terminal 1A, open around the clock: KES 650.",
+      "mealPlan": "A first bite on landing, before the drive across Nairobi to Wilson."
     }
   ],
-  "foodSection": 6,
+  "foodSection": 7,
   "sources": [
     {
       "label": "Amboseli Trust for Elephants · Amboseli",
       "url": "https://www.elephanttrust.org/amboseli/",
-      "supports": "Swamps fed by the Kilimanjaro forest catchment; some 1,500 elephants; 8,000 square kilometre unfenced ecosystem; park 392 square kilometres; UNESCO biosphere reserve 1991; Trust's work since 1972 (home page).",
+      "supports": "Swamps fed by the Kilimanjaro forest catchment; some 1,500 elephants; 8,000 square kilometre unfenced ecosystem; park of 392 square kilometres.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Amboseli Trust for Elephants · Home",
+      "url": "https://www.elephanttrust.org/",
+      "supports": "Elephants monitored since 1972; nowhere are wild elephants known for as long as in Amboseli.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Wildlife Service · Amboseli Ecosystem Management Plan 2008–2018 (EU Africa Knowledge Platform copy)",
+      "url": "https://africa-knowledge-platform.ec.europa.eu/sites/default/files/2019-03/Amboseli_ecosystem_final_approved_plan.pdf",
+      "supports": "Amboseli means salty dust, volcanic ash from Kilimanjaro; springs from Kilimanjaro feed the swamps; swamps Longinye, Ol Tukai Orok and Enkongo Narok in the high-use zone (about 25% of the park) with the Ol Tukai enclave and lodges; Observation Hill the highest point, with a walking trail and picnic site; Imerishari and Kitirua hills with picnic sites; walking opportunities on the group ranches; activities limited to vehicles inside the park; seasonal Lake Amboseli and Kitirua hills in the west; over 400 bird species, 40 raptors, migrants October–December; lion, cheetah, hyena, leopard, caracal; zebra, wildebeest, giraffe; elephants approachable; biosphere reserve 1991 with six group ranches; Kitirua concession on Olgulului group ranch; Meshanani, Ol Kelunyiet and Iremito the busiest gates with curio hawkers; Kimana, Kitirua and Empusel (airstrip) gates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Rough Guides · Amboseli National Park",
+      "url": "https://www.roughguides.com/destinations/africa/kenya/national-parks-mombasa-highway/amboseli-national-park",
+      "supports": "Kilimanjaro most likely seen at sunrise and sunset, often under cloud; dry-season haze; clearer air in the rains; seasonal Lake Amboseli partly fills in the rains with flamingos and pelicans.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Tanzania National Parks · Kilimanjaro National Park brochure",
       "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1633027058-KI.pdf",
-      "supports": "Rainy periods October to November and March to May, snow on the peak; dry season from late June to September and December to early March with clear days; Kibo 5,895 m.",
+      "supports": "Kibo 5,895 m, covered by snow all year; snow accumulates on the peak in the rainy seasons.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Kenya Gazette · Legal Notice 160 of 2025, Wildlife Conservation and Management (Access, Entry and Conservation) Fees Regulations (Parliament library copy)",
+      "label": "World Meteorological Organization · Voi climate (Kenya Meteorological Department)",
+      "url": "https://worldweather.wmo.int/en/json/1800_en.json",
+      "supports": "Monthly mean rainfall at Voi: 34, 29, 79, 100, 30, 6, 3, 8, 15, 26, 106 and 119 mm from January to December.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Gazette · Legal Notice 160 of 2025, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations (Parliament library copy)",
       "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
-      "supports": "Amboseli non-resident adult USD 90 and child USD 45 per single entry valid up to 24 hours; vehicle under six seats KES 600 a day; exemption for children aged five and under.",
+      "supports": "Amboseli non-resident adult USD 90 and child USD 45; daily fee for a single access valid for a period not exceeding 24 hours; vehicles under six seats KES 600 a day; children aged five and under exempt.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sheldrick Wildlife Trust · Nairobi Nursery visiting",
+      "url": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+      "supports": "Kenya Wildlife Service park entry fees are paid on the eCitizen online platform, ideally before the visit.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "The Star · KWS to visitors: use Meshanani gate to access Amboseli National Park (30 May 2025)",
+      "url": "https://www.the-star.co.ke/news/2025-05-30-visitors-to-use-meshanani-gate-to-access-amboseli",
+      "supports": "KWS notice recommending Meshanani Gate via the Kitengela–Namanga road while the Nairobi–Mombasa highway was blocked between Emali and Masimba.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mombasa Air Safari · Flight schedule and fares 2026",
+      "url": "https://mombasaairsafari.com/flight-information/schedule",
+      "supports": "Wilson–Amboseli daily 07:30–08:05, Amboseli–Wilson 08:30–09:05; USD 190 plus USD 20 one way, USD 340 plus USD 40 return; Amboseli–Mara daily 09:15–10:30.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "AirKenya Express · Flight schedule 2026",
       "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
-      "supports": "Daily Wilson to Amboseli 07:30–08:05 and return 08:15–08:50, valid to 31 December 2026, minimum two passengers; check-in 60 minutes before departure.",
+      "supports": "Daily Wilson–Amboseli 07:30–08:05 and return 08:15–08:50, minimum two passengers; check-in 60 minutes before departure at Wilson.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -227,43 +290,109 @@
     {
       "label": "Safarilink · Flights in Kenya, Tanzania and Zanzibar",
       "url": "https://www.flysafarilink.com/",
-      "supports": "Wilson Airport departures, with Amboseli listed among its destinations.",
+      "supports": "Flights to Amboseli from Wilson Airport.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Kenya Railways · Madaraka Express train schedule and fares (February 2026)",
       "url": "https://metickets.krc.co.ke/MADARAKA-EXPRESS-SCHEDUL_E-FARE-REVISION.pdf",
-      "supports": "Inter-County train 08:00 from Nairobi, Emali 09:27; Nairobi to Emali economy KES 390 and first class KES 1,190.",
+      "supports": "Inter-County 08:00 Nairobi Terminus, Emali 09:27; return Emali 12:36, Nairobi 14:10; Nairobi–Emali economy KES 390, first class KES 1,190.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap contributors · Driving distances (OSRM)",
+      "url": "https://router.project-osrm.org/",
+      "supports": "About 215 km Nairobi to Iremito Gate; about 165 km Nairobi to Namanga; about 80 km Emali station to Iremito Gate and about 90 km to Ol Tukai Lodge; about 17 km Aero Club to Nairobi Terminus; about 4 km Aero Club to Carnivore.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Ol Tukai Lodge · 2026 non-resident rack rates",
       "url": "https://oltukailodge.com/rates-and-packages/Rack-Rates-Non-Residents.pdf",
-      "supports": "Double room full board USD 580 (1 November to 23 December) and USD 650 (24 December to 2 January 2027); ground package USD 430 first night, USD 385 extra night; park fee not included.",
+      "supports": "Double full board USD 650 (1 June–31 October) and USD 580 (3 January–31 March, 1 November–23 December); ground package USD 485 / 430 first night, USD 385 extra night; park fee not included.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Ol Tukai Lodge · 2026 SGR package",
       "url": "https://oltukailodge.com/rates-and-packages/SGR-Train-Package.pdf",
-      "supports": "Emali station transfers, full board, one game drive a day, minimum two nights; double USD 880 first night and USD 400 per person extra night, 1 November to 22 December; park fee not included.",
+      "supports": "Emali station transfers, full board, one game drive a day, minimum two nights; double first night USD 1,025 (1 June–31 October) or USD 880 (1 November–22 December), extra night USD 475 or USD 400 per person; park fee not included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ol Tukai Lodge · Home",
+      "url": "https://oltukailodge.com/",
+      "supports": "Night game drives 19:00–21:00 and 21:00–23:00 with a warden or officer on duty.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Serena Hotels · Adventure Air Packages",
       "url": "https://www.serenahotels.com/offers/serena-adventure-air-package",
-      "supports": "Amboseli Serena Safari Lodge two nights USD 960, one night USD 675, extra night USD 285 per person for 1 October to 20 December 2026; return airfare, airstrip transfers, full board, two game drives a day and a green tour.",
+      "supports": "Amboseli Serena two nights USD 1,125 per person (16 June–30 September 2026) and USD 960 (1 October–20 December 2026), one night USD 805 / 675; return airfare, airstrip transfers, full board, two game drives a day, green tour.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Serena Hotels · Amboseli Serena Safari Lodge",
       "url": "https://www.serenahotels.com/amboseli",
-      "supports": "Lodge in Amboseli National Park with Kilimanjaro views; Observation Hill sundowner drive.",
+      "supports": "Lodge beside a spring with water gardens and a palm-shaded pool; breakfast 06:00–09:00; bush breakfast 08:00–09:00 after a drive; Observation Hill sundowner 17:00–18:15 facing Kilimanjaro; day drive about 2 hours USD 70, night drive USD 95 per person; vegetarian, gluten-free and kosher diets.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Amboseli Serena Safari Lodge (booking-site page)",
+      "url": "https://africanspicesafaris.com/tour/amboseli-serena-safari-lodge",
+      "supports": "Double USD 390 full board, 1 October–22 December 2026.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Elewana · Tortilis Camp Amboseli rates and seasons 2026",
       "url": "https://elewanacollection.com/tortilis-camp-amboseli/rates-and-seasons",
-      "supports": "Full board USD 491 and game package USD 691 per person sharing (1 November to 19 December); inclusions and exclusions; walking safari USD 90 and Maasai visit USD 85.",
+      "supports": "Game package USD 915 (1 July–31 October) and USD 691 (1 November–19 December) per person sharing; full board USD 715 / 491; inclusions; walking safari USD 90 and Maasai visit USD 85.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Kibo Safari Camp (booking-site page)",
+      "url": "https://africanspicesafaris.com/tour/kibo-safari-camp",
+      "supports": "About 1 km from Kimana Gate; 110 tents; produce from the camp farm; double full board USD 320 (1 November–22 December 2026) and USD 470 (15 June–30 September 2026).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris · Aero Club of East Africa (booking-site page)",
+      "url": "https://africanspicesafaris.com/tour/aero-club-of-east-africa-nairobi",
+      "supports": "Founded 1927 beside Wilson Airport; Crew Room USD 185 a night with breakfast and taxes, 2026 non-resident rate; meals at Java.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Java House · Menu 2026",
+      "url": "https://javahouseafrica.com/2026_menu/Java-MENU.pdf",
+      "supports": "Beef burger KES 1,010, chicken curry KES 1,210, still water KES 200, chapati (2) KES 200 and sukuma wiki KES 260, prices including VAT and catering levy.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Java House · Home",
+      "url": "https://javahouseafrica.com/",
+      "supports": "Chicken stew with mukimo of potato, green maize, spinach and lentils, KES 1,190.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Tamarind Group · Carnivore",
+      "url": "https://www.tamarind.co.ke/carnivore/",
+      "supports": "Meats roasted on Maasai swords over a charcoal pit and carved at the table; Beast of a Feast KES 4,950 with soup, dessert and tea or coffee; vegetarian menu; open daily midday to 22:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Amaica · The Restaurant",
+      "url": "https://www.amaica.rest/",
+      "supports": "JKIA Terminal 1A branch open 24 hours; artisanal mutura KES 650.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Central Bank of Kenya · Weekly Bulletin, week ending 13 November 2026",
+      "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf",
+      "supports": "KES 129.96 per US dollar on 12 November 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Expedia · Flights from London to Nairobi",
+      "url": "https://www.expedia.co.uk/lp/flights/lon/nbo/london-to-nairobi",
+      "supports": "Comparison-site return fares of about GBP 539 to 568 from London to Nairobi for February and March 2027 departures.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -283,54 +412,6 @@
       "url": "https://travelhealthpro.org.uk/countries/kenya",
       "supports": "Malaria risk across Kenya below 2,500 m, including game parks, all year.",
       "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Wikipedia · Amboseli National Park",
-      "url": "https://en.wikipedia.org/wiki/Amboseli_National_Park",
-      "supports": "392 km2 core of an 8,000 km2 ecosystem; two of the five main swamps; dried-up Pleistocene lake; 400 bird species including 47 raptors; Empusel, salty dusty place, 1883.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Tawi Lodge · All you need to know",
-      "url": "https://www.tawilodge.com/en/all-you-need-to-know",
-      "supports": "3,000-acre private conservancy five minutes from Kimana Gate, the eastern entrance to Amboseli.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "African Spice Safaris · Amboseli Serena Safari Lodge (booking-site page)",
-      "url": "https://africanspicesafaris.com/tour/amboseli-serena-safari-lodge",
-      "supports": "Double USD 390 full board, 1 October to 22 December 2026; 270 km and 4 to 5 hours from Nairobi.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Mombasa Air Safari · Flight schedule and fares 2026",
-      "url": "https://mombasaairsafari.com/flight-information/schedule",
-      "supports": "Wilson to Amboseli USD 190 plus a USD 20 fuel surcharge one way, minimum two passengers.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "African Spice Safaris · Aero Club of East Africa (booking-site page)",
-      "url": "https://africanspicesafaris.com/tour/aero-club-of-east-africa-nairobi",
-      "supports": "Crew Room double USD 185 a night with breakfast, 2026 non-resident rate, beside Wilson Airport.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Java House · Menu 2026",
-      "url": "https://javahouseafrica.com/2026_menu/Java-MENU.pdf",
-      "supports": "Beef burger KES 1,010, chicken curry KES 1,210 and still water KES 200, including VAT.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Central Bank of Kenya · Weekly Bulletin, week ending 13 November 2026",
-      "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf",
-      "supports": "KES 129.96 per US dollar on 12 November 2026.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Masai Mara Travel · 6 days Kenya safari",
-      "url": "https://www.masaimara.travel/masai-mara-lake-naivasha-amboseli-kenya-safari.php",
-      "supports": "Six-day Mara, Naivasha and Amboseli safari, 2 nights at Amboseli Serena, USD 2,210 per adult for 2-3 people from 1 October to 19 December 2026.",
-      "checkedOn": "2026-12-01"
     }
   ],
   "review": {
@@ -341,7 +422,8 @@
       "URL check: no source URL returned an error in the lint run; OSRM distance is from the shared facts.",
       "Gaps: Amboseli gate opening hours, the return Madaraka Express time from Emali and the names of the individual swamps are on pages that did not load or give no source (kws.go.ke TLS error, krc.co.ke bot block); the Ol Tukai package rates are quoted as listed (first night per double, extra night per person) and the sheet says it is based on four guests.",
       "Costs: fly-in total uses Serena's package for two (USD 1,920), three park entries (USD 540), the Aero Club night (USD 185), about USD 40 of Java House meals and a 10% buffer; road total uses the Ol Tukai package, three entries and economy train fares. No operator publishes an Amboseli-only road price, so the road figure is the train version. Park-day counting (three entries for two nights) is the guide's budgeting basis, not a KWS ruling.",
-      "Road distance (215 km to the gate area) is OpenStreetMap routing; 270 km and 4 to 5 hours to Serena is the lodge's booking-site page and matches the ten-day itinerary. Serena double USD 390 and the Aero Club USD 185 match the ten-day and seven-day itineraries."
+      "Road distance (215 km to the gate area) is OpenStreetMap routing; 270 km and 4 to 5 hours to Serena is the lodge's booking-site page and matches the ten-day itinerary. Serena double USD 390 and the Aero Club USD 185 match the ten-day and seven-day itineraries.",
+      "Round 3 fixer (2026-12-02, pages read 2026-12-01/02): budget rebuilt for July-September on the latest dry-season rates (Serena 16 Jun-30 Sep 2026, Ol Tukai peak Jun-Oct 2026; no 2027 rates published) with the Nov-Dec totals in a line; same Aero Club night and Java meals in both columns; entries counted by the 24-hour clock (fly-in 08:05 in, 08:15/08:30 out on day 3 = just over 48 h = 3 entries; train ~late-morning in via Iremito, out before the 12:36 Emali train = 2); international flight line reuses the edition's Expedia London figure (GBP 550 = USD 730; the page returned nothing readable on re-open today, not bypassed). Answer box names Mombasa Air Safari (time and fare) and both packages. Season from KMD/WMO Voi rainfall; 'completely clear' dropped. Park geography (three swamps, Observation Hill trail and picnic site, in-vehicle rule, Lake Amboseli, gates incl. Meshanani, Empusel airstrip gate) from the KWS Amboseli Ecosystem Management Plan 2008-2018 (EU platform copy; kws.go.ke TLS, NEMA 2024 copy 404); summit cloud and haze from Rough Guides (guidebook, no official page found). Wikipedia, Tawi Lodge, Masai Mara Travel and the agent's 4-5 h drive time removed; OSRM distances instead (Nairobi-Serena is about 223 km by OSRM, so the old 270 km is dropped). Kibo Safari Camp added as the lower-priced stay. Food box moved to named places on the route (Java House at the Aero Club, Carnivore, Amaica JKIA) with one allergen line; lodge menus name no dishes. Ol Tukai SGR sheet reads first night per double, extra night per person ('based on 4 pax'); kept as listed."
     ]
   },
   "photos": [
