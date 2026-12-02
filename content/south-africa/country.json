@@ -1,0 +1,43 @@
+{
+  "title": "South Africa travel guides: Cape Town, the Garden Route and Kruger",
+  "description": "Plan Cape Town, the Winelands and the Garden Route, a Kruger safari or both, with guides to entry, driving, costs, seasons and safety in South Africa.",
+  "heading": "South Africa",
+  "intro": "Most first trips to South Africa join two very different places: Cape Town, with Table Mountain over the city and wine valleys an hour inland, and the bush of Kruger in the north-east, where the day starts at the park gate before sunrise. A domestic flight links them in about two hours. Choose which half you want, or both, then fit the nights, the hire car and the season around that choice.",
+  "regions": [
+    {
+      "slug": "western-cape",
+      "name": "Cape Town and the Western Cape",
+      "intro": "Cape Town, the Stellenbosch and Franschhoek wine valleys, whale season at Hermanus and the Garden Route drive east to Knysna and Tsitsikamma."
+    },
+    {
+      "slug": "northeast",
+      "name": "Johannesburg, Kruger and the Panorama Route",
+      "intro": "Johannesburg as the gateway, Kruger's rest camps and private reserves, and the canyon viewpoints of the Panorama Route on the way."
+    },
+    {
+      "slug": "kwazulu-natal",
+      "name": "Durban and KwaZulu-Natal",
+      "intro": "Durban's beachfront and Indian food, and the basalt walls and hiking trails of the uKhahlamba-Drakensberg."
+    }
+  ],
+  "sections": [
+    {
+      "slug": "destinations",
+      "name": "Destinations",
+      "title": "Which places to put together",
+      "description": "Choose between the Cape, the bush around Kruger and the mountains of KwaZulu-Natal, with the base and the drive each needs."
+    },
+    {
+      "slug": "planning",
+      "name": "Plan your trip",
+      "title": "Before you commit to the trip",
+      "description": "Work out entry, money, the season, driving and safety, and what a trip of ten days costs for two."
+    },
+    {
+      "slug": "itineraries",
+      "name": "Itineraries",
+      "title": "Follow the route night by night",
+      "description": "Ten days from Cape Town along the Garden Route, or fourteen with a flight to Kruger."
+    }
+  ]
+}
