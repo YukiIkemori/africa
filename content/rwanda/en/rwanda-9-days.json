@@ -396,7 +396,7 @@
       "Chimpanzee tracking: Mayebe is the community on the Uwinka side (park map, as in the nyungwe guide); the park publishes no meeting point or distance from Munazi, so the copy says the park gives the meeting point and pick-up time at confirmation.",
       "Food: ibishyimbo has no named Huye restaurant with a readable page, so its line stays general (lunch on the road). Brochettes (SipStack) and isombe and ibitoki (Afrika Bite) name places with their own pages. Drinks and the lunch buffet were removed per the round-3 food rule.",
       "Hotel rates for Flame Tree Village and Mountain Gorilla View Lodge come from African Spice Safaris' rate tables, written as 'about'; Ruzizi and Munazi rates are the parks' own sheets. Flame Tree Village's street (KG 274 St) is from a booking-site listing (W7, hotels.json).",
-      "Photos round 2: the Akagera zebra photo (rwanda-9-days-3) was dropped from the guide and replaced by a golden monkey (Kabatwa, Northern Province) and the Nyungwe canopy walkway; its ledger entry remains in photos.json, which only tools/photos.py writes.",
+      "Photos round 2: the Akagera zebra photo (rwanda-9-days-3) was dropped from the guide and replaced by a golden monkey (Kabatwa, Northern Province) and the Nyungwe canopy walkway; its ledger entry and files were removed on 2 December 2026.",
       "Automated URL check: visitakagera.org/ruzizi-tented-lodge returns 403 to the link checker (bot protection); it was read the same day. The US State Department advisory page returns 403 to scripts; its level is not cited.",
       "Nyungwe prices are from the 2025-2026 scheme, the newest on visitnyungwe.org on 1 December 2026."
     ]
