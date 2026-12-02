@@ -129,7 +129,7 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-The edition is in translation, with German, French and Italian complete and Spanish next. Independent translation
+German, French, Italian and Spanish are complete. Swedish is in progress. Independent translation
 precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -137,9 +137,10 @@ precheck and review follow the full translation. Kenya remains hidden.
 | de | 22/22 | 23/23 | 0 | 0 | 55 | 0 / 0 / 5 |
 | fr | 22/22 | 23/23 | 0 | 0 | 13 | 0 / 0 / 4 |
 | it | 22/22 | 23/23 | 0 | 0 | 31 | 0 / 4 / 10 |
-| es | In progress | Drafted | — | — | — | — |
+| es | 22/22 | 23/23 | 0 | 0 | 17 | 0 / 61 / 2 |
+| sv | In progress | Drafted | — | — | — | — |
 
-Pending after Spanish: `sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Swedish: `nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -166,6 +167,14 @@ names. Register candidates are three third-person verb forms and the pronoun `Le
 to Karen Blixen. The ten other-language candidates are Italian prose or official English names
 and source titles. The joint German, French and Italian QA found 0 cross-language duplicates.
 Local build and validation passed with 216 pages and 0 indexable.
+
+Spanish: all 4,211 stable IDs applied. The country description is 155 characters and the three
+section descriptions are 119, 131 and 84. The 17 checker warnings comprise ten numeric flags
+(Roman-numeral centuries and `IVA` interpreted as IV), three preserved restrictions or negations,
+and four hits on `The` in hospital names. All 61 register candidates were checked in context:
+they are nouns, names or subjunctives. Both other-language candidates are quoted source page
+titles. Joint QA found 0 cross-language duplicates. Local build and validation passed with
+238 pages and 0 indexable.
 
 ### English source issues found while translating
 
