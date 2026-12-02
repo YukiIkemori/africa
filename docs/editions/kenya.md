@@ -129,8 +129,8 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-German, French, Italian, Spanish and Swedish are complete. Dutch is in progress. Independent translation
-precheck and review follow the full translation. Kenya remains hidden.
+German, French, Italian, Spanish, Swedish and Dutch are complete. Danish is in progress.
+Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
 |---|---:|---:|---:|---:|---:|---:|
@@ -139,7 +139,7 @@ precheck and review follow the full translation. Kenya remains hidden.
 | it | 22/22 | 23/23 | 0 | 0 | 31 | 0 / 4 / 10 |
 | es | 22/22 | 23/23 | 0 | 0 | 17 | 0 / 61 / 2 |
 | sv | 22/22 | 23/23 | 0 | 0 | 22 | 0 / 0 / 2 |
-| nl | In progress | Drafted | — | — | — | — |
+| nl | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 4 / 13 |
 
 Pending after Dutch: `da no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
@@ -183,11 +183,19 @@ or restrictions, five century expressions, and four hits on `The` in official ho
 Both other-language candidates are quoted English source titles. Joint QA found 0 cross-language
 duplicates. Local build and validation passed with 260 pages and 0 indexable.
 
+Dutch: all 4,211 stable IDs applied. The country description is 140 characters and the three
+section descriptions are 115, 124 and 93. The 38 checker warnings cover 34 preserved negations
+or restrictions and four hits on `The` in official hospital names. The four register candidates
+are uses of `u` in the speed unit `km/u`. The 13 other-language candidates are Dutch prose or
+quoted English source titles. Joint QA found 0 cross-language duplicates. Local build and
+validation passed with 282 pages and 0 indexable.
+
 ### English source issues found while translating
 
 - `entry-kenya`: the introduction says every visitor needs an approved eTA, while the answer and
-  exemption section limit that requirement to visitors who are not exempt.
-- `best-time-kenya` and `maasai-mara`: the English refers to Nairobi as an area of very low
+  exemption section limit that requirement to visitors who are not exempt. The first-trip FAQ
+  repeats the broad requirement.
+- `best-time-kenya`, `maasai-mara` and `safari-kenya`: the English refers to Nairobi as an area of very low
   malaria risk. `health-and-safety-kenya` distinguishes central Nairobi from the UK advice for the
   whole city.
 - `solo-female-travel-kenya`: the answer puts Diani and Watamu before a morning flight from
@@ -198,6 +206,8 @@ duplicates. Local build and validation passed with 260 pages and 0 indexable.
   do not convert at the exchange rate used in the budget. The body budgets in USD.
 - `kenya-7-days`: the Narok fee source notes differ on whether age eight is free. The official
   schedule annotation and the main paragraph include age eight.
+- `kenya-10-days`: the text describes the 14:00 Ukunda–Wilson flight as seasonal in January–March.
+  Source note 18 lists three high-season windows.
 - `samburu`: the Ashnil tent count is 19 in the text and operator source and 30 in the reseller
   source note. The Sabache source note lists both 2.5 hours to the summit and a three-hour ascent.
 
