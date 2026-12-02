@@ -4,12 +4,12 @@
  "kind": "planning",
  "region": "",
  "title": "Getting around Tanzania: flights, the Zanzibar ferry and safari roads",
- "description": "Pick the right airport, compare Flightlink flights with the Azam ferry to Zanzibar, and see what a safari road transfer or a flight to the Serengeti really involves.",
+ "description": "Pick the right airport, compare the flight and the fast ferry to Zanzibar, and see what the road or a light aircraft to the Serengeti involves.",
  "intro": "A Tanzania trip usually rests on three moves: the airport you land at, the transfer into the parks, and the hop to Zanzibar. Each has a cheaper and a faster version, and a baggage rule that catches people out on the small aircraft.",
- "answer": "Fly into Kilimanjaro (JRO), about 56.5 km by road from Arusha, and let your safari operator drive the circuit in a 4x4. To reach Zanzibar, fly Arusha to Zanzibar direct in 1 hour 15 minutes (Flightlink return fare USD 319) or take the Azam fast ferry from Dar es Salaam (USD 35 one way in economy for a non-resident adult). Pack one soft bag for any flight into the parks.",
+ "answer": "Fly into Kilimanjaro (JRO), about 56 km by road from Arusha, and let your safari operator drive the circuit in a 4x4. Book the hop to Zanzibar as soon as the safari's last day is fixed: the direct flight from Arusha takes 1 hour 15 minutes, with a published return fare of USD 319 per person (Flightlink quotes one-way fares in its booking system), or the fast ferry from Dar es Salaam costs a non-resident adult USD 35 one way in Economy. Pack one soft bag for any flight into the parks.",
  "duration": "One airport, one transfer, one hop to Zanzibar",
  "base": "JRO, ARK, DAR and ZNZ",
- "season": "Flightlink's fares and timetable run to 28 February 2027.",
+ "season": "Flight timetables and fares are valid to 28 February 2027.",
  "searchIntent": "Choose between Tanzania domestic flights, the Dar es Salaam to Zanzibar ferry, the SGR train and safari road transfers, and see which airport to use.",
  "keywords": [
   "getting around Tanzania",
@@ -25,94 +25,99 @@
    "title": "Which airport for which trip",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Four airports cover almost every trip. Kilimanjaro International (JRO) sits between Arusha and Moshi: it is 56.5 km by road to Arusha centre and 47 km to Moshi. Arusha Airport (ARK) is the small field on the edge of town, 7.9 km from the centre and 63 km from JRO; it handles the turboprops to Zanzibar and the park airstrips. Julius Nyerere International (DAR) serves Dar es Salaam, about 12 km by road from the city centre and the ferry area. Zanzibar's Abeid Amani Karume airport (ZNZ) is about 8.2 km by road from Stone Town.",
-    "From ZNZ the road distances are 50.6 km to Paje, 60.7 km to Kendwa and 62.6 km to Nungwi, so the beach you choose sets the length of your transfer; our [Zanzibar beaches guide](tanzania/zanzibar-beaches) compares them, and Stone Town is a short ride from the airport. For a northern-circuit safari, land at JRO, because operators meet international flights there and drive to [Arusha](tanzania/arusha). Park airstrips such as Seronera in the Serengeti are reached by small aircraft only, which the flying section below covers."
+    "Four airports cover almost every trip. Kilimanjaro International (JRO) lies between Arusha and Moshi, about 56 km and an hour by road from Arusha and 47 km from Moshi. It is the airport for a northern-circuit safari: operators meet international flights there and drive you to [Arusha](tanzania/arusha) as part of the safari. If you land before the safari starts, or your package leaves out the pick-up, one Arusha operator charges USD 60 per person each way for a private transfer. Arusha Airport (ARK), a small field about 8 km from the town centre, is where the turboprops leave for Zanzibar and the light aircraft for the park airstrips, Seronera in the Serengeti among them.",
+    "On the coast, Julius Nyerere International (DAR) serves Dar es Salaam and the ferry to Zanzibar. Zanzibar's Abeid Amani Karume airport (ZNZ) is about 8 km by road from Stone Town and about 51 km from Paje, 61 km from Kendwa and 63 km from Nungwi, so the beach you choose sets the length of the last ride. A transfer company lists fixed prices of USD 20 per car to Stone Town and USD 45 to Nungwi, Kendwa, Paje or Jambiani, for 6 to 7 passengers, paid in cash on arrival; our [Zanzibar beaches guide](tanzania/zanzibar-beaches) compares the villages."
    ]
   },
   {
    "title": "Compare the main hops",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "The table sets the common journeys side by side. Flightlink's flight fares are the return fares printed on its fare sheet; the safari fare is a one-way net fare, and the ferry fare is one way for a non-resident adult. Road distances come from OpenStreetMap routing.",
-    "| Route | Mode | Time | Fare | Who it suits |\n|---|---|---|---|---|\n| Arusha to Zanzibar | Flightlink, direct | 1 h 15 min | USD 319 return | Safari to beach in one afternoon |\n| Kilimanjaro to Zanzibar | Flightlink, direct | 1 h | USD 292 return | Straight from JRO, no night in Arusha |\n| Dar es Salaam to Zanzibar | Flightlink, direct | 20 min | USD 60 return | Fast, with luggage limits |\n| Dar es Salaam to Zanzibar | Azam fast ferry | No time published | USD 35 economy to USD 100 Royal, one way | Cheapest crossing; generous luggage checks, no flight |\n| Arusha to Seronera | Flightlink safari flight | No time printed | USD 120 one way, net | Skipping the long drive |\n| Arusha to Seronera | Operator's 4x4 | About 306 km by road | Part of the safari price | Game drives on the way, one vehicle throughout |"
+    "The table sets the common journeys side by side. Flight fares are return fares per adult, and the ferry fare is one way for a non-resident adult.",
+    "| Route | Mode | Time | Fare | Who it suits |\n|---|---|---|---|---|\n| Arusha to Zanzibar | Flightlink, direct | 1 h 15 min | USD 319 return | Safari to beach the same day |\n| Kilimanjaro to Zanzibar | Flightlink, direct | 1 h | USD 292 return | Straight from JRO, no night in Arusha |\n| Dar es Salaam to Zanzibar | Flightlink, direct | 20 min | USD 60 return | The fastest crossing, with a 20 kg bag |\n| Dar es Salaam to Zanzibar | Azam fast ferry | Azam lists sailings and times when you book | USD 35 Economy to USD 100 Royal, one way | The cheapest crossing, in four classes |\n| JRO to Arusha | Private transfer | About 1 h, 56 km | USD 60 per person, one way (one operator's price) | Arriving before the safari starts |\n| Arusha to Seronera | Safari 4x4 | A full day; about 7 h of driving, 306 km | In the safari price | Game viewing on the way |\n| Nairobi (Wilson) to Arusha | Flightlink, direct | 1 h | USD 413 return | Adding Kenya to the trip |\n| Nairobi to Arusha | Riverside shuttle | 08:00 to 13:40 | From GBP 28 a seat | Adding Kenya on a budget |",
+    "For two people whose safari includes the airport pick-up, the move from Arusha to a north-coast beach costs up to about USD 680: up to USD 638 for the flight to Zanzibar at the published return fare (2 × USD 319) and USD 45 for the airport car to Nungwi or Kendwa. If you arrive before the safari starts and book the transfer yourself, add USD 120 (2 × USD 60), for up to about USD 800 in all."
    ]
   },
   {
    "title": "Flying between Arusha, Kilimanjaro, Dar es Salaam and Zanzibar",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Flightlink's ATR 72 turboprops run Arusha to Zanzibar direct at 10:00, 13:00, 15:00, 17:00 and 18:30, with the first four taking 1 hour 15 minutes; the 18:30 departure is printed as a direct flight of 1 hour 45 minutes. Zanzibar to Arusha direct leaves at 08:00, 11:00, 15:00 and 16:45. Kilimanjaro to Zanzibar departs at 13:00 and takes 1 hour; the way back leaves at 08:15. Dar es Salaam to Zanzibar takes 20 minutes, with the first flight at 07:00. Dar es Salaam to Arusha direct leaves at 08:00 and 13:00.",
-    "The fare sheet prints return fares only: USD 319 for Arusha and Zanzibar in either direction, USD 292 from Kilimanjaro, USD 294 for the return from Zanzibar to Kilimanjaro, USD 292 for Dar es Salaam to Arusha and USD 60 for Dar es Salaam and Zanzibar. One-way fares are quoted in Flightlink's booking system. Fares include taxes and the fuel surcharge; children aged 2 to 11 pay 90% of the adult fare and infants under 2 pay 10%. The schedule and fares are valid from 15 July 2026 to 28 February 2027; check the new fare sheet after that.",
-    "Baggage is the rule that matters. Flightlink allows one checked piece of 20 kg on flights within Tanzania and one carry-on of 5 kg, and wheeled or trolley bags are not permitted as hand luggage. Extra checked weight costs USD 5 per kg when there is space. Coastal Aviation, the other main bush-flight operator, also serves Arusha, Zanzibar, Kilimanjaro, Dar es Salaam, Serengeti, Ngorongoro, Lake Manyara and Tarangire; your safari agent quotes its times and fares. France advises asking a travel agency which domestic airlines meet international safety certification, and notes that the EU's operating-ban list names Tanzanian carriers."
+    "Flightlink's ATR 72 turboprops fly Arusha to Zanzibar direct at 10:00, 13:00, 15:00, 17:00 and 18:30, in about 1 hour 15 minutes (the 18:30 arrives at 20:15); the direct flights back leave Zanzibar at 08:00, 11:00, 15:00 and 16:45. Kilimanjaro to Zanzibar leaves at 13:00 and takes 1 hour, and the flight back leaves at 08:15. Dar es Salaam to Zanzibar takes 20 minutes, with the first departure at 07:00, and Dar es Salaam to Arusha runs direct at 08:00 and 13:00. For Kenya, a Cessna Caravan leaves Nairobi's Wilson airport for Arusha at 10:30 and lands at 11:30, and returns from Arusha at 17:00.",
+    "The published fares are return fares, and one-way fares are quoted in Flightlink's booking system: USD 319 between Arusha and Zanzibar, USD 292 from Kilimanjaro to Zanzibar and from Dar es Salaam to Arusha, USD 60 between Dar es Salaam and Zanzibar, and USD 413 from Nairobi Wilson to Arusha. They include taxes and the fuel surcharge. Children aged 2 to 11 pay 90% of the adult fare, on these routes and on the safari flights below, and infants under 2 pay 10%. Timetable and fares are valid from 15 July 2026 to 28 February 2027.",
+    "Baggage is the rule that matters. On flights within Tanzania Flightlink allows one checked piece of 20 kg and one carry-on of 5 kg, and wheeled or trolley bags are not accepted as hand luggage; extra checked weight costs USD 5 per kg when there is space. Air Tanzania, the national airline, is based in Dar es Salaam and lists Kilimanjaro, Arusha, Zanzibar and Mwanza among its destinations, with fares in its booking system. Coastal Aviation, the other main bush-flight operator, serves Arusha, Kilimanjaro, Dar es Salaam and Zanzibar as well as the Serengeti, Ngorongoro, Lake Manyara and Tarangire."
    ]
   },
   {
    "title": "Flying into the parks",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "A flight replaces a day on the road between Arusha and the Serengeti, and it is the usual way to end a safari at Zanzibar. Flightlink's safari fare sheet prints one-way net fares, which are the trade rate, so a safari package or a booking page can price the seat differently. Arusha to Seronera, or to Lake Manyara and Ngorongoro, is USD 120. Seronera to Arusha is USD 210, Seronera to Kilimanjaro USD 220 and Seronera to Zanzibar USD 395. Children aged 2 to 11 pay 90%. The fares are valid through 28 February 2027; check the new sheet after that.",
-    "Both safari operators set a soft-bag rule, and the two limits differ. Flightlink's safari flights carry one soft-sided bag with a combined weight of 20 kg, hand luggage included; hard-shell suitcases and trolley bags are not permitted, and any excess must be pre-booked at least 48 hours ahead. Check-in closes 60 minutes before departure at Arusha and 45 minutes before at the Manyara, Ngorongoro and Serengeti airstrips. Coastal's terms set 15 kg per passenger in total, including hand baggage and cameras, and carry any excess at its discretion; its charter terms call the allowance 15 to 30 kg depending on aircraft and recommend soft-sided luggage. Pack to the lower figure when you combine airlines.",
-    "Coastal adds a tax to each ticket: USD 15 per person out of government airstrips and USD 5 per person out of private and bush airstrips. Private airstrips may charge extra fees. Coastal's cancellation fee is 50% more than 28 days before travel and 100% for national-park flights. Book the flights through your operator so that the Serengeti transfer matches your camp's airstrip; the [Serengeti guide](tanzania/serengeti) says which part of the park suits which month."
+    "A flight replaces a full day on the road between Arusha and the Serengeti, and it is the usual way to end a safari on Zanzibar. From the air the Rift Valley wall and the green highlands around the crater give way to the open Serengeti plains. Seronera serves the centre of the park, Kogatende the far north and Ndutu the southern plains where the herds calve, and one airstrip serves Lake Manyara and Ngorongoro; the [Serengeti guide](tanzania/serengeti) matches each area to its months, and so to its airstrip.",
+    "From 15 July 2026 to 28 February 2027, Flightlink's timetable has direct flights from Arusha to Seronera at 07:00, 10:00 and 13:00, each taking an hour, and back from Seronera at 08:30, 11:30 and 14:30. Flights to the other Serengeti airstrips, Kogatende among them, leave Arusha at 07:00, 10:00 and 14:00 and route via Seronera, with timetabled arrivals at 08:00, 11:00 and 15:00, and Seronera to Zanzibar via Arusha leaves at 08:30, 11:30 and 14:30. Operators book these seats. Flightlink's agent fare sheet lists USD 120 one way from Arusha to any Serengeti airstrip or to Lake Manyara and Ngorongoro, before any operator mark-up; the same sheet lists USD 210 one way from Seronera and USD 295 from Kogatende back to Arusha, USD 220 from Seronera to Kilimanjaro, and USD 395 from Seronera or USD 480 from Kogatende to Zanzibar, on the same basis.",
+    "The two operators set different bag limits. Flightlink's safari flights carry one soft-sided bag with a combined weight of 20 kg, hand luggage included; hard-shell suitcases and trolley bags are not accepted, and any excess must be booked at least 48 hours ahead. Its check-in closes 60 minutes before departure at Arusha and 45 minutes before at the Manyara, Ngorongoro and Serengeti airstrips. Coastal allows 15 kg per passenger in total, hand baggage and cameras included, carries any excess at its discretion, and closes check-in 40 minutes before departure at major airports and 20 minutes before at bush strips. Pack to the lower figure when you combine airlines.",
+    "Coastal adds a tax to each ticket: USD 15 per person out of government airstrips and USD 5 per person out of private and bush airstrips, and private airstrips may charge more. It pays no cash refunds: cancel more than 28 days out and you lose half the fare (all of it on national-park routes) and keep the rest as a six-month credit, and later you lose it all."
    ]
   },
   {
    "title": "Dar es Salaam to Zanzibar by ferry",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Azam Marine's Kilimanjaro fast ferries are the standard sea crossing. Non-resident adult fares one way are USD 35 in Economy, USD 40 in Business, USD 60 in VIP and USD 100 in Royal. A child pays USD 30 in Economy and the adult fare in the other three classes. Report to the terminal at least one hour before departure with your ticket and passport; luggage is checked before boarding. A missed sailing is not refunded.",
-    "Azam's published pages give no crossing time or daily sailings. The booking page lists them, and the 20-minute Flightlink flight is the quick alternative when the fares are close to the cost of your time. Book online through the operator's non-resident booking rather than from sellers at the port: Canada reports persuasive ticket scalpers and insistent porters at Tanzanian ports, and describes the Dar es Salaam to Zanzibar ferries as regular and reliable. The UK says to refuse to board a ferry that looks overloaded or unseaworthy; the [health and safety guide](tanzania/health-and-safety-tanzania) has the full advice and the Zanzibar advisory scope."
+    "Ferries between Dar es Salaam and Zanzibar are regular and reliable. Azam Marine runs the Kilimanjaro fast catamarans across, built for 520 to 540 passengers at service speeds of 30 to 33 knots. The crossing is about 80 km. In Dar es Salaam they leave from the ferry terminal on Sokoine Drive, where Azam's office faces St Joseph's Cathedral, about 12 km by road from the airport. On Zanzibar they dock at the Malindi terminal on Mizingani Road, the seafront road of Stone Town, so you step off at the edge of the old town; our [Stone Town guide](tanzania/zanzibar-stone-town) walks that waterfront.",
+    "Non-resident adult fares one way are USD 35 in Economy, USD 40 in Business, USD 60 in VIP and USD 100 in Royal; a child pays USD 30 in Economy and the adult fare in the other classes. Foreign passengers pay in US dollars, or in pounds sterling or euros. Buy through the non-resident booking, at Azam's offices or from its approved agents, never from people in the street who claim to be agents. Report to the terminal at least one hour before departure with your ticket and passport; luggage is checked before boarding, and a late check-in is not refunded. If Azam cannot sail at the booked time, it offers a full refund or a seat in the same class on the next available ferry within 24 hours. Whichever boat you take, do not board one that looks overloaded."
    ]
   },
   {
    "title": "The SGR train",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Tanzania Railways Corporation (TRC) lists the standard-gauge electric line (SGR) in sections: Dar es Salaam to Morogoro, Morogoro to Makutupora (near Dodoma) and Makutupora to Tabora. Canada calls the Dar es Salaam to Morogoro train regular and reliable, and says maintenance standards on all other lines are low. None of these sections goes to the northern parks or to Zanzibar, so the train is an option for travel inland from Dar es Salaam rather than part of a safari.",
-    "TRC publishes SGR times and fares only inside its ticket system, which does not load as readable text, so no fare is quoted here. Buy through TRC's own ticketing site and keep the booking with your passport."
+    "Tanzania Railways Corporation (TRC) runs the standard-gauge railway (SGR) inland from Dar es Salaam, and its electric passenger trains between Dar es Salaam and Morogoro are regular and reliable. Fares and departure times appear on TRC's ticketing site when you book. The line does not reach the northern parks or Zanzibar, so the train suits inland travel from Dar es Salaam rather than a safari."
    ]
   },
   {
    "title": "Safari road transfers",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "On the northern circuit the road is the default. Your operator collects you at the airport or hotel and drives a 4x4 with a pop-up roof for the whole trip; the transfer is part of the safari price. By road it is about 144 km from Arusha to Karatu, the town on the way to Ngorongoro, and about 306 km from Arusha to the Seronera airstrip in the Serengeti. These are distances, not timetables: the parks' dirt tracks make the time vary with weather and how many stops the operator plans. The [Ngorongoro Crater guide](tanzania/ngorongoro-crater) covers the highlands stretch.",
-    "Rain changes the roads. The UK says park roads, mainly dirt tracks, can become hazardous or impassable after heavy rain and that a four-wheel-drive vehicle may be essential, and Canada puts the hazardous rainy periods at March to May and again November to December. The UK, Canada, Germany and France all advise against driving outside towns after dark. A late landing at Kilimanjaro means a 56.5 km night drive to Arusha, so book a daytime arrival or ask your operator how it handles late pickups. France adds heightened vigilance on the Arusha–Nairobi road."
+    "On the northern circuit the road is the default. Your operator collects you at the airport or hotel and drives a 4x4 with a pop-up roof for the whole trip, and the transfer is part of the safari price. From Arusha the road runs below the Rift Valley escarpment at Lake Manyara, and climbs through the farmland around Karatu, about 144 km from Arusha, to the Lodoare gate of the Ngorongoro Conservation Area, about 160 km and about two hours of driving from Arusha. Arusha to the Seronera airstrip in the Serengeti is about 306 km, a full day with game viewing and about 7 hours of driving. The road crosses the Ngorongoro Conservation Area, so each adult in a vehicle bound for the Serengeti pays the conservation area's fee for the crossing, even without a crater visit: operators list USD 70.80 per adult per 24 hours, VAT included. Our [safari guide](tanzania/safari-tanzania) has the park fees, and the [Ngorongoro Crater guide](tanzania/ngorongoro-crater) covers the highlands stretch.",
+    "Rain changes the roads: park tracks can become hazardous or impassable after heavy rain, and a four-wheel-drive vehicle may be essential in the long rains, from about mid-March to May, and the short rains, from about late October to mid-December. An evening landing at Kilimanjaro needs no change of plan: the driver your operator or hotel sends meets the flight for the 56 km to Arusha, and the long drives to the parks start the next morning."
    ]
   },
   {
    "title": "Self-drive, taxis and local transport",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Self-drive suits few first-time visitors. Traffic drives on the left. A UK licence is valid for up to 6 months and Canadians need an international driving permit alongside their licence. Zanzibar requires a local driving permit, which a hire company can arrange. The UK warns that there is no roadside rescue, service stations are infrequent and may lack fuel, and police checkpoints are frequent: ask for identification, and a fine should come with a government control number, never as an on-the-spot payment.",
-    "In towns, arrange taxis through your hotel or operator and ask to see the driver's ID. Canada warns against hailing taxis on the street and against sharing one, and says express kidnappings, in which victims are forced to withdraw cash at an ATM, have occurred near ferry, bus and train terminals in Dar es Salaam and Zanzibar. At Dar es Salaam airport Germany advises against taking any taxi outside the airport grounds, including at the Terminal 2 rank, and says registered taxis (white plates with a coloured stripe) collect passengers inside the terminal.",
-    "Uber-style apps do not work on Zanzibar, according to France, and official taxis have white plates. No official tariff is published for Zanzibar taxis, so agree the fare before the ride or pre-book through your hotel. Dala dalas (minibuses), boda bodas (motorbike taxis) and bajajis (three-wheelers) are cheap but the UK says they have poor safety standards and rarely carry proper insurance, and Canada advises avoiding them. Intercity buses are usually safer, Canada says."
+    "Self-drive suits few first-time visitors. Traffic drives on the left. A UK licence is valid for up to 6 months, Canadians need an international driving permit alongside their licence, and Zanzibar also requires a local driving permit, which the hire company can arrange. There is no roadside rescue, service stations are infrequent and may lack fuel, and police checkpoints are frequent: a fine should come with a government control number for payment, never as an on-the-spot payment. Do not drive yourself outside towns after dark.",
+    "In towns, take a taxi arranged by your hotel or a registered one, with white plates and a coloured stripe along the body, agree the fare before you set off, and do not hail one in the street. At Dar es Salaam airport, registered taxi drivers meet passengers inside the terminal; do not take a taxi outside the airport grounds. Ride-hailing apps do not work on Zanzibar. Avoid dala dalas (minibuses), boda bodas (motorbike taxis) and bajajis (three-wheelers), which have poor safety records and rarely carry proper insurance; between towns, intercity coaches are the safer bus option. The [health and safety guide](tanzania/health-and-safety-tanzania) covers crime around taxis and ATMs.",
+    "Nairobi to Arusha is about 272 km by road, crossing the border at Namanga; our [entry guide](tanzania/entry-tanzania) covers the border post. France asks travellers to take particular care on this road, where road safety is especially poor. Riverside's scheduled shuttle leaves Nairobi at 08:00 and 14:00, arriving at 13:40 and 19:30, with hotel pick-up and seats from GBP 28; the morning departure arrives in daylight, and the direct flight from Wilson airport saves the road altogether."
    ]
   }
  ],
  "faqs": [
   {
    "q": "Which airport do I fly into for a safari?",
-   "a": "Kilimanjaro International (JRO), 56.5 km by road from Arusha. Arusha Airport (ARK) takes the small aircraft to Zanzibar and the park airstrips."
+   "a": "Kilimanjaro International (JRO), about 56 km and an hour by road from Arusha; safari operators meet international flights there. Arusha Airport (ARK) takes the small aircraft to Zanzibar and the park airstrips."
   },
   {
    "q": "How long is the flight from Arusha to Zanzibar?",
-   "a": "Flightlink's direct ATR 72 flights take 1 hour 15 minutes, apart from the 18:30 departure, printed as 1 hour 45 minutes. The return fare is USD 319."
+   "a": "About 1 hour 15 minutes on Flightlink's direct ATR 72 flights. The published fare is USD 319 return per person; one-way fares are quoted in its booking system."
   },
   {
    "q": "How much is the Dar es Salaam to Zanzibar ferry?",
-   "a": "Azam Marine charges non-resident adults USD 35 one way in Economy, USD 40 in Business, USD 60 in VIP and USD 100 in Royal. Report one hour before departure."
+   "a": "Azam Marine charges non-resident adults USD 35 one way in Economy, USD 40 in Business, USD 60 in VIP and USD 100 in Royal."
   },
   {
    "q": "What luggage can I take on a flight into the Serengeti?",
-   "a": "Flightlink allows one soft-sided bag of 20 kg combined with hand luggage, and no hard-shell or trolley bags. Coastal's terms set 15 kg per passenger in total."
+   "a": "One soft-sided bag of 20 kg including hand luggage on Flightlink, and 15 kg in total on Coastal; hard-shell and trolley bags are not accepted."
   },
   {
    "q": "Can I take the train to the Serengeti or Zanzibar?",
-   "a": "No. TRC's SGR sections run between Dar es Salaam, Morogoro, Makutupora and Tabora, not to the northern parks or to Zanzibar."
+   "a": "No. The SGR runs inland from Dar es Salaam, with electric trains to Morogoro, and does not reach the northern parks or Zanzibar."
   },
   {
-   "q": "Is it safe to drive myself?",
-   "a": "It is possible but demanding: no roadside rescue, few fuel stations, frequent checkpoints, and four governments advise against driving outside towns after dark. Most visitors use an operator's 4x4."
+   "q": "How long is the drive from Arusha to the Serengeti?",
+   "a": "About 306 km to Seronera, a full day with game viewing and about 7 hours of driving; flying takes an hour."
+  },
+  {
+   "q": "How long is the flight from Arusha to the Serengeti?",
+   "a": "An hour on Flightlink's direct flights to Seronera, which leave Arusha at 07:00, 10:00 and 13:00 (timetable valid to 28 February 2027)."
   }
  ],
  "related": [
@@ -125,19 +130,25 @@
   {
    "label": "Flightlink · Domestic and regional schedules and fares, 15 July 2026 to 28 February 2027",
    "url": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
-   "supports": "Departure times and direct flight times between Arusha, Kilimanjaro, Dar es Salaam and Zanzibar, return fares in USD, child and infant percentages, validity dates, and the domestic baggage policy (20 kg checked, 5 kg carry-on, no trolley bags, USD 5 per kg excess).",
+   "supports": "Departure and arrival times and direct flight times between Arusha, Kilimanjaro, Dar es Salaam, Zanzibar and Nairobi Wilson (Nairobi Wilson to Arusha 10:30 to 11:30 by Cessna Caravan, Arusha to Nairobi Wilson 17:00), gross return fares in USD (Arusha-Zanzibar 319, Kilimanjaro-Zanzibar 292, Dar es Salaam-Arusha 292, Dar es Salaam-Zanzibar 60, Nairobi Wilson-Arusha 413), one-way fares 'available from the system', fares inclusive of taxes and fuel surcharge, children 2 to 11 at 90% and infants at 10%, validity dates, and the domestic baggage policy (20 kg checked, 5 kg carry-on, no trolley bags, USD 5 per kg excess).",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Flightlink · Safari schedules and fares, 15 July 2026 to 28 February 2027",
    "url": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
-   "supports": "One-way net fares between Arusha, Lake Manyara/Ngorongoro, Seronera, Kilimanjaro and Zanzibar, validity through 28 February 2027, the soft-sided 20 kg baggage rule, the 48-hour excess booking rule and the check-in deadlines.",
+   "supports": "One-way NET fares: Arusha to Seronera, Kogatende, Fort Ikoma, the rest of the Serengeti and Lake Manyara/Ngorongoro USD 120; Seronera to Arusha USD 210, to Kilimanjaro USD 220, to Zanzibar USD 395; Kogatende to Arusha USD 295 and to Zanzibar USD 480; Serengeti airstrips including Seronera, Kogatende and Ndutu; children 2 to 11 at 90%; validity through 28 February 2027; the soft-sided 20 kg combined baggage rule, the 48-hour excess booking rule and the check-in deadlines.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Flightlink · Flight schedules, 15 July 2026 to 28 February 2027",
+   "url": "https://www.flightlink.co.tz/documents/flight-schedules",
+   "supports": "Arusha to Seronera direct at 07:00, 10:00 and 13:00, arriving 08:00, 11:00 and 14:00; Arusha to the rest of the Serengeti via Serengeti at 07:00, 10:00 and 14:00, arriving 08:00, 11:00 and 15:00; Seronera to Arusha direct at 08:30, 11:30 and 14:30; Seronera to Zanzibar via Arusha at 08:30, 11:30 and 14:30.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Coastal Aviation · Terms and conditions",
    "url": "https://coastal.co.tz/en/terms-and-conditions",
-   "supports": "15 kg total baggage allowance including hand baggage and cameras, the charter-terms note of 15 to 30 kg with soft-sided luggage recommended, cancellation fees and check-in closing times.",
+   "supports": "15 kg total baggage allowance including hand baggage and cameras, excess at Coastal's discretion, check-in closing 40 minutes before departure at major airports and 20 minutes at bush strips, and the ticket cancellation terms (50% fee more than 28 days before travel, 100% for national parks; 100% later or for a no-show; the remaining 50% as a credit note for travel within six months; no refunds).",
    "checkedOn": "2026-12-01"
   },
   {
@@ -149,7 +160,13 @@
   {
    "label": "Coastal Aviation · Destinations",
    "url": "https://coastal.co.tz/en/destinations",
-   "supports": "The list of destinations Coastal serves, with no times or fares.",
+   "supports": "Coastal's destinations, including Arusha, Kilimanjaro, Dar es Salaam, Zanzibar, Serengeti, Ngorongoro, Lake Manyara and Tarangire.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Air Tanzania · Destinations",
+   "url": "https://www.airtanzania.co.tz/destinations",
+   "supports": "Air Tanzania's destinations, including Dar es Salaam, Kilimanjaro, Arusha, Zanzibar and Mwanza, and its head office address in Dar es Salaam.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -161,49 +178,151 @@
   {
    "label": "Azam Marine · General booking terms and conditions",
    "url": "https://azammarine.com/general-booking-terms-and-conditions/",
-   "supports": "Reporting at the terminal one hour before departure, luggage and document checks and the no-refund rule for missed sailings.",
+   "supports": "Reporting at the ferry terminal at least one hour before departure, ticket and passport on boarding, luggage checks, no refund for delayed boarding or check-in, and the choice of a full refund or a seat on the next available ferry within 24 hours when a voyage cannot run at the expected time.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Azam Marine · Fleet",
+   "url": "https://azammarine.com/fleet/",
+   "supports": "Kilimanjaro fast ferries for 520 to 540 passengers with service speeds of 30 to 33 knots.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Azam Marine · Contact",
+   "url": "https://azammarine.com/contact/",
+   "supports": "Azam Marine's Dar es Salaam office opposite St Joseph Cathedral on Sokoine Drive.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Azam Marine · News, travel tips",
+   "url": "https://azammarine.com/news/",
+   "supports": "Foreign passengers pay in US dollars, with pounds sterling and euros also accepted; buy tickets from Azam's offices or approved agents, not from people in the streets claiming to be agents.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap · Dar es Salaam ⇔ Zanzibar ferry route",
+   "url": "https://www.openstreetmap.org/way/141929363",
+   "supports": "Azam's ferry route from the Dar es Salaam ferry terminal on Sokoine Drive to the Zanzibar ferry terminal on Mizingani Road in Malindi, Stone Town; the mapped route is about 80 km long.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Tanzania Railways Corporation (TRC)",
    "url": "https://www.trc.co.tz",
-   "supports": "The SGR sections TRC lists (Dar es Salaam to Morogoro, Morogoro to Makutupora, Makutupora to Tabora) and its ticketing link.",
+   "supports": "TRC's SGR line from Dar es Salaam and its SGR ticketing link.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK FCDO · Tanzania travel advice, Safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-   "supports": "Road conditions after rain, night driving, driving licence rules, Zanzibar driving permit, police checkpoints, taxis arranged through hotels, dala dalas, boda bodas and bajajis, and ferry safety.",
+   "supports": "Park roads hazardous or impassable after heavy rain and 4-wheel drive, avoiding driving outside towns at night, the UK licence for 6 months, the Zanzibar driving permit, no roadside rescue, infrequent fuel, police checkpoints and the government control number, taxis arranged through a hotel or operator, dala dalas, boda bodas and bajajis, and overloaded ferries.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Government of Canada · Tanzania travel advice",
    "url": "https://travel.gc.ca/destinations/tanzania",
-   "supports": "Rainy-season road hazards, the international driving permit, left-hand traffic, the Dar es Salaam to Morogoro train, ferries, ticket scalpers, taxi advice, dala dalas and intercity buses, and express kidnappings near terminals.",
+   "supports": "Left-hand traffic, the international driving permit, the regular and reliable electric train service between Dar es Salaam and Morogoro, regular and reliable ferries between Dar es Salaam and Zanzibar, no hailing of taxis in the street, negotiating the fare in advance, motorcycle and three-wheel taxis, and intercity buses being safer.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "France Diplomatie · Tanzanie, Conseils aux voyageurs, Sécurité",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-securite",
-   "supports": "No Uber-style services and white-plate official taxis on Zanzibar, vigilance on the Arusha-Nairobi road, night driving, the EU operating-ban list and advice on domestic airlines.",
+   "supports": "No Uber-type services on Zanzibar, white plates on official taxis, extra vigilance on the Arusha-Nairobi road because of poor road safety, and avoiding night driving outside towns.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Riverside Transfers · Nairobi-Arusha-Moshi shuttles",
+   "url": "https://www.riverside-shuttle.com/",
+   "supports": "This operator's scheduled Nairobi to Arusha shuttle at 08:00 (arriving 13:40) and 14:00 (arriving 19:30), hotel pick-up, from GBP 28 (about USD 37).",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Auswärtiges Amt · Tansania, Reise- und Sicherheitshinweise",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662",
-   "supports": "Taxi advice at Dar es Salaam airport, registered taxis, and the advice against overland travel after dark.",
+   "supports": "Registered taxis with white plates and a green, yellow or blue stripe, registered taxi drivers meeting passengers inside the Dar es Salaam airport terminal, no taxi outside the airport grounds, and avoiding overland travel after dark.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Zanzibar Airports Authority",
-   "url": "https://www.zaa.go.tz/",
-   "supports": "Abeid Amani Karume International Airport is about 5 kilometres south of Zanzibar City in a straight line.",
+   "label": "Jaynevy Tours · Kilimanjaro airport transfers",
+   "url": "https://www.jaynevytours.com/kilimanjaro-airport-pickup.html",
+   "supports": "This Arusha operator's private transfer from Kilimanjaro airport to Arusha at USD 60 per person each way.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "OpenStreetMap routing · road distances",
-   "url": "https://router.project-osrm.org/",
-   "supports": "Road distances: JRO to Arusha 56.5 km, JRO to Moshi 47 km, JRO to ARK 63 km, Arusha to ARK 7.9 km, ZNZ to Stone Town 8.2 km, Paje 50.6 km, Kendwa 60.7 km, Nungwi 62.6 km, Dar es Salaam airport to the city 12 km, Arusha to Karatu 144 km, Arusha to Seronera 306 km.",
+   "label": "Jaynevy Tours · Tanzania safari park fees for 2026 and 2027",
+   "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+   "supports": "This operator's 2026 Ngorongoro Conservation Area fee of USD 70.80 per adult per 24 hours including 18% VAT, also charged when driving through to the Serengeti.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "GoZanzibar Transfers · Airport transfers",
+   "url": "https://gozanzibartransfers.com/",
+   "supports": "This operator's fixed price per car (6 to 7 passengers) of USD 45 from the airport to Nungwi, Kendwa, Paje and Jambiani and USD 20 to Stone Town, cash on arrival.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · JRO to Arusha",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.42808%2C37.07629%3B-3.36968%2C36.68808",
+   "supports": "Road distance of about 56 km and a driving time of about 1 hour.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · JRO to Moshi",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.42808%2C37.07629%3B-3.34865%2C37.34352",
+   "supports": "Road distance of about 47 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Arusha to Arusha Airport",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.36968%2C36.68808%3B-3.36684%2C36.62572",
+   "supports": "Road distance of about 8 km from the centre of Arusha to Arusha Airport (ARK).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Arusha to Karatu",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.36968%2C36.68808%3B-3.33866%2C35.67335",
+   "supports": "Road distance of about 144 km from Arusha to Karatu town.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Arusha to Seronera airstrip",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.36968%2C36.68808%3B-2.45802%2C34.82082",
+   "supports": "Road distance of about 306 km and a driving time of about 7 hours.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Dar es Salaam airport to the Zanzibar ferry terminal",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.87419%2C39.20752%3B-6.82078%2C39.28887",
+   "supports": "Road distance of about 12 km from Julius Nyerere International Airport to the ferry terminal on Sokoine Drive.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Zanzibar airport to Stone Town",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-6.16266%2C39.19001",
+   "supports": "Road distance of about 8 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Zanzibar airport to Paje",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-6.26675%2C39.53407",
+   "supports": "Road distance of about 51 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Zanzibar airport to Kendwa",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-5.75158%2C39.29122",
+   "supports": "Road distance of about 61 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Zanzibar airport to Nungwi",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-5.72723%2C39.29920",
+   "supports": "Road distance of about 63 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Nairobi to Arusha",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-1.2921%2C36.8219%3B-3.3869%2C36.6830",
+   "supports": "Road distance of about 272 km on the Nairobi-Namanga road, crossing the border at Namanga.",
    "checkedOn": "2026-12-01"
   }
  ],
@@ -219,12 +338,22 @@
  "review": {
   "status": "drafted",
   "notes": [
-   "Coastal's schedule PDFs return HTTP 404 (site rebuilt), so no Coastal times or fares are used; only its live terms, taxes and destinations pages. Coastal's terms page now also carries a charter clause (15 to 30 kg, soft-sided recommended), which differs from the shared fact sheet, which found no soft-bag wording.",
-   "Flightlink fares were read from the PDFs on 2026-12-01: the regional sheet prints return fares only (one-way fares are 'on our system'); the safari sheet prints one-way NET (trade) fares, and the direction asymmetry (Seronera to Zanzibar USD 395, Zanzibar to Seronera USD 230) is as printed. The article quotes only Arusha to Seronera and Seronera to Arusha, Kilimanjaro and Zanzibar.",
-   "Azam Marine: no readable crossing time, sailings or port tax; booking engine and /schedule are unreadable or 404. SGR: TRC's ticket site and /trainroutes are script-only or error; no times or fares. Air Tanzania, Precision Air and Auric Air fares unreadable (script shells); Air Tanzania not cited. No official taxi tariff for ZNZ, DAR or JRO found.",
-   "Road distances (OSRM demo router over OpenStreetMap) are driving distances, not timetables; Arusha to Karatu 144 km and Arusha to Seronera 306 km were routed on 2026-12-01 from the Arusha and Karatu place nodes and the Seronera airstrip node. The TRC citation is its home page (SGR section menu); the ZAA citation is its home page (about text).",
-   "Pages read by plain fetch on 2026-12-01: Flightlink PDFs, Coastal, Azam, TRC, FCDO, Canada, France, Germany, ZAA. The US advisory was not opened."
+   "Round 5 edit (blind 7.8): JRO transfer made conditional (included in the safari; USD 60 one operator's price only for an early arrival or a package without pick-up), model now up to about USD 680 for two (638 + 45) and about USD 800 with the transfer (803); Flightlink flight-schedules PDF (page 4, read from the page image) gives Arusha-Seronera direct 07:00/10:00/13:00 in 1 h, rest of Serengeti (Kogatende among them, per the safari sheet's airstrip list) 07:00/10:00/14:00 via Seronera, Seronera-Zanzibar via ARK 08:30/11:30/14:30; return-leg net fares in decision-7 wording; Karatu given as distance only (144 km, OSM) and Lodoare 160 km / about two hours (NCAA figure via ngorongoro-crater, decision 6); Nairobi-Arusha now 272 km using entry-tanzania's endpoints in an OSM directions link (271.7 km); Riverside shuttle from its own home page; ferry crossing about 80 km measured along OSM way 141929363 (79.7 km); SGR passenger fares/times not readable on TRC (script-only), one plain sentence; Ngorongoro transit fee given once as 'operators list USD 70.80'; night caution kept once (s7); airport car worded 'a transfer company lists'.",
+   "Round 4 consolidated edit (blind 7.4): night driving split into self-drive (s7) and the pre-booked transfer that meets evening JRO flights (s6); Jaynevy kept for its USD 60 price only, journey time from OSM; new OSM links for Arusha-ARK (7.9 km), DAR airport-ferry terminal (12.2 km) and Nairobi-Arusha (270.1 km via Namanga), ARK-JRO 63 km cut; Dar terminal (Sokoine Drive) and Zanzibar terminal (Malindi, Mizingani Road) from the OSM ferry route way 141929363 plus Azam's contact page, replacing the Commons caption and Azam home page; Azam news page (pay in USD/GBP/EUR, buy only from offices or agents), fleet page and the T&C refund-or-next-ferry clause added; no second ferry operator (Zan Fast Ferries page empty); Air Tanzania from its /destinations page (no route fares readable); Kogatende, Fort Ikoma, Ndutu and the Nairobi Wilson-Arusha flight (10:30-11:30, USD 413 return) from Flightlink's sheets; light-aircraft row with no time dropped from the table; airport car prices and child fares once; Coastal cancellation rewritten from its T&C; budget line rounded to about USD 800 (exact 803). Earlier notes on the Commons terminal source and missing Nairobi data are superseded.",
+   "Round 2 edits (blind score 6.8, coordinator round 4): Arusha-Zanzibar kept as Flightlink's published return fare (USD 319), no derived one-way figure; budget for two = up to USD 803 (transfer USD 120 + flights up to USD 638 + north-coast car USD 45); direct ARK-ZNZ departures listed with 18:30 (arrival 20:15, printed 1 h 45 min on the sheet); Zanzibar airport cars USD 20/USD 45 from GoZanzibar Transfers (business price, as in the beaches and Stone Town guides); no Seronera flight time; Air Tanzania routes, SGR times/fares, coach operators and Nairobi shuttle are not on any readable page, so each is one plain sentence; per-route OSM directions links replace the OSRM root; Paje and Kendwa links use OSM place coordinates.",
+   "Round 1 edits (blind score 6.8): added OSM-routed hours (JRO to Arusha about 1 hour, Arusha to Seronera about 7 hours), the operator's USD 60 transfer, a two-person model cost, Air Tanzania, the intercity-coach line, a shorter plain-advice sec 7; removed the EU operating-ban sentence (scope unverifiable), the 18:30 oddity and source-as-subject chains.",
+   "Ferry: Azam's /schedule returns 404, its booking engine and Zan Fast Ferries, Zanzibar Ports Corporation and ZRA seaport pages are script-only, blocked or reset the connection, so no crossing time, sailing times, port fee or other operator is stated. The terminal line rests on a Commons description and the Azam home page ('daily commutes'); a third-party page gave about 1h20-1h30 but has no named publisher and is not used.",
+   "Precision Air's site is a script shell (no route facts, not named); Air Tanzania's page supports only the Dar es Salaam fares panel. No Arusha-Dar coach or Arusha-Nairobi shuttle operator page was found; intercity coaches rest on Canada's advice.",
+   "Flightlink safari sheet has no flight times; the Arusha-Seronera flight time is left to the operator. tanzania-7-days says 'about an hour': see .work/requests/transport-tanzania.md.",
+   "Coastal's schedule PDFs return 404; only live terms, taxes and destinations pages are cited. Coastal's charter clause (15 to 30 kg, soft-sided recommended) differs from the shared fact sheet. Flightlink regional sheet prints return fares only; the safari sheet is agent NET one-way fares (Seronera to Zanzibar USD 395, Zanzibar to Seronera USD 230 as printed).",
+   "Home pages cited for narrow statements: TRC (SGR section menu), Azam (daily commutes), Air Tanzania (fares panel). The US advisory was not opened."
   ]
  },
- "photos": []
+ "photos": [
+  "transport-tanzania-1",
+  "transport-tanzania-2",
+  "transport-tanzania-3",
+  "transport-tanzania-4",
+  "transport-tanzania-5"
+ ]
 }

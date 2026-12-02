@@ -1,321 +1,466 @@
 {
- "slug": "zanzibar-stone-town",
- "kind": "destination",
- "region": "zanzibar",
- "name": "Zanzibar Stone Town",
- "title": "Stone Town in two days: the old town, a spice farm and Prison Island",
- "description": "Spend a day walking Stone Town's carved doors, seafront and slave-trade sites, then a morning on a spice farm or the tortoises of Changuu (Prison Island).",
- "intro": "Stone Town is a maze of coral-stone houses, carved doors and narrow lanes behind a seafront of palaces and a fort, where the day ends at Forodhani Gardens as the food stalls open at sunset. The old town takes a day on foot; a spice farm and Changuu, the tortoise island just offshore, fill a second.",
- "answer": "Book one night if you are passing through to a beach, or two nights for the old town on one day and a spice farm or Prison Island on the next. The Freddie Mercury Museum charges USD 8 for adults; the Dar es Salaam ferry is USD 35 one way in economy for a non-resident adult. Sleep in Shangani or the lanes behind the seafront, so the walk to Forodhani at sunset takes minutes.",
- "duration": "1–2 nights",
- "base": "Shangani or the old town lanes near the Forodhani seafront",
- "season": "The old town works all year; Ramadan changes dress and daytime dining, and the dates move each year.",
- "searchIntent": "Plan Stone Town: UNESCO old town, Forodhani, House of Wonders, slave trade sites, a spice farm, Prison Island and how many nights to stay.",
- "keywords": [
-  "Stone Town",
-  "Zanzibar",
-  "Prison Island",
-  "spice tour",
-  "Forodhani"
- ],
- "province": "Zanzibar",
- "stayProfile": "city",
- "staySection": 7,
- "foodSection": 1,
- "sections": [
-  {
-   "title": "What the UNESCO old town is",
-   "paragraphs": [
-    "Stone Town is the historic centre of Zanzibar City and has been on the UNESCO World Heritage List since 2000. UNESCO describes it as an outstanding example of cultural fusion, and its architecture and street plan show centuries of seaborne trade between Asia and Africa. It also carries weight as one of the main slave-trading ports of East Africa and the base from which opponents such as David Livingstone campaigned against the trade.",
-    "On the ground that means lanes too narrow for cars, houses of coral stone that mostly date back more than 150 years, and the carved wooden doors the town is known for. Walk the lanes without a plan for an hour, then add the named sights below. A guided old-town walk takes 2 to 3 hours, depending on how many places it includes."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "zanzibar-stone-town",
+  "kind": "destination",
+  "region": "zanzibar",
+  "name": "Zanzibar Stone Town",
+  "title": "Stone Town in three days: the old town, a spice farm and Prison Island",
+  "description": "Walk Stone Town's carved-door lanes, slave-market cathedral and seafront palaces, eat at Forodhani at sunset, then meet Changuu's tortoises or tour a spice farm.",
+  "intro": "Stone Town is a maze of coral-stone houses, carved doors and narrow lanes behind a seafront of palaces and an Omani fort, and its evenings belong to Forodhani Gardens, where the food market sets up as the sun goes down. Two nights give it three days: an arrival in time for sunset, a full day on foot in the old town, and a morning on a spice farm or with the tortoises of Changuu before you move on.",
+  "answer": "Book two nights in Shangani, the seafront quarter beside the Old Fort, and book the room first: arrive for sunset at Forodhani Gardens, walk the old town on day 2 and spend the morning of day 3 on a spice farm or on Changuu before moving on. The fixed-price car from the airport is USD 20, and the Freddie Mercury Museum charges adults USD 8.",
+  "duration": "2 nights",
+  "base": "Shangani, on the seafront beside the Old Fort",
+  "season": "All year. In the long rains, from about mid-March to May, April and May have the most rain days; Ramadan, from around 8 February to about 9 March 2027, changes eating and drinking in public.",
+  "searchIntent": "Plan three days in Stone Town: the UNESCO old town on foot, the slave-market cathedral, Forodhani at sunset, a spice farm, Prison Island, where to stay and what it costs.",
+  "keywords": [
+    "Stone Town",
+    "Zanzibar",
+    "Prison Island",
+    "spice tour",
+    "Forodhani"
+  ],
+  "province": "Zanzibar",
+  "stayProfile": "city",
+  "staySection": 10,
+  "foodSection": 5,
+  "sections": [
+    {
+      "title": "Why the old town is worth two nights",
+      "paragraphs": [
+        "Stone Town is the old heart of Zanzibar City and has been on the UNESCO World Heritage List since 2000. Its buildings and street plan record centuries of seaborne trade between Asia and Africa. It was also one of the main slave-trading ports of East Africa, and the base from which opponents of the trade, David Livingstone among them, campaigned against it.",
+        "On the ground that means more than 2,000 coral-stone buildings packed along narrow, winding lanes. The town's signature is its carved wooden doors. Indian-style doors have rounded tops and big brass studs, Omani Arab doors are rectangular, and the carving often quotes verses of the Qur'an or uses lotus flowers as a sign of prosperity. Long stone benches, the baraza, run along the house walls, and in the evening neighbours sit on them to talk."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "The old-town walk, stop by stop",
+      "paragraphs": [
+        "Give the old town one full day on foot, starting in the morning. The loop below runs from the market to the seafront without doubling back and covers about 2.8 km, so the time goes on the sights rather than the distance: the guided version below takes half a day, and with the museums and the baths entered on your own the loop fills the day.",
+        "Easy Travel, a Tanzanian operator, runs the same loop as a private walk from your Stone Town hotel, in the morning or the afternoon: USD 65 per person for two travellers (USD 50 each for four or more), with the entrance fees of the sights on its route included."
+      ],
+      "bullets": [
+        "Darajani market, first thing: the town's main bazaar, built in 1904 for Sultan Ali bin Hamud, selling seafood, meat, fruit, grains and spices on the eastern edge of the old town.",
+        "Christ Church Cathedral and the site of the slave market, about 400 m away.",
+        "The Hamamni Persian Baths, about 400 m west through the lanes.",
+        "The Old Dispensary on Mizingani Road, about 600 m north, facing the port.",
+        "The Palace Museum, about 400 m south along the seafront road.",
+        "The House of Wonders, seen from outside, and the Old Fort next to it.",
+        "Mercury House in Shangani, about 250 m past the fort.",
+        "Forodhani Gardens for sunset and dinner, about 250 m back towards the fort."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "The cathedral, the slave market and the Hamamni baths",
+      "paragraphs": [
+        "Christ Church Cathedral tells the hardest part of Stone Town's story. The Universities' Mission to Central Africa built the Anglican cathedral in the 1870s on the site of the town's public slave market, the last permanent one in East Africa, which closed in 1873, and its altar stands over the place of the old whipping post. Outside, life-like stone figures of enslaved men and women, held by iron shackles and chains, stand in a pit, and underground chambers from the market survive beneath the nearby St Monica's Hostel. The East African Slave Trade Exhibit in the grounds, opened in June 2016, follows the story from capture on the mainland through the market to abolition.",
+        "The Hamamni Persian Baths, built for Sultan Barghash in the late 19th century, were Zanzibar's first public baths. They no longer work as baths but are kept in near-perfect condition, with plaques explaining each chamber. The caretaker who lives opposite unlocks the gate, and the nominal entrance fee goes to the building's upkeep, so carry small notes for this and the other doors on the walk.",
+        "Lunch fits between the cathedral and the baths. Emerson Spice, a restored merchant's house on Tharia Street, the cathedral's street, has a rooftop Tea House that serves an à la carte lunch daily from 12:30 to 16:00 and a Swahili high tea to pre-order, and a Secret Garden restaurant open daily from 12:00 to 22:00."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Mizingani Road: the Old Dispensary, the palace, the House of Wonders and the fort",
+      "paragraphs": [
+        "Mizingani Road follows the harbour past the town's grandest buildings. The Old Dispensary, opposite the port, is a four-storey building known for its decorated balconies, built in the 1890s with money from Tharia Topan, an Indian merchant and banker.",
+        "Further south stands the Palace Museum (Beit al-Sahel), the sultans' official residence until the revolution of 12 January 1964. It is now a museum of the sultanate: the ground floor covers its early decades, from 1828 to 1870, when Zanzibar signed trade treaties with the United States, Britain and France, and the rooms keep the belongings of Princess Salme, one of the few women Zanzibar's history remembers by name. Some of the sultans are buried in the Makusurani graveyard outside.",
+        "Next comes the House of Wonders (Beit al-Ajaib), the palace Sultan Barghash built in 1883 and the largest building in Stone Town: four storeys wrapped in wide verandas under a clock tower, with cast-iron columns and carved doors. It was the first building in East Africa with electricity and a lift. It has been closed since part of it collapsed in December 2020 during an Oman-funded restoration, so see it from Forodhani Gardens or the road.",
+        "The Old Fort stands beside it, on the site of an old Portuguese chapel. The Omani Abusaidi family, who took Zanzibar in 1698 after two centuries of Portuguese rule, built it in the 1700s to hold the town against the Portuguese and a rival Omani faction. It houses the Zanzibar Cultural Centre: a small tourist information office, a gift shop, an art gallery and a café, and in the inner courtyard a stone amphitheatre where taarab, Zanzibar's most popular music, and local dance are performed."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Mercury House and sunset at Forodhani Gardens",
+      "paragraphs": [
+        "Mercury House in Shangani, where Farrokh Bulsara spent his childhood years, is now the Freddie Mercury Museum; he was born in Zanzibar on 5 September 1946. It opens daily from 09:00 to 20:00, and adults pay USD 8 and children under 12 USD 6.",
+        "Forodhani Gardens is the seafront park in front of the fort, and the place where Stone Town gathers at sunset. As the light goes, vendors lay out tables of octopus, lobster claws and whole fish, grill what you pick on open fires and press sugarcane juice with ginger and lime; grilled sweet potato and coconut bread are there for anyone who skips the seafood. Prices are agreed at each table, so settle yours before it goes on the fire.",
+        "Canada advises increased caution in and around Stone Town, where bags are snatched from passing motorbikes and cars, and advises against walking outside after dark. The Shangani hotels are close, Tembo House about 330 m from the stalls by the seafront and Kelele Square about 550 m, but after dinner take a white-plated taxi for the short ride back and leave valuables in your room."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "A morning on a spice farm",
+      "paragraphs": [
+        "Zanzibar is known as the Spice Island, and a spice tour is the usual half-day outside the old town. The farms around Kizimbani grow cloves, cinnamon, vanilla, nutmeg, cardamom, ginger and turmeric among the fruit trees. A guide cuts and passes round leaves, bark and seed pods, explains how each spice is grown and used, and lets you taste spices and seasonal fruit, and a climber shows how coconuts are picked from the top of a palm.",
+        "Easy Travel's private half-day at Kizimbani Spice Farm costs USD 65 per person for two travellers from a Stone Town hotel (USD 95 for one, USD 50 each for four or more), with hotel pickup, the farm entrance, the tastings and bottled water; lunch is extra. Many spice tours also stop at the Kidichi Persian Baths or the ruins of Maruhubi Palace."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Changuu (Prison Island) and the Nakupenda sandbank",
+      "paragraphs": [
+        "Changuu, better known as Prison Island, is a strip of land about 800 m long, some 5.6 km north-west of Stone Town. Its draw is a colony of Aldabra giant tortoises, an endangered species, descended from a gift of the British governor of the Seychelles. Lloyd Mathews, the British First Minister of Zanzibar, bought the island in 1893 to build a prison, but no prisoner was ever held there: it became a quarantine station for yellow-fever cases, and the island is now a government-owned tourist resort.",
+        "The same operator's private half-day costs USD 85 per person for two travellers (USD 95 for one, USD 65 each for four or more), with hotel pickup, the boat from Stone Town and back, and the island's entrance fee. The crossing takes 25 to 30 minutes depending on the sea, so plan Changuu for the third morning and swap in the spice farm if the water is rough.",
+        "With a third night, the Nakupenda sandbank makes a full day on the water: a strip of white sand offshore that grows as the tide falls and shrinks as it rises, with swimming and snorkelling around it. The same operator's day from Stone Town, shared with other travellers, costs USD 145 per person for two, with the boat, snorkelling gear, lunch and the entrance and marine fees."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Jozani forest on the road to the south-east beaches",
+      "paragraphs": [
+        "Jozani Chwaka Bay National Park, about 30 km by road from Stone Town, is Zanzibar's only national park, 50 km² of forest and mangrove. Its flagship animal is the Zanzibar red colobus, also called Kirk's red colobus after the British Resident who first brought it to science, and the park also holds Sykes' monkeys, bushbabies, more than 50 species of butterfly and 40 species of birds. A boardwalk crosses the mangroves.",
+        "The same operator's private half-day from a Stone Town hotel costs USD 85 per person for two travellers (USD 65 each for four or more), with the park entrance and a guide. The park lies on the road to Paje and the south-east coast, so most visitors stop on the way to the beach; our [Zanzibar beaches guide](tanzania/zanzibar-beaches) covers that coast."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Dress, Ramadan and the rainy months",
+      "paragraphs": [
+        "Zanzibar has a high proportion of Muslims, and the UK government warns that women wearing shorts or sleeveless tops away from the tourist resorts, particularly in Stone Town, may cause offence; Zanzibari authorities can fine USD 700 or more for clothing they consider inappropriate in public. Cover shoulders and knees in the lanes, at the cathedral and near the mosques, and keep swimwear for the beach.",
+        "Ramadan in 2027 begins around 8 February, depending on the moon sighting, and ends with Id-ul-Fitr, expected on 9 March. During Ramadan, avoid eating or drinking in public outside hotels and restaurants; keep street snacks for your hotel or a restaurant table until sunset. Our [festivals guide](tanzania/festivals-and-events-tanzania) has the dates as they are confirmed.",
+        "The old town is a visit for any month. In the long rains, from about mid-March to May, April and May have the most rain days on Zanzibar, so keep a spare morning for the boat trip; our [best-time guide](tanzania/best-time-tanzania) gives the island's weather month by month."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Arriving, how many nights and where to sleep",
+      "paragraphs": [
+        "Zanzibar's Abeid Amani Karume International Airport (ZNZ) is about 8 km by road from Stone Town. GoZanzibar Transfers charges a fixed USD 20 per car to Stone Town, paid in cash on arrival; ride-hailing apps do not work on Zanzibar, and official taxis have white number plates. From the northern parks, Flightlink's published return fare from Arusha is USD 319 per person; one-way fares are quoted in its booking system. From Dar es Salaam, Azam Marine's fast ferry docks at the Stone Town harbour for USD 35 per non-resident adult one way in economy; Azam lists sailings and times when you book. Our [transport guide](tanzania/transport-tanzania) compares the two.",
+        "Every visitor needs the USD 44 government inbound travel insurance; if Zanzibar is your first port of entry, buy it from the Zanzibar Insurance Corporation. Our [entry guide](tanzania/entry-tanzania) covers visas and the mainland policy.",
+        "Two nights give you three days: arrive in time for sunset at Forodhani, walk the old town on day 2, and spend the morning of day 3 on a spice farm or on Changuu before driving on to a beach or the airport. One night suits a stop between a safari and the coast: arrive, walk the seafront, eat at Forodhani and leave in the morning.",
+        "Shangani, the seafront quarter west of the fort, is the easiest base: the Old Fort, Mercury House and Forodhani are a few minutes away on foot by day, and the taxi back after dinner is a short ride. Kelele Square and the lanes behind it put you among the carved doors, a little further from the water. Book the room first; the walk and the half-days pick you up at your hotel, so they follow once you know where you sleep, and our [where-to-stay guide](tanzania/where-to-stay-tanzania) compares Stone Town with the beach villages."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "What three days cost for two",
+      "paragraphs": [
+        "Three days and two nights in Stone Town come to about USD 720 for two people, or about USD 360 each, for everything on the ground except lunches and dinners. The model: two nights in a standard double at Tembo House with breakfast, the guided old-town walk on day 2 and the spice farm on day 3, both private for two, and an airport car each way.",
+        "Lunches and dinners are extra, because neither Stone Town's restaurants nor the Forodhani stalls publish prices. Changuu instead of the spice farm adds about USD 40, and the way to Zanzibar, by flight or ferry, comes on top, at the fares in the arrival section."
+      ],
+      "bullets": [
+        "Rooms: about USD 310, that is USD 130 a night plus the 12% hotel levy and up to USD 20 of Zanzibar infrastructure tax, which runs from USD 1 to 5 per person per night by the hotel's star rating.",
+        "Getting around: USD 40 for the airport car in and out.",
+        "Sights and tours: USD 260, the guided walk with its entrance fees (USD 130) and the spice farm (USD 130).",
+        "SIM: about USD 40, a three-day eSIM each at USD 19.50 from Airalo.",
+        "Buffer: about USD 70 (10%) for drinks, tips and the taxi back from Forodhani."
+      ],
+      "asOf": "2026-12-01"
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Shangani seafront",
+      "address": "Shangani, Stone Town, Zanzibar, Tanzania",
+      "note": "Tembo House Hotel on the Shangani seafront lists USD 130 for a standard double with breakfast (2026 rate), a 3-minute walk from the Old Fort; Zanzibar Serena Inn on Mizingani Road lists USD 185 to 247 per person sharing with breakfast."
+    },
+    {
+      "name": "Kelele Square and the old town lanes",
+      "address": "Kelele Square, Stone Town, Zanzibar, Tanzania",
+      "note": "Beyt Al Salaam on Kelele Square lists rooms from USD 150 with breakfast from 1 November to 22 December 2026, among the carved doors and a short walk from the seafront."
+    }
+  ],
+  "stayText": "Stay in Shangani for the seafront, the fort and Forodhani, or around Kelele Square for the carved-door lanes.",
+  "food": [
+    {
+      "name": "Zanzibar pizza",
+      "description": "A ball of dough stretched thin, filled with minced meat, egg, onion or cheese, folded into a square and fried on a hot plate; closer to a stuffed pancake than to an Italian pizza.",
+      "whereToLook": "The night market in Forodhani Gardens, on the seafront in front of the Old Fort, from sunset.",
+      "mealPlan": "The first thing to share at the market."
+    },
+    {
+      "name": "Urojo (Zanzibar mix)",
+      "description": "A thick, tangy mango-and-tamarind soup served with chickpea fritters, boiled potato, cassava crisps, chutney and as much chilli sauce as you want.",
+      "whereToLook": "The urojo vendors at the Forodhani Gardens night market.",
+      "mealPlan": "A starter before the grilled seafood."
+    },
+    {
+      "name": "Swahili high tea",
+      "description": "A selection of sweet and savoury bites inspired by the island's cooking, served with tea on the rooftop.",
+      "whereToLook": "The rooftop Tea House at Emerson Spice, 4044 Tharia Street, by pre-order.",
+      "mealPlan": "An afternoon break on the walk, between the baths and the seafront."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many nights do I need in Stone Town?",
+      "a": "Two nights give three days: an evening at Forodhani, a full day in the old town and a morning on a spice farm or Changuu. One night is enough for a stop between a safari and a beach."
+    },
+    {
+      "q": "Can I go inside the House of Wonders?",
+      "a": "No. It has been closed since part of it collapsed in December 2020. You can see it from Forodhani Gardens."
+    },
+    {
+      "q": "How much is a spice tour or a Prison Island trip?",
+      "a": "Privately for two from a Stone Town hotel, the spice farm is USD 65 per person and Changuu USD 85 per person, each with pickup and the entrance fee included."
+    },
+    {
+      "q": "What should I wear in Stone Town?",
+      "a": "Cover shoulders and knees, women especially, and keep swimwear for the beach."
+    }
+  ],
+  "airport": {
+    "iata": "ZNZ",
+    "name": "Abeid Amani Karume International Airport",
+    "address": "Abeid Amani Karume International Airport, Zanzibar, Tanzania",
+    "mode": "gateway",
+    "onward": "A fixed-price car to Stone Town costs USD 20 per car, paid in cash on arrival; the road distance is about 8 km."
   },
-  {
-   "title": "The seafront: Forodhani, the Old Fort and the House of Wonders",
-   "paragraphs": [
-    "The seafront road, Mizingani Road, strings the town's showpieces together. The Old Fort is a stone fortress used in the slave-trade years as a prison and market; it is now a venue for performing arts and cultural exhibitions. Next to it, facing Forodhani Gardens, stands the House of Wonders (Beit al-Ajaib), the largest and tallest building in Stone Town. Sultan Barghash built it in 1883, and it was the first building in East Africa with electricity and an elevator, with cast-iron columns, carved doors and open courtyards.",
-    "The House of Wonders is not open to visitors. Part of it collapsed in December 2020 while it was being renovated with funding from Oman's Ministry of Heritage and Tourism, and no reopening date is published. Look at it from the gardens or from Mizingani Road.",
-    "Forodhani Gardens is the public seafront park where Stone Town gathers at sunset. After dark the food market sets up in the main square: Zanzibar pizza, grilled seafood, samosas and cassava are the usual choices, with the harbour behind the stalls."
-   ],
-   "asOf": "2026-12-01"
+  "related": [
+    "zanzibar-beaches",
+    "food-tanzania",
+    "tanzania-10-days",
+    "where-to-stay-tanzania"
+  ],
+  "coordinates": [
+    39.19001,
+    -6.16266
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "UNESCO, decision 24 COM X.C.1, Stone Town of Zanzibar",
+      "url": "https://whc.unesco.org/en/decisions/2501",
+      "supports": "Criteria (ii), (iii) and (vi): cultural fusion, seaborne trade between Asia and Africa, slave-trade port and Livingstone's campaign; inscription on the list.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Diaspora Directorate, Zanzibar historical sites",
+      "url": "https://www.zanzibardiaspora.go.tz/zanzibar/zanzibar-historical-sites",
+      "supports": "More than 2,000 buildings in Stone Town; Old Dispensary of four storeys with decorative balconies, opposite the port, built in the 1890s with Tharia Topan's money; Palace Museum (Beit al-Sahel) as the sultans' residence until 12 January 1964, the ground floor on 1828 to 1870 and the treaties, Princess Salme's memorabilia, Makusurani graveyard; House of Wonders of four storeys with verandas and a clock tower; Old Fort on the site of a Portuguese chapel, built by the Abusaidi family in the 1700s after their control from 1698, now the Zanzibar Cultural Centre with information office, gift shop, gallery, café and an amphitheatre for taarab and dance; cathedral built by the UMCA on the slave market site, altar over the whipping post, the memorial of chained figures in a pit, chambers beneath St Monica's Hostel; Hamamni baths built for Sultan Barghash in the late 19th century, the first public baths, kept in near-perfect condition with plaques, caretaker opposite unlocks the gate, nominal fee for upkeep.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Centre of African Studies, University of Cambridge, Zanzibar's Christ Church Cathedral exhibition",
+      "url": "https://arbart.crassh.cam.ac.uk/?p=1678",
+      "supports": "The last permanent slave market in East Africa, closed in 1873; the high altar over the whipping post.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Episcopal News Service, Zanzibar's Christ Church Cathedral opens slave-trade heritage center",
+      "url": "https://www.episcopalnewsservice.org/2016/06/23/zanzibars-christ-church-cathedral-opens-slave-trade-heritage-center/",
+      "supports": "Cathedral on a former slave market; heritage center and East African Slave Trade Exhibit opened 15 June 2016; the story from capture to freedom.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Oman Observer, Oman to renovate Zanzibar's House of Wonders",
+      "url": "https://www.omanobserver.om/oman-to-renovate-zanzibars-house-of-wonders/",
+      "supports": "Built in 1883 by Sultan Barghash; largest and tallest building in Stone Town, facing Forodhani Gardens; first building in East Africa with electricity and an elevator; cast-iron columns and carved doors; Oman-funded restoration.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Embassy of Tanzania, Zanzibar and UNESCO to restore House of Wonders",
+      "url": "https://www.il.tzembassy.go.tz/resources/view/zbar-unesco-to-restore-house-of-wonders",
+      "supports": "Part of the House of Wonders collapsed on Christmas Day 2020 while under renovation funded by Oman's Ministry of Heritage and Tourism.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Freddie Mercury Museum, Plan your visit",
+      "url": "https://freddiemercurymuseum.com/plan-your-visit/",
+      "supports": "Mercury House on Shangani Street; open daily 09:00-20:00; adults USD 8, children under 12 USD 6.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Freddie Mercury Museum, home page",
+      "url": "https://www.freddiemercurymuseum.com",
+      "supports": "Born 5 September 1946; museum in his childhood home on Shangani Street.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "AFAR, Night Market at Forodhani Gardens",
+      "url": "https://www.afar.com/places/night-market-at-forodhani-gardens-zanzibar",
+      "supports": "The market sets up each evening as the sun sets; tables of octopus, lobster claws and fish grilled on open fires; urojo as a mango-and-tamarind soup with chickpea fritters, potatoes, cassava flakes, chutney and hot sauce; sugarcane juice with ginger and lime; grilled sweet potatoes and coconut bread; prices negotiated with the vendor; Zanzibar pizza.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Commission for Tourism, Culture and Heritage Tour (Old Fort, Palace Museum, Forodhani)",
+      "url": "https://zanzibartourism.go.tz/activity/Culture%20&%20Heritage%20Tour",
+      "supports": "Forodhani Gardens as the seafront park with a nightly food market selling seafood and Zanzibar pizza; the Old Fort used for performing arts and exhibitions.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Emerson Spice, dining",
+      "url": "https://emersonspice.com/dining/",
+      "supports": "Address 4044 Tharia Street, Stone Town; rooftop Tea House with à la carte lunch daily 12:30 to 16:00 and a pre-ordered Swahili High Tea of sweet and savoury bites; Secret Garden open daily 12:00 to 22:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Commission for Tourism, Spice Farms Tour",
+      "url": "https://zanzibartourism.go.tz/activity/Spice%20Farms%20Tour",
+      "supports": "Cinnamon, cloves, vanilla, nutmeg, ginger and cardamom; Kidichi Persian Baths and Maruhubi Palace ruins as stops on spice tours.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Zanzibar spice tour",
+      "url": "https://www.easytravel.co.tz/tours/zanzibar-spice-tour/",
+      "supports": "This operator's private half-day at Kizimbani Spice Farm from Stone Town hotels: USD 95 for one, USD 65 per person for two, USD 50 each for four or more; pickup, farm entrance, tastings, coconut-climbing demonstration and water included; lunch not included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Prison Island tour",
+      "url": "https://www.easytravel.co.tz/tours/prison-island-tour/",
+      "supports": "This operator's private half-day to Changuu from Stone Town hotels: USD 95 for one, USD 85 per person for two, USD 65 each for four or more; return boat, pickup and island entrance fees included; crossing of about 25 to 30 minutes depending on sea conditions.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Nakupenda Sandbank tour",
+      "url": "https://www.easytravel.co.tz/tours/nakupenda-sandbank-tour/",
+      "supports": "This operator's full-day group trip from Stone Town hotels: USD 145 per person for two; return boat, snorkelling equipment, lunch, and entrance and marine fees included; the sandbank larger at lower tide and smaller as the tide rises.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Stone Town walking tour",
+      "url": "https://www.easytravel.co.tz/tours/stone-town-walking-tour/",
+      "supports": "This operator's private half-day walk (duration: half day) from Stone Town hotels: USD 65 per person for two travellers, USD 50 each for four or more, morning or afternoon; Darajani market, the cathedral and slave market, Old Fort, Forodhani Gardens, Freddie Mercury House and the House of Wonders area; entrance fees for the attractions on the scheduled tour included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Jozani Forest tour",
+      "url": "https://www.easytravel.co.tz/tours/jozani-forest-tour/",
+      "supports": "This operator's private half-day Jozani tour from Stone Town hotels: USD 85 per person for two travellers, USD 65 each for four or more; park entrance and guide included; forest walk and the mangrove boardwalk.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap, car route from Stone Town to Jozani Chwaka Bay National Park",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.16266%2C39.19001%3B-6.22643%2C39.40504",
+      "supports": "Road distance of about 30 km from Stone Town to the park.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap, walking route through the old town",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=-6.16221%2C39.19373%3B-6.16291%2C39.19257%3B-6.16221%2C39.19100%3B-6.15827%2C39.19263%3B-6.15997%2C39.19059%3B-6.16091%2C39.18962%3B-6.16136%2C39.18906%3B-6.16225%2C39.18776%3B-6.16060%2C39.18880",
+      "supports": "Walking route Darajani, cathedral, Hamamni, Old Dispensary, Palace Museum, House of Wonders, Old Fort, Mercury House, Forodhani: about 2.8 km in all, legs of about 400, 400, 600, 400, 150, 350, 250 and 250 m.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap, walking routes from Forodhani to Tembo House and Kelele Square",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=-6.16060%2C39.18880%3B-6.16186%2C39.18718",
+      "supports": "Walking distance of about 330 m from Forodhani Gardens to Tembo House (and about 550 m to Kelele Square, route -6.16060,39.18880 to -6.16279,39.18628).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada, Tanzania travel advice",
+      "url": "https://travel.gc.ca/destinations/tanzania",
+      "supports": "Increased caution in and around Stone Town; snatching from passing motorcycles or cars is frequent; avoid walking outside after dark; Ramadan 2027 expected to begin on or around 7 February.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO, Tanzania safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+      "supports": "High proportion of Muslims on Zanzibar and Pemba; women in shorts or sleeveless tops away from tourist resorts, particularly in Stone Town, may cause offence; fines of USD 700 or more for inappropriate clothing in public; during Ramadan avoid eating or drinking in public outside hotels or restaurants.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Office Holidays, Tanzania public holidays 2027",
+      "url": "https://www.officeholidays.com/countries/tanzania/2027",
+      "supports": "Eid ul-Fitr at the end of Ramadan, listed for 9 March 2027, subject to confirmation.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "World Meteorological Organization, Zanzibar climate",
+      "url": "https://worldweather.wmo.int/en/json/672_en.json",
+      "supports": "Mean rain days per month on Zanzibar: 17 in April and 15 in May, the highest of the year.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "GoZanzibar Transfers, airport transfers",
+      "url": "https://gozanzibartransfers.com/",
+      "supports": "This operator's fixed price of USD 20 per car from the airport to Stone Town, cash on arrival.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap, car route from ZNZ airport",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-6.16266%2C39.19001",
+      "supports": "Road distance of about 8 km from the airport to Stone Town.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of France, Tanzania security advice",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-securite",
+      "supports": "Uber-type services do not work on Zanzibar; official taxis have white plates.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Flightlink, domestic and regional schedules and fares, 15 July 2026 to 28 February 2027 (PDF)",
+      "url": "https://firebasestorage.googleapis.com/v0/b/flightlink-0.appspot.com/o/fareSchedules%2F1d3174b8-72b6-4f9c-8f99-d34475e42ba0%2Fdocument.pdf?alt=media",
+      "supports": "This airline's Arusha to Zanzibar return fare of USD 319; one-way fares set in its booking system.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Azam Marine, ferry rates",
+      "url": "https://www.azammarine.com/rates/",
+      "supports": "Non-resident adult economy fare USD 35.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Insurance Corporation, inbound travel insurance",
+      "url": "https://zic.co.tz/inbound-insurance",
+      "supports": "USD 44 per adult for the mandatory inbound travel insurance bought from ZIC when Zanzibar is the first port of entry.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Revenue Authority, Infrastructure Tax and Hotel Levy",
+      "url": "https://www.zanrevenue.org/tax/hotel-levy",
+      "supports": "Hotel levy of 12% and infrastructure tax of USD 1 to 5 per person per day by hotel star rating (tax page https://www.zanrevenue.org/tax/zrb).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris, Tembo House Hotel",
+      "url": "https://africanspicesafaris.com/tour/tembo-house-hotel-stone-town-zanzibar-tanzania/",
+      "supports": "This hotel's 2026 standard double rate of USD 130 with breakfast.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Beyt Al Salaam, rates (Siyabona)",
+      "url": "https://www.siyabona.com/pricing-beyt-al-salaam-zanzibar.html",
+      "supports": "This hotel's rate from USD 150 per unit with breakfast, 1 November to 22 December 2026, on Kelele Square.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Go2Africa, Zanzibar Serena Hotel",
+      "url": "https://www.go2africa.com/accommodation/zanzibar-serena-hotel",
+      "supports": "This hotel's rate of USD 185 to 247 per person sharing with breakfast.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airalo, Tanzania eSIM",
+      "url": "https://www.airalo.com/tanzania-esim",
+      "supports": "This seller's Tanzania eSIM prices, including USD 19.50 for 3 days.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Darajani Market",
+      "url": "https://en.wikipedia.org/wiki/Darajani_Market",
+      "supports": "Main bazaar of Stone Town near the Anglican cathedral; main structure built in 1904 for Sultan Ali bin Hamud; seafood, meat, fruits, grains and spices.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Changuu",
+      "url": "https://en.wikipedia.org/wiki/Changuu",
+      "supports": "About 800 m long, 5.6 km north-west of Stone Town; bought in 1893 by Lloyd Mathews, British First Minister, for a prison that never held prisoners and became a yellow-fever quarantine station; government-owned tourist resort; endangered Aldabra giant tortoises originally a gift from the British governor of the Seychelles.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Jozani Chwaka Bay National Park",
+      "url": "https://en.wikipedia.org/wiki/Jozani_Chwaka_Bay_National_Park",
+      "supports": "50 km2, the only national park in Zanzibar; Zanzibar (Kirk's) red colobus named after Sir John Kirk, the flagship species; Sykes monkey, bush babies, more than 50 butterfly species and 40 bird species.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Stone Town",
+      "url": "https://en.wikipedia.org/wiki/Stone_Town",
+      "supports": "Coral-stone buildings; baraza benches; carved doors, Indian style with rounded tops and brass studs and Omani Arab style rectangular; Qur'anic verses and lotus carvings.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Round 3 (r2 score 7.4): the old-town day is now a walking order; Palace Museum described from Wikipedia and a Zanzibar government page; insurance sentence matches entry-tanzania; the budget is all-in for two nights with the spice tour (rooms with 12% levy, infrastructure tax at USD 3 per person per night, guided walk, Mercury museum, spice tour, two cars, food, 10% buffer: 291+12+130+16+130+40+120=739, plus 10% = about 810). SIM left out: no published price (Vodacom and Airtel pages blocked or script-rendered).",
+      "Fees not published on any page that opened: Palace Museum, cathedral Slave Trade Exhibit, Old Fort, Old Dispensary, Hamamni baths (only 'nominal fee' on the Zanzibar Diaspora Directorate page); Changuu island fee and departure pier (only 'from Stone Town beach'). Department of Museums and Antiquities pages (zanmuseum.go.tz) and zanzibartourism.go.tz Palace Museum, Hamamni and cathedral pages did not open. Jozani fee (about USD 10) and group Changuu trips (USD 30 to 40) rest on one operator guide (GetSafariTours); private tour prices rest on Easy Travel's own pages (per person for two travellers, Stone Town hotel pickup, entrances included).",
+      "Old Fort, Old Dispensary, Hamamni and Palace Museum details also rest on Wikipedia; the ZCT page dates the fort inconsistently. Food box rests on Duma Explorer (a safari company blog) plus the ZCT page for pizza and seafood; Fisherman's Seafood & Grill and pweza wa nazi were dropped because no Stone Town address was found. Mishkaki, urojo and chips mayai areas are those Duma names.",
+      "The 500 m between the Hamamni baths and the Old Dispensary is from the Wikipedia coordinates of both (6.1623 S 39.1910 E and 6.1584 S 39.1926 E).",
+      "House of Wonders: closed status rests on the 2020 collapse reports and no reopening notice on an official page. UNESCO list page and several Zanzibar government pages were blocked (403, 526 or unreachable).",
+      "Hotels in the base notes use the edition's rates (hotels.md). Ferry fare is Azam Marine's non-resident economy figure; Ramadan dates left to the festivals guide.",
+      "Round 4 consolidated edit (after r3 7.2; supersedes the notes above where they differ): title 'three days' = 2 nights; answer box = nights, Shangani base, book the room first, ZNZ car USD 20 and Mercury museum USD 8. Walk order and distances from the OSM foot router (routing.openstreetmap.de, 1 Dec 2026): legs 409, 385, 570, 382, 141, 370, 258, 258 m = 2,773 m (written about 2.8 km); Forodhani to Tembo House 327 m, to Kelele Square 548 m; Stone Town to Jozani 30.0 km by car (replaces TTB's 40 km). Fort, palace, dispensary, cathedral memorial and Hamamni now from the Zanzibar Diaspora Directorate page (Wikipedia kept only for the doors and baraza); cathedral year written as 'the 1870s' (Diaspora 1877, Cambridge 1879); Old Dispensary 'built in the 1890s' (Diaspora). Cut: Jozani USD 10 and the USD 30-40 Changuu group range (GetSafariTours), Duma Explorer food prices, Lukmaan, the Department of Museums clause, the Wikipedia 500 m line, 'no ... published' sentences (one plain sentence left: Hamamni nominal fee, carry small notes). No public Changuu fee or Jozani fee on a readable page; departure 'Stone Town beach' from TTB. No readable non-booking page for a Stone Town sunset dhow (Easy Travel's dhow sails from Nungwi), so none added; Nakupenda from Easy Travel's own page. Food box: Forodhani pizza and urojo (ZCT, AFAR, no stall prices), Emerson Spice Tea House mishkaki USD 18 and kahawa USD 6 (own lunch menu PDF); Emerson Spice placed on Tharia Street with both restaurants' hours (aligns with food-tanzania). Night advice reconciled: Shangani is close, taxi back after dark (Canada). Ramadan 2027 per festivals guide ('around 8 February'; Canada says on or around 7 February) with FCDO's eating rule. Budget for two, 2 nights: rooms 260 + levy 31.20 + infrastructure tax ceiling USD 5 x 2 x 2 = 20 (Tembo House star rating not published) = 311.20; cars 40; guided walk 130 (entrances of its scheduled sights, Mercury House among them, so no separate museum fee); spice farm 130; food 4 meals x 2 x USD 20 = 160 (Tea House mains USD 14-25); eSIM 2 x 19.50 = 39; subtotal 810.20; buffer 81; total 891.20, shown about USD 890 (USD 450 each); Changuu swap +40 +4 buffer = about USD 40. Easy Travel named twice (walk, spice farm); later tours say 'the same operator'.",
+      "Round 4b (coordinator): all four tanzaniatourism.com pages removed (Tanzania Tourism Gateways, a private company): cut 'houses more than 150 years old', the 2 to 3 hour walk time (now the operator's half day), the Kidichi 1850 date, Kizimbani 'Central District', Changuu 'local boats from the Stone Town beach in about 25 minutes', feeding the tortoises, beach, forest and coral, Jozani 'largest natural forest' and its terrain; Darajani, Changuu and Jozani now rest on Wikipedia plus the operator's own trip pages. Emerson Spice prices dropped (Tea House lunch PDF uploaded 2026/09, treated as the summer-residency menu as in food-tanzania); the Tea House is described from the live dining page without prices, and the food box is three items (two at Forodhani, high tea at Emerson Spice). Budget now excludes lunches and dinners (no Stone Town price list readable): 311.20 + 40 + 260 + 39 = 650.20, buffer 65, total 715.20, shown about USD 720 (USD 360 each); Changuu swap still about USD 40."
+    ]
   },
-  {
-   "title": "The Palace Museum, the cathedral and the slave-trade story",
-   "paragraphs": [
-    "The Palace Museum shows how the sultans and their families lived, and takes under an hour. The Anglican Christ Church Cathedral is the town's most moving stop. It was built in 1879 on the site of the last permanent slave market in East Africa, which closed in 1873, and its high altar stands over the old whipping post. The East African Slave Trade Exhibit in the cathedral grounds, opened in June 2016, tells the story from capture on the mainland through the market and the plantations to abolition. Fees and opening hours for the exhibit and the museum are set by each site and are not published on an official page; ask your hotel to find out before you walk over.",
-    "The Freddie Mercury Museum is in Mercury House on Shangani Street, the house where Farrokh Bulsara spent his childhood years; he was born in Zanzibar on 5 September 1946. It is open daily from 09:00 to 20:00; adults pay USD 8 and children under 12 pay USD 6. Darajani market, the town's fish and fruit market, is where residents shop; go in the morning for the fish hall and the fruit stalls."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "A morning on a spice farm",
-   "paragraphs": [
-    "Zanzibar is known as the Spice Island, and a spice tour is the usual half-day outside the old town. The farms around Kizimbani, in the centre of the island, grow cinnamon, cloves, vanilla, nutmeg, ginger and cardamom, along with tropical fruit. Guides cut and pass round the leaves, bark and fruit, and explain how each plant is harvested and what it is used for in the kitchen and in medicine; most tours end with the chance to buy spices, soaps and oils.",
-    "Many tours also stop at the Persian Baths at Kidichi, built in 1850 by Sultan Seyyid Said for his wife; the word Hamamni means the place of the baths. Other routes pass the Maruhubi Palace ruins or return through Darajani market. Ask the operator which stops are on your tour, because the order is the operator's choice."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Changuu (Prison Island) and its tortoises",
-   "paragraphs": [
-    "Changuu, better known as Prison Island, lies just off Stone Town and takes about 25 minutes by local boat from the Stone Town beach. Its draw is the colony of giant tortoises, brought from Seychelles in the 19th century; some are more than a hundred years old, and visitors can feed and pet them. A prison was built on the island in the 1890s but was never used as one; it served as a quarantine station for suspected yellow-fever cases, and part of the old building is now a small museum.",
-    "The island also has a small sandy beach, forest with peacocks and bats, and snorkelling over a patch of coral from the boat. Plan it as a half-day, for example the morning after the old town. Ask the boat operator whether the island entry fee is part of the boat price."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Jozani forest as an optional day",
-   "paragraphs": [
-    "Jozani Chwaka Bay National Park is about 40 km from Stone Town, in the damp, swampy forest south of Chwaka Bay, and covers about 50 km². It is the best place to see the Zanzibar red colobus, an endangered monkey found only on Zanzibar, along with Sykes' monkeys, duikers and more than 40 bird species. Most visitors combine it with the road to Paje and the south-east beaches rather than make a separate trip from town; our [Zanzibar beaches guide](tanzania/zanzibar-beaches) covers where to base yourself there. Ask the operator what the park's entry fee adds to the price."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Dress, Ramadan and walking after dark",
-   "paragraphs": [
-    "Zanzibar has a large Muslim population, and the UK government asks visitors to dress modestly: women in shorts or sleeveless tops, particularly in Stone Town, may cause offence, and Zanzibari authorities can fine USD 700 or more for clothing they judge inappropriate. Cover shoulders and knees in the lanes and at religious sites. Ramadan changes the rhythm of the day, and visitors are asked to avoid causing offence during it; the dates move each year, and our [festivals guide](tanzania/festivals-and-events-tanzania) has them.",
-    "Canada advises increased caution in and around Stone Town, where bag snatching from passing motorbikes and car windows is frequent, and advises against walking outside after dark. In practice: carry your bag on the side away from the road, leave valuables at the hotel, and take a taxi back from Forodhani at night rather than walking."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Getting in, how many nights and where to sleep",
-   "paragraphs": [
-    "Zanzibar's Abeid Amani Karume International Airport (ZNZ) is about 5 km south of Zanzibar City, so a taxi to the old town is short. Uber-type apps do not work on Zanzibar; official taxis have white number plates. The Dar es Salaam ferry docks at Stone Town's harbour; Azam Marine charges non-resident adults USD 35 one way in economy, and sailings, fares and the flight alternative are in our [transport guide](tanzania/transport-tanzania). Mandatory Tanzanian inbound insurance also applies if Zanzibar is your first port of entry; see our [entry guide](tanzania/entry-tanzania).",
-    "One night suits a transfer between a safari and a beach: arrive, walk the seafront, eat at Forodhani and go on in the morning. Two nights let you do the old town on one day and a spice farm or Changuu on the next. Shangani, the quarter along the seafront at the north end of the old town, is the easiest base for Forodhani and the Mercury museum; the lanes inside the old town put you among the carved doors but need a short walk to the water. Our [where-to-stay guide](tanzania/where-to-stay-tanzania) compares Stone Town with the beach villages."
-   ],
-   "asOf": "2026-12-01"
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Shangani seafront",
-   "address": "Shangani, Stone Town, Zanzibar, Tanzania",
-   "note": "Tembo House Hotel and Zanzibar Serena Inn both stand in Shangani, a few minutes on foot from Forodhani Gardens, the ferry harbour and the Freddie Mercury Museum."
-  },
-  {
-   "name": "Old town lanes",
-   "address": "Bhagani Street, Stone Town, Zanzibar, Tanzania",
-   "note": "Dhow Palace Hotel on Bhagani Street and Emerson Spice, a restored mansion, put you inside the lanes and carved doors, with a short walk to the seafront."
-  }
- ],
- "stayText": "Stay in Shangani for the seafront and Forodhani, or in the lanes behind it for the carved doors.",
- "food": [
-  {
-   "name": "Zanzibar pizza",
-   "description": "A thin pocket of dough folded around a filling and fried on a hot plate at the stall. It is the island's best-known street dish.",
-   "whereToLook": "The Forodhani Gardens night market sets up in the main square after sunset.",
-   "mealPlan": "A first stop at the market, to share."
-  },
-  {
-   "name": "Grilled seafood",
-   "description": "Fish and other seafood grilled over coals at the stall and served with a dipping sauce.",
-   "whereToLook": "Forodhani Gardens, where the grills face the harbour.",
-   "mealPlan": "The main course of a night at Forodhani."
-  },
-  {
-   "name": "Samosas",
-   "description": "Small fried triangles of spiced filling, a staple of coastal Swahili cooking.",
-   "whereToLook": "The stalls at Forodhani Gardens sell them alongside cassava and sweet potato.",
-   "mealPlan": "A snack to eat while you walk the gardens."
-  },
-  {
-   "name": "Fresh tropical fruit",
-   "description": "Stalls pile up the island's fruit by the heap; the spice farms grow much of what you taste.",
-   "whereToLook": "Darajani market, the fish and fruit market in the middle of the old town.",
-   "mealPlan": "Buy it in the morning for a fruit breakfast or a picnic on the boat to Changuu."
-  },
-  {
-   "name": "Spiced tea",
-   "description": "Black tea brewed with local spices, a small taste of why the island is called the Spice Island.",
-   "whereToLook": "Sold by the cup at the Forodhani Gardens stalls.",
-   "mealPlan": "A warm end to the evening, after the grills."
-  }
- ],
- "faqs": [
-  {
-   "q": "How many nights do I need in Stone Town?",
-   "a": "One night is enough to see the seafront and eat at Forodhani on the way between a safari and a beach. Two nights allow a full day in the old town plus a spice farm or Changuu."
-  },
-  {
-   "q": "Can I go inside the House of Wonders?",
-   "a": "No. The building has been closed since part of it collapsed in December 2020, and no reopening date is published. You can see the outside from Forodhani Gardens."
-  },
-  {
-   "q": "What do I see on a spice tour?",
-   "a": "Cinnamon, cloves, vanilla, nutmeg, ginger and cardamom growing on the farms around Kizimbani, with a guide explaining how each is harvested and used. Many tours add the Persian Baths at Kidichi."
-  },
-  {
-   "q": "How far is the airport from Stone Town?",
-   "a": "Zanzibar Airport (ZNZ) is about 5 km south of Zanzibar City, so the transfer is short. See our transport guide for ferries and flights."
-  },
-  {
-   "q": "What should I wear in Stone Town?",
-   "a": "Dress modestly: shoulders and knees covered, especially for women. Zanzibari authorities can fine USD 700 or more for clothing they judge inappropriate in public."
-  }
- ],
- "airport": {
-  "iata": "ZNZ",
-  "name": "Abeid Amani Karume International Airport",
-  "address": "Abeid Amani Karume International Airport, Zanzibar, Tanzania",
-  "mode": "gateway",
-  "onward": "A taxi to Stone Town is short, about 5 km; ask your hotel to book it and name the street entrance, as cars cannot enter the lanes."
- },
- "related": [
-  "zanzibar-beaches",
-  "tanzania-10-days",
-  "transport-tanzania",
-  "where-to-stay-tanzania"
- ],
- "coordinates": [
-  39.19001,
-  -6.16266
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "UNESCO, decision 24 COM X.C.1, Stone Town of Zanzibar",
-   "url": "https://whc.unesco.org/en/decisions/2501",
-   "supports": "Criteria (ii), (iii) and (vi): cultural fusion, seaborne trade between Asia and Africa, slave-trade port and Livingstone's campaign; inscription on the list.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania Tourist Board, Stone Town tour",
-   "url": "https://www.tanzaniatourism.com/index.php/safari/stone-town-tour",
-   "supports": "Tour of 2 to 3 hours; Anglican Cathedral on the former slave market, Darajani fish and fruit market, Old Portuguese Fort, House of Wonders, houses more than 150 years old, carved doors.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania Tourist Board, Prison Island",
-   "url": "https://www.tanzaniatourism.com/index.php/safari/prison-island-zanzibar",
-   "supports": "About 25 minutes by local boat from Stone Town beach; giant tortoises from Seychelles; prison built 1892-1894 and used only as a quarantine centre; beach, snorkelling and forest.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania Tourist Board, spice tour",
-   "url": "https://www.tanzaniatourism.com/index.php/safari/spice-tour-zanzibar",
-   "supports": "Kidichi Persian Baths built in 1850 for Seyyid Said's wife, Hamamni meaning place of the baths; Kizimbani spice farms and the spices grown.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania Tourist Board, Jozani Chwaka Bay National Park",
-   "url": "https://www.tanzaniatourism.com/index.php/safari/jozani-chwaka-bay-national-park",
-   "supports": "About 40 km from Stone Town, swamp forest, 50 km2, Zanzibar red colobus found only on Zanzibar, other monkeys, more than 40 bird species, en route to Paje.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Zanzibar Commission for Tourism, Culture and Heritage Tour",
-   "url": "https://zanzibartourism.go.tz/activity/Culture%20&%20Heritage%20Tour",
-   "supports": "Old Fort as a prison and slave market now used for performing arts and exhibitions; Palace Museum shows the life of the sultans and their families; Forodhani Gardens seafront park and nightly food market with seafood, Zanzibar pizza and spiced tea.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Zanzibar Commission for Tourism, Spice Farms Tour",
-   "url": "https://zanzibartourism.go.tz/activity/Spice%20Farms%20Tour",
-   "supports": "Cinnamon, cloves, vanilla, nutmeg, ginger and cardamom; talks with growers; Kidichi Persian Baths, Maruhubi Palace ruins and Darajani Market as stops; spices, soaps and oils for sale.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Zanzibar Commission for Tourism, Changuu",
-   "url": "https://zanzibartourism.go.tz/show-destination/Changuu",
-   "supports": "Giant tortoise sanctuary, over a century old; former prison and quarantine station; old prison now a small museum; day trip from Stone Town.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Oman Observer, Oman to renovate Zanzibar's House of Wonders",
-   "url": "https://www.omanobserver.om/oman-to-renovate-zanzibars-house-of-wonders/",
-   "supports": "Built in 1883; largest and tallest building in Stone Town facing Forodhani Gardens on Mizingani Road; first building in East Africa with electricity and an elevator; cast-iron columns, carved doors and courtyards; Oman-funded restoration.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Embassy of Tanzania, Zanzibar and UNESCO to restore House of Wonders",
-   "url": "https://www.il.tzembassy.go.tz/resources/view/zbar-unesco-to-restore-house-of-wonders",
-   "supports": "Part of the House of Wonders collapsed on Christmas Day 2020 while under renovation funded by Oman's Ministry of Heritage and Tourism.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Episcopal News Service, Zanzibar's Christ Church Cathedral opens slave-trade heritage center",
-   "url": "https://www.episcopalnewsservice.org/2016/06/23/zanzibars-christ-church-cathedral-opens-slave-trade-heritage-center/",
-   "supports": "Cathedral on a former slave market; heritage center and East African Slave Trade Exhibit opened 15 June 2016; the story from capture to freedom.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Centre of African Studies, University of Cambridge, Zanzibar's Christ Church Cathedral exhibition",
-   "url": "https://arbart.crassh.cam.ac.uk/?p=1678",
-   "supports": "Cathedral built in 1879 on the site of the last permanent slave market; market closed 1873; high altar over the whipping post.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Freddie Mercury Museum, Plan your visit",
-   "url": "https://freddiemercurymuseum.com/plan-your-visit/",
-   "supports": "Mercury House on Shangani Street; open daily 09:00-20:00; adults USD 8, children under 12 USD 6.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Freddie Mercury Museum, home page",
-   "url": "https://www.freddiemercurymuseum.com",
-   "supports": "Born 5 September 1946; museum in his childhood home on Shangani Street.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia, Forodhani Gardens",
-   "url": "https://en.wikipedia.org/wiki/Forodhani_Gardens",
-   "supports": "Busy after sunset with a food market of grilled seafood, samosas, cassava and sweet potatoes.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Zanzibar Airports Authority",
-   "url": "https://www.zaa.go.tz/",
-   "supports": "Abeid Amani Karume International Airport about 5 kilometres south of Zanzibar City.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Azam Marine, ferry rates",
-   "url": "https://www.azammarine.com/rates/",
-   "supports": "Non-resident adult economy fare USD 35.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada, Tanzania travel advice",
-   "url": "https://travel.gc.ca/destinations/tanzania",
-   "supports": "Increased caution in and around Stone Town; snatching from passing motorcycles or cars; avoid walking outside after dark.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO, Tanzania safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-   "supports": "Modest dress, women's shorts or sleeveless tops in Stone Town, fines of USD 700 or more, respect during Ramadan.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO, Tanzania entry requirements",
-   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements",
-   "supports": "Mandatory inbound insurance, bought for the first port of entry.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of France, Tanzania security advice",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-securite",
-   "supports": "Uber-type services do not work on Zanzibar; official taxis have white plates.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Opened and read 2026-12-01: UNESCO decision page (whc.unesco.org/en/decisions/2501), Tanzania Tourist Board pages, Zanzibar Commission for Tourism (Culture & Heritage, Spice Farms, Changuu) through a fetch tool, Oman Observer, Tanzania embassy page, Episcopal News Service, Cambridge ARB, Freddie Mercury Museum site, Zanzibar Airports Authority, Azam Marine, Wikipedia (Forodhani only).",
-   "Blocked or unreachable: whc.unesco.org/en/list/173 (403), whc.unesco.org/document/* (403), anglicannews.org (403), wmf.org.uk (526), visitzanzibar.go.tz (403), zanzibartourism.go.tz stone-town, Palace Museum, Darajani and anglican-cathedral pages and maliasilismz.go.tz (not reachable). Claims about these sites rest on the pages that did open.",
-   "Gaps left out of the copy for lack of an official page: fees and hours of the East African Slave Trade Exhibit, Palace Museum, Old Fort, Changuu island fee, Jozani fee, taxi fare and journey time ZNZ-Stone Town, ferry crossing time, current House of Wonders status after 2021 (no official dated page found; closed status rests on the 2020 collapse reports and the lack of any reopening notice; reopening date unknown). A commercial site (zanzibarvisit.com) says it remains closed in 2026 and was not used as a source.",
-   "The ZCT page gives the Old Fort's age inconsistently (16th and 17th century), so no date is given. Samosas and the cassava and sweet potato line rest on Wikipedia; Zanzibar pizza, seafood and spiced tea on the ZCT page; reviewer should replace Wikipedia with an official or operator page if found.",
-   "Hotel names in base notes come from the research pack (own sites: tembohotel.com Shangani, dhowpalace-hotel.com 571 Bhagani Street, emersonspice.com); no rates are given. Dhow Palace's and Emerson Spice's quarter inside the old town is not stated on those pages beyond the street and 'central Stone Town'.",
-   "Ferry fare is the shared Azam Marine figure from the research pack (non-resident adult economy USD 35); .work/facts/transport-money.md had not appeared when written. Ramadan dates not given; festivals guide owns them.",
-   "Safety: Canada's increased caution in Stone Town quoted once; UK dress rule; France's note on taxis. Germany's 'particular care in Greater Stone Town' not quoted separately."
+  "photos": [
+    "zanzibar-stone-town-2",
+    "zanzibar-stone-town-1",
+    "zanzibar-stone-town-3",
+    "zanzibar-stone-town-4",
+    "zanzibar-stone-town-5"
   ]
- },
- "photos": [
-  "zanzibar-stone-town-1",
-  "zanzibar-stone-town-2"
- ]
 }

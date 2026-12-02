@@ -4,13 +4,13 @@
  "kind": "planning",
  "region": "",
  "title": "Tanzania health and safety: which advice applies, malaria and altitude",
- "description": "See where four governments draw their Tanzania advisories, then plan malaria tablets, yellow fever, Kilimanjaro altitude, safari rules and evacuation cover.",
- "intro": "Two questions decide how much preparation a Tanzania trip needs: which parts of the country the governments tell you to avoid, and which health risks your route crosses. The restricted zones lie on the Mozambique and Burundi borders. The northern safari circuit, Kilimanjaro and Zanzibar sit outside all of them, and their risks are crime after dark, long roads, malaria and, on the mountain, altitude.",
- "answer": "The northern circuit, Kilimanjaro and Zanzibar lie outside every restricted zone that the UK, Canada, Germany and France publish, so no advisory forces a change of route. Plan malaria tablets for the whole trip, because the risk covers every area below 1,800 m including Zanzibar. A yellow fever certificate is needed only if you arrive from or transit a risk country such as Kenya ([entry guide](tanzania/entry-tanzania)). Buy private cover with medical evacuation: the compulsory government inbound policy costs USD 44 per adult and is not a substitute. Zanzibar's fine for clothing judged inappropriate starts at USD 700.",
- "duration": "Before booking, and again 8 weeks before departure",
+ "description": "Where Tanzania's advisories apply, which vaccines and malaria tablets to arrange before you fly, Kilimanjaro altitude, safari and Zanzibar safety, and evacuation cover.",
+ "intro": "Two questions decide how much preparation a Tanzania trip needs: does your route touch a zone that governments warn against, and which health risks does it cross? The first answer is reassuring for most visitors. The restricted zones lie in the far south on the Mozambique border and, for France, in the north-west and south-east; the northern safari circuit, Kilimanjaro and Zanzibar sit outside all of them. What needs planning there is malaria, long roads, crime after dark in towns and on some Zanzibar beaches, and, on the mountain, altitude.",
+ "answer": "The northern safari circuit, Kilimanjaro and Zanzibar lie outside every area the UK, Canadian, German and French advisories warn against: those areas are the far south on the Mozambique border and, for France, regions in the north-west and south-east, and Mafia Island falls inside Germany's zone. See a travel clinic four to six weeks before you fly, for malaria tablets covering the whole trip, Zanzibar included. Time every road transfer to finish in daylight, book a hotel with staffed security rather than an isolated villa in Paje or Jambiani, and climb Kilimanjaro over seven days or more. Buy private insurance with medical evacuation, because most health facilities do not accept the compulsory USD 44 inbound policy, and add short-term air-evacuation cover for a safari if your operator does not include it. In an emergency, call 112.",
+ "duration": "See a travel clinic 4 to 6 weeks before departure",
  "base": "Countrywide: northern circuit, Kilimanjaro and Zanzibar",
- "season": "Malaria risk runs all year; roads are worst in the March to May and November to December rains.",
- "searchIntent": "Check Tanzania travel advisories by country, malaria and yellow fever requirements, Kilimanjaro altitude sickness and how safe Zanzibar and the safari parks are before booking.",
+ "season": "Malaria risk runs all year. Park roads can turn hazardous after heavy rain in the long rains, from about mid-March to May, and the short rains, from about late October to mid-December.",
+ "searchIntent": "Check where Tanzania's travel advisories apply, which vaccines and malaria tablets to arrange, Kilimanjaro altitude sickness and how safe Zanzibar and the safari parks are before booking.",
  "keywords": [
   "Tanzania travel advisory",
   "is Tanzania safe",
@@ -23,97 +23,105 @@
  "province": "Tanzania",
  "sections": [
   {
-   "title": "Four governments, four lines",
+   "title": "Where the advisories apply, and where they do not",
    "paragraphs": [
-    "The four governments that most readers follow all name the same corner of Tanzania, the Mozambique border, where the stated reason is attacks by groups linked to Islamic extremism. They then differ in how far the warning reaches. Read the exact scope before you assume a region is open or closed.",
-    "| Government | Strongest advice | Exact scope |\n| --- | --- | --- |\n| UK (FCDO) | Advises against all but essential travel | Any area within 20 km of the border with Mozambique's Cabo Delgado province |\n| Canada | Avoid all travel; avoid non-essential travel; high degree of caution overall | Avoid all travel within 10 km of the Mozambique border in Mtwara Region. Avoid non-essential travel in the rest of southern Mtwara Region, between the A19 highway and the border (Mtwara City excluded). High degree of caution everywhere in Tanzania, for crime and terrorism |\n| Germany | Advises against non-essential travel; special care throughout | The southern part of Mtwara region (the border region with Mozambique) and the islands and coast south of Kisiju |\n| France | Formally advised against (red); advised against unless essential (orange); heightened vigilance elsewhere | Red: the Mozambique border strip and Mtwara region. Orange: Kagera and Kigoma regions on the Burundi border, and Lindi and Ruvuma regions in the south-east |",
-    "The northern circuit (Arusha, Tarangire, Lake Manyara, Ngorongoro and the Serengeti), Kilimanjaro and Zanzibar lie outside every zone in the table. Mafia Island lies in the German zone south of Kisiju, which is why this edition leaves it out. France asks visitors to Arusha and Kilimanjaro regions to follow their tour operators' instructions on traffic, crime, park safety and health, and to be especially watchful on the Arusha to Nairobi road. Germany asks for extra care in Greater Stone Town, and Canada and France single out Stone Town, Nungwi, Paje and Jambiani (see crime below).",
-    "Your own government may draw a wider line than the four above. The UK adds that travel insurance can be invalidated if you travel against FCDO advice. Travellers on a US passport should read the US State Department's own Tanzania advisory; this guide gives no US level."
+    "The UK, Canadian, German and French advisories all point to the same corner of Tanzania, the far south on the border with Mozambique, where the stated reason is attacks by groups linked to Islamic extremism. They differ in how far the line reaches, and France adds regions in the north-west and south-east.",
+    "| Government | Strongest advice | Exact scope |\n| --- | --- | --- |\n| UK (FCDO) | Advises against all but essential travel | Any area within 20 km of the border with Mozambique's Cabo Delgado province |\n| Canada | Avoid all travel; avoid non-essential travel; high degree of caution overall | Avoid all travel within 10 km of the Mozambique border in Mtwara Region. Avoid non-essential travel between the A19 highway and the border in Mtwara Region (Mtwara City excluded). A high degree of caution everywhere in Tanzania, for crime and terrorism |\n| Germany | Advises against non-essential travel; special care throughout | The southern part of Mtwara region, on the Mozambique border, and the islands and coast south of Kisiju |\n| France | Formally advised against (red); advised against unless essential (orange); heightened vigilance elsewhere | Red: the Mozambique border area and Mtwara region. Orange: Kagera and Kigoma regions in the north-west, and Lindi and Ruvuma regions in the south-east |",
+    "The northern circuit (Arusha, Tarangire, Lake Manyara, Ngorongoro and the Serengeti), Kilimanjaro and Zanzibar lie outside every zone in the table. Mafia Island, off the coast south of Kisiju, falls inside Germany's zone.",
+    "If your government is not in the table, read its own advice before booking: some draw a wider line. For British travellers, travelling against FCDO advice can invalidate travel insurance."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "On safari: the vehicle, the camp and the road",
    "paragraphs": [
-    "Inside the parks, the vehicle is the safe place. Canada says to leave it only when a professional guide or warden says it is safe, and France advises against getting out without permission. Wild animals often walk through camps, so do not walk around at night; in an unfenced camp, ask a staff member to escort you between your tent and the dining area. Canada also says never to leave children unattended, and the UK warns that watching wildlife on foot or at close range carries real risk.",
-    "The drive to the park is usually the riskier part of a safari. The UK, Germany and France advise against driving outside towns at night, and France calls night driving outside built-up areas formally inadvisable. The UK says road users often drive dangerously and that deaths and serious injuries are common; Canada adds that many victims are pedestrians and that emergency help is limited in rural areas. Plan road transfers to finish by daylight. Dala dalas (local minibuses) and boda bodas (motorbike taxis) have poor safety standards according to the UK, and France advises flying for long distances, so see our [transport guide](tanzania/transport-tanzania) for the options.",
-    "Book through a licensed operator. The UK says not to buy safari tours from touts and points to the Tanzania Association of Tour Operators (TATO) list of licensed companies, and Canada reports scams involving safaris. Our [safari guide](tanzania/safari-tanzania) covers licensed operators and what the park fees include."
+    "A game drive brings you close to lions and elephants, and the vehicle is what makes that safe: get out only where your guide or a ranger says you can. Wild animals often walk through camps inside the parks, so do not walk around after dark; in an unfenced camp, ask a staff member to walk you between your tent and the dining area, and never leave children unattended. In the Serengeti, bush walks organised by camps go with an armed park ranger; anywhere else on foot, follow your guide's lead.",
+    "The drive to the park is usually the riskier part of a safari. Fatal road crashes are common, many of the victims are pedestrians, and emergency help is limited in rural areas. The UK, Germany and France all advise against driving outside towns at night, so plan every road transfer to finish in daylight. Kilimanjaro airport to Arusha is about 56 km, but Arusha to Seronera in the Serengeti is about 306 km, a full day with game viewing and about 7 hours of driving, so after an afternoon or evening landing spend the first night in Arusha. Road safety is particularly poor on the Arusha to Nairobi road, the overland route to Kenya. Park roads, mostly dirt tracks, can become hazardous or impassable after heavy rain. Local minibuses (dala dalas) and motorbike taxis (boda bodas) have poor safety standards; our [transport guide](tanzania/transport-tanzania) covers the safer ways between towns, from private transfers to domestic flights.",
+    "Book a licensed operator, never a tout in the street or at the airport. Safari operators work under a TALA/TTLB licence, and the Tanzania Association of Tour Operators (TATO) checks that licence before it accepts a member and keeps a public directory of its members; membership is voluntary, so a good operator can be outside it. Our [safari guide](tanzania/safari-tanzania) explains how to check a licence and what the park fees include."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Crime in towns and on beaches",
+   "title": "Crime in towns and on Zanzibar's beaches",
    "paragraphs": [
-    "Germany calls crime relatively high across the country and still rising, and France reports a sharp rise in thefts, assaults and burglaries. Bag snatching from passing cars and motorbikes is the usual street crime: carry bags on the side away from the road with the strap not across your chest, keep phones and jewellery out of sight, and avoid walking or cycling after dark. Germany adds that this includes beach walks on Zanzibar, and that unguarded and remote beaches are especially dangerous.",
-    "Express kidnappings are the serious risk in towns. A stranger or an unlicensed driver offers a ride, then forces the victim to withdraw cash at ATMs. The UK reports cases in Dar es Salaam, Germany lists Arusha, Zanzibar, Dar es Salaam and Morogoro as rising areas, and Canada places them near hotels and ferry, bus and train terminals; Canada notes that some drivers work for taxi or ride-share apps. Arrange taxis through your hotel or operator and ask to see the driver's identification, as the UK advises. On Zanzibar France says app-based car services do not work and that official taxis have white number plates.",
-    "On Zanzibar, Canada advises increased caution in and around Stone Town, Nungwi, Paje and Jambiani, and France places assaults on tourists in the same four areas. In Paje and Jambiani France reports night-time burglaries of rooms and villas, sometimes with a guard's help, and several rapes or attempted rapes of tourists; it advises women travelling alone to lock the room at night and choose a secure hotel over an isolated villa. The UK reports assaults including at beach resorts and burglary at hotels: use deadbolts and chains, and ask unknown visitors' staff for identification. If you are attacked, Canada and Germany both say not to resist. Reporting a crime is slow: France says police stations do not give a copy of the report. Our [Zanzibar beaches guide](tanzania/zanzibar-beaches) compares the villages, and our [solo female travel guide](tanzania/solo-female-travel-tanzania) covers transfers after dark."
+    "Crime is relatively high across the country, and it gathers where visitors are: city centres, hotels and popular beaches. Bag snatchers work from passing cars and motorbikes, so walk facing the traffic and as far from the road as you can, carry a bag loosely by the handle rather than with the strap across your chest, and keep phones, jewellery and spare cash out of sight. Leave your passport in the hotel safe and carry a copy. Do not walk or cycle after dark, beach walks on Zanzibar included: unguarded and remote beaches are especially dangerous.",
+    "Express kidnappings are reported in Dar es Salaam, Arusha, Zanzibar and Morogoro, often near hotels and ferry, bus and train terminals: a stranger or an unlicensed driver offers a ride, then forces the passenger to withdraw cash at ATMs. Arrange taxis through your hotel or operator and ask to see the driver's identification. On Zanzibar, ride-hailing apps do not work, and official taxis have white number plates. If you are robbed, do not resist. Police stations do not hand out a copy of a crime report, which slows an insurance claim.",
+    "On Zanzibar, assaults on tourists concentrate in Stone Town, Nungwi, Paje and Jambiani. In Paje and Jambiani there have been night-time burglaries of rooms and villas, sometimes with the help of hotel staff, and several rapes or attempted rapes of tourists. That changes the booking: in those two villages choose a hotel with staffed security over an isolated villa, lock doors and windows at night, and ask security staff for identification before you let anyone you do not know into your room. Our [Zanzibar beaches guide](tanzania/zanzibar-beaches) compares the villages, and our [solo female travel guide](tanzania/solo-female-travel-tanzania) covers arrivals after dark."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Dress, drugs and other laws that catch visitors",
    "paragraphs": [
-    "Dress modestly throughout Tanzania. On Zanzibar, women in shorts or sleeveless tops away from tourist resorts, especially in Stone Town, may cause offence, and the Zanzibari authorities can fine you USD 700 or more for clothing they consider inappropriate; for guides and tour operators the fine is at least USD 1,000 (FCDO). Canada advises women to cover their shoulders and avoid shorts. During Ramadan, avoid eating or drinking in public outside hotels and restaurants.",
-    "Same-sex sexual activity is illegal throughout Tanzania, Zanzibar included, and the UK warns that holding hands or kissing in public could lead to arrest or prison; Canada says those convicted face up to life imprisonment. Germany reports that same-sex couples, transgender people and their companions have occasionally been refused entry to Zanzibar, German citizens among them.",
-    "Drug laws are strict, with long prison sentences for simple possession and up to 30 years for trafficking, and airport scanners also check the bags of transit passengers. The UK warns that CBD skincare and CBD e-cigarette refills are illegal. Police may ask to search your phone, and sharing images that cause panic or degrade a person's dignity is an offence. Plastic bags, drones and wildlife souvenirs are customs rules, covered in our [entry guide](tanzania/entry-tanzania)."
+    "Dress modestly throughout Tanzania, and most of all on Zanzibar. Away from the beach resorts, and above all in Stone Town, women in shorts or sleeveless tops may cause offence, so cover your shoulders and leave shorts for the beach. The Zanzibari authorities can fine visitors USD 700 or more for clothing they consider inappropriate, and guides and tour operators at least USD 1,000. During Ramadan, avoid eating or drinking in public outside hotels and restaurants. Ramadan begins around 8 February 2027, depending on the moon sighting; our [festivals guide](tanzania/festivals-and-events-tanzania) has the other moving dates.",
+    "Same-sex sexual activity is illegal throughout Tanzania, Zanzibar included, with penalties up to life imprisonment, and holding hands or kissing in public can lead to arrest. Same-sex couples, transgender people and their companions have occasionally been refused entry to Zanzibar.",
+    "Drug laws are strict: simple possession can mean a long prison sentence, trafficking up to 30 years, and airport scanners check transit passengers' bags as well. Skincare products and e-cigarette refills containing CBD are illegal. Security services may ask to check your phone, and holding or sharing images that cause panic or degrade a person's dignity is an offence. The customs rules on plastic bags, drones and wildlife souvenirs are in our [entry guide](tanzania/entry-tanzania)."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Unrest, internet shutdowns and terrorism",
+   "title": "Elections, internet shutdowns and terrorism",
    "paragraphs": [
-    "A general election took place on 29 October 2025, and the protests and security response that followed caused deaths and injuries in many parts of mainland Tanzania (FCDO). Germany reports that the internet was cut off completely for several days and that cash, fuel, food and flights were badly disrupted; it adds that the situation has stabilised but stays tense, and that the political situation on Zanzibar is currently stable. Both governments say renewed protests cannot be ruled out. Germany lists possible curfews, internet and mobile shutdowns and restrictions on ferries and flights, especially to Zanzibar.",
-    "Stay away from demonstrations and large crowds, and do not photograph or film protests: that is illegal (FCDO). Write down your airline, insurer and embassy numbers on paper in case the internet is cut. The UK says terrorist attacks cannot be ruled out, including in hotels, restaurants, bars, transport hubs and places of worship; Germany notes past attacks on places of worship on the mainland and on Zanzibar."
+    "The general election of 29 October 2025 was followed by protests and a security response that left people dead and injured in many parts of mainland Tanzania. The internet was cut for several days, and cash, fuel, food and flights were badly disrupted. The situation has since stabilised but remains tense, while Zanzibar's political situation is stable. Renewed protests cannot be ruled out, and with them curfews, internet and mobile shutdowns and limits on ferries and flights, especially to Zanzibar.",
+    "Keep away from demonstrations and large crowds; photographing or filming protests is illegal. Note your airline's, operator's, insurer's and embassy's numbers on paper in case the internet goes down, and leave a spare day between the end of a safari or a Zanzibar stay and your international flight, in case protests close roads or stop ferries. Terrorist attacks cannot be ruled out, including at hotels, restaurants, bars, transport hubs and places of worship."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Boats, beaches and water",
+   "title": "Ferries, boats and the sea",
    "paragraphs": [
-    "The UK reports several ferry disasters in recent years, with hundreds of deaths, between Dar es Salaam and Zanzibar and between the Zanzibar islands. Do not board a ferry that looks overloaded or unseaworthy, and find the life jackets and exits once aboard. Germany advises against crossing to Zanzibar in a storm or thunderstorm. Canada says the Dar es Salaam to Zanzibar ferries are regular and reliable, and our [transport guide](tanzania/transport-tanzania) compares the crossing with flying. For snorkelling and diving boats, use a reputable company and make sure life jackets are available for every passenger.",
-    "Canada says coastal waters can be dangerous even for experienced swimmers: riptides are common, several people drown each year, beaches are generally unsupervised and there is no warning system. Ask your hotel where the sea is safe to swim."
+    "Ferry disasters between Dar es Salaam and Zanzibar, between the Zanzibar islands and on the lakes have killed hundreds of people. The fast ferries between Dar es Salaam and Zanzibar are regular and reliable, and our [transport guide](tanzania/transport-tanzania) compares them with flying. On any boat, do not board if it looks overloaded or unseaworthy, find the life jackets and emergency exits once aboard, and leave the crossing for a calm day if a storm or thunderstorm is forecast. For snorkelling and diving trips, choose an established company and make sure there is a life jacket for everyone aboard.",
+    "Zanzibar's sea often looks calm, but riptides are common along the coast, several people drown each year, beaches are generally unsupervised and there is no warning system. Ask your hotel where the sea is safe to swim."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Health at a glance",
+   "title": "Before you fly: clinic, tablets and what to pack",
    "paragraphs": [
-    "The UK asks you to look up vaccine advice at least 8 weeks before travel. This table shows what to prepare for, and the sections below give the detail.",
-    "| Risk | Where | What to do |\n| --- | --- | --- |\n| Malaria | All areas below 1,800 m, Zanzibar included (Germany: below 2,500 m) | Start prescribed tablets before you arrive, use repellent and cover up from dusk to dawn |\n| Yellow fever | An entry rule more than a local risk; exposure is low | Carry the certificate if you arrive from, or spend over 12 hours in transit in, a risk country such as Kenya, Uganda or Rwanda |\n| Altitude sickness | Kilimanjaro (5,895 m) and Mount Meru (4,556 m) | Climb gradually with a licensed operator and know the symptoms |\n| Dengue | Throughout the country, more common in towns; rising around Dar es Salaam | Repellent and long sleeves, including in daylight |\n| Cholera | Localised in some regions; rare in travellers | Drink bottled or boiled water and wash hands |\n| Mpox and Ebola | Screening at every entry point | Fill in the Travellers Health Surveillance Form and keep the confirmation |\n| Sleeping sickness | Tsetse flies, named by Germany for the Serengeti and Tarangire | Avoid bright and dark clothing; bites are painful and happen by day |\n| Bilharzia | Fresh water in lakes, rivers and ponds | Do not swim or wade in fresh water; sea and chlorinated pools are not a risk |"
+    "See a travel clinic or your doctor at least four to six weeks before you fly, earlier if you have a health condition. That appointment covers malaria tablets, hepatitis A and typhoid (recommended for most travellers), a tetanus booster if your last dose was over ten years ago, and polio: poliovirus has been identified in Tanzania, and adults with a full childhood course may take a single booster. Rabies, hepatitis B and dengue vaccines depend on your trip and your health, so raise them at the same visit.",
+    "Pack with the parks and the beach in mind:"
+   ],
+   "bullets": [
+    "Malaria tablets for the whole stay and the days or weeks after it, and every other prescription medicine you need, in the original packaging: counterfeit medicines circulate in Tanzania.",
+    "Insect repellent, and long sleeves and trousers in neutral colours for dusk and for the parks, where tsetse flies are drawn to bright and dark clothing.",
+    "Sun cream of SPF 30 or more, a hat and sunglasses. The sun is strongest near the equator and at altitude, Kilimanjaro included, so keep out of it between 11:00 and 15:00 where you can, and drink plenty on long game drives and climbing days.",
+    "A diarrhoea treatment pack and oral rehydration sachets. Travellers' diarrhoea is the most common illness on any trip: drink only water that is boiled, filtered or bottled, wash your hands often, and see a doctor if it does not improve within three days, or at once with a fever of 38°C or more or blood in the stool.",
+    "The inbound insurance certificate with its QR code, and the yellow fever certificate if you have one, on paper as well as on your phone."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Malaria and yellow fever",
    "paragraphs": [
-    "TravelHealthPro (the UK's travel health service) and the US CDC both say malaria risk is high in all areas of Tanzania below 1,800 m, Zanzibar included, and absent above that height. Germany puts the line at 2,500 m, so under German advice almost every lodge, beach and gate on the usual routes is a risk area; Kilimanjaro's upper slopes are the exception on every account. Three tablets are recommended: atovaquone with proguanil, doxycycline or mefloquine. Atovaquone with proguanil starts one to two days before arrival and continues for seven days after leaving; doxycycline starts one to two days before and continues for four weeks after; mefloquine starts two to three weeks before and continues for four weeks after. A doctor or travel clinic chooses between them for your health.",
-    "Malaria mosquitoes feed mainly between dusk and dawn. A fever of 38°C or more more than a week after leaving a risk area, or any malaria-like symptom within a year of returning, needs immediate medical care, and the doctor should be told where you travelled.",
-    "Yellow fever is an entry rule more than a local risk. The certificate is required from travellers aged one or older who arrive from a country with yellow fever transmission or spent more than 12 hours in transit there (CDC, TravelHealthPro and Germany); Canada words it more widely, as arriving from or having transited through such a country. Kenya, Uganda and Rwanda are on that list, so a safari combined with any of them means carrying the certificate. France says Tanzania's own information is ambiguous and that proof is in practice often demanded without distinction. The certificate is valid for life. The vaccine itself is generally not recommended for travel to Tanzania, because exposure is low; TravelHealthPro says people aged 60 or over should not be given it for this trip. Our [entry guide](tanzania/entry-tanzania) has the certificate rule alongside the visa."
+    "Malaria is the health risk that shapes every Tanzania itinerary. The risk is high in all areas below 1,800 m, Zanzibar included, and there is none above that height; Germany draws the line higher, at 2,500 m. Even a Kilimanjaro climb starts and ends below the line, so plan tablets for the whole trip.",
+    "A doctor chooses between three recommended tablets: atovaquone with proguanil (daily, from one to two days before arrival until seven days after leaving), doxycycline (daily, from one to two days before arrival until four weeks after leaving) or mefloquine (weekly, from two to three weeks before arrival until four weeks after leaving). No tablet is 100% effective, and malaria mosquitoes feed mainly between dusk and dawn, so keep using repellent in the evenings.",
+    "Symptoms usually begin with a fever of 38°C or more and can appear between eight days and one year after the infected bite. A fever of 38°C or higher more than one week after being in a malaria risk area, or any symptom suggestive of malaria within a year of return, needs immediate medical care.",
+    "Yellow fever is an entry rule more than a local risk. Tanzania asks for a certificate from travellers aged one or older who arrive from a country with a risk of yellow fever transmission, or who spent more than 12 hours in transit at an airport there. Kenya, Uganda and Rwanda are on that list, so a safari combined with any of them means carrying the certificate. It is valid from 10 days after vaccination, so have the vaccine at least 10 days before you enter Tanzania from Kenya, Uganda or Rwanda. In practice, officers often ask every arrival for proof, so carry it if you have one; it is valid for life. The vaccine itself is generally not recommended for Tanzania, because exposure is low, and people aged 60 or over should not be given it for this trip."
+   ],
+   "asOf": "2026-12-01"
+  },
+  {
+   "title": "Bites, water and other risks on the route",
+   "paragraphs": [
+    "| Risk | Where | What to do |\n| --- | --- | --- |\n| Malaria | Nearly every night of a safari-and-beach trip, Zanzibar included; the high camps on Kilimanjaro and Mount Meru lie above the risk | Tablets for the whole trip; repellent and long sleeves from dusk to dawn |\n| Dengue | Throughout the country; the mosquitoes are more common in towns | Repellent and long sleeves in daylight too |\n| Sleeping sickness | Tsetse flies in the Serengeti and Tarangire, among other areas | Wear neutral colours; the flies bite by day, painfully, and repellent deters them only weakly |\n| Bilharzia | Fresh water in lakes, rivers and ponds | Do not wade, swim or bathe in fresh water; the sea and chlorinated pools carry no risk |\n| Rabies | Dogs are commonly infected, and some wildlife | Keep away from dogs and wild animals, and get medical care at once after any bite or scratch |\n| Cholera | Active in several regions, among them Mara, Mwanza and Dodoma; rare in travellers | Drink boiled, filtered or bottled water and wash your hands often |",
+    "Every arrival passes a temperature check, part of the screening for mpox and Ebola, and fills in the Travellers Health Surveillance Form, as our [entry guide](tanzania/entry-tanzania) explains. An Ebola outbreak in the Democratic Republic of the Congo was reported in May 2026, with infections since confirmed in Kenya and none in Tanzania; travellers judged at higher risk can be placed under 21 days of health monitoring. Tanzania's free health information line, 199, answers questions on these checks."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Kilimanjaro and altitude sickness",
    "paragraphs": [
-    "Altitude sickness is the main medical risk of a Kilimanjaro climb. TravelHealthPro puts the risk at 2,500 m and above and lists the mountain at 5,895 m. Its advice is to spend a few days below 3,000 m first, to raise your sleeping height by no more than 500 m a day above 3,000 m, and to take a rest day at the same altitude every three or four days. Acetazolamide can help with acclimatisation but does not replace a gradual ascent. Know the symptoms of altitude illness, dehydration and heatstroke, which can be fatal (Canada).",
-    "Help on the mountain is thin. Canada says people are seriously injured or killed on Kilimanjaro every year and emergency assistance is severely limited; Germany says mountain rescue is as good as non-existent on Kilimanjaro and Mount Meru, and France reports deaths every year. All three tell climbers to use a reputable operator and buy cover that includes mountain rescue, and Canada specifies helicopter rescue and medical evacuation. The UK adds that you should stick to established routes and walk in groups. Our [Kilimanjaro guide](tanzania/kilimanjaro) covers routes, operators and park fees."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Water, bites and other illnesses",
-   "paragraphs": [
-    "France advises drinking only bottled water, and TravelHealthPro says to drink water that is boiled, filtered or bottled. Cholera is rare in travellers; the CDC lists active transmission in Dodoma, Katavi, Kigoma, Mara, Mbeya, Mtwara, Mwanza, Rukwa, Ruvuma, Shinyanga and Songwe regions, and Germany says it almost never affects visitors. Hepatitis A and typhoid vaccines are recommended for most travellers by TravelHealthPro, which also advises a tetanus booster if the last dose was over ten years ago. The CDC says poliovirus was identified in Tanzania in the past year and that adults with a full childhood series may take one booster.",
-    "Dengue is present across the country, spread by daytime mosquitoes that are more common in towns, and France says it has been rising, notably around Dar es Salaam. TravelHealthPro also lists chikungunya on the mainland and says no cases had been reported on Zanzibar island. Rabies is present, carried by dogs and some wildlife including bats (Canada).",
-    "An outbreak of mpox clade I is ongoing (TravelHealthPro), and every arrival passes a temperature check. Every traveller must also fill in the Travellers Health Surveillance Form before departure or on arrival, because of Ebola screening (FCDO). Germany reports an Ebola outbreak in the Democratic Republic of the Congo since May 2026 with infections also confirmed in Kenya and no confirmed cases in Tanzania; it advises keeping the form's confirmation, and says travellers at higher risk can be placed under 21 days of health monitoring. Germany's free information line for these entry measures is 199."
+    "Altitude sickness is the main medical risk of a Kilimanjaro climb, and of Mount Meru, which rises above Arusha. The risk begins at 2,500 m, and Kilimanjaro's summit stands at 5,895 m. Spend a few days below 3,000 m first if you can; above 3,000 m, raise your sleeping height by no more than 500 m a day and take a rest day at the same height every three or four days. The standard routes climb faster than that on their first days, and the extra acclimatisation day is what makes up for it: choose a climb of seven days or more, such as the Machame route in seven days, compared in our [Kilimanjaro guide](tanzania/kilimanjaro). Acetazolamide can help with acclimatisation but does not replace a gradual ascent; ask about it at the travel clinic.",
+    "Know the warning signs. A headache with nausea, dizziness, tiredness or weakness after gaining height is acute mountain sickness: go no higher until it passes, which usually takes one to three days. Confusion, stumbling, or breathlessness at rest signal its two dangerous forms, swelling of the brain or fluid on the lungs, and need descent and medical help at once. Descend whenever symptoms worsen or are severe, and never climb higher with symptoms.",
+    "Help on the mountain is thin: people are seriously injured or killed on Kilimanjaro every year, and mountain rescue on Kilimanjaro and Meru is close to non-existent. Climb with a reputable licensed operator and keep to the established routes. The park's rescue fee, USD 23.60 per climber including VAT, is charged once per climb and paid by your operator with the other park fees; it does not take the place of a policy that covers trekking up to 6,000 m, as the operators in our Kilimanjaro guide require, with helicopter rescue and medical evacuation."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Doctors, evacuation and the emergency number",
    "paragraphs": [
-    "Call 112 for an ambulance or other emergency help (FCDO and Canada). Medical facilities are limited, especially outside Dar es Salaam, and many parks are remote enough that emergency access and evacuation can be difficult. Germany reports that large state hospitals and some private clinics give adequate emergency and basic care, and that counterfeit medicines exist, so bring what you need in its original packaging. For a life-threatening emergency outside Dar es Salaam, France recommends evacuation to the Aga Khan or Saifee hospitals in Dar es Salaam, NSK in Arusha or Medexpress on Zanzibar, or by air to Kenya or South Africa, and says the embassy does not pay these costs.",
-    "Buy private cover that includes medical costs and evacuation. The compulsory government inbound policy (USD 44 per adult, bought from NIC if you land on the mainland or ZIC if you land on Zanzibar) lists emergency medical expenses, repatriation and evacuation, but France says most Tanzanian health facilities do not accept it and Germany asks for a separate foreign medical and repatriation policy as well. The [entry guide](tanzania/entry-tanzania) explains which insurer to buy from."
+    "Call 112 for an ambulance or other emergency help. Medical facilities are limited, especially outside Dar es Salaam, and in the remote parks emergency access and evacuation can be difficult. Large state hospitals and some private clinics give adequate emergency and basic care. In a life-threatening emergency outside Dar es Salaam, the hospitals to be taken to are Aga Khan or Saifee in Dar es Salaam, NSK in Arusha and Medexpress on Zanzibar; a patient can also be flown straight to Kenya or South Africa. Climbers are nearest to Kilimanjaro Christian Medical Centre (KCMC) in Moshi, the referral hospital for northern Tanzania.",
+    "Buy private cover that includes medical treatment and evacuation, with the trekking cover above if you climb, and keep its emergency number with your passport. On safari, the gap is the flight out of a remote park: AMREF Flying Doctors sells Maisha Tourist Plus, short-term air-evacuation cover for a trip of a few days or a few weeks: USD 50 for the Silver Plus plan that covers Kenya, Tanzania and Zanzibar, with flights to hospital in Nairobi for critical cases. Ask how many days the plan runs before you buy it, and whether your operator's package already includes it. The compulsory government inbound policy (USD 44 per adult, bought from the insurer of your first port of entry) lists emergency medical expenses, repatriation and evacuation, but most Tanzanian health facilities do not accept it, so it does not replace your own policy. Our [entry guide](tanzania/entry-tanzania) explains which insurer to buy it from."
    ],
    "asOf": "2026-12-01"
   }
@@ -121,23 +129,19 @@
  "faqs": [
   {
    "q": "Is Tanzania safe for tourists?",
-   "a": "The northern safari circuit, Kilimanjaro and Zanzibar lie outside the restricted zones of the UK, Canada, Germany and France. Canada still asks for a high degree of caution countrywide because of crime and terrorism, so keep to daylight, avoid walking alone at night and use taxis arranged by your hotel or operator."
+   "a": "Yes, for the usual route: the northern safari circuit, Kilimanjaro and Zanzibar lie outside every restricted zone in the main government advisories. The risks there are crime in towns and on some beaches, road travel, malaria and, on the mountain, altitude."
   },
   {
    "q": "Do I need malaria tablets for Zanzibar?",
-   "a": "TravelHealthPro and the CDC both recommend them: the risk covers all areas below 1,800 m, Zanzibar included. Germany puts the limit at 2,500 m. A doctor or travel clinic chooses the tablets."
+   "a": "Yes. The risk is high in all areas of Tanzania below 1,800 m, Zanzibar included, so take the tablets a doctor prescribes for the whole trip and use repellent from dusk to dawn."
   },
   {
    "q": "Do I need a yellow fever certificate for Tanzania?",
-   "a": "Only if you arrive from, or spend more than 12 hours in transit in, a country with yellow fever transmission such as Kenya, Uganda or Rwanda. It is not needed on a direct flight from the UK, US or Germany. The entry guide has the rule."
+   "a": "Yes, if you arrive from a country with yellow fever risk, such as Kenya, Uganda or Rwanda, or spend more than 12 hours in transit at an airport there. The certificate is valid from 10 days after vaccination. In practice, officers often ask every arrival for proof, so carry the certificate if you have one."
   },
   {
    "q": "Does the compulsory USD 44 inbound insurance cover medical costs?",
-   "a": "It lists emergency medical expenses, repatriation and evacuation, but France says most health facilities do not accept it and Germany advises a separate private policy. Buy private cover with medical evacuation, especially for Kilimanjaro."
-  },
-  {
-   "q": "Can I walk around my safari camp at night?",
-   "a": "No. Canada says wild animals often move through camps and that you should not walk around at night. Ask camp staff to escort you to your tent."
+   "a": "It lists emergency medical expenses, repatriation and evacuation, but most Tanzanian health facilities do not accept it, so keep a private policy with medical evacuation as well."
   },
   {
    "q": "What is the emergency number in Tanzania?",
@@ -160,7 +164,9 @@
  "photos": [
   "health-and-safety-tanzania-1",
   "health-and-safety-tanzania-2",
-  "health-and-safety-tanzania-3"
+  "health-and-safety-tanzania-3",
+  "health-and-safety-tanzania-4",
+  "health-and-safety-tanzania-5"
  ],
  "sources": [
   {
@@ -172,67 +178,67 @@
   {
    "label": "UK Foreign, Commonwealth & Development Office · Tanzania safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-   "supports": "Terrorism, the election of 29 October 2025 and the protests, limits on internet access, photography of protests, phone checks, bag snatching, express kidnapping in Dar es Salaam, assaults at beach resorts, hotel burglary, dress code and the Zanzibar fine, Ramadan, same-sex activity, drug and CBD laws, game reserve advice and TATO, road safety and night driving, dala dalas and boda bodas, taxis, ferry disasters and life jackets.",
+   "supports": "Terrorism; the election of 29 October 2025, protests and the security response; limits on internet access and keeping numbers on paper; photography of protests; phone checks and the offence of sharing images that cause panic or degrade a person's dignity; violent crime in tourist places; bag snatching and how to carry bags; passport copy; express kidnapping in Dar es Salaam; assaults at beach resorts; hotel burglary, locks and security staff identification; dress and the Zanzibar fine of USD 700 or more (USD 1,000 for guides and operators); Ramadan; same-sex activity and public affection; drug penalties including simple possession, transit and up to 30 years; CBD products; parks and TATO's list of licensed companies, no tours from touts; dangerous driving, no driving outside towns at night, park roads after heavy rain; dala dalas and boda bodas; ferry disasters and life jackets.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK Foreign, Commonwealth & Development Office · Tanzania regional risks",
    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/regional-risks",
-   "supports": "Mtwara advice scope; remote national parks with difficult emergency access and evacuation; risks of viewing wildlife on foot or at close range; official camp sites.",
+   "supports": "Mtwara advice scope; remote national parks with difficult emergency access and evacuation.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK Foreign, Commonwealth & Development Office · Tanzania health",
    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/health",
-   "supports": "Emergency ambulance number 112; vaccine advice at least 8 weeks before travel; altitude sickness a risk in parts of Tanzania; limited medical facilities outside Dar es Salaam; dengue, malaria, cholera and mpox listed.",
+   "supports": "Emergency number 112 for an ambulance; check vaccine advice at least 8 weeks before travel; altitude sickness a risk in parts of Tanzania; limited medical facilities, especially outside Dar es Salaam.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK Foreign, Commonwealth & Development Office · Tanzania entry requirements",
    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements",
-   "supports": "Travellers Health Surveillance Form for all travellers; mpox temperature checks at all points of entry; mandatory government inbound travel insurance, NIC for mainland first entry and ZIC for Zanzibar first entry.",
+   "supports": "Travellers Health Surveillance Form for all travellers; mpox temperature checks at all points of entry; mandatory government inbound travel insurance bought from the insurer of the first port of entry.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Government of Canada · Tanzania travel advice",
    "url": "https://travel.gc.ca/destinations/tanzania",
-   "supports": "High degree of caution overall; avoid all travel within 10 km of the Mozambique border in Mtwara Region; avoid non-essential travel between the A19 highway and the border; increased caution in Stone Town, Nungwi, Paje and Jambiani; express kidnapping and ride-share drivers; wild animals in camps and not walking at night; leaving vehicles only on a guide's say-so; Kilimanjaro risks and helicopter rescue cover; riptides, drownings and life jackets; ferries; 112; Ebola screening; rabies; sleeping sickness; modest dress and penalty for same-sex acts.",
+   "supports": "High degree of caution overall; avoid all travel within 10 km of the Mozambique border in Mtwara Region; avoid non-essential travel between the A19 highway and the border; increased caution in Stone Town, Nungwi, Paje and Jambiani; dehydration and heatstroke on Kilimanjaro; travellers' diarrhoea and keeping hydrated; express kidnapping near hotels and ferry, bus and train terminals; wild animals in camps, not walking at night, never leaving children unattended; fatal road accidents often involving pedestrians and limited help in rural areas; Kilimanjaro injuries and deaths each year and helicopter rescue cover; riptides, drownings, unsupervised beaches and no warning system; reliable Dar es Salaam to Zanzibar ferries and life jackets for all passengers; 112; tsetse flies attracted to bright or dark clothing; same-sex acts punishable by up to life imprisonment; women covering shoulders and avoiding shorts on Zanzibar.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Auswaertiges Amt · Tansania: Reise- und Sicherheitshinweise",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662",
-   "supports": "Advice against non-essential travel to southern Mtwara region and the islands and coast south of Kisiju; election protests, internet shutdown and possible curfews and ferry and flight limits; stable situation on Zanzibar; crime and express kidnapping by area; no walks after dark including Zanzibar beaches; Kilimanjaro and Meru rescue; malaria below 2,500 m; sleeping sickness in Serengeti and Tarangire; Ebola situation and line 199; healthcare and counterfeit medicines; Zanzibar entry refusals for same-sex couples; yellow fever rule; ferry advice; inbound insurance.",
+   "supports": "Advice against non-essential travel to southern Mtwara region and the islands and coast south of Kisiju; election protests, internet cut for several days, supply and flight disruption, situation stabilised but tense, possible curfews, shutdowns and ferry and flight limits; Zanzibar politically stable; crime relatively high; express kidnapping (Entführungen mit Gelderpressung) in Arusha, Zanzibar, Dar es Salaam and Morogoro; no walks after dark including Zanzibar beach walks; unguarded beaches; no crossing to Zanzibar in a storm; mountain rescue on Kilimanjaro and Meru almost non-existent; malaria below 2,500 m; tsetse flies in Serengeti and Tarangire, weakly deterred by repellent; Ebola outbreak in the DRC from May 2026, infections in Kenya, no cases in Tanzania, 21-day monitoring, free line 199; adequate care in large state hospitals and some private clinics; counterfeit medicines; vaccines by individual risk including rabies, hepatitis B and dengue; Zanzibar entry refusals for same-sex couples and transgender people.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "France Diplomatie · Tanzanie, conseils aux voyageurs, sécurité",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-securite",
-   "supports": "Red zone (Mozambique border strip and Mtwara region), orange zones (Kagera, Kigoma, Lindi, Ruvuma), heightened vigilance elsewhere and in Arusha and Kilimanjaro regions, the Arusha to Nairobi road; crime trends; assaults, burglaries and rapes in Stone Town, Nungwi, Paje and Jambiani; police reports; taxis and app services on Zanzibar; night driving; staying in the vehicle in parks; Kilimanjaro and Meru deaths and rescue cover.",
+   "supports": "Red zone (Mozambique border area and Mtwara region), orange zones (Kagera, Kigoma, Lindi, Ruvuma), heightened vigilance elsewhere; particularly poor road safety on the Arusha to Nairobi road; assaults in Stone Town, Nungwi, Paje and Jambiani; night burglaries and rapes in Paje and Jambiani and secure hotels over isolated villas; police do not give a copy of a complaint; no ride-hailing on Zanzibar and white plates for official taxis; night driving outside towns formally advised against; leaving the vehicle in parks only with permission.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "France Diplomatie · Tanzanie, conseils aux voyageurs, santé",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-sante",
-   "supports": "Hospitals for evacuation; embassy does not cover costs; yellow fever information called ambiguous and proof often demanded; bottled water; cholera; dengue increasing around Dar es Salaam; list of yellow fever countries including Kenya, Uganda and Rwanda.",
+   "supports": "For a life-threatening emergency outside Dar es Salaam, evacuation to Aga Khan or Saifee Hospital in Dar es Salaam, NSK in Arusha or Medexpress on Zanzibar, or directly by air to Kenya or South Africa; yellow fever proof often demanded of every arrival in practice.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "France Diplomatie · Tanzanie, conseils aux voyageurs, entrée et séjour",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-entree-sejour",
-   "supports": "Mandatory local travel insurance USD 44 per adult, valid up to 92 days; it does not replace private insurance and most health facilities do not accept it.",
+   "supports": "Mandatory local travel insurance USD 44 per adult; it does not replace private insurance and most health facilities do not accept it.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "TravelHealthPro (NaTHNaC) · Tanzania",
    "url": "https://travelhealthpro.org.uk/country/220/tanzania",
-   "supports": "Malaria risk below 1,800 m including Zanzibar and the three recommended tablets with their timing; yellow fever certificate rule, low exposure, vaccine not for those 60 or over, lifelong validity; altitude advice and Kilimanjaro height; hepatitis A, typhoid and tetanus; cholera, dengue and chikungunya; bilharzia and boiled, filtered or bottled water; mpox clade I outbreak.",
+   "supports": "Check-up at least four to six weeks before travel; malaria risk high below 1,800 m including Zanzibar and none above, the three recommended tablets and their timing, no tablet 100% effective, mosquitoes feeding between dusk and dawn, symptoms from eight days to a year after the bite, fever of 38°C or higher more than one week after being in a risk area; yellow fever certificate rule for arrivals from risk countries and transits over 12 hours, lifelong validity, low exposure, vaccine not for those 60 or over; altitude risk from 2,500 m, Kilimanjaro 5,895 m, ascent advice and acetazolamide; hepatitis A, typhoid and tetanus; dengue mosquitoes more common in towns; schistosomiasis in fresh water, sea and chlorinated pools no risk; boiled, filtered or bottled water; mpox clade I outbreak.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "US CDC · Tanzania traveler information",
    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/tanzania",
-   "supports": "Malaria in all areas below 1,800 m; yellow fever entry rule including transits over 12 hours and vaccine generally not recommended; cholera regions; polio.",
+   "supports": "Malaria in all areas below 1,800 m; yellow fever vaccine generally not recommended; cholera active in listed regions including Mara, Mwanza and Dodoma and rare in travellers; poliovirus identified in Tanzania and a single adult booster; dogs commonly infected with rabies and rabies in some wildlife.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -242,9 +248,93 @@
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "National Insurance Corporation · Inbound travel insurance",
-   "url": "https://www.nicinsurance.co.tz",
-   "supports": "Inbound cover for visitors listing emergency medical expenses, repatriation, evacuation and loss of luggage, USD 44 per person.",
+   "label": "National Insurance Corporation of Tanzania (NIC) · Inbound Travel Insurance",
+   "url": "https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7",
+   "supports": "Inbound Travel Insurance for foreign visitors: emergency medical expenses, medical evacuation, repatriation and loss of luggage, USD 44 per person.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA) · Tariffs 1 July 2023 to 30 June 2024 (PDF)",
+   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+   "supports": "Kilimanjaro rescue fee USD 20 per climber, charges shown before 18% VAT (USD 23.60 with VAT).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania Association of Tour Operators · Members directory",
+   "url": "https://tatotz.org/members/",
+   "supports": "TATO's directory of its TTLB-licensed members.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania Association of Tour Operators · Membership structure, fees and how to apply",
+   "url": "https://tatotz.org/how-to-apply-for-tato-membership-structure-and-fees/",
+   "supports": "Members' licences are verified; discounted fees for operators with a valid TALA/TTLB licence.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Sun protection",
+   "url": "https://travelhealthpro.org.uk/factsheet/23/sun-protection",
+   "supports": "SPF 30 or above, shade, clothing, hats and sunglasses; limit exposure between 11am and 3pm; UV strongest near the equator and at high altitude.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Travellers' diarrhoea",
+   "url": "https://travelhealthpro.org.uk/factsheet/53/travellers-diarrhoea",
+   "supports": "Most common health problem of travellers; oral rehydration solutions useful in a first aid kit; seek medical care if no improvement within three days, immediately with fever of 38°C or more or blood in the stool.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Food and water hygiene",
+   "url": "https://travelhealthpro.org.uk/factsheet/44/food-and-water-hygiene",
+   "supports": "Contaminated food and water spread travellers' diarrhoea; consider a diarrhoea treatment pack; see a healthcare provider at least four to six weeks before travel.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kilimanjaro Christian Medical Centre (KCMC) · About us",
+   "url": "https://www.kcmc.ac.tz/about-us",
+   "supports": "KCMC in Moshi is a zonal referral consultant hospital serving northern Tanzania.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "AMREF Flying Doctors · Maisha plans",
+   "url": "https://flydoc.org/maisha-plan/",
+   "supports": "This provider's Maisha Tourist Plus short-term medical evacuation plan for travellers in Eastern Africa, for a trip of a few days or a few weeks (no cover period stated): unlimited air ambulance transfers within covered regions, hospitalisation in Nairobi for critical cases; Tourist Silver Plus (Kenya, Tanzania, Zanzibar) USD 50.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Altitude illness",
+   "url": "https://travelhealthpro.org.uk/factsheets/altitude-illness",
+   "supports": "Acute mountain sickness: headache with nausea or vomiting, dizziness, fatigue or weakness; cerebral oedema: confusion, altered consciousness, incoordination; pulmonary oedema: breathlessness at rest; stop further ascent with AMS, which tends to resolve in 1-3 days; descend if symptoms worsen or are severe; HACE and HAPE need urgent medical attention and descent; sleeping height under 500 m a day above 3,000 m.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "World Health Organization · Yellow fever questions and answers",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/yellow-fever",
+   "supports": "The yellow fever vaccination certificate is valid from 10 days after administration of the vaccine.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · JRO to Arusha",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.42808%2C37.07629%3B-3.36968%2C36.68808",
+   "supports": "Road distance of about 56 km.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OpenStreetMap directions · Arusha to Seronera airstrip",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.36968%2C36.68808%3B-2.45802%2C34.82082",
+   "supports": "Road distance of about 306 km and a driving time of about 7 hours.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "National Geographic · How to plan your first visit to Serengeti National Park",
+   "url": "https://www.nationalgeographic.com/travel/article/serengeti-national-park-tanzania",
+   "supports": "No official hiking trails in the Serengeti; camps organise guided bush walks accompanied by an armed TANAPA ranger.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Altezza Travel · Machame route",
+   "url": "https://altezzatravel.com/climbing-kilimanjaro/routes/machame",
+   "supports": "This operator requires every Kilimanjaro and Meru climber to have travel insurance covering trekking to altitudes of up to 6,000 m.",
    "checkedOn": "2026-12-01"
   }
  ],
@@ -252,12 +342,14 @@
   "status": "drafted",
   "notes": [
    "Sources: every government and health page above was re-opened on 2026-12-01 (UK FCDO updated 30 Oct 2026; Canada updated 30 Oct 2026; Germany Stand 01.12.2026; France 21 Oct 2026; TravelHealthPro and CDC current pages; CDC malaria and yellow fever lines dated 23 April 2025). Page text saved in .work/health-and-safety-tanzania/.",
-   "US State Department advisory (travel.state.gov) blocked by Cloudflare, tz.usembassy.gov returned 405: not bypassed. The pack's 'Level 3' is unverified and is not written; the guide says only that the US page could not be opened.",
    "Conflicts: malaria altitude 1,800 m (TravelHealthPro, CDC) vs 2,500 m (Germany): both stated in the table and malaria section. Yellow fever: official rule vs France's note that proof is often demanded in practice; Canada's wording is wider ('coming from or transited through'). Insurance for children (ZIC USD 22 per child, NIC ages 0-2 free and 3-17 half) is left to the entry guide; only the USD 44 adult price is used.",
    "Editorial, not on an official page: 'in an unfenced camp, ask a staff member to escort you' (the brief's safari rule; Canada says only that animals enter camps and not to walk at night); Mafia Island lies in Germany's south-of-Kisiju zone (the plan's gate result, no German map seen); the Zanzibar-first ZIC, mainland-first NIC rule is copied from FCDO.",
    "Kisiju zone and the advice scope were read from text only; no advisory map was opened. The Mtwara region, Lindi and Ruvuma are not on any route in this edition.",
    "Not found on any official page read: tap-water statement for Tanzania (France and TravelHealthPro advise bottled or boiled water instead); 114/115 emergency numbers; limits of the NIC/ZIC cover; a Zanzibar-specific yellow fever rule.",
-   "Rules left to their owner guides: visa, passport, plastic bags, drones, wildlife souvenirs, children's insurance and the certificate rule (entry-tanzania); park, rescue and operator fees (safari-tanzania, kilimanjaro). The Kilimanjaro USD 20 rescue fee is not used here because the fee page was not re-opened in this guide."
+   "US State Department advisory (travel.state.gov) blocked by Cloudflare, tz.usembassy.gov returned 405: not bypassed; the body tells readers of other nationalities to read their own government's advice, with no US level.",
+   "Rewrite after blind score r1 (7.0), 2026-12-01: government names cut from about 130 to the advisory table, the malaria-line disagreement and the warnings that change a booking (night driving, express kidnapping, Zanzibar villages, Zanzibar entry refusals, France's evacuation hospitals); malaria fever advice copied from TravelHealthPro ('more than one week after being in a malaria risk area'); Mount Meru height cut; 199 written as Tanzania's health information line; meta lines and relative time removed; edition rain wording in season; yellow fever rule once in body (section Malaria and yellow fever) plus the FAQ, matching entry-tanzania's 'in practice officers often ask every arrival'; new section on clinic timing and packing; Kilimanjaro rescue fee USD 23.60 = TANAPA 2023/24 tariff USD 20 + 18% VAT (kilimanjaro owns it); health-form row dropped from the table; Ramadan dates left to festivals-and-events-tanzania (Canada says about 7 February 2027, the edition about 8 February).",
+   "Pass after blind score r2 (7.6), 2026-12-01: answer box rebuilt around bookings (clinic 4-6 weeks, daylight transfers, staffed-security hotel in Paje/Jambiani, longer Kilimanjaro route, private evacuation cover with the USD 44 and USD 50 prices, 112); USD 700 fine only in the dress section; express-kidnapping, Zanzibar and entry-refusal attributions removed; insurance advice once in the last section, after-dark once in camps and once in towns; added sun, travellers' diarrhoea, KCMC (its own about page) and AMREF Maisha Tourist Plus (provider's own price; the page gives no validity period, so none is written); TATO wording as safari-tanzania; NIC source now the inbound product page; Ramadan per fix-brief round 10 (around 8 February 2027, as festivals-and-events-tanzania; Canada says on or around 7 February). Malaria: no readable official altitude for the Ngorongoro rim (only tanzaniatourism.com, a private company), so the table names only the Kilimanjaro and Meru high camps as above 1,800 m. Photos untouched.",
+   "Pass after blind score r3 (7.8), 2026-12-01: answer box opens with the advisory verdict (four governments named, Mafia Island in Germany's zone) and drops the AMREF price, since AMREF's page gives no cover period ('a few days or a few weeks'; the body says so and tells readers to ask); advisories reworded to the four governments (US travel.state.gov still 403, Australia's smartraveller timed out: not bypassed); France's operator-instructions line cut, its Arusha-Nairobi road warning kept as a fact in the road paragraph; daylight advice now gives JRO-Arusha 56 km and Arusha-Seronera 306 km (decision 6, OSM links); armed-ranger walks (Serengeti, National Geographic) replace the vague on-foot line; Kilimanjaro: seven days or more such as Machame, why the extra day matters, warning signs and descent rule (TravelHealthPro altitude-illness factsheet), 6,000 m trekking cover (Altezza's own requirement, as kilimanjaro); yellow fever certificate valid from 10 days after vaccination (WHO Q&A), also in the FAQ, 'Only' dropped per entry request; France's hospital list de-attributed; camp-at-night FAQ cut as a repeat; sections reordered so clinic, malaria and yellow fever, other risks, Kilimanjaro and doctors follow the advisories."
   ]
  }
 }

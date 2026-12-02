@@ -3,14 +3,14 @@
   "kind": "planning",
   "region": "",
   "name": "What to eat in Tanzania",
-  "title": "What to eat in Tanzania: nyama choma, Zanzibar biryani and Forodhani",
-  "description": "Eat nyama choma and ugali on the road to Ngorongoro, plan lodge meals on safari and find pilau, biryani and the Forodhani night market in Stone Town.",
-  "intro": "Tanzanian food splits along the same line as the trip. On the northern circuit it is grilled meat, maize porridge and a plate of greens at a roadside table before the next park gate. On Zanzibar the cooking turns to coconut, cardamom, clove and the day's catch, and the best table of the evening is a row of grills in a seafront garden.",
-  "answer": "On the road to Ngorongoro, order nyama choma with ugali at Ol Mesera in Karatu: nyama choma is TZS 36,000 and a portion of ugali TZS 5,000. In Stone Town, eat a spiced rice dish at lunch (the Emerson Spice Tea House lists grilled chicken mishkaki at USD 18) and walk to Forodhani Gardens after sunset for seafood, urojo and Zanzibar pizza. Safari camps serve all meals on a full-board rate.",
-  "duration": "One roadside meal on the safari route, lunches in Stone Town and one evening at Forodhani Gardens",
-  "base": "Karatu on the way to Ngorongoro, and Stone Town on Zanzibar",
-  "season": "Food is served all year; Ramadan changes daytime eating on Zanzibar.",
-  "searchIntent": "Read a Tanzanian menu: what ugali, nyama choma and pilau are, what lodges serve on safari and how the Forodhani night market in Stone Town works.",
+  "title": "What to eat in Tanzania: nyama choma, mishkaki, pilau and Forodhani",
+  "description": "Where to eat mishkaki in Arusha, nyama choma near Karatu, pilau and octopus curry in Stone Town, Forodhani's night grills and fresh fish on the Zanzibar beaches.",
+  "intro": "Tanzanian food follows the trip. On the mainland it is maize porridge, greens and meat grilled slowly over charcoal, with Arusha's Indian and Pakistani barbecues and the Chagga's banana stews around Kilimanjaro. On Zanzibar the cooking turns to cloves, cardamom and coconut milk: pilau at a canteen counter, octopus curry, and a seafront garden full of grills after dark.",
+  "answer": "Eat grilled meat on the mainland and coconut seafood on Zanzibar. In Arusha, have mishkaki skewers at Kaka's Barbecue on Navrat Street. On the drive to the [Ngorongoro Crater](tanzania/ngorongoro-crater), stop at Ol Mesera near Karatu for nyama choma, TZS 36,000 with ugali TZS 5,000 extra on its December 2025 menu. In Stone Town, have pilau at Lukmaan for lunch and spend one evening at the Forodhani Gardens night market; in Nungwi, Fish Market Local Restaurant grills octopus for TZS 20,000 with rice, chips and salad. On safari, a full-board camp serves every meal. At about TZS 2,680 to the US dollar on 1 December 2026, TZS 10,000 is just under USD 4 ([money guide](tanzania/money-tanzania)).",
+  "duration": "One lunch stop on the safari road, a Stone Town lunch and evening, and dinners on the beach",
+  "base": "Arusha, Karatu on the crater road, Stone Town and the Zanzibar beaches",
+  "season": "Any month; the seafood on Zanzibar menus follows the day's catch.",
+  "searchIntent": "Know what to order in Tanzania: ugali, nyama choma, mishkaki, chips mayai, pilau, urojo and octopus curry, where to eat them from Arusha to Zanzibar and what they cost.",
   "keywords": [
     "What to eat in Tanzania",
     "Tanzania travel",
@@ -19,67 +19,75 @@
   "province": "Tanzania",
   "sections": [
     {
-      "title": "Nyama choma and ugali on the Ngorongoro road",
+      "title": "What Tanzanians eat every day",
       "paragraphs": [
-        "Ugali is the plain, firm maize porridge that sits on most Tanzanian plates; it is torn off by hand, rolled and used to scoop up whatever is beside it. Nyama choma, meaning grilled meat, is the dish to order with it. At Ol Mesera, a restaurant under a baobab tree at Kibaoni near Karatu, on the road to Ngorongoro and the Serengeti, nyama choma is a beef short rib cooked slowly for four hours and then grilled. It costs TZS 36,000, and a portion of ugali is TZS 5,000 because sides are sold separately.",
-        "Ol Mesera also serves chicken mishkaki, marinated grilled skewers, at TZS 35,000. For a vegetable plate, the mchicha bowl of wild spinach with okra and a coconut-cashew sauce is TZS 8,000, and makande, a slow-cooked dish of beans and chickpeas, is TZS 10,000. All prices include VAT. A lunch stop here fits naturally between [Tarangire and Lake Manyara](tanzania/tarangire-and-lake-manyara) and the [Ngorongoro Crater](tanzania/ngorongoro-crater)."
+        "Ugali, a stiff porridge of maize flour, is the staple of mainland Tanzania. It comes with a stew or with greens: mchicha (amaranth), cassava, pumpkin or bean leaves, cooked with onion and tomato, with peanut or, best of all, with coconut milk. Almost everything is served with kachumbari, a sharp salad of thinly sliced tomato, onion and cabbage with chilli and lime.",
+        "Nyama choma, grilled meat, is roasted to order in the restaurant. You order it by the kilogram, it is lightly marinated with lime, garlic and salt and cooked slowly over charcoal, so allow at least 40 minutes and a cold drink while you wait. Local bars also roast bananas, served with a chilli relish.",
+        "The snacks fill the rest of the day. Chips mayai is the street-stall favourite: fresh chips bound with beaten eggs in a small pan, turned out onto a plate and eaten with chopped chilli, onion and pili pili sauce. Maandazi are fried dough, sweeter and less oily than a doughnut, sometimes made with cardamom or coconut milk, and the cup beside them is chai ya viungo, tea boiled with plenty of milk and cardamom, cloves, cinnamon and ginger."
       ],
       "asOf": "2026-12-01"
     },
     {
-      "title": "Meals in a safari camp",
+      "title": "Arusha and Moshi: barbecue, chai and Chagga bananas",
       "paragraphs": [
-        "Camps and lodges inside or beside the parks are normally priced full board, which covers breakfast, lunch or a picnic lunch box, and dinner. At Baobab Tented Camp in Tarangire the rate also includes tea and coffee with meals and mineral water; a meal outside the plan costs USD 25 per person for lunch or dinner and USD 15 for a picnic lunch box, and sodas, wine, spirits and beer are extra. Some upper-end camps include more: at Elewana Tarangire Treetops the full-board rate includes soft drinks, beer, house wines and selected spirits.",
-        "Some lodges, such as Country Lodge Karatu, sell half board as well as full board; half board covers breakfast and dinner only, so lunch on a game-drive day is a lunch box from the lodge or a stop on the road. Tell the lodge about allergies or a vegetarian diet when you book the room; the kitchen cooks for the camp rather than from a menu. Our [where-to-stay guide](tanzania/where-to-stay-tanzania) shows which board basis each camp sells, and the [safari guide](tanzania/safari-tanzania) explains what an operator's price covers."
+        "Most safaris start with a night in [Arusha](tanzania/arusha), and the town's restaurants lean towards Indian cooking, thanks to its large South Asian community: grills, curries and naan. Kaka's Barbecue on Navrat Street, in the town centre, cooks over charcoal and publishes its prices: beef mishkaki (marinated skewers) TZS 10,000, chicken mishkaki TZS 12,000, half a charcoal-grilled chicken TZS 10,000, chips TZS 3,000 and a cup of karak chai TZS 3,000. It opens from 11:00 to 23:00 and closes on Mondays.",
+        "Khan's BBQ, a Pakistani barbecue, serves grilled chicken, beef and mutton with salads and naan, in the town centre, where the yard is a car repair shop by day, and at the cinema complex on Njiro Road. Nick Bar in Njiro is a popular place for nyama choma. Take a taxi to both after dark: the UK advises against walking alone at night in Tanzania.",
+        "Climbers stay in Moshi, below Kilimanjaro, in the country of the Chagga, who grow bananas on the mountain's lower slopes. Their everyday dish is ndizi nyama, green bananas stewed with beef in coconut milk with tomato and onion. Our [Kilimanjaro guide](tanzania/kilimanjaro) names the Moshi places to eat after the climb and the Chagga banana stew served on a village day."
       ],
       "asOf": "2026-12-01"
     },
     {
-      "title": "Stone Town: spiced rice, mishkaki and Swahili high tea",
+      "title": "Karatu and the parks: lunch under a baobab, meals in camp",
       "paragraphs": [
-        "Zanzibar's cooking comes from the island's trading past: spiced pilau, biryani scented with cinnamon and clove, curries, samosas and fish from the island's fishing villages. Pilau is rice cooked with spices, coconut and nuts; biryani is spiced rice cooked with meat or fish. Both are lunch dishes as much as dinner dishes.",
-        "The rooftop Tea House at Emerson Spice, in the middle of Stone Town, serves lunch daily from 12:30 to 16:00. Its lunch menu lists grilled chicken mishkaki with Zanzibari spiced yoghurt and kachumbari at USD 18, braised beef hump with creamy ugali at USD 22, and a salad of tuna, octopus or chicken at USD 14. Kahawa, Zanzibar spice coffee served with a date truffle and halwa, is USD 6. Swahili high tea, a selection of savoury and sweet bites with local teas, is USD 25 per person, needs a pre-order and runs for a minimum of two guests.",
-        "In the hotel's Secret Garden, open daily from 12:00 to 22:00, goat biryani cooked with Zanzibar spices and saffron rice is listed at TZS 48,000. After 19:00 a seafood barbecue lists octopus at TZS 48,000, squid at TZS 48,000 and king prawns at TZS 95,000 for 350 g, each served with salad and house fries. The [Stone Town guide](tanzania/zanzibar-stone-town) places both restaurants within walking distance of the old town's main sights."
+        "On the road from Lake Manyara to the crater, Ol Mesera is a restaurant under a baobab tree at Kibaoni near Karatu, open daily from 07:00 to 17:30. Its December 2025 menu lists nyama choma, a beef short rib slow-cooked for four hours and finished on the grill, at TZS 36,000, with ugali sold separately at TZS 5,000. Its mchicha bowl is a richer take on the everyday greens, wild spinach with okra in a coconut-cashew sauce, at TZS 8,000, and its makande, made here with beans and chickpeas in a turmeric sauce, is TZS 10,000. All prices include VAT.",
+        "Makande is a dish of these highlands: the Iraqw, who farm maize and beans around Ngorongoro, cook it as a one-pot stew of beans and maize, so the restaurant's chickpeas are its own touch. Earlier on the same road, the [Tarangire and Lake Manyara guide](tanzania/tarangire-and-lake-manyara) describes the village walk and lunch among the banana plantations of Mto wa Mbu.",
+        "Once you are inside the parks, a full-board camp rate covers breakfast, lunch and dinner, and the [where-to-stay guide](tanzania/where-to-stay-tanzania) explains each meal basis. A hot lunch on the Ngorongoro Crater floor needs a permit, which your operator or lodge arranges."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Stone Town: pilau, octopus curry and coffee at Jaws Corner",
+      "paragraphs": [
+        "Zanzibar's cooking carries its trading history: Persians brought spice farming, Indian merchants followed, and Omani rule tied the island to Arabia, so the island's cooks say they cook like Indians and eat like Arabs. Pilau is rice cooked together with the meat and a spice mix of cardamom, black pepper, cinnamon and cloves, and served with kachumbari. In a biryani the rice and the curry are cooked separately and brought together at the end, and the Zanzibar version is scented with cinnamon and clove.",
+        "For lunch, eat where Stone Town eats. Lukmaan, a small restaurant on the road past the old slave market, is canteen style: you choose at the counter from the day's pilau, biryani, fish, curries and samosas, pay, and sit down. Its octopus curry is cooked soft in coconut milk with lime and spices. Passing Show, on Malawi Road outside the harbour area, is a restaurant despite its old hotel name, with the same kind of pilau, biryani and stews, plus mandazi and a tamarind juice that most tables order. Both are local canteens where you pay in shillings at the counter. The walk between them crosses the old town that our [Stone Town guide](tanzania/zanzibar-stone-town) describes.",
+        "Early in the morning, men gather on the ledges of Jaws Corner, a small square in the old town's lanes, for black Zanzibar coffee with a hint of ginger, poured unsweetened into small cups and taken with a bite of sweet peanut brittle. During Ramadan, avoid eating or drinking in public outside hotels and restaurants on Zanzibar, where a high proportion of people are Muslim; the [festivals guide](tanzania/festivals-and-events-tanzania) gives the 2027 dates."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Forodhani Gardens after sunset",
       "paragraphs": [
-        "Forodhani Gardens is the public park on Stone Town's seafront. From sunset, vendors set up grills and tables for a nightly food market, selling fresh seafood and Swahili dishes. The usual order is skewers of octopus, fish and prawn cooked to order, a Zanzibar pizza, which is a thin folded pastry filled with a savoury or sweet topping, and a glass of freshly pressed sugarcane juice with ginger and lime.",
-        "Urojo, also called Zanzibar mix, is the dish to look for if you eat only one bowl. It is a thick, tangy soup built on mango and spices and served with potato, bhajia fritters and kachumbari, then loaded with chilli sauce. Eat at a stall with a crowd and food coming straight off the grill. Vendors do not publish menus, so ask the price of each item before it goes on the fire."
+        "Forodhani Gardens is the small seafront park in front of the Old Fort and the House of Wonders. Every evening after sunset it fills with food stalls, a market aimed mostly at visitors: tables laid out with octopus tentacles, lobster claws, fish and seafood skewers, grilled to order, with samosas and grilled meat skewers beside them.",
+        "Order a Zanzibar pizza, which is nothing like an Italian one: a thin roti filled with meat, vegetables, an egg and cheese, folded up and fried while you watch. Then find urojo, the island's \"Zanzibar mix\", a sour turmeric broth sharpened with mango or tamarind and poured over bhajia fritters, fried cassava, potato and egg with coconut chutney, and finish with hand-pressed sugarcane juice with ginger and lime.",
+        "Choose a stall where your food comes straight off the grill and is served hot, carry small shilling notes, and ask the price of each item before it goes on the fire."
       ],
       "asOf": "2026-12-01"
     },
     {
-      "title": "Ramadan, drinking water and tipping",
+      "title": "Nungwi and Paje: the day's catch",
       "paragraphs": [
-        "During Ramadan, daytime eating in public is the one rule that changes your meals on Zanzibar and Pemba. The UK government advises visitors to avoid eating or drinking in public outside hotels and restaurants during the holy month. Many small cafes and market stalls open only after sunset. Ramadan moves about eleven days earlier each year, and the [festivals guide](tanzania/festivals-and-events-tanzania) explains how it affects 2027.",
-        "For water, Canada's travel advice for Tanzania asks visitors to boil it, cook it, peel it or leave it. In practice that means sealed bottled water or water your lodge has treated, and hot, freshly cooked food at a stall. The [health and safety guide](tanzania/health-and-safety-tanzania) covers the rest of the stomach-bug and malaria advice. A restaurant's tip and the safari tip for your guide follow different customs, and the [money guide](tanzania/money-tanzania) sets out both."
+        "On the beaches the menu is whatever the boats brought in. In Nungwi, Fish Market Local Restaurant stands beside the village fish market and lists its prices in shillings: grilled octopus TZS 20,000, served with rice, chips and salad; fish curry TZS 17,000 with rice, salad and bread; and fish pilau TZS 17,000 with kachumbari. It opens daily from 10:00 to 21:30 and serves no alcohol, so you may bring your own.",
+        "On the east coast, Mr. Kahawa on Paje beach buys fish brought by dhow from neighbouring Jambiani most mornings, usually red snapper, kingfish or octopus, and slow-cooks local octopus (pweza) in coconut milk with ginger, garlic and chilli. Our [Zanzibar beaches guide](tanzania/zanzibar-beaches) helps you choose between the north coast and Paje."
       ],
       "asOf": "2026-12-01"
     }
   ],
   "faqs": [
     {
-      "q": "What is ugali and how do you eat it?",
-      "a": "Ugali is a firm maize porridge. Tear off a piece with your right hand, roll it into a ball, press a dent in it and use it to scoop up meat, greens or sauce."
+      "q": "How do you eat ugali?",
+      "a": "With your right hand. Tear off a piece, roll it into a ball, press a dent into it with your thumb and use it to scoop up the stew, greens or meat beside it."
     },
     {
-      "q": "What is the difference between pilau and biryani on Zanzibar?",
-      "a": "Pilau is rice cooked with spices, coconut and nuts. Biryani is spiced rice cooked with meat or fish, and the Zanzibar version is scented with cinnamon and clove."
+      "q": "Can vegetarians eat well in Tanzania?",
+      "a": "Yes. Greens such as mchicha, beans, makande, vegetable pilau and chapati are everyday food, and Fish Market Local Restaurant in Nungwi lists a vegetable pilau at TZS 15,000. Nuts turn up often: greens can be cooked with peanut, Ol Mesera's mchicha comes in a coconut-cashew sauce and Jaws Corner's coffee comes with peanut brittle, so say so if you have a nut allergy. On safari, tell the lodge about your diet or allergy when you book, because camps cook set meals for the guests staying that night."
     },
     {
-      "q": "Do safari lodges serve vegetarian food?",
-      "a": "Yes, if the lodge knows in advance. Camps cook set meals for the guests staying that night, so tell the lodge about a vegetarian diet or allergy when you book."
+      "q": "Can I drink the tap water?",
+      "a": "Drink water that is boiled, filtered or bottled. The [health and safety guide](tanzania/health-and-safety-tanzania) covers stomach bugs, malaria and the rest."
     },
     {
-      "q": "Can I eat at Forodhani Gardens during Ramadan?",
-      "a": "The market runs after sunset, when the day's fast ends. Daytime eating in public is the part to avoid; eat in a hotel or restaurant until then."
-    },
-    {
-      "q": "Is the night market safe to eat at?",
-      "a": "Choose stalls with a queue and food cooked in front of you, and eat it hot. Canada's advice for Tanzania is to boil it, cook it, peel it or leave it."
+      "q": "Where can I drink Tanzanian coffee?",
+      "a": "Ol Mesera near Karatu serves an espresso of Tanzanian Arabica for TZS 5,000 on its December 2025 menu. On the beach at Paje, Mr. Kahawa grinds single-origin Arabica from the Utengule farm in southern Tanzania."
     }
   ],
   "airport": {
@@ -88,102 +96,133 @@
     "address": "Kilimanjaro International Airport, Tanzania"
   },
   "related": [
-    "zanzibar-stone-town",
+    "arusha",
     "ngorongoro-crater",
-    "health-and-safety-tanzania",
-    "festivals-and-events-tanzania"
+    "zanzibar-stone-town",
+    "zanzibar-beaches",
+    "kilimanjaro"
   ],
   "publishedAt": "2026-12-01",
   "modifiedAt": "2026-12-01",
   "sources": [
     {
-      "label": "Ol Mesera African Restaurant · menu (PDF)",
+      "label": "Explore Parts Unknown · Your guide to Tanzanian cuisine",
+      "url": "https://explorepartsunknown.com/tanzania/your-guide-to-tanzanian-cuisine/",
+      "supports": "Ugali as the maize staple; mchicha and cassava, pumpkin and bean leaves cooked with onion and tomato, peanut or coconut milk; kachumbari of cabbage, onion, tomato, chilli and lime served with almost everything; nyama choma ordered by the kilogram, marinated with lime, garlic and salt, slow-cooked on charcoal, at least 40 minutes; roasted bananas in local bars; maandazi; chai ya viungo with milk, cardamom, cloves, cinnamon and ginger; pilau with cardamom, black pepper, cinnamon and cloves, served with kachumbari; urojo of turmeric broth with mango or tamarind, bhajia, eggs, fried cassava, coconut chutney and potatoes; maandazi less oily than doughnuts, sometimes with cardamom or coconut milk.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Explore Parts Unknown · More than meats the chips mayai",
+      "url": "https://explorepartsunknown.com/tanzania/more-than-meats-the-chips-mayai/",
+      "supports": "Chips mayai as a street-stall snack of chips and eggs cooked together in a pan, mayai as the Swahili word for eggs, served with chopped chilli, onion and pili pili sauce.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mr. Kahawa · Café-restaurant, Paje",
+      "url": "https://mrkahawa.com/cafe-restaurant",
+      "supports": "This restaurant's beachfront kitchen in Paje, fish brought by dhow from Jambiani most mornings (usually red snapper, kingfish or octopus) and its octopus stew of local pweza with coconut milk, ginger, garlic and chilli; its coffee, single-origin Arabica from the Utengule farm in southern Tanzania.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kaka's Barbecue, Arusha · menu",
+      "url": "https://kakasbarbecue.co.tz/",
+      "supports": "This restaurant's address on Navrat Street in Arusha town, its opening hours (Tuesday to Sunday 11:00 to 23:00, closed Mondays) and its prices in TSh: beef mishkaki 10,000, chicken mishkaki 12,000, half choma chicken 10,000, plain chips 3,000, karak chai 3,000.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikivoyage · Arusha",
+      "url": "https://en.wikivoyage.org/wiki/Arusha",
+      "supports": "The predominance of Indian cuisine in Arusha; Khan's Pakistani barbecue with chicken, beef, mutton, salads and naan, in the town centre (a car repair shop by day) and at the cinema complex on Njiro Road; Nick Bar in Njiro for nyama choma.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Matador Network · Traditional Tanzanian stews",
+      "url": "https://matadornetwork.com/read/traditional-tanzanian-stews",
+      "supports": "The Chagga of the Kilimanjaro foothills and their bananas; ndizi nyama of green bananas and beef in coconut milk with onion and tomato; the Iraqw of the Ngorongoro highlands and makande, a one-pot stew of beans and maize.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ol Mesera African Restaurant · menu, December 2025 (PDF)",
       "url": "https://olmeserarestaurant.com/wp-content/uploads/2025/12/Olmesera_Menu-2025.pdf",
-      "supports": "Ol Mesera's prices in TSH including VAT for nyama choma, ugali, chicken mishkaki, mchicha bowl and makande, and the descriptions of those dishes.",
+      "supports": "This restaurant's prices in TSh including VAT: nyama choma (beef short rib slow-cooked for four hours) 36,000 with sides sold separately, ugali 5,000, mchicha bowl (wild spinach, okra, coconut-cashew sauce) 8,000, makande (beans and chickpeas in turmeric sauce) 10,000; Arabica espresso 5,000.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Ol Mesera African Restaurant · home page",
       "url": "https://olmeserarestaurant.com/",
-      "supports": "Ol Mesera's location at Kibaoni near Karatu on the route to Ngorongoro Crater and the Serengeti.",
+      "supports": "This restaurant's baobab tree and location at Kibaoni near Karatu on the route to the Ngorongoro Crater and the Serengeti; open seven days a week from 07:00 to 17:30.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "African Spice Safaris · Baobab Tented Camp, Tarangire",
-      "url": "https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/",
-      "supports": "That camp's full-board terms (tea and coffee with meals, mineral water), its extra-meal prices and its exclusion of soft drinks, wine, spirits and beer.",
+      "label": "Ngorongoro Conservation Area Authority · Fees schedule",
+      "url": "https://www.ngorongorocrater.org/fees.html",
+      "supports": "The permit required to serve hot meals in the crater (bush lunch).",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "African Spice Safaris · Elewana Tarangire Treetops",
-      "url": "https://africanspicesafaris.com/tour/elewana-tarangire-treetops/",
-      "supports": "That camp's full-board rate including meals, soft drinks, beer, house wines and selected spirits.",
+      "label": "Migrationology · Lukmaan, Stone Town",
+      "url": "https://migrationology.com/lukmaan-best-restaurants-in-zanzibar/",
+      "supports": "Lukmaan's counter service (choose, pay, then sit), its biryani, pilau with kachumbari and octopus curry in coconut milk with lime.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "African Spice Safaris · Country Lodge Karatu",
-      "url": "https://africanspicesafaris.com/tour/country-lodge-karatu-tanzania/",
-      "supports": "That lodge selling half-board and full-board rates, with lunch boxes and walk-in lunch listed as extras.",
+      "label": "Migrationology · Passing Show, Stone Town",
+      "url": "https://migrationology.com/zanzibari-food-passing-show-hotel",
+      "supports": "Passing Show as a restaurant despite its hotel name, with pilau, biryani, curries and stews, mandazi and tamarind juice.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Emerson Spice · dining",
-      "url": "https://emersonspice.com/dining/",
-      "supports": "Tea House lunch hours, the pre-ordered Swahili high tea, the Secret Garden's opening hours and evening barbecue.",
+      "label": "Migrationology · Jaws Corner",
+      "url": "https://migrationology.com/jaws-corner-zanzibar-coffee-shop/",
+      "supports": "Men gathering at Jaws Corner in the early morning for black, unsweetened Zanzibar coffee with ginger, in small cups, taken with sweet peanut brittle.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Emerson Spice · Tea House lunch menu (PDF)",
-      "url": "https://emersonspice.com/wp-content/uploads/2026/09/MHxTH-Menus-Web-A4-Lunch.pdf",
-      "supports": "Tea House lunch prices in USD for mishkaki, braised beef hump with ugali, the spice salad and Zanzibar spice coffee, and the Swahili high tea price and minimum.",
+      "label": "National Geographic · Zanzibar, cradle of Swahili culture",
+      "url": "https://www.nationalgeographic.com/travel/article/why-tanzanias-zanzibar-is-the-cradle-of-african-swahili-culture",
+      "supports": "Persians bringing spice cultivation, Indian merchants and Omani rule; the saying 'we cook like Indians and eat like Arabs'; Lukmaan's counter of pilau, curries, fried fish and samosas; cinnamon- and clove-infused biryani.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Emerson Spice · Secret Garden menu (PDF)",
-      "url": "https://emersonspice.com/wp-content/uploads/2026/09/MHxSpice-Menus-A4-Secret-Garden-compressed.pdf",
-      "supports": "Secret Garden prices in TZS for goat biryani and the seafood barbecue (octopus, squid, king prawns from 19:00).",
+      "label": "Migrationology · Zanzibar food guide",
+      "url": "https://migrationology.com/zanzibar-travel-guide-food-lovers/",
+      "supports": "Biryani with rice and curry cooked separately and combined, pilau cooked together with the meat; Zanzibar pizza as a roti filled with meat, vegetables, an egg and cheese, folded and fried, at the Forodhani night market.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Zanzibar Commission for Tourism · Culture and Heritage Tour",
-      "url": "https://zanzibartourism.go.tz/activity/Culture%20&%20Heritage%20Tour",
-      "supports": "Forodhani Gardens as a seafront public park with a nightly food market selling seafood, Swahili dishes, Zanzibar pizza and spiced tea.",
+      "label": "Wikivoyage · Stone Town",
+      "url": "https://en.wikivoyage.org/wiki/Stone_Town",
+      "supports": "Forodhani Gardens on the seawalk in front of the Old Fort and the House of Wonders, its tourist-oriented evening market with grilled seafood, meat skewers, samosas and sugarcane juice; Lukmaan on the road of the slave market with point-and-pick service; Passing Show Restaurant on Malawi Road with pilau, biryani and stews.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "AFAR · Night Market at Forodhani Gardens",
       "url": "https://www.afar.com/places/night-market-at-forodhani-gardens-zanzibar",
-      "supports": "Vendors setting up at sunset, grilled seafood, Zanzibar pizza, urojo and sugarcane juice with ginger and lime.",
+      "supports": "The market opening as the sun sets, tables of octopus, lobster and fish, urojo, and hand-pressed sugarcane juice with ginger and lime.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Atlas Obscura · Urojo (Zanzibar mix)",
-      "url": "https://assets.atlasobscura.com/foods/urojo-zanzibar-mix",
-      "supports": "Urojo as a mango and turmeric soup with potato, bhajia, kachumbari and chilli sauce, eaten in Stone Town.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "National Geographic · Zanzibar and Swahili culture",
-      "url": "https://www.nationalgeographic.com/travel/article/why-tanzanias-zanzibar-is-the-cradle-of-african-swahili-culture",
-      "supports": "Spiced pilau, cinnamon- and clove-infused biryani and the mix of Arab, Indian and African influences in Swahili cooking.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Wikipedia · Zanzibari cuisine",
-      "url": "https://en.wikipedia.org/wiki/Zanzibari_cuisine",
-      "supports": "Pilau as rice with coconut, nuts and spices of Arab origin, and the island's traditional seafood.",
+      "label": "Fish Market Local Restaurant, Nungwi · menu",
+      "url": "https://fishmarketlocalrestaurantznz.com/",
+      "supports": "This restaurant's position beside Nungwi's fish market, its opening hours (daily 10:00 to 21:30), no alcohol served (bring your own) and its menu prices in TZS: grilled octopus 20,000 with rice, chips and salad; fish curry 17,000 with rice, salad and bread; fish pilau 17,000 and vegetable pilau 15,000 with kachumbari.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "UK government · Tanzania safety and security",
       "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-      "supports": "The Ramadan advice to avoid eating or drinking in public outside hotels or restaurants; Zanzibar and Pemba have a high proportion of Muslims.",
+      "supports": "The high proportion of Muslims on Zanzibar and Pemba and the advice to avoid eating or drinking in public outside hotels or restaurants during Ramadan; the advice to avoid walking alone at night.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Government of Canada · Tanzania travel advice",
-      "url": "https://travel.gc.ca/destinations/tanzania",
-      "supports": "Safe food and water advice: boil it, cook it, peel it, or leave it.",
+      "label": "TravelHealthPro (NaTHNaC) · Tanzania",
+      "url": "https://travelhealthpro.org.uk/country/220/tanzania",
+      "supports": "Drinking water that is boiled, filtered or bottled.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Bank of Tanzania · Exchange rates",
+      "url": "https://www.bot.go.tz/ExchangeRate/excRates",
+      "supports": "1 December 2026 USD mean rate of 2,681.0514 TZS.",
       "checkedOn": "2026-12-01"
     }
   ],
@@ -193,43 +232,56 @@
       "Blocked or not opened by script: zanzibartourism.go.tz (connection reset from the proxy; its Culture and Heritage Tour page was read through a page summary tool, so the Forodhani sentence rests on that summary), hyatt.com menu PDFs and karibuzanzibarcuisine.com (403, not used).",
       "Forodhani stall prices are not published anywhere official; none are given. Urojo, octopus and sugarcane juice at Forodhani rest on AFAR and Atlas Obscura (editorial pages, not official); Zanzibar pizza, seafood and spiced tea rest on the Zanzibar Commission for Tourism page.",
       "Emerson Spice prices come from the hotel's own menu PDFs (Tea House lunch in USD, dated August 2026 in the file; Secret Garden in TZS, a summer 2026 residency menu that may be replaced). The Tea House and Secret Garden count as one business for the food box (two items).",
-      "Ol Mesera prices are from its December 2025 menu PDF (TSH, VAT included). The Baobab Tented Camp and Elewana pages are operator pages and support only those camps.",
+      "Ol Mesera prices are from its December 2025 menu PDF (TSH, VAT included).",
       "Pilau is described from National Geographic and Wikipedia (secondary sources); no restaurant menu with pilau was found that could be opened.",
-      "Left out for lack of a source: chipsi mayai, chai and Swahili coffee sellers, tipping amounts (money guide owns them), a tap-water ruling (Canada's generic advice only)."
+      "Left out for lack of a source: chipsi mayai, chai and Swahili coffee sellers, tipping amounts (money guide owns tipping). Round 2 alignment: camp and lodge names and extra-meal prices removed (planning guides name no camp); water advice aligned with health-and-safety-tanzania (bottled, boiled or filtered; no official tap-water statement was found). Emerson Spice is named only as the place of two restaurant dishes in the food box.",
+      "Consolidated rewrite after blind score r1 (6.5), 1 December 2026: Emerson Spice dropped (its Secret Garden and Tea House menus are the July-September 2026 summer residency menus, so no current price); everyday food section (ugali, greens, kachumbari, nyama choma, chips mayai, mandazi and chai) on editorial sources; Arusha (Kaka's Barbecue own menu; Khan's and Nick Bar from Wikivoyage), Moshi (ndizi nyama, mbege; no Moshi menu online: courageworldwide.org returned a bot check, not bypassed; kuonana.com unreadable), Lukmaan and Passing Show with no price (no menus online), Jaws Corner coffee, Nungwi Fish Market (prices from the two menu images on its own site, read 1 December 2026) and Mr. Kahawa (Paje, no price: its July 2025 menu PDF lists no octopus stew). Food box: five dishes at five places in four areas, one item from Ol Mesera. Safari meals cut to the full-board link plus the NCAA bush-lunch permit. Wikipedia, National Geographic, ZCT (unreadable from this proxy) and Canada removed as sources. Allergy, water and ugali-eating notes are in the FAQs only; Ramadan once in the Stone Town section. Duma Explorer (a tour operator's blog) supports only the dish name pweza wa nazi. Lonely Planet's food article redirects to its index from this proxy and is not cited.",
+      "Round r2 fixes (7.6), 1 December 2026: Mr. Kahawa's food-culture blog and Duma Explorer removed as sources (history now National Geographic, pilau/biryani/urojo/maandazi/chai Explore Parts Unknown and Migrationology; stall advice is plain advice; the USD 20 note line, samaki wa kupaka, Friday biryani and mbege cut, the last to align with kilimanjaro); Mr. Kahawa kept only for its own octopus stew and coffee. No current menu with prices exists online for Lukmaan, Passing Show or Forodhani stalls (Wikivoyage gives only a $ band), so those carry no price. Chips mayai not in the food box: no named place with a published menu outside a hotel (Rivertrees). Ol Mesera prices dated to its December 2025 menu; BoT rate line added; Njiro night line now the FCDO general advice; superlatives and 'now' cut; food box cautions and one nut-allergy line added; bush-lunch permit cut to one clause."
     ]
   },
-  "photos": [],
-  "foodSection": 3,
+  "photos": [
+    "food-tanzania-1",
+    "food-tanzania-2",
+    "food-tanzania-3",
+    "food-tanzania-4",
+    "food-tanzania-5"
+  ],
+  "foodSection": 5,
   "food": [
     {
+      "name": "Mishkaki",
+      "description": "Marinated beef or chicken on thin skewers, grilled over charcoal.",
+      "whereToLook": "Kaka's Barbecue, Navrat Street, Arusha: beef TZS 10,000, chicken TZS 12,000.",
+      "mealPlan": "Dinner on your first night in Arusha, before the safari.",
+      "caution": "Kaka's Barbecue is closed on Mondays."
+    },
+    {
       "name": "Nyama choma with ugali",
-      "description": "Slow-cooked, grilled beef short rib eaten with a firm maize porridge.",
-      "whereToLook": "Ol Mesera, Kibaoni near Karatu, on the road to Ngorongoro: TZS 36,000 for the meat and TZS 5,000 for ugali.",
-      "mealPlan": "Order it for lunch on a transfer day between the parks."
+      "description": "Grilled meat with the firm maize porridge you tear off by hand to scoop it up.",
+      "whereToLook": "Ol Mesera, Kibaoni near Karatu, on the road to the Ngorongoro Crater: a slow-cooked beef short rib for TZS 36,000, ugali TZS 5,000.",
+      "mealPlan": "Lunch on the transfer day from Lake Manyara or Tarangire to the crater.",
+      "caution": "Prices from Ol Mesera's December 2025 menu, VAT included; the restaurant closes at 17:30."
     },
     {
-      "name": "Mchicha bowl",
-      "description": "Wild spinach with okra and a coconut-cashew sauce, a good vegetarian plate.",
-      "whereToLook": "Ol Mesera, Karatu: TZS 8,000.",
-      "mealPlan": "Share it beside nyama choma."
-    },
-    {
-      "name": "Grilled chicken mishkaki",
-      "description": "Marinated grilled skewers served with spiced yoghurt and kachumbari.",
-      "whereToLook": "The Tea House at Emerson Spice, Stone Town: USD 18, lunch 12:30 to 16:00.",
-      "mealPlan": "A long lunch between the Old Fort and the Forodhani seafront."
-    },
-    {
-      "name": "Goat biryani",
-      "description": "Slow-cooked goat with Zanzibar spices and saffron rice.",
-      "whereToLook": "The Secret Garden at Emerson Spice, Stone Town: TZS 48,000, open 12:00 to 22:00.",
-      "mealPlan": "Lunch or an early dinner before the night market."
+      "name": "Pilau with kachumbari",
+      "description": "Rice cooked with meat and cardamom, cinnamon, cloves and black pepper, served with a tomato and onion salad.",
+      "whereToLook": "Lukmaan, Stone Town, choosing at the counter.",
+      "mealPlan": "Lunch between the old town's sights; add a bowl of its octopus curry.",
+      "caution": "Pay in shillings at the counter."
     },
     {
       "name": "Urojo (Zanzibar mix)",
-      "description": "A tangy mango and turmeric soup with potato, bhajia fritters and chilli sauce.",
-      "whereToLook": "The vendors at the Forodhani Gardens night market, Stone Town, from sunset.",
-      "mealPlan": "Eat it as a starter, then go on to grilled seafood."
+      "description": "A sour turmeric broth with mango or tamarind over bhajia fritters, fried cassava, potato and egg.",
+      "whereToLook": "The stalls of the Forodhani Gardens night market, Stone Town, from sunset.",
+      "mealPlan": "A first bowl before the seafood grills.",
+      "caution": "Ask the price before you order."
+    },
+    {
+      "name": "Grilled octopus",
+      "description": "Octopus from the morning's catch, grilled and served with rice, chips and salad.",
+      "whereToLook": "Fish Market Local Restaurant, beside the fish market in Nungwi: TZS 20,000.",
+      "mealPlan": "Dinner on a beach night.",
+      "caution": "No alcohol is served; you may bring your own."
     }
   ]
 }

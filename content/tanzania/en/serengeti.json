@@ -5,11 +5,11 @@
   "name": "Serengeti",
   "title": "The Serengeti by month: the right area, camp and way in",
   "description": "Pick the Serengeti area that matches your month, from Ndutu calving to the Mara River crossings, then choose a camp, the road or a flight, and how many nights to book.",
-  "intro": "In the Serengeti the horizon is the main sight: grass to the edge of the sky, broken by acacias, by granite kopjes where lions and leopards lie out in the open, and in some months by long columns of wildebeest. The park is about 15,000 square kilometres, so where you sleep decides what you see. The herds follow the rain in a loop through the park, and the month you travel tells you which corner to book.",
-  "answer": "Book at least two nights, and three if you want one of the herd highlights rather than the resident big cats. Choose the area by month (south for calving from December to March, the Seronera valley all year, the north for the Mara River from mid or late July to September), then a camp in that area. Operators list the Serengeti fee at USD 82.60 per adult per 24 hours including VAT, and a one-way flight from Arusha to Seronera is USD 120 in Flightlink's current fare table; the road takes most of a day through the Ngorongoro Conservation Area.",
+  "intro": "In the Serengeti the horizon is the main sight: grass to the edge of the sky, broken by acacias, by granite kopjes where lions and leopards lie out in the open, and in some months by long columns of wildebeest. The park is big enough that where you sleep decides what you see, and the month you travel tells you which corner to book.",
+  "answer": "Book two nights in the Seronera valley for the resident big cats, and three for a herd highlight: Ndutu from December to March, with calving peaking in February, or a camp near Kogatende for the Mara River crossings from July to October. Book that camp first, as soon as your dates are fixed, because the northern camps for the crossing months often fill a year or more ahead. Three fly-in nights near Kogatende in August come to from about USD 7,220 for two, or at Ndutu in February from about USD 7,140, before the operator's mark-up on the flights. For Seronera, a private five-day road safari with two Serengeti nights comes to about USD 4,950 for two with the Arusha night, tips, visas, inbound insurance and a 10% buffer. The Serengeti fee is USD 82.60 per adult per 24 hours.",
   "duration": "2–3 nights",
-  "base": "Seronera for all-year big cats, Ndutu from December to March, northern Serengeti from July to October",
-  "season": "The herds move in a loop, so the best area changes by month: south from December to March, west in May and June, north from July to October.",
+  "base": "Ndutu from December to March, the Seronera valley all year, the western corridor in June, and Kogatende in the north from July to October",
+  "season": "The herds move in a loop, so the best area changes by month: the south from December to March, the centre in April and May, the western corridor in June and early July, and the north from July to October.",
   "searchIntent": "Serengeti safari: which area and camp to book by month, how to get there from Arusha, fees and balloon safari.",
   "keywords": [
     "Serengeti",
@@ -24,97 +24,110 @@
     {
       "title": "What the Serengeti is",
       "paragraphs": [
-        "The Serengeti is one of the last large savanna systems in Africa, and the park covers about 15,000 square kilometres of it. More than two million wildebeest, zebra and gazelle make up the migration that gives it its fame, and the park also holds elephants, wild dogs, leopards, cheetahs and a small population of black rhinos. It is a World Heritage site, listed in 1981.",
-        "The scenery changes by section. The south and centre, around the Seronera valley, is the classic Serengeti of open plains and scattered acacias. Granite outcrops called kopjes rise out of the grass; they trap just enough water to support small ecosystems of their own, and they make natural viewpoints. The western corridor follows the Grumeti River, with more forest and dense bush than the plains. The north, towards the Kenyan border, is the least visited part, and it is where the herds meet the Mara River.",
-        "Seronera is the park's headquarters, with a visitor centre with a self-guided walking path and exhibits on the park's history and wildlife, a picnic area, and an airstrip. It is the base for exploring the whole centre of the park."
+        "The Serengeti is one of the last large savanna systems in Africa, and the park covers about 15,000 square kilometres of it. More than two million wildebeest, zebra and gazelle make up the migration that gives it its fame, and the park also holds elephants, wild dogs, leopards, cheetahs and a small population of black rhinos. UNESCO lists it as a World Heritage property.",
+        "The south is flat, treeless short-grass plain running to the horizon. Towards the centre, around the Seronera valley, acacias and granite outcrops called kopjes break them up; each kopje holds enough water for its own small world of plants and animals, and makes a natural viewpoint. The western corridor follows the Grumeti River and its gallery forest. The north, open woodland and hills running up to the Mara River and the Kenyan border, is the most remote part of the park, where it runs on into Kenya's Maasai Mara.",
+        "Seronera, in the middle, is the park's headquarters and has its busiest airstrip, so most first visits start there."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Choose the area by month",
       "paragraphs": [
-        "The herds circle the park clockwise, driven by rain and fresh grass, and the timing shifts by two to four weeks from year to year. The table below gives the usual pattern; book the area for your month and treat the herd highlights as likely rather than certain.",
-        "| Months | Where the herds are | Where to sleep |\n|---|---|---|\n| December to March | Short-grass plains of the south, with calving around Ndutu in February | Ndutu and the southern plains |\n| April and May | Moving north through the central Serengeti and the Moru Kopjes, then towards the western corridor | Seronera, in the long rains |\n| June and early July | Western corridor and the Grumeti River | Seronera or the western corridor |\n| Mid or late July to September | Northern Serengeti and the Mara River | Northern Serengeti near Kogatende |\n| October and November | Crossing back south, then through the Lobo area and the centre | North in October, then Seronera |",
-        "The long rains run from March to May and the short rains in November and December. April is the wettest month, with rain on about 20 days, and it is also the month with the lowest lodge prices and the fewest vehicles. Rain usually comes as short, heavy showers rather than all-day drizzle. Park roads are dirt tracks that can become hazardous or impassable after heavy rain, so a four-wheel-drive vehicle matters in those months; our [best time guide](tanzania/best-time-tanzania) covers the weather across the country."
+        "The herds move in a circle through the park and on into Kenya, following the rains and fresh grass, and the exact timing varies from year to year with the rains. The table gives the usual pattern; book the area that matches your month.",
+        "| Months | Where the herds are | Where to sleep |\n|---|---|---|\n| December to March | Short-grass plains of the south, with calving around Ndutu peaking in February | Ndutu and the southern plains |\n| April and May | Moving north through the central Serengeti and the Moru Kopjes | Seronera; many mobile camps close in April and May |\n| June and early July | Western corridor and the Grumeti River | The western corridor, or Seronera |\n| July to October | Northern Serengeti and the Mara River, with northbound crossings from mid or late July and southbound ones in October | Near Kogatende in the north |\n| November | Back south through the Lobo area and the centre | Seronera |",
+        "The long rains, from about mid-March to May, and the short rains, from about late October to mid-December, turn the plains green. April and May are the quietest months, because most visitors avoid the mud. Park roads are dirt tracks that can become hazardous or impassable after heavy rain, so a four-wheel-drive vehicle matters in those months; our [best time guide](tanzania/best-time-tanzania) covers the weather across the country."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Ndutu and the southern plains, December to March",
       "paragraphs": [
-        "From December the herds arrive on the short-grass plains of the south and east, where the grass is rich enough to support the calving that follows. February is the peak: around 500,000 wildebeest calves are born within two to three weeks, concentrated around Ndutu and the southern Serengeti. The newborns draw lions, cheetahs and hyenas out of cover, and on the flat open ground the hunts happen in full view of the vehicles.",
-        "Ndutu sits in the Ngorongoro Conservation Area on the border of the southern Serengeti, and it is convenient for travellers driving from Arusha. Camps here are largely seasonal or mobile; some close in April and May, so book the camp for the months you travel rather than the area alone. By late March the long rains begin and the herds start to drift north, leaving green plains and far fewer vehicles."
+        "From December the herds spread over the short-grass steppe of the south, between Olduvai, the Gol kopjes, Naabi Hill and Lake Lagarja, where the grass is rich enough to carry the calving that follows. February is the peak: some 500,000 calves are born on these plains. The newborns draw lions, cheetahs and hyenas out of cover, and on the flat, open ground the hunts happen in full view of the vehicles. February and March are the best months to watch the mothers defend their young.",
+        "Ndutu itself is a woodland of acacias around two small soda lakes, Ndutu (also called Lagarja) and Masek, where flamingos gather when there is water; Lake Ndutu is seasonal and can dry out completely. The area lies just outside the park, in the Ngorongoro Conservation Area, so a night there pays that area's fee instead of the Serengeti's, and it is nearer Arusha than Seronera, about 260 km by road. From April, as the herds drift north, the plains here stay green and the vehicles thin out."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Central Serengeti and Seronera, all year",
       "paragraphs": [
-        "If you can only book one area, make it the Seronera valley. Camps and the airstrip are here, and a day's drive from Seronera reaches the Moru Kopjes, the Retima hippo pool, the western corridor towards the Grumeti and the Lobo area in the north. Lions and leopards rest on the kopjes, the herds pass through in April, and the Moru Kopjes, south of Seronera, are where the park's rhino rangers work; a guided climb there gives views over the central plains, and the kopje near Naabi Hill Gate can be climbed on foot.",
-        "Because the valley is the park's hub, the north and the west are long drives from here: the Lobo area is 80 km and about two hours from Seronera, so a stay in the centre does not reach the Mara River crossings."
+        "If you can only book one area, make it the Seronera valley. It has the densest network of tracks in the park, which makes it the easiest area for a first visit, and the Seronera River and the kopjes around it hold wildlife through the year, so it works even when the main herds are elsewhere. The valley is a mosaic of open plain, gallery forest, kopjes and waterholes, and it is where guides look for leopards and cheetahs.",
+        "Most kopjes can only be seen from the vehicle, but two can be climbed. You can walk up the kopje near Naabi Hill Gate, and the Moru Kopjes south of Seronera, where the park's rhino rangers work, can be climbed with a guide for a view over the central plains. On the Moru rocks the plains game is joined by species adapted to life on the cliffs, and in a cave there shields, elephants and abstract lines are painted in the white, yellow, black and red of Maasai shields.",
+        "A stay in the valley reaches the Moru Kopjes and the plains towards Naabi in a day, but not the Mara River crossings."
       ],
       "asOf": "2026-12-01"
     },
     {
-      "title": "The western corridor and the Grumeti River, May to July",
+      "title": "The western corridor and the Grumeti River, June and early July",
       "paragraphs": [
-        "From May the herds, with calves now strong enough to keep pace, move north-west along the western corridor towards the Grumeti River. The corridor has gallery forest along the river that holds baboons and monkeys, and crocodiles in the water. Crossings here come in June and early July. They are less predictable than the Mara River crossings because they depend on that year's water levels, but the movement of the herds through this stretch is good viewing with fewer vehicles. The corridor is a long way from Arusha by road, so most people fly or combine it with a night at Seronera."
+        "From late May the herds, with calves now strong enough to keep pace, move north-west along the western corridor towards the Grumeti River, and June and early July are the months to be there. It is also the wildebeest rut: the plains are noisy with males defending their temporary territories. The Grumeti's crocodiles are the corridor's other draw, largest around Kirawira, where the river does not dry up, and its gallery forest holds hippos, a great many birds and black-and-white colobus monkeys in the treetops. The Ndabaka plains towards Lake Victoria are wooded savanna with game in every season.",
+        "From a Seronera camp the corridor is a full day out: the Grumeti airstrip is about 92 km each way by road from the Seronera airstrip. Ndabaka Gate is the corridor's own entrance from the west. The river lodges here are upper-range, so on a mid-range budget do the corridor as that day's game drive from Seronera, or fly in for a night or two."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Northern Serengeti and the Mara River, July to October",
       "paragraphs": [
-        "This is the scene that the Great Migration is remembered for: tens of thousands of wildebeest and zebra massing on the steep banks of the Mara River, hesitating, then plunging into water where crocodiles wait. Northbound crossings usually start from mid or late July and are at their peak in August and September; southbound crossings follow in October. Base yourself near Kogatende in the far north so the crossing points are a short drive away.",
-        "The north is the quietest part of the park, but August is its peak. Camps here fill close to a year ahead, and several are open only from June to October. After the crossings the herds turn south again: by October and November they usually reach the east of the park, where cheetahs hunt on the Namiri Plains, and the short rains of November pull them back through the Lobo area and the centre."
+        "This is the scene that the Great Migration is remembered for: tens of thousands of wildebeest and zebra massing on the steep banks of the Mara River, hesitating, then plunging into water where crocodiles wait. The Mara is the only river in the park that flows all year, which is why the herds come to it in the dry months. Northbound crossings usually start in mid or late July and peak in August and September; southbound crossings follow in October. Base yourself near Kogatende in the far north so the crossing points are a short drive away.",
+        "The north is open woodland and hills rather than grass plain, and the Lobo area between it and the centre keeps resident wildebeest and zebra that never join the migration, so there is game here even in the months when the herds are away. In the crossing season, camps for the peak months often book up a year or more ahead. Kogatende is about 137 km by park track from the Seronera airstrip, most of a day with game viewing, so flying in saves that day. After the crossings the herds turn south: by October and November they usually reach the east of the park, where cheetahs hunt on the Namiri Plains, and with the short rains they move back through Lobo and the centre."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Choosing a camp",
       "paragraphs": [
-        "Most camps inside the park are full board, usually with game drives either included or booked separately, and they come in two kinds. Permanent camps stay put, which suits the Seronera valley, where game is there all year. Mobile camps, with nine to twelve tents, move two or three times a year to stay beside the herds, so you pay for the area and the season as much as for the tent. Check where a camp is on your dates: Ndutu Under Canvas, for example, sits on the southern plains from December to March and in the north from August to November.",
-        "Published double-room rates run from USD 260 a night at a small mobile camp in the central Serengeti to well over USD 1,000 at the northern camps in the crossing season. Rates are listed per room or per person sharing and change by season, and park fees and a nightly concession fee normally sit on top unless your package includes them. A safari package from Arusha bundles the camp, driver-guide and fees; our [safari guide](tanzania/safari-tanzania) explains shared and private vehicles and what each fee covers.",
-        "If you are choosing a camp for a trip that starts in Arusha, the [where to stay guide](tanzania/where-to-stay-tanzania) compares camps and lodges across the northern circuit, including the crater rim."
+        "Most camps inside the park are full board, with game drives either in the rate or booked as a game package. Some stand in one place all year; others are mobile and move with the herds, so book a mobile camp by where it stands in your month rather than by its name. Nasikia's mobile camp, for example, stands near Ndutu from December to March and near Kogatende from June to October.",
+        "Published double-room rates run from USD 260 a night at Serengeti Osupuko Camp in November and early December to USD 2,300 at Dunia Camp in June to September, with the fully inclusive river lodge in the western corridor above that. Park and concession fees come on top of most camp rates. For camps on the rest of the circuit, the crater rim included, see our [where to stay guide](tanzania/where-to-stay-tanzania)."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "By road from Arusha through the Ngorongoro Conservation Area",
       "paragraphs": [
-        "The Serengeti cannot comfortably be done in a day from Arusha. One self-drive operator lists the legs: 140 km from Arusha to Karatu in about three and a half hours, 15 km to the Ngorongoro Conservation Area gate in about 30 minutes, 15 km to the crater rim in about an hour, 85 km on to Naabi Hill Gate, the main entrance from the south-east, in two to three hours, and 60 km from the gate to Seronera in about an hour. The same operator puts the return from Seronera to Arusha at nine to ten hours and advises against doing it in a day. Karatu has the last fuel station before the park.",
-        "The road crosses the Ngorongoro Conservation Area, so the conservation fee is charged on the way through, in each direction, on top of the Serengeti fee. Most itineraries break the journey with a night near the crater and a descent into it, which turns the drive into a sight rather than a transfer: the [Ngorongoro Crater guide](tanzania/ngorongoro-crater) covers the rim, the fee and the descent. Other entrances are Ndabaka Gate in the west and Klein's Gate in the north-east."
+        "By road it is about 306 km from Arusha to Seronera, a full day with game viewing and about 7 hours of driving, so the Serengeti cannot comfortably be a day trip. The road passes the entrance to Lake Manyara National Park, climbs the Rift Valley escarpment through farmland to the Ngorongoro Conservation Area and drops onto the plains past Olduvai Gorge, where early humans lived about two million years ago, before entering the park at Naabi Hill Gate. The other entrances are Ndabaka Gate in the west and Klein's Gate in the north-east.",
+        "Vehicles that drive through the Conservation Area pay its fee for the crossing. Most itineraries break the journey with a night near the crater and a descent into it, which turns the drive into a sight rather than a transfer: the [Ngorongoro Crater guide](tanzania/ngorongoro-crater) covers the rim and the descent. Camp meals come with a full-board rate, so the meals worth planning are lunch near Karatu on the way in and dinner in Arusha."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Flying in, and flying out to Zanzibar",
       "paragraphs": [
-        "Scheduled safari flights save a day of driving each way and land at airstrips close to the camps; Seronera serves the centre and Kogatende the north. Flightlink's safari fare table, valid to 28 February 2027, lists Arusha to Seronera at USD 120 one way, Seronera to Arusha at USD 210, Seronera to Kilimanjaro at USD 220 and Seronera to Zanzibar at USD 395. From Kogatende it lists Arusha at USD 295 and Zanzibar at USD 480. Fares are net, children aged two to 11 pay 90%, and baggage is one soft-sided bag of 20 kg including hand baggage; hard-shell and wheeled cases are not carried. Coastal Aviation also flies to the Serengeti, with a 15 kg total allowance including hand baggage and an airport and safety tax of USD 15 from government airstrips and USD 5 from bush strips.",
-        "A flight pairs well with the road: drive in through the crater on the way up and fly out from Seronera to Arusha or straight on to Zanzibar, which skips the second long drive. The [transport guide](tanzania/transport-tanzania) compares the flight, road and rail options across the country."
+        "Flightlink's schedule for 15 July 2026 to 28 February 2027 has direct flights from Arusha to the Seronera airstrip at 07:00, 10:00 and 13:00, arriving an hour later, with onward flights to Kogatende, Grumeti, Ndutu and the other Serengeti airstrips; the direct flights back from Seronera leave at 08:30, 11:30 and 14:30. Operators book these seats: the airline's agent fare sheet for the same period lists USD 120 one way from Arusha to Seronera and USD 210 from Seronera back to Arusha, before any operator mark-up.",
+        "Pack soft: the allowance is one soft-sided bag of 20 kg, hand baggage included, and hard-shell and wheeled cases are not carried; if your operator books Coastal Aviation instead, its allowance is 15 kg in total. A flight pairs well with the road: drive in through the crater and fly out from Seronera to Arusha, or straight on to Zanzibar (USD 395 one way on the same agent sheet, before mark-up), which skips the second long drive. The [transport guide](tanzania/transport-tanzania) compares the flight, road and ferry options across the country."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "A balloon flight over the plains",
       "paragraphs": [
-        "Serengeti Balloon Safaris lists a flight of about one hour in a shared balloon at USD 599 per person, with a champagne toast on landing and a cooked bush breakfast under an acacia tree. It returns guests to their driver-guide at the Seronera Visitor Centre at about 09:45. Park entry fees are not included, and are normally part of the operator's package. It flies over the central Serengeti all year and over other areas for part of the year, so book it for the area where you sleep the night before. The company refunds in full or offers the next day if it cancels for weather."
+        "A balloon flight lasts about one hour in a shared balloon and costs USD 599 per person at Serengeti Balloon Safaris, with a champagne toast on landing and a cooked bush breakfast under an acacia tree. From the basket you see the scale of the plains and, with luck, herds of wildlife below the 360-degree horizon. The flight returns guests to their driver-guide at the Seronera Visitor Centre at about 09:45. Park entry fees are not included, and are normally part of the operator's package. The company flies over the central Serengeti all year and over other areas for part of the year, so book it for the area where you sleep the night before. If it cancels for weather it refunds in full or offers the next day."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "Fees, park rules and staying safe",
       "paragraphs": [
-        "Operators list the 2026 Serengeti fee for a non-resident adult at USD 82.60 per 24 hours including 18% VAT, running from the time you enter. The park authority's last published tariff, for July 2023 to June 2024, gives the same amounts before VAT: USD 70 in the peak season from 16 May to 14 March and USD 60 from 15 March to 15 May. Children aged 5 to 15 pay USD 20 before VAT in that tariff, and under-fives are free. A nightly concession fee applies when you sleep inside the park (one central camp lists USD 71 per adult per night including VAT), and licensed operators pay the park fees in advance and include them in packages, so you rarely pay at the gate.",
-        "Drive only between 06:00 and 18:00, keep to the 50 km/h limit and stay on the authorised tracks; leaving them risks a fine or prosecution. Stay in the vehicle except at designated stops, and keep back from the animals. Wild animals often venture into camps, so after dark ask staff to escort you between your tent and the dining area. Walks organised by camps go with an armed park ranger.",
-        "Malaria risk is high across Tanzania below 1,800 m, which includes the park's camps; the [health and safety guide](tanzania/health-and-safety-tanzania) covers tablets and the government advisories. Book through a licensed operator rather than from a tout at the airport or in town."
+        "A non-resident adult pays USD 82.60 per 24 hours in the Serengeti, VAT included, counted from the time of entry; the fee is less from 15 March to 15 May. These are TANAPA's published tariff rates, in force since July 2023, plus 18% VAT. Children aged 5 to 15 pay USD 23.60 and under-fives are free. For Ndutu and the drive through the Ngorongoro Conservation Area, operators list that area's fee at USD 70.80 per adult per 24 hours, VAT included. Lodges and camps inside the park add a concession fee per person per night, and our [safari guide](tanzania/safari-tanzania) gives the amounts by season.",
+        "Follow your driver-guide and the park wardens: leave the vehicle only when they say it is safe, and keep back from the animals. Wild animals often venture into camps, so do not walk around after dark without a staff escort. Walks organised by camps go with an armed park ranger.",
+        "Malaria risk is high in all areas of Tanzania below 1,800 m; the [health and safety guide](tanzania/health-and-safety-tanzania) covers tablets and the government advisories. Book through a reputable operator rather than from a tout at the airport or in town."
       ],
       "asOf": "2026-12-01"
     },
     {
       "title": "How many nights",
       "paragraphs": [
-        "Two nights is the minimum for a first visit: one full day of game drives plus the morning and afternoon on either side. Three nights lets you add the balloon or a second area. Moving between areas costs hours on dirt tracks, so unless you are timing a crossing, stay in one area. On the six-night northern circuit in our [seven-day itinerary](tanzania/tanzania-7-days), two nights are given to the Serengeti, between Tarangire and the Ngorongoro Crater."
+        "Two nights is the minimum for a first visit: one full day of game drives plus the afternoon and morning on either side. Three nights let you add the balloon, a second area or the patience a river crossing needs. Moving between areas costs hours on dirt tracks, so unless you are following the herds, stay in one area. On the six-night northern circuit in our [seven-day itinerary](tanzania/tanzania-7-days), two nights are given to the Serengeti, between Tarangire and the Ngorongoro Crater."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "What a Serengeti safari costs",
+      "paragraphs": [
+        "| Trip for two adults | Per person | For two | For two with flights from London |\n|---|---|---|---|\n| Road circuit: private 5 days with 2 nights in the central Serengeti | about USD 2,470 | about USD 4,950 | about USD 7,450 |\n| Mara River crossings: 3 nights near Kogatende in August, flying from Arusha | from about USD 3,610 | from about USD 7,220 | from about USD 9,720 |\n| Calving: 3 nights at Ndutu in February, flying from Arusha | from about USD 3,570 | from about USD 7,140 | from about USD 9,640 |",
+        "The road circuit is KLA Adventures' private five-day safari for two at USD 1,905 per person in 2027, the same in every month. Its price includes non-resident park fees, accommodation, the driver-guide and vehicle, airport transfers, a crater game drive, and the meals and drinks listed; it leaves out extra nights, tips and personal items. Its Serengeti nights are at Serengeti Classic View Camp, a mid-range tented camp in the central Serengeti. Add the night in Arusha before you set off (Kahawa House at about USD 310 with breakfast, plus USD 20 per person for dinner: about USD 350), tips at the operator's guideline of USD 15 per person per day (USD 150), visas at USD 50 per person and the compulsory inbound insurance at USD 44 per adult (USD 188) and a 10% buffer, and the trip comes to about USD 4,950 for two. That is about USD 2,470 per person. The listing names park fees as included; make sure the quote names the crater service fee, the Conservation Area fees and the concession fee.",
+        "The two fly-in trips are the ones this guide's herd sections describe: three nights in the same mobile camp in each season, at its 2027 rack rate, with the camp's shared game drives. The flight line is a floor: it uses the airline's agent fares, valid to 28 February 2027, and operators sell these seats with their own mark-up, so each total is a starting point for an operator's quote.",
+        "| Item, two adults | Kogatende, August 2027 | Ndutu, February 2027 |\n|---|---|---|\n| Nasikia Mobile Migration Camp, 3 nights on its game package (full board, shared game drives, airstrip transfers), USD 575 per person a night | USD 3,450 | USD 3,450 |\n| House drinks, USD 50 per person a night | USD 300 | USD 300 |\n| Park or Conservation Area fee for three 24-hour periods, and the nightly concession fee | USD 920 | USD 850 |\n| One night in Arusha before the flight, room with breakfast and dinner | about USD 350 | about USD 350 |\n| Private transfers at USD 60 per person each way: Kilimanjaro airport to an Arusha hotel, the hotel to Arusha Airport, and after the flight back, Arusha Airport to Arusha and on to Kilimanjaro airport | USD 480 | USD 480 |\n| Tips, USD 15 per person per day for four days | USD 120 | USD 120 |\n| Visas, USD 50 per person, and the compulsory inbound insurance, USD 44 per adult | USD 188 | USD 188 |\n| Extras and buffer, 10% | USD 580 | USD 570 |\n| On the ground | about USD 6,390 | about USD 6,310 |\n| Flights from Arusha to the camp's airstrip and back, at least USD 415 per person (USD 120 out and USD 295 back) before the operator's mark-up | at least USD 830 | at least USD 830 |\n| Total before the flight mark-up | from about USD 7,220 | from about USD 7,140 |",
+        "Tips use USD 15 per person per day, the top of the USD 10 to 15 that safari operators give as their guidelines. The Arusha room is Kahawa House at about USD 310 with breakfast, its rate for June to October and from mid-December. Its rate leaves out local taxes, and in all three budgets the 10% buffer is there to cover them, with a local SIM card and small purchases. US citizens take the USD 100 multiple-entry visa instead, which adds USD 100 for two; the [entry guide](tanzania/entry-tanzania) explains both.",
+        "A return economy flight from London to Kilimanjaro is about USD 900 to 1,600 per person (about GBP 700 to 1,200); the last column of the first table uses USD 1,250 each."
       ],
       "asOf": "2026-12-01"
     }
@@ -122,23 +135,19 @@
   "faqs": [
     {
       "q": "When is the best month to see the migration?",
-      "a": "It depends on what you want to see. Calving is in February around Ndutu, the Grumeti crossings come in June and early July, and the Mara River crossings are at their peak in August and September in the north. The timing moves by two to four weeks each year."
+      "a": "It depends on what you want to see. Calving peaks in February around Ndutu, the herds reach the Grumeti in June and early July, and the Mara River crossings run from July to October in the north. The exact timing varies from year to year with the rains."
     },
     {
       "q": "Can I see the herds from Seronera?",
-      "a": "Sometimes. Herds pass the central Serengeti in April and again in November, but Seronera's reliable draw is the resident big cats, which stay all year."
+      "a": "Sometimes. Herds pass the central Serengeti in April and May and again in November, but Seronera's reliable draw is the resident big cats, which stay all year."
     },
     {
       "q": "Is it worth flying instead of driving from Arusha?",
-      "a": "A one-way flight to Seronera costs USD 120 in the current Flightlink fare table and saves most of a day. The drive is worth keeping on one leg because it passes through the Ngorongoro Conservation Area and the crater rim."
+      "a": "On a short trip, yes: a flight replaces a full day on the road to Seronera, and even more to Kogatende or Grumeti. Keep the drive for one leg if you want the crater rim and Olduvai Gorge on the way."
     },
     {
-      "q": "How much is a balloon flight?",
-      "a": "The operator lists USD 599 per person in a shared balloon, including a champagne toast and a bush breakfast. Park fees are extra."
-    },
-    {
-      "q": "Can I drive myself in the Serengeti?",
-      "a": "Self-drive is possible, between 06:00 and 18:00 and with a 50 km/h limit, but most visitors travel with a driver-guide who knows where the herds and cats are."
+      "q": "Can children come on a Serengeti safari?",
+      "a": "Yes. Under-fives enter the park free and children aged 5 to 15 pay a reduced fee. Camps set their own rules: Nasikia's camps charge children aged 5 to 11 half the adult rate and do not let a child under 12 sleep in a tent without someone aged 12 or over."
     }
   ],
   "airport": {
@@ -146,7 +155,7 @@
     "name": "Kilimanjaro International Airport",
     "address": "Kilimanjaro International Airport, Tanzania",
     "mode": "gateway",
-    "onward": "Safari flights to the Serengeti airstrips are listed from Arusha, so allow a night in Arusha before or after the park.",
+    "onward": "Safari flights to the Serengeti airstrips leave from Arusha Airport, so allow a night in Arusha before the flight in.",
     "alternative": {
       "iata": "ARK",
       "name": "Arusha Airport",
@@ -166,49 +175,37 @@
     {
       "label": "Frankfurt Zoological Society, Serengeti National Park",
       "url": "https://www.serengeti.org",
-      "supports": "Size of about 15,000 square kilometres, migration of over two million wildebeest, zebra and gazelle, elephants, wild dogs, leopards, cheetahs, black rhinos, ranger operations from park headquarters in Seronera, Moru Kopjes.",
+      "supports": "Size of about 15,000 square kilometres, migration of over two million wildebeest, zebra and gazelle, elephants, wild dogs, leopards, cheetahs, black rhinos, park headquarters at Seronera, Moru Kopjes rhino rangers.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Wikipedia, Serengeti National Park",
-      "url": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
-      "supports": "UNESCO World Heritage listing in 1981; baboons and monkeys in the gallery forests of the Grumeti River.",
+      "label": "UNESCO World Heritage Centre, Serengeti National Park",
+      "url": "https://whc.unesco.org/en/list/156",
+      "supports": "World Heritage property of about 1.5 million hectares of savannah: flat, treeless short-grass plains dotted with kopjes, rivers and woodlands, with the Mara the only river flowing all year; migrating wildebeest, gazelles and zebras and threatened species including black rhinoceros, elephant, wild dog and cheetah.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Africa Geographic, Serengeti month by month",
-      "url": "https://travel.africageographic.com/destinations/tanzania/northern-circuit/serengeti-national-park/serengeti-month-by-month-guide",
-      "supports": "Migration position by month, calving around Ndutu in February, Grumeti and Mara River crossing months, timing varying by two to four weeks, long and short rains, April rainfall.",
+      "label": "National Geographic, How to plan a trip to see Africa's Great Migration",
+      "url": "https://www.nationalgeographic.com/travel/article/how-to-plan-a-trip-to-see-africas-great-migration",
+      "supports": "Herds following the rains on a circular route across the Serengeti and Kenya's Maasai Mara; calving in the south with some 500,000 calves in February; herds moving north from April through the Moru Kopjes and Seronera, the Western Corridor and Grumeti River by June, towards the Maasai Mara between July and August across the Mara River; crossing back into Tanzania by October; lodges and camps often booked a year or more ahead in the peak months.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "National Geographic, How to plan your first visit to Serengeti National Park",
       "url": "https://www.nationalgeographic.com/travel/article/serengeti-national-park-tanzania",
-      "supports": "Kopjes, Naabi Hill Gate as the main overland entrance with Ndabaka and Klein's gates, the Naabi kopje walk and Moru Kopjes guided climb, Kogatende for crossings in August and September, eastern plains in October and November, Ndutu from December to March, guided walks with a TANAPA ranger.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "National Parks Africa, Serengeti",
-      "url": "https://www.nationalparks.africa/?p=3839",
-      "supports": "Three sections of the park, altitude, driving hours 06:00 to 18:00, 50 km/h limit, authorised tracks only, stopping only at designated areas, visitor centre walking path.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Roadtrip Africa, Serengeti National Park",
-      "url": "https://www.roadtripafrica.com/tanzania/travel-guide/serengeti-national-park",
-      "supports": "Driving legs and times from Arusha to Seronera, Seronera to Lobo 80 km in about two hours, return time, fuel at Karatu, self-drive and Ndutu convenient from Arusha, crocodile-rich Grumeti River.",
+      "supports": "Kopjes as granite stacks holding water and natural viewpoints, most seen only from vehicles, the Naabi kopje walk and the guided climb of the Moru Kopjes south of Seronera, Naabi Hill Gate as the main overland entrance with Ndabaka (west) and Klein's (north-east) gates, Seronera as the busiest airstrip with Kogatende, Grumeti and Ndutu, April and May the rainiest, muddiest months most visitors avoid; Kogatende as the base for crossings peaking in August and September, the eastern Namiri Plains in October and November, Ndutu from December to March with February and March best for predators and newborns, guided walks with an armed TANAPA ranger, balloon views.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Tanzania National Parks, Tariffs 2023/2024 (PDF)",
       "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
-      "supports": "Serengeti conservation fee USD 70 (16 May to 14 March) and USD 60 (15 March to 15 May) before VAT, children 5 to 15 USD 20, under 5 free, day-trip and sleep-over permits.",
+      "supports": "Serengeti conservation fee of USD 70 net per adult per day in the peak season and USD 60 from 15 March to 15 May, plus the tariff's stated 18% VAT (USD 82.60 and USD 70.80), children aged 5 to 15 USD 20 net, under-fives free, concession fees for nights inside the park, sleep-over permit valid 24 hours.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
       "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-      "supports": "2026 non-resident adult fee of USD 82.60 per 24 hours including 18% VAT, Ngorongoro Conservation Area fee also charged on the drive through, operators paying fees in advance, nightly concession fee.",
+      "supports": "This operator's 2026 Ngorongoro Conservation Area fee of USD 70.80 per adult per 24 hours including 18% VAT, charged also when driving through to the Serengeti.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -226,7 +223,7 @@
     {
       "label": "Flightlink, Safari schedules and fares",
       "url": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
-      "supports": "One-way net fares from Arusha, Seronera and Kogatende valid to 28 February 2027, child fare 90%, one soft-sided 20 kg bag.",
+      "supports": "Agent net one-way fares valid to 28 February 2027: Arusha to Seronera and to the other Serengeti airstrips (Grumeti, Kogatende, Fort Ikoma, Ndutu, Sasakwa, Lobo) USD 120, Seronera to Arusha USD 210, Kogatende and the other Serengeti airstrips to Arusha USD 295, Seronera to Zanzibar USD 395; one soft-sided 20 kg bag including hand baggage, no hard-shell or trolley bags.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -236,21 +233,9 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Coastal Aviation, Taxes and fares",
-      "url": "https://coastal.co.tz/en/taxes-and-fares",
-      "supports": "Airport and safety tax of USD 15 from government airstrips and USD 5 from private and bush airstrips.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Coastal Aviation, Destinations",
-      "url": "https://coastal.co.tz/en/destinations",
-      "supports": "Serengeti among the destinations served.",
-      "checkedOn": "2026-12-01"
-    },
-    {
       "label": "UK FCDO, Tanzania safety and security",
       "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-      "supports": "Follow park regulations and wardens' advice, use reputable operators and avoid touts, park roads can become impassable after heavy rain and may need four-wheel drive.",
+      "supports": "Rainy seasons generally from the end of March to May and from October to mid-December; follow park regulations and wardens' advice, use reputable operators and avoid touts, park roads can become hazardous or impassable after heavy rain and may need four-wheel drive.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -266,51 +251,189 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Tanzania Association of Tour Operators, members",
-      "url": "https://tatotz.org/members/",
-      "supports": "List of licensed tour operators.",
-      "checkedOn": "2026-12-01"
-    },
-    {
       "label": "African Spice Safaris, Serengeti Osupuko Camp rates",
       "url": "https://africanspicesafaris.com/tour/serengeti-osupuko-camp-tanzania/",
-      "supports": "Five-tent mobile camp on the Rongai Hills about 28 km from Seronera, double room USD 260 from 1 November to 15 December 2026 and USD 320 from 16 December, full board, park fees excluded. Supports this business's rates only.",
+      "supports": "This camp's rates: mobile camp on the Rongai Hills overlooking the Seronera valley, double room USD 260 from 1 November to 15 December 2026 and USD 320 from June to October and from 16 December, full board, park fees excluded.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "African Spice Safaris, Kati Kati Tented Camp rates",
       "url": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
-      "supports": "Kati Kati central Serengeti, double room USD 390 from 1 November to 15 December 2026 and USD 430 from 16 December, full board, open all year except April, special camping (conservation) fee USD 71 per adult per night including VAT. Supports this business's rates only.",
+      "supports": "This camp's rates: Kati Kati mobile camp in the central Serengeti, double room USD 390 from 1 November to 15 December 2026 and USD 430 from 16 December to 31 March and in June-October, full board, open all year except April, park and concession fees extra.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "African Spice Safaris, Dunia Camp rates",
       "url": "https://africanspicesafaris.com/tour/dunia-camp-serengeti-national-park-tanzania/",
-      "supports": "Dunia Camp rates and inclusions, USD 1,740 for two sharing from 1 October to 19 December 2026, full board, house drinks, game drives and airstrip transfers. Supports this business's rates only.",
+      "supports": "This camp's rates: Dunia Camp in the Moru area, USD 1,740 double from 1 October to 19 December 2026 and January-March 2027, USD 2,300 June-September, full board with drinks, game drives and airstrip transfers.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "African Spice Safaris, Ndutu Under Canvas rates",
-      "url": "https://africanspicesafaris.com/tour/ndutu-under-canvas-tented-camp-serengeti-tanzania/",
-      "supports": "Mobile camp with ten tents on the southern plains from December to March, the east corridor from June to July and the north from August to November, double room USD 850 from 1 June to 31 December 2026, closed in April and May. Supports this business's rates only.",
+      "label": "OpenStreetMap routing, road distances",
+      "url": "https://router.project-osrm.org/",
+      "supports": "Road distance from Arusha to the Seronera airstrip of about 306 km.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "African Spice Safaris, Lemala Mara Tented Camp rates",
-      "url": "https://africanspicesafaris.com/tour/lemala-mara-tented-camp-serengeti-tanzania/",
-      "supports": "Mobile camp in northern Serengeti near the Mara River from June to October, Kogatende airstrip 25 minutes away, double room USD 1,600 from 1 July to 30 September 2026 and USD 1,100 in October. Supports this business's rates only.",
+      "label": "Ol Mesera African Restaurant, menu (PDF)",
+      "url": "https://olmeserarestaurant.com/wp-content/uploads/2025/12/Olmesera_Menu-2025.pdf",
+      "supports": "Ol Mesera's prices in TSH including VAT: nyama choma (beef short rib) TZS 36,000, ugali TZS 5,000, supu ya mbuzi (meat and coriander broth, listed as a starter) TZS 14,000.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ol Mesera African Restaurant, home page",
+      "url": "https://olmeserarestaurant.com/",
+      "supports": "Ol Mesera's location at Kibaoni near Karatu on the route to Ngorongoro Crater and the Serengeti.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikivoyage, Serengeti National Park",
+      "url": "https://en.wikivoyage.org/wiki/Serengeti_National_Park",
+      "supports": "Early humans at Olduvai Gorge about two million years ago; the road from Arusha past the Lake Manyara gate and the Rift Valley escarpment through the Conservation Area, past Olduvai Gorge and in at Naabi Hill Gate; herds from December on the grass steppe between Olduvai, Gol, Naabi and Lagarja; Seronera's dense track network, the Seronera River and kopjes holding wildlife through the year, gallery forests, kopjes and waterholes with leopards and cheetahs; Moru Kopjes with cliff-dwelling species; the western Serengeti migration and wildebeest rut, the Grumeti crocodiles largest at Kirawira where the river does not dry up, hippos, birds and black-and-white colobus, the Ndabaka plains; the Kirawira airstrip in the Western Corridor.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SafariBookings, KLA Adventures, 5-Day Midrange Tarangire Serengeti Ngorongoro & Manyara (rates)",
+      "url": "https://www.safaribookings.com/rates/t113438",
+      "supports": "This operator's private five-day circuit at USD 1,905 per person for two travellers in 2026 and 2027, including non-resident park fees, accommodation, driver-guide and transport, airport transfers, meals and drinks as listed, and excluding extra nights, tips (tipping guideline USD 15 per person per day) and personal items.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris, Kahawa House Arusha rates",
+      "url": "https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/",
+      "supports": "This guesthouse's rates: Kahawa House double room with breakfast USD 300 from 1 November to 15 December 2026 and USD 310 in June-October and from 16 December, taxes excluded; dinner USD 20 per person.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Flightlink, Flight schedules (15 July 2026 to 28 February 2027)",
+      "url": "https://www.flightlink.co.tz/documents/flight-schedules",
+      "supports": "Arusha to Seronera direct at 07:00, 10:00 and 13:00, arriving 08:00, 11:00 and 14:00; Arusha to the other Serengeti airstrips via Seronera; Seronera to Arusha direct at 08:30, 11:30 and 14:30; valid 15 July 2026 to 28 February 2027.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Nasikia Camps, Rack rates 2027 (PDF)",
+      "url": "https://atta.travel/static/a813d6b4-3dc0-4ecf-bcd8d82357ba158d/Nasikia-Camps-Rack-Rates-2027.pdf",
+      "supports": "The camp company's own rates: Nasikia Mobile Migration Camp at Small Marsh, Ndutu (December to March, Ndutu airstrip about 20 minutes) and at Kogatende (June to October, airstrip about 45 minutes): USD 465 per person sharing full board and USD 575 game package (shared scheduled game drives, return airstrip transfers) on 1 January-31 March, 1 June-31 October and 1-31 December 2027, closed April, May and November; house drinks USD 50 per person per night. Kaskaz Mara Camp at Nyamalumbwa, northern Serengeti (Kogatende about 45 minutes): USD 820 per person sharing full board 1 July-31 October 2027, USD 400 on 1 January-30 June and 1 November-19 December. Park, Conservation Area and concession fees the camps add for 2026/27; child rates and the rule that no child under 12 stays alone in a tent.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Siyabona Africa, Grumeti Serengeti River Lodge prices",
+      "url": "https://www.siyabona.com/pricing_east-africa-grumeti-river-camp.html",
+      "supports": "This agent's price for one lodge: Grumeti Serengeti River Lodge in the western Serengeti, from USD 2,990 per person sharing, 16 May-31 August 2027, fully inclusive.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SafariBookings, KLA Adventures, 5-Day Midrange Tarangire Serengeti Ngorongoro & Manyara (itinerary)",
+      "url": "https://www.safaribookings.com/tours/t113438",
+      "supports": "This tour's accommodation: Farm of Dreams Lodge and Serengeti Classic View Camp, a mid-range tented camp in the central Serengeti.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap directions, Seronera airstrip to Kogatende airstrip",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-2.4580%2C34.8208%3B-1.5688%2C34.8872",
+      "supports": "Road distance from the Seronera airstrip to the Kogatende airstrip of about 137 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap directions, Seronera airstrip to Grumeti (Kirawira) airstrip",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-2.4580%2C34.8208%3B-2.1612%2C34.2260",
+      "supports": "Road distance from the Seronera airstrip to the Grumeti (Kirawira) airstrip of about 92 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap directions, Arusha to the Ndutu airstrip",
+      "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.3869%2C36.6830%3B-3.0279%2C34.9915",
+      "supports": "Road distance from Arusha to the Ndutu airstrip of about 260 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cheapflights, flights from London to Mount Kilimanjaro",
+      "url": "https://www.cheapflights.co.uk/flights/Kilimanjaro/London",
+      "supports": "Monthly average London to Kilimanjaro return fares from about GBP 690 to GBP 1,210; a comparison site, not an airline.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Serengeti National Park",
+      "url": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
+      "supports": "The park bordered to the north by Kenya, where it is continuous with the Maasai Mara; the northern Serengeti dominated by open woodland and hills from Seronera to the Mara River, remote and relatively inaccessible; monkeys in the gallery forests of the Grumeti River. The migration passing through the western corridor from May to July.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wikipedia, Lake Ndutu",
+      "url": "https://en.wikipedia.org/wiki/Lake_Ndutu",
+      "supports": "Lake Ndutu, also called Lake Lagarja, a small seasonal soda lake in the southern Serengeti that can dry out completely, next to Lake Masek, surrounded by short-grass plains and the Ndutu woodlands, a calving ground; flamingos on the lake.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Northern Tanzania gazetteer (ntz.info), Moru Kopjes",
+      "url": "https://ntz.info/gen/n00813.html",
+      "supports": "Cave paintings in the Moru Kopjes of shields, elephants and abstract lines in the colours of Maasai shields (white, yellow, black and red), quoting Peter Matthiessen, The Tree Where Man Was Born.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Jaynevy Tours, airport transfers",
+      "url": "https://www.jaynevytours.com/kilimanjaro-airport-pickup.html",
+      "supports": "This operator's private transfers at USD 60 per person each way between Kilimanjaro airport and Arusha, and between Arusha Airport and Arusha hotels.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris, Ndutu Safari Lodge rates",
+      "url": "https://africanspicesafaris.com/tour/ndutu-safari-lodge-ngorongoro-crater/",
+      "supports": "This lodge's rates: Ndutu Safari Lodge under giant acacias by Lake Ndutu in the Ngorongoro Conservation Area, USD 700 double full board January-March and from 16 December, USD 520 from 1 April to 15 December 2026, concession fee extra.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "African Spice Safaris, Lake Masek Tented Camp rates",
+      "url": "https://africanspicesafaris.com/tour/lake-masek-tented-camp-ndutu-serengeti-tanzania/",
+      "supports": "This camp's rates: Lake Masek Tented Camp on the shore of Lake Masek, USD 920 double full board with drinks from 1 December to 31 March, USD 500 April-November.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Embassy of Tanzania, Washington, Visa information",
+      "url": "https://www.us.tzembassy.go.tz/services/category/visa-information",
+      "supports": "Ordinary visa USD 50, USA USD 100.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Insurance Corporation of Tanzania, Inbound Travel Insurance",
+      "url": "https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7",
+      "supports": "Compulsory inbound travel insurance for foreign visitors at USD 44 per person.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "NASA Earth Observatory, Circling the Serengeti",
+      "url": "https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/",
+      "supports": "Herds in the northern Serengeti by June or July; the Mara the only river flowing all year through the park; many visitors from July to October for the river crossings; the exact timing and places of the migration vary from year to year with the dry season and the rains.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kelly's Lounge, menu",
+      "url": "https://www.kellyslounge.com/menu.php",
+      "supports": "This lounge's location in Sakina kwa Iddi, Arusha, opening Wednesday to Sunday from 17:00, and its prices: beef mshikaki TZS 2,000, beef pilau with kachumbari TZS 7,000.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SafariBookings, Akondo Adventures, 5-Day Epic Safari (rates)",
+      "url": "https://www.safaribookings.com/rates/t89551",
+      "supports": "This operator's tipping guideline of USD 10 per person per day.",
       "checkedOn": "2026-12-01"
     }
   ],
   "review": {
     "status": "drafted",
     "notes": [
-      "UNESCO (whc.unesco.org) returned a bot wall and the TANAPA park pages are script-rendered or 404, so the World Heritage listing rests on Wikipedia and the park description on the Frankfurt Zoological Society page. The TANAPA tariff PDF is the 2023/24 tariff (expired 30 June 2024); the 2026 USD 82.60 equals USD 70 x 1.18 VAT but no 2026/27 official document could be read. Concession fee per night is not published on any readable official page.",
-      "Migration months rest on Africa Geographic and National Geographic (editorial pages); no official TANAPA migration page was readable. Driving legs rest on one self-drive operator (Roadtrip Africa); gate hours, speed limit and track rules rest on nationalparks.africa, a private site. Ndabaka and Klein's gates come from National Geographic.",
-      "Flightlink fares are net agent fares read from a PDF image by the fact agent (Seronera to Arusha USD 210 vs Arusha to Seronera USD 120 as printed). Coastal's timetable and fares PDFs no longer load, so no Coastal schedule or fare is given.",
-      "Balloon price is the operator's booking page figure; the same site gives two different seasonal windows for the north, so the text says only 'other areas for part of the year'.",
-      "Camp rates come from operator rate tables on African Spice Safaris (a business page) and are dated 2026; mobile camps move, so area and dates must be matched at booking. No budget band under USD 390 was found for the Serengeti.",
-      "Camp names and rates follow .work/facts/hotels.md for the Seronera area (Osupuko, Kati Kati, Dunia); Ndutu Under Canvas and Lemala Mara are not in that file and come from their operator rate pages."
+      "TANAPA fee wording: VAT-inclusive USD 82.60 (peak) and USD 70.80 (15 March to 15 May) are the 2023/24 tariff net rates (USD 70, USD 60) x 1.18; the PDF expired 30 June 2024 and no 2026/27 official tariff could be read. Child fee USD 23.60 = USD 20 x 1.18. The NCA fee (USD 70.80) and its once-per-person transit rest on operator pages because the Ngorongoro authority lists no amounts on a readable page. Concession-fee amounts are in the safari guide only.",
+      "UNESCO page (read through WebFetch) states no inscription year, so none is given. Park rules (hours, speed limit, off-road) were dropped because only private sites state them; the text keeps the FCDO and Canada advice. TANAPA park pages are script-rendered or 404.",
+      "Migration months rest on National Geographic and Africa Geographic; Seronera and Olduvai description and the route past Olduvai on Wikivoyage (community guide); the road distance 306 km is the OSRM figure shared with the transport guide, and no drive time is given (Wikivoyage says 325 km and about eight hours; where-to-stay says 320 km).",
+      "Cost model (r4): two fly-in trips at Nasikia Mobile Migration Camp's 2027 game package (USD 575 pp x 2 x 3 = 3,450), house drinks 50 x 2 x 3 = 300; north fees 82.60 x 6 = 495.60 + Serengeti concession Jul-Sep 70.80 x 6 = 424.80 = 920.40; Ndutu NCA fee 70.80 x 6 + NCA concession 70.80 x 6 (Nasikia's fee table; safari-tanzania has no NCA concession) = 849.60; flights 120 + 295 = 415 pp net (Flightlink agent sheet, valid to 28 Feb 2027, so 'about' for August 2027) = 830; Kahawa about 310 (2026 rate for Jan-Mar and Jun-Oct) + dinner 40 = 350; tips 15 x 2 x 4 = 120. North 5,970.40 + 597.04 = 6,567.44 (pp 3,283.72); Ndutu 5,899.60 + 589.96 = 6,489.56 (pp 3,244.78). Circuit: KLA 3,810 (2027 price) + 350 + 150 = 4,310 + 431 = 4,741. London flight USD 1,250 pp as in tanzania-trip-cost (Cheapflights averages GBP 691-1,211 at USD 1.31).",
+      "Flightlink safari fares are agent net fares read from the PDF (Arusha to any Serengeti airstrip USD 120; back USD 210 from Seronera, USD 295 from the others). Flight time and departures from Flightlink's own timetable PDF (Arusha-Seronera direct 07:00-08:00, 10:00-11:00, 13:00-14:00). Coastal's PDFs no longer load, so no Coastal fare or time is given; Auric shows no readable fare.",
+      "Camp rates: Seronera trio from African Spice Safaris rate tables (match hotels.md and where-to-stay); Nasikia Mobile Migration Camp and Kaskaz Mara from the camp company's own 2027 rack-rate PDF (hosted by ATTA); Grumeti Serengeti River Lodge from Siyabona Africa's price list (no camp-own 2027 rate found; Kirawira Serena's AfricanMecca table marks every package column 'camp closed', so it was not used). Ndutu Under Canvas and Lemala Mara were dropped (their only rates were 2026 and outside the calving season). Balloon price is the operator's booking-page figure.",
+      "Food box (r4): Ol Mesera (nyama choma with ugali, supu ya mbuzi; two items, prices from its VAT-inclusive menu PDF) and Khan's BBQ (Wikivoyage Arusha). Mto wa Mbu and Cafe Bamboo dropped as not dishes at a named place; Kiti Moto (Wikivoyage, 2015 listing) not used as stale.",
+      "Rewrite r4 (2026-12-01): one consolidated pass after blind scores r1-r3. Fly-in cost models for the Kogatende crossings and Ndutu calving at 2027 rates replace the generic circuit as headline; circuit kept with its camp and 2027 price; international flight line added. Western corridor rebuilt (Wikivoyage, NG, OSM 92 km) with a named lodge. Fees aligned with safari-tanzania (concession amounts only there; NCA fee once, operator-listed); rain wording from best-time; Roadtrip Africa (Lobo 80 km, Naabi-Seronera hour, Karatu fuel) and ngorongorocratertanzania (transit once) dropped; 20 rain days, two-to-three-week calving, tent counts, visitor-centre path and Lobo distance cut; altitude now on tanzaniatourism.com (Tanzania Tourism Gateways, a private portal, labelled as such). Kopje description, mobile-camp caution, Ndutu closures and the booking lead time each stated once.",
+      "Round 5 (r4 blind 7.4, 2026-12-01): headline price is now the KLA road circuit, all-in, identical to safari-tanzania (3,810 + Arusha 340 + tips 150 + buffer 430 = 4,730; pp 2,365 shown as about 2,370). Fly-in totals are 'from about' with the net-fare flight floor on its own line (round 7). Ground: camp 3,450 + drinks 300 + fees 920.40/849.60 + Kahawa 310 + dinner 40 + three Jaynevy transfers 3 x 60 x 2 = 360 + tips 120 (money-tanzania's USD 10-15 range, top) = 5,500.40/5,429.60, buffer 550.04/542.96 = 6,050.44/5,972.56; + flights 830 = 6,880.44/6,802.56; + London 2,500. Jaynevy lists JRO-Arusha and ARK-Arusha hotel at USD 60 pp each way; the ARK-to-JRO leg is priced at its JRO-Arusha fare. SIM left outside (no readable operator price). tanzaniatourism.com dropped (round 8): altitude and serengit etymology cut; landscape now UNESCO and Wikipedia; Ndutu lakes from Wikipedia; Moru paintings from ntz.info (Matthiessen). Camp range and Seronera/Ndutu rates copied from hotels.md; Ndutu trio added around Nasikia. No mid-range western-corridor camp has a readable 2027 June rate (Kirawira's agent table marks packages 'camp closed'); s4 says to do it as a day drive from Seronera on a mid-range budget. Crossings written 'July to October' with first crossings mid or late July (best-time wording). Flight times attributed to Flightlink's schedule with validity, not in the answer box. Food box 4 items (Africafe coffee added as an Arusha speciality).",
+      "Round 5b (alignment with safari-tanzania round 7): road circuit 3,810 + Arusha 350 (room about 310 + 2 x 20) + tips 150 + visas and inbound insurance 188 = 4,498 + 450 = 4,948 (about 4,950, 2,480 pp); with crater 295 and NCA 4 x 70.80 = 283 'if not in the quote': 5,076 + 508 = 5,584 (about 5,590, 2,800 pp); London +2,500 = 7,450. Fly-in grounds + 188: north 5,688.40 + 568.84 = 6,257.24, Ndutu 5,617.60 + 561.76 = 6,179.36; + flight floor 830 = 7,087 / 7,009 (pp 3,544 / 3,505); + London = 9,587 / 9,509.",
+      "Round 11 alignment: one KLA total only (about USD 4,950 = 3,810 + 350 + 150 + 188 + 10% buffer 450, as safari-tanzania); the 'if not in the quote' USD 5,590 figure removed and replaced by the single fee-check sentence.",
+      "Round 6 (r5 blind 8.0, 2026-12-01): answer box now prices the herd trips it recommends (Kogatende August from about USD 7,220, Ndutu February from about USD 7,140, before the flight mark-up) with the KLA USD 4,950 circuit as the Seronera option; calving 'peaking in February'. Fly-in transfers re-priced from listed Jaynevy legs only: JRO-Arusha hotel, hotel-ARK, ARK-Arusha hotel, hotel-JRO = 4 x 60 x 2 = 480 (was 360 with an unlisted ARK-JRO leg); north 3,450 + 300 + 920.40 + 350 + 480 + 120 + 188 = 5,808.40 + 580.84 = 6,389.24 + 830 = 7,219.24 (pp 3,610; London +2,500 = 9,719); Ndutu 5,737.60 + 573.76 = 6,311.36 + 830 = 7,141.36 (pp 3,571; London 9,641). KLA per person 4,948 / 2 = 2,474, now 'about USD 2,470' (safari-tanzania still shows 2,480: request filed). Kahawa's page states 'taxes excluded' with no amount, so no tax line can be added; the 10% buffer is said to cover it. Tips: USD 15 (KLA guideline, its own price page) as the top of 10-15 (Akondo's USD 10 guideline). Food: Khan's BBQ and Africafe cut with Wikivoyage and Wikipedia Arusha; Kelly's Lounge mshikaki TZS 2,000 and beef pilau TZS 7,000 added from its menu. Ol Mesera's menu PDF returned 404 and its home page 403 on re-check this pass; prices kept from the copy read earlier today (VAT-inclusive menu), no workaround tried. Africa Geographic dropped (decision 4): herd timing on National Geographic and NASA, rains on FCDO (best-time's source); 'two to four weeks' and 'clockwise' cut; 'mid or late July' kept per fix-brief round 12 although no non-business source now states it (request filed). Flight paragraph split; 295/480/child fare cut from prose (295 explained in the budget row). Repetition: 15,000 km2 only in section 1, camp closures only in the table, 'following the rain' only in section 2. Kati Kati 16 December-31 March, Lake Masek note says drinks are included, andBeyond and 'rarely pay at the gate' cut, TATO, Coastal destinations and the Kuala Lumpur visa-fee page dropped (US embassy page gives both USD 50 and USD 100). Sources 40."
     ]
   },
   "photos": [
@@ -326,58 +449,93 @@
   "stayText": "Choose the camp for the area and month above: a camp in {places} puts the day's game drives close to where the herds are for your dates.",
   "hotelBases": [
     {
-      "name": "Seronera, central Serengeti",
+      "name": "Central Serengeti (Seronera area)",
       "address": "Seronera, Serengeti National Park, Tanzania",
-      "note": "Game all year and the nearest camps to the Seronera airstrip; the best base for resident big cats and for April and November herds.",
+      "note": "Game all year and the shortest transfers from the Seronera airstrip.",
       "hotels": [
         {
           "name": "Serengeti Osupuko Camp",
-          "address": "Rongai Hills, central Serengeti, Serengeti National Park, Tanzania",
+          "address": "Rongai Hills, central Serengeti, Tanzania",
           "band": "budget",
-          "note": "A five-tent mobile camp on the Rongai Hills, about 28 km from Seronera, overlooking the Seronera valley.",
-          "rate": "USD 260 for two sharing, full board, from 1 November to 15 December 2026; USD 320 from 16 December; park fees extra."
+          "note": "A mobile camp overlooking the Seronera valley at the lowest published rate.",
+          "rate": "USD 260 double, full board, 1 November-15 December 2026; USD 320 June-October and from 16 December; park fees extra (operator rate table)."
         },
         {
           "name": "Kati Kati Tented Camp",
-          "address": "Central Serengeti, Serengeti National Park, Tanzania",
+          "address": "Central Serengeti National Park, Tanzania",
           "band": "mid",
-          "note": "A small mobile tented camp with ten tents and bucket showers, open all year except April.",
-          "rate": "USD 390 for two sharing, full board, from 1 November to 15 December 2026; USD 430 from 16 December; camping fee USD 71 per adult per night extra."
+          "note": "A mobile tented camp in the central Serengeti, open all year except April.",
+          "rate": "USD 390 double, full board, 1 November-15 December 2026; USD 430 16 December-31 March and June-October; park and concession fees extra (operator rate table)."
         },
         {
           "name": "Dunia Camp",
-          "address": "Moru area, central Serengeti, Serengeti National Park, Tanzania",
+          "address": "Moru area, Serengeti National Park, Tanzania",
           "band": "upper",
-          "note": "An eight-tent camp near the Moru Kopjes, run by an all-women team, with game drives and airstrip transfers included.",
-          "rate": "USD 1,740 for two sharing, full board with house drinks, from 1 October to 19 December 2026; park fees extra."
+          "note": "A tented camp in the Moru area with game drives and airstrip transfers in the rate.",
+          "rate": "USD 1,740 double, full board with drinks and game drives, 1 October-19 December 2026 and January-March 2027; USD 2,300 June-September (operator rate table)."
         }
       ]
     },
     {
-      "name": "Ndutu, southern Serengeti",
+      "name": "Ndutu, southern plains",
       "address": "Ndutu, Ngorongoro Conservation Area, Tanzania",
-      "note": "For calving from December to March; most camps here close in April and May.",
+      "note": "The calving plains from December to March; Ndutu lies in the Ngorongoro Conservation Area, just outside the park.",
       "hotels": [
         {
-          "name": "Ndutu Under Canvas Tented Camp",
-          "address": "Southern Serengeti plains, Serengeti National Park, Tanzania",
+          "name": "Ndutu Safari Lodge",
+          "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
+          "band": "budget",
+          "note": "A lodge under giant acacias looking over Lake Ndutu.",
+          "rate": "USD 700 double, full board, January-March and from 16 December; USD 520 1 April-15 December 2026; concession fee per person per night extra (operator rate table)."
+        },
+        {
+          "name": "Nasikia Mobile Migration Camp",
+          "address": "Small Marsh, Ndutu, Ngorongoro Conservation Area, Tanzania (December to March)",
           "band": "mid",
-          "note": "A ten-tent mobile camp that sits on the southern plains from December to March, then follows the herds north.",
-          "rate": "USD 850 for two sharing, full board with house drinks, from 1 June to 31 December 2026; closed April and May."
+          "note": "A mobile camp about 20 minutes from the Ndutu airstrip from December to March, priced in the calving budget below.",
+          "rate": "USD 930 double, full board, 1 January-31 March 2027; game package with shared drives and airstrip transfers USD 1,150 double; closed April, May and November (camp's 2027 rack rates)."
+        },
+        {
+          "name": "Lake Masek Tented Camp",
+          "address": "Lake Masek, Ndutu, Tanzania",
+          "band": "upper",
+          "note": "A tented camp on the shore of Lake Masek, the upper pick because drinks are included in its full-board rate.",
+          "rate": "USD 920 double, full board with drinks, 1 December-31 March; USD 500 April-November (operator rate table)."
+        }
+      ]
+    },
+    {
+      "name": "Western corridor (Grumeti River)",
+      "address": "Grumeti River, western corridor, Serengeti National Park, Tanzania",
+      "note": "For the herds at the Grumeti River in June and early July.",
+      "hotels": [
+        {
+          "name": "Grumeti Serengeti River Lodge",
+          "address": "Grumeti River, western Serengeti, Serengeti National Park, Tanzania",
+          "band": "upper",
+          "note": "A fully inclusive lodge on the Grumeti River in the western corridor.",
+          "rate": "From USD 2,990 per person sharing a night, 16 May-31 August 2027, fully inclusive (agent price list)."
         }
       ]
     },
     {
       "name": "Northern Serengeti near Kogatende",
       "address": "Kogatende, Serengeti National Park, Tanzania",
-      "note": "Closest to the Mara River crossings from July to October; camps open only in those months.",
+      "note": "Closest to the Mara River crossing points from July to October.",
       "hotels": [
         {
-          "name": "Lemala Mara Tented Camp",
-          "address": "Northern Serengeti near the Mara River, Serengeti National Park, Tanzania",
+          "name": "Nasikia Mobile Migration Camp",
+          "address": "Kogatende, northern Serengeti, Serengeti National Park, Tanzania (June to October)",
+          "band": "mid",
+          "note": "The same mobile camp, about 45 minutes from the Kogatende airstrip from June to October, priced in the crossing budget below.",
+          "rate": "USD 930 double, full board, 1 June-31 October 2027; game package with shared drives and airstrip transfers USD 1,150 double (camp's 2027 rack rates)."
+        },
+        {
+          "name": "Kaskaz Mara Camp",
+          "address": "Nyamalumbwa, northern Serengeti, Serengeti National Park, Tanzania",
           "band": "upper",
-          "note": "Twelve tents near the river crossing points, 25 minutes by road from the Kogatende airstrip.",
-          "rate": "USD 1,600 for two sharing, full board, from 1 July to 30 September 2026; USD 1,100 in October; closed November to May."
+          "note": "A permanent tented camp about 45 minutes from the Kogatende airstrip, open all year.",
+          "rate": "USD 1,640 double, full board, 1 July-31 October 2027; USD 800 double from 1 January to 30 June 2027 (camp's 2027 rack rates)."
         }
       ]
     }
@@ -385,5 +543,33 @@
   "coordinates": [
     34.81909,
     -2.44672
-  ]
+  ],
+  "food": [
+    {
+      "name": "Nyama choma with ugali",
+      "description": "Grilled meat eaten with ugali, the firm maize porridge torn off by hand and used to scoop up the meat.",
+      "whereToLook": "Ol Mesera, a restaurant under a baobab tree at Kibaoni near Karatu, on the road to the crater: TZS 36,000 for its beef short rib and TZS 5,000 for ugali.",
+      "mealPlan": "Lunch on the drive in from Arusha."
+    },
+    {
+      "name": "Supu ya mbuzi (goat soup)",
+      "description": "A meat broth with coriander, eaten as a starter.",
+      "whereToLook": "Ol Mesera, Kibaoni near Karatu: TZS 14,000.",
+      "mealPlan": "A starter at the same lunch stop."
+    },
+    {
+      "name": "Mshikaki",
+      "description": "Skewers of beef grilled over charcoal, Tanzania's everyday grill food.",
+      "whereToLook": "Kelly's Lounge, an evening grill in Sakina kwa Iddi, Arusha: TZS 2,000 a beef skewer.",
+      "mealPlan": "Dinner in Arusha on the night before you drive or fly out.",
+      "caution": "Open Wednesday to Sunday from 17:00."
+    },
+    {
+      "name": "Pilau with kachumbari",
+      "description": "Rice cooked with beef, served with kachumbari, a fresh tomato and onion salad.",
+      "whereToLook": "Kelly's Lounge, Sakina kwa Iddi, Arusha: TZS 7,000 a plate.",
+      "mealPlan": "A filling plate beside the skewers at the same dinner."
+    }
+  ],
+  "foodSection": 7
 }
