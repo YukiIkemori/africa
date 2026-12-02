@@ -1,0 +1,103 @@
+| where-to-stay-rwanda | score1 8.3 | fixes sent to W7 |
+| best-time-rwanda | score1 8.3 | fixes pending (batch with W3) |
+| gorilla-trekking-rwanda | score1 8.3 | fixes pending (W2 batch) |
+| akagera | score1 8.4 | fixes pending (W3 batch) |
+| musanze | score1 8.0 | fixes sent W2 |
+| volcanoes-national-park | score1 8.4 | fixes sent W2 |
+| nyungwe | score1 8.3 | fixes sent W3 |
+| where-to-stay-rwanda | fix1 done | rescore |
+| solo-female-travel-rwanda | score1 7.8 | fixes pending W1 |
+| food-rwanda | score1 7.8 | fixes pending W4 |
+| health-and-safety-rwanda | score1 7.9 | fixes pending W1 |
+| kigali | score1 8.3 | fixes pending W4 |
+| festivals-and-events-rwanda | score1 7.8 | fixes sent W4 |
+| entry-rwanda | score1 8.3 | fixes sent W1 |
+| where-to-stay-rwanda | score2 8.4 | fix2 sent W7 |
+| rwanda-5-days | score1 8.4 | fixes pending W5 |
+| musanze | score2 8.2 | fix2 to W2 |
+| gorilla-trekking-rwanda | score2 8.6 | PASSED (light polish to W2) |
+| volcanoes-national-park | score2 8.3 | fix2 to W2 |
+| rwanda-trip-cost | score1 8.2 | fix to W5 |
+| rwanda-9-days | score1 8.3 | fix to W5 |
+| first-trip-rwanda | score1 8.3 | fix to W6 |
+| transport-rwanda | score1 8.2 | fix to W6 |
+| money-rwanda | score1 8.2 | fix to W6 |
+| nyungwe / akagera / best-time | W3 fix2 done | rescore |
+| best-time-rwanda | score2 8.4 | fix2 to W3 |
+| nyungwe | score2 8.4 | fix2 to W3 |
+| akagera | score2 8.3 | fix2 to W3 |
+| where-to-stay-rwanda | score3 8.2 | fix3 to W7 |
+| musanze, volcanoes | W2 fix3 done | rescore |
+| health-and-safety-rwanda | score2 8.4 | fix2 pending W1 batch |
+| solo-female-travel-rwanda | score2 8.3 | fix2 pending W1 batch |
+| entry-rwanda | score2 8.6 | PASSED (polish W1) |
+| volcanoes-national-park | score3 8.5 | PASSED (polish W2) |
+| musanze | score3 8.4 | fix3 to W2 |
+| kigali | score2 8.4 | fix2 to W4 |
+| food-rwanda | score2 8.4 | fix2 to W4 |
+| festivals-and-events-rwanda | score2 8.4 | fix2 to W4 |
+| best-time-rwanda | score3 8.4 | fix3 to W3 |
+| transport-rwanda | score2 8.2 | fix2 to W6 |
+| akagera | score3 8.6 | PASSED (polish W3) |
+| nyungwe | score3 8.4 | fix3 to W3 |
+| musanze | W2 fix3 done | rescore |
+| volcanoes | polish done | passed |
+| where-to-stay-rwanda | score4 8.4 | fix4 to W7 |
+| musanze | score4 8.4 | fix4 to W2 |
+| health-and-safety-rwanda | score3 8.6 | PASSED (accuracy polish W1) |
+| money-rwanda | score2 8.4 | fix2 pending W6 batch |
+| solo-female-travel-rwanda | score3 8.4 | fix3 to W1 |
+| transport-rwanda | score3 8.5 | PASSED (polish W6) |
+| first-trip-rwanda | score2 8.5 | PASSED (polish W6) |
+| food-rwanda | score3 8.2 | fix3 pending W4 batch |
+| best-time-rwanda | score4 8.7 | PASSED (polish W3) |
+| festivals-and-events-rwanda | score3 8.4 | fix3 pending W4 batch |
+| where-to-stay-rwanda | score5 8.7 | PASSED (polish W7) |
+| nyungwe | score4 8.6 | PASSED (polish W3) |
+| kigali | score3 8.4 | fix3 to W4 |
+| musanze | score5 8.5 | PASSED (polish W2) |
+| solo-female-travel-rwanda | W1 fix3 done | rescore |
+| health-and-safety-rwanda | W1 accuracy polish done | passed |
+| money-rwanda | W6 fix2 done | rescore |
+| transport-rwanda | W6 polish done | passed |
+| first-trip-rwanda | W6 polish done | passed |
+| rwanda-5-days | score2 8.6 | PASSED (polish W5) |
+| musanze | polish5 done | passed |
+| nyungwe | polish4 done | passed |
+| best-time-rwanda | polish4 done | passed |
+| where-to-stay-rwanda | polish5 done | passed |
+| rwanda-9-days | score2 8.4 | fix2 to W5 |
+| rwanda-trip-cost | score2 8.4 | fix2 to W5 (meal ruling pending) |
+| rwanda-5-days | polish2 done | passed |
+| kigali | W4 fix3 done | rescore |
+| food-rwanda | W4 fix3 done | rescore |
+| festivals-and-events-rwanda | W4 fix3 done | rescore |
+| money-rwanda | score3 8.3 | fix3 to W6 |
+| solo-female-travel-rwanda | score4 8.4 | fix4 to W1 (meal ruling pending) |
+| money-rwanda | W6 fix3 done | rescore |
+| festivals-and-events-rwanda | score4 8.4 | fix4 to W4 |
+| rwanda-9-days | W5 fix2 done | rescore |
+| rwanda-trip-cost | W5 fix2 done except meals | waits for meal ruling |
+| kigali | score4 8.6 | PASSED (polish W4) |
+| food-rwanda | score4 8.2 | fix4 to W4 |
+| (edition) | meal ruling issued | trip-cost, solo, musanze, 5-days to follow |
+| money-rwanda | score4 8.3 | fix4 to W6 |
+| musanze | meal ruling applied | passed |
+| solo-female-travel-rwanda | W1 fix4 + meal ruling done | rescore |
+| rwanda-trip-cost | W5 fix2 + meal ruling done | rescore |
+| rwanda-5-days | meal ruling applied (6,900) | passed |
+| money-rwanda | W6 fix4 done | rescore |
+| first-trip-rwanda | figures updated to meal ruling | passed |
+| festivals-and-events-rwanda | W4 fix4 done | rescore |
+| food-rwanda | W4 fix4 done | rescore |
+| kigali | polish4 done | passed |
+| rwanda-9-days | score3 8.6 | PASSED (polish W5) |
+| solo-female-travel-rwanda | score5 8.5 | PASSED (polish W1) |
+| rwanda-trip-cost | score3 8.6 | PASSED (polish W5) |
+| money-rwanda | score5 8.4 | fix5 to W6 |
+| food-rwanda | score5 8.4 | fix5 to W4 |
+| festivals-and-events-rwanda | score5 8.4 | fix5 to W4 |
+| money-rwanda | W6 fix5 done | rescore |
+| rwanda-9-days | polish3 done | passed |
+| rwanda-trip-cost | polish3 done | passed |
+| solo-female-travel-rwanda | polish5 done (3,450 aligned) | passed |
