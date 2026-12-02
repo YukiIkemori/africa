@@ -1,347 +1,408 @@
 {
- "slug": "food-namibia",
- "kind": "planning",
- "region": "",
- "name": "Food in Namibia",
- "title": "Food in Namibia: kapana, game, Walvis Bay oysters and German cake",
- "description": "What to eat on a Namibia road trip: kapana in Windhoek, springbok and oryx, Walvis Bay oysters in Swakopmund, Brötchen and cake, and a braai at camp.",
- "intro": "Namibian food follows the road trip. In Windhoek it is kapana, beef grilled over an open fire and eaten from the hand with salsa, and game such as springbok and oryx on restaurant menus. On the coast at Swakopmund it is oysters farmed in the lagoon at Walvis Bay and Atlantic fish such as kabeljou, with German bread rolls and cream cakes from the town's old cafés in the morning. In the parks and on the gravel roads in between it is the braai, meat over wood coals, often with maize porridge called pap. Prices on menus are in Namibian dollars (NAD), and South African rand (ZAR) are accepted at par.",
- "answer": "Eat **kapana** in Windhoek, **springbok or oryx** at a sit-down dinner, **Walvis Bay oysters and kabeljou** in Swakopmund and a **braai** in the parks. Joe's Beerhouse in Windhoek serves kapana with pap for **NAD 135**; The Tug on the Swakopmund jetty front lists six Walvis Bay oysters at **NAD 270**. Book The Tug first, as soon as your coast nights are fixed; the market grills and Café Anton need no booking.",
- "duration": "One street meal and one sit-down dinner in each town, and a braai on a park night",
- "base": "Windhoek, Swakopmund and the NWR camps in Etosha",
- "season": "Oysters and fish are on the menu all year, and the braai is the evening meal in every season. The kapana markets are busiest from Friday to Sunday and at lunchtime.",
- "searchIntent": "Know what to eat in Namibia and where: kapana in Windhoek, springbok and oryx on menus, Walvis Bay oysters and kabeljou in Swakopmund, Brötchen and cake at Café Anton, a braai or potjie at camp, and oshifima in the north, with menu prices.",
- "keywords": [
-  "Namibian food",
-  "kapana Windhoek",
-  "Walvis Bay oysters",
-  "springbok oryx Namibia",
-  "Café Anton Swakopmund",
-  "braai Namibia",
-  "oshifima mahangu"
- ],
- "province": "Namibia",
- "coordinates": [
-  17.0832,
-  -22.5609
- ],
- "airport": {
-  "iata": "WDH",
-  "name": "Hosea Kutako International Airport",
-  "address": "B6, about 45 km east of Windhoek, Khomas, Namibia"
- },
- "related": [
-  "windhoek",
-  "swakopmund",
-  "etosha",
-  "money-namibia"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "photos": [
-  "food-namibia-1",
-  "food-namibia-2",
-  "food-namibia-3",
-  "food-namibia-4",
-  "food-namibia-6",
-  "food-namibia-7",
-  "food-namibia-8"
- ],
- "foodSection": 0,
- "sections": [
-  {
-   "title": "Kapana: beef straight off the fire in Windhoek",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Kapana is beef cut into small pieces, grilled over an open fire and sold piece by piece as it cooks. In [Windhoek](namibia/windhoek) the best-known place for it is the **Oshetu Community Market** in the old Single Quarters of Katutura, on the corner of Shanghai Street and Vicky Ipinge Street; the Wanaheda bus stop and the Okuryongava open market have kapana grills too. Teams of two or more work each grill: one cuts the meat, the other grills and sells, and salt and chilli spice sit in an open carton for dipping. A separate stall chops the salsa of onion, tomato, vinegar and oil, and women alongside sell vetkoek, deep-fried bread dough, which turns a handful of meat into a meal. The grills are busiest from Friday to Sunday and at lunchtime.",
-    "A foot-and-mouth outbreak announced on 23 September 2026 led the City of Windhoek to suspend the slaughter of cloven-hoofed animals for its informal markets, and the Single Quarters grills were still reported empty in late October. If they are not trading, Joe's Beerhouse serves the dish (below).",
-    "Two sit-down versions keep the dish on the table. **Joe's Beerhouse**, 160 Nelson Mandela Avenue in Windhoek, lists **Kapana & Pap at NAD 135**: spiced beef strips with cakes of maize porridge, kapana salsa and kapana spice. **The Tug** in Swakopmund serves **O' Kapana at NAD 350**, grilled beef with some fat, pap, tomato and onion salsa, fresh chilli, vetkoek and kapana spice."
-   ]
+  "slug": "food-namibia",
+  "kind": "planning",
+  "region": "",
+  "name": "Food in Namibia",
+  "title": "Food in Namibia: kapana, game, Walvis Bay oysters and German cake",
+  "description": "What to eat on a Namibia road trip: kapana in Windhoek, springbok and oryx, Walvis Bay oysters in Swakopmund, Brötchen and cake, and a braai at camp.",
+  "intro": "Namibian food follows the road trip. In Windhoek it is kapana, beef grilled over an open fire and eaten from the hand with salsa, and game such as springbok and oryx on restaurant menus. On the coast at Swakopmund it is oysters farmed in the lagoon at Walvis Bay and Atlantic fish such as kabeljou, with German bread rolls and cream cakes from the town's old cafés in the morning. In the parks and on the gravel roads in between it is the braai, meat over wood coals, often with maize porridge called pap. Prices on menus are in Namibian dollars (NAD), and South African rand (ZAR) are accepted at par.",
+  "answer": "Eat **kapana** in Windhoek, **springbok or oryx** at a sit-down dinner, **Walvis Bay oysters and kabeljou** in Swakopmund and a **braai** in the parks. Joe's Beerhouse in Windhoek serves kapana with pap for **NAD 135**; The Tug on the Swakopmund jetty front lists six Walvis Bay oysters at **NAD 270**. Book The Tug first, as soon as your coast nights are fixed; the market grills and Café Anton need no booking.",
+  "duration": "One street meal and one sit-down dinner in each town, and a braai on a park night",
+  "base": "Windhoek, Swakopmund and the NWR camps in Etosha",
+  "season": "Oysters and fish are on the menu all year, and the braai is the evening meal in every season. The kapana markets are busiest from Friday to Sunday and at lunchtime.",
+  "searchIntent": "Know what to eat in Namibia and where: kapana in Windhoek, springbok and oryx on menus, Walvis Bay oysters and kabeljou in Swakopmund, Brötchen and cake at Café Anton, a braai or potjie at camp, and oshifima in the north, with menu prices.",
+  "keywords": [
+    "Namibian food",
+    "kapana Windhoek",
+    "Walvis Bay oysters",
+    "springbok oryx Namibia",
+    "Café Anton Swakopmund",
+    "braai Namibia",
+    "oshifima mahangu"
+  ],
+  "province": "Namibia",
+  "coordinates": [
+    17.0832,
+    -22.5609
+  ],
+  "airport": {
+    "iata": "WDH",
+    "name": "Hosea Kutako International Airport",
+    "address": "B6, about 45 km east of Windhoek, Khomas, Namibia"
   },
-  {
-   "title": "Springbok and oryx: game on the menu",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Game is ordinary restaurant meat in Namibia, and menus name the animal: springbok, the small antelope that crowds the plains of [Etosha](namibia/etosha), and oryx (gemsbok), the large straight-horned antelope of the desert. Kudu, the big spiral-horned antelope, is the third to look for; when a menu says only \"game\", ask which animal it is that night.",
-    "| Place | Dish | Price |\n|---|---|---|\n| Joe's Beerhouse, Windhoek | Springbok medallions on spätzle with chilli-chocolate sauce | NAD 265 |\n| Joe's Beerhouse, Windhoek | Game loin steak, 300 g, with mushroom sauce and spätzle | NAD 289 |\n| Joe's Beerhouse, Windhoek | Namibian bobotie: curried game mince under a savoury custard | NAD 195 |\n| Leo's at the Castle, Hotel Heinitzburg, 22 Heinitzburg Street, Windhoek | Oryx loin with herb Knöpfle, wild mushroom and Kalahari truffle cream | NAD 510 |\n| Leo's at the Castle, Windhoek | Springbok carpaccio | NAD 275 |\n| The Tug, Swakopmund | Seeded springbok schnitzel with baby potatoes | NAD 295 |",
-    "Joe's puts German dishes beside the game, such as eisbein (crisp pork knuckle on sauerkraut) at NAD 309, and notes that its game depends on what is available. Leo's at the Castle is the formal choice, in the Heinitzburg, a castle hotel on a hilltop with views over Windhoek. For the road, buy **biltong**: strips of meat marinated, spiced and hung to dry for about three weeks, sold at biltong shops along the way."
-   ]
-  },
-  {
-   "title": "Walvis Bay oysters and Atlantic fish in Swakopmund",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The cold Atlantic gives the coast its seafood. Pacific oysters are farmed in Walvis Bay, about 35 km south of Swakopmund, and the fish on [Swakopmund](namibia/swakopmund) menus is local: hake, kingklip, monkfish and kabeljou (kob), a line fish caught off the Namibian coast with a mild taste and firm white flesh.",
-    "**The Tug**, a restaurant built around the wheelhouse of the old tug Danie Hugo, at the jetty end of Swakopmund's seafront (A. Schad Promenade, Molen Road), is where to try both. Its menu lists **six raw Walvis Bay oysters at NAD 270** (one for NAD 45), with lemon and Tabasco, a red-onion mignonette or ginger and soy; **Skeleton Coast kabeljou at NAD 395**, grilled or cooked over charcoal on request; and grilled hake at NAD 235 or kingklip at NAD 375. It opens for dinner from 17:00 Monday to Saturday and from 12:00 on Sunday, with the kitchen's last orders at 21:00; from 19 December 2026 to 4 January 2027 it serves lunch and dinner daily from 12:00. Book a table by email (reservations@the-tug.com) or on +264 64 402 356.",
-    "For a cheaper plate of fish, Café Anton (below) serves pan-fried hake with chips or salad at lunch for NAD 155. In Windhoek, Joe's Beerhouse sells Namibian oysters at NAD 31 each or six for NAD 185. On the water, the morning boat cruises from the Walvis Bay Waterfront to Pelican Point pass the oyster farms and serve fresh oysters with sparkling wine on board, and Sandwich Harbour 4x4's half-day dune tour stops for oysters and sparkling wine on a dune or the beach (NAD 3,095 per adult in 2026)."
-   ]
-  },
-  {
-   "title": "Brötchen and cream cake at Café Anton",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "German settlers left Namibia its bread rolls, Brötchen, and its cake shops. **Café Anton**, in Hotel Schweizerhaus at 1 Bismarck Street in central Swakopmund, is the best known: a coffee house with a terrace looking over the old lighthouse and the palm-lined promenade, open daily from 07:30 to 18:00. Its own Konditorei fills a counter with Black Forest cream cake, Florentines and Bienenstich (\"bee sting\", a yeast cake with an almond and honey crust); cakes are chosen at the counter and priced there.",
-    "Until 14:00 you build your own roll: half a Brötchen with egg salad, meat salad or chicken mayonnaise costs **NAD 35**, a plain half roll NAD 3, and cheese, ham or salami add NAD 14 to NAD 17. A cup of house filter coffee is NAD 22 and a cappuccino NAD 34. At lunch, from 12:00 to 14:00, there is pork or chicken schnitzel with chips or salad at NAD 160, and the pie counter has a meat pie at NAD 60."
-   ]
-  },
-  {
-   "title": "Braai, potjie, pap and oshifima",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Braai is Afrikaans for \"grill\", and it is how most Namibians cook on a weekend or a camp night: meat over wood coals or charcoal, typically boerewors (a coiled, spiced beef sausage), lamb chops, steak, chicken and sosaties (meat on skewers), with pap, a tomato and onion relish and bread toasted on the grid. Potjiekos is the slow version: a stew of meat and vegetables (chicken, oxtail or lamb) cooked for hours in a cast-iron three-legged pot over the coals.",
-    "In [Etosha](namibia/etosha), the Namibia Wildlife Resorts (NWR) camps sell a prepaid braai dinner at **NAD 400 per person** (a set dinner is NAD 350), and every campsite and bush chalet has a braai place for your own fire, with meat bought in Outjo or Tsumeb on the way in.",
-    "Pap is maize-meal porridge, stiff enough to eat with the fingers, and it is the starch on most plates, as with the two mieliepap cakes Joe's Beerhouse sells as a side for NAD 23. In the north the staple is **oshifima**, the same stiff porridge made from mahangu (pearl millet), the grain that feeds over half of Namibia's people and grows in the north-central regions and Kavango. The grain is pounded into flour in wooden mortars, and oshifima is eaten with the right hand alongside chicken, meat, wild spinach, beans, mopane worms or fish; the same flour makes oshikundu, a fermented drink. Oshifima is mostly home cooking. To try northern food in Windhoek, go to **Xwama Cultural Village**, a thatched, stone-walled restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura, whose menu lists Oshiwambo chicken, wild spinach and spicy mopane worms (the caterpillars of the mopane emperor moth, dried and fried). Olyeeta Open Market in Katutura sells mahangu from the north and the dry ingredients for oshikundu."
-   ]
-  },
-  {
-   "title": "On the road: Solitaire's bakery and a Namibian lager",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Between Sossusvlei and the coast, the fuel station at **Solitaire**, where the C19 from Sesriem meets the C14 to Walvis Bay, has a bakery known for its apple cake, the usual coffee stop on that gravel day; it publishes no prices. Fill the tank there too: it is the only fuel station on the leg before Walvis Bay.",
-    "Namibian beer is lager brewed to the German purity law, the Reinheitsgebot. At Joe's Beerhouse a 330 ml Windhoek Lager costs NAD 35 and a medium Hansa Draught NAD 26."
-   ]
-  },
-  {
-   "title": "What a meal costs",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "These meals for two are priced from the restaurants' own menus, with a 10 to 15% tip, which is customary in Namibia for good service (The Tug adds 10% itself for groups of eight or more).",
-    "| Meal for two | What is ordered | About |\n|---|---|---|\n| Breakfast at Café Anton, Swakopmund | Two half Brötchen with egg salad (NAD 70), two cappuccinos (NAD 68) | NAD 155 |\n| Dinner at Joe's Beerhouse, Windhoek | Kapana & Pap (NAD 135), springbok medallions (NAD 265), two 330 ml Windhoek Lagers (NAD 70) | NAD 530 |\n| Dinner at The Tug, Swakopmund | Six Walvis Bay oysters (NAD 270), two Skeleton Coast kabeljou (NAD 790), two soft drinks (NAD 50) | NAD 1,250 |\n| Braai dinner at an NWR camp in Etosha | Two prepaid braai dinners | NAD 800 |",
-    "Visa and Mastercard are widely accepted in restaurants; carry cash for market stalls and farm stands. How cash, cards and tipping work across the trip is in [money in Namibia](namibia/money-namibia)."
-   ]
+  "related": [
+    "windhoek",
+    "swakopmund",
+    "etosha",
+    "money-namibia"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "photos": [
+    "food-namibia-1",
+    "food-namibia-2",
+    "food-namibia-3",
+    "food-namibia-4",
+    "food-namibia-6",
+    "food-namibia-7",
+    "food-namibia-8"
+  ],
+  "foodSection": 0,
+  "sections": [
+    {
+      "title": "Kapana: beef straight off the fire in Windhoek",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Kapana is beef cut into small pieces, grilled over an open fire and sold piece by piece as it cooks. In [Windhoek](namibia/windhoek) the best-known place for it is the **Oshetu Community Market** in the old Single Quarters of Katutura, on the corner of Shanghai Street and Vicky Ipinge Street; the Wanaheda bus stop and the Okuryongava open market have kapana grills too. Teams of two or more work each grill: one cuts the meat, the other grills and sells, and salt and chilli spice sit in an open carton for dipping. A separate stall chops the salsa of onion, tomato, vinegar and oil, and women alongside sell vetkoek, deep-fried bread dough, which turns a handful of meat into a meal. The grills are busiest from Friday to Sunday and at lunchtime. Pay in cash, piece by piece; sellers often hand over a small piece to taste first.",
+        "A foot-and-mouth outbreak was announced on 23 September 2026, and the City of Windhoek suspended the slaughter of cloven-hoofed animals for its informal markets; some national restrictions were eased from 27 September, but the Single Quarters meat markets were reported empty in late October. Ask your hotel whether the stalls are trading before you go; if they are not, Joe's Beerhouse serves the dish (below).",
+        "Two sit-down versions keep the dish on the table. **Joe's Beerhouse**, 160 Nelson Mandela Avenue in Windhoek, lists **Kapana & Pap at NAD 135**: spiced beef strips with cakes of maize porridge, kapana salsa and kapana spice. **The Tug** in Swakopmund serves **O' Kapana at NAD 350**, grilled beef with some fat, pap, tomato and onion salsa, fresh chilli, vetkoek and kapana spice."
+      ]
+    },
+    {
+      "title": "Springbok and oryx: game on the menu",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Game is ordinary restaurant meat in Namibia, and menus name the animal: springbok, the small antelope that crowds the plains of [Etosha](namibia/etosha), and oryx (gemsbok), the large straight-horned antelope of the desert. Kudu, the big spiral-horned antelope, is the third to look for; when a menu says only \"game\", ask which animal it is that night.",
+        "| Place | Dish | Price |\n|---|---|---|\n| Joe's Beerhouse, Windhoek | Springbok medallions on spätzle with chilli-chocolate sauce | NAD 265 |\n| Joe's Beerhouse, Windhoek | Game loin steak, 300 g, with mushroom sauce and spätzle | NAD 289 |\n| Leo's at the Castle, Hotel Heinitzburg, 22 Heinitzburg Street, Windhoek | Oryx loin with herb Knöpfle, wild mushroom and Kalahari truffle cream | NAD 510 |\n| Leo's at the Castle, Windhoek | Springbok carpaccio | NAD 275 |\n| The Tug, Swakopmund | Seeded springbok schnitzel with baby potatoes | NAD 295 |\n| Kücki's Pub, 22 Tobias Hainyeko Street, Swakopmund | Kücki's Burger with a 150 g flame-grilled oryx patty | NAD 163 |",
+        "Joe's puts German dishes beside the game, such as eisbein (crisp pork knuckle on sauerkraut) at NAD 309, and notes that its game depends on what is available. Leo's at the Castle is the formal choice, in the Heinitzburg, a castle hotel on a hilltop with views over Windhoek. Kücki's, a Swakopmund pub-restaurant since 1981, also lists an oryx steak and a Hunter's Schnitzel of oryx with mushroom sauce and bacon."
+      ]
+    },
+    {
+      "title": "Walvis Bay oysters and Atlantic fish in Swakopmund",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The cold Atlantic gives the coast its seafood. Pacific oysters are farmed in Walvis Bay, about 35 km south of Swakopmund, and the fish on [Swakopmund](namibia/swakopmund) menus is local: hake, kingklip, monkfish and kabeljou (kob), a line fish caught off the Namibian coast with a mild taste and firm white flesh.",
+        "**The Tug**, a restaurant built around the wheelhouse of the old tug Danie Hugo, at the jetty end of Swakopmund's seafront (A. Schad Promenade, Molen Road), is where to try both. Its menu lists **six raw Walvis Bay oysters at NAD 270** (one for NAD 45), with lemon and Tabasco, a red-onion mignonette or ginger and soy; **Skeleton Coast kabeljou at NAD 395**, grilled or cooked over charcoal on request; and grilled hake at NAD 235 or kingklip at NAD 375. It opens for dinner from 17:00 Monday to Saturday and from 12:00 on Sunday, with the kitchen's last orders at 21:00; from 19 December 2026 to 4 January 2027 it serves lunch and dinner daily from 12:00. Book a table by email (reservations@the-tug.com) or on +264 64 402 356.",
+        "For a cheaper plate of fish, Café Anton (below) serves pan-fried hake with chips or salad at lunch for NAD 155, and **Kücki's Pub** lists Atlantic sole at NAD 322 and a seafood platter for one, with oysters, prawns, mussels, calamari and grilled fish, at NAD 540. In Windhoek, Joe's Beerhouse sells Namibian oysters at NAD 31 each or six for NAD 185.",
+        "On the water, **Mola Mola Safaris** runs a morning cruise from the Walvis Bay Waterfront to Pelican Point, 09:00 to about 12:30, past the oyster farms. It costs **NAD 2,190 per adult** (1 November 2026 to 31 October 2027) and ends with a landing on the beach for Walvis Bay oysters, a light lunch platter and sparkling wine. **Levo Tours** runs a similar 3-hour cruise from the Waterfront at 09:00, and Sandwich Harbour 4x4's half-day dune tour stops for oysters and sparkling wine on a dune or the beach (NAD 3,095 per adult in 2026)."
+      ]
+    },
+    {
+      "title": "Brötchen and cream cake at Café Anton",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "German settlers left Namibia its bread rolls, Brötchen, and its cake shops. **Café Anton**, in Hotel Schweizerhaus at 1 Bismarck Street in central Swakopmund, is the best known: a coffee house with a terrace looking over the old lighthouse and the palm-lined promenade, open daily from 07:30 to 18:00. Its own Konditorei fills a counter with Black Forest cream cake, Florentines and Bienenstich (\"bee sting\", a yeast cake with an almond and honey crust); cakes are chosen at the counter and priced there.",
+        "Until 14:00 you build your own roll: half a Brötchen with egg salad, meat salad or chicken mayonnaise costs **NAD 35**, a plain half roll NAD 3, and cheese, ham or salami add NAD 14 to NAD 17. A cup of house filter coffee is NAD 22 and a cappuccino NAD 34. At lunch, from 12:00 to 14:00, there is pork or chicken schnitzel with chips or salad at NAD 160, and the pie counter has a meat pie at NAD 60."
+      ]
+    },
+    {
+      "title": "Braai, potjie, pap and oshifima",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Braai is Afrikaans for \"grill\", and it is how most Namibians cook on a weekend or a camp night: meat over wood coals or charcoal, typically boerewors (a coiled, spiced beef sausage), lamb chops, steak, chicken and sosaties (meat on skewers), with pap, a tomato and onion relish and bread toasted on the grid. Potjiekos is the slow version: a stew of meat and vegetables (chicken, oxtail or lamb) cooked for hours in a cast-iron three-legged pot over the coals.",
+        "In [Etosha](namibia/etosha), the Namibia Wildlife Resorts (NWR) camps sell a prepaid braai dinner at **NAD 400 per person** (a set dinner is NAD 350), and the bush chalets and campsites have braai places for your own fire.",
+        "Pap is maize-meal porridge, stiff enough to eat with the fingers, and it is the starch on most plates, as with the two mieliepap cakes Joe's Beerhouse sells as a side for NAD 23. In the north the staple is **oshifima**, the same stiff porridge made from mahangu (pearl millet), the grain that feeds over half of Namibia's people and grows in the north-central regions and Kavango. The grain is pounded into flour in wooden mortars, and oshifima is eaten with the right hand alongside chicken, meat, wild spinach, beans, mopane worms or fish; the same flour makes oshikundu, a fermented drink. Oshifima is mostly home cooking. To try northern food in Windhoek, go to **Xwama Cultural Village**, a thatched, stone-walled restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura, whose menu lists Oshiwambo chicken, wild spinach and spicy mopane worms (the caterpillars of the mopane emperor moth, dried and fried). Olyeeta Open Market in Katutura sells mahangu from the north and the dry ingredients for oshikundu."
+      ]
+    },
+    {
+      "title": "Stocking up for a braai",
+      "asOf": "2026-12-02",
+      "paragraphs": [
+        "Buy the meat in town before a park or camp night. In a June 2026 comparison of Windhoek butcheries, **Klein Windhoek Slagtery** had the cheapest homemade boerewors at NAD 66 a kilo and **Elmo's Butchery** pork loin chops at NAD 114.95 a kilo. On the coast, the **Brakwater Abattoir** shop in the Walvis Bay industrial area, opposite the NaTIS office, sells meat from Monday to Saturday and delivers to Swakopmund. In Etosha each NWR camp has a shop (Halali's mixes groceries and curios), but what they stock is not published, so bring the meat and firewood with you.",
+        "For **biltong**, strips of meat marinated, spiced and hung to dry for about three weeks, stop at **Wilhelmstal Padstal**, a farm stall on the B2 between Okahandja and Karibib on the drive from Windhoek to Swakopmund; droëwors, a dried sausage, and chilli bites are sold beside it."
+      ]
+    },
+    {
+      "title": "On the road: Solitaire's bakery and a Namibian lager",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Between Sossusvlei and the coast, **Solitaire**, where the C19 from Sesriem meets the C14 to Walvis Bay, has a bakery beside its petrol station, Moose McGregor's Desert Bakery, known for its apple cake: the usual coffee stop on that gravel day. Fuel stops on the leg are in the [self-drive guide](namibia/self-drive-namibia).",
+        "Namibian beer is lager brewed to the German purity law, the Reinheitsgebot. At Joe's Beerhouse a 330 ml Windhoek Lager costs NAD 35 and a medium Hansa Draught NAD 26."
+      ]
+    },
+    {
+      "title": "What a meal costs",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "These meals for two are priced from the restaurants' own menus, with a 10 to 15% tip, which is customary in Namibia for good service (The Tug adds 10% itself for groups of eight or more).",
+        "| Meal for two | What is ordered | About |\n|---|---|---|\n| Breakfast at Café Anton, Swakopmund | A whole Brötchen each, both halves with egg salad (NAD 140), two cappuccinos (NAD 68) | NAD 235 |\n| Dinner at Joe's Beerhouse, Windhoek | Kapana & Pap (NAD 135), springbok medallions (NAD 265), two 330 ml Windhoek Lagers (NAD 70) | NAD 530 |\n| Dinner at The Tug, Swakopmund | Six Walvis Bay oysters (NAD 270), two Skeleton Coast kabeljou (NAD 790), two soft drinks (NAD 50) | NAD 1,250 |\n| Braai dinner at an NWR camp in Etosha | Two prepaid braai dinners | NAD 800 |",
+        "Visa and Mastercard are widely accepted in restaurants; carry cash for market stalls and farm stands. How cash, cards and tipping work across the trip is in [money in Namibia](namibia/money-namibia)."
+      ]
+    }
+  ],
+  "food": [
+    {
+      "name": "Kapana",
+      "description": "Small pieces of beef grilled over an open fire and sold as they cook, dipped in salt and chilli and eaten with onion and tomato salsa and vetkoek.",
+      "whereToLook": "Oshetu Community Market, Single Quarters, Katutura; Kapana & Pap at Joe's Beerhouse, Windhoek, NAD 135.",
+      "mealPlan": "A street lunch in Windhoek, or a starter at dinner."
+    },
+    {
+      "name": "Springbok and oryx",
+      "description": "Antelope meat served as medallions, loin, schnitzel or carpaccio.",
+      "whereToLook": "Springbok medallions at Joe's Beerhouse (NAD 265); oryx loin at Leo's at the Castle, Hotel Heinitzburg (NAD 510); an oryx burger at Kücki's Pub, Swakopmund (NAD 163).",
+      "mealPlan": "A sit-down dinner in Windhoek."
+    },
+    {
+      "name": "Walvis Bay oysters and kabeljou",
+      "description": "Oysters farmed in the Walvis Bay lagoon, served raw, and kob, a firm white Atlantic line fish, grilled.",
+      "whereToLook": "The Tug, Swakopmund: six oysters NAD 270, Skeleton Coast kabeljou NAD 395; Kücki's Pub for Atlantic sole at NAD 322.",
+      "mealPlan": "Dinner on a Swakopmund night; book ahead."
+    },
+    {
+      "name": "Brötchen and Konditorei cake",
+      "description": "German bread rolls filled to order, and cream cakes such as Black Forest and Bienenstich.",
+      "whereToLook": "Café Anton, Hotel Schweizerhaus, 1 Bismarck Street, Swakopmund: half a roll with egg salad NAD 35; cakes priced at the counter.",
+      "mealPlan": "Breakfast or an afternoon coffee on the coast."
+    },
+    {
+      "name": "Braai and potjie with pap",
+      "description": "Boerewors, chops and sosaties over wood coals, or a meat stew slow-cooked in a three-legged iron pot, with maize porridge.",
+      "whereToLook": "NWR's prepaid braai dinner at the Etosha camps (NAD 400 per person), or your own fire at a bush chalet or campsite braai place, with meat from a Windhoek butchery.",
+      "mealPlan": "Dinner on a park night, inside the camp fence."
+    },
+    {
+      "name": "Mopane worms and Oshiwambo chicken",
+      "description": "Northern Namibian dishes: dried mopane caterpillars fried until crisp, and chicken cooked the Owambo way with wild spinach and porridge.",
+      "whereToLook": "Xwama Cultural Village, corner of Omongo Street and Independence Avenue, Wanaheda, Katutura, Windhoek.",
+      "mealPlan": "A sit-down lunch in Windhoek instead of the market."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Where can I eat kapana in Windhoek?",
+      "a": "At the Oshetu Community Market in Single Quarters, Katutura, busiest from Friday to Sunday and at lunchtime. After the foot-and-mouth outbreak of September 2026 some restrictions were eased from 27 September, but the stalls stood empty in late October; Joe's Beerhouse serves Kapana & Pap at NAD 135 either way."
+    },
+    {
+      "q": "Where can I try Walvis Bay oysters?",
+      "a": "The Tug in Swakopmund lists six raw Walvis Bay oysters at NAD 270, or NAD 45 for one. In Windhoek, Joe's Beerhouse sells Namibian oysters at NAD 31 each."
+    },
+    {
+      "q": "What is oshifima?",
+      "a": "A stiff porridge made from mahangu (pearl millet) flour, the staple of northern Namibia, eaten with the right hand alongside meat, chicken, wild spinach, beans or mopane worms. It is home cooking rather than restaurant food."
+    },
+    {
+      "q": "Can I pay with South African rand?",
+      "a": "Yes. The Namibian dollar is pegged to the rand at par, and rand notes are accepted throughout Namibia."
+    },
+    {
+      "q": "How much should I tip in a restaurant?",
+      "a": "10 to 15% for good service is customary. Some restaurants, such as The Tug, add 10% to the bill for groups of eight or more."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Gondwana Collection · Have you been to Single Quarters in Katutura?",
+      "url": "https://gondwana-collection.com/blog/have-you-been-to-single-quarters-in-katutura-namibia",
+      "supports": "Kapana at the Oshetu Community Market: beef cut into small pieces, grilled on an open fire and sold as it cooks; salsa of onion, tomato, vinegar and oil; vetkoek; market on the corner of Shanghai and Vicky Ipinge Street, Katutura (Single Quarters).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Travel News Namibia · Katutura's fresh food markets",
+      "url": "https://www.travelnewsnamibia.com/katuturas-fresh-food-markets/",
+      "supports": "Kapana sellers at Oshetu work in teams (one cuts, one grills and sells); salt and chilli spice in cartons for dipping; queues at lunchtime; mahangu and oshikundu ingredients sold at Olyeeta Open Market.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "New Era via allAfrica · FMD restrictions leave Windhoek's kapana vendors struggling (27 October 2026)",
+      "url": "https://allafrica.com/stories/202610270579.html",
+      "supports": "Outbreak announced 23 September; meat markets in Single Quarters found empty on a parliamentary visit; containment measures and partial easing.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Joe's Beerhouse · Menu",
+      "url": "https://joesbeerhouse.com/lekker-menu/",
+      "supports": "Kapana & Pap NAD 135; springbok medallions NAD 265; game loin steak 300 g NAD 289; Namibian bobotie NAD 195; eisbein NAD 309; Namibian oyster NAD 31, six NAD 185; two mieliepap cakelets NAD 23; Windhoek Lager 330 ml NAD 35; game subject to availability; 160 Nelson Mandela Avenue, Windhoek. Hansa Draught medium NAD 26.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Boutique Hotel Heinitzburg · Leo's at the Castle menu",
+      "url": "https://heinitzburg.com/en/menus/leos-at-the-castle-menu",
+      "supports": "Oryx loin with herb Knöpfle and Kalahari truffle NAD 510; springbok carpaccio NAD 275.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Boutique Hotel Heinitzburg · Contact",
+      "url": "https://heinitzburg.com/en/contact",
+      "supports": "22 Heinitzburg Street, Windhoek.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "The Tug Restaurant · Menu (PDF, November 2026)",
+      "url": "https://www.the-tug.com/menu/The-Tug-Menu-Digital.pdf",
+      "supports": "Six Walvis Bay oysters NAD 270, single NAD 45; Skeleton Coast kabeljou NAD 395 and the description of kabeljou (kob); hake NAD 235, kingklip NAD 375; O' Kapana NAD 350; seeded springbok schnitzel NAD 295; soft drinks NAD 25; oysters cultivated in Walvis Bay; tip 10-15% customary, 10% added for groups of 8 or more; kitchen last orders 21:00. The tug Danie Hugo's wheelhouse is the centrepiece of the restaurant, opened in 1993.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "The Tug Restaurant · À la carte menu and opening hours",
+      "url": "https://www.the-tug.com/the-tug-alacarte-menu",
+      "supports": "A. Schad Promenade, Molen Road, jetty area, Swakopmund; Monday to Saturday 17:00-22:00, Sunday 12:00-22:00; 19 December 2026 to 4 January 2027 daily lunch and dinner 12:00-23:00; reservations@the-tug.com, +264 64 402 356.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hotel Schweizerhaus · Café Anton",
+      "url": "https://www.schweizerhaus.net/cafe-anton/",
+      "supports": "Traditional German confectionery: Black Forest cream cake, Florentiners, Bee Sting; terrace view of the old lighthouse and the promenade; open 07:30-18:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hotel Schweizerhaus · Café Anton menus (PDF)",
+      "url": "https://www.schweizerhaus.net/menu/",
+      "supports": "Food menu to 14:00: half Brötchen with egg salad, meat salad or chicken mayonnaise NAD 35, plain half NAD 3, buttered NAD 8, toppings NAD 10-17; cakes chosen at the counter, prices vary; meat pie NAD 60; lunch 12:00-14:00 with hake NAD 155 and schnitzel NAD 160; house coffee NAD 22, cappuccino NAD 34; 15% VAT included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Hotel Schweizerhaus · Contact",
+      "url": "https://www.schweizerhaus.net/contact-us/",
+      "supports": "1 Bismarck Street, Swakopmund.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gondwana Collection · In Namibia, when are you guaranteed a braai or potjie?",
+      "url": "https://www.gondwana-collection.com/blog/in-namibia-when-are-you-guaranteed-a-braai-or-potjie",
+      "supports": "Braai means to grill; a braai meal of boerewors, lamb chops, steak, chicken, sosaties, pap, tomato-onion relish and bread on the grill; potjiekos cooked outdoors in a cast-iron three-legged pot.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gondwana Collection · Eat your way through Namibia",
+      "url": "https://gondwana-collection.com/blog/eat-food-in-namibia",
+      "supports": "Brötchen as a Namibian café staple; vetkoek as deep-fried bread dough; biltong marinated, spiced and hung to dry for about three weeks. Namibian beer brewed to the German Reinheitsgebot.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Namibia Wildlife Resorts · Standard meal rates 2026–2027",
+      "url": "https://www.nwr.com.na/meal-fees/",
+      "supports": "Prepaid meal rates at NWR resorts: dinner NAD 350, braai NAD 400.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Namibian Agronomic Board · Mahangu",
+      "url": "https://www.nab.com.na/agronomy/mahangu/",
+      "supports": "Mahangu (pearl millet) is the staple food of over 50% of the population, adapted to the North Central Regions and the Kavango.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gondwana Collection · Mahangu, manna of the north",
+      "url": "https://gondwana-collection.com/blog/mahangu-manna-of-the-north",
+      "supports": "Mahangu pounded to flour in wooden mortars; oshifima, the stiff porridge, eaten with the right hand alongside chicken, meat, wild spinach, beans, mopane worms or fish; oshikundu fermented drink.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Boutique Hotel Heinitzburg · About",
+      "url": "https://heinitzburg.com/en/about",
+      "supports": "A family-run castle hotel perched on a hilltop with views over Windhoek.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM car routing on OpenStreetMap data · Swakopmund to Walvis Bay",
+      "url": "https://router.project-osrm.org/route/v1/driving/14.5266,-22.6792;14.5053,-22.9576?overview=false",
+      "supports": "Swakopmund to Walvis Bay about 35 km by road.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "New Era · Kapanas, a way of life in sprawling Katutura",
+      "url": "https://neweralive.na/?p=181003",
+      "supports": "Kapana at the Wanaheda bus stop, Single Quarters and the Okuryongava open market, Single Quarters the most visited; busiest on Fridays, Saturdays and Sundays; sellers give a small piece to taste first.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Xwama Cultural Village · About us",
+      "url": "https://www.xwama.com/about-us.php",
+      "supports": "Traditional restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura; thatched roof and stone exterior.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Xwama Cultural Village · Menu",
+      "url": "https://www.xwama.com/our-menu.php",
+      "supports": "Oshiwambo chicken, spicy mopane worms and wild spinach on the menu.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sandwich Harbour 4x4 · Half-day Sandwich Harbour 4x4 excursion",
+      "url": "https://www.sandwich-harbour.com/activities/half-day-sandwich-harbour-4x4-excursion/",
+      "supports": "Oysters and sparkling wine on a dune or the beach; 4 hours; adults NAD 3,095 (prices valid 1 January-31 December 2026).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Levo Tours · Dolphin and seal cruise",
+      "url": "https://www.levotours.com/",
+      "supports": "3-hour dolphin and seal cruise from the Walvis Bay Waterfront, check-in 08:30, departure 09:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Getaway Magazine · Moose McGregor's Desert Bakery (16 January 2013)",
+      "url": "https://www.getaway.co.za/?p=15051336",
+      "supports": "Moose McGregor's Desert Bakery at the Solitaire petrol station, famous for its apple cake.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "The Namibian · Windhoek suspends meat permits over FMD outbreak (25 September 2026)",
+      "url": "https://www.namibian.com.na/windhoek-suspends-meat-permits-over-fmd-outbreak/",
+      "supports": "City of Windhoek suspended meat permits and the slaughter of cloven-hoofed animals at abattoirs, informal markets and social events.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap · Solitaire Petrol and Tyre Repair (node 1833247323)",
+      "url": "https://www.openstreetmap.org/node/1833247323",
+      "supports": "Fuel station and tyre repair at Solitaire on the C19 (only fuel on the Sesriem-Walvis Bay leg per self-drive-namibia).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kücki's Pub · Menu",
+      "url": "https://kuckispub.com/menu/",
+      "supports": "Atlantic Sole NAD 322; Seafood Platter for 1 (prawns, mussels, calamari, oysters, grilled fish) NAD 540; Kücki's Burger, 150 g flame-grilled beef or oryx patty, NAD 163; Oryx Steak and Hunter's Schnitzel with oryx; served since 1981.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Mola Mola Safaris · Marine Cruise & Beach Experience",
+      "url": "https://www.mola-namibia.com/marine-dolphin-cruise/",
+      "supports": "09:00-12:30 from the Walvis Bay Waterfront; NAD 2,190 per adult, valid 1 Nov 2026-31 Oct 2027; beach landing with oysters, light lunch platter and sparkling wine.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "The Namibian · Meat prices vary widely across butcheries (6 July 2026)",
+      "url": "https://www.namibian.com.na/meat-prices-vary-widely-across-butcheries/",
+      "supports": "June 2026 Windhoek butchery comparison: Klein Windhoek Slagtery homemade boerewors NAD 66.00/kg; Elmo's Butchery pork loin chops NAD 114.95/kg.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Windhoek Observer · Brakwater Abattoir expands coastal footprint (April 2025)",
+      "url": "https://www.we.com.na/com-ero-focus/brakwater-abattoir-expands-coastal-footprint2025-04-02152372",
+      "supports": "Retail shop in Walvis Bay's industrial area, former Tinka butchery premises opposite NaTIS; open Monday to Saturday; free deliveries to Long Beach and Swakopmund.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Namibia Wildlife Resorts · Halali Resort",
+      "url": "https://www.nwr.com.na/resorts/halali-resort/",
+      "supports": "Bush chalets and campsites with braai facilities; tourist shop combining groceries and curios.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Namibia Wildlife Resorts · Okaukuejo Resort",
+      "url": "https://nwr.com.na/resorts/okaukuejo-resort",
+      "supports": "Bush chalets and family chalets with braai facilities; restaurant, bar, shop and kiosk.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Gondwana Collection · Culturally inspired snacks to try in Namibia",
+      "url": "https://gondwana-collection.com/blog/culturally-inspired-snacks-to-try-in-namibia",
+      "supports": "Biltong of game or beef, droëwors, chilli bites; stop at Wilhelmstal Padstal on the way to Swakopmund to buy biltong.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "OpenStreetMap · Wilhelmstal (node 112255362)",
+      "url": "https://www.openstreetmap.org/node/112255362",
+      "supports": "Wilhelmstal, Erongo Region, on the B2 between Okahandja and Karibib.",
+      "checkedOn": "2026-12-02"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Kapana at Oshetu Community Market rests on a Gondwana Collection blog and Travel News Namibia (no official market page); no per-piece kapana price is published.",
+      "The Tug menu PDF (created 19 November 2026) is image-only and was read visually; prices carry no currency symbol on the menu and are shown as NAD.",
+      "Kudu is named as a game meat to look for but carries no menu price (none of the menus opened lists kudu).",
+      "Meal-cost table: tip computed at 10-15% (The Tug's menu; money-namibia) and rounded; NWR braai at its standard prepaid rate.",
+      "Foot-and-mouth outbreak: stated once in section 1, resting on The Namibian (25 Sep 2026) and New Era via allAfrica (27 Oct 2026); no City of Windhoek or ministry notice was opened. Re-check whether the Single Quarters grills trade before publication.",
+      "Xwama Cultural Village address and dishes follow windhoek.json and Xwama's own pages; the mopane worm description rests on general knowledge (Xwama's menu lists dishes without descriptions).",
+      "Reinheitsgebot claim rests on Gondwana Collection's food blog; Namibia Breweries' page was not opened.",
+      "Photos: food-namibia-5 (a second potjie) removed from the article and the ledger; food-namibia-8 (plated oryx steak, Otjiwarongo) added. No licensed photo of kapana on the grill was found on Commons.",
+      "FLAG: Café Anton prices (Brötchen, coffee, hake, schnitzel, pie) come from menu PDFs uploaded in January 2025 (wp-content/uploads/2025/01) and still linked from the hotel's own menu page; re-check at the counter before publication. Cake prices are not published.",
+      "Solitaire: Getaway Magazine (16 January 2013) names Moose McGregor's Desert Bakery at the Solitaire petrol station and its apple cake; Afar says apple strudel and apple pie. sossusvlei.json's 'apple crumble' has no source (its own note says so), so 'apple cake' is used here.",
+      "Street kapana: no dated per-piece price found in news or market sources; one plain sentence (cash, piece by piece, a taste first from New Era).",
+      "Stocking up: Windhoek butchery prices from The Namibian's June 2026 comparison; Hartlief is not named because its Windhoek shop closed on 15 July 2026 (allAfrica, June 2026). Whether NWR camp shops sell firewood or meat is not published. The unsourced 'meat bought in Outjo or Tsumeb' was dropped.",
+      "Game table: two Joe's rows; Kücki's oryx burger (NAD 163) from its own menu page; Kücki's oryx steak carries no published price.",
+      "Breakfast row: two whole Brötchen with egg salad (4 halves x NAD 35 = 140) + two cappuccinos (68) = 208, about 235 with a 10-15% tip."
+    ]
   }
- ],
- "food": [
-  {
-   "name": "Kapana",
-   "description": "Small pieces of beef grilled over an open fire and sold as they cook, dipped in salt and chilli and eaten with onion and tomato salsa and vetkoek.",
-   "whereToLook": "Oshetu Community Market, Single Quarters, Katutura; Kapana & Pap at Joe's Beerhouse, Windhoek, NAD 135.",
-   "mealPlan": "A street lunch in Windhoek, or a starter at dinner."
-  },
-  {
-   "name": "Springbok and oryx",
-   "description": "Antelope meat served as medallions, loin, schnitzel or carpaccio.",
-   "whereToLook": "Springbok medallions at Joe's Beerhouse (NAD 265); oryx loin at Leo's at the Castle, Hotel Heinitzburg (NAD 510).",
-   "mealPlan": "A sit-down dinner in Windhoek."
-  },
-  {
-   "name": "Walvis Bay oysters and kabeljou",
-   "description": "Oysters farmed in the Walvis Bay lagoon, served raw, and kob, a firm white Atlantic line fish, grilled.",
-   "whereToLook": "The Tug, Swakopmund: six oysters NAD 270, Skeleton Coast kabeljou NAD 395.",
-   "mealPlan": "Dinner on a Swakopmund night; book ahead."
-  },
-  {
-   "name": "Brötchen and Konditorei cake",
-   "description": "German bread rolls filled to order, and cream cakes such as Black Forest and Bienenstich.",
-   "whereToLook": "Café Anton, Hotel Schweizerhaus, 1 Bismarck Street, Swakopmund: half a roll with egg salad NAD 35; cakes priced at the counter.",
-   "mealPlan": "Breakfast or an afternoon coffee on the coast."
-  },
-  {
-   "name": "Braai and potjie with pap",
-   "description": "Boerewors, chops and sosaties over wood coals, or a meat stew slow-cooked in a three-legged iron pot, with maize porridge.",
-   "whereToLook": "NWR's prepaid braai dinner at the Etosha camps (NAD 400 per person), or your own fire at a campsite braai place.",
-   "mealPlan": "Dinner on a park night, inside the camp fence."
-  },
-  {
-   "name": "Mopane worms and Oshiwambo chicken",
-   "description": "Northern Namibian dishes: dried mopane caterpillars fried until crisp, and chicken cooked the Owambo way with wild spinach and porridge.",
-   "whereToLook": "Xwama Cultural Village, corner of Omongo Street and Independence Avenue, Wanaheda, Katutura, Windhoek.",
-   "mealPlan": "A sit-down lunch in Windhoek instead of the market."
-  }
- ],
- "faqs": [
-  {
-   "q": "Where can I eat kapana in Windhoek?",
-   "a": "At the Oshetu Community Market in Single Quarters, Katutura, busiest from Friday to Sunday and at lunchtime, or sit down for Kapana & Pap at Joe's Beerhouse (NAD 135)."
-  },
-  {
-   "q": "Where can I try Walvis Bay oysters?",
-   "a": "The Tug in Swakopmund lists six raw Walvis Bay oysters at NAD 270, or NAD 45 for one. In Windhoek, Joe's Beerhouse sells Namibian oysters at NAD 31 each."
-  },
-  {
-   "q": "What is oshifima?",
-   "a": "A stiff porridge made from mahangu (pearl millet) flour, the staple of northern Namibia, eaten with the right hand alongside meat, chicken, wild spinach, beans or mopane worms. It is home cooking rather than restaurant food."
-  },
-  {
-   "q": "Can I pay with South African rand?",
-   "a": "Yes. The Namibian dollar is pegged to the rand at par, and rand notes are accepted everywhere in Namibia."
-  },
-  {
-   "q": "How much should I tip in a restaurant?",
-   "a": "10 to 15% for good service is customary. Some restaurants, such as The Tug, add 10% to the bill for groups of eight or more."
-  }
- ],
- "sources": [
-  {
-   "label": "Gondwana Collection · Have you been to Single Quarters in Katutura?",
-   "url": "https://gondwana-collection.com/blog/have-you-been-to-single-quarters-in-katutura-namibia",
-   "supports": "Kapana at the Oshetu Community Market: beef cut into small pieces, grilled on an open fire and sold as it cooks; salsa of onion, tomato, vinegar and oil; vetkoek; market on the corner of Shanghai and Vicky Ipinge Street, Katutura (Single Quarters).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Travel News Namibia · Katutura's fresh food markets",
-   "url": "https://www.travelnewsnamibia.com/katuturas-fresh-food-markets/",
-   "supports": "Kapana sellers at Oshetu work in teams (one cuts, one grills and sells); salt and chilli spice in cartons for dipping; queues at lunchtime; mahangu and oshikundu ingredients sold at Olyeeta Open Market.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "New Era via allAfrica · FMD restrictions leave Windhoek's kapana vendors struggling (27 October 2026)",
-   "url": "https://allafrica.com/stories/202610270579.html",
-   "supports": "Outbreak announced 23 September; meat markets in Single Quarters found empty on a parliamentary visit; containment measures and partial easing.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Joe's Beerhouse · Menu",
-   "url": "https://joesbeerhouse.com/lekker-menu/",
-   "supports": "Kapana & Pap NAD 135; springbok medallions NAD 265; game loin steak 300 g NAD 289; Namibian bobotie NAD 195; eisbein NAD 309; Namibian oyster NAD 31, six NAD 185; two mieliepap cakelets NAD 23; Windhoek Lager 330 ml NAD 35; game subject to availability; 160 Nelson Mandela Avenue, Windhoek. Hansa Draught medium NAD 26.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Boutique Hotel Heinitzburg · Leo's at the Castle menu",
-   "url": "https://heinitzburg.com/en/menus/leos-at-the-castle-menu",
-   "supports": "Oryx loin with herb Knöpfle and Kalahari truffle NAD 510; springbok carpaccio NAD 275.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Boutique Hotel Heinitzburg · Contact",
-   "url": "https://heinitzburg.com/en/contact",
-   "supports": "22 Heinitzburg Street, Windhoek.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "The Tug Restaurant · Menu (PDF, November 2026)",
-   "url": "https://www.the-tug.com/menu/The-Tug-Menu-Digital.pdf",
-   "supports": "Six Walvis Bay oysters NAD 270, single NAD 45; Skeleton Coast kabeljou NAD 395 and the description of kabeljou (kob); hake NAD 235, kingklip NAD 375; O' Kapana NAD 350; seeded springbok schnitzel NAD 295; soft drinks NAD 25; oysters cultivated in Walvis Bay; tip 10-15% customary, 10% added for groups of 8 or more; kitchen last orders 21:00. The tug Danie Hugo's wheelhouse is the centrepiece of the restaurant, opened in 1993.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "The Tug Restaurant · À la carte menu and opening hours",
-   "url": "https://www.the-tug.com/the-tug-alacarte-menu",
-   "supports": "A. Schad Promenade, Molen Road, jetty area, Swakopmund; Monday to Saturday 17:00-22:00, Sunday 12:00-22:00; 19 December 2026 to 4 January 2027 daily lunch and dinner 12:00-23:00; reservations@the-tug.com, +264 64 402 356.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hotel Schweizerhaus · Café Anton",
-   "url": "https://www.schweizerhaus.net/cafe-anton/",
-   "supports": "Traditional German confectionery: Black Forest cream cake, Florentiners, Bee Sting; terrace view of the old lighthouse and the promenade; open 07:30-18:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hotel Schweizerhaus · Café Anton menus (PDF)",
-   "url": "https://www.schweizerhaus.net/menu/",
-   "supports": "Food menu to 14:00: half Brötchen with egg salad, meat salad or chicken mayonnaise NAD 35, plain half NAD 3, buttered NAD 8, toppings NAD 10-17; cakes chosen at the counter, prices vary; meat pie NAD 60; lunch 12:00-14:00 with hake NAD 155 and schnitzel NAD 160; house coffee NAD 22, cappuccino NAD 34; 15% VAT included.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hotel Schweizerhaus · Contact",
-   "url": "https://www.schweizerhaus.net/contact-us/",
-   "supports": "1 Bismarck Street, Swakopmund.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gondwana Collection · In Namibia, when are you guaranteed a braai or potjie?",
-   "url": "https://www.gondwana-collection.com/blog/in-namibia-when-are-you-guaranteed-a-braai-or-potjie",
-   "supports": "Braai means to grill; a braai meal of boerewors, lamb chops, steak, chicken, sosaties, pap, tomato-onion relish and bread on the grill; potjiekos cooked outdoors in a cast-iron three-legged pot.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gondwana Collection · Eat your way through Namibia",
-   "url": "https://gondwana-collection.com/blog/eat-food-in-namibia",
-   "supports": "Brötchen as a Namibian café staple; vetkoek as deep-fried bread dough; biltong marinated, spiced and hung to dry for about three weeks. Namibian beer brewed to the German Reinheitsgebot.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Namibia Wildlife Resorts · Standard meal rates 2026–2027",
-   "url": "https://www.nwr.com.na/meal-fees/",
-   "supports": "Prepaid meal rates at NWR resorts: dinner NAD 350, braai NAD 400.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Namibian Agronomic Board · Mahangu",
-   "url": "https://www.nab.com.na/agronomy/mahangu/",
-   "supports": "Mahangu (pearl millet) is the staple food of over 50% of the population, adapted to the North Central Regions and the Kavango.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gondwana Collection · Mahangu, manna of the north",
-   "url": "https://gondwana-collection.com/blog/mahangu-manna-of-the-north",
-   "supports": "Mahangu pounded to flour in wooden mortars; oshifima, the stiff porridge, eaten with the right hand alongside chicken, meat, wild spinach, beans, mopane worms or fish; oshikundu fermented drink.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Boutique Hotel Heinitzburg · About",
-   "url": "https://heinitzburg.com/en/about",
-   "supports": "A family-run castle hotel perched on a hilltop with views over Windhoek.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM car routing on OpenStreetMap data · Swakopmund to Walvis Bay",
-   "url": "https://router.project-osrm.org/route/v1/driving/14.5266,-22.6792;14.5053,-22.9576?overview=false",
-   "supports": "Swakopmund to Walvis Bay about 35 km by road.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "New Era · Kapanas, a way of life in sprawling Katutura",
-   "url": "https://neweralive.na/?p=181003",
-   "supports": "Kapana at the Wanaheda bus stop, Single Quarters and the Okuryongava open market, Single Quarters the most visited; busiest on Fridays, Saturdays and Sundays.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Xwama Cultural Village · About us",
-   "url": "https://www.xwama.com/about-us.php",
-   "supports": "Traditional restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura; thatched roof and stone exterior.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Xwama Cultural Village · Menu",
-   "url": "https://www.xwama.com/our-menu.php",
-   "supports": "Oshiwambo chicken, spicy mopane worms and wild spinach on the menu.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sandwich Harbour 4x4 · Half-day Sandwich Harbour 4x4 excursion",
-   "url": "https://www.sandwich-harbour.com/activities/half-day-sandwich-harbour-4x4-excursion/",
-   "supports": "Oysters and sparkling wine on a dune or the beach; 4 hours; adults NAD 3,095 (prices valid 1 January-31 December 2026).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Levo Tours · Dolphin and seal cruise",
-   "url": "https://www.levotours.com/",
-   "supports": "3-hour cruise from Walvis Bay past the oyster farms to Pelican Point; oysters and sparkling wine on board.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Getaway Magazine · Moose McGregor's Desert Bakery (16 January 2013)",
-   "url": "https://www.getaway.co.za/?p=15051336",
-   "supports": "Bakery at the Solitaire petrol station at the junction of the C14 and C19, known for its apple cake; no prices.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "The Namibian · Windhoek suspends meat permits over FMD outbreak (25 September 2026)",
-   "url": "https://www.namibian.com.na/windhoek-suspends-meat-permits-over-fmd-outbreak/",
-   "supports": "City of Windhoek suspended meat permits and the slaughter of cloven-hoofed animals at abattoirs, informal markets and social events.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap · Solitaire Petrol and Tyre Repair (node 1833247323)",
-   "url": "https://www.openstreetmap.org/node/1833247323",
-   "supports": "Fuel station and tyre repair at Solitaire on the C19 (only fuel on the Sesriem-Walvis Bay leg per self-drive-namibia).",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Kapana at Oshetu Community Market rests on a Gondwana Collection blog and Travel News Namibia (no official market page); no per-piece kapana price is published.",
-   "Café Anton menus are PDFs uploaded January 2025 and still linked from the hotel's own menu page; cake prices are not published (priced at the counter).",
-   "The Tug menu PDF (created 19 November 2026) is image-only and was read visually; prices carry no currency symbol on the menu and are shown as NAD.",
-   "Kudu is named as a game meat to look for but carries no menu price (none of the menus opened lists kudu).",
-   "Meal-cost table: tip computed at 10-15% (The Tug's menu; money-namibia) and rounded; NWR braai at its standard prepaid rate.",
-   "Foot-and-mouth outbreak: stated once in section 1, resting on The Namibian (25 Sep 2026) and New Era via allAfrica (27 Oct 2026); no City of Windhoek or ministry notice was opened. Re-check whether the Single Quarters grills trade before publication.",
-   "Solitaire bakery: the only source found is Getaway Magazine (16 January 2013), which names its apple cake (not strudel) and gives no prices; the bakery has no official site.",
-   "Xwama Cultural Village address and dishes follow windhoek.json and Xwama's own pages; the mopane worm description rests on general knowledge (Xwama's menu lists dishes without descriptions).",
-   "Reinheitsgebot claim rests on Gondwana Collection's food blog; Namibia Breweries' page was not opened.",
-   "Photos: food-namibia-5 (a second potjie) removed from the article and the ledger; food-namibia-8 (plated oryx steak, Otjiwarongo) added. No licensed photo of kapana on the grill was found on Commons."
-  ]
- }
 }
