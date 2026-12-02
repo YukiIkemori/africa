@@ -368,3 +368,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 238 pages, 0 indexable, and 22 overlays per each of the five
   translated languages. The country remains hidden. The English source queries above also apply to Swedish.
 - Next language in delivery order: Dutch (`nl`). Independent translation precheck and review are pending.
+
+## Stage: translated (Dutch) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Dutch (`nl`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  162 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Dutch labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 36 WARNING**.
+  Warning candidates: 4 English words, 26 negation or limitation, 6 numeric forms. `translation_qa.py`: short 0, register 6,
+  other-language 12, identical across languages 0 in the Dutch run. The six register candidates are speed units ending in /u. The 12 language candidates are Dutch entries with proper names, short table labels or Dutch words classified as other languages.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 260 pages, 0 indexable, and 22 overlays for each of the
+  6 translated languages. The country remains hidden. The source queries above also apply to Dutch.
+- Next language in delivery order: Danish (`da`). Independent translation precheck and review are pending.
