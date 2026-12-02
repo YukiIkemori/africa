@@ -1,0 +1,286 @@
+{
+ "lang": "cs",
+ "source": "best-time-south-africa",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Kdy jet do Jihoafrické republiky",
+ "province": "Jihoafrická republika",
+ "title": "Kdy jet do JAR: léto v Kapsku, zima v Krugeru a sezóna velryb",
+ "description": "V Kapsku je sucho v létě, v Krugeru v zimě. Přehled srážek po měsících, sezóny velryb a školních prázdnin v JAR v roce 2027.",
+ "searchIntent": "Nejlepší doba na cestu do Jihoafrické republiky: suché léto a deštivá zima v Kapském Městě, období sucha v Krugeru, sezóna velryb u Hermanusu a školní prázdniny v roce 2027.",
+ "intro": "Dvě hlavní části první cesty mají opačné roční období. V Kapském Městě spadne nejvíce srážek v zimě, především od června do srpna. V nížinách kolem Krugeru naopak téměř všechen déšť připadá na léto a od května do září je sucho. Každé období nabízí něco jiného: na jaře velryby a plané květiny, v létě mláďata a tažné ptáky v Krugeru, v zimě tah sardinek a sníh v Dračích horách. Školní prázdniny určují, kdy jsou nejdražší lety a pronájem aut a kdy se plní kempy. Ubytování v lodžích v Krugeru stojí nejvíc v období sucha. Měsíc si tedy vyberte podle toho, která část cesty je pro vás důležitější.",
+ "answer": "Chcete-li spojit Kapské Město s Krugerem, jeďte v září. V Kapském Městě v tomto měsíci dlouhodobě spadne v průměru 40 mm srážek, oproti 93 mm v červnu. V Mbombele u Krugeru je průměr 23 mm, v Krugeru už začalo nejlepší období pro pozorování zvířat a v zátoce Walker u Hermanusu jsou velryby jižní. Září je také prvním měsícem období zvýšeného rizika malárie v Krugeru. Pokud míříte jen do Kapska, nejsušší je listopad až březen. Pokud jedete jen do Krugeru, nejlepší doba na pozorování zvířat je od srpna do listopadu, na konci období sucha. Cenu pronájmu auta určují školní prázdniny. Automat od Pace na týden nebo déle stojí v Kapském Městě od 10. prosince do 10. ledna ZAR 665 na den, oproti 535 ZAR od 16. dubna 2027. Pokud cestujete o školních prázdninách, rezervujte nejprve kemp v Krugeru a auto a až potom letenky.",
+ "duration": "Nejdříve vyberte měsíc, potom trasu. Termíny ve školních prázdninách rezervujte přednostně.",
+ "base": "Kapské Město, Kruger, Johannesburg a Durban",
+ "season": "Září vyhovuje cestě do Kapska i Krugeru. Do Kapska jeďte od listopadu do března, za zvířaty do Krugeru nejlépe od srpna do listopadu.",
+ "keywords": [
+  "kdy jet do Jihoafrické republiky",
+  "počasí v Kapském Městě po měsících",
+  "Kruger období sucha",
+  "Hermanus sezóna velryb",
+  "školní prázdniny Jihoafrická republika 2027"
+ ],
+ "sections": [
+  {
+   "title": "Dvě podnebí na jedné cestě",
+   "paragraphs": [
+    "V Kapském Městě prší hlavně v zimě. Nejdeštivější je červen až srpen a nejsušší listopad až březen. V nížinách kolem Krugeru i v Johannesburgu a Durbanu přinášejí déšť letní bouřky a nejméně prší v zimě. Ideální měsíc pro jednu polovinu země je v té druhé nejdeštivější. Obvyklým kompromisem je proto září, kdy se v obou částech mění sezóna.",
+    "Tabulka uvádí dlouhodobé měsíční průměry podle klimatologických normálů stanic Světové meteorologické organizace. Kapské Město, Durban a Johannesburg mají údaje za roky 1961 až 1990, Mbombela, nejbližší stanice ke Krugeru, za roky 1981 až 2010. První je úhrn srážek, druhá hodnota je průměr denních maximálních teplot.",
+    "| Měsíc | Kapské Město | Mbombela u Krugeru | Durban | Johannesburg |\n| --- | --- | --- | --- | --- |\n| Leden | 15 mm, 26,1 °C | 132 mm, 27,9 °C | 134 mm, 27,8 °C | 125 mm, 25,6 °C |\n| Únor | 17 mm, 26,5 °C | 124 mm, 27,9 °C | 113 mm, 28,0 °C | 90 mm, 25,1 °C |\n| Březen | 20 mm, 25,4 °C | 99 mm, 27,1 °C | 120 mm, 27,7 °C | 91 mm, 24,0 °C |\n| Duben | 41 mm, 23,0 °C | 45 mm, 25,4 °C | 73 mm, 26,1 °C | 54 mm, 21,1 °C |\n| Květen | 69 mm, 20,3 °C | 13 mm, 24,2 °C | 59 mm, 24,5 °C | 13 mm, 18,9 °C |\n| Červen | 93 mm, 18,1 °C | 8 mm, 22,3 °C | 28 mm, 23,0 °C | 9 mm, 16,0 °C |\n| Červenec | 82 mm, 17,5 °C | 10 mm, 22,2 °C | 39 mm, 22,6 °C | 4 mm, 16,7 °C |\n| Srpen | 77 mm, 17,8 °C | 10 mm, 23,6 °C | 62 mm, 22,8 °C | 6 mm, 19,4 °C |\n| Září | 40 mm, 19,2 °C | 23 mm, 25,6 °C | 73 mm, 23,3 °C | 27 mm, 22,8 °C |\n| Říjen | 30 mm, 21,3 °C | 61 mm, 25,5 °C | 98 mm, 24,0 °C | 72 mm, 23,8 °C |\n| Listopad | 14 mm, 23,5 °C | 103 mm, 26,3 °C | 108 mm, 25,2 °C | 117 mm, 24,2 °C |\n| Prosinec | 17 mm, 24,9 °C | 115 mm, 27,3 °C | 102 mm, 26,9 °C | 105 mm, 25,2 °C |",
+    "Měsíční průměry nezaručí den bez deště, ale napoví, kde je pravděpodobnější. Stručný přehled po měsících:",
+    "| Měsíce | Kapské Město | Kruger | Další zajímavosti |\n| --- | --- | --- | --- |\n| Leden a únor | Sucho, horko (15 až 17 mm) a vítr. Školní prázdniny do 12. ledna | Zeleň, horko a déšť (124 až 132 mm). Mláďata a tažní ptáci | V Durbanu horko a déšť |\n| Březen a duben | V březnu sucho (20 mm), v dubnu změna (41 mm) | Déšť ustupuje (99 mm, pak 45 mm) | Velikonoce od 26. do 29. března, školní prázdniny od 20. března do 5. dubna, kvetoucí cibuloviny v Nieuwoudtville |\n| Květen a červen | Začíná pršet (69 mm, pak 93 mm). Klid, nejlevnější pronájem auta | Sucho (8 až 13 mm) a mírné teploty. Dobré podmínky k pozorování zvířat | Tah sardinek od května, školní prázdniny od 26. června |\n| Červenec a srpen | Deštivo (77 až 82 mm) a chladno. Připlouvají velryby | Sucho, chladná rána. Nejlepší období pro pozorování zvířat začíná v srpnu | Sníh v Dračích horách, květiny v Namaqualandu od začátku srpna |\n| Září a říjen | Déšť ustupuje (40 mm, pak 30 mm). Velryby se pozorují nejsnáze | Nejlepší období pro pozorování zvířat. Sucho v září (23 mm), první déšť v říjnu (61 mm). Sezóna malárie od září | Školní prázdniny od 23. září do 4. října, Den kulturního dědictví a festival velryb |\n| Listopad a prosinec | Sucho a teplo (14 až 17 mm). Fouká jihovýchodní vítr | Nejlepší období končí v listopadu. Déšť (103 až 115 mm) a mláďata | Školní prázdniny od 9. prosince. Časy vstupu pro jednodenní návštěvníky Krugeru |",
+    "Až si vyberete měsíc, [průvodce první cestou](south-africa/first-trip-south-africa) vám pomůže rozdělit noci mezi jednotlivé oblasti."
+   ]
+  },
+  {
+   "title": "Co přinášejí jednotlivá roční období",
+   "paragraphs": [
+    "Léto od listopadu do března je v Krugeru zelenou sezónou a nabízí vlastní lákadla. Před zimou na severní polokouli sem přilétají tažní ptáci. K vidění je přes 500 druhů a vlhy karmínové hnízdí v otvorech v suchých březích. V buši se také objevuje spousta mláďat. Bývá velké horko, proto vyjíždějte brzy ráno a pozdě odpoledne.",
+    "V zimě, od června do srpna, dorazí tah sardinek k pobřeží KwaZulu-Natalu. Od května putují miliony sardinek od Kapska na sever. Sledují je delfíni, žraloci, lachtani jihoafričtí, velryby a potápějící se terejové. Do konce července sardinky odplují. Ve stejných měsících mají Dračí hory suché a slunečné dny na túry a studené noci. Je to jedno z mála míst v Jihoafrické republice, kde většinu let sněží. Nejpravděpodobnější je to od července do začátku srpna u Giant's Castle, Cathedral Peak, Underbergu a v průsmyku Sani.",
+    "Od srpna až do jara přichází v Severním Kapsku sezóna květin. Namaqualandské kopretiny a přes 3 500 dalších druhů kvetou od začátku srpna do konce září, nejlépe od konce srpna, podél silnice N7 přes národní park Namaqua a Kamieskroon až do Springboku. Ve stejné době jsou v zátoce Walker velryby. V březnu a dubnu se v Nieuwoudtville otevírají květy místních cibulovin.",
+    "Podzim, tedy duben a květen, je v obou částech země klidným mezisezónním obdobím. V Mbombele klesne úhrn srážek ze 45 mm v dubnu na 13 mm v květnu. V Kapském Městě se denní maxima stále pohybují v průměru od 20,3 do 23,0 °C, než déšť zesílí (41 mm v dubnu a 69 mm v květnu). Jediné školní prázdniny jsou velikonoční a končí 5. dubna 2027. Od 16. dubna klesá u Pace v Kapském Městě cena pronájmu auta na týden či déle na 535 ZAR za den."
+   ]
+  },
+  {
+   "title": "Kapské Město a Garden Route: suchá léta, zelené zimy",
+   "paragraphs": [
+    "Od listopadu do března spadne v Kapském Městě v průměru 14 až 20 mm srážek měsíčně a průměrná denní maxima dosahují 23,5 až 26,5 °C. Je to čas pláží, Stolové hory a dlouhých večerů na vinicích. Je to také období větru. Silný jihovýchodní vítr přezdívaný „Cape Doctor“ může za jasného horkého počasí foukat celé dny a přetáhnout přes Stolovou horu pokrývku z mraků. Lanovka jezdí, jen když to počasí dovolí, a jízdenky platí sedm dní. Nechte si proto horu na první bezvětrné ráno. Moře se neohřívá stejně jako vzduch. Atlantické pláže, například Clifton a Camps Bay, omývá studený Benguelský proud, který podél západního pobřeží teče na sever. V létě tam navíc vystupuje studená voda z hlubin. Muizenberg a další pláže v zátoce False Bay omývá voda z Indického oceánu a je tam o několik stupňů teplejší než v zátoce Table Bay. Koupejte se proto tam. Léto je také nejrušnější a nejdražší období a uprostřed něj jsou školní prázdniny.",
+    "Od června do srpna je nejdeštivěji, se 77 až 93 mm srážek a průměrnými maximy 17,5 až 18,1 °C. Noční průměry dosahují 7,0 až 7,8 °C. Déšť přichází s frontami a neprší každý den. Zima je klidnější a levnější, ale dny na Stolové hoře a mysu Cape Point si naplánujte s možností je přesunout. V září a říjnu srážek ubývá (40 mm a 30 mm) a přicházejí první teplé dny.",
+    "Na Garden Route není žádná stanice WMO. V Gqeberze (Port Elizabeth) na jejím východním konci spadne každý měsíc 38 až 67 mm srážek, nejvíce v srpnu. Průměrná maxima se pohybují od 20,0 °C v srpnu do 25,9 °C v únoru. S přeháňkami počítejte v každém období a se zimami mírnějšími než v Kapském Městě. Trasou vás provede [průvodce Garden Route](south-africa/garden-route)."
+   ]
+  },
+  {
+   "title": "Kruger: suchá zima a zelené léto",
+   "paragraphs": [
+    "V nížinách spadne nejvíce srážek od října do března. V Mbombele je průměr 132 mm v lednu a 115 mm v prosinci. Od května do září tam průměrně spadne 8 až 23 mm za měsíc. Od srpna do listopadu se zvířata pozorují nejlépe. Tráva je ještě nízká a stáda se před příchodem dešťů shromažďují u napajedel. Zvířata dobře uvidíte i v předchozích chladnějších měsících, které jsou mnohem příjemnější než letní horko. Zimní dny jsou teplé, s průměrnými maximy od 22,2 do 23,6 °C mezi červnem a srpnem, ale časné ranní vyjížďky jsou chladné. Průměrné minimum v Mbombele je v červenci 7,4 °C, do otevřeného vozidla si proto přibalte teplou vrstvu.",
+    "V létě se buš zazelená, odpoledne přicházejí bouřky a v Mbombele se průměrná maxima blíží 28 °C. Je to zároveň vrchol sezóny malárie. V Krugeru a sousedních soukromých rezervacích, například v Sabi Sand, existuje určité riziko po celý rok. Od září do května doporučuje britská organizace NaTHNaC tablety. Od června do srpna hodnotí riziko jako velmi nízké a doporučuje chránit se před komářím bodnutím. Německo je v těchto měsících hodnotí jako střední a americké CDC doporučuje tablety pro Kruger a sousední okresy celoročně. Hoedspruit, Hazyview a Mbombelu považuje NaTHNaC za oblasti s nízkým rizikem, kde doporučuje chránit se před komářím bodnutím. Kapské Město, Garden Route, Johannesburg, Durban a Dračí hory jsou bez rizika. Horečka 38 °C a více, která se objeví od týdne po vstupu do oblasti s malárií až do roku po cestě, vyžaduje neodkladný test na malárii. V [průvodci zdravím a bezpečností](south-africa/health-and-safety-south-africa) najdete, které tablety probrat v centru cestovní medicíny.",
+    "Délku dne určují časy bran. Podle přehledů místních průvodců a provozovatelů se vstupní brány Krugeru otevírají od října do března v 05:30 a od dubna do září v 06:00. Všechny brány se zavírají od listopadu do února v 18:30, od května do července v 17:30 a v ostatních měsících v 18:00. Na cestách tak máte od listopadu do února 13 hodin a od května do července 11,5 hodiny. Se zastávkami u zvířat počítejte s rychlostí asi 30 km/h. Na poslední vyjížďku vyrazte včas, abyste stihli dojet do kempu nebo k bráně před zavřením. SANParks u každé brány celoročně uplatňuje denní limit na jednodenní návštěvníky. Naplňuje se hlavně o prodloužených víkendech a školních prázdninách. Po naplnění smějí dovnitř jen jednodenní návštěvníci s předem rezervovaným časem. První termín začíná v 05:30 a hosté s přenocováním se do limitu nepočítají. [Průvodce Krugerem](south-africa/kruger-national-park) vysvětluje časy bran, denní limit a volbu mezi kempem v parku a soukromou rezervací podle roční doby."
+   ]
+  },
+  {
+   "title": "Sezóna velryb u Hermanusu",
+   "paragraphs": [
+    "Velryby jižní připlouvají do zátoky Walker u Hermanusu přibližně od června do listopadu, aby tu přivedly na svět mláďata a pářily se. Nejsnáze je uvidíte od srpna do října a od září do listopadu je setkání s nimi téměř jisté. Jejich počet v červenci se rok od roku liší a v prosinci už jsou téměř všechny pryč.",
+    "Stezka Cliff Path dlouhá 12 km vede po pobřeží od jednoho konce Hermanusu ke druhému a velryby mohou připlout na několik metrů ke skalám. Lodní výlety vyplouvají z New Harbour od června do konce listopadu. Hermanus Whale Cruises nabízí dvě hodiny plavby za 1 500 ZAR za dospělého. V sezóně se místa rychle vyprodávají, proto si je rezervujte před cestou, pokud chcete vyplout. Hermanus Whale Festival se koná o víkendu na konci září nebo začátku října. Termín na rok 2027 ještě nebyl zveřejněn. [Průvodce Hermanusem](south-africa/hermanus) popisuje vyhlídky a jednodenní výlet z Kapského Města."
+   ]
+  },
+  {
+   "title": "Johannesburg, Durban a Dračí hory",
+   "paragraphs": [
+    "V Johannesburgu na náhorní plošině prší v létě. V lednu spadne 125 mm a odpoledne přicházejí bouřky. V zimě téměř neprší (4 mm v červenci). Zimní dny jsou jasné, ale chladné. V červnu a červenci se průměrná maxima pohybují od 16,0 do 16,7 °C, v noci teplota klesá k 4 °C. Pro zastávku na jednu noc cestou do Krugeru je vhodný kterýkoli měsíc. Od května do srpna si vezměte bundu.",
+    "V Durbanu je teplo celý rok, s průměrnými maximy od 22,6 °C v červenci do 28,0 °C v únoru. Nejsušší měsíce jsou červen a červenec (28 mm a 39 mm) a nejdeštivější leden až březen, kdy měsíčně spadne 113 až 134 mm. Pláže omývá teplý Indický oceán, a tak se většinu měsíců můžete koupat. Na hlavních plážích jsou sítě proti žralokům a plavčíci. Nejrušněji je na plážích od prosince do února. [Průvodce Durbanem](south-africa/durban) a [průvodce Dračími horami](south-africa/drakensberg) popisují, co jednotlivá období znamenají pro pláže a hory. V obou oblastech přichází déšť v létě."
+   ]
+  },
+  {
+   "title": "Školní prázdniny a svátky v roce 2027",
+   "paragraphs": [
+    "Během jihoafrických školních prázdnin se plní kempy v Krugeru, Garden Route i pobřeží a zdražuje pronájem aut. Podle kalendáře ministerstva základního vzdělávání na rok 2027 probíhá výuka ve veřejných školách od 13. ledna do 19. března, od 6. dubna do 25. června, od 20. července do 22. září a od 5. října do 8. prosince. Prázdniny tedy vycházejí na 20. března až 5. dubna, 26. června až 19. července a 23. září až 4. října. Dlouhé letní prázdniny začínají 9. prosince. Letní prázdniny v roce 2026 trvají do návratu do škol 13. ledna 2027. Tyto termíny vycházejí z kalendáře, který ministerstvo zveřejnilo ve věstníku v únoru 2025. Vládní přehled uvádí konec třetího vyučovacího období 1. října a začátek čtvrtého 11. října. Jarní prázdniny proto mohou připadnout o týden později.",
+    "Prodloužené víkendy zvyšují poptávku. Velikonoce připadají na 26. až 29. března 2027 (Velký pátek a Den rodiny) a Den kulturního dědictví na pátek 24. září. Ceny pronájmu aut se řídí prázdninami. Automat u Pace v Kapském Městě na týden nebo déle stojí 665 ZAR za den od 10. prosince do 10. ledna, 615 ZAR od 17. listopadu do 9. prosince a od 11. ledna do 15. dubna a 535 ZAR od 16. dubna 2027. Podobně je to s lety. Zpáteční letenky SAA v ekonomické třídě mezi Johannesburgem a Kapským Městem začínaly na 3 355 ZAR při cestě mezi 8. prosincem a 4. lednem, oproti 3 109 ZAR za zpáteční let uprostřed týdne koncem ledna. Pokud máte pevný termín o prázdninách, rezervujte nejdřív kemp v Krugeru a auto. [Průvodce festivaly a akcemi](south-africa/festivals-and-events-south-africa) uvádí všechny svátky v roce 2027 i velké akce.",
+    "Ceny ubytování se řídí dvěma kalendáři. Bungalovy v kempech SANParks mají stejnou cenu i během školních prázdnin. Podle orientačního ceníku rezervační agentury Siyabona Africa stojí bungalov ve Skukuze 2 220 ZAR za noc a ubytovací jednotku po celý rok od 1. listopadu 2026. Kempy se tedy zaplní, ceny bungalovů se nezvyšují. Během rušných týdnů zdražují jen stanoviště v kempu (551 ZAR místo 423 ZAR). Lodže v Krugeru naopak stanovují ceny podle sezóny pozorování zvěře. Kruger Shalati má u svého vlaku na starém mostě Selati přes řeku Sabie ubytování Bridge House. Při pobytu na jednu či dvě noci stojí od 1. července do 31. října 2027 10 700 ZAR za dospělého a noc ve sdíleném pokoji, proti 8 700 ZAR od 11. ledna do 31. března 2027 a 9 700 ZAR o Vánocích a od dubna do června. V ceně jsou všechna jídla, nápoje podniku a dvě safari vyjížďky denně. Vstupné do parku a příspěvek místní komunitě ve výši 1 % se platí zvlášť. Sabi Sabi má jeden ceník od 1. března 2026 do 28. února 2027, ale při příjezdu mezi 20. prosincem a 5. lednem připočítává 15 %."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Je zima nevhodná doba na návštěvu Kapského Města?",
+   "a": "Je to období dešťů. V červnu spadne v průměru 93 mm srážek a průměrná maxima se pohybují kolem 18 °C. Je klidněji a levněji a zároveň začíná sezóna velryb. Venkovní program si ale nechte posuvný."
+  },
+  {
+   "q": "Kdy je v Krugeru nejnižší riziko malárie?",
+   "a": "Od června do srpna, kdy britská organizace NaTHNaC hodnotí riziko jako velmi nízké a doporučuje chránit se před komářím bodnutím. Německo je hodnotí jako střední a americké CDC doporučuje tablety pro Kruger celoročně. Určité riziko existuje každý měsíc. Od září do května, kdy je nejvyšší, NaTHNaC doporučuje tablety pro Kruger i přilehlé soukromé rezervace."
+  },
+  {
+   "q": "Kdy je v Krugeru nejlepší doba na pozorování zvířat?",
+   "a": "Od srpna do listopadu, na konci období sucha. Tráva je tehdy nízká a před dešti se zvířata shromažďují u napajedel. Dobré a chladnější podmínky jsou také od května do července. Od prosince do března je zeleno, horko a deštivo, k vidění jsou mláďata a tažní ptáci."
+  },
+  {
+   "q": "Kdy mohu u Hermanusu vidět velryby?",
+   "a": "Přibližně od června do listopadu, nejsnáze od srpna do října. V prosinci už jsou téměř všechny pryč."
+  },
+  {
+   "q": "Je moře u Kapského Města dost teplé na koupání?",
+   "a": "Na atlantických plážích, jako jsou Clifton a Camps Bay, je voda studená i v létě. Podél pobřeží proudí na sever Benguelský proud a v létě vystupuje z hlubin studená voda. Zátoku False Bay u Muizenbergu omývá voda z Indického oceánu, která je o několik stupňů teplejší. Na plážích Durbanu u Indického oceánu je voda na koupání dost teplá po většinu roku."
+  },
+  {
+   "q": "Který měsíc vyhovuje Kapskému Městu i Krugeru?",
+   "a": "Září. V Kapském Městě množství srážek kleslo asi na 40 mm, v Mbombele u Krugeru spadne v průměru 23 mm, v Krugeru už začalo nejlepší období pro pozorování zvířat a v zátoce Walker jsou velryby. Je to také první měsíc období zvýšeného rizika malárie v Krugeru. V říjnu je v Krugeru deštivěji (61 mm)."
+  },
+  {
+   "q": "Kdy jsou v Jihoafrické republice školní prázdniny v roce 2027?",
+   "a": "Od 20. března do 5. dubna, od 26. června do 19. července, od 23. září do 4. října a od 9. prosince. Letní prázdniny v roce 2026 trvají do návratu do škol 13. ledna 2027."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Světová meteorologická organizace · Podnebí Kapského Města",
+   "supports": "Klimatologické normály stanice Kapské Město za roky 1961 až 1990: měsíční průměry maximálních a minimálních teplot a srážek."
+  },
+  {
+   "label": "Světová meteorologická organizace · Podnebí Nelspruitu (Mbombely)",
+   "supports": "Klimatologické normály stanice Nelspruit za roky 1981 až 2010: měsíční průměry maximálních a minimálních teplot a srážek (8 až 23 mm za měsíc od května do září, 132 mm v lednu, 115 mm v prosinci a průměrné červencové minimum 7,4 °C)."
+  },
+  {
+   "label": "Světová meteorologická organizace · Podnebí Johannesburgu",
+   "supports": "Klimatologické normály stanice Johannesburg za roky 1961 až 1990: měsíční teploty a srážky."
+  },
+  {
+   "label": "Světová meteorologická organizace · Podnebí Durbanu",
+   "supports": "Klimatologické normály stanice Durban za roky 1961 až 1990: měsíční teploty a srážky."
+  },
+  {
+   "label": "Světová meteorologická organizace · Podnebí Port Elizabeth (Gqeberhy)",
+   "supports": "Klimatologické normály stanice Port Elizabeth za roky 1981 až 2010: měsíční teploty a srážky."
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Jihoafrická republika",
+   "supports": "Malárie v níže položených částech Mpumalangy a Limpopa včetně Krugeru. Od září do května zvýšené riziko a doporučené tablety. Od června do srpna velmi nízké riziko. Ve zbytku země žádné riziko."
+  },
+  {
+   "label": "Hermanus Tourism · Pozorování velryb",
+   "supports": "Nejlepší podmínky od července do listopadu. Od září do listopadu jsou velryby téměř jisté. Červenec a srpen se liší rok od roku. Zátoka Walker slouží k rozmnožování od června do listopadu. Cliff Path měří 12 km."
+  },
+  {
+   "label": "Hermanus Tourism · Velryby",
+   "supports": "Velryby jižní u pobřeží Cape Whale Coast mezi červnem a říjnem. Plavby za velrybami. V sezóně si plavbu rezervujte s velkým předstihem."
+  },
+  {
+   "label": "Hermanus Whale Cruises · Plavby za velrybami",
+   "supports": "Dvouhodinové plavby z New Harbour. Dospělí 1 500 R (běžná cena). Pozorování velryb od 1. června do 30. listopadu."
+  },
+  {
+   "label": "South African Tourism · Přijďte pozdravit obry",
+   "supports": "Velryby připlouvají v červnu a červenci, nejlépe se pozorují od srpna do října a v prosinci už jsou téměř všechny pryč. Hermanus Whale Festival se obvykle koná poslední zářijový víkend."
+  },
+  {
+   "label": "Ministerstvo základního vzdělávání · Školní kalendář 2027 pro veřejné školy (vládní věstník)",
+   "supports": "Výuka v roce 2027: od 13. ledna do 19. března, od 6. dubna do 25. června, od 20. července do 22. září a od 5. října do 8. prosince (žáci)."
+  },
+  {
+   "label": "Vláda Jihoafrické republiky · Školní kalendář",
+   "supports": "V roce 2026 končí žákům 4. období 9. prosince. V roce 2027 začíná 1. období 13. ledna. Tento přehled uvádí 3. období roku 2027 od 20. července do 1. října a 4. období od 11. října do (8.) 10. prosince, tedy později než kalendář ve věstníku."
+  },
+  {
+   "label": "Vláda Jihoafrické republiky · Státní svátky",
+   "supports": "Státní svátky roku 2027 včetně Velkého pátku 26. března, Dne rodiny 29. března a Dne kulturního dědictví 24. září."
+  },
+  {
+   "label": "Pace Car Rental · Ceny pronájmu aut v Kapském Městě",
+   "supports": "Skupina D, Toyota Starlet nebo obdobný vůz s automatem na 7 dní a déle: 665 ZAR za den od 10. prosince 2026 do 10. ledna 2027, 615 ZAR od 17. listopadu do 9. prosince 2026 a od 11. ledna 2027 do 15. dubna 2027 a 535 ZAR od 16. dubna 2027. Ceny zahrnují krytí Super Cover i ochranu při krádeži a 200 km na den."
+  },
+  {
+   "label": "South African Airways · Lety do Jihoafrické republiky",
+   "supports": "Ceník k 1. prosinci 2026: zpáteční let mezi Johannesburgem a Kapským Městem v ekonomické třídě od 3 355 ZAR (8. prosince 2026 až 4. ledna 2027) a od 3 109 ZAR (20. až 21. ledna 2027). Ceny jsou označené hvězdičkou."
+  },
+  {
+   "label": "Město Kapské Město · Prudké větry a vichřice",
+   "supports": "Jihovýchodní nebo jižní vítr o síle vichřice může v letních měsících foukat několik dní za sebou. „Cape Doctor“ fouká za jasných, horkých a slunečných dnů a nad Stolovou horou se při něm tvoří „ubrus“ z mraků."
+  },
+  {
+   "label": "Table Mountain Aerial Cableway · Ceny jízdenek",
+   "supports": "Lanovka jezdí, když to počasí dovolí, a při špatném počasí může zavřít. Jízdenky platí 7 dní. Online jízdenku lze využít v nejbližší den provozu v daném týdnu nebo požádat o vrácení peněz."
+  },
+  {
+   "label": "Americké CDC · Zdraví cestujících v Jihoafrické republice",
+   "supports": "Doporučuje preventivní léky proti malárii pro Krugerův národní park a okres Ehlanzeni (Mpumalanga) po celý rok bez sezónní přestávky."
+  },
+  {
+   "label": "South African Tourism · Soukromá rezervace Sabi Sand",
+   "supports": "Od srpna do listopadu jsou skvělé podmínky k pozorování zvířat, protože je tráva stále nízká a zvířata se před dešti soustřeďují u napajedel. Zimní měsíce (duben až srpen) jsou také vhodné a mají mírnější teploty než vrchol léta (prosinec až březen), kdy může být úmorné horko."
+  },
+  {
+   "label": "SAnews (jihoafrická vládní tisková agentura) · Krugerův národní park zavádí limity u bran",
+   "supports": "18. prosince 2025: limity pro jednodenní návštěvníky během svátků. Po naplnění denní kapacity mají vstup jen návštěvníci s rezervací. Časová okna od 05:30. Limit se nevztahuje na hosty s přenocováním."
+  },
+  {
+   "label": "South African Tourism · Letní ptáci v Krugerově národním parku",
+   "supports": "Od listopadu do března přilétají tažní ptáci ze severní polokoule, kde je zima. Vlha karmínová hnízdí v suchých březích. V létě přes 500 druhů ptáků, spousta mláďat a velké horko."
+  },
+  {
+   "label": "South African Tourism · Zažijte tah sardinek",
+   "supports": "Zimní tah sardinek k pobřeží KwaZulu-Natalu začíná v květnu a do konce července sardinky odplují. Doprovázejí je žraloci, lachtani jihoafričtí, keporkaci, plejtváci malí, delfíni a terejové jihoafričtí."
+  },
+  {
+   "label": "South African Tourism · Čtyři důvody navštívit Dračí hory v zimě",
+   "supports": "Zima od května do konce srpna, slunečné a suché dny na túry. Jedno z mála míst v Jihoafrické republice, kde většinu let sněží. Největší šance od července do začátku srpna. Giant's Castle, Highmoor, Underberg, průsmyk Sani, Golden Gate a Cathedral Peak."
+  },
+  {
+   "label": "South African Tourism · Trasa za planými květinami Severním Kapskem",
+   "supports": "Namaqualandské kopretiny a více než 3 500 druhů od začátku srpna do konce září, nejlepší podívaná od konce srpna. N7 přes národní park Namaqua, Kamieskroon a Springbok. V březnu a dubnu kvetou cibuloviny v Nieuwoudtville."
+  },
+  {
+   "label": "Hermanus Whale Festival",
+   "supports": "Hermanus Whale Festival 2026 se konal od 2. do 4. října 2026."
+  },
+  {
+   "label": "Hello Marloth (průvodce po Marloth Parku) · Časy bran Krugeru",
+   "supports": "Časy bran podle měsíců, aktualizováno 26. října 2026. Vstupní brány otevírají od října do března v 05:30 a od dubna do září v 06:00. Všechny brány zavírají od listopadu do února v 18:30, od května do července v 17:30 a jinak v 18:00. Počítejte s průměrem 30 km/h."
+  },
+  {
+   "label": "Kurt Safari · Vstupné a časy bran Krugerova národního parku v sezóně 2026/27",
+   "supports": "Tabulka provozovatele s časy bran Krugeru. Vstupní brány se otevírají v 05:30 od října do března a v 06:00 od dubna do září. Všechny zavírají v 18:30 od listopadu do února, v 18:00 v březnu, dubnu a od srpna do října a v 17:30 od května do července."
+  },
+  {
+   "label": "Kruger Shalati · Ubytování a ceny",
+   "supports": "Bridge House, pokoj s manželskou postelí nebo dvěma samostatnými lůžky, mezinárodní standardní sazba za dospělého a noc ve sdíleném pokoji (běžné ceny): 9 150 R od 1. listopadu do 15. prosince 2026, 9 700 R od 16. prosince 2026 do 10. ledna 2027 a od 1. dubna do 30. června 2027, 8 700 R od 11. ledna do 31. března 2027 a 10 700 R od 1. července do 31. října 2027. Na historickém mostě Selati přes řeku Sabie je 24 Carriage Suites a vedle něj 7 Bridge House Suites. Cena zahrnuje všechna jídla, vína podniku, místní lihoviny a piva a dvě safari vyjížďky denně. Příspěvek místním komunitám ve výši 1 % a vstupné do Krugeru se platí zvlášť."
+  },
+  {
+   "label": "Sabi Sabi · Ceny",
+   "supports": "Ceny platí od 1. března 2026 do 28. února 2027. Ve vánoční špičce se ke všem rezervacím s příjezdem mezi 20. prosincem a 5. lednem připočítává 15 %."
+  },
+  {
+   "label": "Siyabona Africa (rezervační agentura pro Kruger) · Ceny v kempu Skukuza",
+   "supports": "Orientační sazby od 1. listopadu 2026 do 31. října 2027 za jednotku: bungalov od 2 220 R (jedna sazba na celé období), stanoviště v kempu za 423 R nebo 551 R podle termínu (551 R od 9. prosince 2026 do 12. ledna 2027 a od 19. března 2027). Sazby jsou pouze orientační a mohou se změnit."
+  },
+  {
+   "label": "Město Kapské Město · Naše jedinečné pobřeží",
+   "supports": "Teplý Střelkový proud teče na jih podél východního pobřeží a studený Benguelský proud na sever podél západního pobřeží. V létě na západním pobřeží vystupuje studená voda bohatá na živiny."
+  },
+  {
+   "label": "South African Tourism · Poznejte pobřeží zátoky False Bay",
+   "supports": "Zátoka False Bay se táhne od Muizenbergu po mys Cape Point. Voda přichází z Indického oceánu a je teplejší, přibližně o 5,5 °C než v zátoce Table Bay."
+  },
+  {
+   "label": "South African Tourism · Namočte si nohy na Golden Mile: pláže v Durbanu",
+   "supports": "Durban je známý svými plážemi a teplým Indickým oceánem. Ochranné sítě proti žralokům, označené bezpečné zóny pro koupání a plavčíci. Příjemné počasí po celý rok. Největší oblibě se těší letní měsíce od prosince do února."
+  },
+  {
+   "label": "SAnews (jihoafrická vládní tisková agentura) · Připomínka limitů u bran Krugeru pro jednodenní návštěvníky",
+   "supports": "Podle SANParks platí limit pro jednodenní návštěvníky celý rok a naplňuje se hlavně o prodloužených víkendech a školních prázdninách. Po naplnění mají vstup jen jednodenní návštěvníci s rezervací. Hostů s přenocováním se limit netýká."
+  },
+  {
+   "label": "Německé spolkové ministerstvo zahraničních věcí (Auswärtiges Amt) · Südafrika: Reise- und Sicherheitshinweise",
+   "supports": "Malárie: sezónně střední riziko od června do srpna na severovýchodě provincií Limpopo a Mpumalanga včetně Krugerova národního parku a sousedních parků."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Kapské Město"
+ },
+ "photos": {
+  "best-time-south-africa-1": {
+   "alt": "Řeka Crocodile s nízkou hladinou mezi suchou trávou a trnitými stromy v Krugerově národním parku",
+   "caption": "Řeka Crocodile na jižním okraji Krugeru v období sucha, kdy řídne tráva a zvířata se shromažďují u vody"
+  },
+  "best-time-south-africa-2": {
+   "alt": "Osamělý strom na zlatavé travnaté pláni za úsvitu ve středním Krugeru",
+   "caption": "Suchá travnatá pláň za úsvitu západně od kempu Olifants ve středním Krugeru, jak park vypadá v suchých měsících"
+  },
+  "best-time-south-africa-3": {
+   "alt": "Dvě velryby jižní se těsně u sebe vynořují u Hermanusu",
+   "caption": "Velryby jižní u Hermanusu, kde se přibližně od června do listopadu shromažďují v zátoce Walker"
+  },
+  "best-time-south-africa-4": {
+   "alt": "Řada pestře natřených plážových chatek na písku v Muizenbergu v Kapském Městě",
+   "caption": "Plážové chatky v Muizenbergu u zátoky False Bay v Kapském Městě v květnu, na začátku deštivějších měsíců"
+  },
+  "best-time-south-africa-5": {
+   "alt": "Opalující se lidé a slunečníky na pláži uShaka Beach vedle mola v Durbanu",
+   "caption": "Pláž uShaka Beach v Durbanu, kde jsou průměrná maxima nad 22 °C i v červenci"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-02",
+  "translator": "ChatGPT (Codex)"
+ }
+}

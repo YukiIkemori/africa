@@ -470,3 +470,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 370 pages, 0 indexable, and 22 overlays for each of the
   11 translated languages. The country remains hidden. The source queries above also apply to Portuguese.
 - Next language in delivery order: Czech (`cs`). Independent translation precheck and review are pending.
+
+## Stage: translated (Czech) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Czech (`cs`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Czech labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 178 WARNING**.
+  Warning candidates: 4 English words, 125 negation or limitation, 49 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 1, identical across languages 0 in the Czech run. Checked the Czech wording for advisory scope, park walking and exits from vehicles, night restrictions, malaria districts and seasons, round-trip fares, priority booking, arrival deadlines, admission tickets and room sharing. Limitation and number-form candidates include inflected Czech wording, written-out quantities and repeated years. The sole other-language flag is a Czech accommodation source with tariff dates.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 392 pages, 0 indexable, and 22 overlays for each of the
+  12 translated languages. The country remains hidden. The source queries above also apply to Czech.
+- Next language in delivery order: Hungarian (`hu`). Independent translation precheck and review are pending.
