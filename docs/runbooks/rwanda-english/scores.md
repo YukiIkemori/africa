@@ -102,3 +102,5 @@
 | rwanda-trip-cost | polish3 done | passed |
 | solo-female-travel-rwanda | polish5 done (3,450 aligned) | passed |
 | money-rwanda | score6 8.4 (blind, 2 Dec evening; spot-checks all passed) | fix6 (fix-money6.md) |
+| festivals-and-events-rwanda | score6 8.4 (blind, 2 Dec evening; no wrong fact) | restructuring pass (fix-festivals6.md) |
+| food-rwanda | score6 8.6 (blind, 2 Dec evening; no wrong fact) | PASSED (polish: "a dozen pots" -> about ten dishes, drop "generous portions", drop "taxis") |
