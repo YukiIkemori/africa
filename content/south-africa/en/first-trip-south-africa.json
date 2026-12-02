@@ -81,7 +81,7 @@
         "Book in this order. First the long-haul flight, into Cape Town if the trip starts on the Cape. Then, for a two-week trip, the Kruger nights and the flight to Skukuza together: SANParks opens rest-camp bookings 11 months ahead, the popular camps fill early, and the Kruger dates set everything else. Then the hire car: South African Tourism advises booking ahead for December to February, and Pace Car Rental in Cape Town charges ZAR 615 a day for a Group D automatic on a hire of seven days or more (ZAR 665 from 10 December to 10 January). Then the Franschhoek Wine Tram, which sells a limited number of tickets each day (ZAR 370 per person). Rooms in Cape Town, Stellenbosch and Knysna come last; the [where-to-stay guide](south-africa/where-to-stay-south-africa) names hotels in each.",
         "The [trip-cost guide](south-africa/south-africa-trip-cost) and the [14-day itinerary](south-africa/south-africa-14-days) price the two recommended trips on the ground, two sharing a room, at early-December 2026 prices:",
         "| Trip and level | For two | Per person a day |\n|---|---:|---:|\n| The Cape, 10 days, budget | ZAR 42,000 | about ZAR 2,100 |\n| The Cape, 10 days, mid-range | ZAR 58,400 | about ZAR 2,900 |\n| The Cape, 10 days, upper | ZAR 98,400 | about ZAR 4,900 |\n| The Cape and Kruger, 14 days, mid-range on the Cape and an upper-level Kruger lodge with drives and meals included | ZAR 156,200 | about ZAR 5,600 |",
-        "Each total covers rooms, meals, the hire car with fuel and tolls, sights and park fees, a SIM and 10% for tips; the 14-day total also covers the Airlink flights from Cape Town to Skukuza and back. International flights are extra. The Kruger lodge in that total includes meals, house drinks and two game drives a day, an upper-level stay; with four bungalow nights at Skukuza Rest Camp instead, the 14-day itinerary comes to ZAR 88,300 for two, which is not all in: it is before a hire car, meals and drives in Kruger, and the [Kruger guide](south-africa/kruger-national-park) plans that rest-camp stay from Skukuza Airport."
+        "Each total covers rooms, meals, the hire car with fuel and tolls, sights and park fees, a SIM and 10% for tips; the 14-day total also covers the Airlink flights from Cape Town to Skukuza and back. International flights are extra. The Kruger lodge in that total includes meals, house drinks and two game drives a day, an upper-level stay; a SANParks rest camp costs far less but has no all-in figure, because Avis and Budget at Skukuza Airport show their daily rates only in their booking systems. What is published: a Skukuza bungalow from ZAR 2,220 a night for the unit, and mains at the Cattle Baron restaurant in Skukuza and Satara from ZAR 169 (chicken schnitzel) to ZAR 305 (springbok shank) on its October 2026 menu, with breakfasts from ZAR 45; the Skukuza branch is being refurbished and serves a limited menu meanwhile. The [Kruger guide](south-africa/kruger-national-park) plans a rest-camp stay from Skukuza Airport."
       ],
       "asOf": "2026-12-01"
     }
@@ -393,6 +393,24 @@
       "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Policies/SC-PA-01-06-Excess-Currency-External-Policy.pdf",
       "supports": "Travellers declare currency on the traveller card or electronic declaration; rand notes over ZAR 100,000 and foreign currency above what a non-resident declared on arrival can be seized.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Cattle Baron · Skukuza and Satara menu (October 2026)",
+      "url": "https://www.cattlebaron.co.za/wp-content/uploads/2026/10/CB-SKUKUZA-SATARA-2026-WEB.pdf",
+      "supports": "Menu for the Skukuza and Satara branches, footed OCT 2026: eggs on toast R45; chicken schnitzel R169; springbok shank 400 g R305; gratuity not included.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Avis · Skukuza Airport (SZK) location",
+      "url": "https://www.avis.com/en/locations/za/kruger-national-park/szk",
+      "supports": "Avis desk at Skukuza Airport; opening hours; optional cover prices per day; no base daily rental rate on the page (rates in the booking engine).",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "SAnews (South African Government News Agency), SANParks announces new restaurant operators in Kruger National Park (12 October 2026)",
+      "url": "https://www.sanews.gov.za/node/84912",
+      "supports": "Former Mugg & Bean at Lower Sabie to reopen as Sabie River Café; Cattle Baron at Skukuza to be refurbished; temporary dining with limited menus during refurbishment.",
+      "checkedOn": "2026-12-01"
     }
   ],
   "review": {
@@ -419,7 +437,8 @@
       "Blind8 fixes (2026-12-02): answer adds the Franschhoek Wine Tram to the booking order (10-day guide's wording and sources); the rest-camp line gives the 14-day guide's ZAR 88,300 rest-camp total with its exclusions; the Kruger fee now rests on the Kruger guide's fee sources instead of a Rio Times press report (sanparks.org still returns 403).",
       "Blind9 round 8.4 (2026-12-02); fixed: answer cut to about 100 words (two trip shapes, booking order with the Wine Tram, per-day about ZAR 2,900 mid-range Cape from section 5; Pace rate moved to section 5's car step); Kruger-first paragraph adds five to seven hours (South African Tourism Sabi Sand page, supports widened) and the Kruger guide's about ZAR 28,220 for two for four nights in Hazyview, before flights; Wine Tram in section 5's order (ZAR 370, limited tickets; winetram.co.za sources); rest-camp ZAR 88,300 labelled as not all in; R300 warning attributed to the UK government (FCDO) with one line to check one's own government; money paragraph: cards in shops in cities and tourist towns (South African Tourism money matters), restaurant tips 10 to 20% (South African Tourism tipping), Vodacom Travel Bundle ZAR 299 (Vodacom terms), all as money-south-africa.",
       "Blind10 (2026-12-02, two scorers 8.6 and 8.4): section 2 gives the Kruger conservation fee (about ZAR 692 from 1 November 2026) and the Skukuza bungalow rate (from ZAR 2,220 per unit plus 1% levy), same figures and sources as the Kruger guide.",
-      "Blind11 (two scorers 8.4 and 8.3): lodge row labelled upper-level; SARS declaration limits added with entry-south-africa's wording and SARS sources."
+      "Blind11 (two scorers 8.4 and 8.3): lodge row labelled upper-level; SARS declaration limits added with entry-south-africa's wording and SARS sources.",
+      "2026-12-02: the partial rest-camp total (ZAR 88,300, not all in) is replaced by published unit prices (Skukuza bungalow, Cattle Baron October 2026 menu) and one sentence on why no all-in figure exists (Skukuza car-hire base rates appear only in Avis/Budget booking engines). Open item: a Skukuza car-hire base rate."
     ]
   },
   "photos": [
