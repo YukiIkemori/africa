@@ -402,3 +402,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 282 pages, 0 indexable, and 22 overlays for each of the
   7 translated languages. The country remains hidden. The source queries above also apply to Danish.
 - Next language in delivery order: Norwegian (`no`). Independent translation precheck and review are pending.
+
+## Stage: translated (Norwegian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Norwegian (`no`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  148 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Norwegian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 28 WARNING**.
+  Warning candidates: 6 English words, 15 negation or limitation, 7 numeric forms. `translation_qa.py`: short 0, register 8,
+  other-language 0, identical across languages 0 in the Norwegian run. The Bokmål register candidates are third-person possessives or specifically address a pair. Individual readers are addressed as du.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 304 pages, 0 indexable, and 22 overlays for each of the
+  8 translated languages. The country remains hidden. The source queries above also apply to Norwegian.
+- Next language in delivery order: Finnish (`fi`). Independent translation precheck and review are pending.
