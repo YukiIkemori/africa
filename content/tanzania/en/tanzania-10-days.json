@@ -3,14 +3,14 @@
  "kind": "itineraries",
  "region": "",
  "name": "Tanzania in 10 days",
- "title": "Tanzania in 10 days: the northern circuit, Stone Town and Nungwi",
- "description": "A nine-night Tanzania itinerary: five nights on the northern circuit, a flight from Arusha to Zanzibar, one night in Stone Town and three on Nungwi's beach.",
- "intro": "Four nights of game drives through Tarangire, the Serengeti and the Ngorongoro Crater, then a flight to Zanzibar for the old town and a beach to finish. The safari takes the first six days and one flight joins the two halves, so the trip needs six hotels and one operator.",
- "answer": "Book nine nights: Arusha 1, Tarangire 1, the Serengeti 2, near Ngorongoro 1, Stone Town 1 and Nungwi 3, and fly home from Zanzibar on day 10. Book a licensed safari operator first, as it fixes the route and the fees: KLA Adventures lists a private five-day circuit at USD 1,905 per person for two. Flightlink's Arusha to Zanzibar fare is USD 319 return per adult, and the Serengeti park fee is USD 82.60 per adult per 24 hours. The [nine-night budget](tanzania/tanzania-trip-cost) prices the whole route.",
+ "title": "Tanzania in 10 days: the northern circuit, Stone Town and Kendwa",
+ "description": "Nine nights from Tarangire, the Serengeti and the Ngorongoro Crater to Stone Town and Kendwa's all-tide beach, with a named stay per stop and an all-in price for two.",
+ "intro": "Ten days join Tanzania's two great draws: five nights on the northern safari circuit, from the baobab country along the Tarangire River to the kopjes of the central Serengeti and the floor of the Ngorongoro Crater, then an evening flight to Zanzibar for a morning in the old town and three nights on a beach you can swim from at any tide.",
+ "answer": "Book nine nights: Arusha 1, Tarangire 1, the central Serengeti 2, the Ngorongoro highlands 1, Stone Town 1 and Kendwa 3, and fly home from Zanzibar on day 10. Book Kati Kati Tented Camp first, then a private vehicle with driver-guide for days 2 to 6 and the evening flight from Arusha to Zanzibar on day 6. For two adults on a February 2027 trip, rooms, fees, the vehicle, the Zanzibar flight, meals, the Stone Town walk and the Mnemba dhow, tips, visas and a 10% buffer come to about USD 12,000 (USD 6,000 each) before international flights. The Serengeti fee is USD 82.60 per adult per 24 hours, and the Arusha to Zanzibar flight is up to USD 319 per person.",
  "duration": "10 days / 9 nights",
- "base": "Arusha (1), Tarangire (1), Serengeti (2), Ngorongoro (1), Stone Town (1), Nungwi (3)",
- "season": "The Serengeti herds move through the year; choose the area by month in our Serengeti guide. The rates here are for December 2026.",
- "searchIntent": "A nine-night Tanzania itinerary: five nights on the northern circuit, a flight from Arusha to Zanzibar, one night in Stone Town and three on Nungwi's beach.",
+ "base": "Arusha (1 night), Tarangire (1 night), central Serengeti (2 nights), Ngorongoro highlands (1 night), Stone Town (1 night), Kendwa (3 nights)",
+ "season": "Priced for February 2027, the calving month on the southern plains and Zanzibar's driest; June to October is the other peak. Kati Kati closes in April.",
+ "searchIntent": "Book nine nights: five on the northern circuit (Arusha, Tarangire, the Serengeti and Ngorongoro), then a flight to Zanzibar for one night in Stone Town and three at Kendwa, leaving on day 10.",
  "keywords": [
   "Tanzania in 10 days",
   "Tanzania safari and Zanzibar",
@@ -20,109 +20,138 @@
  "province": "Tanzania",
  "sections": [
   {
+   "title": "Which months suit this route",
+   "asOf": "2026-12-02",
+   "paragraphs": [
+    "This plan is priced for February, one of its best months. The herds are on the southern short-grass plains around Ndutu from about December to March, with calving peaking in February; Tarangire is in its short dry season of January and February; and February is Zanzibar's driest month, with four rain days on average against 17 in April. The long dry season, June to October, is the other peak, when the grass is short and Tarangire's river and permanent swamps are the dry-season water for thousands of migrating animals.",
+    "To be among the calving herds, swap the two Serengeti nights for a camp at Ndutu, which lies in the Ngorongoro Conservation Area and pays its fee; our [Serengeti guide](tanzania/serengeti) names the camps. Avoid April, in the long rains, from about mid-March to May: Kati Kati, the Serengeti camp in this plan, closes for the month, and April and May have the most rain days on Zanzibar. Park fees are lower from 15 March to 15 May, and our [best time guide](tanzania/best-time-tanzania) sets the months side by side.",
+    "Ramadan begins around 8 February 2027, depending on the moon sighting. On Zanzibar, avoid eating or drinking in public outside hotels and restaurants during the month; our [festivals guide](tanzania/festivals-and-events-tanzania) has the dates. The prices below are each stay's rate for February; where a stay has published no 2027 rates yet, they are its 2026 rate for the same months."
+   ]
+  },
+  {
    "title": "Day 1 · Land at Kilimanjaro and settle in Arusha",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Land at Kilimanjaro International (JRO) and take the transfer your hotel or operator arranges. Arusha is about 56 km by road, and a private transfer takes 1 to 1.5 hours; Jaynevy Tours, an Arusha operator, lists USD 60 per person each way. Before you fly, apply for the e-visa and buy the mandatory Tanzanian inbound insurance (USD 44 per adult) from the mainland insurer, as JRO is your first port of entry; both are explained in our [entry guide](tanzania/entry-tanzania).",
-    "Sleep at Kahawa House, a coffee-farm guesthouse about 6 km south-west of the centre and 3 km from Arusha Airport. A walk among the coffee bushes in the cool air at the foot of Mount Meru is all the evening needs. Dinner at the guesthouse is USD 20 per person, and our [Arusha guide](tanzania/arusha) lists restaurants if you would rather take a taxi into town."
+    "Land at Kilimanjaro International (JRO). Arusha is about 56 km away by road, and a private transfer takes 1 to 1.5 hours. Before you fly, sort out the visa and buy the compulsory inbound insurance; JRO is your first port of entry, so the insurance is the mainland policy, and our [entry guide](tanzania/entry-tanzania) explains both.",
+    "Sleep at Kahawa House, a guesthouse on a coffee farm about 6 km south-west of the centre and 3 km from Arusha Airport, with a pool, a terrace over the garden and paths through the coffee bushes. Dinner there, cooked with vegetables and fruit from farms in the Ngorongoro highlands, costs USD 20 per person. If you would rather eat in town, our [Arusha guide](tanzania/arusha) has the restaurants."
    ]
   },
   {
-   "title": "Day 2 · Drive to Tarangire",
-   "asOf": "2026-12-01",
+   "title": "Day 2 · Tarangire: baobabs and the river",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Leave Arusha after breakfast for Tarangire National Park, a drive of about 2 to 3 hours on tarmac. Tarangire is a park of baobabs and flat-topped acacias beside the Tarangire River, and elephants are its signature animal. Spend the afternoon on a game drive and sleep at Baobab Tented Camp, ten tents inside the park at Kwa Kuchinia. The [Tarangire and Lake Manyara guide](tanzania/tarangire-and-lake-manyara) describes the park in more detail.",
-    "Book the four safari nights (days 2 to 5, with the crater on day 6) through one licensed operator, who supplies the vehicle and driver-guide and pays the park fees. How operators, shared and private vehicles and fees work is in our [safari guide](tanzania/safari-tanzania)."
+    "After breakfast, drive about 120 km on tarmac to Tarangire's main gate and on to Baobab Tented Camp, ten tents at Kwa Kuchinia with views over the river. Arrive for lunch, then take the afternoon game drive; the park is open from 06:00 to 19:00.",
+    "Tarangire covers 2,850 square kilometres of acacia woodland and grass dotted with baobabs, trees that can live for 3,000 years. Its river rises in seasonal sand rivers in the south-east, runs north the length of the park and empties into Lake Burunge, and in the dry months the herds crowd along it: elephants, giraffe, zebra, wildebeest and buffalo, with fringe-eared oryx and greater kudu in the woodland, and lions and leopards. The [Tarangire and Lake Manyara guide](tanzania/tarangire-and-lake-manyara) covers the park in more detail."
    ]
   },
   {
-   "title": "Day 3 · Tarangire to the Serengeti",
-   "asOf": "2026-12-01",
+   "title": "Day 3 · Over the crater highlands to the Serengeti",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "This is the long road of the trip. After an early breakfast, drive from Tarangire to the central Serengeti, about 260 km and 6 hours by one operator's count, through Karatu and the Ngorongoro Conservation Area and out through Naabi Hill Gate, the Serengeti's south-eastern entrance. The Conservation Area fee is charged on the drive through. Arrive at Kati Kati Tented Camp in time for an evening game drive; it is a small mobile camp in the central Serengeti that is closed in April."
+    "This is the long day: from Tarangire's main gate it is about 258 km by road to Seronera, a full day with game viewing, so leave at first light with the camp's picnic lunch. The road passes the gate of Lake Manyara National Park, climbs the Rift Valley escarpment through the farmland of Karatu and enters the Ngorongoro Conservation Area at the Lodoare gate, then crosses the highlands and drops onto the short-grass plains to enter the Serengeti at Naabi Hill Gate. The crossing pays the Conservation Area fee, counted in the costs below.",
+    "The kopje beside Naabi Hill Gate is one of the few you may climb on foot, and its top gives the first wide view of the plains. Sleep at Kati Kati Tented Camp, ten tents and a family tent at ground level in the central Serengeti, each with a porch over the savannah and a bucket shower; in the evening a campfire is lit by the dining tents."
    ]
   },
   {
-   "title": "Day 4 · A full day in the Serengeti",
-   "asOf": "2026-12-01",
+   "title": "Day 4 · A full day around Seronera",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Spend the whole day on the plains around the Seronera valley, where lions and leopards rest on the kopjes and the camps and the airstrip sit. A packed breakfast and lunch let you stay out through the morning and the golden hour. See our [Serengeti guide](tanzania/serengeti) for how the area changes by month. Sleep a second night at Kati Kati."
+    "Spend the day around Seronera, at the heart of the park. This is the Serengeti of the photographs: acacia-dotted grassland running to the horizon, broken by kopjes, weathered stacks of granite boulders that trap just enough water for small worlds of their own and make natural lookouts. Guides search the gallery forest, kopjes and waterholes here for leopards and cheetahs. The herds move through the year, and our [Serengeti guide](tanzania/serengeti) matches the areas to the months.",
+    "Go out at first light, come back to camp for lunch, and go out again for the late-afternoon light. A dawn balloon flight over the central plains costs USD 599 per person in a shared balloon, with a champagne toast and a bush breakfast, and returns you to your guide at the Seronera visitor centre at about 09:45; it is an extra outside the trip total."
    ]
   },
   {
-   "title": "Day 5 · Serengeti to the Ngorongoro highlands",
-   "asOf": "2026-12-01",
+   "title": "Day 5 · Olduvai Gorge and the climb to the highlands",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "After a last early game drive, take the road east: about 60 km from Seronera to Naabi Hill Gate, 85 km from there to the crater rim and then 15 km down to the Lodoare gate, which together take about 4 to 5 hours on the legs one operator lists. Sleep at Ngorongoro Farm House, on a coffee plantation 4 km from the Lodoare gate near Karatu and outside the Conservation Area. The afternoon coffee walk through the plantation is included in the room rate."
+    "After an early drive, leave the park at Naabi Hill Gate and cross the plains to Olduvai Gorge, 100 metres deep, where the excavations of Louis and Mary Leakey found the skull of Zinjanthropus, the Nutcracker Man who lived about 1.75 million years ago, and Homo habilis. The small museum at the top of the gorge also displays casts of the Laetoli footprints, left in volcanic ash 3.6 million years ago by early hominids walking upright. Visiting the excavations themselves needs an official guide. No museum fee is published, so carry a few US dollars for it.",
+    "From the gorge the road climbs back over the highlands to the Lodoare gate, about 149 km from Seronera by road, so plan most of the day. Sleep at Ngorongoro Farm House, on a coffee plantation 4 km outside the gate, where the terrace looks across to the Oldeani volcano; the afternoon coffee walk through the plantation is included in the room rate."
    ]
   },
   {
-   "title": "Day 6 · Into the crater, then a flight to Zanzibar",
-   "asOf": "2026-12-01",
+   "title": "Day 6 · The crater at first light, then a flight to Zanzibar",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Go back through the gate early and drive down into the crater, a caldera about 20 km across whose floor of grassland, swamp and the soda lake of Lake Magadi holds wildebeest, zebra, flamingos and some of the best chances of seeing a black rhino in Tanzania. The permit covers one half-day entry, so plan for the morning and keep to the descent road your driver-guide picks. The [Ngorongoro Crater guide](tanzania/ngorongoro-crater) covers the roads and the fees.",
-    "After lunch, drive to Arusha Airport (ARK), about 150 km and 2.5 hours from Ngorongoro Farm House by the lodge's own figures, and fly to Zanzibar. Flightlink's table lists direct Arusha to Zanzibar departures at 10:00, 13:00, 15:00, 17:00 and 18:30, valid from 15 July 2026 to 28 February 2027; after a crater morning, book the 18:30, which arrives at 20:15. The printed fare is USD 319 return per adult, and one-way fares are priced in the booking system. Checked baggage is 20 kg in one piece and carry-on is 5 kg with no wheeled bags, so pack the whole trip in a soft bag. Our [transport guide](tanzania/transport-tanzania) covers the other flights and the ferry.",
-    "A taxi from Zanzibar airport (ZNZ) to Stone Town is about 8 km; one transfer operator lists USD 20 per car. Sleep at Beyt Al Salaam, a small hotel on Kelele Square in the old town, which cars cannot enter: ask the hotel to name the street entrance where the driver should stop."
+    "Be at the Lodoare gate when it opens at 06:00, because the crater permit covers a single entry of half a day. From the gate it is about 32 km round the rim to the top of the Seneto road, roughly 50 minutes; Seneto is for going down only and closes at 16:00, and the Lerai road brings you back up. The crater sinks 610 metres to a floor of about 260 square kilometres: short grass, marshes and swamps, two patches of acacia woodland and Lake Magadi, where flamingos feed. Wildebeest, zebra, eland and gazelle graze in their thousands, the crater holds the densest known population of lions, and a small number of black rhino live here. No more than five vehicles may gather at one animal. Take the Farm House's picnic lunch down with you.",
+    "Come up by the Lerai road around midday and drive back towards Arusha: the Lodoare gate is about 160 km from the town, about two hours of driving. From Arusha Airport (ARK), Flightlink's timetable, valid from 15 July 2026 to 28 February 2027, has direct flights to Zanzibar at 10:00, 13:00, 15:00, 17:00 and 18:30; after a crater morning, book the 18:30, which lands at 20:15. Flightlink's published return fare is USD 319 per person; one-way fares are quoted in its booking system. Checked baggage is one piece of 20 kg and carry-on one piece of 5 kg with no wheeled bags, so pack the whole trip in a soft bag. Our [transport guide](tanzania/transport-tanzania) covers the other flights and the ferry.",
+    "Zanzibar's airport (ZNZ) is about 8 km from Stone Town, and GoZanzibar Transfers charges a fixed USD 20 per car, paid in cash. Sleep at Tembo House Hotel on the Shangani seafront, a three-minute walk from the Old Fort, with rooms furnished with carved Swahili beds; dinner at the hotel is its half-board supplement of USD 25 per person."
    ]
   },
   {
-   "title": "Day 7 · Stone Town and the road to Nungwi",
-   "asOf": "2026-12-01",
+   "title": "Day 7 · Stone Town on foot, then Kendwa",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Give the morning to Stone Town, the UNESCO-listed old town of coral-stone houses and carved wooden doors. Walk the seafront past the Old Fort and the House of Wonders, which is closed to visitors after part of it collapsed in December 2020, then visit the Freddie Mercury Museum in Mercury House on Shangani Street (open daily 09:00 to 20:00, adults USD 8). The cathedral on the site of East Africa's last slave market is the most moving stop. Our [Stone Town guide](tanzania/zanzibar-stone-town) has the details and the cautions on dress and walking after dark.",
-    "After lunch, drive north to Nungwi, about 57 km from Stone Town; the transfer operator's fixed rate from the airport to the north-coast beaches is USD 45 per car. Sleep at Amaan Bungalows on Nungwi Beach. Nungwi is one of the beaches where Canada advises increased caution, so keep valuables in the room safe and do not walk the beach alone after dark; see our [Zanzibar beaches guide](tanzania/zanzibar-beaches)."
+    "Give the morning to Stone Town, the old heart of Zanzibar City and on UNESCO's World Heritage List since 2000: more than 2,000 coral-stone buildings packed along narrow lanes, with carved wooden doors and stone benches along the house walls. Easy Travel's private half-day walk picks you up at the hotel for USD 65 per person for two, with the entrance fees of the sights on its route included: Darajani Market, the Anglican cathedral and former slave market, the Old Fort, Forodhani Gardens, Freddie Mercury House and the House of Wonders, closed since part of it collapsed in December 2020.",
+    "The cathedral is the hardest stop and the one to stay longest at. It was built in the 1870s on the site of the town's slave market, the last permanent one in East Africa, which closed in 1873, and its altar stands over the place of the old whipping post. Have lunch at Lukmaan, a canteen where you choose at the counter, pay and sit down, for about USD 10 per person with a drink. Canada advises increased caution in and around Stone Town, Nungwi, Paje and Jambiani, and bags are snatched from passing motorbikes in the old town; keep valuables in the hotel, and our [Stone Town guide](tanzania/zanzibar-stone-town) covers the old town in full.",
+    "After lunch, drive about 55 km north to Kendwa; GoZanzibar Transfers charges USD 45 per car from Stone Town. Sleep at Zuri Zanzibar, bungalows in tropical gardens on Kendwa beach, where the half-board rate covers breakfast, dinner, water, the minibar's soft drinks and snacks and some of the watersports."
    ]
   },
   {
-   "title": "Day 8 · A swimming day on Nungwi's beach",
-   "asOf": "2026-12-01",
+   "title": "Day 8 · Kendwa's beach and the walk to Nungwi",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Nungwi and neighbouring Kendwa face open water on the north coast and can be swum at virtually any tide, unlike the east coast, where the sea goes far out. Spend the day on the sand, then walk to the village at the northern tip, where dhow builders work beside the fish market and the lighthouse. The Mnarani turtle pond, a village-run sanctuary for injured turtles, charges non-residents USD 10 per person and is best at high tide."
+    "Kendwa faces due west towards Tumbatu Island, and the sand shelves steeply enough that there is swimmable water at every state of the tide, unlike the east coast, where the sea goes far out. Swim in the morning, then walk north along the shore to Nungwi, about 45 minutes at low tide past rock overhangs and resort beaches; at high tide the sea reaches the rocks and cuts the route, so take a taxi back for the 3.6 km by road if the water has risen.",
+    "Nungwi is a working village at the island's northern tip, with dhow builders shaping hulls on the sand, the fish market and the lighthouse. Beside the lighthouse, the Mnarani turtle pond is a natural lagoon in the coral rock where the village keeps turtles caught in fishing nets or found injured until they can be released; you wade in and feed them seaweed. Entry is about USD 10 per adult, paid in cash at the gate, and the pool is fullest at high tide. Lunch at Fish Market Local Restaurant, beside the fish market and open daily from 10:00 to 21:30; budget about USD 15 per person. Our [Zanzibar beaches guide](tanzania/zanzibar-beaches) compares the north coast with Paje."
    ]
   },
   {
-   "title": "Day 9 · A reef trip or a last day on the sand",
-   "asOf": "2026-12-01",
+   "title": "Day 9 · A dhow to the Mnemba reef",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Keep the last full day flexible. Boats sell snorkelling trips to the reef around Mnemba Island, off the north-east coast, where green turtles breed and the water is clear; the Mnemba marine area charges non-East African adults USD 25 and children USD 10, and whether a boat price includes it depends on the operator. Otherwise stay on the beach and eat at Nungwi's village restaurants. Pack in the evening, as the road to the airport is about 63 km."
+    "Spend the last full day on the water. Mnemba is a private island off the north-east coast that day boats do not land on; they visit the reef around it. Spanish Dancer Divers sails a wooden dhow from its base on Nungwi Beach, with a hotel transfer from Kendwa, a guided snorkel on Mnemba's reefs, dolphin watching and a stop on a sandbank: a full day of 6 to 7 hours for USD 110 per person (USD 99 when booked ahead), with the marine park fees included. Dolphins are never guaranteed, and on some days of the month the sandbank is underwater at high tide.",
+    "If the sea is rough, spend the day on Kendwa's beach instead. Pack in the evening: the airport is about 61 km from Kendwa."
    ]
   },
   {
    "title": "Day 10 · Fly home from Zanzibar",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Take a car to Zanzibar airport (USD 45 per car at the operator's fixed rate) and fly home from ZNZ, which saves the return to the mainland: book an open-jaw ticket into JRO and out of ZNZ. Leave about 90 minutes for the road at the busier times of day."
+    "Take a car to Zanzibar airport (USD 45 per car) and fly home from ZNZ. Flying out of Zanzibar saves the return to the mainland, so book an open-jaw ticket, into Kilimanjaro and home from Zanzibar."
    ]
   },
   {
-   "title": "What the trip costs",
-   "asOf": "2026-12-01",
+   "title": "Book the camps, the vehicle and the flight",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Rooms alone for the six hotels come to USD 300 in Arusha, USD 370 in Tarangire, USD 780 for two nights in the Serengeti, USD 350 at Ngorongoro Farm House, about USD 150 in Stone Town and about USD 267 for three nights in Nungwi, at the rates listed for the weeks from 1 November to 15 December 2026. The safari nights are full board; park and concession fees and the vehicle are extra when you book camp by camp. A private five-day safari for two sharing is listed by KLA Adventures at USD 1,905 per person, including park fees, lodges, meals and a driver-guide. The three budgets for two, with every meal, transfer and flight, are in our [trip cost guide](tanzania/tanzania-trip-cost).",
-    "Park fees are per adult for each 24 hours: operators list the Serengeti at USD 82.60 and the Ngorongoro Conservation Area at USD 70.80, including 18% VAT, and the crater descent adds USD 295 per vehicle; the [safari guide](tanzania/safari-tanzania) explains them."
+    "Book Kati Kati first: it has ten tents. Then book the other five stays directly, the Arusha to Zanzibar flight on the evening of day 6, and a private vehicle with a driver-guide that collects you in Arusha on day 2 and leaves you at Arusha Airport on day 6. Joagro Safaris, an Arusha operator that runs its own Land Cruisers, prices a private 4x4 with a pop-up roof and a driver-guide at about USD 250 to 300 per vehicle per day, including fuel and the guide's pay, meals and lodging; the budget uses USD 300. Vehicles also pay their own park entry, so ask for it as a separate line on the bill.",
+    "Whoever drives you needs a Tanzanian tour-operator licence (TALA/TTLB), which the Tanzania Association of Tour Operators (TATO) checks before it accepts a member; its public directory lists the licensed members, and our [safari guide](tanzania/safari-tanzania) explains the check. Park, conservation and crater fees are paid through the government's electronic payment system, so have the vehicle company pay them at the gates and add them to its bill.",
+    "If you would rather buy the safari as one package, KLA Adventures lists a private five-day circuit for two at USD 1,905 per person, with non-resident park fees, a round-trip airport transfer and the listed meals included and tips extra; make sure the quote names the crater service fee, the Conservation Area fees and the concession fee. It uses its own lodges and adds Lake Manyara, so it replaces days 2 to 6 rather than pricing them. For a simpler room on Nungwi's main beach than Zuri, Amaan Bungalows has its rates on its own booking page."
+   ]
+  },
+  {
+   "title": "What the trip costs for two",
+   "asOf": "2026-12-02",
+   "paragraphs": [
+    "| This trip, two adults, February 2027 (USD) | Per person | For two |\n|---|---:|---:|\n| In Tanzania, from Kilimanjaro to Zanzibar | 6,000 | 12,000 |\n| With return flights from London | 7,250 | 14,500 |",
+    "The model is two adults sharing a room for the nine nights of this plan in February 2027, with a private vehicle and driver-guide for days 2 to 6. Figures are rounded to USD 10, line by line.",
+    "| For two (USD) | Amount |\n|---|---:|\n| Rooms, nine nights, with Zanzibar taxes | 6,080 |\n| Park, conservation and crater fees | 1,170 |\n| Concession fees | 330 |\n| Vehicle with driver-guide, five days | 1,500 |\n| Flight, Arusha to Zanzibar | 640 |\n| Airport and Zanzibar transfers | 230 |\n| Meals outside the room rates | 250 |\n| Stone Town walk, Mnemba dhow and turtle pond | 370 |\n| Tips | 150 |\n| Visas and insurance | 190 |\n| 10% buffer | 1,090 |\n| Total | 12,000 |",
+    "Rooms are Kahawa House at USD 310 with breakfast, then full board at Baobab Tented Camp (USD 420), Kati Kati (USD 430 a night for two nights) and Ngorongoro Farm House (USD 410), Tembo House at USD 130 with breakfast and Zuri at USD 1,160 a night on half board for three nights. Zanzibar adds a 12% hotel levy and an infrastructure tax of USD 1 to 5 per person per night by star rating; the total counts the levy and USD 5. For a trip starting by 10 December 2026, the lower short-rains rates (Zuri at USD 790) bring the same plan to about USD 10,410 for two.",
+    "Per adult per 24 hours, Tarangire costs USD 59 for one period and the Serengeti USD 82.60 for each of two; these are TANAPA's published tariff rates, in force since July 2023, plus 18% VAT. Operators list the Ngorongoro Conservation Area at USD 70.80 per adult per 24 hours and the crater service fee at USD 295 per vehicle per descent, both VAT included. Each entry into the Conservation Area is a new permit, so the plan buys three: the crossing on day 3, the crossing on day 5 and the crater morning on day 6. Camps inside a national park add a concession fee per person per night, higher in the Serengeti from July to September than in February; our [safari guide](tanzania/safari-tanzania) lists the amounts.",
+    "The vehicle is five days at USD 300. The flight is Flightlink's return fare, the most a one-way seat can cost. Transfers are USD 60 per person from JRO to Arusha and three Zanzibar cars at USD 20 and USD 45. Meals outside the room rates are dinner at Kahawa House (USD 20 per person), lunch at Baobab on arrival (USD 25), the Farm House picnic lunch (USD 15), dinner at Tembo House (USD 25), lunch at Lukmaan (about USD 10) and two beach lunches (about USD 15 each), local lunches costing USD 5 to 10 and a seafood curry at Nungwi's beach restaurants USD 8 to 15. Tips are USD 15 per person for each of the five guided days, as our [money guide](tanzania/money-tanzania) suggests for a safari. Visas are USD 50 and the inbound insurance USD 44 per adult; US citizens take the USD 100 visa. The buffer covers drinks, a SIM, the camp bed levy and the vehicle's park entry.",
+    "International flights are the one line apart: a return economy ticket from London to Kilimanjaro averages about GBP 690 to 1,210 per person by month, about USD 900 to 1,600, and the table uses USD 1,250 for the open-jaw ticket home from Zanzibar."
    ]
   }
  ],
  "faqs": [
   {
    "q": "Is this nine nights or ten?",
-   "a": "Nine nights, with departure on day 10: one in Arusha, one in Tarangire, two in the Serengeti, one near Ngorongoro, one in Stone Town and three in Nungwi."
+   "a": "Nine nights, with departure on day 10: one in Arusha, one in Tarangire, two in the Serengeti, one near the Ngorongoro Crater, one in Stone Town and three at Kendwa."
   },
   {
    "q": "Why fly to Zanzibar instead of driving back to Kilimanjaro?",
-   "a": "Flightlink flies Arusha to Zanzibar directly. After the crater morning, the 18:30 departure leaves time to reach Arusha Airport, and flying out of Zanzibar saves a return to the mainland."
+   "a": "Arusha Airport has direct evening flights to Zanzibar, so the crater morning and the flight fit into one day, and flying home from Zanzibar saves the trip back to the mainland."
   },
   {
    "q": "Can I fly from the Serengeti to Zanzibar instead?",
-   "a": "Yes. Flightlink's safari fares list Seronera to Zanzibar at USD 395 one way (net, in its safari schedule valid to 28 February 2027), which skips the road to Ngorongoro but also the crater."
+   "a": "Yes, but it skips Olduvai and the crater. Operators book these seats; Flightlink's agent fare sheet lists USD 395 one way from Seronera to Zanzibar before any operator mark-up."
   },
   {
-   "q": "Which month suits this route?",
-   "a": "The dry months of June to October and the weeks around the calving suit the Serengeti; our best-time guide matches the herds to the months. The nights, fees and rates here are for December 2026."
+   "q": "Is it safe to walk around the camps after dark?",
+   "a": "No. Wild animals often walk into camps in the parks, so ask the staff to escort you between your tent and the dining area after dark."
   },
   {
-   "q": "Is the trip priced per person or per room?",
-   "a": "Room and camp rates are per double room, park fees per adult for each 24 hours, the crater fee per vehicle, and transfers in Zanzibar per car."
+   "q": "What changes for a party of four?",
+   "a": "The vehicle and the crater service fee are charged per vehicle, so four people share the same USD 1,795 that two would pay. Rooms, park and concession fees, the flight, meals, trips, tips and visas rise with the number of people."
   }
  ],
  "airport": {
@@ -131,8 +160,8 @@
   "address": "Kilimanjaro International Airport, Arusha–Moshi road, Tanzania"
  },
  "related": [
-  "tanzania-trip-cost",
   "tanzania-7-days",
+  "tanzania-trip-cost",
   "safari-tanzania",
   "serengeti",
   "ngorongoro-crater",
@@ -140,282 +169,348 @@
   "zanzibar-beaches"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "staySection": 0,
+ "modifiedAt": "2026-12-02",
+ "staySection": 12,
  "stayProfile": "route",
- "stayText": "Book the nights in order. The four safari nights are best booked through one operator, and the Zanzibar rooms follow the flight on day 6.",
+ "stayText": "Book one night at Kahawa House, one at Baobab Tented Camp, two at Kati Kati Tented Camp, one at Ngorongoro Farm House, one at Tembo House and three at Zuri Zanzibar.",
  "hotelBases": [
   {
    "name": "Kahawa House",
-   "address": "Kahawa House, Arusha, Tanzania",
+   "address": "Acacia Grove Avenue, Arusha, Tanzania",
    "hotel": true,
    "nights": 1,
-   "note": "Night 1. A coffee-farm guesthouse about 6 km south-west of the centre and 3 km from Arusha Airport; USD 300 per double room, bed and breakfast, 1 November–15 December 2026 (USD 310 from 16 December)."
+   "note": "Night 1. A guesthouse on a coffee farm near Arusha Airport; USD 310 per double room, bed and breakfast, its 2026 rate for January–March (USD 300 from 1 November to 15 December 2026)."
   },
   {
    "name": "Baobab Tented Camp",
-   "address": "Kwa Kuchinia, inside Tarangire National Park, Tanzania",
+   "address": "Kwa Kuchinia, Tarangire National Park, Tanzania",
    "hotel": true,
    "nights": 1,
-   "note": "Night 2. USD 370 per double tent, full board, 1 November–21 December 2026; the 1% bed levy and the park concession fee are extra."
+   "note": "Night 2. Ten tents inside the park; USD 420 per double tent, full board, its 2026 rate for 6 January–29 February (USD 370 from 1 November to 21 December 2026); the 1% bed levy and the concession fee are extra."
   },
   {
    "name": "Kati Kati Tented Camp",
-   "address": "Kati Kati Tented Camp, Central Serengeti National Park, Tanzania",
+   "address": "Central Serengeti National Park, Tanzania",
    "hotel": true,
    "nights": 2,
-   "note": "Nights 3–4. A mobile camp in the central Serengeti; USD 390 per double tent, full board, 1 November–15 December 2026; park fees extra, closed in April."
+   "note": "Nights 3–4. A mobile camp, closed in April; USD 430 per double tent, full board, its 2026 rate for January–March (USD 390 from 1 November to 15 December 2026); park and concession fees extra."
   },
   {
    "name": "Ngorongoro Farm House",
-   "address": "Coffee plantation 4 km from the Lodoare gate, near Karatu, Tanzania",
+   "address": "Lodoare gate road, Karatu, Tanzania",
    "hotel": true,
    "nights": 1,
-   "note": "Night 5. USD 350 per standard double room, full board, 1 November–15 December 2026; the afternoon coffee walk is included."
+   "note": "Night 5. A lodge on a coffee plantation 4 km from the gate; USD 410 per standard double room, full board, its 2026 rate for January–March (USD 350 from 1 November to 15 December 2026); the afternoon coffee walk is included."
   },
   {
-   "name": "Beyt Al Salaam",
-   "address": "Kelele Square, Stone Town, Zanzibar, Tanzania",
+   "name": "Tembo House Hotel",
+   "address": "Shangani, Stone Town, Zanzibar, Tanzania",
    "hotel": true,
    "nights": 1,
-   "note": "Night 6. A small hotel in the old town; from USD 150 per unit, bed and breakfast, 1 November–22 December 2026 (from USD 188 from 23 December)."
+   "note": "Night 6. A seafront hotel with pools in Shangani; USD 130 for a standard double with breakfast on its 2026 rate table; dinner USD 25 per person."
   },
   {
-   "name": "Amaan Bungalows",
-   "address": "Nungwi Beach, Nungwi, Zanzibar, Tanzania",
+   "name": "Zuri Zanzibar",
+   "address": "Kendwa Beach, Zanzibar, Tanzania",
    "hotel": true,
    "nights": 3,
-   "note": "Nights 7–9. Beach bungalows at Nungwi; a typical Nungwi double costs about USD 89 a night, an estimate from a Booking.com search for a February 2027 week."
+   "note": "Nights 7–9. Bungalows in gardens on Kendwa beach; USD 1,160 per bungalow, half board with VAT, its 2026 rate for 10 January–31 March (USD 790 from 1 to 22 December 2026)."
   }
  ],
  "coordinates": [
   36.68808,
   -3.36968
  ],
- "foodSection": 9,
+ "foodSection": 10,
  "food": [
   {
-   "name": "Nyama choma",
-   "description": "Tanzanian roast meat, grilled over charcoal and eaten with the hands, usually with a side of salad or ugali.",
-   "whereToLook": "Nick Bar in Njiro, Arusha, is a popular place for it.",
-   "mealPlan": "Dinner on day 1 if you go out by taxi."
+   "name": "Mishkaki",
+   "description": "Marinated beef or chicken on thin skewers, grilled over charcoal, the grill food of Arusha's evenings.",
+   "whereToLook": "Kaka's Barbecue, Navrat Street, Arusha: beef TZS 10,000, chicken TZS 12,000.",
+   "mealPlan": "Dinner on day 1 in town, instead of the guesthouse dinner; closed on Mondays."
   },
   {
-   "name": "Barbecue and curry with naan",
-   "description": "Arusha's large Indian community gives it some of its best food, from tandoori-style grills to curries served with naan.",
-   "whereToLook": "Khan's, in the complex on Njiro Road, Arusha.",
-   "mealPlan": "A second option for day 1; go by taxi, as Njiro Road is not safe to walk at night."
+   "name": "Pilau with kachumbari",
+   "description": "Rice cooked with the meat and spiced with cinnamon and cardamom, served with a salad of tomato and onion.",
+   "whereToLook": "Lukmaan, Stone Town, choosing at the counter.",
+   "mealPlan": "Lunch on day 7, after the old-town walk."
   },
   {
-   "name": "Zanzibar pizza and grilled seafood",
-   "description": "A thin pocket of dough fried around a filling, and fish grilled over coals at the stall; the market sets up after dark.",
-   "whereToLook": "The night market in Forodhani Gardens, Stone Town, facing the harbour.",
-   "mealPlan": "Dinner on day 6 or lunch on day 7 nearby, agreeing prices before the cooking starts."
+   "name": "Octopus curry",
+   "description": "Octopus cooked soft in coconut milk with lime and spices, the island's way with the morning catch.",
+   "whereToLook": "Lukmaan, Stone Town, beside the pilau.",
+   "mealPlan": "The same lunch on day 7."
   },
   {
-   "name": "Urojo",
-   "description": "Zanzibar's tangy island soup, served with bhajia and cassava.",
-   "whereToLook": "Lukmaan Restaurant, Stone Town.",
-   "mealPlan": "Lunch on day 7 before the drive to Nungwi."
-  },
-  {
-   "name": "Grilled octopus and Zanzibar fish curry",
-   "description": "Octopus off the grill and fish in coconut and spice curry, both staples of the north-coast fishing villages.",
+   "name": "Zanzibar fish curry",
+   "description": "Fish from the village boats in a coconut and spice curry, eaten a few steps from where it was landed.",
    "whereToLook": "Fish Market Local Restaurant, beside Nungwi's fish market.",
-   "mealPlan": "Dinner on day 8 or 9."
+   "mealPlan": "Lunch on day 8, after the walk from Kendwa."
   }
  ],
  "sources": [
   {
+   "label": "Tanzania National Parks (TANAPA), Tariffs 2023/2024 (PDF)",
+   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
+   "supports": "Non-resident adult conservation fees per person per day before VAT (Serengeti USD 70, Tarangire USD 50, lower from 15 March to 15 May), hotel concession fees per person per night before VAT (Tarangire USD 40; Serengeti USD 60 and USD 50 by season), entry fees for motor vehicles, charges VAT exclusive (18%), payment through the government electronic payment gateway.",
+   "checkedOn": "2026-12-02"
+  },
+  {
    "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
    "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-   "supports": "This operator's 2026 non-resident adult rates including 18% VAT per 24 hours (Serengeti USD 82.60, Conservation Area USD 70.80 also charged in transit) and the crater service fee of USD 295 per vehicle.",
+   "supports": "This operator's listed Ngorongoro Conservation Area fee of USD 70.80 per adult per 24 hours, also charged when driving through to the Serengeti, and its crater service fee of USD 295 per vehicle per descent, both including 18% VAT. Supports these operator-listed figures only.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority, Fees schedule",
+   "url": "https://www.ngorongorocrater.org/fees.html",
+   "supports": "The entry permit is valid for one entry; the crater tour is a half day.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority, Rules and regulations",
+   "url": "https://www.ngorongorocrater.org/regulations.html",
+   "supports": "Gates open at 06:00 and close at 18:00, the Seneto descent gate at 16:00; Seneto for descent only, Lerai for ascent only; no more than five vehicles at one animal.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority, Craters and wildlife",
+   "url": "https://www.ngorongorocrater.org/craters.html",
+   "supports": "Crater depth of 610 metres and floor of 260 square kilometres; grassland, marshes, swamps and two patches of acacia woodland; over 25,000 large animals including 26 black rhinoceros, wildebeest, zebra, eland and gazelles; the densest known population of lions; flamingos on Lake Magadi.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority, Oldupai Gorge and Laetoli",
+   "url": "https://www.ngorongorocrater.org/oldupai.html",
+   "supports": "The 100-metre gorge; the Leakeys' excavations, Zinjanthropus of about 1.75 million years and Homo habilis; the 3.6-million-year Laetoli footprints displayed in the museum at the top of the gorge; an official guide needed for the excavations.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority, How to get here",
+   "url": "https://www.ngorongorocrater.org/information.html",
+   "supports": "The road from Arusha to the Lodoare gate is 160 km, all on tarmac, and takes about two hours.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Lodoare gate to the Seneto descent road",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.2987%2C35.5925%3B-3.1672%2C35.4843",
+   "supports": "About 32 km by road from the Lodoare gate to the top of the Seneto descent road, roughly 50 minutes.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA), Tarangire National Park brochure (PDF)",
+   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1632297156-TA.pdf",
+   "supports": "121 km of tarmac from Arusha to the main gate; open 06:00 to 19:00; area of 2,850 square kilometres; the river fed by seasonal sand rivers, flowing north into Lake Burunge, with its permanent swamps as dry-season water for thousands of migratory animals; baobabs living up to 3,000 years; elephants, giraffes, fringe-eared oryx, greater kudu, wildebeest, zebra, buffalo, lions and leopards; dry seasons June to October and January to February.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "NASA Earth Observatory, Circling the Serengeti",
+   "url": "https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/",
+   "supports": "Wildebeest congregate at Ndutu, at the southern tip of the Serengeti plains, from December to March and give birth there each February; Ndutu lies in the Ngorongoro Conservation Area.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "UAE Astronomy Centre projection, reported by The National, Ramadan 2027",
+   "url": "https://www.thenationalnews.com/news/uae/2026/10/06/ramadan-2027-uae-dates-eid-al-fitr-holiday/",
+   "supports": "Ramadan 2027 projected to begin on 8 February, subject to the moon sighting.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "UK FCDO, Tanzania safety and security",
+   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+   "supports": "A high proportion of Muslims on Zanzibar; during Ramadan avoid eating or drinking in public outside hotels or restaurants.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Wikivoyage, Serengeti National Park",
+   "url": "https://en.wikivoyage.org/wiki/Serengeti_National_Park",
+   "supports": "The road from Arusha past the Lake Manyara gate, up the Rift Valley escarpment through farmland to the Ngorongoro Conservation Area, down onto the plains and in at Naabi Hill Gate; Seronera at the centre of the park for leopards and cheetahs, with gallery forests, kopjes and waterholes.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "National Geographic, How to plan your first visit to Serengeti National Park",
+   "url": "https://www.nationalgeographic.com/travel/article/serengeti-national-park-tanzania",
+   "supports": "Acacia-dotted grasslands strewn with granite outcrops; kopjes as weathered granite boulder stacks that trap water for miniature ecosystems and serve as natural viewpoints; the kopje near Naabi Hill Gate can be climbed on foot.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Serengeti Balloon Safaris, Book your adventure",
+   "url": "https://www.balloonsafaris.com/book-your-adventure-today",
+   "supports": "This operator's price of USD 599 per person in a shared balloon over the central Serengeti, with a champagne toast and bush breakfast, and return to the guide at the Seronera visitor centre at about 09:45. Supports this business's own service only.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Kilimanjaro Airport to Arusha",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.42808%2C37.07629%3B-3.36968%2C36.68808",
+   "supports": "About 56 km by road from Kilimanjaro International Airport to the centre of Arusha.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Tarangire main gate to Seronera",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.73778%2C35.97093%3B-2.44672%2C34.81909",
+   "supports": "About 258 km by road from Tarangire's main gate to Seronera.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Seronera to the Lodoare gate",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-2.44672%2C34.81909%3B-3.29869%2C35.59237",
+   "supports": "About 149 km by road from Seronera to the Lodoare gate of the Ngorongoro Conservation Area.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Zanzibar airport to Stone Town",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-6.16266%2C39.19001",
+   "supports": "About 8 km by road from Zanzibar's airport to Stone Town.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Stone Town to Kendwa",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.16266%2C39.19001%3B-5.75158%2C39.29122",
+   "supports": "About 55 km by road from Stone Town to Kendwa.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Zanzibar airport to Kendwa",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-5.75158%2C39.29122",
+   "supports": "About 61 km by road from Zanzibar's airport to Kendwa.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap directions: Kendwa to Nungwi",
+   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-5.75158%2C39.29122%3B-5.72723%2C39.29920",
+   "supports": "About 3.6 km by road from Kendwa to Nungwi.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Jaynevy Tours, Kilimanjaro airport transfers",
    "url": "https://www.jaynevytours.com/kilimanjaro-airport-pickup.html",
    "supports": "This operator's private transfer from Kilimanjaro airport to Arusha at USD 60 per person each way, taking 1 to 1.5 hours.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "SafariBookings, KLA Adventures 5-Day Midrange Tarangire Serengeti Ngorongoro & Manyara: rates",
-   "url": "https://www.safaribookings.com/rates/t113438",
-   "supports": "This operator's price of USD 1,905 per person for 2 people in 2026 and 2027, and what the price includes.",
-   "checkedOn": "2026-12-01"
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "African Spice Safaris, Kahawa House",
    "url": "https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/",
-   "supports": "This hotel's location 6 km south-west of the centre and 3 km from Arusha Airport, its rates and the dinner price.",
+   "supports": "This guesthouse's location 6 km south-west of the centre and 3 km from Arusha Airport, pool, garden terrace, farm and coffee walks, food from Ngorongoro highland farms, double rates with breakfast for 1 January to 31 March 2026 (USD 310) and 1 November to 15 December 2026 (USD 300), and dinner at USD 20 per person.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "OpenStreetMap, Kahawa House",
+   "url": "https://www.openstreetmap.org/node/14092907201",
+   "supports": "Kahawa House on Acacia Grove Avenue, Arusha.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "African Spice Safaris, Baobab Tented Camp",
    "url": "https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/",
-   "supports": "This camp's location at Kwa Kuchinia, its ten tents, the drive of about 2-3 hours from Arusha, its 1 November-21 December 2026 rate and the extra bed levy and concession fee.",
-   "checkedOn": "2026-12-01"
+   "supports": "This camp's location at Kwa Kuchinia with river views, ten tents, full-board double rates with VAT (USD 420 for 6 January to 29 February 2026; USD 370 for 1 November to 21 December 2026), the 1% bed levy and concession fees extra, and extra lunch at USD 25 per person.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "African Spice Safaris, Kati Kati Tented Camp",
    "url": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
-   "supports": "This mobile camp's central Serengeti location, closure in April and 1 November-15 December 2026 rate, with park fees extra.",
-   "checkedOn": "2026-12-01"
+   "supports": "This mobile camp's central Serengeti location, ten tents and a family tent at ground level with porches and bucket showers, the evening campfire, closure in April, and full-board double rates (USD 430 for 1 January to 31 March 2026; USD 390 for 1 November to 15 December 2026). Supports this business's own details only.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "African Spice Safaris, Ngorongoro Farm House",
    "url": "https://africanspicesafaris.com/tour/ngorongoro-farm-house-karatu-tanzania/",
-   "supports": "This hotel's location 4 km from the Lodoare gate, 150 km and about 2 hours 30 minutes from Arusha by road, its rates and the complimentary coffee walk.",
-   "checkedOn": "2026-12-01"
+   "supports": "This lodge's coffee plantation 4 km from the Lodoare gate, its terrace view of the Oldeani volcano, full-board standard double rates (USD 410 for 1 January to 31 March 2026; USD 350 for 1 November to 15 December 2026), the complimentary afternoon coffee walk and the picnic lunch at USD 15 per person.",
+   "checkedOn": "2026-12-02"
   },
   {
-   "label": "Siyabona Africa, Beyt Al Salaam pricing",
-   "url": "https://www.siyabona.com/pricing-beyt-al-salaam-zanzibar.html",
-   "supports": "This hotel's location on Kelele Square and its from-rates per unit, bed and breakfast, for 1 November-22 December 2026 and from 23 December 2026.",
-   "checkedOn": "2026-12-01"
+   "label": "African Spice Safaris, Tembo House Hotel",
+   "url": "https://africanspicesafaris.com/tour/tembo-house-hotel-stone-town-zanzibar-tanzania/",
+   "supports": "This hotel's 2026 standard double rate of USD 130 with breakfast, its half-board supplement of USD 25 per person, its pools, carved Swahili beds and position a three-minute walk from the Old Fort.",
+   "checkedOn": "2026-12-02"
   },
   {
-   "label": "GetSafariTours, Zanzibar trip cost",
-   "url": "https://www.getsafaritours.com/tanzania/guides/zanzibar-trip-cost",
-   "supports": "The typical Nungwi room price of about USD 89 a night on Booking.com for a February 2027 week.",
-   "checkedOn": "2026-12-01"
+   "label": "Zuri Zanzibar, 2026 rack rates (PDF)",
+   "url": "https://zurizanzibar.com/media-assets/Rack_rates2026_-1.pdf",
+   "supports": "This hotel's half-board bungalow rates per room per night for two with VAT: USD 1,160 for 10 January to 31 March 2026 (and 1 June to 30 November 2026), USD 790 for 1 to 22 December 2026; half board includes breakfast, dinner, water, the minibar's soft drinks and snacks, and selected wellbeing classes and watersports.",
+   "checkedOn": "2026-12-02"
   },
   {
-   "label": "Roadtrip Africa, Tarangire National Park",
-   "url": "https://www.roadtripafrica.com/tanzania/travel-guide/tarangire-national-park",
-   "supports": "Baobabs and acacias in Tarangire, and the leg from Tarangire to the Serengeti of 260 km in 6 hours.",
-   "checkedOn": "2026-12-01"
+   "label": "Zuri Zanzibar, FAQs",
+   "url": "https://www.zurizanzibar.com/faqs/",
+   "supports": "This hotel's position on Kendwa Beach and its expansive tropical gardens.",
+   "checkedOn": "2026-12-02"
   },
   {
-   "label": "Roadtrip Africa, Serengeti National Park",
-   "url": "https://www.roadtripafrica.com/tanzania/travel-guide/serengeti-national-park",
-   "supports": "Leg lengths and times from Naabi Hill Gate to Seronera and from the crater to Naabi Hill Gate.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Roadtrip Africa, Ngorongoro Crater",
-   "url": "https://www.roadtripafrica.com/tanzania/travel-guide/ngorongoro-crater",
-   "supports": "Leg lengths and times from Karatu to the Lodoare gate, the gate to the crater rim and the rim to Naabi Hill Gate.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ngorongoro Conservation Area Authority, Fees Schedule",
-   "url": "https://www.ngorongorocrater.org/fees.html",
-   "supports": "The crater permit is valid for one entry and the crater tour is a half day.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Flightlink, Domestic & Regional Schedules & Fares, 15 July 2026 to 28 February 2027",
-   "url": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
-   "supports": "Direct Arusha to Zanzibar departures, the USD 319 return fare, and the baggage allowance of 20 kg checked and 5 kg carry-on with no wheeled bags.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Flightlink, Safari Schedules & Fares, 15 July 2026 to 28 February 2027",
-   "url": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
-   "supports": "The one-way net fare of USD 395 from Seronera to Zanzibar.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "GoZanzibar Transfers, airport transfers",
-   "url": "https://gozanzibartransfers.com/",
-   "supports": "Fixed price per car of USD 45 from the airport to Nungwi, Kendwa, Paje and Jambiani and USD 20 to Stone Town.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap routing (OSRM): Kilimanjaro Airport to Arusha",
-   "url": "https://router.project-osrm.org/route/v1/driving/37.07629,-3.42808;36.68808,-3.36968?overview=false",
-   "supports": "About 56 km by road from Kilimanjaro International Airport to the centre of Arusha.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Freddie Mercury Museum, Plan your visit",
-   "url": "https://freddiemercurymuseum.com/plan-your-visit/",
-   "supports": "Mercury House on Shangani Street; open daily 09:00-20:00; adults USD 8.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada, Tanzania travel advice",
-   "url": "https://travel.gc.ca/destinations/tanzania",
-   "supports": "Increased caution in and around Stone Town, Nungwi, Paje and Jambiani.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO, Tanzania entry requirements",
-   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements",
-   "supports": "E-visa before travel and mandatory inbound insurance bought for the first port of entry.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Insurance Corporation, Inbound Travel Insurance",
-   "url": "https://www.nicinsurance.co.tz",
-   "supports": "Mandatory inbound cover for visitors to Tanzania at USD 44 per person.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wild To Sea, Swimming in Zanzibar",
-   "url": "https://wildtosea.com/en/zanzibar/swimming/",
-   "supports": "Nungwi and Kendwa swimmable at virtually any tide; east-coast beaches only around high tide.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wild To Sea, Mnarani Marine Turtles Conservation Pond",
-   "url": "https://wildtosea.com/en/zanzibar/mnarani-conservation-pond/",
-   "supports": "Entry USD 10 per person for non-residents; the pond rehabilitates injured turtles.",
-   "checkedOn": "2026-12-01"
+   "label": "Kendwa.com, Kendwa Beach",
+   "url": "https://kendwa.com/destinations/kendwa-beach/",
+   "supports": "Swimmable water at every tide at Kendwa; the beach faces due west towards Tumbatu Island; the low-tide walk north to Nungwi in about 45 minutes past rock overhangs and resort beaches, cut by the sea at high tide.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Nungwi.com, Mnarani Turtle Aquarium",
    "url": "https://nungwi.com/destinations/mnarani-turtle-aquarium/",
-   "supports": "Dhow builders and fish market beside the lighthouse and the turtle pond, best near high tide.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "The Citizen, Zanzibar revises marine conservation entry fees",
-   "url": "https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-revises-marine-conservation-entry-fees-5177588",
-   "supports": "The Mnemba Special Area kept at USD 25 per adult and USD 10 per child for non-East African visitors.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania Tourist Board, Mnemba Island Conservation Area",
-   "url": "https://www.tanzaniatourism.com/destination/mnemba-island-conservation-area",
-   "supports": "Mnemba's position off the north-east coast, green turtle breeding and snorkelling.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikivoyage, Arusha",
-   "url": "https://en.wikivoyage.org/wiki/Arusha",
-   "supports": "Nick Bar in Njiro for nyama choma, and Khan's on Njiro Road, which is not safe to walk at night.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia, Forodhani Gardens",
-   "url": "https://en.wikipedia.org/wiki/Forodhani_Gardens",
-   "supports": "Food market after sunset with grilled seafood, samosas and cassava.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Duma Explorer, Zanzibar food guide",
-   "url": "https://www.dumaexplorer.com/blog/zanzibar-food-guide-what-to-eat-where",
-   "supports": "Urojo and Zanzibar pizza, Lukmaan Restaurant, and street-food prices.",
-   "checkedOn": "2026-12-01"
+   "supports": "The village-run pond in the coral rock beside the Nungwi lighthouse for turtles caught in nets or injured, released when ready; wading and feeding seaweed; dhow builders on the beach; entry around USD 10 per adult in cash; best at or near high tide.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Fish Market Local Restaurant, Nungwi",
    "url": "https://fishmarketlocalrestaurantznz.com/",
-   "supports": "Grilled octopus and Zanzibar fish curry at the restaurant beside Nungwi's fish market.",
-   "checkedOn": "2026-12-01"
+   "supports": "This restaurant's position beside Nungwi's fish market, its Zanzibar fish curry and opening hours, daily 10:00 to 21:30.",
+   "checkedOn": "2026-12-02"
   },
   {
-   "label": "Zanzibar Airports Authority",
-   "url": "https://www.zaa.go.tz/",
-   "supports": "Zanzibar airport about 5 km south of Zanzibar City.",
-   "checkedOn": "2026-12-01"
+   "label": "Spanish Dancer Divers, Mnemba snorkeling and ocean safari",
+   "url": "https://www.divinginzanzibar.com/snorkel-mnemba/",
+   "supports": "This operator's dhow day from Nungwi Beach: guided snorkel on Mnemba's reefs, dolphin watching and a sandbank stop, marine park fees and hotel transfer from Nungwi or Kendwa included, USD 110 per person (USD 99 pre-booked), 6 to 7 hours; no dolphin guarantee and the sandbank underwater at high tide on some days.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Mnemba Private Island, reef access and conservation fees",
+   "url": "https://mnemba.org/private-island/",
+   "supports": "The private island is not accessible to ordinary day visitors; boat excursions visit the surrounding waters.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Flightlink, domestic and regional schedules and fares, 15 July 2026 to 28 February 2027 (PDF)",
+   "url": "https://firebasestorage.googleapis.com/v0/b/flightlink-0.appspot.com/o/fareSchedules%2F1d3174b8-72b6-4f9c-8f99-d34475e42ba0%2Fdocument.pdf?alt=media",
+   "supports": "This airline's direct Arusha to Zanzibar departures at 10:00, 13:00, 15:00, 17:00 and 18:30 (arriving 20:15), its Arusha to Zanzibar return fare of USD 319, one-way fares set in its booking system, and its baggage policy of one 20 kg checked piece and one 5 kg carry-on piece with no wheeled bags.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Flightlink, safari schedules and fares, 15 July 2026 to 28 February 2027 (PDF)",
+   "url": "https://firebasestorage.googleapis.com/v0/b/flightlink-0.appspot.com/o/fareSchedules%2Ffcca6063-e3b5-43d3-8e49-74efc5d7ce67%2Fdocument.pdf?alt=media",
+   "supports": "This airline's agent net one-way fare of USD 395 from Seronera to Zanzibar.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "GoZanzibar Transfers, fixed transfer prices",
+   "url": "https://gozanzibartransfers.com/",
+   "supports": "This company's fixed prices per vehicle (up to six or seven passengers): USD 20 from the airport to Stone Town and USD 45 to Kendwa; its booking form treats Stone Town, the airport and the ferry port as one pickup zone; cash on arrival.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Easy Travel, Stone Town walking tour",
+   "url": "https://www.easytravel.co.tz/tours/stone-town-walking-tour/",
+   "supports": "This operator's private half-day walk from Stone Town hotels, morning or afternoon, at USD 65 per person for two: Darajani Market, the Anglican Cathedral and former slave market, the Old Fort, Forodhani Gardens, Freddie Mercury House and the House of Wonders area, with the entrance fees of the scheduled sights included.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "UNESCO, decision 24 COM X.C.1, Stone Town of Zanzibar",
    "url": "https://whc.unesco.org/en/decisions/2501",
-   "supports": "Stone Town's inscription on the World Heritage List.",
+   "supports": "Stone Town's inscription on the World Heritage List in 2000.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Zanzibar Diaspora Directorate, Zanzibar historical sites",
+   "url": "https://www.zanzibardiaspora.go.tz/zanzibar/zanzibar-historical-sites",
+   "supports": "More than 2,000 buildings in Stone Town.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wikipedia, Stone Town",
+   "url": "https://en.wikipedia.org/wiki/Stone_Town",
+   "supports": "Coral-stone buildings, carved wooden doors and baraza benches along the house walls.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Centre of African Studies, University of Cambridge, Zanzibar's Christ Church Cathedral exhibition",
+   "url": "https://arbart.crassh.cam.ac.uk/?p=1678",
+   "supports": "The cathedral built in the 1870s on the last permanent slave market in East Africa, closed in 1873; the high altar over the whipping post.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -423,17 +518,112 @@
    "url": "https://www.il.tzembassy.go.tz/resources/view/zbar-unesco-to-restore-house-of-wonders",
    "supports": "Part of the House of Wonders collapsed on Christmas Day 2020 during renovation.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Migrationology, Lukmaan, Stone Town",
+   "url": "https://migrationology.com/lukmaan-best-restaurants-in-zanzibar/",
+   "supports": "Lukmaan's counter service (choose, pay, then sit), its pilau spiced with cinnamon and cardamom with kachumbari, and octopus curry.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Duma Explorer, Zanzibar food guide",
+   "url": "https://www.dumaexplorer.com/blog/zanzibar-food-guide-what-to-eat-where",
+   "supports": "Typical Zanzibar prices: local restaurant lunches of pilau or biryani with a drink USD 5 to 10; seafood curry at mid-range and Nungwi beach restaurants USD 8 to 15.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Kaka's Barbecue, Arusha",
+   "url": "https://kakasbarbecue.co.tz/",
+   "supports": "This restaurant's address on Navrat Street, Arusha, its closing on Mondays and its mishkaki prices: beef TZS 10,000, chicken TZS 12,000.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Joagro Safaris, How much does a safari from Arusha cost",
+   "url": "https://www.joagrosafaris.com/how-much-does-a-safari-from-arusha-cost-2027-guide/",
+   "supports": "This operator's price for a private 4x4 Land Cruiser with pop-up roof and driver-guide of about USD 250 to 300 per vehicle per day, including fuel and the guide's salary, meals and lodging. Supports this business's own price only.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Tanzania Association of Tour Operators, Members",
+   "url": "https://tatotz.org/members/",
+   "supports": "Directory of TTLB-licensed members.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania Association of Tour Operators, Membership structure, fees and how to apply",
+   "url": "https://tatotz.org/how-to-apply-for-tato-membership-structure-and-fees/",
+   "supports": "Members' TALA/TTLB licences are checked before they join.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "SafariBookings, KLA Adventures 5-Day Midrange Tarangire Serengeti Ngorongoro & Manyara: rates",
+   "url": "https://www.safaribookings.com/rates/t113438",
+   "supports": "This operator's price of USD 1,905 per person for two; included: non-resident park fees, round-trip airport transfer, meals as specified; excluded: tips (guideline USD 15 per person per day). Supports this business's own price only.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Government of Canada, Tanzania travel advice",
+   "url": "https://travel.gc.ca/destinations/tanzania",
+   "supports": "Increased caution in and around Stone Town, Nungwi, Paje and Jambiani; snatching from passing motorcycles or cars; wild animals often venture within the boundaries of camps; do not walk around at night.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "UK FCDO, Tanzania entry requirements",
+   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements",
+   "supports": "E-visa before travel; mandatory inbound insurance bought for the first port of entry.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "High Commission of Tanzania in Kuala Lumpur, Visa fee",
+   "url": "https://www.my.tzembassy.go.tz/services/visa-fee",
+   "supports": "Ordinary single-entry visa USD 50; multiple-entry visa USD 100.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "National Insurance Corporation, Inbound travel insurance",
+   "url": "https://www.nicinsurance.co.tz",
+   "supports": "Compulsory inbound cover for visitors to mainland Tanzania at USD 44 per adult.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Zanzibar Revenue Authority, Hotel levy",
+   "url": "https://www.zanrevenue.org/tax/hotel-levy",
+   "supports": "Hotel levy of 12% of the chargeable value of hotel services.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Zanzibar Revenue Authority, Infrastructure tax",
+   "url": "https://www.zanrevenue.org/tax/zrb",
+   "supports": "Infrastructure tax of USD 1 to 5 per person per day by hotel star rating.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "World Meteorological Organization, Zanzibar climate",
+   "url": "https://worldweather.wmo.int/en/json/672_en.json",
+   "supports": "Mean rain days per month on Zanzibar: 4 in February, the fewest of the year, 17 in April and 15 in May.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Cheapflights, flights from London to Mount Kilimanjaro",
+   "url": "https://www.cheapflights.co.uk/flights/Kilimanjaro/London",
+   "supports": "Monthly average return fares from London, from GBP 691 in March to GBP 1,211 in July; a comparison site, not an airline.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "European Central Bank, euro reference rates",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-11-25&endPeriod=2026-12-01&format=csvdata",
+   "supports": "USD and GBP reference rates against the euro on 1 December 2026, about USD 1.31 per GBP.",
+   "checkedOn": "2026-12-02"
   }
  ],
  "review": {
   "status": "drafted",
   "notes": [
-   "Route: Arusha 1, Tarangire 1, Serengeti 2, Ngorongoro Farm House 1 (day 5), crater on day 6, then a Flightlink flight Arusha to Zanzibar on the evening of day 6 (night in Stone Town), Nungwi days 7-9, flight home day 10 from ZNZ: nine nights. Northern hotels, rates and drive legs are the same as tanzania-7-days (shared facts in .work/facts/hotels.md).",
-   "Flightlink's printed Arusha-Zanzibar fare is a return fare (USD 319 gross); the one-way fare is only in its booking system. The 18:30 flight is printed as 'Direct', 1 h 45 min (arrival 20:15); the 17:00 flight arrives 18:15. Coastal's PDFs return 404 and were not used. Check-in times at ARK were not found.",
-   "The crater permit is one half-day entry (NCAA fees page); a crater time limit is not stated. Park fees are operator-listed (TANAPA's official tariff PDF is the 2023/24 one); concession fees are in the 2023/24 PDF item 9 (see safari-tanzania).",
-   "Rest on business pages: hotel rates (African Spice Safaris, Siyabona, GetSafariTours), Amaan Bungalows has no readable own rate (about USD 89 is a Nungwi median from the GetSafariTours page), Stone Town to Nungwi transfer price is the operator's airport rate (Stone Town not listed), Mnarani pond fee (wildtosea.com), food places (Wikivoyage, Duma Explorer, restaurant site). KLA's TATO membership is self-listed on SafariBookings.",
-   "Not opened or blocked: ncaa.go.tz, tanzaniaparks.go.tz tariff page (script), Vodacom, TCRA, Azam Marine schedule. Stone Town sight facts are shared with zanzibar-stone-town.",
-   "The KLA package route (Tarangire day, Karatu night, two Serengeti nights, Rim View Inn) differs from the hotels named here; tanzania-trip-cost prices the packages, this guide the camps."
+   "2026-12-02 consolidated rewrite after the r1 blind score (6.0) and the round-12 brief: the safari is priced stop by stop (rooms, TANAPA fees from the tariff PDF with the round-5 sentence, NCA and crater as 'operators list', concession by season, a vehicle day rate from an operator page that states its inclusions); headline is a February 2027 trip (round-12 brief, coordinator 2 December) at each stay's rate covering February, which for the northern camps and Zuri is the 2026 rate for the same months (no 2027 tables published), the short-rains price one line; KLA moved to one alternative line with its inclusions and the round-11 sentence; all drive legs from NCAA, TANAPA (about 120 km) and OSM links; Amaan unpriced and replaced as the night's hotel by Zuri (hotels.md), Beyt Al Salaam by Tembo House (flat 2026 rate; Beyt has no rate after 6 January 2027); tanzaniatourism.com, Roadtrip Africa, Wild To Sea, GetSafariTours and the Booking.com median removed; Ol Mesera dropped (site 403); food box rebuilt on the route.",
+   "Arithmetic (USD, two adults, February 2027): rooms 310 + 420 + 2 x 430 + 410 + 130 + 3 x 1,160 = 5,610 (Kahawa, Kati Kati and the Farm House 2026 January-March rates; Baobab 6 January-29 February 2026; Tembo flat 2026; Zuri 10 January-31 March 2026); Zanzibar levy 12% x 3,610 = 433.20; infrastructure tax 5 x 2 x 4 = 40; rooms line 6,083.20. Fees 2 x 59 + 4 x 82.60 + 6 x 70.80 + 295 = 1,168.20 (TANAPA peak season 16 May-14 March, 50 and 70 x 1.18; NCA three permits: day-3 crossing, day-5 crossing, day-6 crater entry). Concession 2 x 47.20 (40 x 1.18) + 4 x 59 (Serengeti October-June 50 x 1.18) = 330.40. Vehicle 5 x 300 = 1,500 (top of Joagro's USD 250-300). Flight 2 x 319 = 638 (Flightlink sheet valid to 28 February 2027). Transfers 120 + 20 + 45 + 45 = 230. Meals 40 + 50 + 30 + 50 + 20 + 60 = 250. Sights 130 + 220 + 20 = 370. Tips 150. Visas and insurance 188. Subtotal 10,907.80; buffer 1,090.78; total 11,998.58 (5,999.29 each); with flights 2 x 1,250 = 14,498.58 (7,249.29 each). Rounded lines sum to 12,000. Short-rains variant (start by 10 December 2026): rooms 300 + 370 + 780 + 350 + 130 + 2,370 = 4,300, levy 300, tax 40; total 10,411.06. Party of four FAQ: vehicle 1,500 + crater 295 = 1,795. Flight line: Cheapflights GBP 691 (March) to 1,211 (July) x about 1.31 USD/GBP (ECB) = USD 900-1,600, table USD 1,250 (no February average or open-jaw fare published).",
+   "Vehicle: Joagro Safaris' cost page states fuel, the guide's salary, meals and lodging; the vehicle's own park entry (TANAPA tariff item 34, by tare weight) is not stated, so the copy asks for it as a separate line and the buffer covers it. The Farm House's USD 350 vehicle rate was dropped (no inclusions stated). The African Spice rate tables list 'Taxes' among exclusions for Kahawa, Kati Kati and the Farm House (Baobab says VAT included); where-to-stay quotes the same rates without a tax note, so this guide follows it; the buffer would absorb a tax line.",
+   "Stone Town to Kendwa car: GoZanzibar's booking form (assets/BookingForm JS, read 2 December 2026) prices from its 'Stone Town / Airport / Ferry' hub zone to any zone at USD 45 (Kizimkazi USD 50), so the USD 45 is its own price for this leg. Lukmaan and beach lunches have no published menu prices; about USD 10 and USD 15 rest on Duma Explorer's price ranges (local lunch USD 5-10; Nungwi beach seafood curry USD 8-15). Fish Market's menu prices are no longer on its site (only hours), so the food box gives no price for it.",
+   "Not opened or blocked: olmeserarestaurant.com (403), Auswaertiges Amt tsetse page (no text returned), so tsetse and Ol Mesera are out. Black rhino now rests on NCAA (26 black rhinoceros); the crater road times and Seneto closing come from NCAA and the ngorongoro-crater guide's OSM link. Olduvai museum fee: no readable page; one plain sentence. Flightlink's timetable and fares are valid to 28 February 2027, which covers the February model."
   ]
  },
  "photos": [
