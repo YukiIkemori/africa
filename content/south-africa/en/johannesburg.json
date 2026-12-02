@@ -1,474 +1,475 @@
 {
- "slug": "johannesburg",
- "kind": "destination",
- "region": "northeast",
- "name": "Johannesburg",
- "title": "Johannesburg as a gateway: the Gautrain, Sandton, Soweto and two museums",
- "description": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
- "intro": "At the Apartheid Museum, your ticket sends you through one of two gates, marked for 'Whites' and 'Non-Whites', and the story of the country starts from there. Johannesburg is where most long-haul flights to South Africa land, and with one to three nights it gives you that museum, the old prison on Constitution Hill, Soweto with a local guide and the fossil caves of the Cradle of Humankind. The old city centre is not part of this plan.",
- "answer": "Book one or two nights in **Sandton** or **Rosebank**, both on the Gautrain, or at an **airport hotel** if you land after the trains stop (they run from 05:30 to 20:30). The Gautrain from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank. For the museum day, ride City Sightseeing's hop-on bus from Rosebank (ZAR 375) to Constitution Hill and the Apartheid Museum (ZAR 240 for international adults), and see Soweto with a local guide: Lebo's three-hour walking tour with lunch costs ZAR 680.",
- "duration": "1–3 nights",
- "base": "Sandton or Rosebank, near a Gautrain station",
- "season": "Summer (November to February) brings afternoon thunderstorms; winter (June to August) is dry and sunny, with cold nights.",
- "searchIntent": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
- "keywords": [
-  "Johannesburg",
-  "O.R. Tambo airport",
-  "Gautrain",
-  "Sandton",
-  "Rosebank",
-  "Apartheid Museum",
-  "Constitution Hill",
-  "Soweto tour",
-  "Cradle of Humankind"
- ],
- "province": "Gauteng",
- "sections": [
-  {
-   "title": "From O.R. Tambo to your hotel",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "O.R. Tambo International Airport (JNB) is the arrival point for most long-haul flights. The Gautrain, the rapid rail line between the airport, Johannesburg and Pretoria, is the way into the city: its Airport Service runs from the airport's own station via Rhodesfield and Marlboro to Sandton, where you change to the north–south line for Rosebank, one stop away. Sandton is about 25 km from the airport by road.",
-    "A single from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank at any time of day (fares from 1 September 2026). Tap a contactless bank card at the gates, or buy a Gautrain Card for ZAR 21 at a machine or ticket office; the card must carry a balance of at least ZAR 38 to travel. Trains and Gautrain buses run daily from 05:30 to 20:30, every 10 minutes at weekday peak times and every 20 minutes off-peak; the Gautrain app has each departure.",
-    "The UK warns that criminals have followed people from O.R. Tambo and robbed them, and asks travellers not to walk to or from Gautrain stations after dark. So if you land after the evening trains, sleep at the airport: Premier Hotel OR Tambo, 1.2 km away in Rhodesfield, runs an airport shuttle, and a Standard Twin costs ZAR 1,900 for two, room only, in early December 2026. Ride-hailing apps such as Bolt also collect at the terminal from a marked pick-up point and show the fare before you confirm; check that the car and driver match the app. Our [health and safety guide](south-africa/health-and-safety-south-africa) covers the arrival in full."
-   ]
+  "slug": "johannesburg",
+  "kind": "destination",
+  "region": "northeast",
+  "name": "Johannesburg",
+  "title": "Johannesburg as a gateway: the Gautrain, Sandton, Soweto and two museums",
+  "description": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
+  "intro": "At the Apartheid Museum, your ticket sends you through one of two gates, marked for 'Whites' and 'Non-Whites', and the story of the country starts from there. Johannesburg is where most long-haul flights to South Africa land, and with one to three nights it gives you that museum, the old prison on Constitution Hill, Soweto with a local guide and the fossil caves of the Cradle of Humankind. The old city centre is not part of this plan.",
+  "answer": "Book one or two nights in **Sandton** or **Rosebank**, both on the Gautrain, or at an **airport hotel** if you land after the trains stop (they run from 05:30 to 20:30). The Gautrain from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank. For the museum day, ride City Sightseeing's hop-on bus from Rosebank (ZAR 375) to Constitution Hill and the Apartheid Museum (ZAR 240 for international adults), and see Soweto with a local guide: Lebo's three-hour walking tour with lunch costs ZAR 680.",
+  "duration": "1–3 nights",
+  "base": "Sandton or Rosebank, near a Gautrain station",
+  "season": "Summer (November to February) brings afternoon thunderstorms; winter (June to August) is dry and sunny, with cold nights.",
+  "searchIntent": "Arrive at O.R. Tambo, ride the Gautrain to Sandton or Rosebank, and plan the Apartheid Museum, Constitution Hill, a Soweto tour and the Cradle of Humankind.",
+  "keywords": [
+    "Johannesburg",
+    "O.R. Tambo airport",
+    "Gautrain",
+    "Sandton",
+    "Rosebank",
+    "Apartheid Museum",
+    "Constitution Hill",
+    "Soweto tour",
+    "Cradle of Humankind"
+  ],
+  "province": "Gauteng",
+  "sections": [
+    {
+      "title": "From O.R. Tambo to your hotel",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "O.R. Tambo International Airport (JNB) is the arrival point for most long-haul flights. The Gautrain, the rapid rail line between the airport, Johannesburg and Pretoria, is the way into the city: its Airport Service runs from the airport's own station via Rhodesfield and Marlboro to Sandton, where you change to the north–south line for Rosebank, one stop away. Sandton is about 25 km from the airport by road.",
+        "A single from O.R. Tambo costs ZAR 228 to Sandton and ZAR 240 to Rosebank at any time of day (fares from 1 September 2026). Tap a contactless bank card at the gates, or buy a Gautrain Card for ZAR 21 at a machine or ticket office; the card must carry a balance of at least ZAR 38 to travel. Trains and Gautrain buses run daily from 05:30 to 20:30, every 10 minutes at weekday peak times and every 20 minutes off-peak; the Gautrain app has each departure.",
+        "The UK warns that criminals have followed people from O.R. Tambo and robbed them, and asks travellers not to walk to or from Gautrain stations after dark. So if you land after the evening trains, sleep at the airport: Premier Hotel OR Tambo, 1.2 km away in Rhodesfield, runs an airport shuttle, and a Standard Twin costs ZAR 1,900 for two, room only, in early December 2026. Ride-hailing apps such as Bolt also collect at the terminal from a marked pick-up point and show the fare before you confirm; check that the car and driver match the app. Our [health and safety guide](south-africa/health-and-safety-south-africa) covers the arrival in full."
+      ]
+    },
+    {
+      "title": "Sandton, Rosebank or the airport: where to spend the night",
+      "paragraphs": [
+        "**Sandton** is the business district north of the old centre, and the airport train runs straight there. Its heart is Nelson Mandela Square, a piazza beside Sandton City mall where a six-metre statue of Mandela, unveiled on 31 March 2004 for ten years of democracy, stands among pavement restaurants, with the Old Mutual Theatre on the Square alongside. Liliesleaf, the Rivonia farm that played its part in the underground struggle after political parties were banned and a museum since 2008, is 8 km north by road; it is temporarily closed, with no reopening date announced.",
+        "**Rosebank**, one stop south on the north–south line, is smaller and easier on foot. Rosebank Mall, The Zone and The Firs surround the station, and the galleries of Keyes Art Mile and the Goodman Gallery give it an art scene. On Sundays from 09:00 to 16:00 the mall's open rooftop car park becomes the Rosebank Sunday Market, with craft stalls, food traders and live music, and the City Sightseeing bus leaves from The Zone, a short walk from the station's north exit. Rosebank is also the closer base for the museums: Constitution Hill is about 6 km away by road, against 14 km from Sandton.",
+        "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night. Leave the old centre out of the plan: Germany advises against Johannesburg's central business district at any time of day, and France asks visitors to avoid Hillbrow, Berea and Yeoville and to take care in the Maboneng Precinct. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa)."
+      ]
+    },
+    {
+      "title": "Getting to the museums, Soweto and the Cradle",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The Gautrain does not reach any of the sights in this guide, so each day starts with a drive. These are the road distances from the two Gautrain stations:",
+        "| From | Constitution Hill | Apartheid Museum | Vilakazi Street, Soweto | Sterkfontein Caves | Maropeng |\n|---|---:|---:|---:|---:|---:|\n| Rosebank station | 6 km | 13 km | 23 km | 44 km | 50 km |\n| Sandton station | 14 km | 21 km | 31 km | 44 km | 56 km |",
+        "**By ride-hailing app.** The simplest door-to-door option. The apps publish no fixed city fares: Bolt shows the price of each ride before you confirm, and it changes with traffic, so compare the distance above with the quote in the app.",
+        "**By hop-on bus.** City Sightseeing's Red Tour leaves from its office at The Zone in Rosebank and stops at Constitution Hill, then crosses the old centre (stay on board) to Gold Reef City and the Apartheid Museum. A one-day ticket costs ZAR 375 for adults and ZAR 225 for children, and includes a shuttle to Rosebank from selected Sandton hotels; the Bus & Soweto ticket (ZAR 875, children ZAR 475) adds a two-hour guided tour of Soweto. The ticket is valid for the calendar day you first use it, so start early.",
+        "**By hire car.** Useful for the Cradle, which no bus serves, and if you drive on to Kruger or the Drakensberg. Pace Car Rental's O.R. Tambo branch charges ZAR 700 a day for a Group D automatic with 200 km a day included (ZAR 845 from 11 December to 8 January); Sandton to Sterkfontein, Maropeng and back is about 110 km."
+      ]
+    },
+    {
+      "title": "The Apartheid Museum: two hours you will not forget",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "The Apartheid Museum, opened in 2001, traces 20th-century South Africa through more than 40 years of apartheid to the democracy of 1994. It starts with race classification: the ticket you are handed decides which of two segregated entrances you walk through. Rooms follow on the significance of 1976, Mandela's release and presidency, and the Truth and Reconciliation Commission, and in front of the building stand concrete pillars carrying the values of the Constitution, from democracy and reconciliation to freedom.",
+        "The museum is open Tuesday to Sunday, 09:00 to 17:00, and on most public holidays; it closes at 12:00 on 16 December. International visitors (SADC citizens included) pay ZAR 240 per adult and ZAR 190 for students, pensioners and children aged 7 to 17, with the audio tour included; South African citizens with ID pay ZAR 170. Tickets are sold at the door. The museum asks for at least two hours and does not consider the content suitable for children under 11. It stands at the corner of Northern Parkway and Gold Reef Roads in Ormonde, south of the centre, next to the Gold Reef City complex, 13 km from Rosebank by road and a stop on the hop-on bus."
+      ]
+    },
+    {
+      "title": "Constitution Hill: an old prison and the highest court",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Constitution Hill was a fort and then a prison for about a century, and Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela were among those held in its Old Fort, Women's Jail and Number Four prison. In the middle of the precinct stands the Constitutional Court, where you can walk into the courtroom of the highest court in the land.",
+        "Guided tours leave from the Visitor Centre, at 11 Kotze Street. The one-hour Highlights tour runs every hour from 09:00 to 16:00 (ZAR 150 adults, ZAR 90 children, students and pensioners); the two-hour Full tour leaves at 10:00 and 13:00 (ZAR 200 and ZAR 110). The Visitor Centre opens at 08:45 and stops selling tickets at 16:00; it is cashless, so pay by card or buy online. It closes at 13:00 on 24 and 31 December and is closed on 25 and 26 December and 1 January; entry is free on the national days of 21 March, 27 April, 16 June, 9 August, 24 September and 16 December.",
+        "The hill sits between Braamfontein and Hillbrow, so arrive by app-booked ride, hop-on bus or car rather than on foot; drivers use the secure underground car park off Joubert Street."
+      ]
+    },
+    {
+      "title": "Soweto with a local guide",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Soweto, south-west of the city, is where the student uprising of 16 June 1976 began. The Hector Pieterson Museum at Khumalo Street in Orlando West, a red-brick building with the memorial in its grounds, follows that day through enlarged photographs, including Sam Nzima's picture of the dying Hector Pieterson; it opens from 10:00 to 17:00, and no entry fee is published online. A short walk away on Vilakazi Street, Mandela House, Nelson Mandela's former home, is now a museum: international adults pay ZAR 185, children aged 7 to 18 ZAR 75, and it is cashless and closed on Good Friday, Family Day, 25 and 26 December and 1 January.",
+        "Germany advises visiting townships only with organised tours and local guides, and there are two easy ways to do that from the bases. City Sightseeing's Bus & Soweto ticket (ZAR 875) adds to its hop-on bus a two-hour tour led by a Soweto resident, which starts at the Gold Reef City Casino Hotel stop and takes in Orlando Stadium, the Hector Pieterson Memorial and Vilakazi Street before you rejoin the bus. For longer on the ground, Lebo's Soweto, a backpackers in Orlando West, runs tours from its door with lunch included: a three-hour walking tour for ZAR 680, bicycle tours of 2.5 hours (ZAR 785), four hours (ZAR 950) or a full day (ZAR 1,500), and tuk-tuk tours from ZAR 860 for two hours. The full-day tours include entry to Mandela House and the Hector Pieterson Museum, and children up to 15 pay half. Orlando West is 23 km from Rosebank and 31 km from Sandton by road, a ride-hailing trip each way.",
+        "For lunch on Vilakazi Street, Sakhumzi serves an African buffet at ZAR 270 per person for two hours, from 11:00 to 21:00."
+      ]
+    },
+    {
+      "title": "The Cradle of Humankind: Sterkfontein and Maropeng",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "North-west of the city, the Cradle of Humankind covers 47,000 hectares, a World Heritage Site since 1999, and more than 1,000 hominid fossils have been found in its network of limestone caves. **Wits Sterkfontein Caves** gave the world two of them: the 2.4-million-year-old skull known as Mrs Ples and Little Foot, a nearly complete skeleton about 4 million years old. Above ground, a small museum tells the story of the first discoveries, an exhibition hall holds one of only two full casts of Little Foot, and in a public fossil laboratory the team cleans, sorts and catalogues finds. Below, a guide leads you through the cave chambers, past stalactites and stalagmites, to the excavation sites where digging still goes on.",
+        "Tours leave every hour from 09:00, the last at 15:00; each takes 1 to 1.5 hours and goes down steps and through tight spaces. Adults pay ZAR 150 and children aged 6 to 18 ZAR 125; the caves open Tuesday to Sunday and close on 25 and 31 December. Buy tickets online through Webtickets or on site.",
+        "**Maropeng**, the official visitor centre of the World Heritage Site, is 11 km further on by road. The centre is housed in a building shaped like an ancient burial mound, a tumulus, and inside a self-guided exhibition follows human evolution through fossils, and stone tools up to a million years old; allow 45 minutes to an hour. It opens daily from 09:00 to 16:00, including public holidays, and costs ZAR 150 (ZAR 100 for pensioners). Sterkfontein is 44 km from both Sandton and Rosebank, so the two sites fill a half day by car, or a full day with lunch at Maropeng."
+      ]
+    },
+    {
+      "title": "Two days in Johannesburg, around the Monday closures",
+      "asOf": "2026-12-01",
+      "paragraphs": [
+        "Both the Apartheid Museum and Sterkfontein Caves close on Mondays, so plan the two days around them.",
+        "**Day 1 (Tuesday to Sunday): the museums.** Take the hop-on bus from Rosebank to Constitution Hill for a one-hour Highlights tour, then ride on to the Apartheid Museum for the afternoon, arriving at least two hours before it closes at 17:00. The bus ticket, the Highlights tour and the museum come to ZAR 765 per international adult, before lunch.",
+        "**Day 2: Soweto or the Cradle.** Take Lebo's three-hour walking tour from Orlando West (ZAR 680 with lunch), with a ride-hailing trip each way, and add Mandela House (ZAR 185) on Vilakazi Street and the Hector Pieterson Museum, a short walk away. Or drive out to Sterkfontein and Maropeng: ZAR 300 in tickets per adult, plus the car and lunch. If the second day is a Monday, choose Soweto, or drive to Maropeng alone, which opens daily."
+      ]
+    },
+    {
+      "title": "Weather and onward connections",
+      "paragraphs": [
+        "Johannesburg gets its rain in summer, the reverse of the Cape: January averages 125 mm of rain, mostly in afternoon thunderstorms, with highs of about 26 °C. Winter is dry and sunny, with June and July highs of about 16 °C and nights near 4 °C.",
+        "The Gautrain's north–south line runs on from Sandton and Rosebank to Pretoria Central and Hatfield, for the capital: a single from Sandton to Pretoria costs ZAR 91 at weekday peaks (06:00 to 08:30 and 15:00 to 18:30), at weekends and on public holidays, and ZAR 73 at other times on weekdays.",
+        "From O.R. Tambo, domestic flights fan out to Cape Town, Durban and the airports for Kruger; our [transport guide](south-africa/transport-south-africa) compares them. By road, Hazyview, outside Kruger's southern gates, is about 385 km from the airport, and Royal Natal in the Drakensberg about 350 km from Sandton: our [Drakensberg guide](south-africa/drakensberg) covers that drive and the bases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I get from O.R. Tambo to Sandton or Rosebank?",
+      "a": "Take the Gautrain from the airport station: ZAR 228 to Sandton and ZAR 240 to Rosebank, paid with a contactless bank card or a ZAR 21 Gautrain Card holding at least ZAR 38. Trains run daily from 05:30 to 20:30; after a late landing, sleep at an airport hotel."
+    },
+    {
+      "q": "How many nights should I spend in Johannesburg?",
+      "a": "One night is enough to rest after a long flight; two give you a full day for the Apartheid Museum and Constitution Hill; a third adds Soweto or the Cradle of Humankind."
+    },
+    {
+      "q": "How do I get from Sandton or Rosebank to the Apartheid Museum?",
+      "a": "By ride-hailing app (13 km from Rosebank, 21 km from Sandton by road; the app shows the fare before you confirm) or on City Sightseeing's hop-on bus from Rosebank, which also stops at Constitution Hill: ZAR 375 for a one-day ticket."
+    },
+    {
+      "q": "How do I visit Soweto?",
+      "a": "With a local guide. City Sightseeing's Bus & Soweto ticket (ZAR 875) adds a two-hour guided tour to its hop-on bus from Rosebank; Lebo's Soweto in Orlando West runs walking, bicycle and tuk-tuk tours with lunch, from ZAR 680 for a three-hour walk."
+    },
+    {
+      "q": "Is the Apartheid Museum open on Mondays?",
+      "a": "No. It is open Tuesday to Sunday, 09:00 to 17:00, and on most public holidays. International adults pay ZAR 240, with the audio tour included."
+    },
+    {
+      "q": "Can I see the Cradle of Humankind in a day from Johannesburg?",
+      "a": "Yes, in half a day by car. Sterkfontein Caves, 44 km from Sandton or Rosebank by road, run hourly guided tours from 09:00 to 15:00, Tuesday to Sunday (ZAR 150), and Maropeng, 11 km further on, opens daily from 09:00 to 16:00 (ZAR 150)."
+    }
+  ],
+  "airport": {
+    "iata": "JNB",
+    "name": "O.R. Tambo International Airport",
+    "address": "O.R. Tambo International Airport, Kempton Park, Gauteng, South Africa",
+    "mode": "gateway",
+    "onward": "Take the Gautrain Airport Service to Sandton (ZAR 228), changing there for Rosebank (ZAR 240); trains run from 05:30 to 20:30, so after a late landing sleep at an airport hotel."
   },
-  {
-   "title": "Sandton, Rosebank or the airport: where to spend the night",
-   "paragraphs": [
-    "**Sandton** is the business district north of the old centre, and the airport train runs straight there. Its heart is Nelson Mandela Square, a piazza beside Sandton City mall where a six-metre statue of Mandela, unveiled on 31 March 2004 for ten years of democracy, stands among pavement restaurants, with the Old Mutual Theatre on the Square alongside. Liliesleaf, the Rivonia farm that played its part in the underground struggle after political parties were banned and a museum since 2008, is 8 km north by road; it is temporarily closed, with no reopening date announced.",
-    "**Rosebank**, one stop south on the north–south line, is smaller and easier on foot. Rosebank Mall, The Zone and The Firs surround the station, and the galleries of Keyes Art Mile and the Goodman Gallery give it an art scene. On Sundays from 09:00 to 16:00 the mall's open rooftop car park becomes the Rosebank Sunday Market, with craft stalls, food traders and live music, and the City Sightseeing bus leaves from The Zone, a short walk from the station's north exit. Rosebank is also the closer base for the museums: Constitution Hill is about 6 km away by road, against 14 km from Sandton.",
-    "An **airport hotel** makes sense if you land late or fly on early the next morning: no transfer at night. Leave the old centre out of the plan: Germany advises against Johannesburg's central business district at any time of day, and France asks visitors to avoid Hillbrow, Berea and Yeoville and to take care in the Maboneng Precinct. For named hotels with dated rates in Rosebank and Sandton, see our [where-to-stay guide](south-africa/where-to-stay-south-africa)."
-   ]
+  "related": [
+    "where-to-stay-south-africa",
+    "kruger-national-park",
+    "drakensberg",
+    "transport-south-africa",
+    "health-and-safety-south-africa"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-01",
+  "sources": [
+    {
+      "label": "ACSA, O.R. Tambo International Airport",
+      "url": "https://www.airports.co.za/airports/or-tambo-international-airport",
+      "supports": "Previously Johannesburg International Airport; Africa's biggest and busiest airport, over 21 million passengers a year.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain, general information",
+      "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
+      "supports": "Airport Service linking Sandton and Marlboro to O.R. Tambo; commuter service including Park, Rosebank, Sandton, Pretoria Central and Hatfield; bus and train services daily 05:30 to 20:30; trains every 10 minutes at peak and 20 minutes off-peak.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Apartheid Museum, visitor information",
+      "url": "https://www.apartheidmuseum.org/about-the-museum/visitor-information",
+      "supports": "Open Tuesday to Sunday 09:00–17:00 and most public holidays; closes at 12:00 on 16 December; international visitors (including SADC) R240 adults, R190 students, pensioners and children, audio tour included; South African citizens R170 adults; children's rates for ages 7–17; not suitable for children under 11; tickets at the door; plan a two-hour visit; Cnr Northern Parkway and Gold Reef Roads, Ormonde.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Apartheid Museum, permanent exhibition",
+      "url": "https://www.apartheidmuseum.org/permanent-exhibition",
+      "supports": "Opened in 2001; exhibition sections including Race Classification, the significance of 1976, Mandela's release and presidency, the Truth and Reconciliation Commission and the Pillars of the Constitution.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Constitution Hill, opening hours and admission",
+      "url": "https://www.constitutionhill.org.za/pages/opening-hours-and-admission",
+      "supports": "Visitor Centre 08:45–17:00, no tickets after 16:00; Highlights tour (1 hour) hourly 09:00–16:00, R150 adults, R90 children 5–17, pensioners and students; Full tour (2 hours) at 10:00 and 13:00, R200 and R110; cashless facility; closures on 24, 25, 26 and 31 December 2026 and 1 January 2027; free days on national holidays; children's rates apply to ages 7–17 in the terms.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Constitution Hill, about and getting here",
+      "url": "https://www.constitutionhill.org.za/pages/getting-here",
+      "supports": "Address 11 Kotze Street; secure underground parking off Joubert Street; former prison and military fort, home of the Constitutional Court; Old Fort, Women's Jail and Number Four; prisoners included Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism, The face of an uprising: the Hector Pieterson Museum",
+      "url": "https://southafrica.net/gl/en/travel/article/the-face-of-an-uprising-the-hector-pieterson-museum-soweto",
+      "supports": "Museum in Orlando West recalls 16 June 1976; red-brick building with a memorial; enlarged photographs; Sam Nzima's photograph; short walk to Vilakazi Street restaurants and Mandela House.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO, South Africa travel advice: safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
+      "supports": "Criminals have followed people from O.R. Tambo to their destinations and robbed them; do not walk to or from Gautrain stations after dark.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswärtiges Amt, Südafrika: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
+      "supports": "Advises against visiting the central business districts of Johannesburg, Pretoria, Gqeberha and Durban at any time of day; township visits only on organised tours with local guides.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "France Diplomatie, Afrique du Sud: sécurité",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/conseils-aux-voyageurs-securite",
+      "supports": "Avoid Hillbrow, Berea, Alexandra and Yeoville; frequent, sometimes violent thefts in the Maboneng Precinct.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "WMO World Weather Information Service, Johannesburg",
+      "url": "https://worldweather.wmo.int/en/json/139_en.json",
+      "supports": "1961–1990 normals: January 25.6/14.7 °C and 125 mm; June 16.0/4.1 °C and 9 mm; July 16.7/4.1 °C and 4 mm.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gautrain, fares effective 1 September 2026",
+      "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
+      "supports": "O.R. Tambo single fares: R228 to Sandton and Marlboro, R240 to Rosebank and Park; Sandton to Pretoria R91 in the peak (weekdays 06:00-08:30 and 15:00-18:30, also weekends and public holidays) and R73 off-peak; Gautrain Card cost R21; minimum card balance R38.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mandela House, Vilakazi Street",
+      "url": "https://www.mandelahouse.com/",
+      "supports": "8115 Vilakazi Street, Orlando West; entrance fees: international adults R185, 7 to 18 years R75; cashless since 1 December 2025; closed Good Friday, Family Day, Christmas Day, Day of Goodwill and New Year's Day.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Lebo's Soweto, walking tour",
+      "url": "https://www.sowetobicycletours.com/activities/walking-tour/",
+      "supports": "Three-hour walking tour R680 per person for day guests, lunch and snacks included; starts at Lebo's Soweto Backpackers; children up to 15 half price.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Lebo's Soweto, bicycle tours",
+      "url": "https://www.sowetobicycletours.com/activities/bicycle-tours/",
+      "supports": "Bicycle tours for day guests: 2.5 hours R785, 4 hours R950, full day R1,500 per person, lunch included; full-day tour includes entry to Mandela House and the Hector Pieterson Museum; start at Soweto Backpackers.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Lebo's Soweto, tuk-tuk tours",
+      "url": "https://www.sowetobicycletours.com/activities/tuk-tuk-tours-2/",
+      "supports": "Tuk-tuk tours for day guests: 2 hours R860, 4 hours R1,050, full day R1,895 per person, lunch included.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sakhumzi Restaurant, Vilakazi Street",
+      "url": "https://www.sakhumzi.co.za/",
+      "supports": "Restaurant on Vilakazi Street since 2001; African cuisine buffet R270 per person for 2 hours, 11:00 to 21:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Wits Sterkfontein Caves, plan your visit",
+      "url": "https://sterkfonteincaves.wits.ac.za/plan-your-visit/",
+      "supports": "About 40 km north-west of Johannesburg near Krugersdorp; 09:00 to 16:00, tours every hour 09:00 to 15:00, 1 to 1.5 hours; Tuesday to Sunday, closed Mondays; adults R150, children 6 to 18 R125; tickets on Webtickets or on site; closed 25 and 31 December; steps and confined spaces.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Maropeng, Maropeng tour",
+      "url": "https://www.maropeng.co.za/maropeng-tour/maropeng-tour",
+      "supports": "Official visitor centre of the Cradle of Humankind World Heritage Site; self-guided interactive exhibition on human evolution with fossils and stone tools up to one million years old; open daily 09:00 to 16:00 including weekends and public holidays; general admission R150, pensioners R100, children under six free; tour 45 minutes to an hour.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Time Out Johannesburg, a guide to local street food",
+      "url": "https://www.timeout.com/johannesburg/things-to-do/guide-to-johannesburg-local-street-food",
+      "supports": "Kota (sphatlo): hollowed-out quarter loaf with fries, atchaar, cheese, cold meats and sauces; mogodu (tripe) seasoned with salt, eaten with maize meal, samp or steamed bread; vetkoek or magwinya, plain or with polony, atchaar or mince.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
+      "url": "https://www.openstreetmap.org/directions",
+      "supports": "Road distances (OSRM routing on OSM data, 1 December 2026): O.R. Tambo to Sandton station 24.5 km; from Rosebank station to Constitution Hill 5.6 km, Apartheid Museum 13.0 km, Mandela House (Vilakazi Street) 22.9 km, Sterkfontein Caves 44.0 km, Maropeng 50.4 km, Liliesleaf 13.1 km; from Sandton station to Constitution Hill 14.2 km, Apartheid Museum 20.8 km, Mandela House 30.7 km, Sterkfontein 44.2 km, Maropeng 55.5 km, Liliesleaf 8.2 km; Sterkfontein to Maropeng 11.3 km; O.R. Tambo to Hazyview about 385 km (as in the Kruger guide); Sandton to Royal Natal 352 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Lebo's Soweto, home page",
+      "url": "https://www.sowetobicycletours.com/",
+      "supports": "Breakfast, lunch and dinner served in its outdoor restaurant in a community park in Orlando West.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "City Sightseeing, Johannesburg Hop-On Hop-Off Red Bus: 1 Day Ticket",
+      "url": "https://www.citysightseeing.co.za/en/joburg/1-day-ticket",
+      "supports": "Adult R375 (was R397), child R225; Red Tour from the City Sightseeing office at The Zone, Rosebank, via Constitution Hill and the inner city to the Apartheid Museum and Gold Reef City; complimentary shuttle from selected Sandton hotels to Rosebank; valid one calendar day from first use; start early.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "City Sightseeing, 1-Day Bus & Soweto tour",
+      "url": "https://www.citysightseeing.co.za/en/joburg/1-day-city-tour-and-soweto-combo",
+      "supports": "Adult R875 (was R895), child R475; daily; 2-hour Soweto tour live-guided by a local Soweto resident from Stop 8, Gold Reef City Casino Hotel, rejoining the bus there; highlights Orlando Stadium, Hector Pieterson Memorial in Orlando West and Vilakazi Street; departure from The Zone, Oxford Road, Rosebank, reached from the Gautrain's north exit.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Bolt, Johannesburg Airport (JNB)",
+      "url": "https://bolt.eu/en-za/airports/jnb/",
+      "supports": "Pickup points at JNB shown in the app and on ride-hailing signs; check that car colour, make and driver match the app; prices vary with traffic and other factors, and the app shows the cost before you ride.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SA-Venues.com, Premier Hotel OR Tambo: rates",
+      "url": "https://www.sa-venues.com/visit/premierhotelortambo/rates.php",
+      "supports": "Standard Twin R1,900 for two, room only (Tue 1 Dec 2026); main page: shuttle service and airport transfers, O.R. Tambo International 1.2 km; map page: 73 Gladiator Street, Rhodesfield.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism, Nelson Mandela Square",
+      "url": "https://www.southafrica.net/us/en/travel/article/nelson-mandela-square-an-urban-tribute-to-a-universal-icon",
+      "supports": "Piazza attached to Sandton City Shopping Mall with sidewalk cafes and restaurants; six-metre statue of Nelson Mandela by Jacob Maponyane and Kobus Hattingh, unveiled on 31 March 2004 for 10 years of democracy; Old Mutual Theatre on the Square.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Joburg Tourism Company, Rosebank Sunday Market",
+      "url": "https://visit.joburg/things-to-do/rosebank-sunday-market/",
+      "supports": "Every Sunday on the open rooftop parking of Rosebank Mall, 09:00 to 16:00; craft stalls, live music, kids' entertainment and gourmet food traders.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Time Out Johannesburg, Neighbourhood diaries: Rosebank",
+      "url": "https://www.timeout.com/johannesburg/things-to-do/neighbourhood-diaries-rosebank",
+      "supports": "Rosebank Mall, The Zone, The Firs and Oxford Parks; Keyes Art Mile, 223 Jan Smuts and Goodman Gallery; Sunday Market; Rosebank Gautrain station; more walkable than most Joburg neighbourhoods.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Liliesleaf, visiting us",
+      "url": "https://liliesleaf.co.za/visitingus/",
+      "supports": "7 George Avenue, Rivonia; notice: Liliesleaf is temporarily closed to visitors, a reopening date will be announced on the website; admission (when open) international R220, adults R150; no cash.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Liliesleaf, our story",
+      "url": "https://liliesleaf.co.za/our-story/",
+      "supports": "Opened as a museum on 9 June 2008; National Heritage site; after political parties were banned they operated underground and found safe houses, and Liliesleaf played a role in the underground struggle.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gauteng Tourism, The Hector Pieterson Museum",
+      "url": "https://www.gauteng.net/attractions/hector_pieterson_memorial_and_museum",
+      "supports": "Museum in Orlando West, Soweto, two blocks from where Hector Pieterson was shot on 16 June 1976; opened 16 June 2002; films, newspapers, personal accounts and photographs including Sam Nzima's; hours 10:00 am – 05:00 pm; no admission fee listed.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Wits Sterkfontein Caves, what to expect",
+      "url": "https://sterkfonteincaves.wits.ac.za/what-to-expect/",
+      "supports": "The 2.4-million-year-old Mrs Ples skull and the nearly complete 4-million-year-old Little Foot skeleton; underground chambers with stalactites and stalagmites; active excavation sites; the Prep Lab, a public-facing fossil laboratory; a temporary exhibition with one of only two full casts of Little Foot; a small museum.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism, Maropeng Visitor Centre",
+      "url": "https://www.southafrica.net/za/en/travel/article/where-it-all-began-maropeng-visitor-centre-cradle-of-humankind",
+      "supports": "47,000-hectare World Heritage Site recognised in 1999; more than 1,000 hominid fossils found in a network of limestone caves; Maropeng's building resembles an ancient burial mound, a tumulus.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Maropeng Boutique Hotel, à la carte menu",
+      "url": "https://www.maropeng.co.za/maropeng-boutique-hotel/hotel-a-la-carte-menu",
+      "supports": "Roasts, stews and curry: braised oxtail R295, lamb shank R295.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Pace Car Rental, Kempton Park (O.R. Tambo) car rental rates",
+      "url": "https://www.pacecarrental.co.za/rental-rates/kempton-park-car-rental-rates/",
+      "supports": "Group D Toyota Starlet or similar automatic: R700 a day from 18 November to 10 December 2026 and from 9 January 2027 (R845 from 11 December 2026 to 8 January 2027); 200 km a day free.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Gauteng Tourism Authority (What's On G), best kota in Soweto",
+      "url": "https://www.gauteng.net/whats-on-g/best-kota-in-soweto-2025-top-5/",
+      "supports": "Updated 12 March 2026: Vilakazi Restaurant on Vilakazi Street, Orlando West, sit-down kota; 2Selai, 15994 Eben Cuyler Drive, Diepkloof, kota from beef and pork to hake and vegetarian.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "South African Tourism, Sakhumzi Restaurant",
+      "url": "https://www.southafrica.net/gl/en/travel/article/sakhumzi-restaurant-soak-up-the-kasi-flavour-at-sakhumzi-restaurant",
+      "supports": "Soweto-style buffet of traditional dishes such as umngqusho (samp and beans), mogodu (tripe) and dombolo (steamed bread).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sakhumzi, buffet menu",
+      "url": "https://www.sakhumzi.co.za/pdf/Sakhumzi-Buffet-Menu.pdf",
+      "supports": "Buffet of beef stew, tripe, roast chicken; pap, rice, samp and beans, steamed bread; vegetables, chakalaka and salads.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Lebo's Soweto, outdoor restaurant",
+      "url": "https://www.sowetobicycletours.com/pages/outdoor-restaurant/",
+      "supports": "Cooking over the fire; potjiekos (stew cooked in cast-iron pots over fire), curries and braai; tour lunches are stews and curries served in bread or with pap (maize porridge).",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Safety gate (LINEUP): written as a gateway guide. The strictest advice applied: Germany's 'avoid the CBD at any time of day' and France's named districts; Maboneng is named only as an area to skip; Soweto only by organised tour (Germany, France, Canada, UK).",
+      "Constitution Hill lies between Braamfontein and Hillbrow (France: avoid Hillbrow); the guide sends readers by car or tour to the secure car park. Its position relative to the CBD that Germany names is not defined on any official page; reviewer may decide whether to keep it.",
+      "The answer that the Gautrain is the safer way from the airport rests on the UK (generally safer transport list), France (to be preferred for the airport transfer), Germany (the Gautrain is its one exception among public transport) and Canada (the only rail service it does not warn against).",
+      "US State Department page (travel.state.gov) not used: 403 to scripts.",
+      "Gautrain: fares from Gautrain's fare sheet effective 1 September 2026 (the newest dated page; same R228 and R240 as the June 2025 brochure). Hours 05:30 to 20:30 from gautrain.co.za general information, as the shared brief requires; ACSA's O.R. Tambo page says 05:15 to 22:00 and France says 04:50 to 21:20, both not used. Card rule: the fare sheet says 'minimum card balance R38' (a balance to hold, not R38 on top of the fare). The airport-to-Sandton journey time and the last Airport Service departure are only in the script-rendered schedule page and the app, so they are left out.",
+      "The two segregated entrances and the pillars come from the museum's exhibition headings and the approved photos johannesburg-2 and -3.",
+      "Blind score 7.0 (2026-12-01); fixed: Soweto booking (Lebo's tours with prices, Mandela House fees, Sakhumzi), Gautrain fares/hours/card from Gautrain's own pages, warnings said once with one health-and-safety link, Cradle of Humankind section (Sterkfontein, Maropeng), Pretoria line, food box rebuilt (kota, mogodu, Sakhumzi), beaded flag and rooftop market cut, Kruger and Drakensberg distances.",
+      "Consistency sweep 2026-12-01: Hazyview about 385 km from O.R. Tambo, as in the Kruger guide.",
+      "Maboneng wording follows France's page ('frequent thefts' in the Maboneng Precinct: take care) to match health-and-safety.",
+      "Second blind score 8.0 (2026-12-01); fixed: two-day plan around the Monday closures, food box with four distinct dishes and Sakhumzi used once, Maboneng wording aligned.",
+      "Final blind score 7.8 (2026-12-01); fixed: new 'Getting to the museums, Soweto and the Cradle' section with OSRM road distances from Rosebank and Sandton stations (table), ride-hail stated once (Bolt JNB page: fare shown in app, no fixed fares), City Sightseeing Red Tour from Rosebank (R375; Bus & Soweto R875) as the priced way to Constitution Hill, the Apartheid Museum and a guided Soweto tour, Pace O.R. Tambo rate for the Cradle by car (same as kruger-national-park); late arrival priced with Premier Hotel OR Tambo (R1,900, as where-to-stay) and the Bolt pickup; Cradle described (Mrs Ples, Little Foot, cast, Prep Lab, chambers; Maropeng tumulus and exhibition; 47,000 ha, WHS 1999); Sandton (Mandela Square statue) and Rosebank (Keyes Art Mile, Goodman, Sunday rooftop market) described; Liliesleaf named as temporarily closed; Hector Pieterson hours from the City of Johannesburg page; two-day plan moved to its own section with day-1 tickets ZAR 765; Pretoria line with Sandton-Pretoria fares moved to onward connections; doubled rainy-season sentence fixed; food box rebuilt with five dishes each tied to a source naming the place (kota at Vilakazi Restaurant/2Selai, mogodu and umngqusho at Sakhumzi, potjiekos at Lebo's, oxtail at Maropeng R295); Amanda's and vetkoek dropped.",
+      "Open items: Hector Pieterson Museum fee (none published online; the City page lists hours only); Mandela House hours (not on its page); Gautrain airport-Sandton journey time (only in the app/script schedule); City Sightseeing timetable (not on its pages); no Cradle tour operator with its own published price (only resellers); Liliesleaf's page carries both 'fully operational' and a 'temporarily closed' notice - the guide follows the closure notice. The Hector Pieterson hours page is undated.",
+      "Kota description from Time Out Johannesburg (secondary); kota places from Gauteng Tourism Authority's What's On G (updated 12 March 2026). Sakhumzi's buffet-menu PDF shows R350pp (a branch price); the R270 Vilakazi Street figure comes from the restaurant's home page, as in food-south-africa.",
+      "Finish gate 2026-12-02: the City of Johannesburg Hector Pieterson page now answers 404 (site redesigned); hours now from Gauteng Tourism's page (10:00-17:00, no days given), so the Monday-Saturday/Sunday split is dropped; the house number (8288) is dropped; South African Tourism gives Khumalo Street, Orlando West."
+    ]
   },
-  {
-   "title": "Getting to the museums, Soweto and the Cradle",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The Gautrain does not reach any of the sights in this guide, so each day starts with a drive. These are the road distances from the two Gautrain stations:",
-    "| From | Constitution Hill | Apartheid Museum | Vilakazi Street, Soweto | Sterkfontein Caves | Maropeng |\n|---|---:|---:|---:|---:|---:|\n| Rosebank station | 6 km | 13 km | 23 km | 44 km | 50 km |\n| Sandton station | 14 km | 21 km | 31 km | 44 km | 56 km |",
-    "**By ride-hailing app.** The simplest door-to-door option. The apps publish no fixed city fares: Bolt shows the price of each ride before you confirm, and it changes with traffic, so compare the distance above with the quote in the app.",
-    "**By hop-on bus.** City Sightseeing's Red Tour leaves from its office at The Zone in Rosebank and stops at Constitution Hill, then crosses the old centre (stay on board) to Gold Reef City and the Apartheid Museum. A one-day ticket costs ZAR 375 for adults and ZAR 225 for children, and includes a shuttle to Rosebank from selected Sandton hotels; the Bus & Soweto ticket (ZAR 875, children ZAR 475) adds a two-hour guided tour of Soweto. The ticket is valid for the calendar day you first use it, so start early.",
-    "**By hire car.** Useful for the Cradle, which no bus serves, and if you drive on to Kruger or the Drakensberg. Pace Car Rental's O.R. Tambo branch charges ZAR 700 a day for a Group D automatic with 200 km a day included (ZAR 845 from 11 December to 8 January); Sandton to Sterkfontein, Maropeng and back is about 110 km."
-   ]
-  },
-  {
-   "title": "The Apartheid Museum: two hours you will not forget",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "The Apartheid Museum, opened in 2001, traces 20th-century South Africa through more than 40 years of apartheid to the democracy of 1994. It starts with race classification: the ticket you are handed decides which of two segregated entrances you walk through. Rooms follow on the significance of 1976, Mandela's release and presidency, and the Truth and Reconciliation Commission, and in front of the building stand concrete pillars carrying the values of the Constitution, from democracy and reconciliation to freedom.",
-    "The museum is open Tuesday to Sunday, 09:00 to 17:00, and on most public holidays; it closes at 12:00 on 16 December. International visitors (SADC citizens included) pay ZAR 240 per adult and ZAR 190 for students, pensioners and children aged 7 to 17, with the audio tour included; South African citizens with ID pay ZAR 170. Tickets are sold at the door. The museum asks for at least two hours and does not consider the content suitable for children under 11. It stands at the corner of Northern Parkway and Gold Reef Roads in Ormonde, south of the centre, next to the Gold Reef City complex, 13 km from Rosebank by road and a stop on the hop-on bus."
-   ]
-  },
-  {
-   "title": "Constitution Hill: an old prison and the highest court",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Constitution Hill was a fort and then a prison for about a century, and Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela were among those held in its Old Fort, Women's Jail and Number Four prison. In the middle of the precinct stands the Constitutional Court, where you can walk into the courtroom of the highest court in the land.",
-    "Guided tours leave from the Visitor Centre, at 11 Kotze Street. The one-hour Highlights tour runs every hour from 09:00 to 16:00 (ZAR 150 adults, ZAR 90 children, students and pensioners); the two-hour Full tour leaves at 10:00 and 13:00 (ZAR 200 and ZAR 110). The Visitor Centre opens at 08:45 and stops selling tickets at 16:00; it is cashless, so pay by card or buy online. It closes at 13:00 on 24 and 31 December and is closed on 25 and 26 December and 1 January; entry is free on the national days of 21 March, 27 April, 16 June, 9 August, 24 September and 16 December.",
-    "The hill sits between Braamfontein and Hillbrow, so arrive by app-booked ride, hop-on bus or car rather than on foot; drivers use the secure underground car park off Joubert Street."
-   ]
-  },
-  {
-   "title": "Soweto with a local guide",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Soweto, south-west of the city, is where the student uprising of 16 June 1976 began. The Hector Pieterson Museum at 8288 Khumalo Street in Orlando West, a red-brick building with the memorial in its grounds, follows that day through enlarged photographs, including Sam Nzima's picture of the dying Hector Pieterson; it opens Monday to Saturday from 10:00 to 17:00 and Sunday from 10:00 to 16:00, and no entry fee is published online. A short walk away on Vilakazi Street, Mandela House, Nelson Mandela's former home, is now a museum: international adults pay ZAR 185, children aged 7 to 18 ZAR 75, and it is cashless and closed on Good Friday, Family Day, 25 and 26 December and 1 January.",
-    "Germany advises visiting townships only with organised tours and local guides, and there are two easy ways to do that from the bases. City Sightseeing's Bus & Soweto ticket (ZAR 875) adds to its hop-on bus a two-hour tour led by a Soweto resident, which starts at the Gold Reef City Casino Hotel stop and takes in Orlando Stadium, the Hector Pieterson Memorial and Vilakazi Street before you rejoin the bus. For longer on the ground, Lebo's Soweto, a backpackers in Orlando West, runs tours from its door with lunch included: a three-hour walking tour for ZAR 680, bicycle tours of 2.5 hours (ZAR 785), four hours (ZAR 950) or a full day (ZAR 1,500), and tuk-tuk tours from ZAR 860 for two hours. The full-day tours include entry to Mandela House and the Hector Pieterson Museum, and children up to 15 pay half. Orlando West is 23 km from Rosebank and 31 km from Sandton by road, a ride-hailing trip each way.",
-    "For lunch on Vilakazi Street, Sakhumzi serves an African buffet at ZAR 270 per person for two hours, from 11:00 to 21:00."
-   ]
-  },
-  {
-   "title": "The Cradle of Humankind: Sterkfontein and Maropeng",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "North-west of the city, the Cradle of Humankind covers 47,000 hectares, a World Heritage Site since 1999, and more than 1,000 hominid fossils have been found in its network of limestone caves. **Wits Sterkfontein Caves** gave the world two of them: the 2.4-million-year-old skull known as Mrs Ples and Little Foot, a nearly complete skeleton about 4 million years old. Above ground, a small museum tells the story of the first discoveries, an exhibition hall holds one of only two full casts of Little Foot, and in a public fossil laboratory the team cleans, sorts and catalogues finds. Below, a guide leads you through the cave chambers, past stalactites and stalagmites, to the excavation sites where digging still goes on.",
-    "Tours leave every hour from 09:00, the last at 15:00; each takes 1 to 1.5 hours and goes down steps and through tight spaces. Adults pay ZAR 150 and children aged 6 to 18 ZAR 125; the caves open Tuesday to Sunday and close on 25 and 31 December. Buy tickets online through Webtickets or on site.",
-    "**Maropeng**, the official visitor centre of the World Heritage Site, is 11 km further on by road. The centre is housed in a building shaped like an ancient burial mound, a tumulus, and inside a self-guided exhibition follows human evolution through fossils, and stone tools up to a million years old; allow 45 minutes to an hour. It opens daily from 09:00 to 16:00, including public holidays, and costs ZAR 150 (ZAR 100 for pensioners). Sterkfontein is 44 km from both Sandton and Rosebank, so the two sites fill a half day by car, or a full day with lunch at Maropeng."
-   ]
-  },
-  {
-   "title": "Two days in Johannesburg, around the Monday closures",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "Both the Apartheid Museum and Sterkfontein Caves close on Mondays, so plan the two days around them.",
-    "**Day 1 (Tuesday to Sunday): the museums.** Take the hop-on bus from Rosebank to Constitution Hill for a one-hour Highlights tour, then ride on to the Apartheid Museum for the afternoon, arriving at least two hours before it closes at 17:00. The bus ticket, the Highlights tour and the museum come to ZAR 765 per international adult, before lunch.",
-    "**Day 2: Soweto or the Cradle.** Take Lebo's three-hour walking tour from Orlando West (ZAR 680 with lunch), with a ride-hailing trip each way, and add Mandela House (ZAR 185) on Vilakazi Street and the Hector Pieterson Museum, a short walk away. Or drive out to Sterkfontein and Maropeng: ZAR 300 in tickets per adult, plus the car and lunch. If the second day is a Monday, choose Soweto, or drive to Maropeng alone, which opens daily."
-   ]
-  },
-  {
-   "title": "Weather and onward connections",
-   "paragraphs": [
-    "Johannesburg gets its rain in summer, the reverse of the Cape: January averages 125 mm of rain, mostly in afternoon thunderstorms, with highs of about 26 °C. Winter is dry and sunny, with June and July highs of about 16 °C and nights near 4 °C.",
-    "The Gautrain's north–south line runs on from Sandton and Rosebank to Pretoria Central and Hatfield, for the capital: a single from Sandton to Pretoria costs ZAR 91 at weekday peaks (06:00 to 08:30 and 15:00 to 18:30), at weekends and on public holidays, and ZAR 73 at other times on weekdays.",
-    "From O.R. Tambo, domestic flights fan out to Cape Town, Durban and the airports for Kruger; our [transport guide](south-africa/transport-south-africa) compares them. By road, Hazyview, outside Kruger's southern gates, is about 385 km from the airport, and Royal Natal in the Drakensberg about 350 km from Sandton: our [Drakensberg guide](south-africa/drakensberg) covers that drive and the bases."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "How do I get from O.R. Tambo to Sandton or Rosebank?",
-   "a": "Take the Gautrain from the airport station: ZAR 228 to Sandton and ZAR 240 to Rosebank, paid with a contactless bank card or a ZAR 21 Gautrain Card holding at least ZAR 38. Trains run daily from 05:30 to 20:30; after a late landing, sleep at an airport hotel."
-  },
-  {
-   "q": "How many nights should I spend in Johannesburg?",
-   "a": "One night is enough to rest after a long flight; two give you a full day for the Apartheid Museum and Constitution Hill; a third adds Soweto or the Cradle of Humankind."
-  },
-  {
-   "q": "How do I get from Sandton or Rosebank to the Apartheid Museum?",
-   "a": "By ride-hailing app (13 km from Rosebank, 21 km from Sandton by road; the app shows the fare before you confirm) or on City Sightseeing's hop-on bus from Rosebank, which also stops at Constitution Hill: ZAR 375 for a one-day ticket."
-  },
-  {
-   "q": "How do I visit Soweto?",
-   "a": "With a local guide. City Sightseeing's Bus & Soweto ticket (ZAR 875) adds a two-hour guided tour to its hop-on bus from Rosebank; Lebo's Soweto in Orlando West runs walking, bicycle and tuk-tuk tours with lunch, from ZAR 680 for a three-hour walk."
-  },
-  {
-   "q": "Is the Apartheid Museum open on Mondays?",
-   "a": "No. It is open Tuesday to Sunday, 09:00 to 17:00, and on most public holidays. International adults pay ZAR 240, with the audio tour included."
-  },
-  {
-   "q": "Can I see the Cradle of Humankind in a day from Johannesburg?",
-   "a": "Yes, in half a day by car. Sterkfontein Caves, 44 km from Sandton or Rosebank by road, run hourly guided tours from 09:00 to 15:00, Tuesday to Sunday (ZAR 150), and Maropeng, 11 km further on, opens daily from 09:00 to 16:00 (ZAR 150)."
-  }
- ],
- "airport": {
-  "iata": "JNB",
-  "name": "O.R. Tambo International Airport",
-  "address": "O.R. Tambo International Airport, Kempton Park, Gauteng, South Africa",
-  "mode": "gateway",
-  "onward": "Take the Gautrain Airport Service to Sandton (ZAR 228), changing there for Rosebank (ZAR 240); trains run from 05:30 to 20:30, so after a late landing sleep at an airport hotel."
- },
- "related": [
-  "where-to-stay-south-africa",
-  "kruger-national-park",
-  "drakensberg",
-  "transport-south-africa",
-  "health-and-safety-south-africa"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
- "sources": [
-  {
-   "label": "ACSA, O.R. Tambo International Airport",
-   "url": "https://www.airports.co.za/airports/or-tambo-international-airport",
-   "supports": "Previously Johannesburg International Airport; Africa's biggest and busiest airport, over 21 million passengers a year.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain, general information",
-   "url": "https://www.gautrain.co.za/commuter/generalinformation?tab=4",
-   "supports": "Airport Service linking Sandton and Marlboro to O.R. Tambo; commuter service including Park, Rosebank, Sandton, Pretoria Central and Hatfield; bus and train services daily 05:30 to 20:30; trains every 10 minutes at peak and 20 minutes off-peak.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Apartheid Museum, visitor information",
-   "url": "https://www.apartheidmuseum.org/about-the-museum/visitor-information",
-   "supports": "Open Tuesday to Sunday 09:00–17:00 and most public holidays; closes at 12:00 on 16 December; international visitors (including SADC) R240 adults, R190 students, pensioners and children, audio tour included; South African citizens R170 adults; children's rates for ages 7–17; not suitable for children under 11; tickets at the door; plan a two-hour visit; Cnr Northern Parkway and Gold Reef Roads, Ormonde.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Apartheid Museum, permanent exhibition",
-   "url": "https://www.apartheidmuseum.org/permanent-exhibition",
-   "supports": "Opened in 2001; exhibition sections including Race Classification, the significance of 1976, Mandela's release and presidency, the Truth and Reconciliation Commission and the Pillars of the Constitution.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Constitution Hill, opening hours and admission",
-   "url": "https://www.constitutionhill.org.za/pages/opening-hours-and-admission",
-   "supports": "Visitor Centre 08:45–17:00, no tickets after 16:00; Highlights tour (1 hour) hourly 09:00–16:00, R150 adults, R90 children 5–17, pensioners and students; Full tour (2 hours) at 10:00 and 13:00, R200 and R110; cashless facility; closures on 24, 25, 26 and 31 December 2026 and 1 January 2027; free days on national holidays; children's rates apply to ages 7–17 in the terms.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Constitution Hill, about and getting here",
-   "url": "https://www.constitutionhill.org.za/pages/getting-here",
-   "supports": "Address 11 Kotze Street; secure underground parking off Joubert Street; former prison and military fort, home of the Constitutional Court; Old Fort, Women's Jail and Number Four; prisoners included Nelson Mandela, Mahatma Gandhi, Albertina Sisulu and Winnie Madikizela-Mandela.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism, The face of an uprising: the Hector Pieterson Museum",
-   "url": "https://southafrica.net/gl/en/travel/article/the-face-of-an-uprising-the-hector-pieterson-museum-soweto",
-   "supports": "Museum in Orlando West recalls 16 June 1976; red-brick building with a memorial; enlarged photographs; Sam Nzima's photograph; short walk to Vilakazi Street restaurants and Mandela House.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO, South Africa travel advice: safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
-   "supports": "Criminals have followed people from O.R. Tambo to their destinations and robbed them; do not walk to or from Gautrain stations after dark.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt, Südafrika: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
-   "supports": "Advises against visiting the central business districts of Johannesburg, Pretoria, Gqeberha and Durban at any time of day; township visits only on organised tours with local guides.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "France Diplomatie, Afrique du Sud: sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/afrique-du-sud/conseils-aux-voyageurs-securite",
-   "supports": "Avoid Hillbrow, Berea, Alexandra and Yeoville; frequent, sometimes violent thefts in the Maboneng Precinct.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "WMO World Weather Information Service, Johannesburg",
-   "url": "https://worldweather.wmo.int/en/json/139_en.json",
-   "supports": "1961–1990 normals: January 25.6/14.7 °C and 125 mm; June 16.0/4.1 °C and 9 mm; July 16.7/4.1 °C and 4 mm.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gautrain, fares effective 1 September 2026",
-   "url": "https://bombelacontent.s3.eu-west-1.amazonaws.com/Fares+Effective+01+September+2026.pdf",
-   "supports": "O.R. Tambo single fares: R228 to Sandton and Marlboro, R240 to Rosebank and Park; Sandton to Pretoria R91 in the peak (weekdays 06:00-08:30 and 15:00-18:30, also weekends and public holidays) and R73 off-peak; Gautrain Card cost R21; minimum card balance R38.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mandela House, Vilakazi Street",
-   "url": "https://www.mandelahouse.com/",
-   "supports": "8115 Vilakazi Street, Orlando West; entrance fees: international adults R185, 7 to 18 years R75; cashless since 1 December 2025; closed Good Friday, Family Day, Christmas Day, Day of Goodwill and New Year's Day.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Lebo's Soweto, walking tour",
-   "url": "https://www.sowetobicycletours.com/activities/walking-tour/",
-   "supports": "Three-hour walking tour R680 per person for day guests, lunch and snacks included; starts at Lebo's Soweto Backpackers; children up to 15 half price.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Lebo's Soweto, bicycle tours",
-   "url": "https://www.sowetobicycletours.com/activities/bicycle-tours/",
-   "supports": "Bicycle tours for day guests: 2.5 hours R785, 4 hours R950, full day R1,500 per person, lunch included; full-day tour includes entry to Mandela House and the Hector Pieterson Museum; start at Soweto Backpackers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Lebo's Soweto, tuk-tuk tours",
-   "url": "https://www.sowetobicycletours.com/activities/tuk-tuk-tours-2/",
-   "supports": "Tuk-tuk tours for day guests: 2 hours R860, 4 hours R1,050, full day R1,895 per person, lunch included.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sakhumzi Restaurant, Vilakazi Street",
-   "url": "https://www.sakhumzi.co.za/",
-   "supports": "Restaurant on Vilakazi Street since 2001; African cuisine buffet R270 per person for 2 hours, 11:00 to 21:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wits Sterkfontein Caves, plan your visit",
-   "url": "https://sterkfonteincaves.wits.ac.za/plan-your-visit/",
-   "supports": "About 40 km north-west of Johannesburg near Krugersdorp; 09:00 to 16:00, tours every hour 09:00 to 15:00, 1 to 1.5 hours; Tuesday to Sunday, closed Mondays; adults R150, children 6 to 18 R125; tickets on Webtickets or on site; closed 25 and 31 December; steps and confined spaces.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Maropeng, Maropeng tour",
-   "url": "https://www.maropeng.co.za/maropeng-tour/maropeng-tour",
-   "supports": "Official visitor centre of the Cradle of Humankind World Heritage Site; self-guided interactive exhibition on human evolution with fossils and stone tools up to one million years old; open daily 09:00 to 16:00 including weekends and public holidays; general admission R150, pensioners R100, children under six free; tour 45 minutes to an hour.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Time Out Johannesburg, a guide to local street food",
-   "url": "https://www.timeout.com/johannesburg/things-to-do/guide-to-johannesburg-local-street-food",
-   "supports": "Kota (sphatlo): hollowed-out quarter loaf with fries, atchaar, cheese, cold meats and sauces; mogodu (tripe) seasoned with salt, eaten with maize meal, samp or steamed bread; vetkoek or magwinya, plain or with polony, atchaar or mince.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap, road distances (OSRM routing on OSM data)",
-   "url": "https://www.openstreetmap.org/directions",
-   "supports": "Road distances (OSRM routing on OSM data, 1 December 2026): O.R. Tambo to Sandton station 24.5 km; from Rosebank station to Constitution Hill 5.6 km, Apartheid Museum 13.0 km, Mandela House (Vilakazi Street) 22.9 km, Sterkfontein Caves 44.0 km, Maropeng 50.4 km, Liliesleaf 13.1 km; from Sandton station to Constitution Hill 14.2 km, Apartheid Museum 20.8 km, Mandela House 30.7 km, Sterkfontein 44.2 km, Maropeng 55.5 km, Liliesleaf 8.2 km; Sterkfontein to Maropeng 11.3 km; O.R. Tambo to Hazyview about 385 km (as in the Kruger guide); Sandton to Royal Natal 352 km.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Lebo's Soweto, home page",
-   "url": "https://www.sowetobicycletours.com/",
-   "supports": "Breakfast, lunch and dinner served in its outdoor restaurant in a community park in Orlando West.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "City Sightseeing, Johannesburg Hop-On Hop-Off Red Bus: 1 Day Ticket",
-   "url": "https://www.citysightseeing.co.za/en/joburg/1-day-ticket",
-   "supports": "Adult R375 (was R397), child R225; Red Tour from the City Sightseeing office at The Zone, Rosebank, via Constitution Hill and the inner city to the Apartheid Museum and Gold Reef City; complimentary shuttle from selected Sandton hotels to Rosebank; valid one calendar day from first use; start early.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "City Sightseeing, 1-Day Bus & Soweto tour",
-   "url": "https://www.citysightseeing.co.za/en/joburg/1-day-city-tour-and-soweto-combo",
-   "supports": "Adult R875 (was R895), child R475; daily; 2-hour Soweto tour live-guided by a local Soweto resident from Stop 8, Gold Reef City Casino Hotel, rejoining the bus there; highlights Orlando Stadium, Hector Pieterson Memorial in Orlando West and Vilakazi Street; departure from The Zone, Oxford Road, Rosebank, reached from the Gautrain's north exit.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Bolt, Johannesburg Airport (JNB)",
-   "url": "https://bolt.eu/en-za/airports/jnb/",
-   "supports": "Pickup points at JNB shown in the app and on ride-hailing signs; check that car colour, make and driver match the app; prices vary with traffic and other factors, and the app shows the cost before you ride.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "SA-Venues.com, Premier Hotel OR Tambo: rates",
-   "url": "https://www.sa-venues.com/visit/premierhotelortambo/rates.php",
-   "supports": "Standard Twin R1,900 for two, room only (Tue 1 Dec 2026); main page: shuttle service and airport transfers, O.R. Tambo International 1.2 km; map page: 73 Gladiator Street, Rhodesfield.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism, Nelson Mandela Square",
-   "url": "https://www.southafrica.net/us/en/travel/article/nelson-mandela-square-an-urban-tribute-to-a-universal-icon",
-   "supports": "Piazza attached to Sandton City Shopping Mall with sidewalk cafes and restaurants; six-metre statue of Nelson Mandela by Jacob Maponyane and Kobus Hattingh, unveiled on 31 March 2004 for 10 years of democracy; Old Mutual Theatre on the Square.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Joburg Tourism Company, Rosebank Sunday Market",
-   "url": "https://visit.joburg/things-to-do/rosebank-sunday-market/",
-   "supports": "Every Sunday on the open rooftop parking of Rosebank Mall, 09:00 to 16:00; craft stalls, live music, kids' entertainment and gourmet food traders.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Time Out Johannesburg, Neighbourhood diaries: Rosebank",
-   "url": "https://www.timeout.com/johannesburg/things-to-do/neighbourhood-diaries-rosebank",
-   "supports": "Rosebank Mall, The Zone, The Firs and Oxford Parks; Keyes Art Mile, 223 Jan Smuts and Goodman Gallery; Sunday Market; Rosebank Gautrain station; more walkable than most Joburg neighbourhoods.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Liliesleaf, visiting us",
-   "url": "https://liliesleaf.co.za/visitingus/",
-   "supports": "7 George Avenue, Rivonia; notice: Liliesleaf is temporarily closed to visitors, a reopening date will be announced on the website; admission (when open) international R220, adults R150; no cash.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Liliesleaf, our story",
-   "url": "https://liliesleaf.co.za/our-story/",
-   "supports": "Opened as a museum on 9 June 2008; National Heritage site; after political parties were banned they operated underground and found safe houses, and Liliesleaf played a role in the underground struggle.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "City of Johannesburg, Hector Pieterson Museum",
-   "url": "https://joburg.org.za/play_/JoburgHighlights/Pages/hector-pieterson-museum.aspx",
-   "supports": "8288 Khumalo Street, Orlando West; open Monday to Saturday 10:00 to 17:00, Sunday 10:00 to 16:00; no admission fee listed.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wits Sterkfontein Caves, what to expect",
-   "url": "https://sterkfonteincaves.wits.ac.za/what-to-expect/",
-   "supports": "The 2.4-million-year-old Mrs Ples skull and the nearly complete 4-million-year-old Little Foot skeleton; underground chambers with stalactites and stalagmites; active excavation sites; the Prep Lab, a public-facing fossil laboratory; a temporary exhibition with one of only two full casts of Little Foot; a small museum.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism, Maropeng Visitor Centre",
-   "url": "https://www.southafrica.net/za/en/travel/article/where-it-all-began-maropeng-visitor-centre-cradle-of-humankind",
-   "supports": "47,000-hectare World Heritage Site recognised in 1999; more than 1,000 hominid fossils found in a network of limestone caves; Maropeng's building resembles an ancient burial mound, a tumulus.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Maropeng Boutique Hotel, à la carte menu",
-   "url": "https://www.maropeng.co.za/maropeng-boutique-hotel/hotel-a-la-carte-menu",
-   "supports": "Roasts, stews and curry: braised oxtail R295, lamb shank R295.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Pace Car Rental, Kempton Park (O.R. Tambo) car rental rates",
-   "url": "https://www.pacecarrental.co.za/rental-rates/kempton-park-car-rental-rates/",
-   "supports": "Group D Toyota Starlet or similar automatic: R700 a day from 18 November to 10 December 2026 and from 9 January 2027 (R845 from 11 December 2026 to 8 January 2027); 200 km a day free.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Gauteng Tourism Authority (What's On G), best kota in Soweto",
-   "url": "https://www.gauteng.net/whats-on-g/best-kota-in-soweto-2025-top-5/",
-   "supports": "Updated 12 March 2026: Vilakazi Restaurant on Vilakazi Street, Orlando West, sit-down kota; 2Selai, 15994 Eben Cuyler Drive, Diepkloof, kota from beef and pork to hake and vegetarian.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "South African Tourism, Sakhumzi Restaurant",
-   "url": "https://www.southafrica.net/gl/en/travel/article/sakhumzi-restaurant-soak-up-the-kasi-flavour-at-sakhumzi-restaurant",
-   "supports": "Soweto-style buffet of traditional dishes such as umngqusho (samp and beans), mogodu (tripe) and dombolo (steamed bread).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sakhumzi, buffet menu",
-   "url": "https://www.sakhumzi.co.za/pdf/Sakhumzi-Buffet-Menu.pdf",
-   "supports": "Buffet of beef stew, tripe, roast chicken; pap, rice, samp and beans, steamed bread; vegetables, chakalaka and salads.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Lebo's Soweto, outdoor restaurant",
-   "url": "https://www.sowetobicycletours.com/pages/outdoor-restaurant/",
-   "supports": "Cooking over the fire; potjiekos (stew cooked in cast-iron pots over fire), curries and braai; tour lunches are stews and curries served in bread or with pap (maize porridge).",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Safety gate (LINEUP): written as a gateway guide. The strictest advice applied: Germany's 'avoid the CBD at any time of day' and France's named districts; Maboneng is named only as an area to skip; Soweto only by organised tour (Germany, France, Canada, UK).",
-   "Constitution Hill lies between Braamfontein and Hillbrow (France: avoid Hillbrow); the guide sends readers by car or tour to the secure car park. Its position relative to the CBD that Germany names is not defined on any official page; reviewer may decide whether to keep it.",
-   "The answer that the Gautrain is the safer way from the airport rests on the UK (generally safer transport list), France (to be preferred for the airport transfer), Germany (the Gautrain is its one exception among public transport) and Canada (the only rail service it does not warn against).",
-   "US State Department page (travel.state.gov) not used: 403 to scripts.",
-   "Gautrain: fares from Gautrain's fare sheet effective 1 September 2026 (the newest dated page; same R228 and R240 as the June 2025 brochure). Hours 05:30 to 20:30 from gautrain.co.za general information, as the shared brief requires; ACSA's O.R. Tambo page says 05:15 to 22:00 and France says 04:50 to 21:20, both not used. Card rule: the fare sheet says 'minimum card balance R38' (a balance to hold, not R38 on top of the fare). The airport-to-Sandton journey time and the last Airport Service departure are only in the script-rendered schedule page and the app, so they are left out.",
-   "The two segregated entrances and the pillars come from the museum's exhibition headings and the approved photos johannesburg-2 and -3.",
-   "Blind score 7.0 (2026-12-01); fixed: Soweto booking (Lebo's tours with prices, Mandela House fees, Sakhumzi), Gautrain fares/hours/card from Gautrain's own pages, warnings said once with one health-and-safety link, Cradle of Humankind section (Sterkfontein, Maropeng), Pretoria line, food box rebuilt (kota, mogodu, Sakhumzi), beaded flag and rooftop market cut, Kruger and Drakensberg distances.",
-   "Consistency sweep 2026-12-01: Hazyview about 385 km from O.R. Tambo, as in the Kruger guide.",
-   "Maboneng wording follows France's page ('frequent thefts' in the Maboneng Precinct: take care) to match health-and-safety.",
-   "Second blind score 8.0 (2026-12-01); fixed: two-day plan around the Monday closures, food box with four distinct dishes and Sakhumzi used once, Maboneng wording aligned.",
-   "Final blind score 7.8 (2026-12-01); fixed: new 'Getting to the museums, Soweto and the Cradle' section with OSRM road distances from Rosebank and Sandton stations (table), ride-hail stated once (Bolt JNB page: fare shown in app, no fixed fares), City Sightseeing Red Tour from Rosebank (R375; Bus & Soweto R875) as the priced way to Constitution Hill, the Apartheid Museum and a guided Soweto tour, Pace O.R. Tambo rate for the Cradle by car (same as kruger-national-park); late arrival priced with Premier Hotel OR Tambo (R1,900, as where-to-stay) and the Bolt pickup; Cradle described (Mrs Ples, Little Foot, cast, Prep Lab, chambers; Maropeng tumulus and exhibition; 47,000 ha, WHS 1999); Sandton (Mandela Square statue) and Rosebank (Keyes Art Mile, Goodman, Sunday rooftop market) described; Liliesleaf named as temporarily closed; Hector Pieterson hours from the City of Johannesburg page; two-day plan moved to its own section with day-1 tickets ZAR 765; Pretoria line with Sandton-Pretoria fares moved to onward connections; doubled rainy-season sentence fixed; food box rebuilt with five dishes each tied to a source naming the place (kota at Vilakazi Restaurant/2Selai, mogodu and umngqusho at Sakhumzi, potjiekos at Lebo's, oxtail at Maropeng R295); Amanda's and vetkoek dropped.",
-   "Open items: Hector Pieterson Museum fee (none published online; the City page lists hours only); Mandela House hours (not on its page); Gautrain airport-Sandton journey time (only in the app/script schedule); City Sightseeing timetable (not on its pages); no Cradle tour operator with its own published price (only resellers); Liliesleaf's page carries both 'fully operational' and a 'temporarily closed' notice - the guide follows the closure notice. The Hector Pieterson hours page is undated.",
-   "Kota description from Time Out Johannesburg (secondary); kota places from Gauteng Tourism Authority's What's On G (updated 12 March 2026). Sakhumzi's buffet-menu PDF shows R350pp (a branch price); the R270 Vilakazi Street figure comes from the restaurant's home page, as in food-south-africa."
+  "photos": [
+    "johannesburg-1",
+    "johannesburg-2",
+    "johannesburg-3",
+    "johannesburg-4",
+    "johannesburg-5"
+  ],
+  "food": [
+    {
+      "name": "Kota",
+      "description": "Johannesburg's street sandwich, also called sphatlo: a hollowed-out quarter loaf of white bread filled with chips, atchar, cheese, polony and other cold meats and sauces.",
+      "whereToLook": "Vilakazi Restaurant on Vilakazi Street serves it sit-down; 2Selai on Eben Cuyler Drive in Diepkloof makes beef, pork, hake and vegetarian versions.",
+      "mealPlan": "A filling lunch on the Soweto day."
+    },
+    {
+      "name": "Mogodu and dombolo",
+      "description": "Slow-cooked tripe, usually seasoned with little more than salt, eaten with dombolo, steamed bread, or with pap or samp.",
+      "whereToLook": "Sakhumzi on Vilakazi Street, whose African buffet costs ZAR 270 per person for two hours, from 11:00 to 21:00.",
+      "mealPlan": "A buffet lunch after Mandela House."
+    },
+    {
+      "name": "Umngqusho and chakalaka",
+      "description": "Samp and beans: crushed maize kernels cooked with beans, served with chakalaka, a spicy relish of tomato, carrot and beans.",
+      "whereToLook": "On the same Sakhumzi buffet, beside pap, steamed bread and roast chicken.",
+      "mealPlan": "The side to try at the same buffet."
+    },
+    {
+      "name": "Potjiekos with pap",
+      "description": "Stew cooked slowly in a cast-iron pot over a fire, served with pap, the maize porridge that is the everyday staple.",
+      "whereToLook": "The outdoor restaurant at Lebo's Soweto in Orlando West, where the tours' included lunch is a fire-cooked stew or curry with pap or in bread.",
+      "mealPlan": "Lunch at the end of a walking or bicycle tour."
+    },
+    {
+      "name": "Braised oxtail",
+      "description": "Oxtail braised slowly until tender, one of the roasts and stews on the restaurant menu at Maropeng.",
+      "whereToLook": "The restaurant of the Maropeng Boutique Hotel, beside the visitor centre, at ZAR 295.",
+      "mealPlan": "Lunch on the Cradle day, between the caves and the exhibition."
+    }
+  ],
+  "foodSection": 7,
+  "stayProfile": "city",
+  "hotelBases": [
+    {
+      "name": "Sandton",
+      "address": "Sandton Gautrain Station, Rivonia Road, Sandton, Johannesburg, South Africa",
+      "note": "The airport train runs straight here; hotels around Nelson Mandela Square, its Mandela statue and its pavement restaurants."
+    },
+    {
+      "name": "Rosebank",
+      "address": "Rosebank Gautrain Station, Oxford Road, Rosebank, Johannesburg, South Africa",
+      "note": "One stop from Sandton, walkable, with galleries, the Sunday rooftop market and the hop-on bus; the closer base for the museums."
+    },
+    {
+      "name": "O.R. Tambo airport",
+      "address": "O.R. Tambo International Airport, Kempton Park, Gauteng, South Africa",
+      "note": "For a landing after the last train or an early flight on: no transfer at night."
+    }
+  ],
+  "staySection": 1,
+  "stayText": "Compare stays in {places}, close to the Gautrain or the terminal.",
+  "coordinates": [
+    28.0567,
+    -26.1076
   ]
- },
- "photos": [
-  "johannesburg-1",
-  "johannesburg-2",
-  "johannesburg-3",
-  "johannesburg-4",
-  "johannesburg-5"
- ],
- "food": [
-  {
-   "name": "Kota",
-   "description": "Johannesburg's street sandwich, also called sphatlo: a hollowed-out quarter loaf of white bread filled with chips, atchar, cheese, polony and other cold meats and sauces.",
-   "whereToLook": "Vilakazi Restaurant on Vilakazi Street serves it sit-down; 2Selai on Eben Cuyler Drive in Diepkloof makes beef, pork, hake and vegetarian versions.",
-   "mealPlan": "A filling lunch on the Soweto day."
-  },
-  {
-   "name": "Mogodu and dombolo",
-   "description": "Slow-cooked tripe, usually seasoned with little more than salt, eaten with dombolo, steamed bread, or with pap or samp.",
-   "whereToLook": "Sakhumzi on Vilakazi Street, whose African buffet costs ZAR 270 per person for two hours, from 11:00 to 21:00.",
-   "mealPlan": "A buffet lunch after Mandela House."
-  },
-  {
-   "name": "Umngqusho and chakalaka",
-   "description": "Samp and beans: crushed maize kernels cooked with beans, served with chakalaka, a spicy relish of tomato, carrot and beans.",
-   "whereToLook": "On the same Sakhumzi buffet, beside pap, steamed bread and roast chicken.",
-   "mealPlan": "The side to try at the same buffet."
-  },
-  {
-   "name": "Potjiekos with pap",
-   "description": "Stew cooked slowly in a cast-iron pot over a fire, served with pap, the maize porridge that is the everyday staple.",
-   "whereToLook": "The outdoor restaurant at Lebo's Soweto in Orlando West, where the tours' included lunch is a fire-cooked stew or curry with pap or in bread.",
-   "mealPlan": "Lunch at the end of a walking or bicycle tour."
-  },
-  {
-   "name": "Braised oxtail",
-   "description": "Oxtail braised slowly until tender, one of the roasts and stews on the restaurant menu at Maropeng.",
-   "whereToLook": "The restaurant of the Maropeng Boutique Hotel, beside the visitor centre, at ZAR 295.",
-   "mealPlan": "Lunch on the Cradle day, between the caves and the exhibition."
-  }
- ],
- "foodSection": 7,
- "stayProfile": "city",
- "hotelBases": [
-  {
-   "name": "Sandton",
-   "address": "Sandton Gautrain Station, Rivonia Road, Sandton, Johannesburg, South Africa",
-   "note": "The airport train runs straight here; hotels around Nelson Mandela Square, its Mandela statue and its pavement restaurants."
-  },
-  {
-   "name": "Rosebank",
-   "address": "Rosebank Gautrain Station, Oxford Road, Rosebank, Johannesburg, South Africa",
-   "note": "One stop from Sandton, walkable, with galleries, the Sunday rooftop market and the hop-on bus; the closer base for the museums."
-  },
-  {
-   "name": "O.R. Tambo airport",
-   "address": "O.R. Tambo International Airport, Kempton Park, Gauteng, South Africa",
-   "note": "For a landing after the last train or an early flight on: no transfer at night."
-  }
- ],
- "staySection": 1,
- "stayText": "Compare stays in {places}, close to the Gautrain or the terminal.",
- "coordinates": [
-  28.0567,
-  -26.1076
- ]
 }
