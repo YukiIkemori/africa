@@ -129,7 +129,7 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-German, French, Italian, Spanish, Swedish and Dutch are complete. Danish is in progress.
+German, French, Italian, Spanish, Swedish, Dutch and Danish are complete. Norwegian Bokmål is in progress.
 Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -140,8 +140,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | es | 22/22 | 23/23 | 0 | 0 | 17 | 0 / 61 / 2 |
 | sv | 22/22 | 23/23 | 0 | 0 | 22 | 0 / 0 / 2 |
 | nl | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 4 / 13 |
+| da | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 123 / 3 |
 
-Pending after Dutch: `da no fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Danish: `no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -189,6 +190,16 @@ or restrictions and four hits on `The` in official hospital names. The four regi
 are uses of `u` in the speed unit `km/u`. The 13 other-language candidates are Dutch prose or
 quoted English source titles. Joint QA found 0 cross-language duplicates. Local build and
 validation passed with 282 pages and 0 indexable.
+
+Danish: all 4,211 stable IDs applied. The country description is 140 characters and the three
+section descriptions are 110, 109 and 79. The 38 checker warnings cover 24 preserved negations
+or restrictions, nine numeric flags (five century expressions, three explicit years in date
+ranges and a fee written numerically), and five hits on English words in official names.
+The 123 register flags are occurrences of capitalized `I` used as a preposition. Other-language
+flags cover two quoted English titles and a Danish train timetable. Joint QA flagged two identical
+Swedish and Danish strings, the Southern Palms pool caption and the Amaica location and price,
+which read naturally in both languages. Local build and validation passed with 304 pages and
+0 indexable.
 
 ### English source issues found while translating
 
