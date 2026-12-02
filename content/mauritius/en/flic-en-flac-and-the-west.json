@@ -100,7 +100,7 @@
     "**Other boats:** Catamaran Cruises Mauritius' shared day to Île aux Bénitiers is from EUR 70; BlackRiver Charters quotes its dolphin trips and fishing on request.",
     "**Casela Nature Parks:** the Good Morning Safari, park entry included, costs MUR 3,600 for an adult and MUR 3,360 for a child of 4 to 12; day-ticket prices are shown when you choose a date on Casela's booking page.",
     "**Diving:** MUR 3,500 for one sea dive with equipment, MUR 13,500 for five dives and MUR 5,000 for a first try-dive (Sundivers).",
-    "**Hire car:** from USD 61 a day for a small hatchback with unlimited mileage (Mauritius Car Rental).",
+    "**Hire car:** from USD 61 a day per car for a small hatchback (Mauritius Car Rental).",
     "**Airport taxi:** MUR 3,000 to Flic en Flac or Wolmar, per car. Between 23:00 and 05:00, a night-time charge of 10–20% extra may be applied."
    ]
   }
@@ -160,13 +160,13 @@
   {
    "url": "https://caselaparks.com/frequently-asked-questions/",
    "label": "Casela Nature Parks · FAQ",
-   "supports": "Open every day including public holidays, 9 am to 5 pm, except 25 December and 1 January; take a whole day; booking recommended for activities; animal feeding temporarily suspended and disinfectant mats at the entrance as foot-and-mouth precautions. Visitor day-ticket prices are not printed as text.",
-   "checkedOn": "2026-12-01"
+   "supports": "Open every day including public holidays, 9 am to 5 pm, except 25 December and 1 January; take a whole day; booking in advance recommended for activities such as those at Thrill Mountain, quad tours and encounters with big cats (Tulawaka 09:30-16:30 without booking); arrive at least 45 minutes before the first activity; animal feeding temporarily suspended and disinfectant mats at the entrance as foot-and-mouth precautions. Visitor day-ticket prices are not printed as text.",
+   "checkedOn": "2026-12-02"
   },
   {
    "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.36914,-20.27897?overview=false",
    "label": "OSRM (OpenStreetMap routing) · drive distances and times from Flic en Flac",
-   "supports": "Road distance and model time from Flic en Flac: airport about 47 km; Port Louis 25.1 km, 29 minutes; Chamarel 27.5 km, 34 minutes (about 35 minutes, as in the Chamarel guide); Le Morne 30 km, 34 minutes (about 35 minutes, as in the Le Morne guide); Casela 10.3 km, 21 minutes; Tamarin Salt Pans 11.9 km, 14 minutes; Le Morne Anglers' Club, Black River, 16.7 km, 20 minutes. Tamarin Salt Pans to La Preneuse 4.9 km, 7 minutes.",
+   "supports": "Road distance and model time from Flic en Flac: airport about 47 km; Port Louis 25.1 km, 29 minutes; Chamarel 27.5 km, 34 minutes (about 28 km and 35 minutes, as in the Chamarel guide); Le Morne 30 km, 34 minutes (about 35 minutes, as in the Le Morne guide); Casela 10.3 km, 21 minutes; Tamarin Salt Pans 11.9 km, 14 minutes; Le Morne Anglers' Club, Black River, 16.7 km, 20 minutes. Tamarin Salt Pans to La Preneuse 4.9 km, 7 minutes.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -358,8 +358,8 @@
   {
    "label": "Casela Nature Parks · Good Morning Safari",
    "url": "https://caselaparks.com/activity/good-morning-safari/",
-   "supports": "Adult MUR 3,600, child (4-12 years) MUR 3,360; arrival 08:00, duration approx. 1 h 30; shared safari jeep through the safari zone, light breakfast on the Good Morning Safari platform overlooking Rempart Mountain, access to Casela Nature Parks included; book at least 72 hours ahead by email. Day tickets are sold on Casela's booking page (booking.caselaparks.com).",
-   "checkedOn": "2026-12-01"
+   "supports": "Adult MUR 3,600, child (4-12 years) MUR 3,360; arrival 08:00, duration approx. 1 h 30; shared safari jeep through the safari zone, light breakfast on the Good Morning Safari platform overlooking Rempart Mountain, access to Casela Nature Parks included; book at least 72 hours ahead by email. Day tickets are sold on Casela's booking page (booking.caselaparks.com), which takes a visit date in a date picker, shows no ticket price as text and takes payment in MUR.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Mauritius Tourism Promotion Authority · Best hikes in Mauritius",
@@ -372,6 +372,24 @@
    "url": "https://www.lonelyplanet.com/points-of-interest/tamarin-beach/1345074",
    "supports": "Once known as Santosha Bay with some of the best surfing on the planet; the waves and currents have changed and the surfing diehards have moved down the coast to Le Morne; one of the most spectacular backdrops (looking north) in the country.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Car Rental · vehicles and rates",
+   "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
+   "supports": "Nissan AK13 and Honda Fit, five-door hatchbacks, USD 61.00; 'Book 7 days car rental, pay for only 6'; the same site's home page offers unlimited mileage.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · getting around",
+   "url": "https://mauritiusnow.com/getting-around-mauritius/",
+   "supports": "Driving on the left; taxis outside hotels and malls; taxi fare to be negotiated; Yugo app for taxis at a fixed price.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Yugo Mauritius",
+   "url": "https://yugo.mu",
+   "supports": "Taxi booking through registered taxis, with the fare calculated and shown in advance.",
+   "checkedOn": "2026-12-02"
   }
  ],
  "review": {
@@ -403,7 +421,8 @@
    "Blind score 9 8.2 (2026-12-01); fixed: Casela priced from its own Good Morning Safari page (MUR 3,600 adult, MUR 3,360 child, with park entry, shared jeep and breakfast; arrive 08:00, about 1 h 30, book 72 hours ahead), day tickets still seasonal on the script-rendered booking page; broken Catamaran Cruises sentence repaired, operator named Catamaran Cruises Mauritius (body and source label) as le-morne, costs line keeps 'from EUR 70 (the operator does not say whether this is per person)' (edition wording; the same clause added to le-morne's cost table); new Tamarin Bay paragraph (Santosha Bay surf history, Lonely Planet; Black River as the boat base; La Tourelle hike, 563 m, three to four hours, paths X or Z, guide, MTPA best-hikes page; no official page found for Le Rempart or Trois Mamelles); Sunset Garden prawn and chicken curry replaced by its grilled catch of the day with lemon sauce (MUR 825, Ordermanzer menu) in the food box and costs list; Port Louis and Chamarel distances cut from section 4 (kept in the answer).",
    "Blind score 10 8.0 (2026-12-02); fixed: Casela led by the priced Good Morning Safari (MUR 3,600 adult, MUR 3,360 child 4-12, park entry, shared jeep, breakfast; Casela's own page) in body, FAQ and costs, day tickets named once as sold on the booking page and the 'priced by season' repeats cut; BlackRiver Charters placed at Le Morne Anglers' Club in Black River everywhere (its own FAQ: 'All our trips board at Le Morne Anglers' Club in Black River'), La Preneuse dropped as its pier in intro, search intent, S3, S4 and FAQ, and the S5 'boat base' sentence cut; Catamaran Cruises Mauritius 'from EUR 70 as listed' (edition decision, no per-person hedge), same in le-morne; Martello Tower now 'one of five built 1832-1835, three still stand, restored and opened as a museum, national heritage site' (Le Mauricien, martellotowers.co.uk, National Heritage Fund Black River list), not 'the only one intact'; 8 km beach rechecked on the MTPA Flic en Flac page ('At around eight kilometres') and kept, Wolmar described as the stretch 2.5 km south on the same sand; answer ties the dawn hours to booking boat and taxi the evening before; 'teems with life' and 'best waves anywhere' replaced; La Tourelle cut to one sentence; S5 cross-links split into two sentences.",
    "Restructure 2026-12-02 after blind scores 1–11 (7.0, 7.8, 8.2, 7.5, 8.0, 7.6, 8.0, 8.0, 8.2, 8.0, 8.0): the recurring complaints were repeats added by each fix round (airport taxi fare in answer, airport box, FAQ and costs; 47 km and Le Morne, Port Louis and Chamarel distances two to five times; dolphin hours; the Good Morning Safari price in body, FAQ and costs), Casela without a day-ticket price, the answer tying 'book the boat the evening before' to the legal hours, an overloaded Tamarin/La Preneuse/Casela section, restaurant plates (lemon-sauce fish) and unpriced street items in the food box, and 58 sources. Rewritten once: answer gives nights (with what each day is for), base, Karlos booked a few days ahead (at most 8 a boat, its page) with a spare day for the skipper's call, only the dawn taxi the evening before, and two prices (MUR 6,500, MUR 3,000); sections now Flic en Flac beach and town (diving folded in), Tamarin, La Preneuse and Black River (salt pans, Santosha Bay surf, Martello Tower, Le Morne Anglers' Club for BlackRiver Charters and its fishing), Casela (no price in the body), dolphins and boat days, La Tourelle, where to sleep (airport distance, Port Louis and the cyclone season once each) and a topic-only costs list (Casela's safari price and 'day tickets on the booking page' once each); each fare and distance said once in the body; FAQs are new questions (base choice, swimming safety, whale season from the MTPA whale page, whale-swim ban with the 100 m zone from the regulations); the two-day plan, the When to go and Getting here sections, bus stage fares, hire-car and petrol prices (transport guide), Chamarel's MUR 800 and Karlos's private trip were cut. Chamarel is 27.5 km and about 35 minutes, as in the Chamarel guide. Food box: dholl puri and gateaux piments at the beach stands (a few tens of rupees, Lonely Planet France), Mauritian curry and mine frite at Sunset Garden, smoked marlin at Lapas Tamarin ('Marlin Fume' on its menu; smoked blue marlin an island product per Rough Guides); the box follows the costs list. Sources 58 -> 40: dropped UK FCDO (its cyclone line is no longer used), Met Services climate page, OSM beach, Casela and salt-pan nodes and the Nominatim Anglers' Club row, Chamarel FAQ, National Heritage Fund list (Le Mauricien carries the heritage status), Casela special offers, Sundivers' second Snake Reef page, La Pirogue dining (Magenta cut), Expat.com bus fares and MTPA getting-around page (the rural-bus line was cut), Karlos private trip, BlackRiver catamaran page, Mauritius Car Rental (two pages) and STC petrol. No page was re-opened in this round; facts are as read on 2026-12-01. Hotel lines unchanged from .work/hotels.md; Rayan note now 'bed and breakfast' as in where-to-stay; the hotel-base note no longer gives the 2.5 km Wolmar distance (its OSM source was dropped). Photos unchanged.",
-   "Tourist fee (2026-12-02, edition decision with where-to-stay-mauritius): stayText now adds the EUR 3 per guest aged 12+ a night to every rate, not only the USD rates, since no rate in the edition (KAYAK or Mr & Mrs Smith) includes it."
+   "Tourist fee (2026-12-02, edition decision with where-to-stay-mauritius): stayText now adds the EUR 3 per guest aged 12+ a night to every rate, not only the USD rates, since no rate in the edition (KAYAK or Mr & Mrs Smith) includes it.",
+   "Blind score 12 8.0 (2026-12-02); fixed: new 'Getting around the west coast' section (Mauritius Car Rental hatchbacks, Nissan AK13 and Honda Fit, its rates page and home page for unlimited mileage; OSRM drive times to Casela, Tamarin salt pans, Le Morne Anglers' Club and Le Morne public beach, now said only there; registered taxis with the fare agreed before setting off, MTPA getting-around page and Canada; Yugo shows the fare in advance; inline transport link), foodSection 6 -> 7 so the food box still follows the costs list, hire car (from USD 61 a day) added to costs; no local taxi fare is published (the official list covers airport rides only), so none is given; Casela re-read 2026-12-02: the booking page (booking.caselaparks.com) has a date picker and no ticket price as text, so costs say day-ticket prices show when you choose a date; book-ahead activities named from the FAQ (Thrill Mountain, quad tours, big-cat encounters; arrive 45 minutes before the first activity); La Tourelle: searches found only resellers and Airbnb listings for guided climbs, no operator page with a fee, so no guide is named and the line says the paths cross private land, a guide is advised, keep a morning free; the MTPA hikes page also prints '3.5km 2-3 hours' after the La Tourelle text, but its text says three to four hours, which is kept; Martello Tower hours/fee gap line cut (the National Heritage Fund Black River page lists the tower only); Catamaran Cruises 'from EUR 70' without qualifier; Chamarel about 28 km as its guide; answer 'Book the dawn taxi to Le Morne the evening before'."
   ]
  },
  "photos": [
