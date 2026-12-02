@@ -419,3 +419,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 304 pages, 0 indexable, and 22 overlays for each of the
   8 translated languages. The country remains hidden. The source queries above also apply to Norwegian.
 - Next language in delivery order: Finnish (`fi`). Independent translation precheck and review are pending.
+
+## Stage: translated (Finnish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Finnish (`fi`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  158 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Finnish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 63 WARNING**.
+  Warning candidates: 5 English words, 32 negation or limitation, 26 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 0, identical across languages 0 in the Finnish run. The Finnish register and language scans found zero candidates.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 326 pages, 0 indexable, and 22 overlays for each of the
+  9 translated languages. The country remains hidden. The source queries above also apply to Finnish.
+- Next language in delivery order: Polish (`pl`). Independent translation precheck and review are pending.
