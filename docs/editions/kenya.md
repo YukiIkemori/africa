@@ -130,7 +130,7 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
 German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål, Finnish
-and Polish are complete. European Portuguese is in progress.
+Polish and European Portuguese are complete. Czech is in progress.
 Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -145,8 +145,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | no | 22/22 | 23/23 | 0 | 0 | 39 | 0 / 7 / 3 |
 | fi | 22/22 | 23/23 | 0 | 0 | 60 | 0 / 0 / 2 |
 | pl | 22/22 | 23/23 | 0 | 0 | 59 | 0 / 0 / 2 |
+| pt | 22/22 | 23/23 | 0 | 0 | 49 | 0 / 0 / 18 |
 
-Pending after Polish: `pt cs hu ro`. The whole-edition search for the ten
+Pending after European Portuguese: `cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -227,6 +228,15 @@ or restrictions, 21 numeric flags (Roman-numeral centuries, decade formatting an
 years in date ranges), and five hits on English words in official names. Both other-language
 candidates are quoted English source titles. Joint QA found the same three shared Scandinavian
 strings. Local build and validation passed with 370 pages and 0 indexable.
+
+European Portuguese: all 4,211 stable IDs applied. The country description is 156 characters
+and the three section descriptions are 113, 123 and 82. The 49 checker warnings cover seven
+preserved negations or restrictions, 37 numeric flags (Roman-numeral centuries, repeated years,
+a quantity written numerically, and `IVA` or `VIH` parsed as Roman numerals), and five hits on
+English words in official names. The 18 other-language candidates are European Portuguese
+text or quoted English source titles. The search for the disallowed second-person register and
+Brazilian forms had zero hits. Joint QA retained the same three shared Scandinavian strings.
+Local build and validation passed with 392 pages and 0 indexable.
 
 ### English source issues found while translating
 
