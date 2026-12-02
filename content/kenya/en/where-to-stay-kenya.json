@@ -314,7 +314,7 @@
   "kenya-trip-cost"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "sources": [
   {
    "label": "Narok County Government · Maasai Mara National Reserve 2025/26 park fees and charges",
@@ -672,7 +672,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Nairobi and Diani hotel rates come from African Spice Safaris pages (a booking-site page for each hotel) read on 2026-12-01; Hemingways Nairobi and every Mara camp come from the hotel's own rate sheet or page (Enchoro, Saruni Basecamp PDFs for Basecamp Masai Mara and Saruni Eagle View, Kicheche 2026 PDF, Hemingways 2026 PDF, Elewana). The Karen Blixen Coffee Garden rate is from its 2027 table. Kicheche Laikipia is priced on the 2026 sheet (USD 570, 1 November-19 December 2026) with the 2027 USD 675 named once, as laikipia-and-ol-pejeta keeps 2027.",
    "Watamu, Naivasha and Samburu have no hotel rows here (their guides carry them); Amboseli has two mid-range lodges and one upper camp, so it stays a paragraph. The Laikipia rows repeat laikipia-and-ol-pejeta. PrideInn is the hotel's own spelling.",
@@ -682,8 +682,12 @@
    "Laikipia table arithmetic (two adults, one night, 1-17 December 2026): Stables 140 + car KES 35,000 / 129.96 = 269.3 + 2 x 110 = 629.3, about 630; Sweetwaters 2 x 1,010 / 2 nights = 1,010 + 220 = 1,230 (flights included; Ol Pejeta entry is 24 hours for overnight guests); Kicheche Laikipia 2 x 570 + 2 x 187 = 1,514. Amboseli one night for two: Ol Tukai 580 (ground package 2 x 430 = 860), Serena 2 x 960 / 2 = 960, Tortilis 2 x 691 = 1,382.",
    "Round 3 fix (fresh editor, 2026-12-01): Mara table rebuilt with drive costs and a day total; Fisi, Sarova and Enkorok replaced by Enchoro, Basecamp and Kicheche Mara North (own rate sheets, published fees); Saruni Eagle View moved to its own 2026 sheet; per-person note under the table; Mara Triangle ticket sentence and the broken sentence removed; Ol Seki inclusions aligned to the Hemingways sheet; one paragraph per Nairobi district; Diani hotels placed along the beach; FAQ 1 and 3 rewritten; Samburu linked; staySection 0.",
    "Round 4 fix (fresh editor, 2026-12-01): answer box names the bases (Karen or Westlands, gate camp or conservancy, Diani Beach Road) with no hotel and two prices; comparison table adds the Mara reserve fee and Ol Pejeta entry and car, and flight fares and times (Mombasa Air Safari and Safarilink 2026 sheets, AirKenya timetable); Laikipia rebuilt with a December 2026 day table (Kicheche Laikipia on its 2026 sheet); Amboseli in one unit as a short table with the park fee; Diani distances from one OSRM basis, airstrip about 3 km as diani-beach; staySection 4 (after the last base section); Nairobi closing rate line cut; Ol Pejeta FAQ added. flysafarilink.com returned an Incapsula wall and Expedia a bot check today; the Safarilink 2026 timetable PDF was used instead.",
-   "Polish after r4 (2026-12-01): Westlands airport sentence corrected (Expressway Westlands-JKIA, distances as the table and nairobi.json); PrideInn placed once, set back on the Ukunda road (OSM); hotel notes rewritten to lead with the place; 'car after dark' once and the reserve fee once with back-references; Mara 15 kg soft-bag limit (AirKenya, Safarilink sheet) and the nursery's 11:00-12:00 booked visit (Sheldrick page) added; duration set to seven nights; Kicheche Mara North moved to mid, Saruni to upper; Sweetwaters total labelled flight included; Nina tent name dropped. Karen distances stay 4 and 9 km from Karen shopping centre (OSRM); nairobi.json's 5 and 10 km should take that basis."
-  ]
+   "Polish after r4 (2026-12-01): Westlands airport sentence corrected (Expressway Westlands-JKIA, distances as the table and nairobi.json); PrideInn placed once, set back on the Ukunda road (OSM); hotel notes rewritten to lead with the place; 'car after dark' once and the reserve fee once with back-references; Mara 15 kg soft-bag limit (AirKenya, Safarilink sheet) and the nursery's 11:00-12:00 booked visit (Sheldrick page) added; duration set to seven nights; Kicheche Mara North moved to mid, Saruni to upper; Sweetwaters total labelled flight included; Nina tent name dropped. Karen distances stay 4 and 9 km from Karen shopping centre (OSRM); nairobi.json's 5 and 10 km should take that basis.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): reseller rates named (African Spice Safaris), Kicheche rates by season, Westlands advice (Germany, France), Hemingways terms; lint warning on the Mara conservancies row kept (no published budget conservancy camp)."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "where-to-stay-kenya-1",

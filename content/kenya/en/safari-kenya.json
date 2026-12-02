@@ -175,7 +175,7 @@
     "entry-kenya"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "Parliament of Kenya · Legal Notice 160 of 2025, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations",
@@ -461,7 +461,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Blocked pages (403 or bot wall, not bypassed): porinicamps.com PDFs and nation.africa; sopalodges.com had no readable Mara rates page, so Sopa is not used.",
       "Samburu fee USD 85 adult is the operator-guide figure used in the Samburu guide; no county fee table is published online.",
@@ -475,14 +475,17 @@
       "Round 5 addendum: Samburu flight given as Safarilink's 2026 fare to the Kalama strip (USD 289 one way / 473 return before taxes, low and high season; image-only PDF rendered and read 2026-12-02), as samburu and transport-kenya; the samburureserve.com cost page is no longer cited. AirKenya flies daily per its 2026 timetable.",
       "Round 5 polish (2026-12-02, after r5 8.6): road model moved from Masai Mara Travel (no TRA licence number on its pages, re-read today) to Wild Springs' shared three-day departure at Enchoro (USD 515 pp, 1 Jan–28 Feb 2027, two Mara nights; licence TRA1/47/C01/25895 on wildsprings.co.ke). Totals for two: fly about USD 6,070 (5,520 + 552; 3,040 pp, 3,750 with London), road about USD 3,540 (3,220 + 322; 1,770 pp, 2,480 with London). Tips on real park days (7 fly: Amboseli 3 + Mara 4; 6 road). Airport cars JKIA–hotel about USD 20 each way (airportstaxitransfers.com from USD 18.26); Wilson rides sit in the buffer. Road meals add one lunch (5 × KES 2,620 at KES 129.96 = about USD 100). AirKenya fares not published (airkenya.com pages render no fares), hence the 11:15 Mombasa Air model. Triangle gate hours dropped (no Narok-side gate hours page read); 'big five in 2 km²' replaced by the Triangle's extent (maratriangle.org). Samburu fares moved to the flights section.",
       "Round 6 polish (2026-12-02, after r6 8.6; model and totals unchanged): answer box cut to nights, base, book-first and two prices (Mara fee; Enchoro USD 515 departure); Wild Springs Mara departures daily (its page), road week Amboseli Fri–Sun then Mara Mon–Wed; S1 fee/airline paragraph split from the road paragraph; Mara return times written as leaving the Mara; FAQ separates Basecamp's USD 400 exclusive use from Enchoro's USD 230 vehicle hire; Mara fees labelled as Narok's 2025/26 schedule with no 2027 rate announced (as first-trip-kenya); Amboseli 215 km to Iremito Gate with Wild Springs' Namanga route about 240 km (as amboseli).",
-      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Per person with London: fly 3,040 + 710 = 3,750, road 1,770 + 710 = 2,480 (were 3,770 / 2,500)."
-    ]
+      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Per person with London: fly 3,040 + 710 = 3,750, road 1,770 + 710 = 2,480 (were 3,770 / 2,500).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; Narok and Triangle fees and fee days, TRA licence and KATO bond, packages, Basecamp and Kicheche sheets, budget recomputed (6,090 fly / 3,540 pp road); photo -4 (Sudan) replaced. Porini 403."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "safari-kenya-1",
     "safari-kenya-2",
     "safari-kenya-3",
-    "safari-kenya-4",
     "safari-kenya-5",
     "safari-kenya-6"
   ]

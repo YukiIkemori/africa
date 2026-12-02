@@ -448,7 +448,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Blocked or unreadable: www.kws.go.ke (TLS error, no workaround), www.magicalkenya.com (403), angama.com (Cloudflare block, not bypassed), www.tortilis.com and ol-tukai.com (unreachable); kws.ecitizen.go.ke shows no fee text. Payment on eCitizen sourced to the KWSpay site (script-only page; title and purpose readable), replacing the Sheldrick page. Park fee comes from the Gazette copy of Legal Notice 160 of 2025 on the Parliament library site.",
       "Link targets safari-kenya, maasai-mara, diani-beach, transport-kenya, health-and-safety-kenya, best-time-kenya, nairobi and kenya-10-days belong to other writers.",
@@ -459,14 +459,18 @@
       "Round 3 fixer (2026-12-02): budget rebuilt on dry-season rates with one Nairobi night and Java meals in both columns; entries counted by the clock; park geography from the KWS management plan; Wikipedia, Tawi Lodge and the agent's drive time removed; Kibo added; food box moved to named places on the route.",
       "Round 4 fixer (2026-12-02): Ol Tukai train package taken out of the model (priced for four) and the Wild Springs shared road safari (AA Amboseli USD 650 Jul-Aug / 565 Jan-Mar 2027, fees included, as safari-kenya) made the second column; Safarilink 2026 times and fares and the Amboseli-coast flight added (Mombasa Air Safari); road '220 km, four hours or more'; entry count given as two or three, budget three; lodges put on July-September 2026 per room for two (Serena USD 500 and Kibo USD 470 from the agent listing; Kibo drives extra or via Wild Springs USD 815 pp); Voi dropped for the TANAPA seasons; pilau at Ol Tukai added to the food box; Aero Club wording per decisions.md; answer box lightened to one total.",
       "Round 4 polish (2026-12-02, coordinator list): fly-in column labelled July-September 2026 rates (latest published), road column Wild Springs July-August 2027, 'about half' dropped; train package 'sold for parties of four; a pair cannot book it at this rate' (sheet: 'Package based on 4 pax') with Emali transfer about 2 h 30; entry count one rule (three); one season answer in text and field; eCitizen/KWSpay source; road about 215 km to Iremito Gate; where-to-stay-kenya season line; Maasai village visit (Wild Springs USD 20, Tortilis USD 85, Kibo fee paid to Maasai guides; no Amboseli page describes the visit itself, so the text stays to prices and lodge performances).",
-      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Totals with London flights: fly-in 3,320 + 1,420 = 4,740, road 1,660 + 1,420 = 3,080 (were 4,780 / 3,120)."
-    ]
+      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Totals with London flights: fly-in 3,320 + 1,420 = 4,740, road 1,660 + 1,420 = 3,080 (were 4,780 / 3,120).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Kilimanjaro attributed, KWS night-drive fee, reseller rates named, Ol Tukai package basis, France park rule; photo -5 replaced."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "amboseli-1",
     "amboseli-2",
     "amboseli-3",
     "amboseli-4",
-    "amboseli-5"
+    "amboseli-6"
   ]
 }

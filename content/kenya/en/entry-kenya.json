@@ -310,7 +310,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer W1, 2026-12-01. Not opened: travel.state.gov (Cloudflare block), www.kws.go.ke (TLS error), immigration.go.ke, ecitizen.go.ke (403), kaa.go.ke (403), kcaa.or.ke (page lists sections only, no rule text).",
    "The premium and cover of the Kenyan travel health insurance are on no page opened; the guide says so in one sentence. A reported High Court judgment accepting foreign cover (secondary source) conflicts with FCDO and Germany and is not used.",
@@ -318,14 +318,17 @@
    "Cash declaration USD 10,000 and the duty-free allowances come from the KRA May 2018 form; electronics declaration from Germany. East Africa Tourist Visa: Canada and Germany describe it, Kenya's portal says coming soon; the guide states both.",
    "Exemption lists copied from etakenya.go.ke as shown on 2026-12-01. Brazil, Japan, Switzerland and Norway are named as not on the list from the same page.",
    "Plastic ban scope from NEMA definitions; no NEMA page opened addresses clear zip bags for toiletries.",
-   "Round 3 fixer, 2026-12-01: stay-length gap now one plain sentence in section 3 only (no Kenyan, UK, Canadian or German page gives a day count; France's three-month figure describes the replaced visa and is not used); passport rule unified to the strictest wording (Germany: six months beyond the end of the stay; UK: two blank pages) in answer box, sections 3 and 5; transit eTA explained from the Kenya High Commission FAQ; child rule once (section 1), insurance-price gap once (section 4, from the eCitizen quote flow); Namanga and the other one-stop posts from KRA; Tanzania/Zanzibar yellow fever and Zanzibar insurance from FCDO Tanzania and TravelHealthPro; Amref name dropped (sourced in health-and-safety); source-as-subject phrasing cut. No official page on clear zip bags for toiletries."
-  ]
+   "Round 3 fixer, 2026-12-01: stay-length gap now one plain sentence in section 3 only (no Kenyan, UK, Canadian or German page gives a day count; France's three-month figure describes the replaced visa and is not used); passport rule unified to the strictest wording (Germany: six months beyond the end of the stay; UK: two blank pages) in answer box, sections 3 and 5; transit eTA explained from the Kenya High Commission FAQ; child rule once (section 1), insurance-price gap once (section 4, from the eCitizen quote flow); Namanga and the other one-stop posts from KRA; Tanzania/Zanzibar yellow fever and Zanzibar insurance from FCDO Tanzania and TravelHealthPro; Amref name dropped (sourced in health-and-safety); source-as-subject phrasing cut. No official page on clear zip bags for toiletries.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; eTA rules and exemptions, insurance since 5 Oct 2026, passport (Kenya vs UK), yellow fever incl. onward Tanzania/Rwanda/South Africa, F88, Ebola screening (KCAA AIC 07/26); health.go.ke removed (compromised); photo -4 replaced. Blocked: immigration.go.ke, ecitizen; insurance premium unpublished."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "entry-kenya-1",
   "entry-kenya-2",
   "entry-kenya-3",
-  "entry-kenya-4",
   "entry-kenya-5",
   "entry-kenya-6"
  ]

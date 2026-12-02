@@ -518,19 +518,23 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Package rates come from one operator's own pages (Masai Mara Travel). Its terms name the owner, Shoor Africa Limited, which the TRA licensed-entities list shows as a Class C tour or safari operator (TRA1/47/C01/56969), not suspended. flysafarilink.com returns an Incapsula wall from here; times follow the edition's settled reading of its Diani page (decisions: Transport settled), fares, bags and check-in its 2026 timetable-and-fares PDF.",
       "Aero Club: rate header says bed and breakfast while a note says breakfast is payable at the restaurant; the edition follows the header (coordinator) and budgets no separate breakfast.",
       "Round 2 (fresh editor, 2026-12-01): Kisite day budgeted at USD 117 pp (diani-beach wording, park fee, lunch, Slave Caves and pick-up included); road legs from OSRM (220, 305, 230, 250 km, with 'four hours or more' / 'at least five hours' from OSRM free-flow times); Safarilink times, USD 215/350 fares before taxes, 20 kg Diani bag limit and check-in from its 2026 PDF; Basecamp shown at Saruni's own 2026 rack rate (USD 300 pp to 19 Dec 2026) with the 2027 booking-site double (USD 560) as maasai-mara; food box rebuilt (Carnivore budgeted on night 6, mukimo, samaki wa kupaka, biryani, Wasini crab; no thermidor dish); Mara, Diani and Day 9 (Colobus walk KES 750 from a directory listing, hours from the charity's site) described; 2027 totals and Wild Springs added; Aero Club breakfast budgeted separately because its page says meals are payable at Java; Ukunda-Diani about 3 km as diani-beach; booking-site journey times dropped; total USD 7,480 for two (was 7,320). Basis of the 'about KES 2,500' Diani lunch: samaki wa kupaka KES 780 and octopus curry KES 996 with two juices at KES 322.",
       "Round 3 (fresh editor, 2026-12-01): licence printed (Shoor Africa Ltd, TRA register) and the 'ask for it' line dropped; Kisite day booked with Perfect Evaworld Tours (USD 120, diani-beach wording; TRA-listed); answer box, table and FAQ lead with 2 January-1 March 2027 (USD 1,955; Southern Palms USD 265 at its Jan-Apr 2026 rate), late 2026 (about USD 7,700) and Jul-Sep 2027 moved to a paragraph; tips (USD 280, Asilia middle), SIMs (paybillke) and flight taxes (APSC KES 600 a departure, parliament report) now their own rows; total about USD 7,230 for two (was 7,480); Muthu boat KES 1,500 pp added as kenya-trip-cost; Aero Club per coordinator; Safarilink back times 11:10/15:30; check-in 60 minutes at Ukunda too (PDF note 6, the earlier 30 minutes was wrong); Ukunda car from about USD 20 (USD 18.75) to Southern Palms about 6 km; Wilson-JKIA about 17 km, about USD 25 (page shows USD 22.29 today); OSRM drive hours replaced by the operator's day plans; day-6 lunch at Java House Mai Mahiu on the road; airport-road instruction given its FCDO reason; Naivasha altitude about 1,890 m (Ramsar), Muthu-town 9 km, Hell's Gate 13 km; Wikipedia Naivasha, Crescent Island, Mukimo/Java home, Wasini crab, Mombasa Air fly-in FAQ, Saruni PDF, the 4-day page, Germany and TravelHealthPro dropped; booking-site pages swapped for Serena's and Saruni's own pages; sources 50 -> 42.",
-      "Round 3 polish (2026-12-02, totals on the ground unchanged at USD 7,230): TRA file numbers moved out of reader copy (Shoor Africa Ltd TRA1/47/C01/56969 for Masai Mara Travel; Perfect Evaworld Tours Ltd TRA1/47/C01/26052, TRA licensed-entities list); Wild Springs alternative dropped; operator named in the answer box; pick-up 'reports to your hotel' (6-day page); season now weather (WMO Nairobi rainfall, Kicheche 2027 closures, kaskazi/kusi from IKSURFMAG) and one sea-state clause at Kisite; one 2026-rates sentence in the cost section; kenya-trip-cost total no longer quoted; day-10 lunch now Java House chicken dhania with ugali and sukuma wiki (KES 2,380 for two, food row still about USD 220); Mara fee per 12-hour ticket (Saruni 2026 sheet); London flight now from about GBP 535 = USD 710 pp (KAYAK, as the other Kenya guides), with-flight total USD 8,650 for two."
-    ]
+      "Round 3 polish (2026-12-02, totals on the ground unchanged at USD 7,230): TRA file numbers moved out of reader copy (Shoor Africa Ltd TRA1/47/C01/56969 for Masai Mara Travel; Perfect Evaworld Tours Ltd TRA1/47/C01/26052, TRA licensed-entities list); Wild Springs alternative dropped; operator named in the answer box; pick-up 'reports to your hotel' (6-day page); season now weather (WMO Nairobi rainfall, Kicheche 2027 closures, kaskazi/kusi from IKSURFMAG) and one sea-state clause at Kisite; one 2026-rates sentence in the cost section; kenya-trip-cost total no longer quoted; day-10 lunch now Java House chicken dhania with ugali and sukuma wiki (KES 2,380 for two, food row still about USD 220); Mara fee per 12-hour ticket (Saruni 2026 sheet); London flight now from about GBP 535 = USD 710 pp (KAYAK, as the other Kenya guides), with-flight total USD 8,650 for two.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; Safarilink 2026 times, coast return in daylight, 7,230 for two (3,615 each), staff escort after dark; photo -4 replaced."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "kenya-10-days-1",
     "kenya-10-days-2",
     "kenya-10-days-3",
-    "kenya-10-days-4"
+    "kenya-10-days-5"
   ]
 }

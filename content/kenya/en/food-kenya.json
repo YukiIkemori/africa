@@ -149,7 +149,7 @@
   "health-and-safety-kenya"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "food": [
   {
    "name": "Samaki wa kupaka",
@@ -414,7 +414,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (W3), revised after round 1. Dish descriptions rest on Wikipedia pages (the Kenya Tourism Board pages return 403), Lonely Planet's food article and the menus' own descriptions; Tusker's facts are from Wikipedia.",
    "Prices: Kengele's and Java House print no currency on their menus; they are Nairobi restaurants and amounts are shown as KES. Carnivore prints KSHS; Hemingways prints KES. Menu PDFs carry no dates except Java House (5 May 2026) and Hemingways (September 2025 and October 2026 files); menus can change.",
@@ -425,8 +425,12 @@
    "No coordinates: countrywide guide.",
    "Round 3 (fresh editor, 2026-12-01): added an everyday price tier (Citizen Digital July 2026 lunch plate KES 300-800 and smokie KES 70; Java House chapati, samosa, sukuma wiki) and a Tusker price (Kengele's beverage menu, image PDF of 31 March 2026 read by eye: Tusker Lager and Malt KES 400; dawa cocktail KES 800 from the food menu of 31 August 2026); tilapia moved to Amaica (Nairobi) and Fisherman's Camp (Naivasha), Kisumu, Dunga Hill and Mama Oliech dropped (Lonely Planet POI page no longer shows the venue); mutura aligned with nairobi (Amaica) plus The Kenya Times for the street version; Nairobi street-food paragraph (Kenya Times, The Standard) and Mombasa Mama Ngina Waterfront (Paukwa) and Old Town coffee (The Standard) added; Gede menu, Jahazi and Nautilus dropped (Culture Trip fails to load; nation.africa, peopledaily and magicalkenya are behind Cloudflare). Wikipedia cut from 12 to 5 sources. Mandazi, chips mayai and street prices beyond the smokie have no dated menu, so none is given. Food box moved to the last section. Carnivore hours, Lang'ata, githeri at Amaica (KES 950) and mukimo at Java House (KES 1,190) follow nairobi.",
    "Round 4 (fresh editor, 2026-12-01): coast priced from Glovo delivery menus of Swahili Pot (samaki wa kupaka KES 780) and Moiz Swahili Dishes (mahamri KES 70, mbaazi KES 293, biryani KES 765, beef pilau KES 635) and the Hemingways Gede menu (samaki wa nazi KES 1,000, vitumbua KES 500), as diani-beach and watamu; Crab Shack described from Business Daily (no published price). Three coast rows and a day-for-two line (coast about KES 3,800, Nairobi mid-range about KES 9,700, with Carnivore about KES 15,300; sums of the table's prices) added; FAQ 3 split Amaica (KES 650-1,650) from Kengele's (KES 1,750); new safari section from Mara Serena's dining page and Enchoro's dining and rates pages; food box leads with samaki wa kupaka at Swahili Pot and mahamri/mbaazi at Moiz; Java House cut to three prices in the body; Carnivore's meal named 'Beast of a Feast' and placed 'in Lang'ata' as tamarind.co.ke/carnivore gives it (no street on its page; kenya-7-days and kenya-10-days say 'Lang'ata Road', logged in decisions.md).",
-   "Round 4 follow-up (2026-12-01, coordinator): mkate wa mayai dropped (Hemingways' 'cardamom egg bread' gloss is not the usual coastal egg-and-minced-meat bread); Mara Serena's 'only lodge' superlative cut; Mama Ngina Waterfront described as the park beside Mama Ngina Drive; spelling Lang'ata as nairobi, amboseli and kenya-10-days; Fisherman's Camp about 22 km from Naivasha town (OSRM, as lake-naivasha-and-hells-gate); cost-table intro as plain facts with one delivery-app note."
-  ]
+   "Round 4 follow-up (2026-12-01, coordinator): mkate wa mayai dropped (Hemingways' 'cardamom egg bread' gloss is not the usual coastal egg-and-minced-meat bread); Mara Serena's 'only lodge' superlative cut; Mama Ngina Waterfront described as the park beside Mama Ngina Drive; spelling Lang'ata as nairobi, amboseli and kenya-10-days; Fisherman's Camp about 22 km from Naivasha town (OSRM, as lake-naivasha-and-hells-gate); cost-table intro as plain facts with one delivery-app note.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): menu prices from restaurants' own PDFs (Muthu tilapia), Crab Shack and choma bars as gaps, Indian and vegetarian food, safari meals; photo -4 recaptioned."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "food-kenya-1",

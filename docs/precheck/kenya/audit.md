@@ -54,7 +54,7 @@ Differences (fixed in the fact-check packets and the sweep):
 | solo-female-travel-kenya | 8.6 | 8.0 | pass |
 | money-kenya | 8.6 | 7.0 | miss (below 8) |
 
-All five ran more than one point below the writer's last score on two guides. Each scorer's numbered edit list became
+Two guides ran more than one point below the writer's last score (food, money). Each scorer's numbered edit list became
 the contract for that guide in the fact-check packets (booking-critical items: weak price sources in diani, the
 reserve-fee payment line, the Safarilink frequency, Reteti's distance, the Kalama/Ashnil transfer model, the solo
 05:45 pre-dawn transfer and FAQ totals, a shared-safari daily budget, the airport M-Pesa question, ATM banks).

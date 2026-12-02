@@ -487,7 +487,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer W2, 2026-12-01. Blocked: www.kws.go.ke (TLS), www.jambojet.com and www.kenya-airways.com (no readable content), Safarilink baggage and fare pages (Incapsula wall). First-trip names no hotel; the per-day figure is the published four-day Mara road-safari range (USD 1,240 to 2,065 per person divided by four days: about USD 310 to 515), and beach days are not priced here but in kenya-trip-cost.",
    "Itinerary nights follow decisions.md (W8): 7 days = six nights (Nairobi 1, Mara 3, Naivasha 2); 10 days = nine nights (Amboseli 2, Naivasha 1, Mara 2, Nairobi 1, Diani 3). Re-check the sentence in the second section if W8 changes the 10-day route.",
@@ -496,14 +496,18 @@
    "Round 2 fixer, 2026-12-01: booking order fixed (safari and flights, then the eTA with itinerary and accommodation confirmation, two weeks ahead); answer box matches the 7-day and 10-day routes with the Mara flight (USD 200 + 20) as second key price; per-day table rebuilt from the itinerary totals in decisions.md [W8, FINAL] (7 days USD 6,600 for two; 10 days 7,120 / 7,320 / 10,500) plus package-per-day figures from masaimara.travel; update the table if those totals change. Train times as transport-kenya (5 h 30 min to 6 h towards Mombasa), one flight time (30 to 45 min), one season line; one advisory paragraph (UK and Canada scope) linking health-and-safety-kenya; new sections on the coast, Nairobi's day and before-you-fly (malaria, yellow fever, money, M-Pesa/SIM, USD 10,000 declaration). The London-Nairobi fare is not quoted: expedia.co.uk returned a bot wall (HTTP 429) today, so the guide points to the itineraries for it. Children-need-an-eTA line dropped (not on a page re-opened today; entry-kenya covers it).",
    "Alignment pass (2026-12-02): cost table and cost FAQ requoted from kenya-7-days (USD 7,320 for two, four Triangle fee days at USD 800 pp), kenya-10-days (USD 7,480) and the final kenya-trip-cost totals (kenya-trip-cost r3: USD 6,080 / 7,180 / 10,860 for two, 2 Jan-1 Mar 2027); SIM now inside the totals; fly-in fee figure in the fly/drive FAQ and the cost section aligned to four days; Ukunda-Diani about 3 km as diani-beach (OSRM); central Nairobi malaria 'very low' as health-and-safety-kenya (TravelHealthPro). Coordinator addendum: Naivasha about 1,890 m (Ramsar) and about two and a half hours by road (Transfeero, as kenya-7-days). The guide quotes no JKIA-Wilson distance or Ukunda fare, so those needed no change.",
    "Fix round 3 (2026-12-02, fresh editor, from score r2 8.3): answer box now gives the packages booked first (fly-in USD 1,740 pp 2 Jan-28 Feb 2027; six-day road USD 1,955) and Safarilink Wilson-Ukunda USD 350 return before taxes (2026 PDF, read today); costs cut to three rows, ten-day from kenya-trip-cost r4 FINAL (USD 7,110 mid; 5,990-10,780), seven-day row from kenya-7-days r3 (USD 6,440 for two, Jan-Feb 2027, three Triangle fee days at USD 100 with the strip reached by 10:00 for the 11:15); 10:00 airstrip rule explained before use (operators' rule, masaimara.travel; Narok and Mara Triangle pages give only the 12-hour ticket); exchange rate given once; road-vs-air paragraph rebuilt from the two Masai Mara Travel pages (road USD 1,240 Jan-Feb 2027, five drives, 08:00 out, back by 14:30); seven-day route flies back to Wilson then drives to the lake; UK (Tana-Galana 15 km) and Canada (50 km north of Malindi) coast lines stated separately; road-rule sentence cut; Wikipedia replaced by the Ramsar sheet (Naivasha) and Lonely Planet (Hell's Gate); fee schedule labelled 2025/26 with no 2027 rate announced; coast season December to March per the edition decision (Business Daily kaskazi).",
-   "Polish after r3 (8.5), 2026-12-02: Mara fee priced in the answer box (USD 100 Jan-Jun, 200 Jul-Dec) with the July package price; section 6 rewritten as reader copy (no fee-day arithmetic or source narration; third road-vs-air comparison cut); ten-day row now kenya-10-days' USD 7,230 for two (3,620 pp), six-day dates 2 Jan-1 Mar 2027 as kenya-10-days; July-September line (+USD 960 pp seven-day: package 2,400 vs 1,740 and 3 x USD 200 vs 3 x 100; +USD 815 pp ten-day: 2,770 vs 1,955); London return from about GBP 535 = USD 710 pp (KAYAK, re-read today; as kenya-trip-cost) with totals 7,860 (6,440 + 1,420) and 8,650 (7,230 + 1,420) for two."
-  ]
+   "Polish after r3 (8.5), 2026-12-02: Mara fee priced in the answer box (USD 100 Jan-Jun, 200 Jul-Dec) with the July package price; section 6 rewritten as reader copy (no fee-day arithmetic or source narration; third road-vs-air comparison cut); ten-day row now kenya-10-days' USD 7,230 for two (3,620 pp), six-day dates 2 Jan-1 Mar 2027 as kenya-10-days; July-September line (+USD 960 pp seven-day: package 2,400 vs 1,740 and 3 x USD 200 vs 3 x 100; +USD 815 pp ten-day: 2,770 vs 1,955); London return from about GBP 535 = USD 710 pp (KAYAK, re-read today; as kenya-trip-cost) with totals 7,860 (6,440 + 1,420) and 8,650 (7,230 + 1,420) for two.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; totals aligned with the itineraries and trip-cost, packages and Narok 2025/26 label, Triangle fee days, passport and onward yellow fever, strictest advisories; photos -3, -5 replaced. Blocked: kws.go.ke (TLS), travel.state.gov, Jambojet, KQ."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "first-trip-kenya-1",
   "first-trip-kenya-2",
-  "first-trip-kenya-3",
   "first-trip-kenya-4",
-  "first-trip-kenya-5"
+  "first-trip-kenya-6",
+  "first-trip-kenya-7"
  ]
 }

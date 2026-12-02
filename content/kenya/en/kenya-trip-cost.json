@@ -132,7 +132,7 @@
   "safari-kenya"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "airport": {
   "iata": "NBO",
   "name": "Jomo Kenyatta International Airport",
@@ -226,8 +226,6 @@
  "photos": [
   "kenya-trip-cost-1",
   "kenya-trip-cost-2",
-  "kenya-trip-cost-3",
-  "kenya-trip-cost-4",
   "kenya-trip-cost-5",
   "kenya-trip-cost-6"
  ],
@@ -522,7 +520,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Model: the kenya-10-days route for two sharing, priced for 2 Jan-1 Mar 2027 (safari USD 1,955 pp). No hotel on the route has published 2027 rates: PrideInn (one 2026 season), Southern Palms and Almanara (their Jan-Apr 2026 rates), Aero Club (2026), Hemingways (regular season 5 Jan-28 Feb 2026; its rates page says valid until 4 Jan 2027). Lotos Inn's page shows no date.",
    "One operator's own pages (Masai Mara Travel) price the safari; its TRA licence and KATO membership are not shown. It lists no cheaper version of the 6-day route for two (cheap-masai-mara-safari.php is a 3-day Mara-only trip), and its table skips 2-31 March 2027.",
@@ -532,7 +530,11 @@
    "Transfer prices from airportstaxitransfers.com change by a few cents between reads; shown as 'about'. Westlands-Nairobi Terminus about 18 km (OSRM, OSM point for Nairobi Terminus). Miritini-Diani 49 km and about 1 h 30 as diani-beach (Moi Airport-Diani timing on the same site). Day-10 budget car leaves Diani about 05:30; the Express is offered as the alternative.",
    "Round 2 (fresh editor, 2026-12-01/02): rebuilt budget as train + road (Lotos Inn, PrideInn, Diani cafés), moved the model to 2 Jan-1 Mar 2027 and the London fare to Jan-Feb 2027 (Kayak; Expedia 429), priced Kisite, Naivasha boat, tips and SIM inside the totals (insurance the only extra), added per-day column and a Diani worked day, split rooms-with-meals from meals out, named the camps, described the balloon, three hotels per self-booked base, stayText tied to the four self-booked nights. Coordinator follow-up: Ukunda seats now Safarilink's published USD 350 return before taxes (mid 3,650, comfort 5,430 pp).",
    "Round 3 (2026-12-02): balloon + village sum corrected to USD 1,050; Safarilink taxes named in the buffer, answer box and FAQ; Safarilink times 09:45/14:00 out, 11:10/15:30 back (decisions, Transport settled); Kisite USD 120; Ukunda car about USD 20; Diani dinner KES 3,500; Wilson-JKIA about 17 km; train lunch moved to Diani; meal prices as a list; insurance line once; Aero Club wording per coordinator; one-line reconciliation with kenya-10-days; seven-day plan dropped from the cost-cutting FAQ.",
-   "Round 4 polish (2026-12-02): totals now equal their rounded rows (5,990 / 7,110 / 10,780 for two; per person half of that); Naivasha boat from the Country Club's own page (KES 1,500 pp, half hour) instead of Enashipai; London flight 'from about GBP 535' (Kayak deals 533-538; the page shows no typical range); insurance once, as an FAQ; ten-day comparison cut to a link; nights and bases in the answer box."
-  ]
+   "Round 4 polish (2026-12-02): totals now equal their rounded rows (5,990 / 7,110 / 10,780 for two; per person half of that); Naivasha boat from the Country Club's own page (KES 1,500 pp, half hour) instead of Enashipai; London flight 'from about GBP 535' (Kayak deals 533-538; the page shows no typical range); insurance once, as an FAQ; ten-day comparison cut to a link; nights and bases in the answer box.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): re-priced to kenya-10-days (6,000 / 7,230 / 10,820 for two), reseller named, coast return in daylight, Safarilink 2026 times; photos -3, -4 replaced. Most 2027 rates unpublished (2026 labelled)."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  }
 }

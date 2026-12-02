@@ -420,7 +420,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer W2, 2026-12-01. Blocked or unreadable domains: www.jambojet.com (script shell, no content), www.kenya-airways.com (403/Cloudflare), www.flysafarilink.com home, baggage and Mara pages (Incapsula wall, not bypassed), www.kaa.go.ke (403), Kenya Ferry Services (unreachable), www.kws.go.ke (TLS). Hence no Jambojet or Kenya Airways route, fare or baggage claim and no Safarilink fare, frequency or baggage figure; the guide says Safarilink's fares and allowance are on its own pages.",
       "Safarilink Diani/Mombasa/Malindi route list rests on the Diani destination page menu; frequency (twice daily) was not readable today and is not stated. AirKenya lists no Diani or Mombasa route, as the shared facts note.",
@@ -432,13 +432,16 @@
       "Round 3 fixer, 2026-12-02: answer box now pairs Mombasa Air Safari's fare with its own 15 kg rule; Safarilink fares, children's rate and baggage from its 2026 Timetable and Fares PDF (image text, read 2026-12-02) and baggage page; Expedia dropped. Safarilink's Diani page gives returns 11:10 and 15:30 while the PDF gives 11:25/15:45 (+17:30 high season): the web page times are used. Malindi times now follow the PDF (14:00-15:15, back 18:00-19:15; the Malindi web page returned Incapsula today). JKIA jets added as a table row with no time or fare: kaa.go.ke and kenya-airways.com show a Cloudflare challenge, jambojet.com an empty shell; Skyward's own page gives the 09:45 JKIA-Malindi. Mara flight times per airline (AirKenya 30-45 min first strip; Mombasa Air Safari and Safarilink about 1 h); vehicle capacity up to seven (operator page); transfer prices rounded; new legs Emali-Ol Tukai about 90 km (OSRM), Nanyuki about 195 km, Malindi Airport-Watamu about 21 km with Hemingways' own transfer price, Nanyuki Safari Train fares and arrival times (KRC PDF, March 2025 edition); light-aircraft paragraph from Mombasa Air Safari's fleet page and Safarilink's four-landing note; road advisory once in the road section; Likoni reason in diani-beach's wording.",
       "Round 3 fixer, second pass (2026-12-02, after r3 score 8.2): Samburu air and road (Safarilink USD 289/473 PDF; AirKenya 09:45 shows 10:45 at every northern strip), Naivasha and Naivasha-Mara (211 km OSRM) legs added; no coach operator page readable (easycoach.co.ke empty), so coaches to Naivasha town are one unsourced general sentence; JKIA table row cut (no readable duration or fare); vehicle and airport-car prices attributed to Masai Mara Travel and Airports Taxi Transfers; Mara road 5.5 to 6 h as the operator states; daylight/licensed kept to answer box and road section; matatu section rewritten as description; Nanyuki schedule dated March 2025; Watamu given from both Mombasa Terminus (123 km) and the island (107 km); real duration.",
       "Round 4 fixer (2026-12-02, after r4 8.4): Nanyuki train from Nairobi Central (krc.co.ke Nanyuki page); JKIA–Mombasa row from KAYAK's route page (1 h 09 min, typical USD 62–95; airline and KAA pages still blocked); road legs timed (operator 5.5–6 h Mara, amboseli 4–5 h, Naivasha 2 h 30 settled, OSRM free-flow for Nanyuki/Samburu/Naivasha–Mara/Emali–Ol Tukai with an 'allow' figure); Terminus–Diani from USD 50, about 1 h 30 (as diani-beach); Emali return 12:36; Wilson flights as a table; answer box cut to one Mara and one train fare plus the JKIA/Wilson warning; matatu warning once; Hemingways name dropped (its PDF stays as the source for the Watamu transfer); Bolt page gives no fare, so none is printed.",
-      "Round 5 polish (2026-12-02, r5 8.6): Nanyuki 195 km / about 3 h plus 23 km to the gate, reconciled with Ol Pejeta's own 220 km / 4-4.5 h (FAQ re-read); Samburu flight 1 to 1.5 h in table, road text and FAQ; KAYAK range exact (USD 62-95); Watamu transfers credited to one hotel; Terminus-Watamu car from USD 98 (USD 97.50), allow about 2 h 30 (OSRM free-flow about 2 h); 03:55 Night Train line; 08:00-daylight advice only in the train section; matatu FAQ dropped (warning in the road section, pointer in the matatu section); self-drive shortened to licences and road conditions."
-    ]
+      "Round 5 polish (2026-12-02, r5 8.6): Nanyuki 195 km / about 3 h plus 23 km to the gate, reconciled with Ol Pejeta's own 220 km / 4-4.5 h (FAQ re-read); Samburu flight 1 to 1.5 h in table, road text and FAQ; KAYAK range exact (USD 62-95); Watamu transfers credited to one hotel; Terminus-Watamu car from USD 98 (USD 97.50), allow about 2 h 30 (OSRM free-flow about 2 h); 03:55 Night Train line; 08:00-daylight advice only in the train section; matatu FAQ dropped (warning in the road section, pointer in the matatu section); self-drive shortened to licences and road conditions.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; Safarilink 2026 PDF times, AirKenya and Mombasa Air Safari, Madaraka Express (KRC PDF, FAQs, metickets), Terminus distances, night driving, boda-boda and tuk-tuk advice; photo -3 replaced. Blocked: jambojet.com, kenya-airways.com, kaa.go.ke, flysafarilink.com web pages; no 2027 timetables."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "transport-kenya-1",
     "transport-kenya-2",
-    "transport-kenya-3",
     "transport-kenya-4",
     "transport-kenya-5",
     "transport-kenya-6"

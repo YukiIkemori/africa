@@ -156,7 +156,7 @@
   "where-to-stay-kenya"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "coordinates": [
   36.8219,
   -1.2921
@@ -476,7 +476,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer W1, 2026-12-01. Not opened: travel.state.gov (Cloudflare block; US advisory not used), www.kws.go.ke (TLS error), tra.go.ke Verify a Licence search and the KATO members directory (script-driven, not queried), FCDO general women-traveller page (did not render).",
    "Women-specific advice exists only in Canada's and the UK's pages; France and Germany have no women-travellers section, and the guide says so.",
@@ -486,13 +486,17 @@
    "Round 5 fixer, 2026-12-01: new section 3 with a dated solo all-in model (January–February 2027, one person: 2 Karen nights at Acacia Tree Lodge half board USD 100, 4 Diani nights at PrideInn USD 110 + USD 35 dinner, road safari USD 425 or Kicheche 3 x 935 + 450 + flight about 410 on Mombasa Air Safari's fare, tips USD 25 a day over 3 / 4 days, lunches at Java House and Cool Wave prices, Nairobi cars from the JKIA sedan fares, Terminus–Diani about USD 50 each way, train both ways, 10% buffer): about USD 1,740 road / 5,330 fly-in, with a London return 2,470 / 6,060 (Kayak, CBK); four coast nights and totals in the answer box. Fly-in flight now AirKenya or Safarilink to Mara North (maranorth.org), fare an estimate; Mombasa Air Safari departure times dropped. S0 opens from the reader's question, Canada and the UK named once each (Canada's protest line added); S1 harassment repeat and source-as-subject phrases cut; car/hotel rule once in S4; FAQ 1 limited to the two pages. Tips 45–105 (3 days) and 60–140 (4 days). JKIA–centre 16.5 km as transport-kenya, Karen 32 km. Diani, Watamu and Fort Jesus described (Wikipedia, Colobus Conservation, Local Ocean, NMK). Hemingways transfer dropped. UNESCO's Fort Jesus page returned a bot check (not used).",
    "Round 6 fixer, 2026-12-01: Diani nights re-based on Southern Palms Beach Resort (on the sand; single half board USD 185, 4 Jan-30 Apr 2026, African Spice Safaris page) instead of PrideInn (set back from the beach); totals now about USD 1,940 road / 5,530 fly-in (2,670 / 6,260 with London; July road 2,210). Fly-in flight is Mombasa Air Safari's published 2026 fare (USD 370 + 40), which serves Mara North (its Masai Mara page), as maasai-mara; nine days by road, ten fly-in. Nairobi cars repriced: Karen-Terminus on the Karen-airport fare (OSRM about 31 km). S0 signpost paragraph cut; 'even by day' once (Nairobi); after-dark wording twice (city S1, beach S7); source narration and cents removed; rates attributed to the agent; Kwale training line cut; coast boat trips point to Perfect Evaworld/diani-beach; Mara game-drive description added (Wikipedia, Mara Triangle).",
    "Round 7 polish, 2026-12-01: direct car fares as the edition (Mombasa Terminus–Diani from USD 50, about 1 h 30; Nairobi Terminus–JKIA about USD 25; JKIA–Karen from USD 37 as nairobi, re-read today at USD 33.96); totals about USD 1,950 road / 5,540 fly-in (2,680 / 6,270 with London; July road 2,220). Leave Karen by about 05:45 for the 08:00 (KRC: arrive 60 min before, gates close 10 min before); Watamu about 2 h 30. Mara North 29,000 ha and over 1,000 landowners (maranorth.org). Safari paragraph split into price/terms, the days, the landscape. Evenings section cut to the two cautions; answer box keeps 999 only.",
-   "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. With London: road 1,950 + 710 = 2,660, fly-in 5,540 + 710 = 6,250 (were 2,680 / 6,270); KAYAK entry aligned with kenya-trip-cost (checkedOn 2026-12-02)."
-  ]
+   "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. With London: road 1,950 + 710 = 2,660, fly-in 5,540 + 710 = 6,250 (were 2,680 / 6,270); KAYAK entry aligned with kenya-trip-cost (checkedOn 2026-12-02).",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): FAQ totals aligned, pre-dawn transfer and coast return fixed, emergency 999 or 112, Nairobi walking per France; photo -3 replaced."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "solo-female-travel-kenya-1",
   "solo-female-travel-kenya-2",
-  "solo-female-travel-kenya-3",
-  "solo-female-travel-kenya-4"
+  "solo-female-travel-kenya-4",
+  "solo-female-travel-kenya-5"
  ]
 }

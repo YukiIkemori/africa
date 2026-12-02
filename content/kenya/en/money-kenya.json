@@ -361,7 +361,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer W2, 2026-12-01. Blocked or unreadable: www.kws.go.ke (TLS), www.safaricom.co.ke tourist-SIM page (old URL, 404; the live Register for M-PESA page used instead), Airtel Kenya, tourismfund.co.ke (403). Hence no KWS gate-payment rule beyond Sheldrick's statement that fees are paid on eCitizen, no service-charge or tourism-levy figure, and no tourist SIM bundle price.",
    "KWS fees come from the Parliament library copy of Legal Notice 160 of 2025 (an OCR scan), as in shared-facts section 1. The Mara fee is the Narok PDF headed 2025/26 (high season July-December USD 200); January-June USD 100 has no 2026/27 notice.",
@@ -372,15 +372,18 @@
    "Fixer round 4 (2026-12-02, fresh editor, from score r3 8.4): totals moved to kenya-trip-cost r4 FINAL (USD 5,990 / 7,110 / 10,780 for two, about 300 / 360 / 540 pp a day, London flight about USD 710 pp); answer box cut to four sentences with the January-June Mara fee (USD 100, USD 200 from July); first-day money finished (car prepaid online per airportstaxitransfers.com help page, KES ordered before departure from Travelex UK, SIM paid from those shillings, first ATM in town; Canada's airport-exchange advice once); exchange-rate sentence leads with the rate; 'what the totals include' in two sentences; Mara split into Narok side (county reserve, not a KWS park, hence cash) and Mara Triangle; dynamic currency conversion from Visa's DCC page; Naboisho camp named (Hemingways Ol Seki: USD 130 adult / USD 65 child a night + USD 5 reserve fund, 2026 PDF re-read); closing table cut to items not priced above; '2006' once, 'USD 200' four times. Gaps: KWS child age band still unread (Legal Notice 160 defers to section 2 of the Children Act; new.kenyalaw.org returned nothing and parliament.go.ke 404, not bypassed); kaa.go.ke banking page behind a 'Just a moment' bot check, so no JKIA ATM or bureau location is stated; how the Safaricom counter takes payment is not published on a readable page.",
    "Fixer round 5 (2026-12-02, from score r4 8.4): answer box adds cards/bank ATMs (Canada) and says lodges bill in dollars by card or transfer, small dollar notes only for tips; daily range described in the guide's own terms (safari about USD 195 of each day; what each level buys), trip-cost bookkeeping sentence cut; arrival: bank ATM for shillings, Canada's advice scoped to exchange counters, Travelex line reduced to 'currency sellers at home'; SIM now from Safaricom's own Jambo Tourist Bundles FAQ (from KES 2,000 for 12 GB, *444#, airtime or M-Pesa) replacing the blog's KES 1,000 (logged in decisions.md for kenya-trip-cost); source-as-subject removed (Narok gates, Triangle rate, 'by the same guide'); small-notes advice once; lodge cards vs cash tips (Asilia); Madaraka Express payment stated as M-Pesa online or *639#; Triangle 'Visa or Mastercard'. Gaps: no readable page places a bank ATM inside JKIA arrivals (kaa.go.ke and thekenyatimes.com bot checks, not bypassed; DTB lists a JKIA branch at Airport Trade Centre only); contactless acceptance and Kenyan tips for porters or boat crews unpublished on readable pages (Asilia's porter figure is for gorilla treks and Kilimanjaro); Jambo bundle validity not shown on Safaricom's page.",
    "Round 5 addendum (2026-12-02): Masai Mara Travel's operator and TRA licence added (Shoor Africa Ltd, TRA1/47/C01/56969; tra.go.ke list and masaimara.travel terms re-read today); SIM gives both Safaricom's Jambo bundle (from KES 2,000) and the counter's 5 GB bundle at about KES 1,000 used by the trip budgets (coordinator). kenya-10-days total not quoted in this guide.",
-   "Polish after r5 (8.6, 2026-12-02): bookkeeping phrases cut; TRA licence number moved to sources ('TRA-licensed' kept); airport exchange as plain advice; Airports Taxi Transfers named; Mara 10:00 rule (maasai-mara wording, masaimara.travel re-read); Samburu/Buffalo Springs/Shaba row USD 85/50 with USD 90 lodge rate and gate payment (samburureserve.com operator guide, re-read, as samburu); park payment methods gathered in park fees; 'two currencies' only in the intro; Asilia no longer the sentence subject; answer box notes a transfer avoids the 5-7% card surcharge. Open: whether the JKIA Safaricom counter opens M-Pesa (not on a readable page)."
-  ]
+   "Polish after r5 (8.6, 2026-12-02): bookkeeping phrases cut; TRA licence number moved to sources ('TRA-licensed' kept); airport exchange as plain advice; Airports Taxi Transfers named; Mara 10:00 rule (maasai-mara wording, masaimara.travel re-read); Samburu/Buffalo Springs/Shaba row USD 85/50 with USD 90 lodge rate and gate payment (samburureserve.com operator guide, re-read, as samburu); park payment methods gathered in park fees; 'two currencies' only in the intro; Asilia no longer the sentence subject; answer box notes a transfer avoids the 5-7% card surcharge. Open: whether the JKIA Safaricom counter opens M-Pesa (not on a readable page).",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): shared-safari daily figure, Triangle own fee table, Narok wording attributed, KWS child band, ATM cap (Germany), Sheldrick donation current; photo -5 (banknote) replaced, -4 recaptioned. Bank foreign-card fees and the JKIA M-Pesa counter unpublished."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "money-kenya-1",
   "money-kenya-2",
   "money-kenya-3",
   "money-kenya-4",
-  "money-kenya-5",
   "money-kenya-6"
  ]
 }

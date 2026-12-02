@@ -181,7 +181,7 @@
     "health-and-safety-kenya"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "stayProfile": "nature",
   "stayText": "Sleep inside a reserve, on the river: the three lodges below cover a budget, mid-range and upper pick, all on full board.",
   "staySection": 11,
@@ -469,7 +469,7 @@
     "samburu-5"
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Fees: the Samburu, Buffalo Springs and Shaba rates (USD 85 / 50, USD 90 for lodges inside Samburu, vehicle KES 800) come from an operator guide, samburureserve.com, because no county fee table is published or readable; the guide's own page sets the child age at 3 to 11 for Samburu and 3 to 17 for Buffalo Springs and Shaba.",
       "Gaps: AirKenya publishes no Samburu fare (the budget uses Safarilink's 2026 published fare, USD 473 return before taxes); whether a Buffalo Springs ticket covers a Waso Bridge drive is not stated anywhere (budget counts a Samburu ticket); the Isiolo County fee table was not readable; reserve gate hours come from the operator guide.",
@@ -478,8 +478,12 @@
       "Round 3 (fresh editor, 2026-12-01): added Buffalo Springs, Shaba (lava country, Joy Adamson), Reteti (own visit page and fee), Mount Ololokwe (Sabache Camp hike and Namunyak fee) and river-drive sections; a 2- and 3-night plan on AirKenya's 09:45/11:00 flights; flight priced at about USD 400 return per person from the operator guide's USD 300-450 range; one fee table and a Samburu ticket budgeted for the Waso Bridge crossing; all-in totals per person and for two with tips in the buffer; new food box (Samburu milk and meat, nyirinyiri, camel milk, Trout Tree) after the plan; season with months. Blocked or unreadable today: magicalkenya.com (Cloudflare), isiolo.go.ke (script-only page, connection reset), flysafarilink.com (Incapsula after the first read), travel.state.gov. No named Nanyuki nyama choma grill with its own menu page was found, so the box names Trout Tree (Business Daily, 2019) instead.",
       "Round 4 (fresh editor, 2026-12-01): advisory placement for Mount Ololokwe and Reteti (both in Samburu East per OSM; France's 25 Sep 2026 map shows Samburu County yellow, orange only in outer Isiolo), Reteti made a charter or lodge-run trip, summit camping dropped; Ololokwe day starts after sunrise (gates 06:00-18:00, operator guide); vehicle priced at Samburu Simba Lodge's USD 400 day rate (Ashnil lists excursions without a price) and totals rebuilt; fee-source sentence; flights priced on Safarilink's 2026 Timetable and Fares PDF (USD 473 return before taxes; times 08:00/10:20, Kalama strip) instead of the operator estimate; food box rebuilt around Archers Post, Isiolo and the lodges, Trout Tree and the diet item dropped; Shaba access (Natorbe Gate, OSM/OSRM) and day cost; Soroi Larsens Camp; peak months as best-time-kenya (Ashnil 2026 seasons). sarovahotels.com returned 403; nrt-kenya.org has no Namunyak page.",
       "Round 5 (2026-12-01): plan and budget settled on Safarilink to Kalama (priced, USD 473 + KES 600 APSC per flight, Citizen Digital Oct 2025, CBK rate); AirKenya to Samburu Buffalo as the alternative (no published fare). Kalama-Ashnil transfer about 40 km/1 h (OSRM), priced at Soroi Larsens Camp's USD 90 pp Kalama rate because Ashnil's game package names only 'the airstrip' (Ashnil's own page: Buffalo Springs Airstrip). Reteti lodge excursion priced at Soroi's USD 450 a vehicle; no charter fare published. Waso Bridge gap moved to notes (no rule published; budget counts a Samburu ticket). Food box: named Iman Restaurant, Isiolo (Go Places, 2025) for nyama choma and camel meat; chapati and ugali dropped. Repeats cut; Day 4 split; advisory paragraph shortened.",
-      "Round 6 polish (2026-12-01): 18:00 gate close and Day 2 back over Waso Bridge by 18:00; road time and flight time as transport-kenya; food box on the flown route (Archers Post cafés and lodge buffets as place types; no business page names these dishes) with one Isiolo item for the road option; Reteti road placed in Samburu County / France yellow; road-condition sentence moved; West Gate access (Sasaab guests only); Kalama/Soroi basis explained; Go Places and IIED sources dropped."
-    ]
+      "Round 6 polish (2026-12-01): 18:00 gate close and Day 2 back over Waso Bridge by 18:00; road time and flight time as transport-kenya; food box on the flown route (Archers Post cafés and lodge buffets as place types; no business page names these dishes) with one Isiolo item for the road option; Reteti road placed in Samburu County / France yellow; road-condition sentence moved; West Gate access (Sasaab guests only); Kalama/Soroi basis explained; Go Places and IIED sources dropped.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Reteti distance (own page), Ashnil 19 tents and transfers, Saruni Rhino added, safety shortened, fees attributed (no county table online); photo -1 credit fixed."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "foodSection": 10,
   "food": [

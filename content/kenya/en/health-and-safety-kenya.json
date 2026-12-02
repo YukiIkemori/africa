@@ -147,7 +147,7 @@
   "nairobi"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "coordinates": [
   36.8219,
   -1.2921
@@ -335,7 +335,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer W1, 2026-12-01. Not opened: travel.state.gov (the US advisory page) blocked by Cloudflare, so the US advisory is not used; www.kws.go.ke (TLS error); KAA site (403). Park self-drive and off-road rules are on no page opened; the guide gives only the ranger and park-regulation rule.",
    "Which county Buffalo Springs, Shaba and Samburu reserves sit in is on no official page opened; the table names the three reserves together and states each government's wording for Samburu and Isiolo separately.",
@@ -345,11 +345,15 @@
    "Likoni ferry: no operator page opened; no fare or alternative route is given. The Madaraka Express fares match the shared facts.",
    "krc.co.ke (Madaraka Express FAQ) returns 406 to automated requests and libraryir.parliament.go.ke (Legal Notice copy) returns no response; both are bot protection, not dead pages.",
    "Round 3 fixer, 2026-12-01: answer box prices now Amref Maisha Tourist Plus (USD 35 Kenya, USD 50 with Tanzania/Zanzibar, flydoc.org) and the unpublished Kenyan premium stated once; daylight/operator rule once (answer and top of the roads section), cut from table rows, safari section and FAQs; government names moved out of crime, protest, road and safari prose; safari section rebuilt (Hell's Gate gorge guide, Ol Pejeta ranger walks and armed ranger for campers, tsetse, sun); insurance invalidation (FCDO) and August 2027 election booking advice added; hospitals from the UK list (adds Premier Hospital Mombasa and Nanyuki Cottage Hospital; the list names none in Diani, Watamu, Malindi or the Mara); Likoni paragraph identical to diani-beach; Samburu (UK security operations) and Laikipia (France curfew) cells completed; evacuation FAQ added. Not readable: ke.usembassy.gov doctors list (403), kmhfr.health.go.ke (connection reset), KWS (TLS). Lonely Planet is the source for the gorge guide rule because KWS fails.",
-   "Round 4 fixer, 2026-12-01: Samburu row settled from France's own security page: the text puts only the 'régions excentrées' of Isiolo in orange, and the page's map (20260925_kenya_fcv.jpg) shows Archers Post and Isiolo town in yellow, with orange starting roughly 50 km east and north of Archers Post; Shaba's OSM boundary ends about 29 km east of Archers Post, so Buffalo Springs and Shaba are outside France's line; answer box and table now say so, and Lamu/Manda (UK and France by air, Canada caution, Germany against non-essential) match the table. Premium wording as entry-kenya (eCitizen quote before checkout); gorge flood sentence as the Naivasha guide (Lonely Planet); Wikipedia superlative and its source dropped; crime paragraph cut to traveller actions with the dating-app line; site talk cut; FAQ Likoni and FAQ safety shortened; malaria 'very low' in central Nairobi (TravelHealthPro); onward yellow-fever clause for Tanzania and Zanzibar (FCDO Tanzania, TravelHealthPro); duration fixed."
-  ]
+   "Round 4 fixer, 2026-12-01: Samburu row settled from France's own security page: the text puts only the 'régions excentrées' of Isiolo in orange, and the page's map (20260925_kenya_fcv.jpg) shows Archers Post and Isiolo town in yellow, with orange starting roughly 50 km east and north of Archers Post; Shaba's OSM boundary ends about 29 km east of Archers Post, so Buffalo Springs and Shaba are outside France's line; answer box and table now say so, and Lamu/Manda (UK and France by air, Canada caution, Germany against non-essential) match the table. Premium wording as entry-kenya (eCitizen quote before checkout); gorge flood sentence as the Naivasha guide (Lonely Planet); Wikipedia superlative and its source dropped; crime paragraph cut to traveller actions with the dating-app line; site talk cut; FAQ Likoni and FAQ safety shortened; malaria 'very low' in central Nairobi (TravelHealthPro); onward yellow-fever clause for Tanzania and Zanzibar (FCDO Tanzania, TravelHealthPro); duration fixed.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check against FCDO, Canada, Germany and France (read 2 Dec 2026): scope by county, Nairobi districts, coast, night driving; malaria (TravelHealthPro, CDC), yellow fever, Ebola wording dated; hero replaced. cdc.gov Yellow Book 403."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
-  "health-and-safety-kenya-1",
+  "health-and-safety-kenya-5",
   "health-and-safety-kenya-2",
   "health-and-safety-kenya-3",
   "health-and-safety-kenya-4"

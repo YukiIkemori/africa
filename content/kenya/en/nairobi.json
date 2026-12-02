@@ -258,7 +258,7 @@
     "food-kenya"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "coordinates": [
     36.81728,
     -1.289
@@ -548,7 +548,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "kws.go.ke fails TLS from this environment, so Nairobi National Park's gate hours rest on the Masaimara.co.ke operator page and are attributed to it once in the text. Park fees come from the Parliament library copy of Legal Notice 160 of 2025 (scanned, read through the coordinator's shared facts); the payment method rests on the Sheldrick page and kwspay.ecitizen.go.ke is script-only.",
       "Kazuri Beads (kazuri.co.ke) returned a bot-check page and is left out. Kibera and slum tours are not recommended because of the Canadian, US and French advice.",
@@ -556,14 +556,18 @@
       "Hotel rates come from African Spice Safaris pages (a booking-site page for each hotel) read on 2026-12-01, except Hemingways Nairobi, which is from the hotel's own rate sheet. The Karen Blixen Coffee Garden rate is from the 2027 table on that page. giraffecentre.org was reached at the .org address; giraffecenter.org is an unrelated spam site and is not used.",
       "The sentence 'on a clear morning grazing animals stand in front of the city's towers' rests on Wikimedia Commons titles (Buffalo and Nairobi skyline, Nairobi National Park), not on a published page.",
       "Carnivore's own page lists both 'midday to 10pm' (FAQ) and lunch 12:00-15:00 and dinner 18:00-21:00; the food box gives both. Sheldrick's booking address is protected on its page, so the guide points to the visit page. Maasai Market has no official page and the Nairobi Railway Museum has no readable page (krc.co.ke link is '#', museum domains do not resolve), so both are left out; Ivory Burning Site has no readable source.",
-      "Round 3 (fresh editor, 2026-12-01): nights changed to two (or one either side of the safari) with a real one-night option; nursery re-entry rule rewritten (one entry; drive before or after in a vehicle with fees paid, taxi visitors see the nursery only); JKIA times and fares, the gazette toll sentence and a fare in airport.onward added; the half-day operator named (Masaimara.co.ke, source label corrected from Masai Mara Travel) and park hours attributed to it once; new downtown paragraphs (Nairobi Gallery, KICC view tower) and Karura fees and hours; Carnivore folded into nyama choma, tilapia and the Carnivore item replaced by githeri (Amaica) and mukimo (Java House); governments named in the crime sentence; 'this guide' and 'about figures by road' sentences rewritten."
-    ]
+      "Round 3 (fresh editor, 2026-12-01): nights changed to two (or one either side of the safari) with a real one-night option; nursery re-entry rule rewritten (one entry; drive before or after in a vehicle with fees paid, taxi visitors see the nursery only); JKIA times and fares, the gazette toll sentence and a fare in airport.onward added; the half-day operator named (Masaimara.co.ke, source label corrected from Masai Mara Travel) and park hours attributed to it once; new downtown paragraphs (Nairobi Gallery, KICC view tower) and Karura fees and hours; Carnivore folded into nyama choma, tilapia and the Carnivore item replaced by githeri (Amaica) and mukimo (Java House); governments named in the crime sentence; 'this guide' and 'about figures by road' sentences rewritten.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; JKIA and Terminus distances, NNP fees (LN 160) and child band, Sheldrick, Giraffe Centre, NMK fees, Expressway payment, France/Germany walking advice; photo -5 replaced, -1 credit fixed. NNP hours from an operator (kws.go.ke TLS)."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "nairobi-1",
     "nairobi-2",
     "nairobi-3",
     "nairobi-4",
-    "nairobi-5"
+    "nairobi-6"
   ]
 }

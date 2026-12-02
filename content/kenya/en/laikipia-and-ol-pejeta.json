@@ -503,7 +503,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "US advisory: travel.state.gov returns 403, so the US wording for Laikipia (Nyahururu, Laikipia West and North; Ol Pejeta in Laikipia East) is not in reader copy; the coordinator may add one sentence. Caution comes from FCDO, Germany, France and Canada, and the guide tells readers to check their own government.",
       "Blocked or unreadable: Il Ngwesi (script-only), Segera and Porini (403). Fees for Lewa, Loisaba, Borana and Ol Jogi are sold through camps and not published as day tickets.",
@@ -513,17 +513,19 @@
       "London-Nairobi fare: the Expedia page returns no readable text; the fare is now the edition's settled KAYAK figure, from about GBP 535 = USD 710 pp (kenya-trip-cost r4 FINAL, read 2026-12-02).",
       "Round 3 (fresh editor, 2026-12-02): fee rule from the 2026 Tariff Guide (single entry for day visitors, 24 hours for overnight guests) and the budget follows it; Kicheche-based sentence dropped; Serena package inclusions re-read (night drive option, conservancy entry not listed); both totals recomputed (about USD 1,950 road, 3,010 fly-in; 3,410 and 4,470 with a London flight); day-by-day plan added; safety rewritten by place with the line that none of the four advises against Ol Pejeta; road time led by Ol Pejeta's 220 km / 4-4.5 h; AirKenya return corrected to Nanyuki 12:15-13:10 and airstrips named (Nanyuki Civil, Kamok); Safari Train time and fare added; Baraka's death (16 August 2026) stated from Ol Pejeta's own page; Lewa, Borana, Loisaba and Ngare Ndare given airstrips, a named stay and how they sell, with Ngare Ndare's fee and hours; chimp sanctuary, night drive, equator and Nanyuki described; food box rebuilt; Nyeri rainfall and brief-speak cut.",
       "r4 correctness fixes (2026-12-02): AirKenya legs stated as published with the timetable's 45-minute routing note; Safarilink Wilson–Nanyuki USD 205/352 before taxes (2026 PDF, read as rendered pages) added with a fly-in-to-Stables variant (about USD 2,560 for two: subtotal 1,773 - 148 + 704 = 2,329, plus 10% = 2,562); AirKenya fare stated as unpublished; London fare season labelled; The Stables cut to two food items; Lewa road time kept at Lewa's own 'four hours' (lewa.org FAQ re-opened), logged in decisions.md.",
-      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Totals with flights: road 1,950 + 1,420 = 3,370, fly-in 3,010 + 1,420 = 4,430 (were 3,410 / 4,470)."
-    ]
+      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Totals with flights: road 1,950 + 1,420 = 3,370, fly-in 3,010 + 1,420 = 4,430 (were 3,410 / 4,470).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Safarilink and AirKenya northern times, France curfew and Canada overland line, OPC tariff; photos -1 (hero), -3 replaced."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
-    "laikipia-and-ol-pejeta-1",
+    "laikipia-and-ol-pejeta-8",
     "laikipia-and-ol-pejeta-2",
-    "laikipia-and-ol-pejeta-3",
     "laikipia-and-ol-pejeta-4",
     "laikipia-and-ol-pejeta-5",
     "laikipia-and-ol-pejeta-6",
-    "laikipia-and-ol-pejeta-7",
-    "laikipia-and-ol-pejeta-8"
+    "laikipia-and-ol-pejeta-7"
   ]
 }

@@ -172,7 +172,7 @@
     "kenya-7-days"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "coordinates": [
     35.21599,
     -1.44217
@@ -560,7 +560,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Blocked pages (403 or bot wall, not bypassed): Porini Camps PDFs and nation.africa; maasaimara.go.ke and kws.go.ke were not readable.",
       "No official page gives migration months for the Mara beyond the Mara Conservancy, Mara North and Elewana statements; the guide attributes each.",
@@ -573,8 +573,12 @@
       "Food box: no camp publishes Kenyan dishes beyond Enchoro's Kenyan-style barbecue buffet (nyama choma); the other three dishes are labelled for road travellers at Narok's cafés and eateries (maranorth.org names them as the road stop), described as food-kenya does; Mara Serena dropped (not reachable from the three camps).",
       "Fix round 5 (2026-12-01): 10:00 rule stated once in the fee bullet, attributed to Mara operators (no official page states it), and referred to briefly in the cost note, Day 4 and FAQ; Triangle viewing, speed and off-road rules from the Mara Conservancy's own pages, Narok side attributed in one clause; road time 5.5-6 h and Land Cruiser/van prices from Masai Mara Travel as transport-kenya, tarmac to Sekenani (Mara Conservancy), Enchoro's dirt-road time and 20 km figure dropped; Safarilink 2026 times and fares (image PDF read by eye); Enchoro airstrip runs covered by its hired vehicle; balloon (Enchoro timeline, Governors' Balloon Safaris launch site and flight length), village visit (Enchoro page; Basecamp USD 40 on its 2027 booking page), Talek described; month-table column now Basecamp 2027 (mid-range); food box rebuilt; Maasai-diet lines cut.",
       "Polish after r5 (2026-12-01): Kicheche guests stay in Mara North on Day 2 (reserve day only if they drive in), so its total is unchanged; balloon and village visit stated as extras; crossing wording aligned (intro/FAQ); Mara North rule worded as safari-kenya; flight column marked 2026 fares; 15 kg soft-bag rule for all three airlines (Mombasa Air Safari packing guide, Safarilink PDF); cost note trimmed (Enchoro's hired vehicle does the Keekorok runs, as its own fly-in page shows; AirKenya publishes no fares); food box cut to the validator's three (pilau dropped); Maasai-people source dropped.",
-      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. With London for two: Enchoro 3,620 + 1,420 = 5,040, Basecamp 3,800 + 1,420 = 5,220, Kicheche 7,010 + 1,420 = 8,430 (were 5,080 / 5,260 / 8,470)."
-    ]
+      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. With London for two: Enchoro 3,620 + 1,420 = 5,040, Basecamp 3,800 + 1,420 = 5,220, Kicheche 7,010 + 1,420 = 8,430 (were 5,080 / 5,260 / 8,470).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; Triangle own fee table and 12-hour ticket, Narok wording attributed, Basecamp facts, tips 4 days, safety lines; hero recaptioned (topi herd)."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "maasai-mara-1",
