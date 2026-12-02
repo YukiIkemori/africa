@@ -76,7 +76,7 @@ dots receives requests through the relay.
 
 | Country | Stage | Log |
 |---|---|---|
-| South Africa | Research and English: second Claude account | `docs/editions/south-africa.md` |
+| South Africa | English reviewed 2026-12-02 (22 guides, country hidden); translation next | `docs/editions/south-africa.md` |
 | Kenya | Research and English: second Claude account | `docs/editions/kenya.md` |
 | Tanzania | Research and English: second Claude account | `docs/editions/tanzania.md` |
 | Namibia | Research and English: second Claude account | `docs/editions/namibia.md` |
