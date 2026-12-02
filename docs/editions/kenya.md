@@ -129,16 +129,17 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-The edition is in translation, with German and French complete and Italian next. Independent translation
+The edition is in translation, with German, French and Italian complete and Spanish next. Independent translation
 precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
 |---|---:|---:|---:|---:|---:|---:|
 | de | 22/22 | 23/23 | 0 | 0 | 55 | 0 / 0 / 5 |
 | fr | 22/22 | 23/23 | 0 | 0 | 13 | 0 / 0 / 4 |
-| it | In progress | Drafted | — | — | — | — |
+| it | 22/22 | 23/23 | 0 | 0 | 31 | 0 / 4 / 10 |
+| es | In progress | Drafted | — | — | — | — |
 
-Pending after Italian: `es sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Spanish: `sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -157,6 +158,15 @@ Two of the other-language candidates are quoted English page titles. The other t
 rainfall summaries for Voi and Narok. The joint German and French QA found 0 cross-language
 duplicates. Local build and validation passed with 194 pages and 0 indexable.
 
+Italian: all 4,211 stable IDs applied. The country description is 147 characters and the three
+section descriptions are 121, 152 and 93. The 31 checker warnings comprise 16 translated
+negations or restrictions, 11 numeric candidates (written-out centuries, repeated explicit date
+years, and `IVA` interpreted as the Roman numeral IV), and four hits on `The` in official hospital
+names. Register candidates are three third-person verb forms and the pronoun `Lei` referring
+to Karen Blixen. The ten other-language candidates are Italian prose or official English names
+and source titles. The joint German, French and Italian QA found 0 cross-language duplicates.
+Local build and validation passed with 216 pages and 0 indexable.
+
 ### English source issues found while translating
 
 - `entry-kenya`: the introduction says every visitor needs an approved eTA, while the answer and
@@ -168,6 +178,8 @@ duplicates. Local build and validation passed with 194 pages and 0 indexable.
   Ukunda. The Watamu option in the body uses a Malindi flight arriving in Nairobi at 19:15 and adds
   a night. The same guide's blanket 72-hour window for emergency contraception warrants a source
   check in the English follow-up.
+- `kenya-trip-cost`: the Kisite source note gives both USD 120 and KES 8,000. Those amounts
+  do not convert at the exchange rate used in the budget. The body budgets in USD.
 - `kenya-7-days`: the Narok fee source notes differ on whether age eight is free. The official
   schedule annotation and the main paragraph include age eight.
 - `samburu`: the Ashnil tent count is 19 in the text and operator source and 30 in the reseller
