@@ -256,3 +256,16 @@ compound names).
 
 PR #15 merged into `main` as `150c3aaa807a4dd42d3198ac51467fe271c012d7` after one green CI run. The writer's draft
 PR #8 was closed as superseded (all its commits are in #15). Translations of the 22 guides start from this commit.
+
+### Follow-up to the Codex review of PR #15 (2026-12-02)
+
+Three findings, all accepted:
+- Children's papers (entry): the 2019 Home Affairs waiver (8 November 2019) lifted birth certificates and consent
+  letters for foreign children travelling with a parent or another adult; the "strongly advised" wording from the
+  2018 statement was replaced in the answer, the children section and the FAQ, and the waiver added as a source.
+- first-trip: outside whale season the 14-day Hermanus night moves to Cape Town only (Knysna, 473 km away, would
+  break the 10:30 flight to Skukuza).
+- Storms River Mouth (garden-route, 10-days, 14-days): the 3 km coastal trail to the waterfall is a separate trail
+  from the rest camp, not a continuation of the suspension-bridge walk. SANParks stays blocked, so no length or time
+  beyond South African Tourism's 3 km is given.
+Translations start from the merge commit of this follow-up instead of `150c3aa`.
