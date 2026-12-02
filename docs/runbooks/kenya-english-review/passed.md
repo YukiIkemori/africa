@@ -16,3 +16,8 @@ maasai-mara | 8.6 | r5 | 2026-12-02 (polish sent: Kicheche Day-2 reserve fee, cr
 best-time-kenya | 8.6 | r6 | 2026-12-02 (polish sent: one value answer, booking lead time, whale months in table)
 amboseli | 8.6 | r4 | 2026-12-02 (polish sent: one season basis, train package for two, entry rule, season answer, KWSpay source, 215/220 km)
 safari-kenya | 8.6 | r6 | 2026-12-02 (re-pass after model change; light polish sent: answer-box price = budgeted product, 'leave the Mara' times, FAQ vehicle charges)
+watamu | 8.6 | r5 | 2026-12-02 (polish sent: Day 2 route/Gede, walk start time, canoe/SIM priced, season field, long sentences)
+kenya-7-days | 8.7 | r3 | 2026-12-02 (polish sent: 2 Jan dates, Crescent wording, advisory names, Naivasha drive time, season field)
+first-trip-kenya | 8.5 | r3 | 2026-12-02 (polish sent: reserve fee in answer box, section 6 voice, 10-days total 7,230, safari dates)
+kenya-10-days | 8.6 | r3 | 2026-12-02 (polish sent: season/weather, day-1 pickup, latest-published lines, TRA numbers to sources, drop trip-cost comparison)
+money-kenya | 8.6 | r5 | 2026-12-02 (polish sent: internal-note phrases, 10:00 rule, Samburu fee row, transfer operator name)

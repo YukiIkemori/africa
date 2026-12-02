@@ -8,3 +8,4 @@
 - Sweep: maasai-mara Mara North "29,000 hectares" needs a source or cut (solo uses about 73,000 acres from conservancy).
 - Sweep: JKIA–Karen car "from USD 37" (nairobi, solo) — live page 33.96 on 2026-12-02; use "about USD 35" in both.
 - Sweep: Crescent Island wording per [Crescent settled] in kenya-trip-cost, kenya-10-days, safari-kenya (7-days already boat-only USD 100).
+- first-trip-kenya and money-kenya: requote kenya-10-days total about USD 7,230 for two (3,620 pp), 8,690 with London flight.
