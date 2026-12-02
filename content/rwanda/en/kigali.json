@@ -24,7 +24,7 @@
       "asOf": "2026-12-01",
       "paragraphs": [
         "**Arrival afternoon.** Kigali International Airport is about 12 km by road from the centre. If you land by early afternoon, the Rwanda Art Museum at Kanombe, about 4 km from the airport, fills an hour before it closes at 17:00; or check in and head to Inema Arts Center in Kacyiru, open until 20:00 on weekdays and free. Have brochettes for dinner and go to bed early.",
-        "**The morning after you land.** Be at the memorial in Gisozi for 09:00 with the guided tour you have booked. The memorial's café serves coffee and hot meals, or the buffet at Afrika Bite in Kimihurura opens at 12:00, Monday to Saturday. Then drive north to Kinigi, at the gate of Volcanoes National Park (about 105 km, about two and a half hours), on the [five-day route](rwanda/rwanda-5-days), or east to Akagera (about 110 km, about two and a half hours) on the [nine-day route](rwanda/rwanda-9-days). On the five- and nine-day routes, this is the only night in Kigali.",
+        "**The morning after you land.** Be at the memorial in Gisozi for 09:00 with the guided tour you have booked. The memorial's café serves coffee and hot meals, or the buffet at Afrika Bite in Kimihurura opens at 12:00, Monday to Saturday. Then drive north to Kinigi, at the gate of Volcanoes National Park (about 105 km, about two and a half hours), on the [five-day route](rwanda/rwanda-5-days), or east to Ruzizi Tented Lodge in Akagera (about 109 km, about two and a half hours) on the [nine-day route](rwanda/rwanda-9-days). On the five- and nine-day routes, this is the only night in Kigali.",
         "**A second night before the flight.** If you add a last night in Kigali, as our [trip-cost guide](rwanda/rwanda-trip-cost) does, spend the final morning at Kimironko market (busiest on Saturdays and Mondays) and Kandt House, or give a half-day to the Bugesera churches, then leave for the airport in the afternoon."
       ]
     },
@@ -225,7 +225,7 @@
     -1.9441
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "Kigali Genocide Memorial, Visit (Things to See & Do)",
@@ -462,10 +462,10 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "OpenStreetMap (Nominatim) · Rebero, Kicukiro District",
-      "url": "https://nominatim.openstreetmap.org/search?q=Rebero+Kigali&countrycodes=rw&format=json",
-      "supports": "Rebero lies in Kicukiro District, south of central Kigali.",
-      "checkedOn": "2026-12-01"
+      "label": "OpenStreetMap · Rebero Genocide Memorial (way 617191747), Rebero hill",
+      "url": "https://www.openstreetmap.org/way/617191747",
+      "supports": "Rebero Genocide Memorial mapped on Rebero hill at about 1.994° S, 30.072° E, some 5 km south of central Kigali; the OSM address for this object is KK 557 Street, Kicukiro District, City of Kigali.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "OSRM car routing on OpenStreetMap data (Kigali City Tower to Ruzizi Tented Lodge, Akagera)",
@@ -489,7 +489,8 @@
       "Round 3 edition rules applied: food box dishes only (tea and coffee removed; umunyige renamed Ibitoki, 'steamed in their leaves and mashed'; akabenz and ibishyimbo added with general lines, as no Kigali restaurant page names them).",
       "Round 2 (2026-12-02): nights follow the itineraries (one Kigali night on the 5- and 9-day routes; a second only as in rwanda-trip-cost). Airport taxi fare from the RURA taxi-cab announcement (scanned PDF, effective 15 June 2019; read as an image because the text layer is empty), same wording as transport-rwanda: 1,500 + 11 x 700 = RWF 9,200 for 12 km. The 2015 New Times walk and the Question Coffee sources were removed; the Nyamirambo Women's Center now rests on Rough Guides (undated) and the Visit Rwanda 2024 package list. Food box: ibishyimbo dropped (no named place with its own page); akabenz stays general, as no Kigali grill with a readable menu lists it (the CityBlue bistro PDF returned 404). Airport address per the coordinator ruling.",
       "Round 3 (2026-12-02): repetition cut (Umuganda in the answer, the memorial/museum hours and the FAQ, plus one airport-run line; 'at least a week ahead' in the answer and the memorial section; 1.5-2 hours in the memorial section and its FAQ; the Ubumuntu price in the answer and the memorial section). Hotel rate and address strings copied from where-to-stay-rwanda. Drive time 2 h 30 from Visit Rwanda's 2024 package road-transfer line. Nyamirambo distance from OSRM; the NWC's own walk rests on Rough Guides (undated), no price. Food box reduced to three dishes at named places (akabenz dropped: no Kigali grill with a readable menu lists it; SipStack's menu has no ibishyimbo or ibihaza; Afrika Bite's lists peas, not beans). Nyandungu figures from RDB's 2022 release; no fee published there. Kigali Cultural Village has no OSM point, so its location is given as Rebero Hill, Kicukiro, without a distance.",
-      "Round 4 polish (2026-12-02): onward drives for both itineraries (Kinigi 105 km, Akagera 109 km by OSRM; 2 h 30 each from Visit Rwanda's 2024 package road transfers). Museum fees in the answer from the RCHA page. Bugesera metered-taxi cost computed from the RURA tariff (69 km = RWF 41,300; two hours' waiting RWF 10,500; total about RWF 52,000 = USD 35 at BNR 1,478.27). Kandt: 'Germany's first colonial administrator' (RCHA does not use 'Resident'). Akabenz added as a general line; no Kigali menu read lists it. Meal plans: one arrival dinner (brochettes); Afrika Bite lunches on the memorial day only if leaving after midday, or on the second-night day."
+      "Round 4 polish (2026-12-02): onward drives for both itineraries (Kinigi 105 km, Akagera 109 km by OSRM; 2 h 30 each from Visit Rwanda's 2024 package road transfers). Museum fees in the answer from the RCHA page. Bugesera metered-taxi cost computed from the RURA tariff (69 km = RWF 41,300; two hours' waiting RWF 10,500; total about RWF 52,000 = USD 35 at BNR 1,478.27). Kandt: 'Germany's first colonial administrator' (RCHA does not use 'Resident'). Akabenz added as a general line; no Kigali menu read lists it. Meal plans: one arrival dinner (brochettes); Afrika Bite lunches on the memorial day only if leaving after midday, or on the second-night day.",
+      "Consistency round 7 (2026-12-02, audit-consistency.md and shared-facts round 7): Akagera onward drive now 'Ruzizi Tented Lodge in Akagera (about 109 km, about two and a half hours)', matching the OSRM City Tower-Ruzizi source and the drive-time ruling (was 'about 110 km'). Rebero source: the Nominatim search URL was replaced with the OpenStreetMap object page for the Rebero Genocide Memorial on Rebero hill (way 617191747, read 2026-12-02); OSM has no object for Rebero hill itself or for Kigali Cultural Village (Nominatim searches 'Rebero', 'Kigali Cultural Village', 2 Dec 2026), and the Kicukiro District placement is OSM's address for that way (KK 557 Street, Kicukiro District). Reader text on Rebero unchanged. No figure changed."
     ]
   },
   "photos": [
