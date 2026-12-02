@@ -20,3 +20,100 @@ kws.go.ke fails TLS; travel.state.gov 403; Magical Kenya 403/Cloudflare; Jamboje
 flysafarilink.com Incapsula (its 2026 timetable PDF used instead); Expedia 429; insurance premium unpublished;
 Mara Triangle fee table is an image; no Samburu county fee table; eTA stay length unpublished; no 2027 lodge
 rate sheets for most hotels (2026 rates labelled).
+
+## Stage: english-reviewed — 2026-12-02
+
+**Status: all 22 guides reviewed** (`review.status` and registry `published`, `factCheckedOn`, `photosApprovedOn`
+and `offersCheckedOn` 2026-12-02). The country stays `hidden` in `site/country-policy.json` (noindex, not in the
+sitemaps) until the publisher switches it. Acceptor: Claude (Yuki's instruction in the AfricaVela project,
+2026-12-02), an agent that neither wrote, fixed nor scored the edition. Branch `claude/kenya-english-review` from the
+writer head `e1d4713` (draft PR #14), merged with `main` (`2aac71d`, no conflicts). Pull request
+[#18](https://github.com/YukiIkemori/africa/pull/18); the merge commit is recorded below once merged, and
+**translation starts from it**.
+
+**Measurement** ([audit](../precheck/kenya/audit.md)): mechanical gate clean (edition_lint 0 errors, 1 warning;
+article_check expected errors only; 16 non-2xx URLs, 14 bot refusals and 2 dead press/locator pages). 40-claim recheck
+(seed 821202): **5 misses (limit 1)**, the main one the Mara 10:00 rule applied to the Mara Triangle. 14 shared facts:
+7 identical, 7 with differences. Blind scores (seed 6612, review-free copies): diani-beach 8.0, food-kenya 7.0,
+samburu 8.0, solo-female-travel-kenya 8.0, money-kenya 7.0 (writer 8.6–8.7). Photos: all 110 opened, 66 licences read
+on Commons, 26 flagged.
+
+**Method.** Six fact-check packets in parallel (3–4 guides each, one owner per file) with the audit patterns and the
+blind-score lists as contracts; a second, deeper check of the booking-critical guides (health and safety, Nairobi,
+safari and Maasai Mara, transport and both itineraries, entry and first trip); two cross-guide sweep workers (11 guides
+each) fed with every settled figure; a closure check of the five contract lists (all pass after the acceptor's
+closing edits). About 580 string edits in 30 fix lists, applied with `tools/patch_strings.py`, plus source entries.
+The strictest-of-four advisory record (UK 6 Nov, Canada 1 Dec, Germany 2 Dec, France 25 Nov 2026) was rebuilt and
+copied into every guide.
+
+### Fixes by kind
+
+- **Facts (booking-critical):**
+  - Mara fees: the 10:00 last-morning rule rests only on Masai Mara Travel (the Narok 2025/26 PDF says "per person"
+    only), and the Mara Triangle's own fee table sells a 12-hour 06:00–18:00 ticket that "will not carry overnight".
+    Every plan now counts the departure morning (kenya-7-days: four Triangle tickets, total USD 6,660 for two,
+    8,080 with the London flight). The Narok fee is labelled "2025/26 schedule" wherever a 2027 trip uses it.
+  - Safarilink Ukunda times from its 2026 PDF, read page by page by the acceptor: Wilson→Ukunda 09:45 and 14:00
+    daily (15:45 Mon/Thu/Fri/Sun in high season); Ukunda→Wilson 11:25 and 15:45 daily (14:00 and 17:30 in high
+    season). The flysafarilink.com page (11:10/15:30) is stale. No 2027 airline timetables exist yet.
+  - Masai Mara Travel windows: fly-in USD 2,400 runs 1 June–30 September 2027; road USD 1,240 runs 3 January–30 June
+    2027. kenya-trip-cost re-priced on kenya-10-days' exact route: USD 6,000 / 7,230 / 10,820 for two
+    (3,000 / 3,615 / 5,410 each).
+  - Entry: eTA window attributed to Germany; Kenya's eTA asks 6 months and one blank page, the UK two pages; eTA valid
+    90 days from issue, stay set at the border, re-entry from EAC states; Ebola screening in force since May 2026 (KCAA
+    AIC 07/26); onward yellow fever certificates for Tanzania, Rwanda and South Africa; Tanzania's own visa and
+    insurance. health.go.ke now serves a gambling page and was removed as a source.
+  - Distances: Nairobi Terminus under 10 km from JKIA and about 16 km from the centre; Terminus–Diani about 40–43 km;
+    Nairobi–Sekenani about 225 km; JKIA–centre about 16 km; Wilson–Nairobi NP Main Gate about 5 km.
+  - Smaller: Reteti's distance (own page), Ashnil 19 tents, Basecamp 17 tents and peak July–September, Kicheche rates
+    by season, KWS child band (6–17, five and under free, LN 160), KWS night-drive fee, Sheldrick plus the Nairobi NP
+    fee, NMK "visitor from outside Africa", Expressway payment, Madaraka child fares, the KATO bond's scope.
+- **Safety:** the strictest of the four advisories with exact scope (Germany's Baringo, West Pokot, Turkana, northern
+  Tana River and Moyale; Canada and Germany on Mandera, Wajir, Garissa and mainland Lamu; France's curfews and "limit
+  travel" in Laikipia and Samburu; Canada on Isiolo); Nairobi per France and Germany (no getting about on foot, above
+  all after sunset; Eastleigh, Pangani, Kibera, Mathare; daytime bag-snatching in Westlands); no night driving outside
+  towns, and pre-dawn transfers out of the plans (coast returns on the 15:00 Express or Safarilink); tuk-tuks and
+  boda-bodas per Canada and France; hotel cars after dark in Watamu; staff escorts in unfenced camps; France's park
+  rule; the 10 August 2027 election line; Lamu events cut to one advisory line; Germany warns of the coast north of
+  Malindi but sets no formal level. Malaria: at least eight weeks ahead (UK), very low only in central Nairobi and
+  above 2,500 m.
+- **Prices and sources:** every African Spice Safaris rate (about 60 hotel rates) now names the reseller; 2026 rates
+  for 2027 trips labelled once; guidebook and blog figures that could not be re-read removed (Lonely Planet's Hell's
+  Gate prices and hours, Kaya Kinondo's KES 800, a "USD 120 (KES 8,000)" conversion); directories and booking sites
+  named where no official price exists. Budgets recomputed: safari-kenya fly-in about USD 6,090 for two; maasai-mara
+  3,670 / 3,850 / 7,060; solo road 2,150 / fly-in 5,740.
+- **Photos:** 18 replaced (first-trip ×2, kenya-7-days, entry, festivals ×2, trip-cost ×2, kenya-10-days, laikipia ×2
+  incl. the hero, safari's late northern white rhino Sudan, money's banknote scan, the health hero with an operator's
+  logo, transport, solo, lake-naivasha, amboseli, nairobi's 2005 museum entrance), 4 recaptions (maasai-mara hero is a
+  topi herd), 2 credit fixes. Every guide keeps 4–6 photos; photos.json 110 entries, no duplicate.
+- **Voice and contracts:** research narrative removed; food-kenya gets Indian and vegetarian food, safari meals and
+  dated menu prices; money-kenya a shared-safari daily figure; diani diving months and beach-seller advice; samburu
+  Sera rhino and a shorter safety section; solo advice on unwanted attention.
+- **Region map** built from `docs/research/area-maps/regions-kenya.json` (first-trip, best-time, where-to-stay;
+  area id `nairobi` renamed `nairobi-region` so it no longer collides with the point id); area names still need the
+  14 languages at translation.
+
+### Checks at handover
+
+`generate.py --origin https://africavela.com`: 150 pages, 0 indexable (country hidden); `validate.py`: 0 errors, 44
+published articles. Unit tests 344 OK. article_check OK for all 22; edition_lint 0 errors, 1 warning (where-to-stay:
+the Mara conservancies row names three upper-band camps; no conservancy camp publishes a budget rate).
+
+### Open items for Yuki
+
+- kws.go.ke (TLS) is never readable: KWS fees rest on Legal Notice 160 of 2025 (Parliament library copy); Nairobi NP
+  hours, cashless gates and the Hell's Gate gorge-guide rule are attributed to operators or Lonely Planet.
+- The Narok-side 10:00 exit rule, ticket hours and gate payment methods rest only on Masai Mara Travel; Narok has no
+  2026/27 or 2027 schedule online. Samburu and Isiolo fees rest on an operator guide site (no county table online).
+- Unpublished: the Kenyan travel-insurance premium, Kenyan banks' foreign-card ATM fees, whether the JKIA Safaricom
+  counter opens M-Pesa, AirKenya fares, 2027 airline timetables, most 2027 hotel rate sheets (2026 labelled),
+  Crab Shack and Kaya Kinondo prices, named nyama choma bars and Archers Post cafés.
+- Blocked: travel.state.gov (no US level stated), magicalkenya.com, jambojet.com, kenya-airways.com, kaa.go.ke,
+  flysafarilink.com web pages, porinicamps.com, whc.unesco.org, immigration.go.ke and ecitizen, cdc.gov Yellow Book
+  pages (wwwnc country pages used), Lonely Planet page bodies.
+- KRA's 2024 notice on declaring phone IMEI numbers on the F88, and whether the East African Tourist Visa exempts from
+  the eTA, are not settled on an official page; neither is stated in the guides.
+- Leads not acted on: Crescent Island lists an "LNC Club" boat at KES 5,000 (possibly Muthu's own jetty);
+  Madaraka cards (the KRC FAQ says no cards, metickets lists card machines at counters, both stated).
+- Publish-stage items: og images, home-hero rows, `site/image-licenses.json` and `site/photo-copy.json` rows, the Kenya
+  row of `site/entry-table.json`, `routes.json`.
