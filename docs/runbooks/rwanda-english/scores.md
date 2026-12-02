@@ -105,3 +105,5 @@
 | festivals-and-events-rwanda | score6 8.4 (blind, 2 Dec evening; no wrong fact) | restructuring pass (fix-festivals6.md) |
 | food-rwanda | score6 8.6 (blind, 2 Dec evening; no wrong fact) | PASSED (polish: "a dozen pots" -> about ten dishes, drop "generous portions", drop "taxis") |
 | money-rwanda | score7 8.7 (blind, 2 Dec evening; spot-checks passed) | PASSED (polish for the sweep: "little to pay in cash beyond tips" true only at mid/comfort; RURA bus per-km source line vs RWF 237/504) |
+| festivals-and-events-rwanda | score7 8.4 -> coordinator pass -> score8 8.6 (blind) | PASSED; polish applied (permit condition in full, Liberation Day venues) |
+| (edition) | consistency audit (audit-consistency.md) and photo audit (audit-photos.md) | round-7 rulings; audit fixers on 15 guides |
