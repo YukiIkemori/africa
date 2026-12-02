@@ -150,7 +150,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | hu | 22/22 | 23/23 | 0 | 0 | 64 | 0 / 554 / 2 |
 | ro | 22/22 | 23/23 | 0 | 0 | 61 | 0 / 12 / 16 |
 
-The whole-edition search for the ten translation traps is in progress.
+The ten-item sweep is complete across all 14 languages. The final run returned 0 errors,
+658 warnings as itemised above, 0 short strings and 0 number patches. All 14 country
+descriptions are within 170 characters.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
 section descriptions are 154, 138 and 82. The 55 checker warnings comprise 28 numeric
@@ -262,6 +264,27 @@ section descriptions are 113, 128 and 79. The 61 checker warnings cover 38 negat
 hits on English words in source titles or official names. The 12 register hits are substrings within
 Romanian words and phrases; the 16 other-language hits are Romanian text or quoted English source
 titles. Local build and validation passed with 458 pages and 0 indexable.
+
+### Cross-language sweep
+
+Source and translated strings were matched by stable ID and searched for the ten translation
+traps. The sweep covered advisory-zone wording, explicit admission tickets and permits,
+per-person and two-person rates, round-trip fares, booking order, decimals and clock times,
+inclusive cutoffs, nights in descriptions, KES and USD formatting, airport transfer direction,
+negations and conditions for night travel, park walking and malaria, and Hungarian double rooms.
+
+Corrections clarified that Nairobi's after-dark advice specifies how to travel. They also restored
+night-time scope in Dutch, removed an unnecessary two-person limit from shared adult rates,
+clarified neutral airport transfers, corrected the wording of a Norwegian permit extension and a
+Finnish inclusive distance, and restored the German itinerary description's overland segment.
+Thousands grouping was aligned with the repository's locale conventions. Hungarian double-room
+wording was searched for `kétágyas` and `két-ágyas`; neither occurred. A separate comparison of
+scheduled times and decimal values found no missing values. All Markdown tables kept their shape.
+
+The final site build and validation passed with 458 pages and 0 indexable. The English and
+country-policy files match the starting revision. The joint QA duplicate scan still reports three
+valid shared Scandinavian captions or location strings. Translation precheck and review remain
+separate follow-up stages.
 
 ### English source issues found while translating
 
