@@ -129,7 +129,7 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-German, French, Italian and Spanish are complete. Swedish is in progress. Independent translation
+German, French, Italian, Spanish and Swedish are complete. Dutch is in progress. Independent translation
 precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -138,9 +138,10 @@ precheck and review follow the full translation. Kenya remains hidden.
 | fr | 22/22 | 23/23 | 0 | 0 | 13 | 0 / 0 / 4 |
 | it | 22/22 | 23/23 | 0 | 0 | 31 | 0 / 4 / 10 |
 | es | 22/22 | 23/23 | 0 | 0 | 17 | 0 / 61 / 2 |
-| sv | In progress | Drafted | — | — | — | — |
+| sv | 22/22 | 23/23 | 0 | 0 | 22 | 0 / 0 / 2 |
+| nl | In progress | Drafted | — | — | — | — |
 
-Pending after Swedish: `nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Dutch: `da no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -175,6 +176,12 @@ and four hits on `The` in hospital names. All 61 register candidates were checke
 they are nouns, names or subjunctives. Both other-language candidates are quoted source page
 titles. Joint QA found 0 cross-language duplicates. Local build and validation passed with
 238 pages and 0 indexable.
+
+Swedish: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 107, 125 and 82. The 22 checker warnings comprise 13 preserved negations
+or restrictions, five century expressions, and four hits on `The` in official hospital names.
+Both other-language candidates are quoted English source titles. Joint QA found 0 cross-language
+duplicates. Local build and validation passed with 260 pages and 0 indexable.
 
 ### English source issues found while translating
 
