@@ -60,10 +60,10 @@
       "title": "Kruger: the dry winter and the green summer",
       "paragraphs": [
         "In the lowveld, most of the rain falls between October and March: Mbombela averages 132 mm in January and 115 mm in December. From May to September it averages 8–23 mm a month. August to November is the best spell for animals: the grass is still short and herds gather at the waterholes before the rains. The cooler months before that are good for game viewing too, and far more comfortable than the summer heat. Winter days are warm, with mean highs of 22.2–23.6°C from June to August, but early-morning drives are cold: the mean low in July is 7.4°C at Mbombela, so pack a warm layer for an open vehicle.",
-        "Summer brings green bush, afternoon storms and heat, with mean highs near 28°C at Mbombela. It is also the high season for malaria. In Kruger and the private reserves beside it, such as the Sabi Sand, there is some risk all year: from September to May tablets are advised, and from June to August the risk is very low and avoiding bites is the usual advice, although the US CDC recommends tablets for Kruger and its neighbouring districts all year. Hoedspruit, Hazyview and Mbombela are low-risk areas where avoiding bites is advised. Cape Town, the Garden Route, Johannesburg, Durban and the Drakensberg have none. A fever of 38°C or more from a week after entering a malaria area, and up to a year after the trip, needs an urgent malaria test. The [health and safety guide](south-africa/health-and-safety-south-africa) says which tablets to discuss with a travel clinic.",
-        "The gates set the length of the day. By the gate tables that local guides and operators publish, Kruger's entrance gates open at 05:30 from October to March and at 06:00 from April to September, and every gate closes at 18:30 from November to February, 17:30 from May to July and 18:00 in the other months: 13 hours on the roads from November to February against 11.5 from May to July. Plan on about 30 km/h once you stop for animals, and start the last drive early enough to reach your camp or the gate before it shuts. Over the 2025 festive season, SANParks capped day visitors at each gate: once the daily quota was reached, only day visitors with a pre-booked time slot, the first from 05:30, got in, and overnight guests were not counted. The [Kruger guide](south-africa/kruger-national-park) explains the gates, the day-visitor quota and how to choose between a rest camp and a private reserve in each season."
+        "Summer brings green bush, afternoon storms and heat, with mean highs near 28°C at Mbombela. It is also the high season for malaria. In Kruger and the private reserves beside it, such as the Sabi Sand, there is some risk all year: from September to May the UK's NaTHNaC advises tablets, and from June to August it rates the risk very low and advises avoiding bites, while Germany rates it medium and the US CDC recommends tablets for Kruger and its neighbouring districts all year. NaTHNaC counts Hoedspruit, Hazyview and Mbombela as low-risk areas where avoiding bites is advised. Cape Town, the Garden Route, Johannesburg, Durban and the Drakensberg have none. A fever of 38°C or more from a week after entering a malaria area, and up to a year after the trip, needs an urgent malaria test. The [health and safety guide](south-africa/health-and-safety-south-africa) says which tablets to discuss with a travel clinic.",
+        "The gates set the length of the day. By the gate tables that local guides and operators publish, Kruger's entrance gates open at 05:30 from October to March and at 06:00 from April to September, and every gate closes at 18:30 from November to February, 17:30 from May to July and 18:00 in the other months: 13 hours on the roads from November to February against 11.5 from May to July. Plan on about 30 km/h once you stop for animals, and start the last drive early enough to reach your camp or the gate before it shuts. SANParks applies a daily quota of day visitors at each gate all year, mostly reached on long weekends and in school holidays: once it is reached, only day visitors with a pre-booked time slot, the first from 05:30, get in, and overnight guests are not counted. The [Kruger guide](south-africa/kruger-national-park) explains the gates, the day-visitor quota and how to choose between a rest camp and a private reserve in each season."
       ],
-      "asOf": "2026-12-01"
+      "asOf": "2026-12-02"
     },
     {
       "title": "Whale season at Hermanus",
@@ -98,7 +98,7 @@
     },
     {
       "q": "When is the malaria risk lowest at Kruger?",
-      "a": "From June to August, when the risk is very low and avoiding bites is the usual advice, although the US CDC recommends tablets for Kruger all year. There is some risk in every month, and from September to May, the high season, tablets are advised for Kruger and the private reserves beside it."
+      "a": "From June to August, when the UK's NaTHNaC rates the risk very low and advises avoiding bites; Germany rates it medium, and the US CDC recommends tablets for Kruger all year. There is some risk in every month, and from September to May, the high season, NaTHNaC advises tablets for Kruger and the private reserves beside it."
     },
     {
       "q": "When is the best time for game viewing in Kruger?",
@@ -328,6 +328,18 @@
       "url": "https://southafrica.net/gl/en/travel/article/dip-your-toes-in-the-golden-mile-durban-s-beaches",
       "supports": "Durban is famous for its beaches and the warm Indian Ocean; protective shark nets, safe-bathing beacons and lifeguards; lovely weather all year round, with the summer months (December to February) most popular.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "SAnews (South African Government News Agency) · Kruger day visitors reminded of gate quotas",
+      "url": "https://www.sanews.gov.za/node/72294",
+      "supports": "SANParks: the day-visitor quota is applied throughout the year, mostly reached on long weekends and in school holidays; once reached only pre-booked day visitors enter; overnight guests are not affected.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "German Federal Foreign Office (Auswärtiges Amt) · Südafrika: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/suedafrikasicherheit/208400",
+      "supports": "Malaria: seasonally medium risk from June to August in the north-east of Limpopo and Mpumalanga, including Kruger National Park and neighbouring parks.",
+      "checkedOn": "2026-12-02"
     }
   ],
   "review": {
