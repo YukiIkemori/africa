@@ -295,3 +295,21 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
   vs its table; and Kruger's 31 November date in source 33 and 47 km vs 46 km for Skukuza–Lower Sabie.
   The translations follow the source where these figures differ.
 - Next language in delivery order: French (`fr`). Independent translation precheck and review are pending.
+
+## Stage: translated (French) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- French (`fr`): all 22 guides and the country page, 4,282 stable IDs. The country description is 158
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include French labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 62 WARNING**. The warnings
+  comprise 39 numeric-form candidates, 17 negation or limitation candidates, and six English-word
+  candidates. `translation_qa.py`: short 0, register 0, other-language 1 (the English title of a cited
+  government page), identical across languages 0 in the French run.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priorities,
+  decimal amounts, times, deadlines and nights, neutral airport-transfer wording, and the restrictions
+  on night travel and park walking and the applicable malaria districts and seasons.
+- Local build and validation passed: 172 pages, 0 indexable, 22 German overlays and 22 French overlays.
+  The country remains hidden. The source queries above also apply to the French translation.
+- Next language in delivery order: Italian (`it`). Independent translation precheck and review are pending.
