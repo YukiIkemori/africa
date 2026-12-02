@@ -453,3 +453,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 348 pages, 0 indexable, and 22 overlays for each of the
   10 translated languages. The country remains hidden. The source queries above also apply to Polish.
 - Next language in delivery order: Portuguese (`pt`). Independent translation precheck and review are pending.
+
+## Stage: translated (Portuguese) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Portuguese (`pt`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  151 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Portuguese labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 67 WARNING**.
+  Warning candidates: 5 English words, 19 negation or limitation, 43 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 7, identical across languages 0 in the Portuguese run. Compared all 19 limitation flags against the source. Other-language candidates are Portuguese with proper names, tariff codes or street addresses. European Portuguese and third-person address passed the forbidden-form search. English source query: the Drakensberg Sani Pass FAQ gives six months for all, while its body attributes 90 days after arrival to UK guidance and six months to Germany and Canada. The translation preserves the qualifications and both values.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 370 pages, 0 indexable, and 22 overlays for each of the
+  11 translated languages. The country remains hidden. The source queries above also apply to Portuguese.
+- Next language in delivery order: Czech (`cs`). Independent translation precheck and review are pending.

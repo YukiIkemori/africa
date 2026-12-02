@@ -1,0 +1,43 @@
+{
+ "title": "Guias de viagem da África do Sul: Cidade do Cabo, Garden Route e Kruger",
+ "description": "Planeie Cidade do Cabo, regiões vinícolas e Garden Route, um safari no Kruger ou ambos. Veja a entrada no país, condução, custos, estações e segurança.",
+ "heading": "África do Sul",
+ "intro": "A maioria das primeiras viagens à África do Sul junta dois lugares muito diferentes: a Cidade do Cabo, com a Montanha da Mesa sobre a cidade e os vales vinícolas a uma hora para o interior, e a savana do Kruger, no nordeste, onde o dia começa à entrada do parque antes do nascer do sol. Um voo doméstico liga os dois em cerca de duas horas. Escolha uma das partes ou ambas e ajuste as noites, o carro de aluguer e a época à sua escolha.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Cidade do Cabo e Cabo Ocidental",
+   "intro": "A Cidade do Cabo, os vales vinícolas de Stellenbosch e Franschhoek, a época das baleias em Hermanus e a viagem pela Garden Route para leste até Knysna e Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Joanesburgo, Kruger e Panorama Route",
+   "intro": "Joanesburgo como ponto de partida, os acampamentos e reservas privadas do Kruger e, pelo caminho, os miradouros sobre o desfiladeiro da Panorama Route."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban e KwaZulu-Natal",
+   "intro": "A marginal e a comida indiana de Durban, e as paredes de basalto e os trilhos pedestres de uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Que lugares pode combinar?",
+   "description": "Escolha entre a região do Cabo, a savana em redor do Kruger e as montanhas de KwaZulu-Natal. Veja onde ficar e o percurso de carro que cada zona exige."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a viagem",
+   "title": "Antes de decidir a viagem",
+   "description": "Informe-se sobre a entrada, o dinheiro, a época, a condução e a segurança e veja quanto custa uma viagem de dez dias para duas pessoas."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Roteiros",
+   "title": "Siga o percurso noite a noite",
+   "description": "Dez dias a partir da Cidade do Cabo pela Garden Route, ou catorze com um voo para o Kruger."
+  }
+ ]
+}
