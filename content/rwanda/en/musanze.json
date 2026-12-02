@@ -27,7 +27,7 @@
   "airport": {
     "iata": "KGL",
     "name": "Kigali International Airport",
-    "address": "Kigali International Airport, Kigali, Rwanda",
+    "address": "Kigali International Airport, Kanombe, Kigali, Rwanda",
     "onward": "Musanze is about 104 km by road from the airport and about 90 km from Nyabugogo bus station in Kigali; take a transfer from the airport or a bus from Nyabugogo.",
     "mode": "gateway"
   },
@@ -35,7 +35,7 @@
     {
       "title": "A market town under the volcanoes",
       "paragraphs": [
-        "Musanze sits in the foothills of the Virunga Massif, on farmland known as Rwanda's potato production hub thanks to its fertile volcanic soil; the local 'Kinigi' variety is named after the village at the park gate. The bus park and the market streets fill the centre, and the jagged ridge of Sabyinyo rises above the rooftops. From there the town runs past the modern vegetable market, the main hospital, the Inshuti Arts Centre and the Gorilla Doctors office to Kizungu, its leafiest residential quarter. Musanze on Foot, a guided five-hour town walk run by Gorilla Highlands Experts, strings these together with visits to tailors, craft workshops and a café.",
+        "Musanze sits in the foothills of the Virunga Massif, on farmland known as Rwanda's potato production hub thanks to its fertile volcanic soil; the local 'Kinigi' variety is named after the village at the park gate. The bus park and the market streets fill the centre, and the jagged ridge of Sabyinyo rises above the rooftops. From there the town runs past the modern vegetable market, the main hospital, the Inshuti Arts Centre and the Gorilla Doctors office to Kizungu, its smartest residential quarter. Musanze on Foot, a guided five-hour town walk run by Gorilla Highlands Experts, strings these together with stops at a tailor, a chocolate workshop, a basket collection and a café.",
         "It is a working town rather than a resort, and that is its appeal as a base. Hotels cost a fraction of the lodges at the park edge, you can walk to dinner, and the bus from Kigali stops in the centre. The evenings are cool: at the Musanze weather station, average lows are 11 to 13°C in every month, so bring a warm layer even in the dry season.",
         "For food shopping, the Musanze Agri Market, still called Kariyeri by long-time residents, was rebuilt by the local government in 2023-2024 as one large hall with paved aisles and signs to each kind of produce. It opens daily from 07:00 to 21:00 and sells fruit and vegetables from across Rwanda, potatoes among them, for cash or Mobile Money. The town's largest market building, GOICO Plaza, was gutted by fire on 10 October 2026: only its ground floor was spared, and many of its traders have moved to other buildings in town, grouped by what they sell."
       ],
@@ -203,7 +203,7 @@
     },
     {
       "name": "Ibishyimbo (beans)",
-      "description": "Beans, cooked as a stew, are one of Rwanda's staple foods along with cassava and plantains, and the plate that comes with most local lunches.",
+      "description": "Beans, cooked as a stew, are one of Rwanda's staple foods along with cassava and plantains.",
       "whereToLook": "Local restaurants in the town centre at lunchtime.",
       "mealPlan": "With ibitoki or rice after a morning trek."
     },
@@ -481,9 +481,9 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Rwanda trip cost guide (AfricaVela) · meal basis",
+      "label": "SipStack · Food menu (Kimironko)",
       "url": "https://sipstackigali.com/food/",
-      "supports": "SipStack, Kimironko: two brochettes with chips and salad RWF 12,000 (meal basis RWF 13,000 with a soda, as in rwanda-trip-cost).",
+      "supports": "Café in Kimironko, Kigali: two brochettes with chips and salad RWF 12,000; the meal basis of RWF 13,000 with a soda is the one used in rwanda-trip-cost.",
       "checkedOn": "2026-12-01"
     }
   ],
