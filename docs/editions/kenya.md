@@ -125,7 +125,8 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 
 ## Translation progress — 2026-12-02
 
-**Stage for completed languages:** `translated`. Branch `codex/kenya-translation`.
+**Stage for completed languages:** `translated`. Branch `codex/kenya-translation`, draft PR
+[#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
 The edition is in translation, with German complete and French next. Independent translation
