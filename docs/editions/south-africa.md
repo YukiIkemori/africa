@@ -436,3 +436,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 326 pages, 0 indexable, and 22 overlays for each of the
   9 translated languages. The country remains hidden. The source queries above also apply to Finnish.
 - Next language in delivery order: Polish (`pl`). Independent translation precheck and review are pending.
+
+## Stage: translated (Polish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Polish (`pl`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Polish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 44 WARNING**.
+  Warning candidates: 5 English words, 19 negation or limitation, 20 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 1, identical across languages 0 in the Polish run. Checked all 19 limitation flags against the source, including township-only visits, post-dark conditions and reduced entry. Numeric notices reflect local forms, repeated shared years and enumerated locations. The language candidate is a Polish budget table with establishment names. Verified priority booking, entry passes, per-person sharing rates, round trips, arrival deadlines, transfers and malaria conditions.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 348 pages, 0 indexable, and 22 overlays for each of the
+  10 translated languages. The country remains hidden. The source queries above also apply to Polish.
+- Next language in delivery order: Portuguese (`pt`). Independent translation precheck and review are pending.
