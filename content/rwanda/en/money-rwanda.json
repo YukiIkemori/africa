@@ -38,8 +38,8 @@
    "title": "What a day costs",
    "paragraphs": [
     "Two numbers dominate any Rwanda budget and neither changes with your choice of hotel. The gorilla permit costs USD 1,500 per person, or USD 1,050 from November to May for visitors who also stay two paid nights in Akagera and/or Nyungwe with one activity there. The discount is applied for online through RDB, as the [gorilla trekking guide](rwanda/gorilla-trekking-rwanda) explains. A driver-guide with a 4x4 costs about USD 350 a day (2024 price), plus about USD 40 a day for the driver's room and meals on a multi-day trip, shared by everyone in the vehicle, so a couple pays half of what a solo traveller does.",
-    "All in, ten days on the circuit with gorillas, Akagera and Nyungwe, two sharing, cost about the following per person per day. The figures cover rooms, meals, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for extras; the international flight is extra. Most of the total is priced in US dollars: permits, park fees, lodges and the vehicle.",
-    "| Season | Budget | Mid-range | Comfort |\n| --- | --- | --- | --- |\n| November to mid-December, March to May | USD 480 | USD 550 | USD 660 |\n| Mid-December to February | USD 490 | USD 570 | USD 720 |\n| June to September | USD 540 | USD 620 | USD 770 |\n| October | USD 530 | USD 600 | USD 710 |",
+    "All in, ten days on the circuit with gorillas, Akagera and Nyungwe, two sharing, cost about the following per person per day. The figures cover rooms, meals in Kigali and at full-board lodges, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for drinks and extras; the international flight is extra. Meals in Musanze and at Nyungwe outside the full-board lodges are not in the total: no restaurant there publishes its prices. Most of the total is priced in US dollars: permits, park fees, lodges and the vehicle.",
+    "| Season | Budget | Mid-range | Comfort |\n| --- | --- | --- | --- |\n| November to mid-December, March to May | USD 470 | USD 550 | USD 660 |\n| Mid-December to February | USD 480 | USD 570 | USD 720 |\n| June to September | USD 530 | USD 620 | USD 770 |\n| October | USD 520 | USD 600 | USD 710 |",
     "From mid-December to February the gorilla permit keeps its USD 1,050 low-season price but lodges charge high-season rates; in October lodges are still on low-season rates but the permit is back to USD 1,500. The [trip-cost guide](rwanda/rwanda-trip-cost) itemises all three levels."
    ],
    "asOf": "2026-12-01"
@@ -278,7 +278,7 @@
  "review": {
   "status": "drafted",
   "notes": [
-   "Per-day season table recomputed from W5's 'trip-cost final (round 2)' block (unchanged on 2 Dec), ten days: low 4,830/5,520/6,560 pp = 480/550/660 a day; June-Sep 5,430/6,190/7,680 = 540/620/770; mid-Dec-Feb = June-Sep minus USD 495 pp (990 for two) = 490/570/720; October = low plus USD 495 pp = 530/600/710; rounded to 10. Internal figures; recheck if trip-cost changes.",
+   "Per-day season table recomputed (2 Dec) from W5's trip-cost totals after the meal ruling (W5 check line in shared-facts; matches rwanda-trip-cost.json), ten days, two sharing: low 4,690/5,520/6,560 pp = 470/550/660 a day; June-Sep 5,280/6,190/7,680 = 530/620/770; mid-Dec-Feb = June-Sep minus USD 495 pp = 480/570/720; October = low plus USD 495 pp = 520/600/710; rounded to 10. Answer box keeps USD 550 / 620 (mid-range unchanged).",
    "No readable Airtel Money page (airtel.co.rw renders by script), so only MTN MoMo is described; Airtel named as the second network from Visit Rwanda's connectivity page.",
    "Note rule uses entry-rwanda's wording (2009 onwards change most easily, Germany; pre-2006 dollars refused, Canada).",
    "Exchange rate from fxrates.bnr.rw behind bnr.rw/exchange-rate (1 Dec 2026: USD 1 = RWF 1,478.27).",
@@ -288,7 +288,7 @@
    "Round 6 (2 Dec): tipping on trip-cost's ten-day basis (8 x USD 10 + 4 guided days x USD 10 = USD 120, plus porters). Visit Rwanda's money page ('tip professional guides and drivers US $10 per day, trekking porters US $2') does not say per party or per person; said once in copy.",
    "MoMo: MTN's MoMo page gives the registered number and free cash-in at agents; no page sets out how a visitor registers, so the copy says to ask for a wallet where the SIM is bought.",
    "No readable KGL page lists an ATM or bureau in arrivals; the copy points to the pre-paid USD 60 transfer instead. ATM towns named only where a page confirms them (Kigali, Musanze: Visit Rwanda).",
-   "Per-day season table and answer-box figures still on W5's 'trip-cost final (round 2)'; trip-cost is being recomputed under the meal ruling and the coordinator will send new figures (item 10 pending)."
+   "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording."
   ]
  },
  "photos": [

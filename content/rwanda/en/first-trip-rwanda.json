@@ -58,8 +58,8 @@
    "title": "What a day costs",
    "paragraphs": [
     "Most of a Rwanda budget is paid in US dollars: permits, park fees, lodges and the vehicle. Rwandan francs (RWF) cover meals in town, drinks, small shops and tips. On 1 December 2026 the National Bank of Rwanda's average rate was about RWF 1,480 to the US dollar.",
-    "The recommended trip is the nine-day circuit plus a last night in Kigali, ten days in all. Two people sharing pay about USD 480 to 660 per person per day all in from November to mid-December and March to May, from budget rooms to comfort lodges, and about USD 540 to 770 from June to September; at mid-range that is about USD 550 a day in the low season and USD 620 in the high season. Those figures cover rooms, meals, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for extras. October costs two people about USD 990 more than the low season, because lodges are still on low rates but the permit is full price, and mid-December to February about USD 990 less than June to September, because the permit stays at USD 1,050 while lodges charge high-season rates. The [trip-cost guide](rwanda/rwanda-trip-cost) itemises all three levels.",
-    "The international flight comes on top: a return economy flight from Brussels to Kigali typically costs about USD 670 to 990 per person. The gorillas-only trip in the [5-day itinerary](rwanda/rwanda-5-days) comes to about USD 3,460 per person all in, two sharing, or about USD 690 a day, because the drive and the permit are spread over fewer days.",
+    "The recommended trip is the nine-day circuit plus a last night in Kigali, ten days in all. Two people sharing pay about USD 470 to 660 per person per day all in from November to mid-December and March to May, from budget rooms to comfort lodges, and about USD 530 to 770 from June to September; at mid-range that is about USD 550 a day in the low season and USD 620 in the high season. Those figures cover rooms, meals in Kigali and at full-board lodges, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for drinks and extras. Meals in Musanze and at Nyungwe outside the full-board lodges are not in the total: no restaurant there publishes its prices. October costs two people about USD 990 more than the low season, because lodges are still on low rates but the permit is full price, and mid-December to February about USD 990 less than June to September, because the permit stays at USD 1,050 while lodges charge high-season rates. The [trip-cost guide](rwanda/rwanda-trip-cost) itemises all three levels.",
+    "The international flight comes on top: a return economy flight from Brussels to Kigali typically costs about USD 650 to 1,000 per person. The gorillas-only trip in the [5-day itinerary](rwanda/rwanda-5-days) comes to about USD 3,450 per person all in, two sharing, or about USD 690 a day, because the drive and the permit are spread over fewer days.",
     "The permit is the one cost you cannot shrink: lodges range from park campsites to rooms costing thousands of dollars a night, but every trekker pays the same RDB price. The [money guide](rwanda/money-rwanda) explains cards, ATMs and mobile money."
    ],
    "asOf": "2026-12-01"
@@ -324,7 +324,7 @@
  "review": {
   "status": "drafted",
   "notes": [
-   "Per-day costs quote rwanda-trip-cost's round-2 final totals (W5 'trip-cost final (round 2)' block in shared-facts, unchanged on 2 Dec: ten days, two sharing, all-in except the flight; low USD 4,830/5,520/6,560 pp, June-Sep 5,430/6,190/7,680 pp). Gorillas-only figure (USD 3,460 pp, about USD 690 a day) from rwanda-5-days; Brussels-Kigali flight USD 670-990 from rwanda-trip-cost (W5, KAYAK route page). Internal figures; recheck if those guides change.",
+   "Per-day costs quote rwanda-trip-cost after the 2 Dec meal ruling (W5 check line in shared-facts): ten days, two sharing, all-in except the flight; low USD 4,690/5,520/6,560 pp (470/550/660 a day), June-Sep 5,280/6,190/7,680 pp (530/620/770 a day). Gorillas-only USD 3,450 pp (6,900 for two, about USD 690 a day) from rwanda-5-days; Brussels-Kigali return USD 650-1,000 pp as in rwanda-trip-cost. Internal figures; recheck if those guides change.",
    "Round 4 (2 Dec): 'cheaper per day' removed; USD 900 permit saving kept. Memorial entry free and 1 h 30-2 h from kgm.rw/know-before-you-go; airport taxi from RURA's taxi tariff (2019 announcement, scan read as image); driver allowance USD 40 from Rwanda Car Rental; yellow fever from TravelHealthPro and NaTHNaC; Volcanoes sentence from Germany (state-registered guides) and Canada (DRC-border section); 'largest lake' cut (unsourced).",
    "Discount rule, refund (75% after a full day without contact) and porter wording read on the RDB portal pages on 1 Dec 2026.",
    "Volcanoes-Nyungwe leg about 310 km = OSRM Kinigi HQ-Huye 220 km + Huye-Uwinka 91 km; OSRM's direct Kinigi-Uwinka route (257 km) goes by the Lake Kivu road and is not used.",
@@ -333,7 +333,8 @@
    "edition_lint flags 'OpenStreetMap' and 'MoMo' in supports as missing spaces: official names, kept.",
    "Region map: spec docs/research/area-maps/regions-rwanda.json (after section 0); areamaps file not built.",
    "Advisory line is the shared brief's wording, once, in the circuit paragraph where it explains the inland route.",
-   "edition_lint --urls: visitakagera.org and visitnyungwe.org home pages return 403 to the URL checker: bot protection, not a dead page."
+   "edition_lint --urls: visitakagera.org and visitnyungwe.org home pages return 403 to the URL checker: bot protection, not a dead page.",
+   "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording."
   ]
  },
  "photos": [
