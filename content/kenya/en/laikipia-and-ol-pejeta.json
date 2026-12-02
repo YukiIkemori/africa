@@ -85,8 +85,8 @@
       "title": "What two nights cost",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "| Two people, two nights | By road, The Stables | Flying in, Sweetwaters Serena |\n|---|---|---|\n| Stay, full board | USD 280 (USD 140 a night) | USD 2,020 (air package, USD 1,010 each, with return flights, transfers and drives) |\n| Conservancy entry, 2 adults for two 24-hour periods at USD 110 | USD 440 | USD 440 |\n| Northern white rhino visit, 2 adults at USD 70 | USD 140 | USD 140 |\n| Night drive, 2 adults at USD 70 (shared, runs once four have booked) | USD 140 | in the package (three day drives and one night drive) |\n| Lion tracking or a bush walk, 2 adults at USD 70 | USD 140 | USD 140 |\n| Driver-guide car, half day on day 1 and full day on day 2, KES 63,000 | about USD 480 | in the package |\n| Private car Nairobi–Nanyuki and back, from USD 37 per person each way | USD 150 | in the package |\n| 10% buffer for drinks, tips, the last stretch to the gate and a SIM | about USD 180 | about USD 270 |\n| **Total for two** | **about USD 1,950** | **about USD 3,010** |\n| London–Nairobi economy return, about USD 730 each (fares for February–March 2027 departures) | USD 1,460 | USD 1,460 |\n| **Total with flights** | **about USD 3,410** | **about USD 4,470** |",
-        "The model is two adults sharing for two nights between 1 October and 20 December 2026, following the plan below. Meals are in both full-board rates, and shillings convert at KES 129.96 to the dollar, the Central Bank of Kenya's indicative rate for 12 November 2026. The London fare is a comparison-site range of about GBP 539 to 568 return for February and March 2027 departures, a later season than the room rates; fares for October to December 2026 were not read. To fly in and still stay at The Stables, swap the USD 150 car for Safarilink's USD 352 return each (USD 704 for two, before taxes), which brings the budget column to about USD 2,560 for two. A third night adds USD 140 at The Stables or USD 590 for two at Serena, plus USD 220 conservancy entry for two; Ngare Ndare's day ticket is KES 4,000 each (about USD 30), plus KES 1,000 for the ranger who leads any walk."
+        "| Two people, two nights | By road, The Stables | Flying in, Sweetwaters Serena |\n|---|---|---|\n| Stay, full board | USD 280 (USD 140 a night) | USD 2,020 (air package, USD 1,010 each, with return flights, transfers and drives) |\n| Conservancy entry, 2 adults for two 24-hour periods at USD 110 | USD 440 | USD 440 |\n| Northern white rhino visit, 2 adults at USD 70 | USD 140 | USD 140 |\n| Night drive, 2 adults at USD 70 (shared, runs once four have booked) | USD 140 | in the package (three day drives and one night drive) |\n| Lion tracking or a bush walk, 2 adults at USD 70 | USD 140 | USD 140 |\n| Driver-guide car, half day on day 1 and full day on day 2, KES 63,000 | about USD 480 | in the package |\n| Private car Nairobi–Nanyuki and back, from USD 37 per person each way | USD 150 | in the package |\n| 10% buffer for drinks, tips, the last stretch to the gate and a SIM | about USD 180 | about USD 270 |\n| **Total for two** | **about USD 1,950** | **about USD 3,010** |\n| London–Nairobi economy return, about USD 710 each (fares for January–February 2027 departures) | USD 1,420 | USD 1,420 |\n| **Total with flights** | **about USD 3,370** | **about USD 4,430** |",
+        "The model is two adults sharing for two nights between 1 October and 20 December 2026, following the plan below. Meals are in both full-board rates, and shillings convert at KES 129.96 to the dollar, the Central Bank of Kenya's indicative rate for 12 November 2026. The London fare is from about GBP 535 return for January and February 2027 departures, about USD 710 at the Central Bank of Kenya's rate of KES 172.72 to the pound, a later season than the room rates; fares for October to December 2026 were not read. To fly in and still stay at The Stables, swap the USD 150 car for Safarilink's USD 352 return each (USD 704 for two, before taxes), which brings the budget column to about USD 2,560 for two. A third night adds USD 140 at The Stables or USD 590 for two at Serena, plus USD 220 conservancy entry for two; Ngare Ndare's day ticket is KES 4,000 each (about USD 30), plus KES 1,000 for the ranger who leads any walk."
       ]
     },
     {
@@ -396,7 +396,7 @@
     {
       "label": "Central Bank of Kenya · Weekly Bulletin, week ending 13 November 2026",
       "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf",
-      "supports": "KES 129.96 per US dollar on 12 November 2026.",
+      "supports": "KES 129.96 per US dollar and KES 172.72 per pound on 12 November 2026.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -484,10 +484,10 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Expedia · Flights from London to Nairobi",
-      "url": "https://www.expedia.co.uk/lp/flights/lon/nbo/london-to-nairobi",
-      "supports": "Comparison-site return fares of about GBP 539 to 568 from London to Nairobi for February and March 2027 departures.",
-      "checkedOn": "2026-12-01"
+      "label": "KAYAK · Flights from London to Nairobi",
+      "url": "https://www.kayak.co.uk/flight-routes/London-LON/Nairobi-Jomo-Kenyatta-Intl-NBO",
+      "supports": "Return deals from GBP 533 to 538 for January and February 2027 departures; Kenya Airways and British Airways fly direct; Kenya Airways Heathrow 17:25 arriving 05:00.",
+      "checkedOn": "2026-12-02"
     },
     {
       "label": "AirKenya Express · Baggage policy",
@@ -510,9 +510,10 @@
       "URL check: krc.co.ke answers 406 and router.project-osrm.org 400 to the lint request (bot protection or an API host, not dead pages).",
       "AirKenya fare not published on a readable page, so the fly-in column uses Serena's air package (airfare included). The Nairobi-Nanyuki private car is a booking-site 'from' price per person; the last 40 minutes to the gate sit in the buffer. Safari Train fare read from the KRC schedule-and-fares sheet (fare matrix cells located by coordinates: Nairobi zone to Nanyuki 400 economy, 1,000 first class; sheet dated March 2025, still linked from the KRC page).",
       "Food box: Antonia's Kitchen (Sept 2026 menu) and The Stables (2026 menu) are the only Ol Pejeta or Nanyuki eateries whose own pages show Kenyan dishes; no Nanyuki eatery page showing githeri, mukimo, sukuma wiki or mandazi could be read, so those are given at place type (hotelis, bakeries in Nanyuki). Java House's 2026 menu lists sukuma wiki and chapati, but its own site gives no Nanyuki branch.",
-      "London-Nairobi fare: Expedia page returns no readable text from here now; the GBP 539-568 range is the edition's shared figure (kenya-trip-cost, kenya-7-days, read 2026-12-01).",
+      "London-Nairobi fare: the Expedia page returns no readable text; the fare is now the edition's settled KAYAK figure, from about GBP 535 = USD 710 pp (kenya-trip-cost r4 FINAL, read 2026-12-02).",
       "Round 3 (fresh editor, 2026-12-02): fee rule from the 2026 Tariff Guide (single entry for day visitors, 24 hours for overnight guests) and the budget follows it; Kicheche-based sentence dropped; Serena package inclusions re-read (night drive option, conservancy entry not listed); both totals recomputed (about USD 1,950 road, 3,010 fly-in; 3,410 and 4,470 with a London flight); day-by-day plan added; safety rewritten by place with the line that none of the four advises against Ol Pejeta; road time led by Ol Pejeta's 220 km / 4-4.5 h; AirKenya return corrected to Nanyuki 12:15-13:10 and airstrips named (Nanyuki Civil, Kamok); Safari Train time and fare added; Baraka's death (16 August 2026) stated from Ol Pejeta's own page; Lewa, Borana, Loisaba and Ngare Ndare given airstrips, a named stay and how they sell, with Ngare Ndare's fee and hours; chimp sanctuary, night drive, equator and Nanyuki described; food box rebuilt; Nyeri rainfall and brief-speak cut.",
-      "r4 correctness fixes (2026-12-02): AirKenya legs stated as published with the timetable's 45-minute routing note; Safarilink Wilson–Nanyuki USD 205/352 before taxes (2026 PDF, read as rendered pages) added with a fly-in-to-Stables variant (about USD 2,560 for two: subtotal 1,773 - 148 + 704 = 2,329, plus 10% = 2,562); AirKenya fare stated as unpublished; London fare season labelled; The Stables cut to two food items; Lewa road time kept at Lewa's own 'four hours' (lewa.org FAQ re-opened), logged in decisions.md."
+      "r4 correctness fixes (2026-12-02): AirKenya legs stated as published with the timetable's 45-minute routing note; Safarilink Wilson–Nanyuki USD 205/352 before taxes (2026 PDF, read as rendered pages) added with a fly-in-to-Stables variant (about USD 2,560 for two: subtotal 1,773 - 148 + 704 = 2,329, plus 10% = 2,562); AirKenya fare stated as unpublished; London fare season labelled; The Stables cut to two food items; Lewa road time kept at Lewa's own 'four hours' (lewa.org FAQ re-opened), logged in decisions.md.",
+      "London fare settled (2026-12-02): London–Nairobi return now 'from about GBP 535, about USD 710' per person (KAYAK route page, Jan–Feb 2027 deals GBP 533–538, re-read 2026-12-02; 535 x 172.72 / 129.96 = 711, CBK 12 Nov 2026), as kenya-trip-cost r4 FINAL; the Expedia source (bot wall since 2026-12-01) is replaced by the KAYAK entry. Totals with flights: road 1,950 + 1,420 = 3,370, fly-in 3,010 + 1,420 = 4,430 (were 3,410 / 4,470)."
     ]
   },
   "photos": [
