@@ -130,7 +130,7 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
 German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål, Finnish,
-Polish, European Portuguese and Czech are complete. Hungarian is in progress.
+Polish, European Portuguese, Czech and Hungarian are complete. Romanian is in progress.
 Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -147,8 +147,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | pl | 22/22 | 23/23 | 0 | 0 | 59 | 0 / 0 / 2 |
 | pt | 22/22 | 23/23 | 0 | 0 | 49 | 0 / 0 / 18 |
 | cs | 22/22 | 23/23 | 0 | 0 | 112 | 0 / 5 / 3 |
+| hu | 22/22 | 23/23 | 0 | 0 | 64 | 0 / 554 / 2 |
 
-Pending after Czech: `hu ro`. The whole-edition search for the ten
+Pending after Hungarian: `ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -246,6 +247,14 @@ on English words in official names. The five register flags are third-person or 
 pronouns. The other-language candidates are two quoted English titles and a Czech driving-distance
 source note. Joint QA had the same three shared Scandinavian strings. Local build and validation
 passed with 414 pages and 0 indexable.
+
+Hungarian: all 4,211 stable IDs applied. The country description is 168 characters and the three
+section descriptions are 119, 124 and 79. The 64 checker warnings cover 31 preserved negations or
+restrictions, 28 numeric flags (written-out quantities, centuries and date patterns), and five hits
+on English words in official names. The register scan flagged 554 candidates, including abbreviations
+such as USD, English names and third-person verbs. A direct search for informal address and for
+`kétágyas` had zero hits after fixes. Both other-language candidates are quoted English source titles.
+Local build and validation passed with 436 pages and 0 indexable.
 
 ### English source issues found while translating
 

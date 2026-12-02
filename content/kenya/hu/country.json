@@ -1,0 +1,53 @@
+{
+ "title": "Kenyai útikalauzok: Maasai Mara, Amboseli, Nairobi és a tengerpart",
+ "description": "Tervezzen szafarit a Maasai Marában, Amboseliben vagy Laikipiában, majd pihenjen Dianiban vagy Watamuban. Nézze meg az eTA-t, a parkdíjakat, a költségeket és az idényt.",
+ "heading": "Kenya",
+ "intro": "Az első kenyai út általában Nairobiban kezdődik, és a Maasai Mara füves síkságain folytatódik, ahol napkelte előtt indul a szafari. Amboseliben elefántokat láthat a Kilimandzsáró tövében, Laikipiában és Samburuban pedig a szárazabb északi tájat ismerheti meg. Rövid repülőúttal kelet felé a szavannáról az Indiai-óceánhoz jut, Dianiba vagy Watamuba. Válassza ki először a parkokat, majd igazítsa hozzájuk az időpontot, a járatokat és az éjszakákat.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "A főváros és az ország kapuja: nemzeti park a város szélén, elefántárvaház, Giraffe Centre és a szafarijáratokat kiszolgáló Wilson repülőtér."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara és a Nagy-hasadékvölgy",
+   "intro": "A Maasai Mara nyílt síkságai és magánrezervátumai, a Naivasha édesvizű tava és a Hell’s Gate szurdokának gyalogtúrái."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Mocsarak, poros síkságok és nagy elefántcsordák a Kilimandzsáró lábánál, a tanzániai határ közelében."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta és Samburu",
+   "intro": "A Kenya-hegy alatti Laikipia-fennsík rezervátumai és az Ewaso Ng’iro folyó menti száraz északi rezervátumok."
+  },
+  {
+   "slug": "coast",
+   "name": "A tengerpart",
+   "intro": "Fehér homok, korallzátonyok és szuahéli ételek Dianiban, Mombasától délre, és Watamuban, Malinditól délre."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Mely parkokat és strandokat érdemes összekötni?",
+   "description": "Válasszon Mara, Amboseli, Laikipia és Samburu közül, és döntse el, eltölt-e néhány éjszakát a tengerparton az út végén."
+  },
+  {
+   "slug": "planning",
+   "name": "Tervezze meg az utat",
+   "title": "Mielőtt lefoglalja az utat",
+   "description": "Tudnivalók az eTA-ról, a parkdíjakról, az esőkről, a közlekedésről és a kétszemélyes szafari és tengerparti út költségeiről."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Kövesse az útvonalat éjszakáról éjszakára",
+   "description": "Hét nap szafarin Nairobiból, vagy tíz nap három éjszakával Diani tengerpartján."
+  }
+ ]
+}
