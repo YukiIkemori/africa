@@ -129,8 +129,8 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål, Finnish
-Polish and European Portuguese are complete. Czech is in progress.
+German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål, Finnish,
+Polish, European Portuguese and Czech are complete. Hungarian is in progress.
 Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -146,8 +146,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | fi | 22/22 | 23/23 | 0 | 0 | 60 | 0 / 0 / 2 |
 | pl | 22/22 | 23/23 | 0 | 0 | 59 | 0 / 0 / 2 |
 | pt | 22/22 | 23/23 | 0 | 0 | 49 | 0 / 0 / 18 |
+| cs | 22/22 | 23/23 | 0 | 0 | 112 | 0 / 5 / 3 |
 
-Pending after European Portuguese: `cs hu ro`. The whole-edition search for the ten
+Pending after Czech: `hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -237,6 +238,14 @@ English words in official names. The 18 other-language candidates are European P
 text or quoted English source titles. The search for the disallowed second-person register and
 Brazilian forms had zero hits. Joint QA retained the same three shared Scandinavian strings.
 Local build and validation passed with 392 pages and 0 indexable.
+
+Czech: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 116, 100 and 77. The 112 checker warnings cover 87 preserved negations
+or restrictions, 20 numeric flags (century and decade patterns and repeated years), and five hits
+on English words in official names. The five register flags are third-person or demonstrative
+pronouns. The other-language candidates are two quoted English titles and a Czech driving-distance
+source note. Joint QA had the same three shared Scandinavian strings. Local build and validation
+passed with 414 pages and 0 indexable.
 
 ### English source issues found while translating
 
