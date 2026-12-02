@@ -4,13 +4,13 @@
  "region": "",
  "name": "South African food",
  "title": "South African food: the braai, Cape Malay bobotie, bunny chow and wine",
- "description": "How a braai works, Cape Malay bobotie in Bo-Kaap, Cape fish and oysters, bunny chow and kota, what a meal costs, and which Cape wines to taste.",
+ "description": "The braai, springbok and ostrich, Cape Malay bobotie, Cape fish and oysters, bunny chow and kota, what a meal costs, and which Cape wines to taste.",
  "intro": "South African food is easiest to understand through a few tables. At a braai, meat goes on the open fire and everyone gathers round it. In Cape Town's Bo-Kaap, the Cape Malay kitchen turns spice, dried fruit and slow cooking into bobotie and bredie. On the coast, snoek, hake and oysters come straight off the boats, and in Durban a curry comes packed into a hollowed loaf of bread. Add biltong for the road, malva pudding for dessert and a glass of pinotage or chenin blanc, and you have most of what a first trip will put on your plate.",
- "answer": "Eat Cape Malay food in Bo-Kaap, fish and chips at a Cape harbour, a bunny chow in Durban and boerewors from a braai, and taste pinotage or chenin blanc in the Winelands. Book Bo-Kaap Kombuis in Cape Town first, because it asks for bookings: bobotie there costs ZAR 195. An ordinary sit-down lunch in Cape Town runs from about ZAR 110 on a budget to about ZAR 280 at the upper end, and a guided tasting at Spier near Stellenbosch costs ZAR 105 per person.",
+ "answer": "Eat Cape Malay food in Bo-Kaap, fish and chips at a Cape harbour, a bunny chow in Durban and boerewors from a braai, and taste pinotage or chenin blanc in the Winelands. Book Bo-Kaap Kombuis in Cape Town first, because it asks for bookings: bobotie there costs ZAR 195. An ordinary sit-down lunch in Cape Town runs from about ZAR 110 on a budget to about ZAR 280 at the upper end, a quarter mutton bunny at Kebabish in Durban costs ZAR 135, and a guided tasting at Spier near Stellenbosch costs ZAR 105 per person.",
  "duration": "One Cape Malay meal, one braai and one winery tasting on a first trip",
  "base": "Cape Town and the Winelands, with Durban for curry",
  "season": "All year; outdoor braai lunches at wine estates run on fair-weather days.",
- "searchIntent": "Understand South African food before a trip: the braai, Cape Malay dishes, Cape seafood, bunny chow and other street food, what meals cost, rooibos and which wines to taste.",
+ "searchIntent": "Understand South African food before a trip: the braai, game meat, Cape Malay dishes, Cape seafood, bunny chow and other street food, what meals cost, rooibos and which wines to taste.",
  "keywords": [
   "South African food",
   "bobotie",
@@ -24,15 +24,24 @@
    "title": "How a braai works",
    "paragraphs": [
     "The braai, or braaivleis, is South Africa's barbecue and its most famous meal: a social gathering around a wood or charcoal fire, where the cooks grill boerewors, steak and sosaties while salads and pap en sous wait on the table. Boerewors is a coiled farm sausage, usually beef and pork, spiced with coriander, nutmeg or cloves; sosaties are small chunks of marinated meat on skewers; pap en sous is stiff maize porridge with a tomato and onion relish. If you are handed a boerie roll, it is boerewors in a long bread roll with a spoonful of that relish.",
-    "A slower relative of the braai is potjiekos, pot food: meat and vegetables layered and simmered in a cast-iron pot over the coals for hours. One easy place to try braai food as a visitor is a wine estate: at Spier near Stellenbosch, a pop-up Bubbles & Braai on the werf serves Karoo lamb, burgers and boerewors off the open fire on fair-weather days.",
+    "A slower relative of the braai is potjiekos, pot food: meat and vegetables layered and simmered in a cast-iron pot over the coals for hours; Oude Werf in Stellenbosch lists an ostrich neck potjie with tomato bredie at ZAR 235. One easy place to try braai food as a visitor is a wine estate: at Spier near Stellenbosch, the Bubbles & Braai pop-up on the werf cooks over an open fire on fair-weather days, with a boerewors roll and all the trimmings for ZAR 65 and spit-braaied Karoo lamb in a bun for ZAR 160.",
     "In the townships, the same idea is called shisa nyama, literally burnt meat in Zulu: at many, you choose your meat at a butcher's counter and it is grilled for you, served with pap and chakalaka, a spicy relish of tomato, carrot and beans. Eat it on a guided township tour, for example in Soweto, rather than on your own: Germany and Canada both advise visiting townships only on an organised tour with a reputable local guide, and our [health and safety guide](south-africa/health-and-safety-south-africa) explains where to go with one."
    ],
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
+  },
+  {
+   "title": "Springbok, ostrich and Karoo lamb",
+   "asOf": "2026-12-02",
+   "paragraphs": [
+    "Steakhouses and estate restaurants grill game as well as beef, and one game dinner is worth fitting into a first trip. The Hussar Grill in Hermanus lists a 250 g ostrich fillet and a 250 g game steak, whose cut depends on the hunt, at ZAR 260 each, with a cured springbok carpaccio among the starters for ZAR 136; in Stellenbosch, Oude Werf grills a springbok steak with spiced beetroot for ZAR 240.",
+    "In Johannesburg, the place for a sit-down dinner of game and lamb is The Butcher Shop & Grill on Nelson Mandela Square in Sandton, where you can pick your cut at the butchery counter: an ostrich fillet costs ZAR 270, the game of the day ZAR 280 and a carpaccio of springbok or kudu ZAR 150. Its lamb dishes include a lamb curry in a Cape Malay curry base (ZAR 335) and izimbambo zemvu, grilled salted lamb ribs (ZAR 480).",
+    "Menus name Karoo lamb, from the dry interior plateau, by its origin. Besides Spier's spit-braaied lamb, The Fat Fish in Plettenberg Bay makes a fragrant, spicy Karoo lamb bredie with jeera rice and sambals (ZAR 265)."
+   ]
   },
   {
    "title": "Ordering a Cape Malay meal in Bo-Kaap",
    "paragraphs": [
-    "Cape Malay cooking began with the enslaved people brought to the Cape by the Dutch from the 1600s, most of them from present-day Indonesia, Malaysia and India. It is the food of a Muslim community, and it balances sweet, sour and spice: sultanas in yellow rice, tamarind in a fish curry, and paprika where a recipe once called for more chilli. Bobotie, spiced minced meat with raisins baked under an egg custard, came from Malay cooks and is now one of South Africa's most popular meat dishes. A bredie is a long-stewed dish of meat, usually lamb, with one main vegetable, such as tomato, cabbage or green beans, scented with cardamom, cloves and cinnamon. Denningvleis is braised lamb with cloves, nutmeg and vinegar.",
+    "Cape Malay cooking began with the enslaved people brought to the Cape by the Dutch from the 1600s, most of them from present-day Indonesia, Malaysia and India. It is the food of a Muslim community, and it balances sweet, sour and spice: sultanas in yellow rice and tamarind in a fish curry. Bobotie, spiced minced meat with raisins baked under an egg custard, came from Malay cooks and is now one of South Africa's most popular meat dishes. A bredie is a long-stewed dish of meat, usually lamb, with one main vegetable, such as tomato, cabbage or green beans, scented with cardamom, cloves and cinnamon. Denningvleis is braised lamb with cloves, nutmeg and vinegar.",
     "Bo-Kaap, the old Muslim quarter on the slope of Signal Hill in [Cape Town](south-africa/cape-town), is the place to eat it. At Bo-Kaap Kombuis on August Street, bobotie (spelt boboti on the menu) costs ZAR 195, served with rice, vegetables and sambals, and the menu also lists a beef tomato bredie (ZAR 175), denningvleis (ZAR 195) and tasting platters of three dishes from ZAR 210; the restaurant asks you to book. On the streets around it, residents sometimes set out tables of snacks for passers-by, with koesisters: the Cape Malay koesister is dough deep-fried until brown, steeped in sugary syrup, dusted with coconut and served hot. It is a different sweet from the koeksister, a plaited pastry drenched in cold syrup. If no table is out, Bo-Kaap Kombuis serves a koesister platter and rooibos tea.",
     "For several tastes in one stop, go to the Oranjezicht City Farm Market at the corner of Granger Bay Boulevard and Dock Road at the V&A Waterfront, Cape Town's largest farmers' market: over 40 local farmers and about 80 artisan food traders sell there, and 8,000 to 12,000 people come each weekend. It trades on Saturdays from 08:00 to 14:30, Sundays from 08:30 to 14:30 and Wednesday evenings from 16:00 to 21:30 (no night market in June and July)."
    ],
@@ -49,28 +58,28 @@
   {
    "title": "Bunny chow, kota, mogodu and biltong",
    "paragraphs": [
-    "Durban's contribution is the bunny chow: a quarter or half loaf of white bread hollowed out and filled with mutton, lamb or bean curry, with the scooped-out bread on top for dipping. For mutton or broad bean bunnies, go to the Bunny Bar at Hollywood Bets in Springfield Park, or to Cane Cutters in Glenwood, where queues are common; in the Valley of a Thousand Hills, PheZulu's Nguni Cafe lists a beef or chicken bunny at ZAR 150 and mutton at ZAR 160, served with sambals. The curry may be mild, medium or hot; start mild, because your idea of hot may be quite different from that of cooks who eat chilli every day. It is eaten with the hands, starting with the bread lid. Durban's Indian kitchens also make samoosas, deep-fried triangles of pastry filled with mince, potato, sweetcorn and cheese or spinach. For a sit-down curry, The Oyster Box's curry buffet in Umhlanga costs ZAR 495 per adult, served every evening (book ahead), and our [Durban guide](south-africa/durban) covers where else to eat in the city.",
+    "Durban's contribution is the bunny chow: a quarter or half loaf of white bread hollowed out and filled with mutton, lamb or bean curry, with the scooped-out bread on top for dipping. Kebabish, a halaal Indian restaurant with branches on Florida Road in Morningside and at North Beach (Summer Square, Sol Harris Crescent), the beachfront end of the city, lists a quarter mutton bunny at ZAR 135 and a half at ZAR 190. The Bunny Bar at Hollywood Bets in Springfield Park is known for mutton and broad bean bunnies, and Cane Cutters in Glenwood draws queues; on a day out in the Valley of a Thousand Hills, PheZulu's Nguni Cafe lists a beef or chicken bunny at ZAR 150 and mutton at ZAR 160, served with sambals. The curry may be mild, medium or hot; start mild, because your idea of hot may be quite different from that of cooks who eat chilli every day. It is eaten with the hands, starting with the bread lid. Durban's Indian kitchens also make samoosas, deep-fried triangles of pastry filled with mince, potato, sweetcorn and cheese or spinach. For a sit-down curry, The Oyster Box's curry buffet in Umhlanga costs ZAR 495 per adult, served every evening (book ahead), and our [Durban guide](south-africa/durban) covers where else to eat in the city.",
     "Two more bread-and-chips meals belong to other cities. In Cape Town, the Gatsby is a foot-long sandwich packed with hot chips, sauce and fillings, an icon of the city's fast-food outlets. In Soweto, the kota is a quarter loaf stuffed with meat and cheese, the township's favourite street food; try it on a guided walk such as Lebo's Soweto three-hour tour from Orlando West (ZAR 680 with lunch and local snacks).",
     "Township home cooking is built on maize: pap, samp and steamed bread. Umngqusho is crushed mielies, or maize kernels, cooked with beans, and mogodu is tripe, slow-cooked and usually seasoned with little more than salt, then eaten with pap, samp or steamed bread. Sakhumzi's buffet menu lists both, beside chakalaka, roast chicken and malva pudding with custard, and its buffet on Vilakazi Street in Soweto costs ZAR 270 per person for two hours between 11:00 and 21:00.",
-    "Biltong, dried and spiced beef, and droëwors, dried sausage, were the durable, portable food of the Afrikaans-speaking settlers who trekked away from the Cape Colony in the 1830s and 1840s, together with beskuit, the dried rusks still sold everywhere. In the Winelands, Grande Provence in Franschhoek pairs biltong and droëwors with its wines for ZAR 230. You are also likely to be offered vetkoek, also called magwinya or fat cakes: a deep-fried dough ball eaten plain, sweet with jam or filled with mince, a breakfast favourite on Johannesburg's streets."
+    "Biltong, dried and spiced beef, and droëwors, dried sausage, were the durable, portable food of the Afrikaans-speaking settlers who trekked away from the Cape Colony in the 1830s and 1840s, together with beskuit, the dried rusks still sold everywhere. In the Winelands, Grande Provence in Franschhoek pairs biltong and droëwors with its wines for ZAR 230. You are also likely to be offered vetkoek, also called magwinya or fat cakes: a deep-fried dough ball eaten plain, sweet with jam or filled with mince, a breakfast favourite on Johannesburg's streets. To try it at a table, Paputzis, a café on 4th Avenue in Linden, Randburg, serves savoury mince vetkoek at breakfast for ZAR 75."
    ],
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "title": "Malva pudding, milk tart and rooibos",
    "paragraphs": [
-    "The two classic desserts are malva pudding, a cake with a rich syrup poured over it, and melktert, milk tart, a custard of milk and eggs set in a biscuit base. At Bo-Kaap Kombuis malva pudding comes with hot custard or ice cream for ZAR 85.",
+    "The two classic desserts are malva pudding, a cake with a rich syrup poured over it, and melktert, milk tart, a custard of milk and eggs set in a biscuit base. At Bo-Kaap Kombuis malva pudding comes with hot custard or ice cream for ZAR 85. For milk tart, the Dos-Tea Café at Hyatt House Sandton in Johannesburg sells a milk tart for ZAR 20, beside a ginger koeksister for ZAR 30.",
     "To drink with them, order rooibos, the red bush tea (ZAR 28 at Bo-Kaap Kombuis). Rooibos is a fynbos plant native to the Cederberg mountains north of Cape Town, and it was the first African food to receive Protected Designation of Origin status in the European Union."
    ],
-   "asOf": "2026-12-01"
+   "asOf": "2026-12-02"
   },
   {
    "title": "What a meal costs",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "paragraphs": [
-    "Budget for meals by town and level. These per-person figures, before drinks and tip, come from current menus: Our Local, Tannin and Pigalle in Cape Town, Oude Werf and Post & Pepper in Stellenbosch, The French Connection Bistro in Franschhoek, the Hussar Grill and The Marine Hotel in Hermanus, Drydock and the Knysna Oyster Company in Knysna, PheZulu's Nguni Cafe and The Oyster Box near Durban, and Sakhumzi in Soweto. Our [trip-cost guide](south-africa/south-africa-trip-cost) adds them up for a whole trip.",
-    "| One meal, per person (ZAR) | Budget | Mid-range | Upper |\n|---|---:|---:|---:|\n| Cape Town lunch | 110 | 165 | 280 |\n| Cape Town dinner | 160 | 320 | 540 |\n| Stellenbosch lunch | 95 | 140 | 240 |\n| Stellenbosch dinner | 140 | 240 | 430 |\n| Franschhoek lunch | 155 | 195 | 285 |\n| Hermanus lunch | 124 | 155 | 255 |\n| Knysna lunch | 135 | 178 | 260 |\n| Knysna dinner | 178 | 295 | 520 |\n| Durban area, curry meal | about 120 | about 160 | about 500 |\n| Soweto lunch | about 140 | about 270 | – |",
-    "The town figures are averages of the named menus at each level, the same figures the trip-cost guide adds up. In the Durban row, the budget meal is phutu, chakalaka and boerewors at the Nguni Cafe (ZAR 120), the mid-range one its mutton bunny (ZAR 160) and the upper one The Oyster Box's curry buffet (ZAR 495). In Soweto, a main with pap or rice at Sakhumzi's Phefeni branch costs ZAR 108 to ZAR 165, and the Vilakazi Street buffet ZAR 270.",
+    "Budget for meals by town and level. These per-person figures, before drinks and tip, come from current menus: Our Local, Tannin and Pigalle in Cape Town, Oude Werf and Post & Pepper in Stellenbosch, The French Connection Bistro in Franschhoek, the Hussar Grill and The Marine Hotel in Hermanus, Drydock and the Knysna Oyster Company in Knysna, Kebabish and The Oyster Box in Durban, and Sakhumzi in Soweto. Our [trip-cost guide](south-africa/south-africa-trip-cost) adds them up for a whole trip.",
+    "| One meal, per person (ZAR) | Budget | Mid-range | Upper |\n|---|---:|---:|---:|\n| Cape Town lunch | 110 | 165 | 280 |\n| Cape Town dinner | 160 | 320 | 540 |\n| Stellenbosch lunch | 95 | 140 | 240 |\n| Stellenbosch dinner | 140 | 240 | 430 |\n| Franschhoek lunch | 155 | 195 | 285 |\n| Hermanus lunch | 124 | 155 | 255 |\n| Knysna lunch | 135 | 178 | 260 |\n| Knysna dinner | 178 | 295 | 520 |\n| Durban curry meal | 135 | 190 | 495 |\n| Soweto lunch | 142 | 270 | – |",
+    "The town figures are averages of the named menus at each level, the same figures the trip-cost guide adds up. The Durban row is single dishes: a quarter and a half mutton bunny at Kebabish (ZAR 135 and ZAR 190) and The Oyster Box's curry buffet (ZAR 495). In Soweto, the budget figure is the average of the four mains with pap or rice at Sakhumzi's Phefeni branch (ZAR 108 to ZAR 165), and the mid-range one the Vilakazi Street buffet (ZAR 270).",
     "Drinks come on top: at Bo-Kaap Kombuis a soft drink costs ZAR 26 and a cappuccino ZAR 38. In restaurants, a tip of 10 to 20 percent of the bill is usual; for cash and cards, see our [money guide](south-africa/money-south-africa)."
    ]
   },
@@ -89,12 +98,16 @@
    "a": "A Cape Malay dish of spiced minced meat with raisins, baked under an egg custard and served with rice. Bo-Kaap Kombuis in Cape Town lists it at ZAR 195."
   },
   {
+   "q": "Where can I try springbok or ostrich?",
+   "a": "At a steakhouse: the Hussar Grill in Hermanus lists ostrich fillet and a game steak at ZAR 260 each, and The Butcher Shop & Grill on Nelson Mandela Square in Sandton lists ostrich fillet at ZAR 270."
+  },
+  {
    "q": "Where should I eat a bunny chow?",
-   "a": "In Durban, where it comes from: the Bunny Bar at Hollywood Bets in Springfield Park or Cane Cutters in Glenwood; in the Valley of a Thousand Hills, PheZulu's Nguni Cafe lists beef or chicken at ZAR 150 and mutton at ZAR 160. It is a quarter or half loaf filled with mutton, lamb or bean curry; ask for mild if you are not used to chilli."
+   "a": "In Durban, where it comes from: Kebabish on Florida Road or at North Beach lists a quarter mutton bunny at ZAR 135 and a half at ZAR 190; the Bunny Bar at Hollywood Bets in Springfield Park and Cane Cutters in Glenwood are the other city names, and PheZulu's Nguni Cafe in the Valley of a Thousand Hills charges ZAR 150 to ZAR 160. Ask for mild if you are not used to chilli."
   },
   {
    "q": "Can I visit a shisa nyama in a township?",
-   "a": "Yes, on a guided township tour, such as one in Soweto. Germany and Canada advise visiting townships only on an organised tour with a reputable local guide."
+   "a": "Yes, as part of a guided township tour, such as Lebo's three-hour walk in Soweto (ZAR 680 with lunch); the braai section above explains why."
   },
   {
    "q": "How much does a meal cost in Cape Town?",
@@ -122,7 +135,7 @@
   "health-and-safety-south-africa"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "sources": [
   {
    "label": "South African Tourism, South African food slang",
@@ -181,8 +194,8 @@
   {
    "label": "Spier, food",
    "url": "https://www.spier.co.za/food/",
-   "supports": "Bubbles & Braai on the werf on fair-weather days with Karoo lamb, burgers and boeries.",
-   "checkedOn": "2026-12-01"
+   "supports": "Bubbles & Braai pop-up on the werf, open on fair-weather days, serving Karoo lamb, burgers and boeries off the open fire.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Spier, wine tasting",
@@ -265,8 +278,8 @@
   {
    "label": "Oude Werf, Stellenbosch: menu on Dineplan",
    "url": "https://account.dineplan.com/menu/7vf8rPTX/3459",
-   "supports": "Sandwiches R95, burgers R140, mains up to R265.",
-   "checkedOn": "2026-12-01"
+   "supports": "Sandwiches R95, burgers R140, mains up to R265; grilled springbok steak with spiced beetroot, fried polenta and Cape onion salad R240; ostrich neck potjie with tomato bredie R235 (menu last updated by the venue on 14 May 2024).",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "Post & Pepper, Stellenbosch: menu on Dineplan",
@@ -331,8 +344,8 @@
   {
    "label": "Hussar Grill, Hermanus: menu on Dineplan",
    "url": "https://account.dineplan.com/menu/7swWRYMJ/5901",
-   "supports": "Cajun chicken and corn salad ZAR 124; Hussar burger from ZAR 155.",
-   "checkedOn": "2026-12-01"
+   "supports": "Menu updated by the venue on 19 January 2026: Cajun chicken and corn salad ZAR 124; Hussar burger from ZAR 155; cured springbok loin carpaccio ZAR 136; 250 g game steak (today's cuts subject to hunt) ZAR 260; 250 g grilled ostrich fillet ZAR 260; traditional boerewors, flame-grilled, ZAR 85.",
+   "checkedOn": "2026-12-02"
   },
   {
    "label": "The Marine Hotel, Hermanus: menu on Dineplan",
@@ -375,6 +388,60 @@
    "url": "https://www.timeout.com/johannesburg/things-to-do/guide-to-johannesburg-local-street-food",
    "supports": "Pap, samp or steamed bread with most dishes; mogodu (tripe) slow-cooked, mostly seasoned only with salt, eaten with maize meal, samp or steamed bread; vetkoek, magwinya or fat cakes, a popular breakfast on Johannesburg's streets, plain or with polony, atchaar or mince.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Spier, Bubbles & Braai food menu (2025)",
+   "url": "https://www.spier.co.za/wp-content/uploads/2025/08/BUBBLES-BRAAI-2025-Food-Menu.pdf",
+   "supports": "Farmer Angus boerewors roll with all the trimmings R65; spit-braai Karoo lamb with hummus and tzatziki on a vadas burger bun R160; orders placed at Bubbles & Braai.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Kebabish Halaal Indian Restaurant, mutton bunny chow",
+   "url": "https://kebabish.co.za/menu/dishes/mutton-bunny-chow/",
+   "supports": "Quarter mutton bunny R135, half mutton bunny R190; branches on Florida Road, at North Beach and in Overport; dine in, takeaway and delivery.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Kebabish Halaal Indian Restaurant",
+   "url": "https://kebabish.co.za/",
+   "supports": "Three Durban branches: Florida Road (49 Florida Road, Morningside); North Beach, Sol Harris Crescent, near Pick n Pay in Summer Square; Overport.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "The Butcher Shop & Grill, Sandton: menu",
+   "url": "https://thebutchershop.co.za/menu/johannesburg/",
+   "supports": "Steakhouse and butchery at Nelson Mandela Square, Sandton, since 1994; guests may choose their cut at the butcher's counter; menu includes game carpaccio of springbok or kudu, izimbambo zemvu, lamb curry in a Cape Malay curry base, ostrich fillet and game of the day; prices are a guide and include VAT.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "The Butcher Shop & Grill, printable menu (PDF, June 2025)",
+   "url": "https://thebutchershop.co.za/wp-content/themes/butchershop/assets/images/menu/main-menu.pdf",
+   "supports": "Game carpaccio (springbok or kudu loin) R150; lamb curry, lamb on the bone in a Cape Malay curry base, R335; izimbambo zemvu, a traditional South African dish of grilled salted lamb ribs, R480; ostrich fillet R270; game of the day R280.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "The Fat Fish Plettenberg Bay: menu on Dineplan",
+   "url": "https://account.dineplan.com/menu/nJTqWVR5/4701",
+   "supports": "Karoo lamb bredie, a fragrant and spicy tomato-based South African classic, with garlic jeera rice and sambals, R265 (sample menu updated by the venue 22 July 2026).",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Paputzis, Linden: menu on Dineplan",
+   "url": "https://account.dineplan.com/menu/60B5zkwC/6575",
+   "supports": "Breakfast: savoury mince vetkoek R75 (menu updated by the venue on 14 May 2026).",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Paputzis on Dineplan",
+   "url": "https://www.dineplan.com/restaurants/paputzis",
+   "supports": "Coffee shop in Linden, Randburg, since 1997; 69 4th Ave.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Hyatt House Sandton, Dos-Tea Café patisserie menu",
+   "url": "https://hyattrestaurants.com/en/johannesburg/restaurant/the-medley/menu/0b933b64-9730-473e-aee3-f3a914b4a785",
+   "supports": "Dos-Tea Café, Hyatt House Sandton, 125 Ann Crescent, Simba, Sandton: milk tart ZAR 20; classic South African ginger koeksister ZAR 30.",
+   "checkedOn": "2026-12-02"
   }
  ],
  "review": {
@@ -390,7 +457,8 @@
    "The Bunny Bar and Cane Cutters are named, as in durban, from South African Tourism's Durban restaurant article (no readable own pages) and attributed in the text. No Durban menu prices could be read, so the meal-cost table has no Durban row; Johannesburg gets Sakhumzi's buffet price instead. Kalky's publishes no prices.",
    "Second blind score 8.0 (2026-12-01); fixed: bunny chow places named as in durban (body, food box, FAQ), kota tied to a named Soweto tour and Sakhumzi's buffet, koesister and rooibos tied to Bo-Kaap Kombuis, biltong history reworded to what the source states, section 0 asOf filled.",
    "Fix round r3 (2026-12-01): township advice now cites Germany and Canada (organised tours with a local guide), which match the advice, instead of France's Cape Flats line (body once, FAQ once); answer names Bo-Kaap Kombuis as the booking to make first; Bo-Kaap Kombuis bredie, denningvleis, platter, rooibos and drink prices from its menu PDF; meal table gains the Hermanus and Knysna rows of south-africa-trip-cost (same figures, Hussar Grill and Marine Hotel sources added); drinks line from Bo-Kaap Kombuis (no cited menu lists wine or beer prices); Oranjezicht City Farm Market added; repeated snoek sentence and the body repeat of Spier's ZAR 105 cut. Still open: no Durban bunny chow price or Durban meal row (Cane Cutters and the Bunny Bar publish no prices; only delivery-platform listings found).",
-   "Fix round r4 (2026-12-01): bunny chow prices from PheZulu's Nguni Cafe (ZAR 150/160) and The Oyster Box curry buffet (ZAR 495), worded as in durban; 'South African Tourism points to' rewritten as a plain recommendation; new township home-cooking paragraph (umngqusho, mogodu, samp, steamed bread) with Sakhumzi's buffet menu (the buffet-menu PDF prints R350, which matches Sakhumzi's Zoolake branch; the Vilakazi Street ZAR 270 comes from the home page, and the dishes are assumed common to both buffets); vetkoek also called magwinya (Time Out, secondary, as in johannesburg); meal table keeps south-africa-trip-cost's exact figures, now without 'about' and described as averages of the named menus (coordinator, r4 follow-up), and gains Durban-area and Soweto rows (Phefeni menu is an undated scan); Oranjezicht market described from its market page. Malva pudding and milk tart get no extra description: no official page found with more than South African Tourism's one line."
+   "Fix round r4 (2026-12-01): bunny chow prices from PheZulu's Nguni Cafe (ZAR 150/160) and The Oyster Box curry buffet (ZAR 495), worded as in durban; 'South African Tourism points to' rewritten as a plain recommendation; new township home-cooking paragraph (umngqusho, mogodu, samp, steamed bread) with Sakhumzi's buffet menu (the buffet-menu PDF prints R350, which matches Sakhumzi's Zoolake branch; the Vilakazi Street ZAR 270 comes from the home page, and the dishes are assumed common to both buffets); vetkoek also called magwinya (Time Out, secondary, as in johannesburg); meal table keeps south-africa-trip-cost's exact figures, now without 'about' and described as averages of the named menus (coordinator, r4 follow-up), and gains Durban-area and Soweto rows (Phefeni menu is an undated scan); Oranjezicht market described from its market page. Malva pudding and milk tart get no extra description: no official page found with more than South African Tourism's one line.",
+   "Fix round r5 (2026-12-02, blind 8.4): priced city bunny chow from Kebabish's own page (Florida Road and North Beach; quarter mutton ZAR 135, half ZAR 190) in body, answer, FAQ, food box and the Durban table row, which is now exact single dishes (135/190/495) instead of 'about' figures, PheZulu kept as the valley stop; Soweto budget figure now the exact average of Sakhumzi Phefeni's four mains (142); new section on springbok, ostrich and Karoo lamb (Hussar Grill Hermanus Dineplan menu of 19 Jan 2026, Oude Werf springbok ZAR 240 as in south-africa-10-days, The Butcher Shop & Grill Sandton printable menu PDF of June 2025 as the Johannesburg sit-down option, The Fat Fish Karoo lamb bredie ZAR 265 as in garden-route) with its FAQ; Spier's Bubbles & Braai priced from its 2025 menu PDF (boerewors roll ZAR 65, Karoo lamb ZAR 160) and the food box's 'any braai you are invited to' replaced by the Hussar Grill's boerewors (ZAR 85); potjiekos tied to Oude Werf's ostrich neck potjie (ZAR 235); vetkoek at Paputzis in Linden (ZAR 75) and milk tart at the Dos-Tea Café, Hyatt House Sandton (ZAR 20); 'paprika' sentence cut; township FAQ shortened to a pointer. Open: Kalky's publishes no prices (no menu on kalkys.co.za or kalkys.capetown); Spier publishes no Bubbles & Braai days beyond 'fair-weather days'; Oude Werf's Dineplan menu was last updated by the venue in May 2024 (springbok and potjie prices may have moved); Southern Sun's 5312 menu (beachfront hotel) is behind a Cloudflare check; Bunny Bar and Cane Cutters still publish no prices."
   ]
  },
  "photos": [
@@ -422,15 +490,15 @@
   {
    "name": "Bunny chow",
    "description": "A quarter or half loaf of white bread hollowed out and filled with mutton, lamb or bean curry, with the bread lid for dipping.",
-   "whereToLook": "The Bunny Bar at Hollywood Bets in Springfield Park (mutton or broad bean) or Cane Cutters in Glenwood, Durban; in the Valley of a Thousand Hills, PheZulu's Nguni Cafe lists a beef or chicken bunny at ZAR 150 and mutton at ZAR 160, served with sambals.",
+   "whereToLook": "Kebabish on Florida Road, Morningside, or at North Beach, Durban: quarter mutton bunny ZAR 135, half ZAR 190; the Bunny Bar at Hollywood Bets in Springfield Park (mutton or broad bean); PheZulu's Nguni Cafe in the Valley of a Thousand Hills, ZAR 150 to ZAR 160.",
    "mealPlan": "A filling lunch; the bread makes it a full meal."
   },
   {
-   "name": "Boerewors roll",
-   "description": "Coiled beef and pork sausage from the braai, served in a long roll with tomato and onion relish.",
-   "whereToLook": "Spier's Bubbles & Braai near Stellenbosch on fair-weather days, or any braai you are invited to.",
+   "name": "Boerewors",
+   "description": "Coiled beef and pork sausage from the braai, eaten off the grill or in a long roll with tomato and onion relish as a boerie roll.",
+   "whereToLook": "Spier's Bubbles & Braai near Stellenbosch on fair-weather days, a boerewors roll with all the trimmings for ZAR 65; the Hussar Grill in Hermanus, flame-grilled traditional boerewors for ZAR 85.",
    "mealPlan": "An outdoor lunch between two wine tastings."
   }
  ],
- "foodSection": 3
+ "foodSection": 4
 }
