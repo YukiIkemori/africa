@@ -514,10 +514,27 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
   ten-day route map include Romanian labels.
 - `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 39 WARNING**.
   Warning candidates: 4 English words, 15 negation or limitation, 20 numeric forms. `translation_qa.py`: short 0, register 10,
-  other-language 8, identical across languages 0 in the Romanian run. The remaining register candidates are third-person descriptions. Other-language candidates are Romanian text with official names, addresses or timetable data. English source query: the 14-day guide, source 46, labels the Featherbed Eco Experience as including lunch but its supporting note quotes R1,200 for the option without lunch. Both source statements are preserved in the translation.
+  other-language 9, identical across languages 0 in the Romanian run. The remaining register candidates are third-person descriptions. Other-language candidates include an official page title kept in the source language, plus Romanian text with proper names, addresses and timetable data. English source query: the 14-day guide, source 46, labels the Featherbed Eco Experience as including lunch but its supporting note quotes R1,200 for the option without lunch. Both source statements are preserved in the translation.
 - Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
   decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
   travel and park walking, and the applicable malaria districts and seasons.
 - Local build and validation passed: 436 pages, 0 indexable, and 22 overlays for each of the
   14 translated languages. The country remains hidden. The source queries above also apply to Romanian.
 - All 14 translations have been applied. Independent translation precheck and review are pending.
+
+## Cross-language checks — 2026-12-03
+
+- Checked all 14 languages across 22 guides and the country page, with 59,948 stable IDs in total. All
+  308 guide overlays are stamped `translated`, and country descriptions are 142–167 characters.
+- The source comparison covered advisory scope, admission passes, shared-room rates, return fares,
+  booking priority, decimal values, arrival deadlines, description nights, transfer direction,
+  night driving and walking restrictions, and malaria areas and seasons. Hungarian double rooms
+  use two-person or double-bed wording where applicable.
+- Clarified two French airport-transfer references, corrected agreement in the Portuguese Garden
+  Route description, and restored an official page title in the Romanian entry guide.
+- Re-ran `translation_numbers.py`, `translation_check.py`, and `translation_qa.py` across all
+  languages. The final totals are **0 ERROR and 872 WARNING**, with zero number changes and zero
+  short strings. The five identical strings across languages are appropriate shared wording.
+- The final site build passed with 436 pages and 0 indexable. English guide files and
+  `site/country-policy.json` match the English baseline. The country remains hidden.
+- Independent translation precheck and review are pending.
