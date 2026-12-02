@@ -347,7 +347,7 @@
       "Hotel rates other than the parks' own sheets and La Palme's own site come from African Spice Safaris' rate tables (Flame Tree Village, Kigali Serena, MGVL, Five Volcanoes) and the UN Ozone Secretariat's July 2026 Kigali hotel list (Urban by CityBlue; the hotel's own booking engine is script-rendered and shows no rate), written as 'about'. MGVL's operator rate shows no season split.",
       "costSummary.months is [[3,5],[11,11]]: the low-season lodge rates end on 14 December, so December is not listed as a whole month.",
       "Automated URL check: visitakagera.org/ruzizi-tented-lodge returns 403 to the link checker (bot protection); the page was read the same day.",
-      "edition_lint flags 'CityBlue' as a possible missing space: Urban by CityBlue is the hotel's official name.",
+      "edition_lint flags 'CityBlue' and 'RwandAir' as possible missing spaces: Urban by CityBlue and RwandAir are the official names.",
       "Kigali Genocide Memorial (day 2 of the route) is free to enter; nothing is counted for it.",
       "Nyungwe prices are from the 2025-2026 scheme, the newest on visitnyungwe.org on 1 December 2026; 2027 lodge rates were not published."
     ]
