@@ -174,8 +174,8 @@ for now.
 and `offersCheckedOn` 2026-12-02). The country stays `hidden` in `site/country-policy.json` (noindex, not in the
 sitemaps) until the publisher switches it. Acceptor: Claude (Yuki's instruction in the AfricaVela project, 2026-12-02),
 an agent that neither wrote, fixed nor scored the edition. Branch `claude/south-africa-english-review` from the writer
-head `b5bf8f9`, merged with `main` (`d3dd15a`, no conflicts). Merged into `main` as: see the follow-up entry below
-(translation starts from that commit).
+head `b5bf8f9`, merged with `main` (`d3dd15a`, no conflicts). Merged into `main` in
+[PR #15](https://github.com/YukiIkemori/africa/pull/15) as `150c3aa`; **translation starts from `150c3aa`**.
 
 **Measurement** ([audit](../precheck/south-africa/audit.md)): mechanical gate clean (edition_lint 0 errors;
 article_check expected errors only; 21 non-2xx URLs, all bot refusals). 40-claim recheck (seed 771202): 1 miss
@@ -251,3 +251,8 @@ compound names).
 - Drakensberg trail distances dropped (they rested on SA-Venues; OSM measurement pending).
 - Menus without dated prices: Bo-Kaap Kombuis (undated PDF), Oude Werf (May 2024), Bunny Bar, Cane Cutters, Kalky's.
 - Fuel changes monthly (first Wednesday); the budgets use the 2 December 2026 prices.
+
+### Merge (2026-12-02)
+
+PR #15 merged into `main` as `150c3aaa807a4dd42d3198ac51467fe271c012d7` after one green CI run. The writer's draft
+PR #8 was closed as superseded (all its commits are in #15). Translations of the 22 guides start from this commit.
