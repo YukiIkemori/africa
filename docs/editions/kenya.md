@@ -129,8 +129,8 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-German, French, Italian, Spanish, Swedish, Dutch, Danish and Norwegian Bokmål are complete.
-Finnish is in progress.
+German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål and Finnish
+are complete. Polish is in progress.
 Independent translation precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
@@ -143,8 +143,9 @@ Independent translation precheck and review follow the full translation. Kenya r
 | nl | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 4 / 13 |
 | da | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 123 / 3 |
 | no | 22/22 | 23/23 | 0 | 0 | 39 | 0 / 7 / 3 |
+| fi | 22/22 | 23/23 | 0 | 0 | 60 | 0 / 0 / 2 |
 
-Pending after Norwegian Bokmål: `fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Finnish: `pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -211,6 +212,13 @@ names. The seven register candidates use `deres` as a third-person possessive. T
 other-language candidates are two quoted English titles and a Norwegian source note about tips.
 Joint QA flagged one shared caption with Swedish, for Karen Blixen Coffee Garden, in addition
 to the two previous Danish flags. Local build and validation passed with 326 pages and 0 indexable.
+
+Finnish: all 4,211 stable IDs applied. The country description is 150 characters and the three
+section descriptions are 103, 106 and 93. The 60 checker warnings cover 39 preserved negations
+or restrictions, 16 numeric flags (ten repetitions of a year within a date range or sequence
+and six century expressions), and five hits on English words in official names. Both
+other-language candidates are quoted English titles. Joint QA found the same three shared
+Scandinavian strings. Local build and validation passed with 348 pages and 0 indexable.
 
 ### English source issues found while translating
 
