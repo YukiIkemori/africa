@@ -28,7 +28,7 @@ Not written (empty stubs were removed from the branch; copies in `.work/stubs/`,
 2. `mauritius-trip-cost` must price **nine nights** (10 days = 9 nights), not "ten nights" as the plan table says; use the shared figures below.
 3. Add Mauritius rows to `site/official-sources.json`, `site/calendar.json` (2027 holidays from the festivals guide) and `site/stay-boxes.json`; `routes.json` rows if the generator needs them.
 4. The finish gate: `article_check` for each guide, `edition_lint mauritius` and `--urls`, build and validate, unit tests, then a blind score per guide by a worker that did not edit it (fix to 8.5).
-5. Two festivals/entry-level checks the reviewer owns: 2027 holiday dates come only from secondary calendars (no official 2027 list online); the keywords of `festivals-and-events-mauritius` and `food-mauritius` may need a third entry if the check asks for it.
+5. Two festivals/entry-level checks the reviewer owns: 2027 public holidays are official: Cabinet highlights of 28 August 2026, item 3 (PMO); the calendar rows follow that list; the keywords of `festivals-and-events-mauritius` and `food-mauritius` may need a third entry if the check asks for it.
 
 ## Shared facts to keep identical across guides
 
@@ -39,7 +39,7 @@ Tourist fee EUR 3 per night, age 12 and over, from 1 Oct 2025 (MRA). Customs rat
 - US State Department advisory (403, Cloudflare): not read, said so in the guides; the "US Level 2" in the research came from a secondary report and is not used.
 - Not opened: Bank of Mauritius (TLS), the official All in One Travel Form site (404), tourismmauritius.mu / gov.mu / mobis.mu / ntc.mu (proxy errors), MCB and SBM bank pages (script-rendered), Mauritius Ministry of Health bulletins and the yellow-fever country list, the airport operator's site.
 - Hotel rates come from KAYAK and Mr & Mrs Smith (hotel own sites gave no rate text); meal plans partly unstated. LUX* Le Morne's closure (1 May to 31 October 2027) rests on the Mr & Mrs Smith page only.
-- Metro Express fares were read by eye from 2023 images on the official page; bus fares and hours from expat.com (secondary); no official airport taxi fare, no hire-car price.
+- Metro Express fares were read by eye from 2023 images on the official page; bus fares and hours from expat.com (secondary). Airport taxi fares come from the official 2026 fare list (Blue Bay MUR 1,000 to MUR 3,500 for the north, east and Le Morne; 10-20% night charge 23:00-05:00); hire car from Mauritius Car Rental (USD 61/65 per 24-hour day).
 - October 2026 unrest and curfew (Germany's page, updated 1 Dec 2026): referenced in `transport-mauritius` in one sentence; check `health-and-safety`, `first-trip` and `entry` against it. Ebola entry restrictions (DR Congo, South Sudan) are in `entry-mauritius`.
 - "Plaine Magnien" as the airport address is from OpenStreetMap, not an airport page.
 - No source for sea temperature or seasonal wind direction was found, so `best-time-mauritius` does not match coast winds as the plan asked; the line "the east takes the trade winds" in `country.json` is unsourced.
