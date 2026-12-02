@@ -122,3 +122,45 @@ the Mara conservancies row names three upper-band camps; no conservancy camp pub
 
 PR #18 merged into `main` as `ce6d4f86e0c433e183d589bb25b19a3a445f5706` after one green CI run. The writer's draft
 PR #14 was closed as superseded (all its commits are in #18). **Translations of the 22 guides start from `ce6d4f8`.**
+
+## Translation progress — 2026-12-02
+
+**Stage for completed languages:** `translated`. Branch `codex/kenya-translation`.
+Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
+which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
+The edition is in translation, with German complete and French next. Independent translation
+precheck and review follow the full translation. Kenya remains hidden.
+
+| Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
+|---|---:|---:|---:|---:|---:|---:|
+| de | 22/22 | 23/23 | 0 | 0 | 55 | 0 / 0 / 5 |
+| fr | In progress | Drafted | — | — | — | — |
+
+Pending after French: `it es sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
+translation traps runs after all 14 languages are complete.
+
+German: all 4,211 stable IDs applied. The country description is 157 characters and the three
+section descriptions are 154, 138 and 82. The 55 checker warnings comprise 28 numeric
+representations of quantities or times written out in English, 23 translated negations or
+restrictions flagged by the checker, and four hits on the article `The` in hospital names.
+Of the five other-language candidates, two are quoted English source page titles, one contains the
+official name The Stables, and two are German railway timetable descriptions. Cross-language
+duplicates: 0 in the German run. Local build and validation passed with 172 pages and 0 indexable.
+
+### English source issues found while translating
+
+- `entry-kenya`: the introduction says every visitor needs an approved eTA, while the answer and
+  exemption section limit that requirement to visitors who are not exempt.
+- `best-time-kenya` and `maasai-mara`: the English refers to Nairobi as an area of very low
+  malaria risk. `health-and-safety-kenya` distinguishes central Nairobi from the UK advice for the
+  whole city.
+- `solo-female-travel-kenya`: the answer puts Diani and Watamu before a morning flight from
+  Ukunda. The Watamu option in the body uses a Malindi flight arriving in Nairobi at 19:15 and adds
+  a night. The same guide's blanket 72-hour window for emergency contraception warrants a source
+  check in the English follow-up.
+- `kenya-7-days`: the Narok fee source notes differ on whether age eight is free. The official
+  schedule annotation and the main paragraph include age eight.
+- `samburu`: the Ashnil tent count is 19 in the text and operator source and 30 in the reseller
+  source note. The Sabache source note lists both 2.5 hours to the summit and a three-hour ascent.
+
+The English source files retain their accepted revision.
