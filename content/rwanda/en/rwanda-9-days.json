@@ -52,7 +52,7 @@
       "asOf": "2026-12-01",
       "paragraphs": [
         "Take the 07:30 boat if you missed the sunset one, then leave after breakfast: Ruzizi to Kinigi is 216 km back through Kayonza and Kigali, then north on the NR2 past Musanze. Kigali is about two and a half hours from each park, so plan about six hours with the stop for lunch. The road climbs from the warm plains into cool terraced hills, with the cones of the Virunga volcanoes ahead.",
-        "Mountain Gorilla View Lodge stands on the NR18 at Kinigi, a few minutes from the park office: stone-and-thatch cottages with a fireplace and a veranda, at about USD 350 for two, full board, including 18% VAT. You stay three nights."
+        "Mountain Gorilla View Lodge stands on the NR18 at Kinigi, about 6 km from the park office: stone-and-thatch cottages with a fireplace and a veranda, at about USD 350 for two, full board, including 18% VAT. You stay three nights."
       ]
     },
     {
@@ -368,6 +368,12 @@
       "checkedOn": "2026-12-01"
     },
     {
+      "label": "OpenStreetMap, Volcanoes National Park Headquarters",
+      "url": "https://www.openstreetmap.org/node/3828421370",
+      "supports": "Ranger station on the DR37 at Nyange, Kinigi; OSRM puts it about 6 km by road from Mountain Gorilla View Lodge (OSM node/6812623585).",
+      "checkedOn": "2026-12-01"
+    },
+    {
       "label": "OSRM routing, Musanze to Red Rocks",
       "url": "https://router.project-osrm.org/route/v1/driving/29.64157,-1.51169;29.61927,-1.46977?overview=false",
       "supports": "Musanze bus park to Red Rocks (NR17, Nkotsi) about 9 km.",
@@ -419,7 +425,7 @@
       "address": "NR18, Kinigi, Musanze District, Rwanda",
       "nights": 3,
       "hotel": true,
-      "note": "Nights 4–6. Cottages near the park office; about USD 350 for two, full board."
+      "note": "Nights 4–6. Cottages about 6 km from the park office; about USD 350 for two, full board."
     },
     {
       "name": "Munazi Lodge",
