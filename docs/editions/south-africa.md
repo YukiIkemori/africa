@@ -167,3 +167,87 @@ the permission system refused it and they did not retry another way. No bot wall
 Independent English review and fact-check (`africavela-review-english`) by an agent that neither wrote nor fixed
 these guides: it sets `factCheckedOn` guide by guide. Translation follows, but Yuki asked to stop before translation
 for now.
+
+## Stage: english-reviewed — 2026-12-02
+
+**Status: all 22 guides reviewed** (`review.status` and registry `published`, `factCheckedOn`, `photosApprovedOn`
+and `offersCheckedOn` 2026-12-02). The country stays `hidden` in `site/country-policy.json` (noindex, not in the
+sitemaps) until the publisher switches it. Acceptor: Claude (Yuki's instruction in the AfricaVela project, 2026-12-02),
+an agent that neither wrote, fixed nor scored the edition. Branch `claude/south-africa-english-review` from the writer
+head `b5bf8f9`, merged with `main` (`d3dd15a`, no conflicts). Merged into `main` as: see the follow-up entry below
+(translation starts from that commit).
+
+**Measurement** ([audit](../precheck/south-africa/audit.md)): mechanical gate clean (edition_lint 0 errors;
+article_check expected errors only; 21 non-2xx URLs, all bot refusals). 40-claim recheck (seed 771202): 1 miss
+(limit 1), Featherbed "needs booking before you arrive". 10 shared facts: 2 identical, 8 with small differences.
+Blind scores (seed 5512, review-free copies): panorama-route 7.8 (writer 8.5, a miss), hermanus 8.4, durban 8.1,
+south-africa-10-days 8.5, health-and-safety 8.5. Photos: all 106 opened, every licence and SHA-1 read on Commons.
+
+**Method.** Six fact-check packets in parallel (3–4 guides each, one owner per file), each with the audit patterns and
+the blind-score edit lists as contracts; a second, deeper check of the booking-critical guides (entry, first trip,
+health and safety, Cape Town, Kruger, transport); then two cross-guide sweep workers (11 guides each) with every pattern
+the packets found; then a closure check of the five contract lists (all pass after four closing edits) and a second
+shared-facts run (18 facts; four small mismatches fixed). Fixes were applied with `tools/patch_strings.py`: about 800
+string edits in 59 fix lists, plus source entries.
+
+### Fixes by kind
+
+- **Facts (booking-critical):** MyCiTi's airport bus (A01) is suspended (myciti.org.za) and single-trip cards are
+  withdrawn: every "every 30 minutes / ZAR 90 card" line replaced (hotel transfer or app ride; myconnect card ZAR 40).
+  SARS traveller declaration mandatory since 1 July 2026 in both directions (SARS FAQ); ETA compulsory for
+  visa-required nationalities, voluntary for visa-exempt, ZAR 500 fee since 17 August 2026 (Gazette 55209).
+  Minors' papers: required for unaccompanied and South African children, strongly advised for visa-exempt foreign
+  children with a parent. Kruger day-visitor quota applies all year (SANParks via SAnews; ZAR 59 was the 2025
+  festive-season pre-booking fee); "SANParks takes bookings 11 months ahead" removed (visitor guide only). Wine Tram
+  lines and terminals (no navy line; orange and green from Groot Drakenstein). O. R. Tambo–Hazyview about 385 km,
+  4 h 40 min (not SA Tourism's Sabi Sand 5–7 h). Robberg ZAR 80/60 (CapeNature). Baz Bus full fares and days by
+  direction. Bo-Kaap Museum and Kombuis hours, Kirstenbosch rate basis (adults from outside Africa), Featherbed
+  minimum of ten, Greyhound and Canada's rail list, IDP rules.
+- **Safety:** the strictest of UK, Canada, Germany and France stated once per guide and copied into every plan: Canada's
+  "avoid driving after dark" anywhere (every day plan now ends before dark, sunsets computed), no walking after dark,
+  Germany's CBDs at any time (Johannesburg Red Tour through the CBD said plainly), France's Cape Flats (tour or not),
+  Durban list as "particular vigilance", stations after 17:00; Durban beachfront base scope; Numbi Gate in one
+  attributed sentence and the FCDO's May 2026 Kruger incident; hire-car cover excludes gravel (Pace: also glass, tyres,
+  rims; drivers 23+), so Rotary Way, Vaalhoek, Jubilee Creek, Kamberg and Kruger gravel loops are out of hire-car
+  plans; malaria rebuilt on one master table (NaTHNaC by season and area, CDC all year by district, Germany's
+  June–August medium) in every guide. Ireland's lines dropped (ireland.ie 403 this round).
+- **Prices:** fuel from 2 December 2026 (gov.za: petrol 93 and 95 down 352 c/l; 95 coastal 25.85, inland 26.72;
+  93 inland 26.35) with every dependent total recomputed: trip-cost for two 42,000 / 58,800 / 99,200 (per person
+  21,000 / 29,400 / 49,600); 10-day mid 58,800; 14-day lodge 155,800 and rest camp 88,000 (partial); Kruger 29,520
+  for two; Drakensberg about 13,090; Durban about 11,560–11,820; Panorama about 8,390; Hermanus about 14,400. Hotel
+  rates from the hotels' own pages where published (Cathedral Peak 5,030 for two, Four Rosmead, Nambu, The Cavern);
+  aggregator rates replaced (MoAfrika/SafariBookings by Kurt Safari); Siyabona and press fees attributed.
+- **Photos:** 13 replaced (food hero by a bobotie photo, entry ×2, hermanus, money, solo, 10-days ×2, transport ×2,
+  kruger, where-to-stay), 1 removed (drakensberg-6), 3 hero reorders (food, johannesburg, trip-cost), 4 recaptions,
+  `cape-town-1` author URL fixed (licence CC BY 3.0 confirmed, also CC BY 1.0). Every guide keeps 4–6 photos.
+- **Voice:** research narrative and hedges removed ("the page showed", "older listing", "may cost more", "lowest
+  listed"); one short attribution per fact; panorama food box rebuilt to four local dishes; Lowveld View, the Long Tom
+  approach, De Kelders, Stanford, Harold Porter, the Inanda Heritage Route and a no-Big-Five note added from official
+  pages.
+- **Region map** built from `docs/research/area-maps/regions-south-africa.json` (first-trip, best-time,
+  where-to-stay); area names still need the 14 languages at translation.
+
+### Checks at handover
+
+`generate.py --origin https://africavela.com`: 128 pages, 0 indexable (country hidden); `validate.py`: 0 errors,
+22 published articles. Unit tests 344 OK. article_check OK for all 22; edition_lint 0 errors (48 warnings, official
+compound names).
+
+### Open items for Yuki
+
+- sanparks.org (Cloudflare) is never readable: the Kruger fee "about ZAR 692", Boulders "about ZAR 282", Storms River
+  ZAR 422 (Gecko Tours), gate times (operators), rest-camp rates (Siyabona) and drive prices stay attributed to second
+  sources; Cape Point ZAR 595 (capepoint.co.za) vs ZAR 592 in the press.
+- Robben Island ZAR 600 rests on Cape Town's convention bureau (robben-island.org.za 403); MTPA hours on its 2023/24
+  schedule; Ezemvelo 2026/27 tariff unpublished (2025/26 labelled); Thendele rates from the booking engine.
+- Home Affairs (dha.gov.za) 403: visa fees, ETA country list; DIRCO exemption lists dated 2024-03-11. SARS's "Arrival
+  in SA" page still calls the declaration voluntary (the FAQ of 29 June 2026 is followed).
+- US level (travel.state.gov 403) and Ireland (ireland.ie 403) not stated.
+- About 25 hotels publish rates only through SA-Venues; Auberge Burgundy whale-season 2027 rate; Wine Tram transfer,
+  Durban shuttle and app-ride fares are not published; Baz Bus evening time from Hermanus conflicts on its own page.
+- FlySafair Cape Town–Hoedspruit schedule (script-rendered; suspension and resumption only in the press); Shosholoza
+  Meyl status (no response); Intercape, Rovos, Blue Train blocked.
+- 2027 dates not yet announced: Whale Festival, Reed Dance, National Arts Festival, AfrikaBurn (blocked).
+- Drakensberg trail distances dropped (they rested on SA-Venues; OSM measurement pending).
+- Menus without dated prices: Bo-Kaap Kombuis (undated PDF), Oude Werf (May 2024), Bunny Bar, Cane Cutters, Kalky's.
+- Fuel changes monthly (first Wednesday); the budgets use the 2 December 2026 prices.
