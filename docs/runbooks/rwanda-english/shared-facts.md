@@ -141,8 +141,9 @@ Solo five-day all-in (W1, final after polish; supersedes earlier solo lines): al
   review note "Nyamagabe, Southern Province" is wrong; reader wording "Western Province, on the Lake Kivu side" stays.
 - **Drive times (one wording everywhere):** Kigali centre–Kinigi about 105 km, about two and a half hours (Visit Rwanda
   priced packages); Musanze–Kinigi 13 km; MGVL about 6 km, about 10 minutes from the park office; Kigali (City Tower /
-  memorial)–Ruzizi 109 km, Ruzizi about 6 km inside the south gate; Musanze caves about 4 km west of Musanze centre,
-  so about 17 km from Kinigi (check on OSM/OSRM before writing).
+  memorial)–Ruzizi 109 km, Ruzizi about 6 km inside the south gate; Musanze caves about 4 km west of Musanze centre;
+  CORRECTED (OSRM, 2 Dec): about 11 km and a quarter of an hour by road from the park office at Kinigi (DR36 to NR2,
+  not through town). Never 17 km.
 - **Every activity the plan uses is in its total** (boat trip USD 35 pp, night drive USD 40 pp where the plan has it).
 - **Lunches on road days:** follow the lodge's own rate sheet: if the full-board rate states a packed lunch, it is in;
   otherwise the lunch is out under the meal ruling. rwanda-9-days and rwanda-trip-cost must say the same.
