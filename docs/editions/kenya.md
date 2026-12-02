@@ -129,15 +129,16 @@ PR #14 was closed as superseded (all its commits are in #18). **Translations of 
 [#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
 Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
 which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
-The edition is in translation, with German complete and French next. Independent translation
+The edition is in translation, with German and French complete and Italian next. Independent translation
 precheck and review follow the full translation. Kenya remains hidden.
 
 | Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
 |---|---:|---:|---:|---:|---:|---:|
 | de | 22/22 | 23/23 | 0 | 0 | 55 | 0 / 0 / 5 |
-| fr | In progress | Drafted | — | — | — | — |
+| fr | 22/22 | 23/23 | 0 | 0 | 13 | 0 / 0 / 4 |
+| it | In progress | Drafted | — | — | — | — |
 
-Pending after French: `it es sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
+Pending after Italian: `es sv nl da no fi pl pt cs hu ro`. The whole-edition search for the ten
 translation traps runs after all 14 languages are complete.
 
 German: all 4,211 stable IDs applied. The country description is 157 characters and the three
@@ -147,6 +148,14 @@ restrictions flagged by the checker, and four hits on the article `The` in hospi
 Of the five other-language candidates, two are quoted English source page titles, one contains the
 official name The Stables, and two are German railway timetable descriptions. Cross-language
 duplicates: 0 in the German run. Local build and validation passed with 172 pages and 0 indexable.
+
+French: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 141, 161 and 92. The 13 checker warnings comprise five centuries
+expressed in Roman numerals in Watamu, four translated negations or restrictions (entry,
+transport, first trip and trip cost), and four hits on `The` in official hospital names.
+Two of the other-language candidates are quoted English page titles. The other two are French
+rainfall summaries for Voi and Narok. The joint German and French QA found 0 cross-language
+duplicates. Local build and validation passed with 194 pages and 0 indexable.
 
 ### English source issues found while translating
 
