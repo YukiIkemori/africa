@@ -3,14 +3,14 @@
   "kind": "destination",
   "region": "nairobi",
   "name": "Nairobi",
-  "title": "Nairobi in one or two nights: rhinos, orphan elephants and giraffes",
-  "description": "One or two nights in Nairobi: the national park, the Sheldrick elephant nursery, the Giraffe Centre, Karen, where to sleep and the airport ride.",
-  "intro": "A rhino can graze on the plains of Nairobi National Park while the towers of the city stand on the horizon behind it. A few kilometres away, orphaned elephants run in for their midday milk, and Rothschild's giraffes come close enough to feed. Nairobi is a city you pass through on the way to the Maasai Mara, and these half-days are the reason to give it a night or two rather than a transfer.",
-  "answer": "Give Nairobi **one night before your safari and, if the flights allow, one after it**. Sleep in **Karen** for the elephants, giraffes and gardens, or in **Westlands** for restaurants and the Expressway. Book the Sheldrick elephant nursery first, because it takes email bookings only. Nairobi National Park costs **USD 80 per non-resident adult**, and the Giraffe Centre **KES 1,500**.",
-  "duration": "1 to 2 nights",
+  "title": "Nairobi in two nights: rhinos, orphan elephants and giraffes",
+  "description": "Two nights in Nairobi: a dawn drive with rhinos, the Sheldrick elephant nursery, the Giraffe Centre, downtown and Karura, where to sleep and the airport ride.",
+  "intro": "A rhino can graze on the plains of Nairobi National Park while the towers of the city stand on the horizon behind it. A few kilometres away, orphaned elephants run in for their midday milk, and Rothschild's giraffes lean down to be fed. Most visitors treat Nairobi as the airport on the way to the Maasai Mara, but these half-days are the reason to give it two nights rather than a transfer.",
+  "answer": "Give Nairobi **two nights before your safari**, or one before and one after it with an evening flight home, so that one full day covers the national park at dawn, the elephant nursery at 11:00 and the giraffes in the afternoon. Sleep in **Karen** for the elephants, giraffes and gardens, or in **Westlands** for restaurants and the Expressway. Book the Sheldrick elephant nursery first: it takes email bookings only, up to three months ahead. Nairobi National Park costs **USD 80 per non-resident adult**, and the Giraffe Centre **KES 1,500**.",
+  "duration": "2 nights (1 at a pinch)",
   "base": "Karen or Westlands",
   "season": "Nairobi National Park and the Giraffe Centre work in any month; rain makes the nursery's ground muddy in March and April and from October to December.",
-  "searchIntent": "How many nights to spend in Nairobi, which sights to book (Nairobi National Park, the Sheldrick elephant nursery, the Giraffe Centre), where to sleep and how to reach the city from the airports.",
+  "searchIntent": "How many nights to spend in Nairobi, which sights to book (Nairobi National Park, the Sheldrick elephant nursery, the Giraffe Centre), what to see in the city by day, where to sleep and how long the ride from the airports takes.",
   "keywords": [
     "Nairobi travel guide",
     "Nairobi National Park",
@@ -26,8 +26,8 @@
       "asOf": "2026-12-01",
       "paragraphs": [
         "Nairobi National Park covers 117 square kilometres of open grassland, acacia and forest on the southern edge of the capital, and it is fenced on three sides and guarded day and night by KWS rangers. It is one of Kenya's most important rhino sanctuaries, with both black and white rhinos; white rhinos graze in the open, black rhinos keep to thicker bush and show best early. Lions, giraffes, buffalo, zebra, hartebeest and leopards live here, hippos wallow in the Hippo Pools, and more than 400 species of birds have been recorded. On a clear morning grazing animals stand in front of the city's towers. Elephants no longer roam wild in the park; the ones you may see are the orphans described below.",
-        "The Main Gate is on Langata Road and suits Karen, Kilimani and Westlands; the Mbagathi (Workshop) Gate is on Magadi Road and is the one the nursery uses. Operators run morning drives from a 06:00 gate opening, and the park closes at 18:00. Lions and servals are most active in the first hour or two after opening, and the open roof is cold until about 08:00. By 10:00 the animals have mostly gone into shade, so book the early slot. A private half-day drive with a driver-guide takes four to five hours and costs from USD 225 per person for two, park fee included, on one operator's 2027 price list; the same drive finishing at the nursery is USD 245. The KWS Animal Orphanage near the Main Gate is a rescue centre with animals in enclosures, and wild rhinos ten minutes away are the better use of a morning.",
-        "A non-resident adult pays USD 80 and a child USD 40 for one entry, valid for up to 24 hours but only for one entry, so a visitor who drives out through a gate pays again. A package that adds the Animal Orphanage and the Safari Walk costs USD 105 for an adult and USD 55 for a child. A vehicle with fewer than six seats pays a further KES 600 a day. Fees are paid online through the Kenya Wildlife Service's eCitizen page (KWSpay), and paying before the day avoids a queue at the gate. Our [safari guide](kenya/safari-kenya) explains how to choose a licensed operator."
+        "The Main Gate on Langata Road suits Karen, Kilimani and Westlands, and the Mbagathi (Workshop) Gate on Magadi Road is the one the nursery uses. Masaimara.co.ke, a licensed tour operator based at Sekenani by the Maasai Mara, collects guests at 05:30 for the 06:00 gate opening and has its afternoon drives out by 18:00, when the park closes. Lions and servals are most active in the first hour or two after the gates open, the open roof is cold until about 08:00, and by mid-morning most animals have moved into the shade, so take the early slot. The operator's private half-day drive in a Land Cruiser with a pop-up roof lasts four to five hours and costs from USD 225 per person for two on its 2027 price list, park and vehicle fees included; the same drive ending at the elephant nursery, with the Trust's donation included, costs USD 245.",
+        "A non-resident adult pays USD 80 and a child USD 40. The ticket is valid for up to 24 hours but admits you once: drive out through any gate and it is used up, so make the nursery the last stop of a drive rather than a break in the middle. A package that adds the KWS Animal Orphanage and the Safari Walk near the Main Gate costs USD 105 for an adult and USD 55 for a child; on a single morning, the open plains are the better use of the time. A vehicle with fewer than six seats pays a further KES 600 a day. Fees are paid online through the Kenya Wildlife Service's eCitizen page (KWSpay), and paying before the day avoids a queue at the gate. Our [safari guide](kenya/safari-kenya) explains how to choose a licensed operator."
       ]
     },
     {
@@ -36,43 +36,46 @@
       "paragraphs": [
         "The Sheldrick Wildlife Trust raises orphaned elephants at its Nairobi nursery, inside the national park. The public hour runs every day from 11:00 to 12:00, except 25 December, and is timed around the herd's midday milk feed and mud bath. The young elephants run out of the forest in groups for their bottles, then wallow, dust-bathe and wrestle while a keeper introduces each orphan by name and story.",
         "Entry is by advance booking only. Email the Trust's Nairobi office, at the address on its visit page, with the date, the number of adult and child tickets and the name of everyone attending, and allow at least two business days for a reply. The Trust takes bookings up to three months ahead, none on the same day, and accepts only its own confirmation: tickets sold by third-party platforms are not valid, so a tour operator must show you the Trust's email.",
-        "The minimum donation is USD 20 per adult and USD 5 per child under 12, paid in cash on the day. Because the nursery sits inside Nairobi National Park, the park fee in the section above is charged as well, at the KWS Mbagathi Gate (also called the Workshop Gate) on Magadi Road. Arrive at or before 10:30; the visit cannot start late. A taxi driver must drop you at the gate unless the vehicle's fee is paid, and the Trust's vehicle then runs guests to the nursery between 10:15 and 11:30. Since the park fee is due anyway, a game drive afterwards adds no second entry fee."
+        "The minimum donation is USD 20 per adult and USD 5 per child under 12, paid in cash at the nursery. Because the nursery lies inside Nairobi National Park, every visitor also pays the park fee, at the KWS Mbagathi Gate (also called the Workshop Gate) on Magadi Road, and KWS charges every driver and vehicle that passes the gate. Arrive at or before 10:30, because the hour does not start late or run over for late arrivals. There are two ways in. In a safari vehicle with its fees paid, you drive to the nursery yourself, and the same ticket covers a game drive before the visit or after it, as long as you leave the park only once, at the end. By taxi or Bolt, the driver drops you at the gate unless the car's fee is paid, and the Trust's own vehicle carries visitors who arrive on foot to the nursery between 10:15 and 11:30: you see the elephants, but not the park."
       ]
     },
     {
       "title": "Giraffes and a coffee farm in Karen",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "The Giraffe Centre, run by the African Fund for Endangered Wildlife, lies on Nyumbi Road off Duma Road in Lang'ata, 15 km from the city centre. It protects Rothschild's giraffe, and ten of them live here. You feed and meet the giraffes, then join a short talk on giraffes and other wildlife, walk the nature trail or take tea at the Tea House. The centre opens from 09:00 to 17:00 every day, and plans 1.5 to 2 hours for a visit. It is busiest between 11:00 and 13:00 on weekdays. A non-resident adult pays KES 1,500 and a child aged 3 to 12 KES 750, by M-Pesa, Visa or Mastercard only.",
+        "The Giraffe Centre, run by the African Fund for Endangered Wildlife, lies on Nyumbi Road off Duma Road in Lang'ata, 15 km from the city centre. It protects Rothschild's giraffe, and ten of them live here. You feed and meet the giraffes, then join a short talk on giraffes and other wildlife, walk the nature trail or take tea at the Tea House. The centre opens from 09:00 to 17:00 every day, a visit takes 1.5 to 2 hours, and it is busiest between 11:00 and 13:00 on weekdays. A non-resident adult pays KES 1,500 and a child aged 3 to 12 KES 750, by M-Pesa, Visa or Mastercard only.",
         "The Karen Blixen Museum is the farmhouse built in 1912 at the foot of the Ngong Hills, 10 km from the city centre. The Danish author Karen Blixen and her husband bought it in 1917 as the centre of a 6,000-acre farm, 600 acres of it in coffee, and she lived here until 1931. The film *Out of Africa* was based on her book of that name. Today the museum tells her story, and a nature trail in the grounds looks out over the hills she loved. The museum charges a non-resident adult USD 17 and a child USD 8 and opens from 08:30 to 17:30 every day.",
-        "The two sit in the same part of town, so a half-day from Karen covers both. Pair them with the nursery by booking the 11:00 hour and going to the Giraffe Centre in the afternoon."
+        "The two sit in the same part of town, so an afternoon from Karen covers both, and the morning before can go to the park and the nursery."
       ]
     },
     {
-      "title": "The National Museum and Karura Forest",
+      "title": "Downtown, Museum Hill and Karura Forest",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "The Nairobi National Museum on Museum Hill houses the Cradle of Humankind gallery with early human fossils and Stone Age tools, the Story of Mammals, a hall of East African birds, the History of Kenya from the pre-colonial period to independence, and displays on trade and money. It started as a naturalists' collection in 1910 and opened on its present site in 1930. A non-resident adult pays USD 18 and a child USD 9; a combined ticket with the Snake Park costs USD 25 for adults and USD 15 for children. The museums open from 08:30 to 17:30 every day, and tickets can be paid through eCitizen.",
-        "Karura Forest is the green alternative on a dry day: 1,041 hectares of forest in the north of the city, run by the Kenya Forest Service and counted among the largest urban gazetted forests in the world. It holds about 200 bird species, indigenous trees and plantations, and walkers and cyclists come for the waterfall and caves. The main entrance is on Limuru Road just past the Belgian Embassy, with a second KFS gate off Kiambu Road. Go in the morning, when the forest is quiet."
+        "Downtown Nairobi deserves a morning by daylight. The Nairobi Gallery stands at the roundabout of Kenyatta Avenue and Uhuru Highway, in a stone building of 1913 with columns, friezes and a domed octagonal hall; the black spot in the middle of the floor is Point Zero, from which distances across Kenya were measured. The colonial administration recorded births, marriages and deaths here, and Africans accused of entering Nairobi without a pass were tried in its courtroom. Today it holds the collection of Joseph Murumbi, Kenya's second vice-president, and his wife Sheila: African art, jewellery, textiles, books and pan-African postage stamps. A non-resident adult pays USD 14 and a child USD 7, and the gallery opens from 08:30 to 17:30 every day.",
+        "About 1 km away by road, on Harambee Avenue, the Kenyatta International Convention Centre was designed by the Norwegian architect Karl Henrik Nøstvik in 1967 and opened by President Jomo Kenyatta on 11 September 1973. Its view tower and rooftop helipad are open to visitors for a look across the city centre. A non-resident adult pays USD 5 and a child under 12 USD 3, and the centre opens from 06:00 to 18:00 every day.",
+        "A short taxi ride north, the Nairobi National Museum on Museum Hill houses the Cradle of Humankind gallery with early human fossils and Stone Age tools, the Story of Mammals, a hall of East African birds, the History of Kenya from the pre-colonial period to independence, and displays on trade and money. It started as a naturalists' collection in 1910 and opened on its present site in 1930. A non-resident adult pays USD 18 and a child USD 9; a combined ticket with the Snake Park costs USD 25 for adults and USD 15 for children. The museum opens from 08:30 to 17:30 every day, and tickets can be paid through eCitizen.",
+        "Karura Forest is the green half of a city day: 1,041 hectares of forest about 6 km north of the centre, run by the Kenya Forest Service and counted among the largest gazetted urban forests in the world. It holds about 200 bird species, indigenous trees and plantations, and walkers and cyclists come for the waterfall and the caves. The main entrance, Gate A, is on Limuru Road opposite the Belgian Embassy, with Gate C on Kiambu Road. A non-resident adult pays KES 696 and a child under 13 KES 348, by M-Pesa only through eCitizen, and parking a car costs KES 232; a two-hour guided walk adds KES 348 a person. The forest opens daily at 06:00, sells its last ticket at 17:30 and locks the exit gates at 19:00, so come in the morning, when the paths are quiet, or by mid-afternoon."
       ]
     },
     {
-      "title": "One or two nights: a plan",
+      "title": "How many nights, and a day for each",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "The easiest plan puts the national park and the nursery in one morning, because one park ticket covers both, and keeps Karen for the afternoon. This is a day for travellers who land the day before.",
-        "- 05:30 pick-up from the hotel for the 06:00 gate; drive the park until about 10:15.\n- 10:30 reach the Sheldrick nursery; the public hour is 11:00 to 12:00.\n- 12:30 lunch in Karen or Lang'ata.\n- 14:00 the Giraffe Centre, open until 17:00, with the feeding and a short talk.\n- 16:00 the Karen Blixen Museum, open until 17:30.\n- Evening dinner in Karen or Westlands, then a pre-booked car back to the hotel.",
-        "With a second day, add the National Museum in the morning and Karura Forest, or leave Nairobi for the Mara; our [first-trip guide](kenya/first-trip-kenya) shows where the nights fall. With one night only, take the first flight from Wilson to the Mara and drop the afternoon."
+        "The national park at dawn, the nursery at 11:00 and the giraffes in the afternoon fill one full day, and that day needs a night on either side of it. Sleep two nights before the safari and fly to the Mara on the third morning, or split them: one night on arrival, one after the safari, and the full day before an evening flight home. Our [first-trip guide](kenya/first-trip-kenya) shows where those nights fall in a first week.",
+        "- 05:30 pick-up from the hotel for the 06:00 Main Gate; drive the park until about 10:15.\n- 10:30 reach the Sheldrick nursery inside the park; the public hour is 11:00 to 12:00, then leave through the Mbagathi Gate.\n- 12:30 lunch in Karen.\n- 14:00 the Giraffe Centre, open until 17:00, with the feeding and a short talk.\n- 16:00 the Karen Blixen Museum, open until 17:30.\n- Evening dinner in Karen or Westlands, then a pre-booked car back to the hotel.",
+        "A third night buys a city day: the Nairobi Gallery at 08:30 and the convention centre's rooftop by mid-morning, the National Museum after lunch, and a late-afternoon walk in Karura before its 17:30 last ticket.",
+        "With a single night, land by midday. The Giraffe Centre and the Karen Blixen Museum fit the afternoon, a night in Karen or at the Aero Club puts you close to the morning flights from Wilson to the Mara, and the park and the nursery wait for a night on the way home."
       ]
     },
     {
       "title": "Where to sleep: Karen, Westlands or Kilimani",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Karen is green and low-rise, a suburb of old coffee-farm plots and gardens at the foot of the Ngong Hills; the Giraffe Centre, the Karen Blixen Museum and the nursery's gate are all within a short ride, and you take a car to dinner. Westlands is the restaurant and mall district, with an Expressway exit that makes a first or last night easy. Kilimani is a residential area closer to Wilson Airport and the National Museum, and the city centre has the old grand hotels but is a daytime district. The table gives distances by road from each base.",
+        "Karen is green and low-rise, a suburb of old coffee-farm plots and gardens at the foot of the Ngong Hills; the Giraffe Centre, the Karen Blixen Museum and the nursery's gate are all within a short ride, and you take a car to dinner. Westlands is the restaurant and mall district, with an Expressway exit that makes a first or last night easy. Kilimani is a residential area closer to Wilson Airport and the National Museum, and the city centre has the old grand hotels but is a daytime district. The table gives the road distance from each base.",
         "| Base | Suits | Close to | Getting there |\n| --- | --- | --- | --- |\n| Westlands | A first night with dinner out | Restaurants such as Amaica on Peponi Road; the Expressway's Westlands exit | About 18 km to JKIA and 7 km to Wilson |\n| Karen | Giraffes, elephants and gardens at a slower pace | The Giraffe Centre, the Karen Blixen Museum and the nursery's Mbagathi Gate | About 29 km to JKIA and 16 km to Wilson; the museum is about 5 km and the Giraffe Centre about 10 km away |\n| Kilimani and the city centre | Short stays by car | Hotels on Rose Avenue in Kilimani and on Kenyatta Avenue in the centre | About 19 km (Kilimani) or 16 km (centre) to JKIA; 6 km or 5 km to Wilson |\n| Wilson Airport | A dawn flight to the Mara | The Aero Club of East Africa on the airfield | About 16 km to JKIA and 10 km to the park's Main Gate |",
-        "For a dawn Mara flight, the Aero Club of East Africa (Wilson Airport, Langata Road) has a Crew Room at USD 185 a night for two with breakfast and taxes, 2026 rate, so the flight is a walk away. Distances are about figures by road; traffic on Mombasa Road decides the time.",
-        "Treat central Nairobi as a daytime district. Governments single out the city centre, Eastleigh, Pangani, Mathare and Kibera for crime, and Canada and France advise against going to Kibera, so this guide has no township tours. Walk the main streets by day, avoid the central avenues on demonstration days, and take a pre-booked car or a ride from the Bolt app after dark. Check your own government's travel advice before you book.",
+        "For a dawn Mara flight, the Aero Club of East Africa (Wilson Airport, Langata Road) has a Crew Room at USD 185 a night for two with breakfast and taxes, 2026 rate, so the flight is a walk away. The distances in the table are short, but at rush hour the traffic on Mombasa Road, not the kilometres, decides how long a ride takes.",
+        "The British and Canadian governments single out the central business district, Eastleigh, Mathare and Kibera for crime, and Canada adds Pangani; Canada advises against non-essential travel to Kibera, and France advises against Eastleigh, Pangani, Kibera and Mathare. Walk the main streets by day, do not walk in town after sunset, avoid the central avenues on demonstration days, and take a pre-booked car or a Bolt ride after dark. Check your own government's travel advice before you book.",
         "For rooms beyond Nairobi, and for the Mara and the coast, see our [where-to-stay guide](kenya/where-to-stay-kenya)."
       ]
     },
@@ -80,8 +83,9 @@
       "title": "From JKIA and Wilson to your hotel",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Jomo Kenyatta International Airport is about 16 km from the city centre and Wilson Airport, the base for safari flights, about 5 km. Between JKIA and the city, use Mombasa Road or the Nairobi Expressway, an elevated toll road with exits at the JKIA entrance, the Capital Centre, Haile Selassie, Museum Hill, The Mall and Westlands. The toll is charged by vehicle class, and the operator takes card, cash or mobile money. Carjacking is a higher risk on the old airport road (Airport South Road) and on Jogoo Road, and Mombasa Road is very busy at rush hour, so leave extra time before a flight. Our [transport guide](kenya/transport-kenya) covers the Madaraka Express and the safari flights.",
-        "Arrange the first ride before you land: a hotel transfer, or a ride from the Bolt app, which operates in Nairobi. Use only reputable cab companies or apps, check that the plate matches the app, never get into a car that already has a passenger and avoid hailing taxis on the street. Hemingways Nairobi publishes its own transfer prices: USD 100 from JKIA, Expressway fees included, and USD 60 from Wilson, per vehicle for up to three guests."
+        "Jomo Kenyatta International Airport (JKIA) is about 16 km from the city centre, and Wilson Airport, the base for safari flights, about 5 km. Between JKIA and the city, use Mombasa Road or the Nairobi Expressway, an elevated toll road with exits at the JKIA entrance, the Capital Centre, Haile Selassie, Museum Hill, The Mall and Westlands. The December 2023 gazette sets the base toll for a saloon car from the JKIA entrance to Westlands at KES 410 before VAT, a rate that can be adjusted for inflation and the exchange rate; the barrier takes card, cash or mobile money, and the transfer prices below include it. Carjacking is a higher risk on the old airport road (Airport South Road) and on Jogoo Road.",
+        "On a clear road, a private transfer takes about 29 minutes from JKIA to Westlands and about 42 minutes to Karen; on one transfer-booking site a three-seat sedan, tolls included, costs from USD 27.49 to Westlands and from USD 37.35 to Karen. Mombasa Road is very busy at rush hour, check-in can take several hours, and a vehicle security check outside the terminal adds time, so leave early for a flight home. Hemingways Nairobi lists its own transfers at USD 100 from JKIA, Expressway fees included, and USD 60 from Wilson, per vehicle for up to three people.",
+        "Arrange the first ride before you land: a hotel or transfer-company car, or a ride from the Bolt app, which operates in Nairobi. Use only reputable cab companies or apps, check that the plate matches the app, never get into a car that already has a passenger and do not hail taxis on the street. Our [transport guide](kenya/transport-kenya) covers the Madaraka Express and the safari flights from Wilson."
       ]
     }
   ],
@@ -90,9 +94,9 @@
   "food": [
     {
       "name": "Nyama choma with ugali",
-      "description": "Goat roasted over charcoal and served with kachumbari, a tomato and onion salad, and a choice of sides such as ugali, the stiff maize porridge Kenyans eat with their hands.",
-      "whereToLook": "Kengele's at Lavington Green, where the Mbuzi platter is KES 1,750 for 300 g.",
-      "mealPlan": "A long lunch or an easy dinner in Westlands or Kilimani."
+      "description": "Goat roasted over charcoal and served with kachumbari, a tomato and onion salad, and ugali, the stiff maize porridge Kenyans eat with their hands; nyama choma simply means roast meat in Swahili.",
+      "whereToLook": "Kengele's at Lavington Green, where the Mbuzi platter is KES 1,750 for 300 g; for a grand version, Carnivore in Lang'ata roasts meats on Maasai swords over a charcoal pit for a set-price KES 4,950, open daily from midday to 22:00, with lunch served from 12:00 to 15:00 and dinner from 18:00 to 21:00.",
+      "mealPlan": "A long lunch after the giraffes, or dinner the night before a safari; reserve Carnivore at weekends."
     },
     {
       "name": "Sukuma wiki",
@@ -103,20 +107,20 @@
     {
       "name": "Mutura",
       "description": "The African sausage of minced tripe, liver and mutton, sauteed with spring onions and roasted slowly over wood.",
-      "whereToLook": "Amaica on Peponi Road in Westlands, KES 650; the restaurant opens daily from 09:00 to 23:00.",
+      "whereToLook": "Amaica on Peponi Road in Westlands, KES 650.",
       "mealPlan": "A first-night dish in Westlands before a safari."
     },
     {
-      "name": "Tilapia in tomato sauce",
-      "description": "A whole Lake Victoria tilapia poached in tomato, red onion, garlic and coriander, one of the indigenous dishes Amaica cooks in clay pots.",
-      "whereToLook": "Amaica, Peponi Road, Westlands: KES 1,650 for the poached tilapia.",
-      "mealPlan": "Dinner after a day at the national park."
+      "name": "Githeri",
+      "description": "Maize kernels simmered with pulses, an everyday Kenyan one-pot meal; Amaica cooks it in a clay pot with Bambara groundnuts and peanuts.",
+      "whereToLook": "Amaica, Peponi Road, Westlands: KES 950 for the githeri; the restaurant opens daily from 09:00 to 23:00.",
+      "mealPlan": "A light lunch on the city day, or a side for the mutura."
     },
     {
-      "name": "Charcoal-roasted meats at Carnivore",
-      "description": "Meats roasted over a charcoal pit on Maasai swords and carved at your table onto sizzling iron plates, with salads, side dishes and sauces; a vegetarian menu is also offered.",
-      "whereToLook": "Carnivore on Langata Road, open daily for lunch and dinner from midday to 22:00; the fixed-price Beast of a Feast is KES 4,950 with soup, sides, dessert and coffee or tea.",
-      "mealPlan": "The night before a safari, after the Giraffe Centre; reserve a table at weekends."
+      "name": "Mukimo",
+      "description": "A Kikuyu mash of potato, green maize and greens, here with spinach and lentils, served with chicken stewed in tomato gravy and with sautéed cabbage and carrots.",
+      "whereToLook": "Java House, the Kenyan café chain with branches across Nairobi: KES 1,190 for the chicken stew with mukimo.",
+      "mealPlan": "An easy lunch between the museums and Karura."
     }
   ],
   "stayProfile": "city",
@@ -210,7 +214,7 @@
   "faqs": [
     {
       "q": "How many nights do I need in Nairobi?",
-      "a": "One night before the safari and one after it is enough for the park, the nursery and the Giraffe Centre. A single night works if you take the first flight to the Mara from Wilson."
+      "a": "Two. The national park, the elephant nursery and the giraffes fill one full day, so sleep two nights before the safari, or one before and one after it with an evening flight home. With one night, land by midday, see the Giraffe Centre and the Karen Blixen Museum that afternoon and fly to the Mara the next morning."
     },
     {
       "q": "Do I have to book the Sheldrick elephant nursery in advance?",
@@ -218,11 +222,11 @@
     },
     {
       "q": "Do I pay for Nairobi National Park if I only visit the nursery?",
-      "a": "Yes. Since 19 September 2023 the Kenya Wildlife Service charges the park entry fee to every nursery visitor, on top of the Trust's donation. The fee is USD 80 for a non-resident adult and USD 40 for a child."
+      "a": "Yes. Since 19 September 2023 the Kenya Wildlife Service charges the park entry fee to every nursery visitor, on top of the Trust's donation: USD 80 for a non-resident adult and USD 40 for a child. In a vehicle with its fees paid, the same ticket covers a game drive, as long as you leave the park only once."
     },
     {
       "q": "Is Kibera worth visiting?",
-      "a": "No. Canada and France advise against Kibera, so this guide keeps to Karen, the national park and the museums."
+      "a": "No. Canada advises against non-essential travel to Kibera because of its high crime rate, and France advises against it too. Karen, the national park and the museums make a better first visit."
     },
     {
       "q": "Can I walk around the city centre?",
@@ -230,14 +234,18 @@
     },
     {
       "q": "How long does a drive in Nairobi National Park take?",
-      "a": "Four to five hours for a half-day with a driver-guide, from a 06:00 gate opening. The park closes at 18:00, and one entry is valid for up to 24 hours."
+      "a": "Four to five hours for a half-day with a driver-guide, starting at the 06:00 gate opening. The ticket admits you once within 24 hours, so end the drive at the nursery rather than leaving the park in between."
+    },
+    {
+      "q": "How long is the ride from JKIA to Westlands or Karen?",
+      "a": "About 29 minutes to Westlands and about 42 minutes to Karen on a clear road, by Mombasa Road or the Nairobi Expressway; allow more at rush hour. A private sedan starts at USD 27.49 to Westlands and USD 37.35 to Karen on one transfer-booking site, tolls included."
     }
   ],
   "airport": {
     "iata": "NBO",
     "name": "Jomo Kenyatta International Airport",
     "address": "Jomo Kenyatta International Airport, Nairobi, Kenya",
-    "onward": "Use Mombasa Road or the Nairobi Expressway into the city, and arrange the first ride before you land.",
+    "onward": "A private car takes about 29 minutes to Westlands and about 42 minutes to Karen on a clear road, from USD 27.49 and USD 37.35 for a three-seat sedan, tolls included; ask for Mombasa Road or the Nairobi Expressway and book the car before you land.",
     "mode": "gateway"
   },
   "related": [
@@ -288,7 +296,7 @@
     {
       "label": "National Museums of Kenya · Revision of heritage facilities admission fees",
       "url": "https://museums.or.ke/wp-content/uploads/2026/04/Revision-of-NMK-admission-fees-2026-Website.pdf",
-      "supports": "Fees from 7 May 2026 for the Nairobi National Museum, Snake Park and Karen Blixen Museum, opening hours 08:30-17:30 daily, payment through eCitizen.",
+      "supports": "Fees from 7 May 2026 for the Nairobi National Museum, Snake Park, Nairobi Gallery (USD 14 adult, USD 7 child from outside Africa) and Karen Blixen Museum; opening hours 08:30-17:30 daily; payment through eCitizen.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -306,19 +314,19 @@
     {
       "label": "Tamarind Group · Carnivore",
       "url": "https://www.tamarind.co.ke/carnivore/",
-      "supports": "Carnivore opens daily for lunch and dinner, from midday to 22:00; charcoal roasting on Maasai swords.",
+      "supports": "Carnivore open daily from midday to 22:00, lunch 12:00 to 15:00 and dinner 18:00 to 21:00; meats roasted on Maasai swords over a charcoal pit; Beast of a Feast KES 4,950.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Amaica · The Restaurant",
       "url": "https://www.amaica.rest/",
-      "supports": "Address on Peponi Road, Westlands, hours, and the prices and descriptions of mutura and the tilapia dishes.",
+      "supports": "Address on Peponi Road, Westlands, open daily 09:00 to 23:00; artisanal mutura KES 650 and githeri with Bambara groundnuts and peanuts KES 950.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Kenya Gazette · Notice 17419, Nairobi Expressway base toll rates",
       "url": "https://nairobiexpressway.ke/downloads/NAIROBI_EXPRESSWAY_RATES_GAZETTE_071223.pdf",
-      "supports": "Expressway entrances and exits: Mlolongo, Syokimau, SGR, JKIA, the Eastern and Southern Bypasses, Capital Centre, Haile Selassie, Museum Hill, The Mall and Westlands.",
+      "supports": "Expressway entrances and exits; base toll for a Class 3 saloon from the JKIA entrance to Westlands KES 410 excluding VAT (December 2023), adjustable for CPI and the exchange rate.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -330,13 +338,13 @@
     {
       "label": "UK FCDO · Kenya safety and security",
       "url": "https://www.gov.uk/foreign-travel-advice/kenya/safety-and-security",
-      "supports": "Higher-risk areas of Nairobi, use of Mombasa Road or the Nairobi Expressway from JKIA, higher carjacking risk on Airport South Road and Jogoo Road, rush-hour traffic, protests in Nairobi.",
+      "supports": "Crime in Eastleigh, the Central Business District, Mathare, Kibera and slum areas; Mombasa Road or the Nairobi Expressway from JKIA, higher carjacking risk on Airport South Road and Jogoo Road; Mombasa Road busy at rush hour, check-in can take several hours, vehicle security check outside the airport.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Government of Canada · Kenya travel advice",
       "url": "https://travel.gc.ca/destinations/kenya",
-      "supports": "Increased caution in the CBD, Eastleigh, Pangani, Mathare and Kibera; avoid non-essential travel to Kibera; taxi and app rules; express kidnappings.",
+      "supports": "Increased caution in the Central Business District, Eastleigh and Pangani, Mathare and Kibera; avoid non-essential travel to Kibera because of the high crime rate; taxi and app rules.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -348,7 +356,7 @@
     {
       "label": "France Diplomatie · Kenya, sécurité",
       "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/conseils-aux-voyageurs-securite",
-      "supports": "Eastleigh, Pangani, Kibera and Mathare advised against; avoid walking in the city from sunset.",
+      "supports": "Eastleigh, Pangani, Kibera and Mathare advised against; avoid walking in town from sunset.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -408,19 +416,67 @@
     {
       "label": "OpenStreetMap · Nominatim",
       "url": "https://nominatim.openstreetmap.org/",
-      "supports": "Street locations of Hemingways Nairobi (Mbagathi Ridge, Karen), The Monarch (Rose Avenue) and Fairmont The Norfolk (Harry Thuku Road).",
+      "supports": "Street locations of Hemingways Nairobi (Mbagathi Ridge, Karen), The Monarch (Rose Avenue), Fairmont The Norfolk (Harry Thuku Road) and Carnivore (Lang'ata); the road distance from the Nairobi Gallery to the KICC (OSRM, about 1 km).",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Masai Mara Travel · Nairobi National Park day trip",
+      "label": "Airports Taxi Transfers · Jomo Kenyatta Airport to Westlands",
+      "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Jomo-Kenyatta-Airport-to-Westlands",
+      "supports": "Estimated trip time 29 minutes; sedan for three passengers from USD 27.49 one way, taxes and tolls included (a transfer-booking site).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports Taxi Transfers · Jomo Kenyatta Airport to Karen",
+      "url": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Jomo-Kenyatta-Airport-to-Karen",
+      "supports": "Estimated trip time 42 minutes; from USD 37.35 one way, taxes and tolls included (a transfer-booking site).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Museums of Kenya · Nairobi Gallery",
+      "url": "https://museums.or.ke/nairobi-gallery/",
+      "supports": "Location at the Kenyatta Avenue and Uhuru Highway roundabout, Point Zero, the 1913 building and its history, the Murumbi African Heritage Collection.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenyatta International Convention Centre · KICC history",
+      "url": "https://kicc.co.ke/kicc-history/",
+      "supports": "Designed by Karl Henrik Nøstvik in 1967, opened by Jomo Kenyatta on 11 September 1973.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenyatta International Convention Centre · Pricing guideline",
+      "url": "https://kicc.co.ke/pricing-guideline",
+      "supports": "View tower charges: non-resident adult USD 5, non-resident child under 12 USD 3; address on Harambee Avenue and opening hours 06:00-18:00 every day (site footer).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Friends of Karura Forest · Essential information",
+      "url": "https://friendsofkarura.org/essential-information/",
+      "supports": "Entry 06:00 to 17:30, gates locked 19:00, payment by M-Pesa only via eCitizen, Gate A off Limuru Road opposite the Belgian Embassy, Gate C on Kiambu Road, 6 km from the city centre.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Kenya Forest Service · Karura Forest fees (from 29 August 2025)",
+      "url": "https://friendsofkarura.org/wp-content/uploads/2026/03/KARURA-FEES-NOTICE-A3-2027_v8-3-1.pdf",
+      "supports": "Non-resident adult KES 696, child under 13 KES 348, car parking KES 232, two-hour guided walk KES 348; open daily 06:00 to 18:00, last ticket 17:30, exit gates close 19:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Java House · Home",
+      "url": "https://javahouseafrica.com/",
+      "supports": "Chicken stew with mukimo of potato, green maize, spinach and lentils, KES 1,190.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Masaimara.co.ke · Nairobi National Park day trip",
       "url": "https://masaimara.co.ke/safaris/nairobi-national-park-day-trip/",
-      "supports": "Half-day private drive from USD 225 per person for two, park fee included; gate times, rhino sanctuary, Main Gate on Langata Road.",
+      "supports": "A licensed operator based on the Sekenani road: 05:30 pick-up for the 06:00 gate, afternoon drives out by 18:00 when the park closes; 2027 private half-day drive from USD 225 per person for two, USD 245 with the Sheldrick nursery, park and vehicle fees and the nursery donation included; one entry per ticket; Main Gate on Langata Road; animals most active early, cold until about 08:00.",
       "checkedOn": "2026-12-01"
     },
     {
       "label": "Kenya Forest Service · Karura Forest",
       "url": "https://www.kenyaforestservice.org/karura-forest/",
-      "supports": "1,041 hectares, about 200 bird species, entrances on Limuru Road and Kiambu Road.",
+      "supports": "1,041 hectares, about 200 bird species, indigenous trees and plantations, waterfall and caves.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -439,12 +495,13 @@
   "review": {
     "status": "drafted",
     "notes": [
-      "kws.go.ke fails TLS from this environment: Nairobi National Park gate hours and gate names other than the Mbagathi (Workshop) Gate on the Sheldrick page are left out. Park fees come from the Parliament library copy of Legal Notice 160 of 2025 (scanned, read through the coordinator's shared facts); the payment method rests on the Sheldrick page and kwspay.ecitizen.go.ke is script-only.",
+      "kws.go.ke fails TLS from this environment, so Nairobi National Park's gate hours rest on the Masaimara.co.ke operator page and are attributed to it once in the text. Park fees come from the Parliament library copy of Legal Notice 160 of 2025 (scanned, read through the coordinator's shared facts); the payment method rests on the Sheldrick page and kwspay.ecitizen.go.ke is script-only.",
       "Kazuri Beads (kazuri.co.ke) returned a bot-check page and is left out. Kibera and slum tours are not recommended because of the Canadian, US and French advice.",
-      "Nairobi Expressway tolls are not given: the only readable page is the 2023 gazette (base rates excluding VAT), which has been adjusted since. JKIA transfer times are not given: the Kenya Airports Authority page returns 403; distances come from the shared facts.",
+      "Expressway toll: only the December 2023 gazette (base rate, excluding VAT, adjustable) is readable, and the text says so. JKIA journey times and fares come from a transfer-booking site (airportstaxitransfers.com), because the Kenya Airports Authority page returns 403; table distances are OSRM road distances.",
       "Hotel rates come from African Spice Safaris pages (a booking-site page for each hotel) read on 2026-12-01, except Hemingways Nairobi, which is from the hotel's own rate sheet. The Karen Blixen Coffee Garden rate is from the 2027 table on that page. giraffecentre.org was reached at the .org address; giraffecenter.org is an unrelated spam site and is not used.",
       "The sentence 'on a clear morning grazing animals stand in front of the city's towers' rests on Wikimedia Commons titles (Buffalo and Nairobi skyline, Nairobi National Park), not on a published page.",
-      "Carnivore's own page gives midday to 22:00 daily in its FAQ; kenya-7-days and food-kenya use other hours and need aligning (decisions.md). Sheldrick's booking address is protected on its page, so the guide points to the visit page. Maasai Market has no official page and is left out. Expressway toll amounts are not readable (JS table, 2023 gazette only). Distances are OSRM road distances, rounded."
+      "Carnivore's own page lists both 'midday to 10pm' (FAQ) and lunch 12:00-15:00 and dinner 18:00-21:00; the food box gives both. Sheldrick's booking address is protected on its page, so the guide points to the visit page. Maasai Market has no official page and the Nairobi Railway Museum has no readable page (krc.co.ke link is '#', museum domains do not resolve), so both are left out; Ivory Burning Site has no readable source.",
+      "Round 3 (fresh editor, 2026-12-01): nights changed to two (or one either side of the safari) with a real one-night option; nursery re-entry rule rewritten (one entry; drive before or after in a vehicle with fees paid, taxi visitors see the nursery only); JKIA times and fares, the gazette toll sentence and a fare in airport.onward added; the half-day operator named (Masaimara.co.ke, source label corrected from Masai Mara Travel) and park hours attributed to it once; new downtown paragraphs (Nairobi Gallery, KICC view tower) and Karura fees and hours; Carnivore folded into nyama choma, tilapia and the Carnivore item replaced by githeri (Amaica) and mukimo (Java House); governments named in the crime sentence; 'this guide' and 'about figures by road' sentences rewritten."
     ]
   },
   "photos": [

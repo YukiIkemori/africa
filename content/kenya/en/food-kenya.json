@@ -4,17 +4,18 @@
  "region": "",
  "name": "Kenyan food",
  "title": "Kenyan food: nyama choma, ugali, Swahili breakfast and chai",
- "description": "How to read a Kenyan menu: nyama choma by weight, ugali, lake tilapia, mahamri and samaki wa kupaka on the coast, chai, dawa and Tusker, with menu prices.",
- "intro": "Kenyan food is built from a few things done well. In Nairobi it is goat or beef grilled over charcoal and eaten with ugali, the stiff maize porridge, and a heap of sukuma wiki. On the coast the same table fills with coconut, tamarind and cardamom: mahamri doughnuts at breakfast, skewers of mishkaki, and fish brushed with a coconut sauce. Tea is the everyday drink, a hot lemon, ginger and honey dawa warms a cool evening, and a Tusker ends the day.",
- "answer": "Eat nyama choma with ugali in Nairobi, tilapia in the lake towns and a Swahili breakfast on the coast. Reserve one table first: Carnivore in Nairobi, where the set-price grill is KES 4,950. For a cheaper plate, Kengele's in Lavington Green, Nairobi, sells a 300 g goat platter with ugali for KES 1,750, and a hot tea is KES 240 at Java House. Look for mahamri doughnuts at coastal breakfasts.",
+ "description": "What to eat in Kenya and what it costs: nyama choma, ugali, Naivasha tilapia, Nairobi street snacks, Mombasa's waterfront stalls, chai, dawa and Tusker.",
+ "intro": "Kenyan food is built from a few things done well. In Nairobi it is goat grilled over charcoal and eaten with ugali, the stiff maize porridge, and a heap of sukuma wiki greens. At Lake Naivasha it is a whole tilapia fried crisp with garlic and ginger. On the coast the table fills with coconut, tamarind and cloves: mahamri doughnuts and pigeon peas in coconut, fish grilled over charcoal under a coconut sauce, and spiced coffee poured in tiny cups outside Fort Jesus. Tea is the everyday drink, a hot lemon, ginger and honey dawa warms a cool evening, and a Tusker ends the day.",
+ "answer": "Eat nyama choma with ugali in Nairobi, fried tilapia at Lake Naivasha and a Swahili breakfast of mahamri and coconut pigeon peas on the coast. Reserve one table first: Carnivore in Lang'ata, Nairobi, where the set meal is KES 4,950. A 300 g goat platter with ugali and a Tusker Lager come to KES 2,150 at Kengele's in Lavington Green, and a lunch plate at a simple Nairobi restaurant costs about KES 300 to KES 800.",
  "duration": "One nyama choma meal, one tilapia lunch and one Swahili breakfast",
  "base": "Nairobi and the coast",
  "season": "All year.",
- "searchIntent": "Kenyan food guide: what nyama choma, ugali, sukuma wiki, mahamri and samaki wa kupaka are, what to order in Nairobi and on the coast, and what meals cost.",
+ "searchIntent": "Kenyan food guide: what nyama choma, ugali, sukuma wiki, mutura, mahamri and samaki wa kupaka are, where to eat them in Nairobi, at Lake Naivasha and on the coast, and what a street snack, a cafe lunch and a grill dinner cost.",
  "keywords": [
   "Kenyan food",
   "nyama choma",
   "ugali",
+  "Kenyan street food",
   "Swahili food Kenya",
   "Kenya meal prices",
   "Kenyan dawa"
@@ -29,65 +30,67 @@
   {
    "title": "A Kenyan meal in one plate",
    "paragraphs": [
-    "Most everyday Kenyan meals are built the same way: a starch, something green and something from the pot or the grill. The starch is usually ugali, a stiff porridge of maize flour boiled in water until it holds its shape, eaten across East and southern Africa and the everyday staple in Kenya. The green is sukuma wiki, collard greens cooked with onions and spices; the name means \"push the week\" in Swahili, because the leaves are cheap and available all year. Add a grilled or stewed meat and kachumbari, a fresh salad of tomato and onion, and you have the plate that Kenyan restaurants from a roadside grill to a hotel carvery are built around.",
-    "Three other dishes appear on menus and in homes. Githeri is maize kernels and beans boiled together in one pot, the staple of the Gikuyu, Meru, Embu and Kamba people in central and eastern Kenya. Mukimo, from the same region, is potatoes mashed with green vegetables, sometimes with maize and beans, and is served with beef stew or nyama choma. Chapati, a fried flatbread that came to East Africa with Indian traders and railway workers, is eaten with stew."
-   ],
-   "asOf": "2026-12-01"
+    "Most everyday Kenyan meals are built the same way: a starch, something green and something from the pot or the grill. The starch is usually ugali, maize flour boiled with water into a stiff, dough-like porridge that holds its shape on the plate. It is the default starch across the country and comes with almost everything, from grilled fish to meat stews. The green is sukuma wiki, collard greens cooked with onion and spices; the name means \"push the week\" in Swahili, because the leaves are cheap and there all year. Add a stew or a piece of grilled meat and kachumbari, a fresh salad of tomato and onion, and you have the plate that a roadside cafe and a Nairobi grill house are both built around.",
+    "Three other dishes turn up on menus and at home. Githeri is maize and beans boiled together in one pot, the staple of the Gikuyu, Meru, Embu and Kamba of central and eastern Kenya; Amaica in Westlands, Nairobi, cooks it in a clay pot with Bambara groundnuts and peanuts for KES 950. Mukimo, from the communities around Mount Kenya, is potatoes mashed with green vegetables, sometimes with maize and beans, and is served beside a stew or nyama choma; Java House serves a mukimo of potato, green maize, spinach and lentils with chicken in tomato gravy for KES 1,190. Chapati, the thin wheat flatbread that arrived with the Indian workers who built the Uganda Railway, is torn and used to scoop up stew. Spiced rice is everywhere too: pilau, cooked with cardamom, cumin, cinnamon and cloves, and biryani."
+   ]
   },
   {
-   "title": "How Kenyans eat: grills, hoteli and kibanda",
+   "title": "Hoteli, kibanda and street food",
    "paragraphs": [
-    "Ugali is eaten with the fingers: you pinch off a piece, roll it into a ball, press a hollow into it with your thumb and use it to scoop up stew or greens. Most of Kenya eats out at a hoteli, which in Kenya means a plain local cafe, or at a kibanda, a roadside kiosk; ugali is found in them and in the budget eateries along the highways, and nyama choma is sold at food stands and local cafes everywhere. Prices there are settled at the counter.",
-    "A nyama choma meal is a social event rather than a quick plate. The meat is grilled over charcoal and ordered by weight, so you choose a portion for the number of people at the table, and everyone eats from the same platter. Sit-down grills such as Kengele's and Carnivore in Nairobi, which are in the cost table below, are the same meal in a restaurant setting; on the street, mutura, a blood sausage of beef or goat with tripe and chilli, is grilled on a stand and sold by vendors."
+    "Ugali is eaten with the fingers: break off a piece of the sticky dough and dip it into the stew or the greens, and do not leave it in the sauce for long, or it starts to fall apart. You will meet it at its plainest in a hoteli, as Kenyans call a simple local cafe, at a kibanda, a roadside food kiosk, and in the roadhouses of the junction towns on the way to the parks. In Nairobi a full lunch plate at a simple restaurant costs about KES 300 to KES 800, and many office workers lunch for less on street snacks: a smokie, a small sausage from a street vendor, costs about KES 70.",
+    "Nairobi's street food is cheap, quick and mostly grilled or fried. Mahindi choma, grilled maize seasoned with salt, chilli or lemon, is sold on the streets, and samosas, crisp pastries filled with spiced meat, vegetables or potatoes, are everywhere. Smocha is a grilled smokie rolled in a chapati with kachumbari and sauce, mayai pasua is a boiled egg split open and filled with kachumbari and chilli, and chips mayai, chips cooked into an omelette, is a dish Kenya shares with Tanzania. Mutura is Kenya's own sausage: intestines stuffed with chopped offal, meat and spices, often with blood, then boiled or grilled. Street grills sell it hot; Amaica on Peponi Road in Westlands makes it from minced tripe, liver and mutton roasted slowly over firewood, for KES 650.",
+    "Between the street and the grill houses sit the cafes. At Java House two chapatis cost KES 200, a giant beef or chicken samosa KES 320 and a side of sukuma wiki KES 260, and its grilled mains come with ugali, chapati or sukuma wiki among the sides."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Nyama choma, and how to order it",
    "paragraphs": [
-    "Nyama choma means \"barbecued meat\" in Swahili, and it is Kenya's great social meal: meat grilled over charcoal or wood, traditionally eaten with the hands, and the centre of any gathering of friends. Goat is preferred, and beef is also grilled. At Kengele's in Lavington Green, Nairobi, the Mbuzi platter is goat served with kachumbari and a choice of rice, roast potato wedges, ugali, mashed potatoes or chips, sold by weight from 300 g up to 1.2 kg.",
-    "If you want to eat as much as you can, Carnivore on Langata Road in Nairobi serves a set-price meal. It begins with soup and brown bread, then the meat keeps coming until you lower the white flag on the central tray: rump steak, leg of lamb, pork ribs, beef ribs, chicken wings and sausages, with crocodile, ostrich, turkey and ox balls among them. Ugali, rice, roast potatoes and chips come on the side, followed by dessert and Kenyan tea or coffee. Children under 12 pay half and under 5 nothing, and there is a vegetarian version. Carnivore is open daily from midday to 22:00."
+    "Nyama choma means \"barbecued meat\" in Swahili, and it is Kenya's great social meal: goat, the default meat, or beef, slow-grilled over charcoal and served with kachumbari and ugali or greens at roadside grills, bars and family gatherings. It is ordered by weight, so order for the table; half a kilo is a hearty portion for one. At Kengele's in Lavington Green, Nairobi, the Mbuzi (goat) platter comes with kachumbari and a choice of ugali, rice, roast potato wedges, mashed potatoes or chips, in steps from 300 g up to 1.2 kg.",
+    "For the full feast, Carnivore in Lang'ata, Nairobi, serves a set-price meal. Meat is roasted on Maasai swords over a charcoal pit at the entrance, and after soup and brown bread the carvers move from table to table, slicing it onto sizzling cast-iron plates until you lower the white flag on your table: rump steak, leg of lamb, pork and beef ribs, chicken wings and sausages, with crocodile, ostrich, turkey and ox balls among them. Ugali, rice, roast potatoes and chips come on the side, then dessert and Kenyan tea or coffee. The meal costs KES 4,950 at lunch or dinner, and KES 4,000 in its vegetarian version, with falafel, a vegetable sampler with chapati and a choice of pasta, a bean wrap or a Swahili vegetable stew. Children under 12 pay half and under 5 nothing. Carnivore is open daily from midday to 22:00, with lunch served from 12:00 to 15:00 and dinner from 18:00 to 21:00; reserve for weekends and holidays."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "Fish from the lakes: tilapia with ugali",
+   "title": "Tilapia on the route: Nairobi and Lake Naivasha",
    "paragraphs": [
-    "Away from the coast, the fish is tilapia, the common freshwater fish of Kenya, fried whole and served with ugali and kachumbari. In Nairobi, Mama Oliech is known for exactly that: fish dominates its menu, and the signature dish is a whole fried tilapia. On Lake Victoria, Dunga Hill Camp in Kisumu serves tilapia on a lakeside terrace with ugali, fries and traditional vegetables, with a view over the water."
+    "Away from the sea, the fish is tilapia, the freshwater fish of Kenya's lakes, served whole on the bone. In Nairobi, Amaica on Peponi Road in Westlands poaches a whole Lake Victoria tilapia in tomato, red onion, garlic and coriander for KES 1,650, and cooks it the coast's way at the same price: grilled over charcoal and smothered in a thick sauce of coconut cream, turmeric, lime and chilli. The restaurant slow-cooks its Kenyan dishes in clay pots and serves them in a garden in Westlands, open daily from 09:00 to 23:00, with a branch at JKIA in Terminal 1A that never closes.",
+    "At Lake Naivasha, the restaurant at Fisherman's Camp, on the Moi South Lake Road about 20 km from Naivasha town, lists a whole tilapia fried crisp with garlic and ginger among its best sellers, with traditional ugali on the side. Its bar looks over the lake, where you can watch black-and-white colobus monkeys in the acacias and hippos grazing on the shore. The [Nairobi guide](kenya/nairobi) and the [Lake Naivasha guide](kenya/lake-naivasha-and-hells-gate) place both on the route."
    ],
    "asOf": "2026-12-01"
   },
   {
-   "title": "The coast: Swahili breakfast, mishkaki and fish in coconut",
+   "title": "The coast: Swahili breakfast, waterfront stalls and Old Town coffee",
    "paragraphs": [
-    "On the coast the food leans on coconut, tamarind, cardamom and chilli, and on the long trade across the Indian Ocean. A Swahili breakfast puts it all on one plate: mbaazi, pigeon peas cooked in coconut, mahamri, Swahili doughnuts made with coconut milk, katlesi, a beef and potato cake, and mkate wa mayai, a cardamom egg bread. Hemingways Watamu serves it with a grilled tomato with tamarind and two eggs for KES 2,500. In Mombasa Old Town, Jahazi Coffee House on Ndia Kuu Road serves traditional Swahili dishes with Swahili coffees and teas. Mahamri are a variety of the fried bread called mandazi, and mandazi are sold plain as a snack with tea.",
-    "The Gede menu at the same hotel shows the coast's street food in sit-down form: mishkaki, grilled skewers of marinated chicken or beef (KES 1,200 to KES 1,500), and pweza choma, grilled octopus skewers served with viazi karai, potatoes fried with garlic, coriander, lemon and chilli (KES 950). The dish to look for at a beach restaurant is samaki wa kupaka, a whole fish grilled over charcoal and then brushed with a sauce of coconut milk, tamarind and turmeric, a favourite on the coast during Ramadan. Fish, prawns and octopus are served in coconut-rich curries, and pilau and biryani, spiced rice dishes that East Africa shares with South Asia and the Middle East, are staples too.",
-    "For a seafood lunch beyond the resorts, Nautilus on Old Ferry Road in Kilifi serves seafood. The [Diani Beach guide](kenya/diani-beach) and the [Watamu guide](kenya/watamu) cover the beaches these meals sit on."
+    "On the coast the food leans on coconut, tamarind, cloves and cinnamon, the legacy of a long trade that brought spices from India and the Persian Gulf. A Swahili breakfast puts it on one plate: mbaazi, pigeon peas cooked in coconut, mahamri, the Swahili doughnut, katlesi, a beef and potato cake, and mkate wa mayai, a cardamom egg bread. Mandazi, the plainer, semisweet triangular doughnut, is sold everywhere with a morning chai; eat it fresh, because it turns rubbery as the day goes on.",
+    "Mombasa's street food grew up around the port in the 1950s, when eateries opened in makeshift stalls outside the port gates and in the alleys and parks nearby. The liveliest place to taste it today is Mama Ngina Waterfront, the seafront formerly called Mama Ngina Drive, which comes alive at sunset, its more than 70 stalls hung with lanterns that flicker after dark. They fry masala cassava with chilli and lemon, cassava crisps (kachiri), bhajia and katlesi, sell vitumbua (coconut rice cakes), mahamri and mbaazi ya nazi, and grill fresh seafood; to drink there is madafu, the water of a green coconut, and ukwaju, tamarind juice. The stalls post no prices, so carry small notes.",
+    "In the Old Town, coffee is the evening ritual. Outside Fort Jesus, sellers brew kahawa chungu, the bitter coffee, and kahawa tamu, the sweetened one, over charcoal with cardamom, cinnamon and cloves, and pour it into tiny ceramic cups with small doughnuts or fried dumplings; in the evenings men set up temporary coffee benches in the Old Town lanes. Mishkaki, skewers of meat marinated in tikka spices, grilled over charcoal and served with tamarind sauce and chapati, come from street grills in every coastal town.",
+    "The coast's signature fish is samaki wa kupaka: a whole fish grilled over charcoal and smothered in a sauce of coconut milk, tamarind and turmeric, a family favourite during Ramadan. Prawns and octopus are cooked in coconut the same way. Look for them in the Swahili eateries of Ukunda, near Diani, and of Watamu village. For a splurge, Hemingways Watamu serves the full Swahili breakfast, with a grilled tomato in tamarind and two eggs, for KES 2,500. The [Diani Beach guide](kenya/diani-beach) and the [Watamu guide](kenya/watamu) cover the beaches these meals sit on."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Chai, dawa, coffee and Tusker",
    "paragraphs": [
-    "Chai is sweet, milky tea, often drunk at breakfast with mandazi. Kenya is the world's largest exporter of black tea, grown in the highlands on both sides of the Rift Valley, and tea is on every cafe menu: at Java House a regular or masala tea costs KES 240. Dawa, the Swahili word for medicine, comes in two versions: a hot drink of lemon, ginger and honey (KES 280 at Java House, with cinnamon, turmeric, mint and citrus versions at KES 310) and a bar cocktail of vodka, lime and honey.",
-    "Kenyan coffee is grown on the high plateaus around Mount Kenya and the Aberdares, among other highland areas, and a cafe espresso starts at KES 220 at Java House. Tusker is a pale lager of about 4.2% alcohol, first brewed in 1922 by what is now East African Breweries; its slogan, Bia yangu, Nchi yangu, means \"my beer, my country\" in Swahili."
+    "Chai is sweet, milky tea, and many Kenyans start the day with a cup and a mandazi. Kenya grows its tea in the highlands on both sides of the Great Rift Valley and is one of the world's largest exporters of black tea; at Java House a regular or masala tea costs KES 240 and a pot of Kenyan tea KES 360. Dawa, Swahili for \"medicine\", comes two ways: hot, as lemon and ginger with honey (KES 280 at Java House, with cinnamon, turmeric, mint and citrus versions at KES 310), and cold, as the bar cocktail of vodka, lime and honey, from KES 800 at Kengele's.",
+    "Kenyan coffee grows on the high plateaus around Mount Kenya and the Aberdares, among other highland areas, and a Java House espresso starts at KES 220. Tusker is a pale, German-style lager from a brewery founded in 1922, which served its first pint at the Stanley Hotel in Nairobi; the name recalls the elephant that killed the brewery's founder on a hunting trip. It comes as standard Tusker, the stronger Tusker Export and the fuller Tusker Malt, and at Kengele's a Tusker Lager or a Tusker Malt costs KES 400. Alcohol is avoided in Muslim communities, which shapes the Swahili coast, and many Indian-run restaurants there serve none."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "What a meal costs",
    "paragraphs": [
-    "These are the prices on each restaurant's own menu, in Kenyan shillings, with taxes and service included where the menu says so. They show a sit-down meal; a plate at a hoteli or kibanda costs less and is priced at the counter.",
-    "| Place and meal | What it is | Price |\n| --- | --- | --- |\n| Java House, Nairobi: breakfast | The Full Java Breakfast Combo with a hot drink or a small juice | KES 1,040 |\n| Java House, Nairobi: tea | A regular or masala tea | KES 240 |\n| Kengele's, Lavington Green, Nairobi: lunch | A 300 g Mbuzi (goat) platter with kachumbari and ugali | KES 1,750 |\n| Carnivore, Nairobi: lunch or dinner | The set-price meal with soup, grilled meats, sides, dessert and tea or coffee | KES 4,950 |\n| Hemingways Watamu: breakfast | The Swahili breakfast of mbaazi, mahamri, katlesi and mkate wa mayai | KES 2,500 |\n| Hemingways Watamu, Gede menu: a light meal | Grilled octopus skewers with viazi karai, or mishkaki skewers | KES 950, or KES 1,200 to KES 1,500 |",
-    "Java House and Carnivore include taxes in their prices, and the Hemingways menus include government taxes, the catering levy and service charge. Our [money guide](kenya/money-kenya) explains how to pay by card or M-Pesa."
+    "The prices below come from each place's own menu in Kenyan shillings, except the first two rows, which are typical Nairobi street and lunch prices reported in July 2026. Read the table from top to bottom: a street snack, a cheap plate, a cafe, a Kenyan restaurant and a splurge.",
+    "| Level | Place and meal | Price |\n| --- | --- | --- |\n| Street | A smokie from a Nairobi street vendor | about KES 70 |\n| Cheap | A full lunch plate at a simple Nairobi restaurant | about KES 300 to KES 800 |\n| Cafe | Java House, Nairobi: two chapatis, a giant samosa or a regular tea | KES 200, KES 320 or KES 240 |\n| Cafe | Java House, Nairobi: the Full Java Breakfast Combo with a hot drink or a small juice | KES 1,040 |\n| Mid-range | Amaica, Westlands, Nairobi: mutura, or a whole poached tilapia | KES 650, or KES 1,650 |\n| Mid-range | Kengele's, Lavington Green, Nairobi: a 300 g goat platter with ugali, and a Tusker Lager | KES 1,750 and KES 400 |\n| Splurge | Carnivore, Lang'ata, Nairobi: the set-price meal (vegetarian KES 4,000) | KES 4,950 |\n| Splurge | Hemingways Watamu: the Swahili breakfast | KES 2,500 |",
+    "Java House prices include 16% VAT and the 2% catering levy, Carnivore's include taxes, and Hemingways' include taxes, the catering levy and service charge. Our [money guide](kenya/money-kenya) explains how to pay by card or M-Pesa."
    ],
    "asOf": "2026-12-01"
   },
   {
    "title": "Allergies and water",
    "paragraphs": [
-    "Tell the waiter about any allergy before you order. The à la carte menu at Hemingways Watamu marks each dish for alcohol, nuts, pork, gluten and dairy.",
-    "The health advice for water and salads is bottled or treated water and peeling or washing fruit and vegetables. The [health and safety guide](kenya/health-and-safety-kenya) covers the wider health advice for the trip."
+    "Tell the waiter about any allergy before you order: peanuts and coconut run through Kenyan cooking, from Amaica's peanut soup and peanut-stewed beef in Nairobi to the coconut sauces of the coast.",
+    "Drink only bottled or treated water and peel or wash fruit and vegetables. The [health and safety guide](kenya/health-and-safety-kenya) covers the wider health advice for the trip."
    ],
    "asOf": "2026-12-01"
   }
@@ -95,19 +98,23 @@
  "faqs": [
   {
    "q": "What is nyama choma?",
-   "a": "Grilled meat, usually goat or beef, cooked over charcoal, ordered by weight and eaten with ugali and kachumbari. At Kengele's in Nairobi a 300 g goat platter costs KES 1,750."
+   "a": "Barbecued meat, usually goat or beef, grilled over charcoal, ordered by weight and eaten with ugali and kachumbari. Half a kilo is a hearty portion for one."
   },
   {
    "q": "What is ugali?",
-   "a": "A stiff porridge of maize flour boiled in water, the everyday staple of Kenya. It is eaten with the fingers with sukuma wiki, stew or grilled meat."
+   "a": "Maize flour boiled with water into a stiff porridge, the everyday starch of Kenya. Break off a piece with your fingers and dip it into stew or greens."
   },
   {
-   "q": "What is a Swahili breakfast?",
-   "a": "A coastal plate of mbaazi (pigeon peas in coconut), mahamri doughnuts, a beef and potato cake and cardamom egg bread. Hemingways Watamu serves it for KES 2,500."
+   "q": "What does a meal cost in Kenya?",
+   "a": "About KES 300 to KES 800 for a lunch plate at a simple Nairobi restaurant, KES 650 to KES 1,750 for a dish at a sit-down Kenyan restaurant such as Amaica in Westlands, and KES 4,950 for Carnivore's set meal. Street snacks such as a smokie cost about KES 70."
   },
   {
    "q": "How much does Carnivore cost?",
-   "a": "KES 4,950 for lunch or dinner, KES 4,000 for the vegetarian menu, half price for children under 12 and free under 5."
+   "a": "KES 4,950 for lunch or dinner and KES 4,000 for the vegetarian menu; children under 12 pay half and under 5 nothing. It opens daily from midday to 22:00, with lunch from 12:00 to 15:00 and dinner from 18:00 to 21:00."
+  },
+  {
+   "q": "Where can I eat street food in Mombasa?",
+   "a": "At Mama Ngina Waterfront, where more than 70 stalls come alive at sunset with masala cassava, bhajia, vitumbua, mahamri, grilled seafood and coconut water, and in the Old Town, where spiced coffee is poured outside Fort Jesus."
   },
   {
    "q": "What is dawa?",
@@ -116,6 +123,7 @@
  ],
  "related": [
   "nairobi",
+  "lake-naivasha-and-hells-gate",
   "diani-beach",
   "watamu",
   "money-kenya",
@@ -126,43 +134,37 @@
  "food": [
   {
    "name": "Nyama choma with ugali",
-   "description": "Goat grilled over charcoal and carved by weight, with kachumbari and a mound of ugali.",
-   "whereToLook": "Kengele's, Lavington Green, Nairobi: the Mbuzi platter, 300 g for KES 1,750, served with ugali or another side.",
+   "description": "Goat grilled over charcoal and sold by weight, with kachumbari and a mound of ugali.",
+   "whereToLook": "Kengele's, Lavington Green, Nairobi: the Mbuzi platter, 300 g for KES 1,750 with ugali or another side.",
    "mealPlan": "A long lunch in Nairobi."
   },
   {
-   "name": "Fried tilapia with ugali and kachumbari",
-   "description": "A whole fried freshwater fish with a mound of ugali and a tomato and onion salad.",
-   "whereToLook": "Mama Oliech in Nairobi, known for whole fried tilapia, or Dunga Hill Camp on the shore of Lake Victoria in Kisumu.",
-   "mealPlan": "Lunch in Nairobi or on a Kisumu day."
-  },
-  {
    "name": "Mutura",
-   "description": "A grilled Kenyan sausage of beef or goat, tripe and blood, seasoned with onion and chilli.",
-   "whereToLook": "Roadside grill stands in Nairobi, where street vendors sell it hot from the coals.",
-   "mealPlan": "A street snack in the evening."
+   "description": "Kenya's own sausage of tripe, liver and meat, grilled over wood until the skin crisps.",
+   "whereToLook": "Amaica, Peponi Road, Westlands, Nairobi, for KES 650; street grills across Nairobi sell it hot.",
+   "mealPlan": "A first-night snack in Nairobi before a safari."
   },
   {
-   "name": "Swahili breakfast",
-   "description": "Mbaazi in coconut, mahamri, a beef and potato cake and cardamom egg bread, with a tamarind tomato.",
-   "whereToLook": "Jahazi Coffee House on Ndia Kuu Road in Mombasa Old Town for traditional Swahili dishes; Hemingways Watamu serves the full plate for KES 2,500.",
-   "mealPlan": "Breakfast on the coast."
+   "name": "Fried tilapia with ugali",
+   "description": "A whole lake tilapia fried crisp with garlic and ginger and eaten with ugali.",
+   "whereToLook": "The restaurant at Fisherman's Camp, Moi South Lake Road, Lake Naivasha.",
+   "mealPlan": "Lunch after a boat ride on the lake."
   },
   {
    "name": "Samaki wa kupaka",
-   "description": "A whole fish grilled over charcoal and brushed with coconut milk, tamarind and turmeric sauce.",
-   "whereToLook": "Seafood restaurants on the coast, for example Nautilus on Old Ferry Road in Kilifi.",
-   "mealPlan": "A sunset dinner by the sea."
+   "description": "Fish grilled over charcoal and smothered in coconut, turmeric and a sour note of tamarind or lime.",
+   "whereToLook": "Amaica, Westlands, Nairobi, makes it with lake tilapia for KES 1,650; on the coast, the Swahili eateries of Ukunda and Watamu village.",
+   "mealPlan": "Dinner in Nairobi, or by the sea on the coast."
+  },
+  {
+   "name": "Mahamri and mbaazi",
+   "description": "Swahili doughnuts with pigeon peas simmered in coconut.",
+   "whereToLook": "The stalls of Mama Ngina Waterfront, Mombasa; Hemingways Watamu serves both in its Swahili breakfast for KES 2,500.",
+   "mealPlan": "An evening snack on the Mombasa seafront, or breakfast on the coast."
   }
  ],
- "foodSection": 3,
+ "foodSection": 7,
  "sources": [
-  {
-   "label": "Wikipedia · Ugali",
-   "url": "https://en.wikipedia.org/wiki/Ugali",
-   "supports": "Ugali as a stiff maize-meal porridge eaten in Kenya and other African countries.",
-   "checkedOn": "2026-12-01"
-  },
   {
    "label": "Wikipedia · Sukuma wiki",
    "url": "https://en.wikipedia.org/wiki/Sukuma_wiki",
@@ -178,139 +180,139 @@
   {
    "label": "Wikipedia · Mukimo",
    "url": "https://en.wikipedia.org/wiki/Mukimo",
-   "supports": "Mukimo as mashed potatoes and green vegetables from the Mount Kenya region, served with stew and nyama choma.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Nyama choma",
-   "url": "https://en.wikipedia.org/wiki/Nyama_choma",
-   "supports": "Nyama choma as grilled meat, goat preferred in Kenya, over wood or charcoal, eaten with the hands.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Mutura",
-   "url": "https://en.wikipedia.org/wiki/Mutura",
-   "supports": "Mutura as a Kenyan blood sausage of beef or goat, tripe and blood, sold by street vendors.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Chapati",
-   "url": "https://en.wikipedia.org/wiki/Chapati",
-   "supports": "The fried East African chapati and its introduction by Indian traders and railway workers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Mandazi",
-   "url": "https://en.wikipedia.org/wiki/Mandazi",
-   "supports": "Mandazi as fried bread from the Swahili coast; mahamri when made with coconut milk.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Pilaf",
-   "url": "https://en.wikipedia.org/wiki/Pilau",
-   "supports": "Pilau as a spiced rice dish that is a staple in East African cuisines.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Wikipedia · Biryani",
-   "url": "https://en.wikipedia.org/wiki/Biryani",
-   "supports": "Biryani as a mixed rice dish of spiced meat, seafood or vegetables.",
+   "supports": "Mukimo as mashed potatoes and green vegetables from the Mount Kenya region, sometimes with maize and beans, served with stew and nyama choma.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Wikipedia · Tea production in Kenya",
    "url": "https://en.wikipedia.org/wiki/Tea_production_in_Kenya",
-   "supports": "Kenya as the world's largest exporter of black tea, grown in the highlands on both sides of the Rift Valley.",
+   "supports": "Tea grown in the Kenyan Highlands on both sides of the Great Rift Valley; Kenya as the world's largest exporter of black tea in 2018.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Wikipedia · Coffee production in Kenya",
    "url": "https://en.wikipedia.org/wiki/Coffee_production_in_Kenya",
-   "supports": "Coffee-growing regions: the high plateaus around Mount Kenya and the Aberdares, Kisii, Nakuru, Kericho and others.",
+   "supports": "Coffee-growing regions: the high plateaus around Mount Kenya and the Aberdare Range, among others.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Lonely Planet · What to eat and drink in Kenya",
    "url": "https://www.lonelyplanet.com/articles/what-to-eat-and-drink-in-kenya",
-   "supports": "Ugali eaten with the fingers at roadhouses and budget eateries; nyama choma at food stands and local cafes; chai as sweet milky tea with mandazi; dawa as vodka, lime and honey; tilapia as the common freshwater fish; seafood in coconut curries; Nautilus in Kilifi.",
+   "supports": "Ugali as boiled maize flour eaten with the fingers, served everywhere including highway roadhouses; spices from India and the Persian Gulf on the coast; chapati and the Uganda Railway workers; pilau and biryani everywhere; samosas; goat as the default meat; nyama choma as barbecued meat, a half-kilo portion; tilapia; coconut, cloves and cinnamon on the coast; chai with mandazi, a semisweet triangular doughnut best fresh; Tusker as a pale German-style lager, brewery founded 1922, first pint at the Stanley Hotel, named after the elephant that killed its founder, three varieties; alcohol avoided in Muslim communities and at many Indian-run restaurants; dawa as vodka, lime and honey.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Lonely Planet · Mama Oliech, Nairobi",
-   "url": "https://www.lonelyplanet.com/kenya/nairobi/restaurants/mama-oliech/a/poi-eat/1582555/355332",
-   "supports": "Fish dominates the menu; the signature dish is a whole fried tilapia, often with ugali and kachumbari.",
+   "label": "Citizen Digital · Nairobi workers battle tough times with cheap lunches (13 July 2026)",
+   "url": "https://citizen.digital/article/nairobi-workers-battle-tough-times-with-cheap-lunches-n386380",
+   "supports": "A proper meal at a Nairobi restaurant costs between KES 300 and KES 800; smokies cost about KES 70; street vendors serve office workers at lunch.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "The Star · Dunga Hill Camp: cool stop for breeze and tasty tilapia",
-   "url": "https://www.the-star.co.ke/sasa/travel/2021-04-11-dunga-hill-camp-cool-stop-for-breeze-and-tasty-tilapia",
-   "supports": "Dunga Hill Camp in Kisumu: lakeside terrace, tilapia with ugali, fries and traditional vegetables.",
+   "label": "The Kenya Times · Kenyan street food trends 2026 (23 June 2026)",
+   "url": "https://thekenyatimes.com/latest-kenya-times-news/top-10-street-food-dominating-kenya-in-2026/",
+   "supports": "Mutura as intestines stuffed with blood, chopped offal and spices, boiled or grilled; nyama choma slow-grilled over charcoal with kachumbari and ugali; smocha, mayai pasua, samosas, viazi karai and roasted maize (mahindi choma) with salt, chilli or lemon.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Culture Trip · The 10 best restaurants in Mombasa's Old Town",
-   "url": "https://theculturetrip.com/africa/kenya/articles/the-10-best-restaurants-in-mombasas-old-town",
-   "supports": "Jahazi Coffee House on Ndia Kuu Road serves traditional Swahili dishes; Nautilus on Old Ferry Road, Kilifi, serves seafood.",
+   "label": "The Standard · Easy recipe: chips mayai",
+   "url": "https://www.standardmedia.co.ke/food/article/2001467250/easy-recipe-chips-mayai",
+   "supports": "Chips mayai as fried chips and eggs, common in Tanzania and also eaten in Kenya.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "The Standard · Charcoal grilled fish in tangy coconut sauce, samaki wa kupaka",
-   "url": "https://www.standardmedia.co.ke/evewoman/food/article/2001242180/charcoal-grilled-fish-in-tangy-coconut-sauce-samaki-wa-kupaka",
-   "supports": "Samaki wa kupaka as grilled fish in a coconut, tamarind and turmeric sauce, a Swahili favourite during Ramadan.",
+   "label": "Amaica · The Restaurant",
+   "url": "https://www.amaica.rest/",
+   "supports": "Peponi Road, Westlands, open daily 09:00 to 23:00; JKIA Terminal 1A branch open 24/7; clay-pot cooking; artisanal mutura (tripe, liver, mutton, roasted over firewood) KES 650; Lake Victoria tilapia poached in tomato, red onion, garlic and coriander KES 1,650; samaki wa kupaka of lake tilapia in coconut cream, turmeric, lime and chilli KES 1,650; githeri with Bambara groundnuts and peanuts KES 950; pilau with cardamom, cumin, cinnamon and cloves; peanut soup and beef in peanut sauce.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Wikipedia · Tusker (African beer)",
-   "url": "https://en.wikipedia.org/wiki/Tusker_(African_beer)",
-   "supports": "Tusker as a 4.2% pale lager of East African Breweries, first brewed in 1922, with the slogan Bia yangu, Nchi yangu.",
+   "label": "African Spice Safaris · Fisherman's Camp Naivasha (booking-site page)",
+   "url": "https://africanspicesafaris.com/tour/fishermans-camp-naivasha/",
+   "supports": "Moi South Lake Road, about 20 km from Naivasha town; restaurant best sellers including crispy whole fried tilapia in garlic and ginger and traditional ugali; bar overlooking the lake, colobus monkeys and grazing hippos.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Kengele's Lavington Green · Food menu",
    "url": "https://s3.tamarind.michaelgift.cloud/live/locations/kengeles/menu/food-menu.pdf",
-   "supports": "Mbuzi platter by weight, accompaniments and the 300 g price.",
+   "supports": "Mbuzi platter by weight from 300 g to 1.2 kg with kachumbari and a choice of sides including ugali; 300 g KES 1,750; Dawa cocktail of honey, lime, sugar, ice and vodka from KES 800.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kengele's Lavington Green · Beverage menu",
+   "url": "https://s3.tamarind.michaelgift.cloud/live/locations/kengeles/menu/beverage-menu.pdf",
+   "supports": "Tusker Lager KES 400 and Tusker Malt KES 400.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Carnivore Restaurant · Beast of a Feast menu",
    "url": "https://s3.tamarind.michaelgift.cloud/live/locations/carnivore/menu/beast-of-a-feast-menu.pdf",
-   "supports": "The set-price meal, the meats served, the vegetarian and children's prices.",
+   "supports": "Soup and brown bread, the meats served, sides, dessert and tea or coffee; KES 4,950 lunch or dinner, KES 4,000 vegetarian, children under 12 half, under 5 free, taxes included.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Carnivore Restaurant · Vegetarian menu",
+   "url": "https://s3.tamarind.michaelgift.cloud/live/locations/carnivore/menu/vegetarian-menu.pdf",
+   "supports": "Falafel burger, vegetable sampler with chapati, and a choice of pasta, red bean wrap or vegetable Swahili.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Tamarind Group · Carnivore",
-   "url": "https://www.tamarind.co.ke/locations/carnivore",
-   "supports": "Carnivore on Langata Road: open daily from midday to 22:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hemingways Watamu · Gede restaurant menu",
-   "url": "https://hemingways-collection.com/wp-content/uploads/2025/09/HWL-New-Menu-GEDE-Restaurant-Forodhani-09.2025-WEB.pdf",
-   "supports": "Swahili and Arab street-food dishes in KES: mishkaki, pweza choma with viazi karai.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hemingways Watamu · Breakfast menu",
-   "url": "https://www.hemingways-collection.com/wp-content/uploads/2025/09/HWL-New-Menu-BREAKFAST-09.2025-WEB.pdf",
-   "supports": "The Swahili breakfast with mbaazi, mahamri, katlesi and mkate wa mayai at KES 2,500, taxes and service included.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Hemingways Watamu · A la carte menu",
-   "url": "https://www.hemingways-collection.com/wp-content/uploads/2026/10/HWL-A-LA-CARTE-2026-New-Design.pdf",
-   "supports": "The allergen key marking alcohol, nuts, pork, gluten and dairy.",
+   "url": "https://www.tamarind.co.ke/carnivore/",
+   "supports": "Lang'ata, Nairobi; meat roasted on Maasai swords over a charcoal pit and carved at the table onto cast-iron plates until you lower the white flag; open daily midday to 22:00, lunch 12:00 to 15:00 and dinner 18:00 to 21:00; reservations recommended at weekends and holidays.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Java House · Menu 2026",
    "url": "https://javahouseafrica.com/2026_menu/Java-MENU.pdf",
-   "supports": "Prices for tea, dawa, coffee and the breakfast combo, with VAT and catering levy included.",
+   "supports": "Menu dated 5 May 2026: chapati (2) KES 200, giant samosa KES 320, sukuma wiki KES 260, sides including ugali and chapati; regular or masala tea KES 240, Kenyan tea pot KES 360, classic dawa KES 280, other dawas KES 310, espresso from KES 220, Full Java Breakfast Combo KES 1,040; prices include 16% VAT and 2% catering levy.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Java House · Home",
+   "url": "https://javahouseafrica.com/",
+   "supports": "Chicken stew with mukimo of potato, green maize, spinach and lentils, KES 1,190.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Paukwa · Mama Ngina Waterfront, the coastal street food experience",
+   "url": "https://www.paukwa.or.ke/?p=18350",
+   "supports": "Mama Ngina Waterfront, formerly Mama Ngina Drive, comes alive at sunset; over 70 stalls with lanterns at night; masala cassava, kachiri, bhajia, katlesi, vitumbua, mahamri, mbaazi ya nazi, grilled seafood, madafu and ukwaju.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Conversation Africa (via AllAfrica) · Street food in Mombasa (2 January 2026)",
+   "url": "https://allafrica.com/stories/202601020229.html",
+   "supports": "Mombasa's street food grew around the 1950s, with eateries in makeshift structures outside the port gates and in nearby alleys and parks.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Standard · When it's hot, Mombasa residents drink it hotter (3 October 2022)",
+   "url": "https://www.standardmedia.co.ke/sports/amp/coast/article/2001457255/www.digger.co.ke",
+   "supports": "Kahawa chungu and kahawa tamu made outside Fort Jesus, brewed over charcoal with cinnamon, cloves and cardamom, served in miniature ceramic cups with mini doughnuts or fried dumplings; temporary coffee joints in Old Town in the evenings.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Star · Let's journey through Kenya's street food delicacies (27 April 2023)",
+   "url": "https://www.the-star.co.ke/sasa/food/2023-04-27-lets-journey-through-kenyas-street-food-delicacies",
+   "supports": "Mishkaki with tikka masala seasoning, served with tamarind sauce and chapati, sold by street vendors in coastal towns.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Standard · Charcoal grilled fish in tangy coconut sauce, samaki wa kupaka",
+   "url": "https://www.standardmedia.co.ke/evewoman/food/article/2001242180/charcoal-grilled-fish-in-tangy-coconut-sauce-samaki-wa-kupaka",
+   "supports": "Samaki wa kupaka as charcoal-grilled fish in a coconut, tamarind and turmeric sauce, a Swahili family favourite during Ramadan.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Hemingways Watamu · Breakfast menu",
+   "url": "https://www.hemingways-collection.com/wp-content/uploads/2025/09/HWL-New-Menu-BREAKFAST-09.2025-WEB.pdf",
+   "supports": "The Swahili breakfast with mbaazi, mahamri, katlesi and mkate wa mayai at KES 2,500, taxes, catering levy and service charge included.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Ministry of Europe and Foreign Affairs of France · Health in Kenya",
    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/kenya/conseils-aux-voyageurs-sante",
-   "supports": "Hygiene rules: drink only bottled water, peel fruit and vegetables, eat cooked food.",
+   "supports": "Hygiene rules: drink only bottled water, peel fruit and vegetables.",
    "checkedOn": "2026-12-01"
   }
  ],
@@ -323,7 +325,8 @@
    "Mama Oliech (Lonely Planet page; lonelyplanet.com may return a bot block to automated checks, not a dead page) and Dunga Hill Camp (The Star, 2021 article) have no readable own page, so no price is given for them; Jahazi Coffee House and Nautilus come from Culture Trip and Lonely Planet. Mutura is street food with no venue and no price.",
    "No roadside or hoteli price was found on a dated local page, so the guide gives none. Mombasa Old Town evening street food (viazi karai, mishkaki stalls, madafu) has no readable source; the Hemingways Gede menu stands in for the dishes.",
    "The water sentence repeats the health-and-safety-kenya wording; Carnivore's hours and Langata Road location match nairobi.",
-   "No coordinates: countrywide guide."
+   "No coordinates: countrywide guide.",
+   "Round 3 (fresh editor, 2026-12-01): added an everyday price tier (Citizen Digital July 2026 lunch plate KES 300-800 and smokie KES 70; Java House chapati, samosa, sukuma wiki) and a Tusker price (Kengele's beverage menu, image PDF of 31 March 2026 read by eye: Tusker Lager and Malt KES 400; dawa cocktail KES 800 from the food menu of 31 August 2026); tilapia moved to Amaica (Nairobi) and Fisherman's Camp (Naivasha), Kisumu, Dunga Hill and Mama Oliech dropped (Lonely Planet POI page no longer shows the venue); mutura aligned with nairobi (Amaica) plus The Kenya Times for the street version; Nairobi street-food paragraph (Kenya Times, The Standard) and Mombasa Mama Ngina Waterfront (Paukwa) and Old Town coffee (The Standard) added; Gede menu, Jahazi and Nautilus dropped (Culture Trip fails to load; nation.africa, peopledaily and magicalkenya are behind Cloudflare). Wikipedia cut from 12 to 5 sources. Mandazi, chips mayai and street prices beyond the smokie have no dated menu, so none is given. Food box moved to the last section. Carnivore hours, Lang'ata, githeri at Amaica (KES 950) and mukimo at Java House (KES 1,190) follow nairobi."
   ]
  },
  "photos": [

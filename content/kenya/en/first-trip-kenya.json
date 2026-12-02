@@ -4,13 +4,13 @@
  "region": "",
  "name": "Your first trip to Kenya",
  "title": "First trip to Kenya: safari, beach or both, and how many nights",
- "description": "Plan a first Kenya trip: safari circuit, coast or both with one flight, how many nights, the USD 30 eTA, the Mara fee and when to go.",
- "intro": "Most first visits to Kenya come down to one decision: whether the holiday is a safari, a beach, or a safari that ends on the sand. The wildlife is the reason people come, the Indian Ocean is the reason they stay a few days longer, and the gap between them is a single flight. Choose the shape first, then the nights and the season will follow.",
- "answer": "Book at least six nights for a safari and nine to ten if the trip also ends at the coast. Start with the Maasai Mara, where non-resident adults pay **USD 200** a day from July to December, and add Amboseli for elephants under Kilimanjaro. Apply for the **USD 30** eTA before you book flights, and plan one internal flight from Nairobi's Wilson Airport or the Madaraka Express train for the leg to Mombasa.",
- "duration": "6 to 10 nights",
- "base": "Nairobi, then the Maasai Mara or Amboseli, with the coast as the optional last stop",
- "season": "The dry months from June to October are best for wildlife and the Mara migration; the coast is driest from January to March.",
- "searchIntent": "Plan a first trip to Kenya: choose between a safari circuit, a beach stay or both, decide how many nights you need, and see the eTA, park fees and costs before you book.",
+ "description": "Plan a first Kenya trip: six nights for a safari or nine with the beach, what to book first, the eTA, the Mara fee and flight, daily costs and when to go.",
+ "intro": "Most first visits to Kenya come down to one decision: a safari, a beach, or a safari that ends on the sand. The wildlife is the reason people come: lions in the long grass of the Maasai Mara, elephants walking under Kilimanjaro at Amboseli, hippos in Lake Naivasha. The Indian Ocean is the reason they stay a few days longer, and the gap between the two is a single flight. Choose the shape of the trip first; the number of nights, the bookings and the season follow from it.",
+ "answer": "Book **six nights** for a first safari or **nine** for a safari and the beach. Six nights is one in Nairobi, three in the Maasai Mara and two at Lake Naivasha; nine adds Amboseli and ends with three nights at Diani Beach. Book the safari and its flights first, then apply for the **USD 30** eTA at least two weeks before you fly, because the application asks for your itinerary and accommodation confirmation; Kenya's travel health insurance is bought inside it. The two prices to plan around are the Mara reserve fee, **USD 200** a day per non-resident adult from July to December (USD 100 from January to June), and the flight from Nairobi's Wilson Airport to the Mara, **USD 200 plus a USD 20 surcharge** one way.",
+ "duration": "6 to 9 nights",
+ "base": "Nairobi, then the Maasai Mara and Lake Naivasha, with Amboseli and Diani Beach on the longer trip",
+ "season": "Late June to October for wildlife and the Mara migration; January to March for the coast.",
+ "searchIntent": "Plan a first trip to Kenya: choose between a safari, a beach stay or both, decide how many nights you need, and see the booking order, the eTA, park fees, flights and daily costs before you book.",
  "keywords": [
   "first trip to Kenya",
   "Kenya safari and beach",
@@ -21,66 +21,103 @@
  "province": "Nairobi",
  "sections": [
   {
-   "title": "Safari, coast or both",
-   "asOf": "2026-12-01",
+   "title": "Safari, coast or both: what each part of Kenya is like",
    "paragraphs": [
-    "A safari is a daily rhythm: you rise before sunrise, spend the cool hours in a vehicle with a driver-guide and the heat of the day in camp, and go out again for the last light. The Maasai Mara is the classic, an open grassland where wildebeest, zebra and gazelle graze in the thousands and lions follow them; the herds usually arrive in June or July and stay until about November. Amboseli is smaller and flatter, famous for elephants walking across dry plains with Kilimanjaro behind them. Laikipia and Samburu, further north, are drier and quieter.",
-    "The coast is the opposite pace. Diani, south of Mombasa, has a long white-sand beach and a reef to snorkel; Watamu, south of Malindi, has a marine park off its beach. Both suit three or four nights after the dust of a safari.",
-    "Choose by the time you have. Six nights buys a safari alone: our [7-day itinerary](kenya/kenya-7-days) puts one night in Nairobi, three in the Mara and two at Lake Naivasha. Nine nights adds the beach: our [10-day itinerary](kenya/kenya-10-days) runs Amboseli, Naivasha and the Mara, one more night in Nairobi and three nights at Diani. Anything shorter than five nights makes the travel time heavier than the wildlife, because the road to the Mara is most of a day."
+    "A safari is a daily rhythm: you rise before sunrise, spend the cool hours in an open-roofed vehicle with a driver-guide, sit out the heat of the day in camp and go out again for the last light. Kenya's parks give that rhythm very different backdrops, and a first trip usually strings two or three of them together.",
+    "The **Maasai Mara** is the one to build around. It is rolling savannah of red oat grass and scattered acacias, where lions lie up in the shade through the middle of the day and elephants and giraffes move slowly across the open ground. The migration usually reaches it in June or July and stays until November: about 1,245,000 wildebeest, 200,000 zebra, 18,000 eland and 500,000 Thomson's gazelle spread over the plains, and their columns wind across the hills and down to the Mara River. The crossings are what everyone hopes to see, but they happen when the herds decide, so give the Mara three nights rather than one long day.",
+    "**Amboseli** is the other picture people come for. The park covers only 392 km² of flat, dusty plain, but its swamps, fed by water from the forests of Kilimanjaro, keep some 1,500 elephants in the wider landscape, and the mountain's snow-capped summit, Kibo at 5,895 m, rises behind them across the border in Tanzania. **Lake Naivasha**, about 87 km north-west of Nairobi on the floor of the Rift Valley at 1,884 m, is the gentle stop between parks: a freshwater lake with a large population of hippos and more than 400 bird species. Beside it, Hell's Gate National Park is one of the few Kenyan parks where you may walk and cycle, past zebra, buffalo and eland below red cliffs and the rock column of Fischer's Tower.",
+    "Further north, **Laikipia** and **Samburu** are drier and quieter, and suit a second trip or a longer first one. Ol Pejeta Conservancy guards the last two northern white rhinos on earth, Najin and Fatu, and more than 165 black rhinos. Samburu National Reserve, on the north bank of the Ewaso Nyiro, is known for the dry-country animals called the Samburu Five: Beisa oryx, Somali ostrich, reticulated giraffe, gerenuk and Grevy's zebra. Our [safari guide](kenya/safari-kenya) compares all of these parks and explains how a package is put together."
    ]
   },
   {
-   "title": "What to book before anything else",
+   "title": "The coast: Diani or Watamu",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Every visitor needs an approved eTA before travelling, infants and children included. The standard single-entry eTA costs USD 30 and is usually processed in about three working days; apply at least two weeks before you fly. Since 5 October 2026 most visitors must also hold Kenya's government travel health insurance, bought inside the eTA application, and the passport needs six months' validity. The full entry rules, including exemptions and yellow fever, are in our [entry guide](kenya/entry-kenya).",
-    "After the eTA, book the safari. Camps and licensed operators fill early for the July to October migration, and the reserve fee is what separates the seasons: USD 200 a day per non-resident adult in the Mara from July to December and USD 100 from January to June, against USD 90 a day at Amboseli. The [safari guide](kenya/safari-kenya) explains how to choose between the reserve and a private conservancy and what a package includes."
+    "**Diani Beach**, south of Mombasa, is the longest and liveliest of Kenya's beaches: a strip of pale sand along Diani Beach Road, with hotels from budget to boutique and the Ukunda airstrip a five-minute taxi ride inland. Angolan black-and-white colobus monkeys live in the coastal forest behind the hotels, and a local charity has worked since 1997 to protect them from the traffic that grew with the resorts. The day to plan is a boat from Shimoni, a small fishing port further down the coast, to Kisite-Mpunguti Marine Park. Indo-Pacific bottlenose dolphins live near its reefs all year and often play around the boats on the way out, and in the park you snorkel over the coral; the park fee is USD 25 per non-resident adult. Our [Diani guide](kenya/diani-beach) covers the boat day, the monkeys and the beach hotels.",
+    "**Watamu**, a small village on a bay south of Malindi, is the quieter choice. Its marine park and Malindi's were set up in 1968 as Kenya's first marine protected areas, and in 1979 both became part of a UNESCO biosphere reserve. Kenya's only sea-turtle rehabilitation centre is in the village. Inland, the coral-stone mosques, palace and houses of Gede, a Swahili town that dates from the twelfth century and reached its peak in the fifteenth, stand in 45 acres of old forest. Mida Creek, a tidal inlet lined with six kinds of mangrove and a wintering ground for flamingos and crab-plovers, lies beside the 420 km² Arabuko-Sokoke Forest, the largest and most intact coastal forest in East Africa.",
+    "Choose Diani for the easy flight from Nairobi and the dolphin day, and Watamu for turtles, ruins and a smaller village. Three nights is enough for either after a safari. Our [Watamu guide](kenya/watamu) covers the marine park, Gede and the creek."
    ]
   },
   {
-   "title": "Getting between the parts",
+   "title": "Six nights or nine: the two first trips",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Light-aircraft flights from Wilson Airport reach the Mara in about 30 to 45 minutes and Amboseli in 35 minutes, with a 15 kg soft-bag limit. By road, the Mara is about 220 km from Nairobi and fills most of a day; use a licensed operator and arrive in daylight.",
-    "For the coast, the Madaraka Express train takes about 5 hours 18 minutes to 6 hours from Nairobi to Mombasa, with Economy at KES 1,500 and First Class at KES 4,500, and Safarilink flies from Wilson to Diani Beach. Times, fares and booking steps are in our [transport guide](kenya/transport-kenya)."
+    "Choose by the time you have. Six nights buys a safari on its own: our [seven-day itinerary](kenya/kenya-7-days) spends the first night in Nairobi, flies to the Maasai Mara for three nights and drives to Lake Naivasha for two, with the road back to Jomo Kenyatta International Airport on day 7. Nine nights adds Amboseli and the beach: our [ten-day itinerary](kenya/kenya-10-days) runs a six-day private road safari to Amboseli for two nights, Lake Naivasha for one and the Mara for two, then a night in Nairobi, a flight to Ukunda and three nights at Diani.",
+    "Six nights is the shortest trip that works. By road the Mara's Sekenani Gate is about 220 km from Nairobi and the drive takes most of a day; even on a four-day road safari, three nights in the reserve leave room for five game drives once the two travel days are counted. Flying saves those hours, which is why the seven-day route flies in.",
+    "Nairobi itself deserves one day, usually the day you land. Nairobi National Park, the country's oldest wildlife sanctuary, covers 117 km² inside the capital, with rhinos, lions, giraffe, buffalo and more than 400 bird species. Inside the park, the Sheldrick Wildlife Trust's nursery brings its orphaned elephants out for their milk feed and mud bath from 11:00 to 12:00 every day, and at the Giraffe Centre in Lang'ata, open from 09:00 to 17:00, you meet the ten Rothschild's giraffes in its care for KES 1,500. Our [Nairobi guide](kenya/nairobi) fits all three into one day."
+   ]
+  },
+  {
+   "title": "What to book, and in what order",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Book the safari first, because it fixes the dates of everything else. On the seven-day route that is the four-day fly-in Mara package, which includes the flights from Wilson Airport; on the ten-day route it is the six-day road safari, followed by the flights between Wilson and Ukunda, which Safarilink flies twice a day. Then book the Nairobi night and the lake or beach hotel around those dates; each itinerary names its hotels.",
+    "Apply for the eTA next, once you hold those bookings. The application asks for your arrival and departure itinerary, an accommodation booking confirmation and a passport valid for at least six months. The standard single-entry eTA costs USD 30, processing usually takes three working days, and Kenya recommends applying at least two weeks before travel. Since 5 October 2026 most visitors must also buy Kenya's government travel health insurance as part of the same application, and a foreign policy does not replace it. Our [entry guide](kenya/entry-kenya) has the exemptions, the passport pages and the yellow fever rule.",
+    "If the elephant nursery is on your list, book it as soon as your Nairobi day is fixed: visits are by advance booking only, for dates up to three months ahead, and places are limited each day."
+   ]
+  },
+  {
+   "title": "Getting between the parks and the coast",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Light aircraft are the quick way into the parks. From Wilson Airport, Nairobi's airfield for small planes, AirKenya's scheduled flights reach the first Mara airstrip in 30 to 45 minutes and Amboseli in 35; a Mara flight may call at several strips. A one-way seat from Wilson to the Mara costs USD 200 plus a USD 20 fuel surcharge on Mombasa Air Safari's published fares. Pack a soft bag of no more than 15 kg, hand luggage included, which is AirKenya's limit on every flight, and leave the hard suitcase in Nairobi.",
+    "By road, the drive down into the Rift Valley and on to the Mara fills most of a day. Canada reports that visitors travelling overland between Nairobi and the Mara or Amboseli have been attacked by armed criminals, so the road legs belong with a licensed operator who drives in daylight. That is the one road rule for the whole trip, and both itineraries keep to it.",
+    "For the coast, the Madaraka Express leaves Nairobi for Mombasa three times a day: at 08:00, arriving 14:00; at 15:00, arriving 20:30; and at 22:00, arriving 03:55. That is 5 hours 30 minutes to 6 hours towards Mombasa. Economy costs KES 1,500 and First Class KES 4,500 one way, and tickets can be bought up to 60 days ahead, online or by phone with M-Pesa, since the railway takes no cards. Safarilink flies from Wilson to Ukunda for Diani, and to Malindi for Watamu. Our [transport guide](kenya/transport-kenya) has the timetables, the stations and the road from Mombasa to Diani that avoids the Likoni ferry.",
+    "None of the places on these routes lies in an area the UK or Canada advises against. Both advise against travel to the areas along the Somali border and to Lamu County outside Lamu and Manda islands, and against the coast north of Malindi, which is why the coast in this guide stops at Watamu. Other governments may draw the lines differently, so read your own government's advice for your dates; our [health and safety guide](kenya/health-and-safety-kenya) maps each area against the places visitors go."
+   ]
+  },
+  {
+   "title": "Before you fly: health, money and a phone",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "See a travel clinic four to eight weeks before you leave. Malaria is present in every part of Kenya below 2,500 m, game parks included, so a safari needs antimalarial tablets; only the central part of Nairobi is low-risk. Yellow fever vaccination is recommended from nine months of age for the parks, the Mara among them, though not for a trip limited to Nairobi and the coast. A yellow fever certificate is an entry document only if you arrive from a country with yellow fever risk. Kenya's compulsory insurance is a basic policy, so keep travel insurance of your own that matches the trip. Our [health and safety guide](kenya/health-and-safety-kenya) covers the vaccines, water and hospitals.",
+    "Bring US dollars and a card. Park fees, safari packages, lodges and bush flights are priced in dollars; the train, taxis, the Giraffe Centre and everyday purchases are in Kenyan shillings, at KES 129.96 to the dollar on the Central Bank of Kenya's rate for 12 November 2026. Draw shillings from ATMs inside a bank or a business rather than on the street. Safari guides are usually tipped USD 10 to 20 per guest per day, so carry small dollar notes. Cash and monetary instruments worth more than USD 10,000 must be declared on the customs form when you land.",
+    "With a Safaricom SIM you have a local number and M-Pesa, the mobile wallet that pays for train tickets and much else. Visitors register in person at a Safaricom Shop or Care Desk with their original passport: photocopies and photos are not accepted, nobody can register for you, and the name on the SIM must match the passport exactly. Do it on your first day if you plan to take the train. Our [money guide](kenya/money-kenya) covers cards, ATMs and tipping in more detail."
    ]
   },
   {
    "title": "What a day costs",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Safari days are the expensive part of the trip, because the park fee, camp, meals and a driver-guide are all in the day. One operator's published four-day, three-night road safari to the Mara costs from USD 1,240 per person sharing between January and June 2027 to USD 2,065 between July and September 2027, with park fees included. That is about USD 310 to USD 515 a person for each day, before the international flight and tips.",
-    "Plan for a Nairobi night on either side and for a beach day to cost less than a safari day, since there is no park fee, although flights between the parts add to it. The [trip-cost guide](kenya/kenya-trip-cost) prices the ten-day route all-in at three budget levels, and the [money guide](kenya/money-kenya) lists park fees and tips."
+    "| Trip for two adults sharing (USD) | Per person a day | Per person | For two |\n|---|---:|---:|---:|\n| Seven days, flying into the Mara | 470 | 3,300 | 6,600 |\n| Ten days with Diani, budget | 360 | 3,560 | 7,120 |\n| Ten days with Diani, mid-range | 370 | 3,660 | 7,320 |\n| Ten days with Diani, comfort | 530 | 5,250 | 10,500 |",
+    "These are the two routes above, priced for two adults sharing a room from October to mid-December 2026. Each total covers everything on the ground: the safari and the Mara reserve fee, the rooms outside the safari, all meals, the flights and transfers inside Kenya, two eTAs, and a 10% buffer for tips, drinks and a boat ride. Shilling prices convert at KES 129.96 to the dollar. Kenya's insurance premium and a SIM are extra, because neither price is published. The [trip-cost guide](kenya/kenya-trip-cost) breaks down the three ten-day levels.",
+    "The safari days set the price. On the seven-day route the four-day fly-in package costs USD 1,699 per person, with three nights' full board, the lodge's game drives and the return flights, and the Mara reserve fee adds USD 600 per adult for three nights from July to December: about USD 570 a person for each of the four days. The same four days by road cost USD 1,490 per person with the reserve fees included, about USD 370 a day, and the ten-day route's six-day private road safari works out at about the same, USD 2,210 per person for two or three travellers. Nairobi, lake and beach nights cost less, but they carry the transfers and the coast flights, so the ten-day average stays close to the safari's.",
+    "Prices move with the calendar. The six-day safari costs USD 1,955 per person from 2 January to 1 March 2027 and USD 2,770 from 1 July to 30 September 2027, and the Mara fee halves to USD 100 a day from January to June. The flight from home is the one cost not in the table; our itineraries add a London return."
    ]
   },
   {
-   "title": "When to go in one paragraph",
+   "title": "When to go: dry months, the migration and the coast",
    "asOf": "2026-12-01",
    "paragraphs": [
-    "Go between late June and October for the wildlife: it is dry, the grass is short and the wildebeest are in the Mara, though it is also the most expensive and busiest time. The long rains fall from March to May and the short rains from October to December; the parks are green and quiet then, but roads can close. On the coast, January to March is driest and April to June wettest. The [best-time guide](kenya/best-time-kenya) gives the month-by-month rain."
+    "Go between late June and October for a first safari. These are the dry months: Narok, the weather station nearest the Mara, averages about 17 mm of rain in July against 135 mm in April, the grass is short, and the wildebeest are usually in the reserve from June or July until November. They are also the busiest months, with the Mara fee at its July-to-December rate. October is still dry in the Mara, at about 31 mm; the short rains return in November and December, at about 74 mm and 76 mm, and the long rains fall from March to May.",
+    "The rainy months turn the parks green and bring lower rates outside the Mara's peak, but a first safari is easier in the dry season. On the coast, January to March is the driest stretch, with Mombasa's lowest rainfall in February at about 15 mm, and May the wettest at about 240 mm, so a January or February trip suits the beach better than the migration. Our [best-time guide](kenya/best-time-kenya) gives the rain month by month for the parks and the coast."
    ]
   }
  ],
  "faqs": [
   {
    "q": "How many days do I need for a first trip to Kenya?",
-   "a": "Seven days gives a safari of six nights with the Mara and Lake Naivasha. Ten days adds three nights on the beach at Diani."
+   "a": "Seven days, six nights, gives a safari: one night in Nairobi, three in the Maasai Mara and two at Lake Naivasha. Ten days, nine nights, adds Amboseli and three nights on the beach at Diani."
   },
   {
    "q": "Do I need a visa for Kenya?",
-   "a": "No visa is issued for ordinary visits. Every visitor needs an approved electronic travel authorisation, the eTA, which costs USD 30 for a standard single entry."
+   "a": "No visa is issued for ordinary visits. Every visitor needs an approved electronic travel authorisation, the eTA, which costs USD 30 for a standard single entry. Apply after booking the safari and flights, because the application asks for your itinerary and accommodation confirmation, and at least two weeks before you fly."
   },
   {
    "q": "Should I choose the Maasai Mara or Amboseli?",
-   "a": "The Mara for wildebeest herds and big cats on open grassland, Amboseli for elephants with Kilimanjaro behind them. Many first trips visit both."
+   "a": "The Mara for the wildebeest herds and big cats on open grassland, Amboseli for elephants with Kilimanjaro behind them. A six-night trip is best spent in the Mara; a nine-night trip has room for both."
   },
   {
    "q": "Is it better to fly or drive to the Mara?",
-   "a": "Fly if you can: the flight takes about 40 minutes against most of a day by road. Road transfers suit smaller budgets and should be booked with a licensed operator in daylight."
+   "a": "Fly if the budget allows: Wilson Airport to the first Mara airstrip takes 30 to 45 minutes and costs USD 200 plus a USD 20 surcharge one way, against most of a day by road. A four-day road safari costs USD 1,490 per person with the reserve fees, against USD 1,699 plus USD 600 in fees for the flying version."
+  },
+  {
+   "q": "How much does a first trip to Kenya cost per day?",
+   "a": "For two adults sharing, about USD 470 per person a day on a seven-day trip that flies into the Mara, and about USD 370 a day on a ten-day mid-range trip with a road safari and Diani. Both include rooms, meals, the safari, park fees and flights inside Kenya; the international flight is extra."
   },
   {
    "q": "Can I combine a safari with a beach stay?",
-   "a": "Yes. Take the Madaraka Express from Nairobi to Mombasa or fly from Wilson Airport to Diani Beach, then spend three or four nights on the coast."
+   "a": "Yes. Fly from Wilson Airport to Ukunda for Diani Beach, twice a day, or take the Madaraka Express from Nairobi to Mombasa, then spend three nights on the coast."
   }
  ],
  "airport": {
@@ -89,31 +126,50 @@
   "address": "Embakasi, Nairobi, Kenya"
  },
  "related": [
+  "kenya-7-days",
+  "kenya-10-days",
   "entry-kenya",
-  "transport-kenya",
-  "best-time-kenya",
   "safari-kenya",
-  "kenya-trip-cost"
+  "kenya-trip-cost",
+  "health-and-safety-kenya"
  ],
  "publishedAt": "2026-12-01",
  "modifiedAt": "2026-12-01",
  "sources": [
   {
-   "label": "Kenya eTA · ETA eligibility",
+   "label": "Kenya eTA · General information",
+   "url": "https://www.etakenya.go.ke/general-information",
+   "supports": "Application documents include a passport valid for at least six months, the arrival and departure itinerary and an accommodation booking confirmation; processing usually three working days; apply at least two weeks before travel.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kenya eTA · Eligibility and fees",
    "url": "https://www.etakenya.go.ke/eligibility",
    "supports": "The standard single-entry eTA costs USD 30.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Kenya eTA · General information",
-   "url": "https://www.etakenya.go.ke/general-information",
-   "supports": "Processing normally takes three working days; apply at least two weeks before travel; passport validity of six months.",
+   "label": "Kenya eTA · FAQs",
+   "url": "https://www.etakenya.go.ke/faqs",
+   "supports": "Required documents include the travel itinerary and accommodation booking confirmation; normal processing from USD 30.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK Foreign, Commonwealth & Development Office · Kenya entry requirements",
    "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements",
-   "supports": "From 5 October 2026 most visitors must hold Kenyan government travel health insurance, bought as part of the eTA application.",
+   "supports": "From 5 October 2026 most visitors need Kenyan government travel health insurance, bought in the eTA application; foreign policies not accepted; also keep travel insurance for your own needs.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office · Kenya warnings and insurance",
+   "url": "https://www.gov.uk/foreign-travel-advice/kenya/warnings-and-insurance",
+   "supports": "Advice against all travel to areas near the Somali border and Lamu County except Lamu and Manda islands, and against all but essential travel within 15 km of the coast between the Tana and Galana rivers.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Government of Canada · Kenya travel advice",
+   "url": "https://travel.gc.ca/destinations/kenya",
+   "supports": "Avoid all travel to the counties bordering Somalia (Lamu Island and Manda Island excepted) and within 50 km of the Kilifi coast north of Malindi; overland attacks on visitors between Nairobi and Amboseli and the Masai Mara; use ATMs inside a bank or business.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -123,57 +179,231 @@
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Parliament of Kenya library · Legal Notice No. 160, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations, 2025",
-   "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
-   "supports": "Amboseli non-resident adult fee of USD 90.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mara Conservancy · Wildebeest migration",
-   "url": "https://www.maratriangle.org/maratriangle/wildebeest-migration",
-   "supports": "The migration usually starts in June or July and continues until November.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Masai Mara Travel · 4 days Masai Mara safari",
-   "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
-   "supports": "Rates from USD 1,240 to USD 2,065 per adult sharing for a 4-day, 3-night road safari with all park entry fees included, by season for two or three people in the vehicle.",
+   "label": "Mombasa Air Safari · Flight schedule and fares",
+   "url": "https://mombasaairsafari.com/flight-information/schedule",
+   "supports": "Wilson to Mara one way USD 200 plus a USD 20 fuel surcharge.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "AirKenya · Flight schedule 2026 (PDF)",
    "url": "https://airkenya.com/wp-content/uploads/2026/01/2026-Timetable-schedule.pdf",
-   "supports": "Wilson to Amboseli 07:30 to 08:05 and Wilson to the Maasai Mara first stop in 30 to 45 minutes.",
+   "supports": "Wilson to the Masai Mara at 07:30, 10:30 and 14:15, first arrivals 08:00, 11:10 and 15:00, over several airstrips; Wilson to Amboseli 07:30 to 08:05.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "AirKenya · Baggage policy",
    "url": "https://airkenya.com/baggage-policy/",
-   "supports": "15 kg maximum in soft-sided bags on all services.",
+   "supports": "15 kg maximum in soft-sided bags on all services, hand luggage included.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Kenya Railways · Madaraka Express train schedule and fares (PDF)",
    "url": "https://metickets.krc.co.ke/MADARAKA-EXPRESS-SCHEDUL_E-FARE-REVISION.pdf",
-   "supports": "Nairobi to Mombasa Economy KES 1,500 and First Class KES 4,500; journey times by service.",
+   "supports": "Nairobi departures 08:00, 15:00 and 22:00 arriving Mombasa 14:00, 20:30 and 03:55; Nairobi to Mombasa Economy KES 1,500 and First Class KES 4,500.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kenya Railways · Madaraka Express FAQ",
+   "url": "https://krc.co.ke/madaraka-express-faq/",
+   "supports": "Tickets up to 60 days ahead; no credit or debit cards; M-Pesa payment.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "Safarilink · Flights to Diani Beach",
    "url": "https://www.flysafarilink.com/destinations/flights-to-dianibeach",
-   "supports": "Safarilink sells flights to Diani Beach.",
+   "supports": "Two daily flights between Wilson Airport and Ukunda; the airstrip is a five-minute taxi ride from Diani; Diani is the longest and liveliest of Kenya's beaches, with hotels from budget to boutique.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Government of Canada · Kenya travel advice",
-   "url": "https://travel.gc.ca/destinations/kenya",
-   "supports": "Visitors travelling overland to game parks and reserves have been attacked by armed criminals on routes from Nairobi.",
+   "label": "Safarilink · Home page",
+   "url": "https://www.flysafarilink.com/",
+   "supports": "Safarilink lists flights to Malindi, Mombasa and Diani Beach.",
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "World Meteorological Organization · Narok city climate (Kenya Meteorological Department)",
+   "label": "Masai Mara Travel · 4 days Masai Mara flying safari",
+   "url": "https://www.masaimara.travel/4-days-masai-mara-flying-safari.php",
+   "supports": "USD 1,699 per adult sharing from 1 October to 21 December 2026; reserve fee of USD 600 per adult for three nights from 1 July to 31 December payable on arrival.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Masai Mara Travel · 4 days Masai Mara safari",
+   "url": "https://www.masaimara.travel/4-days-masai-mara-safari.php",
+   "supports": "Road safari USD 1,490 per adult for two or three people from 1 October to 19 December 2026; five game drives; all park entry fees included.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Masai Mara Travel · 6 days Kenya safari (Masai Mara, Lake Naivasha and Amboseli)",
+   "url": "https://www.masaimara.travel/masai-mara-lake-naivasha-amboseli-kenya-safari.php",
+   "supports": "USD 2,210 per adult for two or three people from 1 October to 19 December 2026, USD 1,955 from 2 January to 1 March 2027 and USD 2,770 from 1 July to 30 September 2027; all park entry fees included.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Central Bank of Kenya · Weekly Bulletin, week ending 13 November 2026 (PDF)",
+   "url": "https://www.centralbank.go.ke/uploads/weekly_bulletin/816739182_Weekly%20Bulletin%20Week%20Ending%20November%2013,%202026.pdf",
+   "supports": "KES 129.96 per US dollar on 12 November 2026.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mara Conservancy · Wildebeest migration",
+   "url": "https://www.maratriangle.org/maratriangle/wildebeest-migration",
+   "supports": "Red oat grass, lions in the shade of acacias, elephants and giraffes; the migration usually starts in June or July and goes on until November; 1,245,000 wildebeest, 200,000 zebra, 18,000 eland and 500,000 Thomson's gazelle; herds snake down to the Mara River.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Amboseli Trust for Elephants · Amboseli",
+   "url": "https://www.elephanttrust.org/amboseli/",
+   "supports": "Swamps fed by the Kilimanjaro forest catchment; some 1,500 elephants; the park covers 392 square kilometres.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Tanzania National Parks · Kilimanjaro National Park (PDF)",
+   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1633027058-KI.pdf",
+   "supports": "Kibo, the highest peak at 5,895 m, is covered by snow.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wikipedia · Lake Naivasha",
+   "url": "https://en.wikipedia.org/wiki/Lake_Naivasha",
+   "supports": "Freshwater lake at 1,884 m with over 400 bird species and a sizable hippo population.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wikipedia · Hell's Gate National Park",
+   "url": "https://en.wikipedia.org/wiki/Hell%27s_Gate_National_Park",
+   "supports": "Hiking and cycling allowed, one of only two Kenyan national parks where this is so; Fischer's Tower; buffalo, zebra and eland common.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ol Pejeta Conservancy · Rhinos",
+   "url": "https://www.olpejetaconservancy.org/what-we-do/conservation/wildlife-conservation/rhinos/",
+   "supports": "Home to the last two northern white rhinos, Najin and Fatu, and over 165 black rhinos.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Samburu County Government · Tourist attraction sites",
+   "url": "https://www.samburu.go.ke/tourist-attraction-sites/",
+   "supports": "Samburu National Reserve on the northern bank of the Ewaso Nyiro; the Samburu Five: Beisa oryx, Somali ostrich, reticulated giraffe, gerenuk and Grevy's zebra.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Colobus Conservation · About",
+   "url": "https://www.colobusconservation.org/about/",
+   "supports": "Founded in 1997 in Diani over road accidents involving the Angolan black-and-white colobus monkey.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wasini Island · Dolphin spotting",
+   "url": "https://wasini.com/activities/dolphin-spotting",
+   "supports": "Indo-Pacific bottlenose dolphins present year round near the reefs of Kisite Marine Park, playing around boats on the way out.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Parliament of Kenya library · Legal Notice No. 160, Wildlife Conservation and Management (Access, Entry and Conservation) (Fees) Regulations, 2025",
+   "url": "https://libraryir.parliament.go.ke/bitstreams/c50f18dd-cda7-4f52-8e27-77530679d9d0/download",
+   "supports": "Marine park non-resident adult fee USD 25.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Local Ocean Conservation · Marine protected areas",
+   "url": "https://localocean.co/marine-protected-areas",
+   "supports": "Malindi and Watamu Marine Parks established in 1968, Kenya's first marine protected areas; UNESCO biosphere site in 1979.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Local Ocean Conservation · Home",
+   "url": "https://localocean.co/",
+   "supports": "Kenya's only sea turtle rehabilitation centre is at its Marine Centre in Watamu.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "National Museums of Kenya · Gede Ruins",
+   "url": "https://museums.or.ke/?p=42",
+   "supports": "Swahili town from the twelfth century, at its peak in the fifteenth, with mosques, a palace and houses in 45 acres of forest.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kenya Forest Service · Arabuko-Sokoke Forest",
+   "url": "https://www.kenyaforestservice.org/arabuko-sokoke-forest-kenya/",
+   "supports": "420 km² coastal forest, the largest and most intact in East Africa; Mida Creek with six mangrove species, a wintering site for crab-plovers and greater flamingos.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sheldrick Wildlife Trust · Visiting",
+   "url": "https://www.sheldrickwildlifetrust.org/visiting",
+   "supports": "Nairobi National Park, 117 square kilometres, the oldest wildlife sanctuary, within the capital: rhinos, lions, giraffe, buffalo and over 400 bird species.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Sheldrick Wildlife Trust · Nursery visit",
+   "url": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+   "supports": "Public visit daily 11:00 to 12:00 except 25 December, by advance booking only, for dates within the next three months, with limited daily capacity.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Giraffe Centre · Home and FAQs",
+   "url": "https://giraffecentre.org/faqs/",
+   "supports": "Nyumbi Road off Duma Road in Lang'ata; open 09:00 to 17:00 daily; non-resident adult KES 1,500; ten Rothschild giraffes in its care (home page).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office · Kenya health",
+   "url": "https://www.gov.uk/foreign-travel-advice/kenya/health",
+   "supports": "Check vaccine recommendations at least 8 weeks before the trip.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "TravelHealthPro (UK) · Kenya",
+   "url": "https://travelhealthpro.org.uk/country/117/kenya",
+   "supports": "Health appointment ideally four to six weeks before travel; yellow fever vaccination recommended from 9 months including the Masai Mara; certificate required from travellers over one year arriving from risk countries.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "US Centers for Disease Control and Prevention · Kenya",
+   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/kenya",
+   "supports": "Malaria in all areas below 2,500 m including game parks, rare in central Nairobi; yellow fever vaccine recommended from 9 months except for travel limited to Nairobi city, the former North Eastern Province and the coastal counties.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Asilia Africa · How to tip on safari",
+   "url": "https://www.asiliaafrica.com/blog/how-to-tip-on-safari/",
+   "supports": "Most travellers tip guides USD 10 to USD 20 per guest per day.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Kenya Revenue Authority · Passenger declaration form (PDF)",
+   "url": "https://www.kra.go.ke/images/publications/Passenger-Declaration-Form-May-2018-Editable.pdf",
+   "supports": "Currency or monetary instruments exceeding the equivalent of USD 10,000 must be declared.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Safaricom · Register for M-Pesa",
+   "url": "https://www.safaricom.co.ke/main-mpesa/m-pesa-for-you/getting-started/register-for-m-pesa",
+   "supports": "Foreign passport holders register at a Safaricom Shop or Care Desk with the original passport; photocopies and photos not accepted; no one can register on your behalf; the name must match the passport exactly.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "World Meteorological Organization · Narok climate (Kenya Meteorological Department)",
    "url": "https://worldweather.wmo.int/en/json/2947_en.json",
-   "supports": "Monthly rainfall at Narok, the station nearest the Maasai Mara: dry mid-year and wettest around April and November.",
+   "supports": "Mean monthly rainfall at Narok: April 135.4 mm, July 16.6 mm, October 31.0 mm, November 73.7 mm, December 75.9 mm.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "World Meteorological Organization · Mombasa climate (Kenya Meteorological Department)",
+   "url": "https://worldweather.wmo.int/en/json/520_en.json",
+   "supports": "Mean monthly rainfall at Mombasa: January 33 mm, February 15 mm, March 56 mm, May 240 mm.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OSRM · Road routing on OpenStreetMap data",
+   "url": "https://router.project-osrm.org/",
+   "supports": "Road distances of about 220 km from Nairobi to the Sekenani Gate and about 87 km to Naivasha.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Wasini Island · Where we are",
+   "url": "https://wasini.com/about/where-we-are",
+   "supports": "Shimoni is a port and fishing village on the mainland where the boats leave.",
    "checkedOn": "2026-12-01"
   }
  ],
@@ -183,7 +413,8 @@
    "Writer W2, 2026-12-01. Blocked: www.kws.go.ke (TLS), www.jambojet.com and www.kenya-airways.com (no readable content), Safarilink baggage and fare pages (Incapsula wall). First-trip names no hotel; the per-day figure is the published four-day Mara road-safari range (USD 1,240 to 2,065 per person divided by four days: about USD 310 to 515), and beach days are not priced here but in kenya-trip-cost.",
    "Itinerary nights follow decisions.md (W8): 7 days = six nights (Nairobi 1, Mara 3, Naivasha 2); 10 days = nine nights (Amboseli 2, Naivasha 1, Mara 2, Nairobi 1, Diani 3). Re-check the sentence in the second section if W8 changes the 10-day route.",
    "Season paragraph mirrors best-time-kenya (W3): long rains March to May, short rains October to December, dry June to October, coast driest January to March. Coast rain claim rests on that guide; Narok rainfall is read from the WMO city page.",
-   "Per-day costs at three levels are not given here; the trip-cost guide holds them."
+   "Per-day costs at three levels are not given here; the trip-cost guide holds them.",
+   "Round 2 fixer, 2026-12-01: booking order fixed (safari and flights, then the eTA with itinerary and accommodation confirmation, two weeks ahead); answer box matches the 7-day and 10-day routes with the Mara flight (USD 200 + 20) as second key price; per-day table rebuilt from the itinerary totals in decisions.md [W8, FINAL] (7 days USD 6,600 for two; 10 days 7,120 / 7,320 / 10,500) plus package-per-day figures from masaimara.travel; update the table if those totals change. Train times as transport-kenya (5 h 30 min to 6 h towards Mombasa), one flight time (30 to 45 min), one season line; one advisory paragraph (UK and Canada scope) linking health-and-safety-kenya; new sections on the coast, Nairobi's day and before-you-fly (malaria, yellow fever, money, M-Pesa/SIM, USD 10,000 declaration). The London-Nairobi fare is not quoted: expedia.co.uk returned a bot wall (HTTP 429) today, so the guide points to the itineraries for it. Children-need-an-eTA line dropped (not on a page re-opened today; entry-kenya covers it)."
   ]
  },
  "photos": [
