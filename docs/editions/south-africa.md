@@ -504,3 +504,20 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 414 pages, 0 indexable, and 22 overlays for each of the
   13 translated languages. The country remains hidden. The source queries above also apply to Hungarian.
 - Next language in delivery order: Romanian (`ro`). Independent translation precheck and review are pending.
+
+## Stage: translated (Romanian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Romanian (`ro`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Romanian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 39 WARNING**.
+  Warning candidates: 4 English words, 15 negation or limitation, 20 numeric forms. `translation_qa.py`: short 0, register 10,
+  other-language 8, identical across languages 0 in the Romanian run. The remaining register candidates are third-person descriptions. Other-language candidates are Romanian text with official names, addresses or timetable data. English source query: the 14-day guide, source 46, labels the Featherbed Eco Experience as including lunch but its supporting note quotes R1,200 for the option without lunch. Both source statements are preserved in the translation.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 436 pages, 0 indexable, and 22 overlays for each of the
+  14 translated languages. The country remains hidden. The source queries above also apply to Romanian.
+- All 14 translations have been applied. Independent translation precheck and review are pending.
