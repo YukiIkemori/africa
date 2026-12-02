@@ -331,3 +331,22 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - Local build and validation passed: 194 pages, 0 indexable, and 22 overlays each in German, French
   and Italian. The country remains hidden. The source queries above also apply to the Italian translation.
 - Next language in delivery order: Spanish (`es`). Independent translation precheck and review are pending.
+
+## Stage: translated (Spanish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Spanish (`es`): all 22 guides and the country page, 4,282 stable IDs. The country description is 161
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include Spanish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 55 WARNING**. The warnings
+  comprise 35 numeric-form candidates, 16 negation or limitation candidates, and four English-word
+  candidates. `translation_qa.py`: short 0, register 21, other-language 0, identical across languages 0
+  in the Spanish run. The register candidates were checked in context and reflect nouns or
+  third-person and subjunctive forms in sentences that use the informal singular for the reader.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 216 pages, 0 indexable, and 22 overlays each in German, French,
+  Italian and Spanish. The country remains hidden. The source queries above also apply to Spanish.
+- Next language in delivery order: Swedish (`sv`). Independent translation precheck and review are pending.

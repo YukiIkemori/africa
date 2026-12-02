@@ -36,7 +36,7 @@
     {
       "id": "cpt",
       "name": "Cape Town airport",
-      "names": {"de": "Flughafen Kapstadt", "fr": "Aéroport du Cap", "it": "Aeroporto di Città del Capo"},
+      "names": {"de": "Flughafen Kapstadt", "fr": "Aéroport du Cap", "it": "Aeroporto di Città del Capo", "es": "Aeropuerto de Ciudad del Cabo"},
       "at": [
         18.60211,
         -33.97185
@@ -100,7 +100,7 @@
     {
       "id": "grj",
       "name": "George Airport",
-      "names": {"de": "Flughafen George", "fr": "Aéroport de George", "it": "Aeroporto di George"},
+      "names": {"de": "Flughafen George", "fr": "Aéroport de George", "it": "Aeroporto di George", "es": "Aeropuerto de George"},
       "at": [
         22.37536,
         -34.00507

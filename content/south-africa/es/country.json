@@ -1,0 +1,43 @@
+{
+ "title": "Guías de viaje de Sudáfrica: Ciudad del Cabo, la Ruta Jardín y Kruger",
+ "description": "Planifica Ciudad del Cabo, las zonas vinícolas y la Ruta Jardín, un safari en Kruger o ambas rutas. Guías de entrada, conducción, gastos, temporadas y seguridad.",
+ "heading": "Sudáfrica",
+ "intro": "La mayoría de los primeros viajes a Sudáfrica combinan dos lugares muy distintos: Ciudad del Cabo, con la montaña de la Mesa sobre la ciudad y los valles vinícolas a una hora tierra adentro, y la sabana de Kruger en el noreste, donde el día empieza en la entrada del parque antes de que salga el sol. Un vuelo nacional los une en unas dos horas. Elige una de las dos zonas o ambas y, según esa decisión, organiza las noches, el coche de alquiler y la época del viaje.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Ciudad del Cabo y el Cabo Occidental",
+   "intro": "Ciudad del Cabo, los valles vinícolas de Stellenbosch y Franschhoek, la temporada de ballenas en Hermanus y el recorrido en coche por la Ruta Jardín hacia el este hasta Knysna y Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburgo, Kruger y la Ruta Panorámica",
+   "intro": "Johannesburgo como puerta de entrada, los campamentos y reservas privadas de Kruger y, de camino, los miradores del cañón en la Ruta Panorámica."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban y KwaZulu-Natal",
+   "intro": "El paseo marítimo y la comida india de Durban, y las paredes de basalto y los senderos de uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Qué lugares puedes combinar",
+   "description": "Elige entre el Cabo, la sabana de los alrededores de Kruger y las montañas de KwaZulu-Natal, con la base y el trayecto en coche que requiere cada zona."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Antes de decidirte a viajar",
+   "description": "Infórmate sobre los requisitos de entrada, el dinero, la época del viaje, la conducción y la seguridad, y calcula cuánto cuesta un viaje de diez días para dos personas."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Sigue la ruta noche a noche",
+   "description": "Diez días desde Ciudad del Cabo por la Ruta Jardín o catorce con un vuelo a Kruger."
+  }
+ ]
+}
