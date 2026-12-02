@@ -117,3 +117,8 @@ the Mara conservancies row names three upper-band camps; no conservancy camp pub
   Madaraka cards (the KRC FAQ says no cards, metickets lists card machines at counters, both stated).
 - Publish-stage items: og images, home-hero rows, `site/image-licenses.json` and `site/photo-copy.json` rows, the Kenya
   row of `site/entry-table.json`, `routes.json`.
+
+### Merge (2026-12-02)
+
+PR #18 merged into `main` as `ce6d4f86e0c433e183d589bb25b19a3a445f5706` after one green CI run. The writer's draft
+PR #14 was closed as superseded (all its commits are in #18). **Translations of the 22 guides start from `ce6d4f8`.**
