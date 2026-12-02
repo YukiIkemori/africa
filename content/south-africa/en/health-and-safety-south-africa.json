@@ -43,7 +43,7 @@
       "asOf": "2026-12-02",
       "paragraphs": [
         "Criminals have followed arriving passengers from O.R. Tambo International Airport in Johannesburg to their hotels and robbed them, often at gunpoint. Choose a flight that lands in daylight if you can, and leave the airport by the Gautrain airport train, which runs daily from 05:30 to 20:30 (ZAR 228 to Sandton), or in a transfer booked through your hotel or tour operator; from the Gautrain station, take a booked car rather than walking. If you land at night, sleep at a hotel next to the airport. Refuse unbooked taxis, do not withdraw or change money at the airport, keep valuables in your hand luggage, and return a hire car in daylight.",
-        "Cape Town International Airport is surrounded by dangerous districts. Drive in on the M3 and N2 rather than the R300, use exit 16 on the N2 (Airport Approach Road) rather than Borcherds Quarry Road, which leads into Nyanga, and do not stop on the N2 or for street performers near the airport. In the arrivals hall, touts with fake ride-hailing badges persuade travellers to cancel their app bookings: book only in the Uber or Bolt app, ignore anyone who approaches you in the terminal, and do not take the taxis waiting outside, as France advises. The MyCiTi A01 Airport bus leaves the airport every 30 minutes from 05:30 on weekdays and 06:30 at weekends until 21:30 for Civic Centre station, where you change for Gardens, Sea Point or the Waterfront; single-trip cards sold at the airport station cover the change."
+        "Cape Town International Airport is surrounded by dangerous districts. Drive in on the M3 and N2 rather than the R300, use exit 16 on the N2 (Airport Approach Road) rather than Borcherds Quarry Road, which leads into Nyanga, and do not stop on the N2 or for street performers near the airport. In the arrivals hall, touts with fake ride-hailing badges persuade travellers to cancel their app bookings: book only in the Uber or Bolt app, ignore anyone who approaches you in the terminal, and do not take the taxis waiting outside, as France advises. The MyCiTi airport bus is suspended, so arrive by day if you can and book a hotel transfer or an Uber or Bolt ride before you fly, as Canada and France advise."
       ]
     },
     {
@@ -61,7 +61,7 @@
       "title": "Taxis, ride-hailing and trains",
       "asOf": "2026-12-02",
       "paragraphs": [
-        "The safer ways to get around are the Gautrain (Johannesburg, Pretoria and O.R. Tambo), MyCiTi buses in central Cape Town and along the Atlantic Seaboard, airport shuttles booked through international hotels and the established ride-hailing apps. Minibus taxis, street-hailed taxis, Metrorail trains and long-distance public trains and coaches carry a greater risk of theft and violence, and France advises avoiding bus and train stations and minibus-taxi ranks after 17:00.",
+        "The safer ways to get around are the Gautrain (Johannesburg, Pretoria and O.R. Tambo), MyCiTi buses in central Cape Town and along the Atlantic Seaboard (paid with a myconnect card, ZAR 40 at station kiosks, as there is no cash on board), airport shuttles booked through international hotels and the established ride-hailing apps. Minibus taxis, street-hailed taxis, Metrorail trains and long-distance public trains and coaches carry a greater risk of theft and violence, and France advises avoiding bus and train stations and minibus-taxi ranks after 17:00.",
         "With Uber or Bolt, wait somewhere safe rather than on the street and check the number plate and driver against the app before getting in. Disputes between metered-taxi and app drivers have turned violent around Gautrain stations and airports, so set pickups away from taxi ranks. Advice for women travelling alone, including app rides at night, is in our [solo female travel guide](south-africa/solo-female-travel-south-africa)."
       ]
     },
@@ -172,9 +172,9 @@
       "checkedOn": "2026-12-02"
     },
     {
-      "label": "MyCiTi · A01 Airport–Civic Centre timetable",
-      "url": "https://www.myciti.org.za/docs/route-timetables/A01-timetable.pdf",
-      "supports": "A01 Airport–Civic Centre: departures from the airport every 30 minutes, 05:30 to 21:30 Monday to Friday and 06:30 to 21:30 on Saturdays, Sundays and public holidays.",
+      "label": "MyCiTi · Airport services",
+      "url": "https://www.myciti.org.za/en/routes/",
+      "supports": "The MyCiTi Airport service (A01 Airport–Civic Centre) is temporarily suspended.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -286,9 +286,9 @@
       "checkedOn": "2026-12-02"
     },
     {
-      "label": "MyCiTi · MyCiTi connects you to the airport",
-      "url": "https://www.myciti.org.za/en/contact/media-releases/myciti-connects-you-to-the-airport/",
-      "supports": "A01 Airport service every 30 minutes from Civic Centre station; single-trip cards (R90 on this undated release, not used) at Civic Centre and Airport stations allow one journey anywhere on the network, including transfers to or from the airport.",
+      "label": "MyCiTi · Get your myconnect card",
+      "url": "https://www.myciti.org.za/en/myconnect-fares/get-your-myconnect-card/",
+      "supports": "Each passenger needs a my connect card (R40 from MyCiTi station kiosks or participating retailers), loaded with money for travel; no cash or change on the bus.",
       "checkedOn": "2026-12-02"
     },
     {
