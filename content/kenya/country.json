@@ -1,0 +1,53 @@
+{
+  "title": "Kenya travel guides: the Maasai Mara, Amboseli, Nairobi and the coast",
+  "description": "Plan a Kenya safari in the Maasai Mara, Amboseli or Laikipia, add Diani or Watamu on the coast, and sort out the eTA, park fees, costs and seasons.",
+  "heading": "Kenya",
+  "intro": "A first trip to Kenya usually starts in Nairobi and heads for the grasslands of the Maasai Mara, where the day begins on a game drive before sunrise. Amboseli adds elephants under Kilimanjaro, Laikipia and Samburu a drier north, and a short flight east swaps the savannah for the Indian Ocean at Diani or Watamu. Choose the parks first, then fit the season, the flights and the nights around them.",
+  "regions": [
+    {
+      "slug": "nairobi",
+      "name": "Nairobi",
+      "intro": "The capital and the gateway: a national park on the city's edge, the elephant orphanage and the Giraffe Centre, and Wilson Airport for the safari flights."
+    },
+    {
+      "slug": "rift-valley",
+      "name": "The Maasai Mara and the Rift Valley",
+      "intro": "The Maasai Mara's open plains and private conservancies, and the freshwater lake and gorge walks of Naivasha and Hell's Gate."
+    },
+    {
+      "slug": "south",
+      "name": "Amboseli",
+      "intro": "Swamps, dust plains and big elephant herds below Kilimanjaro, close to the Tanzanian border."
+    },
+    {
+      "slug": "central",
+      "name": "Laikipia, Ol Pejeta and Samburu",
+      "intro": "Conservancies on the Laikipia plateau beneath Mount Kenya, and the dry northern reserves along the Ewaso Ng'iro river."
+    },
+    {
+      "slug": "coast",
+      "name": "The coast",
+      "intro": "White-sand beaches, coral reefs and Swahili cooking at Diani, south of Mombasa, and at Watamu, south of Malindi."
+    }
+  ],
+  "sections": [
+    {
+      "slug": "destinations",
+      "name": "Destinations",
+      "title": "Which parks and beaches to put together",
+      "description": "Choose between the Mara, Amboseli, Laikipia and Samburu, and decide whether a few nights on the coast belong at the end."
+    },
+    {
+      "slug": "planning",
+      "name": "Plan your trip",
+      "title": "Before you commit to the trip",
+      "description": "Work out the eTA, park fees, the rains, getting around and what a safari and beach trip costs for two."
+    },
+    {
+      "slug": "itineraries",
+      "name": "Itineraries",
+      "title": "Follow the route night by night",
+      "description": "Seven days on safari from Nairobi, or ten with three nights on the beach at Diani."
+    }
+  ]
+}
