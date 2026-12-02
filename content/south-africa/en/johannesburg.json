@@ -396,7 +396,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Safety gate (LINEUP): written as a gateway guide. The strictest advice applied: Germany's 'avoid the CBD at any time of day' and France's named districts; Maboneng is named only as an area to skip; Soweto only by organised tour (Germany, France, Canada, UK).",
       "Constitution Hill lies between Braamfontein and Hillbrow (France: avoid Hillbrow); the guide sends readers by car or tour to the secure car park. Its position relative to the CBD that Germany names is not defined on any official page; reviewer may decide whether to keep it.",
@@ -411,8 +411,12 @@
       "Final blind score 7.8 (2026-12-01); fixed: new 'Getting to the museums, Soweto and the Cradle' section with OSRM road distances from Rosebank and Sandton stations (table), ride-hail stated once (Bolt JNB page: fare shown in app, no fixed fares), City Sightseeing Red Tour from Rosebank (R375; Bus & Soweto R875) as the priced way to Constitution Hill, the Apartheid Museum and a guided Soweto tour, Pace O.R. Tambo rate for the Cradle by car (same as kruger-national-park); late arrival priced with Premier Hotel OR Tambo (R1,900, as where-to-stay) and the Bolt pickup; Cradle described (Mrs Ples, Little Foot, cast, Prep Lab, chambers; Maropeng tumulus and exhibition; 47,000 ha, WHS 1999); Sandton (Mandela Square statue) and Rosebank (Keyes Art Mile, Goodman, Sunday rooftop market) described; Liliesleaf named as temporarily closed; Hector Pieterson hours from the City of Johannesburg page; two-day plan moved to its own section with day-1 tickets ZAR 765; Pretoria line with Sandton-Pretoria fares moved to onward connections; doubled rainy-season sentence fixed; food box rebuilt with five dishes each tied to a source naming the place (kota at Vilakazi Restaurant/2Selai, mogodu and umngqusho at Sakhumzi, potjiekos at Lebo's, oxtail at Maropeng R295); Amanda's and vetkoek dropped.",
       "Open items: Hector Pieterson Museum fee (none published online; the City page lists hours only); Mandela House hours (not on its page); Gautrain airport-Sandton journey time (only in the app/script schedule); City Sightseeing timetable (not on its pages); no Cradle tour operator with its own published price (only resellers); Liliesleaf's page carries both 'fully operational' and a 'temporarily closed' notice - the guide follows the closure notice. The Hector Pieterson hours page is undated.",
       "Kota description from Time Out Johannesburg (secondary); kota places from Gauteng Tourism Authority's What's On G (updated 12 March 2026). Sakhumzi's buffet-menu PDF shows R350pp (a branch price); the R270 Vilakazi Street figure comes from the restaurant's home page, as in food-south-africa.",
-      "Finish gate 2026-12-02: the City of Johannesburg Hector Pieterson page now answers 404 (site redesigned); hours now from Gauteng Tourism's page (10:00-17:00, no days given), so the Monday-Saturday/Sunday split is dropped; the house number (8288) is dropped; South African Tourism gives Khumalo Street, Orlando West."
-    ]
+      "Finish gate 2026-12-02: the City of Johannesburg Hector Pieterson page now answers 404 (site redesigned); hours now from Gauteng Tourism's page (10:00-17:00, no days given), so the Monday-Saturday/Sunday split is dropped; the house number (8288) is dropped; South African Tourism gives Khumalo Street, Orlando West.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Germany CBD and France district lines, Red Tour through the CBD stated, Soweto with a guide, Apartheid Museum ZAR 240 confirmed; hero reordered. Not verifiable: Hector Pieterson fee and days, Mandela House hours."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "johannesburg-2",

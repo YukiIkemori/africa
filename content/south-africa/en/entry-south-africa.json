@@ -226,7 +226,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer A, 2026-12-01. Blocked or unusable: www.dha.gov.za returned HTTP 403 (exempt-countries page) and an upstream connection error (children advisory); the Home Affairs children rules are cited from the copy of the Department's 1 December 2018 statement on gov.za plus the gov.za FAQ. dirco.gov.za timed out twice before loading.",
       "Yellow fever: the WHO country list is read through NaTHNaC (page 'Last updated: 24 August 2023'); South Africa's Department of Health 2015 statement removed Tanzania and Zambia. No current Department of Health list was found. Ethiopia transit (>12 h) added because Ethiopia is on the WHO list.",
@@ -240,8 +240,12 @@
       "Blind score 8.0 (2026-12-01); fixed: duty-free conflict resolved to the newer SARS guide, cash rule rewritten from SARS only, answer box adds yellow fever and children's papers, EU passports on neither list and Cyprus 30 days added, Romania hedge removed with where to apply, foreign-government attributions removed from South African rules, Lesotho/Maseru Bridge added, new FAQ, SC-PA-01-06 source added.",
       "Consistency sweep 2026-12-01: Vioolsdrift spelt as on the SARS VAT-refund page (hero caption in photos.json still says Vioolsdrif, flagged to the coordinator); duty-free sentence rewritten without page narrative.",
       "Second blind score 8.5 (2026-12-01); fixed: removed the older-figure line from the customs paragraph; overland section retitled to the six neighbours it covers and Beitbridge (Zimbabwe) added from the SARS land-border list. Visa fee and processing time stay out: the Home Affairs visa pages are 403.",
-      "Consistency sweep (2026-12-01): 'free' dropped from the SARS traveller declaration (answer and section 5): none of the SARS pages in the sources says it is free."
-    ]
+      "Consistency sweep (2026-12-01): 'free' dropped from the SARS traveller declaration (answer and section 5): none of the SARS pages in the sources says it is free.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; DIRCO lists (dated 2024-03-11), ETA ZAR 500 fee (Gazette 55209), SARS declaration mandatory since 1 July 2026, minors' papers, yellow fever; photos -3/-4 replaced. Not verifiable: dha.gov.za (visa fees, ETA country list)."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "entry-south-africa-1",

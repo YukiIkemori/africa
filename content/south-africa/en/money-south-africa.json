@@ -111,7 +111,7 @@
     "first-trip-south-africa"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "SANBI · Kirstenbosch visitor information",
@@ -313,7 +313,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Filling-station tipping and lodges' suggested ranger/tracker/staff-box amounts are stated as common practice without an official source (brief allowed this if worded carefully); Sabi Sabi's rates page is cited only for 'gratuities not included, at the guest's discretion'.",
       "Kirstenbosch ZAR 270 is from SANBI's visitor page; that page gives no validity period. The Table Mountain Cableway ticket page is rendered by script and could not be read as text, so it is not used.",
@@ -330,8 +330,12 @@
       "Third blind score 8.0 (2026-12-01); fixed: Kruger's cash-free southern gates and fuel stations (Kruger guide wording, SAnews 18 December 2025); price table gains the official November 2026 fuel price (DMPR breakdown: 95 unleaded ZAR 29.37 coastal, ZAR 30.24 inland, same figures the itineraries and the Kruger guide use) and Sakhumzi's ZAR 270 Soweto buffet (as johannesburg and food); safari tip now a lodge's published guideline (Shumbalala, Thornybush: guide ZAR 200-300, tracker 100-150, camp staff 200-300 per guest per day; the ZAR 3,000-4,500 for two over three nights is arithmetic on it); 'Cash at the border' folded into the VAT section; unsourced 'power cuts are now rare' cut (FCDO supports only that power cuts can affect ATMs); base widened. Open: no ATM-fee sentence - South African banks' pricing guides cover their own account holders, not foreign cards, so no fee is quoted; the Shumbalala guideline PDF is undated and hosted on the lodge website's own file store (not linked from its FAQ page).",
       "Consistency sweep (2026-12-01): per-day costs ZAR 2,000/2,900/5,100 -> 2,100/2,900/4,900 per person, the trip-cost guide's current totals (ZAR 20,800/29,200/49,450 per person over ten days) divided by ten.",
       "Final-round score 8.6 (2026-12-01); fixed: card paragraph in plain words and a new rural-cash paragraph (some garages cash-only, cards not taken in less developed areas, some small towns without an ATM) from South African Tourism's 'Money matters' trade page; 'second form of identification' cut (only the passport is supported, by Canada); skimming, ATM and arrivals-hall advice merged into one paragraph in section 2; lodge tip currencies (rand, USD, GBP, EUR or card) as the Shumbalala guideline states; VAT wording no longer says 'only' before the land-border option; duration copy rewritten; 'O.R. Tambo' spelling as in most guides. Open: no ATM fee or withdrawal limit for foreign cards (South African banks' fee guides cover their own customers).",
-      "Blind score 8.3 (2026-12-01); fixed: answer box scoped to O.R. Tambo's arrivals hall and gains the day-tour tip; notes and coins from the SARB pages; Hyatt hotel cappuccino replaced by Bo-Kaap Kombuis ZAR 38 (same menu as food and cape-town); section 2 split into where to withdraw and keeping the card safe, garbled safety-link sentence rewritten; one sentence that South African banks publish ATM fees only for their own customers (Nedbank 2026 fee PDF, Absa Transact page) with advice to ask the home bank; foreign banknotes useful only to change or as a reserve (rand only, SA Tourism); new day-tour tipping paragraph and FAQ from Expert Africa's published guidance (ZAR 100 pp for a full-day tour, no tip for transfers; its ZAR 200-300 private-guide figure is given under safari and is not used). Open: Standard Bank's 2026 pricing PDFs answered 'invalid request' and Capitec's a Cloudflare block (not worked around), FNB's pricing page gave no text; no bank publishes a fee or per-withdrawal limit for foreign cards, so none is quoted. SANParks guided walk and drive tipping not added (sanparks.org blocked; no lodge page found). MoAfrika and Knap Tours list a 'US$10 pp per day' tipping guideline on SafariBookings (used in kruger and panorama-route sources only), higher than Expert Africa's ZAR 100; reader copy uses Expert Africa's rand figure."
-    ]
+      "Blind score 8.3 (2026-12-01); fixed: answer box scoped to O.R. Tambo's arrivals hall and gains the day-tour tip; notes and coins from the SARB pages; Hyatt hotel cappuccino replaced by Bo-Kaap Kombuis ZAR 38 (same menu as food and cape-town); section 2 split into where to withdraw and keeping the card safe, garbled safety-link sentence rewritten; one sentence that South African banks publish ATM fees only for their own customers (Nedbank 2026 fee PDF, Absa Transact page) with advice to ask the home bank; foreign banknotes useful only to change or as a reserve (rand only, SA Tourism); new day-tour tipping paragraph and FAQ from Expert Africa's published guidance (ZAR 100 pp for a full-day tour, no tip for transfers; its ZAR 200-300 private-guide figure is given under safari and is not used). Open: Standard Bank's 2026 pricing PDFs answered 'invalid request' and Capitec's a Cloudflare block (not worked around), FNB's pricing page gave no text; no bank publishes a fee or per-withdrawal limit for foreign cards, so none is quoted. SANParks guided walk and drive tipping not added (sanparks.org blocked; no lodge page found). MoAfrika and Knap Tours list a 'US$10 pp per day' tipping guideline on SafariBookings (used in kruger and panorama-route sources only), higher than Expert Africa's ZAR 100; reader copy uses Expert Africa's rand figure.",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): December 2026 fuel, ECB 1 Dec 2026 rates, cash rule identical to entry, per-day costs from trip-cost; photo -4 replaced. Not verifiable: ATM fees for foreign cards; Dineplan menus."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "money-south-africa-1",

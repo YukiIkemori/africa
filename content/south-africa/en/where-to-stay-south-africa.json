@@ -118,7 +118,7 @@
   "panorama-route"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-02",
  "sources": [
   {
    "label": "SA-Venues.com, The Cape Colonial: rates",
@@ -596,7 +596,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "All rates were read on SA-Venues.com (a South African booking site) rate pages on 1 December 2026: standard rate per room per night for two sharing, for the first open night in the 1–7 December 2026 calendar window; the flash-sale figure shown beside it is not used. VAT and tourism-levy treatment is not stated on those pages. Exceptions: Kruger Shalati and Sabi Sabi rates come from the lodges' own rate pages, and Four Rosmead shows only a 'from' figure (sold out 1–7 December), given as 'From ZAR 6,210'.",
    "Hotels shared with the itineraries and the trip-cost guide (same address and rate): La Grenadine Petit Hotel ZAR 2,960; 107 Dorpstraat ZAR 2,660; The Greens ZAR 2,900; budget picks De Oude Meul (10A Mill Street, ZAR 2,100 B&B, Twin Room) and The Rex Hotel (8 Gray Street, ZAR 2,220 B&B) as in south-africa-trip-cost; Graskop Hotel ZAR 2,645 B&B / 3,405 DB&B as in panorama-route.",
@@ -621,8 +621,12 @@
    "Blind score 8.2 (r6, 2026-12-01); fixed 2026-12-02: answer cut to about 80 words (bases, book-first with the 11-month SANParks window, two prices, link to the 14-day itinerary); Kruger rest camps named with Lower Sabie (ZAR 2,225, as in kruger-national-park) and Satara (ZAR 2,312, Siyabona) bungalows, the booking channel and window and gate times by month (same sources and figures as kruger-national-park), Hazyview with the day-visitor pre-booking (ZAR 59, 2025 festive season) and Paul Kruger Gate (42 km) as the alternative; Shalati holiday surcharge left on the lodge's line, Sabi Sabi's 15% Christmas surcharge added; France advisory split to Cape Town (s1), Stellenbosch (s2) and Durban (s5); Drakensberg split into northern Berg (Thendele, Witsieshoek, The Cavern) and central Berg (Ardmore Guest Farm, Cathedral Peak Hotel, Champagne Sports Resort); Durban box narrowed to Umhlanga (three), Tropicana dropped (beside the Wheel complex France names), Blue Waters kept in the text as in the durban guide; Johannesburg: The Residence (Houghton, off the Gautrain) dropped, Southern Sun Rosebank added, DaVinci moved to upper; concrete notes from the hotels' SA-Venues pages for Cape Colonial, Leeuwenzee, Hotel on the Promenade, Grey, 107 Dorpstraat, Eendracht, Ashbourne, Tanamera, Nambu, Sabi Sabi, DaVinci. New rates read on 2 December 2026 (standard rate, flash price not used). 44 named stays in 15 bases. Open: SANParks tariff (403), 2026/27 day-visitor pre-booking fee, no Golden Mile hotel trio with readable dated rates (Southern Sun and Garden Court pages behind Cloudflare). SA-Venues sources stay one per named hotel.",
    "Blind score 8.3 (blind2, 2026-12-02); fixed: nights per base in the answer (as in the destination guides and itineraries) and a how-long paragraph in section 0 linking both itineraries; holiday dates worded as the season line; after-dark advice once after the table, France named once with each area's scope (Long Street, Stellenbosch winelands, Durban seafront with Point Road, Victoria Embankment, Wheel complex and port, Phabeni and Numbi gates) and a line to check one's own government, repeats cut at Cape Town, Stellenbosch, Franschhoek, Hazyview and Durban; Kruger Shalati line gives both holiday rate cards (R9,700 for 1-2 nights, R9,300 for 3+ nights, re-read 2 December 2026; south-africa-14-days uses the 3+ card, best-time-south-africa the 1-2 card); Durban: Umhlanga the base, the Golden Mile reduced to a two-line alternative with Blue Waters; Kruger table cell shortened; guideline-rate hedge cut. Not done: parking per city base (no hotel page read for it).",
    "Blind score 8.4 (blind3, 2026-12-02); fixed: evening-ride advice scoped to the areas France names (Cape Town, Stellenbosch winelands, Durban seafront) and drives finished before dark around Kruger, so the on-foot picks in Franschhoek and Hermanus stand; malaria line at the Sabi Sabi family recommendation in the health guide's wording (September to May, travel clinic four to six weeks ahead; TravelHealthPro); Thendele labelled 'on Ezemvelo's 2025/26 tariff, the latest published' (as drakensberg) in the rate and the table; Hermanus: rates are early December, after the June-November season, with the eco-marine boats and Grotto Beach lifeguards (as hermanus); Knysna lagoon described from Visit Knysna, Plettenberg Bay 32 km; ZAR 692 kept in the answer and the Kruger section only, '11 months' in the answer and the Kruger section; Lower Sabie long-weekend aside cut; Shalati line shortened with both holiday cards; Sabi Sabi levy glossed as the reserve's conservation levy.",
-   "Alignment 2026-12-02 (after the 8.7 score): Thendele now priced from Ezemvelo's booking system (bookings.kznwildlife.com), as in drakensberg: two-bed chalet for two ZAR 1,360 lower / ZAR 1,600 upper camp on early-December 2026 weekdays, ZAR 1,700 / 1,920 on 16 December; the 2025/26 tariff figures (975 + 325) and the tariff PDF source are removed (this guide quotes no Ezemvelo gate or activity fee)."
-  ]
+   "Alignment 2026-12-02 (after the 8.7 score): Thendele now priced from Ezemvelo's booking system (bookings.kznwildlife.com), as in drakensberg: two-bed chalet for two ZAR 1,360 lower / ZAR 1,600 upper camp on early-December 2026 weekdays, ZAR 1,700 / 1,920 on 16 December; the 2025/26 tariff figures (975 + 325) and the tariff PDF source are removed (this guide quotes no Ezemvelo gate or activity fee).",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): advisories strictest of Canada/Germany/France, Durban beachfront scope, hotel rates from own pages where published (Four Rosmead, Nambu, The Cavern, Cathedral Peak), Siyabona rates attributed; photo -6 replaced. Not verifiable: sanparks.org tariffs; about 25 hotels publish rates only via SA-Venues."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "where-to-stay-south-africa-1",

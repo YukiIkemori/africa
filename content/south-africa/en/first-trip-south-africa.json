@@ -484,7 +484,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer draft 2026-12-01. sanparks.org returns 403 (including the 2026/27 conservation-fee PDF), so the Kruger fee is the press-reported 2026/27 rate (Rio Times) used across the edition. robben-island.org.za returns 403, so no Robben Island price appears. tablemountain.net renders its fares by script; the ZAR 475 cableway return is the figure the itinerary and trip-cost guides cite from it and was not re-read as text here.",
       "Descriptions of the Peninsula, the Winelands and the Garden Route sights (Chapman's Peak, Boulders, Storms River Mouth, Cape Dutch farmhouses) are general descriptions for the destination guides to source in detail; no number rests on them.",
@@ -513,8 +513,12 @@
       "Blind13 (8.6/8.4): two-week rest-camp line added to the budget table and answer (88,300 for two, about 3,150 pp a day, before car, meals and drives in Kruger; 14-day figures); Kruger-first paragraph gets its own booking order (Airlink JNB-SZK 10:05/13:05 from ZAR 2,114, Pace O.R. Tambo ZAR 700/845, SANParks day-visitor pre-booking without a fee figure, gate times from Kurt Safari) and per-day figure (28,220 for two over five days, about 2,800 pp); repeated 14-day night split cut from section 0; whale-season cell for the 10-day route now a Hermanus day trip; Wine Tram and Kirstenbosch described (Wine Tram FAQ supports from cape-winelands; SANBI beyond-the-garden added); table intro reworded as this guide's own figures.",
       "Blind14 (8.3/8.4): rest-camp day figure out of the answer box (still in the table with what it leaves out, stated without research narrative); Johannesburg paragraph in section 0 cut to the choice; its booking order, flight times, Pace O.R. Tambo rate and day-visitor pre-booking (ZAR 59 at the December 2025 launch, SAnews) moved to the Kruger section; gate times now in the Kruger day rhythm; Robben Island added to the Cape Town days and the booking order (ZAR 600 international adult from Cape Town ETC's report, departures, guides, online booking per Cape Times); long-haul flight line (Virgin Atlantic LHR-CPT GBP 1,117-1,658 for 2-9 December 2026, ZAR 25,300-37,500 at the ECB rate, as south-africa-10-days); 'about' dropped from ZAR 692.",
       "Blind15 (8.4/8.4): partial rest-camp row dropped from the table (both scorers: drop rather than show a partial total); rest camp kept as unit price plus what you add; booking order now a numbered list (Wine Tram before the car, as south-africa-10-days; Robben Island added); flight-inclusive mid-range ten-day total (54,500-66,700 pp, as south-africa-10-days); Johannesburg choice stated once, in the Kruger section, split into two paragraphs; 'rooms cost less' in Hazyview cut; cash line matches SARS SC-PA-01-06 (rand notes over ZAR 100,000 can be seized, foreign cash declared); two city-safety sentences (Canada: city centres after dark; FCDO: Table Mountain groups of four or more; supports copied from health-and-safety, same pages); George called the Garden Route's airport town; Hermanus night outside whale season.",
-      "Blind16 (8.6/8.6): final blind score, both scorers at or above 8.5. After the score, one sentence only: the cash rule now uses the entry guide's wording (both scorers flagged the difference)."
-    ]
+      "Blind16 (8.6/8.6): final blind score, both scorers at or above 8.5. After the score, one sentence only: the cash rule now uses the entry guide's wording (both scorers flagged the difference).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; budgets realigned to trip-cost at December 2026 fuel prices, ETA/SARS and after-dark lines, 11-month SANParks window removed. Not verifiable: sanparks.org (fees, gate times, rest-camp tariffs), robben-island.org.za."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "first-trip-south-africa-1",

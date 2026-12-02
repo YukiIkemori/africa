@@ -548,7 +548,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Safety gate (LINEUP): Germany's 'avoid the Durban CBD at any time' is applied, so Victoria Street Market (in the CBD) is left out. uShaka Marine World is kept, reached by taxi to the entrance, because France names Point Road and the port surroundings.",
    "France's line on daylight airport arrivals and pre-arranged transfers sits after the Durban block of its page; it may be meant for all airports. The guide attributes it to France without tying it to King Shaka alone.",
@@ -572,8 +572,12 @@
    "Still open: Sharks Board boat-trip timetable and price (not published); Wet 'n Wild peak-season hours; uShaka show times (phone only); no second North Beach hotel with a readable published rate (Southern Sun and Garden Court Golden Mile pages are behind Cloudflare; Belaire Suites only on aggregators); uShaka restaurant menus not found, so the uShaka lunch and the Umhlanga dinner are estimates on the Ocean Terrace's prices; Aliwal's 2027 sardine-run prices.",
    "Blind2 score 8.4 (2026-12-02); fixed: hotel and rate out of the answer box (Kebabish bunny ZAR 135 in instead); Kebabish North Beach lunch and Florida Road dinner in the plan, bunny chow food item and section 6 (same figures as food-south-africa); every plan meal priced from the named restaurant's own menu (Kebabish, Oyster Box), no stand-in prices; weekend day-2 total (Pace ZAR 650, about 105 km of fuel at the November coastal price ZAR 29.37, PheZulu, Nguni Cafe, Kebabish); sardine-run packages cut to one sentence (Pro Dive), Aliwal Dive Centre's shark-cage and reef-dive day trips from Umkomaas added; uShaka phone line and plan preamble reworded.",
    "Still open after blind2: the stadium's arch experiences (mmstadium.com lists only Stadium Tours and Segway tours with no Segway price; Big Rush's swing site shows no prices and a 2020 footer, so not given); a budget and an upper beachfront hotel (Southern Sun and Garden Court pages behind Cloudflare); fuel price after the December 2026 adjustment not yet read.",
-   "Blind3 score 8.6 (2026-12-02); consistency fixes only: day-2 steam-train times now match the operator's page and the FAQ (13:00/15:00 in December and 2-3 January, 14:00 on 9-10 January; re-read 2 December); one PheZulu distance throughout (about 45 km by road from Umhlanga, OSRM from the lighthouse, 45.0 km; 'half an hour', '35 km from central Durban' and '41 km from North Beach' dropped); St Lucia cruise named Shoreline Boat Safari as iSimangaliso's establishment page lists it, with heritagetoursandsafaris.com labelled as the booking site iSimangaliso names (no other operator page with prices)."
-  ]
+   "Blind3 score 8.6 (2026-12-02); consistency fixes only: day-2 steam-train times now match the operator's page and the FAQ (13:00/15:00 in December and 2-3 January, 14:00 on 9-10 January; re-read 2 December); one PheZulu distance throughout (about 45 km by road from Umhlanga, OSRM from the lighthouse, 45.0 km; 'half an hour', '35 km from central Durban' and '41 km from North Beach' dropped); St Lucia cruise named Shoreline Boat Safari as iSimangaliso's establishment page lists it, with heritagetoursandsafaris.com labelled as the booking site iSimangaliso names (no other operator page with prices).",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): blind-score contract closed (airport fares gap, stadium tour times gap, Inanda route, rickshaws, beachfront base scope, nights stated); photo -6 recaptioned. Not verifiable: shuttle and app fares, SkyCar/Adventure Walk/Big Swing (not on the stadium's page)."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "durban-1",

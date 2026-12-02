@@ -124,7 +124,7 @@
     "health-and-safety-south-africa"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "Skukuza Airport · Airlink Skukuza schedule",
@@ -416,7 +416,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer draft 2026-12-01. Blocked or unreadable: flyairlink.com (Incapsula bot wall), flysafair.co.za (pages render only by script), intercape.co.za (HTTP 403), sanparks.org (403), prasa.com and shosholozameyl.co.za (connection reset), bluetrain.co.za (bot wall). Airlink's Skukuza schedule comes from skukuzaairport.com, which Airlink runs.",
       "Route facts are limited to what airport and airline pages state: KMIA lists its destinations and airlines but not which airline flies which route; Eastgate and George list airlines but no routes. No domestic fares are given because the airline pages show only dynamic prices.",
@@ -435,8 +435,12 @@
       "Second blind score 8.0 (2026-12-01); fixed: Airlink Cape Town–Skukuza fare (from ZAR 3,216) in the answer, table and Kruger airports, Pace rate in full only in the car-hire section, fuel cost for Cape Town–Knysna, MyCiTi single-trip card ZAR 90, Greyhound time as 20 h 36 min, a reason for avoiding ordinary trains, the conflicting ACSA Gautrain hours dropped.",
       "Fix round r3 (blind score 8.3, 2026-12-01): Johannesburg–Kruger drive added (385 km, N12/N4/R40, five to seven hours from South African Tourism, N4 tolls Middelburg ZAR 84 + Machado ZAR 126 = ZAR 210 from TRAC N4, inland fuel about ZAR 690) with a drive-or-fly line, a table row and a FAQ; Greyhound departure points (booking-offices page), morning/midday/evening Cape Town–Johannesburg coaches, Cape Town–East London coast coach, Johannesburg–Nelspruit average fare R580; Intercape named from South African Tourism's bus page; Baz Bus USD 119 one-way pass (sale price, USD 199 full), 14 stops, 07:00 departure, daily October–February; Blue Train overnight line; Bolt in-app pricing; 'Malalane, the town outside Kruger's Malelane Gate'.",
       "Open after r3: intercape.co.za 403, rovos.com 403, bluetrain.co.za bot challenge (no durations or fares for the luxury trains, no Intercape routes); Greyhound departures per day appear only in its booking engine; no Durban airport shuttle fare (ACSA lists phone numbers only; operators' fares only on aggregator sites); Uber pages 406. Plaza positions (Middelburg and Machado both east of the N12 junction at eMalahleni) follow the OSRM route and the plaza names; TRAC's page lists tariffs, not locations.",
-      "Consistency sweep (2026-12-01): King Shaka private transfer added (East Coast Shuttle Services ZAR 450 Umhlanga / ZAR 550 beachfront, source copied from durban); Tsitsikamma toll 'ZAR 73 for a car each way'; Cape Town airport and Numbi sentences now the shared wordings of cape-town and kruger-national-park (FCDO supports widened)."
-    ]
+      "Consistency sweep (2026-12-01): King Shaka private transfer added (East Coast Shuttle Services ZAR 450 Umhlanga / ZAR 550 beachfront, source copied from durban); Tsitsikamma toll 'ZAR 73 for a car each way'; Cape Town airport and Numbi sentences now the shared wordings of cape-town and kruger-national-park (FCDO supports widened).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; MyCiTi airport bus suspended, December 2026 fuel, Pace 23+/no gravel, Baz Bus by direction, Canada rail list, IDP rules; photos -2/-5 replaced. Not verifiable: Intercape, Rovos, Blue Train, FlySafair/CemAir routes, Shosholoza Meyl status."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "transport-south-africa-1",

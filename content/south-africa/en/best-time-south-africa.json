@@ -129,7 +129,7 @@
     "cape-town"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-01",
+  "modifiedAt": "2026-12-02",
   "sources": [
     {
       "label": "World Meteorological Organization · Cape Town climate",
@@ -343,7 +343,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer draft 2026-12-01. WMO has no station inside Kruger, at the Garden Route towns or in the Drakensberg: Nelspruit (Mbombela) stands in for the lowveld and Port Elizabeth (Gqeberha) for the Garden Route, and the text says so.",
       "The gov.za school-calendar page gives 2027 term 3 as 20 July–1 October and term 4 as 11 October–10 December, while the DBE's published gazette (and the gov.za gazette copy 52178gon5902) gives 20 July–22 September and 5 October–8 December. The guide follows the gazette; recheck before publishing.",
@@ -364,8 +364,12 @@
       "Open after r3: Kruger gate opening and closing times by month (sanparks.org 403; no other official page); sea temperatures (only commercial sites); 2027 Hermanus Whale Festival date unpublished. The bush-thinning claim now rests on South African Tourism's Sabi Sand page.",
       "Consistency sweep (2026-12-01): FAQ school-holiday line 'ends on 12 January 2027' -> 'runs until schools reopen on 13 January 2027', the body's and where-to-stay's wording.",
       "Fix round (blind score 8.4, 2026-12-01): answer gives the full Pace spread (ZAR 665 over Christmas against ZAR 535 from 16 April 2027) and drops the travel-clinic line; section 6 adds Pace's three bands, room seasonality (Skukuza bungalow one guideline rate all year via Siyabona; Kruger Shalati Bridge House ZAR 10,700 July–October against ZAR 8,700 January–March 2027; Sabi Sabi 15% Christmas surcharge); Kruger gate times as in the Kruger guide (Hello Marloth, Kurt Safari) with 13 against 11.5 hours on the roads; month-by-month verdict table in section 0; autumn paragraph; sea: Benguela and summer upwelling on the Atlantic side (City of Cape Town), False Bay warmer (South African Tourism), Durban's warm Indian Ocean; new swimming FAQ.",
-      "Open: sea-temperature figures by month (no official or scientific page readable; only commercial sea-temperature sites), so the guide gives no degrees for the water; gate times still rest on an operator and a visitor guide (sanparks.org 403)."
-    ]
+      "Open: sea-temperature figures by month (no official or scientific page readable; only commercial sea-temperature sites), so the guide gives no degrees for the water; gate times still rest on an operator and a visitor guide (sanparks.org 403).",
+      "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): WMO normals, 2027 holidays, school terms (DBE gazette, gov.za difference stated), malaria master wording, quota wording. Not verifiable: SANParks gate times (attributed to operators), 2027 festival dates not yet announced."
+    ],
+    "factCheckedOn": "2026-12-02",
+    "photosApprovedOn": "2026-12-02",
+    "offersCheckedOn": "2026-12-02"
   },
   "photos": [
     "best-time-south-africa-1",

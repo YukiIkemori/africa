@@ -495,7 +495,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "UNESCO World Heritage page (whc.unesco.org/en/list/985) returned a Cloudflare 403; World Heritage facts rest on South African Tourism and SAHRA pages.",
    "South African Tourism pages give different heights for the Amphitheatre wall (500 m on the Tugela River page, 1,000 m on two others) and for the falls (948 m and 900 m); the guide uses 1,000 m and 948 m.",
@@ -528,8 +528,12 @@
    "Open: central-Berg dish with a menu price (Cathedral Peak Hotel, Valley Bakery and Champagne Valley restaurants publish no readable menu; Witsieshoek publishes only its fixed-menu dinner and packed-lunch prices); Highest Pub prices; Lesotho road-toll amount; Ezemvelo 2026/27 conservation and activity fees.",
    "Third blind score 8.4 (blind3, 2026-12-02); fixed: answer compares per room for two (Witsieshoek R2,770, Thendele R1,360); '2025/26 tariff' in full once (section 4), 'rate' in the budget line, dropped elsewhere; daylight rule once (section 4); drive times as ranges on every leg from OSRM durations and the operators' or Ezemvelo's stated times (Witsieshoek 4 h, Royal Natal 3.5 h from Durban, Didima 4 h, Kamberg 3 h, Inkosana 2.5 h, Sani Pass Tours 2 h 30); pizza replaced by oxtail casserole and lamb curry at The Farm Kitchen, Inkosana Berg Lodge, Champagne Valley (its own page names the dishes; no current price); gravel warning moved into the central plan; own-government line after Canada; Section 7 routes (N3 via Harrismith for the north, the Midlands for Kamberg and the central Berg); The Cavern named; booking-system sentence cut; Sani add-on states what it excludes.",
    "Open: Sani extension lunch at the top and dinners (Highest Pub, Giant's Cup dinner and Himeville Arms publish no prices); Farm Kitchen menu prices (online list ran to 30 November 2025).",
-   "Fourth blind score 8.6 (blind4, 2026-12-02); fixed: one N3 exit for the central and northern Berg (exit 194, South African Tourism; OSRM route steps leave the N3 at the R74 Colenso/Bergville off-ramp), replacing exit 179 in section 7 (Ezemvelo's pages label exit 179 both 'Estcourt North/Winterton' and 'Estcourt South/Giants Castle'); answer labels the gate fee '(2025/26 tariff)'. N3 tolls not added: no N3 toll figures exist in the edition and none was researched in this round."
-  ]
+   "Fourth blind score 8.6 (blind4, 2026-12-02); fixed: one N3 exit for the central and northern Berg (exit 194, South African Tourism; OSRM route steps leave the N3 at the R74 Colenso/Bergville off-ramp), replacing exit 179 in section 7 (Ezemvelo's pages label exit 179 both 'Estcourt North/Winterton' and 'Estcourt South/Giants Castle'); answer labels the gate fee '(2025/26 tariff)'. N3 tolls not added: no N3 toll figures exist in the edition and none was researched in this round.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Cathedral Peak own rack rate, Lesotho passport rules, Sani hours attributed, SA-Venues trail distances dropped, after-dark meals; photo -6 removed. Not verifiable: Ezemvelo 2026/27 tariff (2025/26 labelled), Thendele booking engine, Lesotho road toll."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "drakensberg-1",

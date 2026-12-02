@@ -445,7 +445,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Robben Island Museum (robben-island.org.za), UNESCO (whc.unesco.org), Cape Town Tourism (capetown.travel), the V&A Waterfront site (Vercel security checkpoint) and SANParks (sanparks.org) returned 403 or a bot check and were not used; dsac.gov.za (the museum's parent department) reset the connection. Cape Point's fee comes from the Cape Point Partnership page and Boulders' from the press (below).",
    "tablemountain.net is a script-rendered site that returns 200 but no text to a plain fetch; the fares, hours and 2026 maintenance dates were read from the rendered pages. The CMS API behind it was not queried.",
@@ -463,8 +463,12 @@
    "Third blind score 8.2 (2026-12-01); fixed in r3: Robben Island fare and departures in the answer, section 2 and FAQ; airport paragraph split (A01 and single-trip card ZAR 90, myconnect card for other trips, ride-hailing); the airport-road warning now the edition's shared UK wording (N2 and M3, not the R300, exit 16) instead of Germany; Platteklip distance, climb and time; Lion's Head described; food box without the Gatsby, koesister placed on Wale and Rose streets, Bo-Kaap Kombuis hours. Open: Robben Island fare from the museum itself (403); Boulders fee from the press.",
    "Fourth blind score 8.4 (2026-12-01); fixed in r4: a no-car Peninsula day (City Sightseeing Cape Point and penguin tour, own page: 8 hours, from R575, pick-ups, route, what is extra) in section 4, day 3 and a new FAQ; the Metrorail Southern Line is not suggested because health-and-safety lists Metrorail among the riskier options; Boulders described (inlets, boardwalks, 1983 Foxy Beach pair, swimming) from South African Tourism, and the Peninsula order corrected (Boulders before Kalk Bay on the way back); Cape Point gate and funicular hours; Robben Island booked online (Cape Times); press attributions removed from reader text; A01 first and last buses and ride times from MyCiTi's timetable PDF; hiking paragraph split into Platteklip, Lion's Head and the advisory; Clifton and Camps Bay described (South African Tourism). Signal Hill sunset not added: the UK FCDO names Signal Hill among the places hikers were attacked. No ride-hailing fare is published by an operator or ACSA.",
    "Fifth blind score 8.4 (2026-12-01); fixed in r5: the guide is now five days and four nights (arrival day 1, sights days 2-5, evening flight day 5 or a fifth night), title, description, answer, plan and FAQ aligned; weekday line for the Sunday and Monday closures; wind swap said once (plan and FAQ); Zeitz MOCAA (Heatherwick silo, atrium, collection) and Kirstenbosch (50 of 200 ha, 1913, Protea and Erica gardens, Van Riebeeck's Hedge, Conservatory, best months, free weekday walks) from their own pages; Kirstenbosch without a car by City Sightseeing's Blue route (SANBI and City Sightseeing pages); Clifton and Camps Bay moved to the Peninsula drive; A01 wording 'up to 08:30'. The fifth food item for City Bowl evenings was not added: no Waterfront or Kloof Street menu with a local dish was checked in this round.",
-   "Consistency sweep (2026-12-01): Table Mountain hiking line now 'with a guide or a group of four or more' in section 2 and the FAQ, the shared wording."
-  ]
+   "Consistency sweep (2026-12-01): Table Mountain hiking line now 'with a guide or a group of four or more' in section 2 and the FAQ, the shared wording.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): second deep check; MyCiTi airport bus suspended, myconnect card, Bo-Kaap Museum and Kombuis hours, Kirstenbosch rate basis, after-dark and Cape Flats lines. Not verifiable: robben-island.org.za, sanparks.org (Boulders), Cape Point 595 vs press 592."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "cape-town-1",

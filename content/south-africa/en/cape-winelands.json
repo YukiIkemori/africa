@@ -457,7 +457,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Visit Stellenbosch (visitstellenbosch.org.za) failed with a proxy 502 and the Cape Winelands District site reset the connection; Franschhoek Wine Valley (franschhoek.org.za) returned only page code. South African Tourism pages and Stellenbosch Wine Routes are used instead.",
    "The Wine Tram homepage lists Red, Blue, Pink, Orange and Green lines; its FAQ and line pages also mention a Navy line. The text says five colour lines and names only the lines the FAQ ties to each terminal.",
@@ -472,8 +472,12 @@
    "Open: Stellenbosch Village Museum publishes no admission fee; Wine Tram and Vine Hopper Cape Town transfers are quoted on request; Spier's Bubbles & Braai menu is the 2025 one still posted on its food page; Boschendal's PDF gives '1685 Range R250 | R100' under 'Wine Pairing & Tasting', read as R250 with chocolate, R100 tasting.",
    "Fourth blind score 8.3 (r4, 2026-12-01); fixed: car-free arrival (Uber/Bolt in the app, ACSA-authorised operators, Wine Tram transfer from Stellenbosch), Stellenbosch-Franschhoek about 30 km over the Helshoogte Pass (OSRM) and central Cape Town-Franschhoek about 75 km (shared figure); airport-road warning replaced by the edition's shared UK FCDO sentence (Germany removed); day totals with lunch (Boschendal platter, ZAR 1,605 for two; Delheim curry, ZAR 885 each); museum stops listed as three places; Boschendal werf and Plaisir tasting room described; Wine Flies price tied to both routes; Spier located; Paarl folded into one sentence; food box rebuilt with traditional dishes from five businesses with 2026 menus (French Connection trout, La Motte bobotie, Delheim Cape Malay curry, Boschendal biltong, Postcard Café malva pudding); Spier braai (2025 menu) and The Oak panna cotta removed.",
    "Open: no operator publishes an airport-to-Stellenbosch or Franschhoek transfer fare that could be read (Citi Hopper books only through its form; Bolt prices in the app); prasa.com was unreachable, so Metrorail is not mentioned (the health-and-safety guide lists Metrorail among higher-risk options); Stark-Condé's page does not state its valley, so the guide says only 'outside Stellenbosch'.",
-   "Fifth blind score 8.6 (r5, 2026-12-01); small fixes: UK airport-road sentence moved to the airport paragraph (s1), 'quoted on request' once, harvest window from Wesgro in the season line, one-line descriptions for Beyerskloof, Simonsig, Delheim, Kleine Zalze, Annandale and Lanzerac (Vine Hopper route pages), Stellenbosch evenings aligned with France's advice (app ride or booked car after dark, once), Kleine Zalze tent detail cut."
-  ]
+   "Fifth blind score 8.6 (r5, 2026-12-01); small fixes: UK airport-road sentence moved to the airport paragraph (s1), 'quoted on request' once, harvest window from Wesgro in the season line, one-line descriptions for Beyerskloof, Simonsig, Delheim, Kleine Zalze, Annandale and Lanzerac (Vine Hopper route pages), Stellenbosch evenings aligned with France's advice (app ride or booked car after dark, once), Kleine Zalze tent detail cut.",
+   "English acceptance 2026-12-02 (independent acceptor; audit, full fact check in packets, cross-guide sweep, photo check of every image): Wine Tram lines and terminals (no navy line), transfers, Paarl distances sourced. Not verifiable: Wine Tram transfer price (shown only in booking)."
+  ],
+  "factCheckedOn": "2026-12-02",
+  "photosApprovedOn": "2026-12-02",
+  "offersCheckedOn": "2026-12-02"
  },
  "photos": [
   "cape-winelands-1",
