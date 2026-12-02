@@ -273,7 +273,8 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 ## Stage: translated (German) — 2026-12-03
 
 - Reviewed English baseline on `main`: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`.
-- Translation branch: `codex/south-africa-translation`.
+- Translation branch: `codex/south-africa-translation`. Draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- German translation commit: `9d83150`.
 - German (`de`): all 22 guides and the country page, 4,282 stable IDs. The country description is 157
   characters. All 22 overlays are stamped `translated`. German labels were added to the three area
   maps and the airport labels on the ten-day route map.
