@@ -1,38 +1,395 @@
 {
   "stops": [
-    {"id": "windhoek", "guide": "windhoek", "name": "Windhoek", "at": [17.08372, -22.56913], "label": "w", "nights": [1, 1]},
-    {"id": "sesriem", "guide": "sossusvlei", "name": "Sesriem", "at": [15.80263, -24.4835], "label": "e", "nights": 2},
-    {"id": "swakopmund", "guide": "swakopmund", "name": "Swakopmund", "at": [14.52806, -22.67526], "label": "e", "nights": 3},
-    {"id": "madisa", "guide": "damaraland", "name": "Madisa Camp", "at": [14.6825, -20.7264], "label": "e", "nights": 2},
-    {"id": "okaukuejo", "guide": "etosha", "name": "Okaukuejo", "at": [15.91658, -19.17793], "label": "w", "nights": 2},
-    {"id": "namutoni", "guide": "etosha", "name": "Namutoni", "at": [16.94007, -18.80811], "label": "n", "nights": 2}
+    {
+      "id": "windhoek",
+      "guide": "windhoek",
+      "name": "Windhoek",
+      "at": [
+        17.08372,
+        -22.56913
+      ],
+      "label": "w",
+      "nights": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "sesriem",
+      "guide": "sossusvlei",
+      "name": "Sesriem",
+      "at": [
+        15.80263,
+        -24.4835
+      ],
+      "label": "e",
+      "nights": 2
+    },
+    {
+      "id": "swakopmund",
+      "guide": "swakopmund",
+      "name": "Swakopmund",
+      "at": [
+        14.52806,
+        -22.67526
+      ],
+      "label": "e",
+      "nights": 3
+    },
+    {
+      "id": "madisa",
+      "guide": "damaraland",
+      "name": "Madisa Camp",
+      "at": [
+        14.6825,
+        -20.7264
+      ],
+      "label": "e",
+      "nights": 2
+    },
+    {
+      "id": "okaukuejo",
+      "guide": "etosha",
+      "name": "Okaukuejo",
+      "at": [
+        15.91658,
+        -19.17793
+      ],
+      "label": "w",
+      "nights": 2
+    },
+    {
+      "id": "namutoni",
+      "guide": "etosha",
+      "name": "Namutoni",
+      "at": [
+        16.94007,
+        -18.80811
+      ],
+      "label": "n",
+      "nights": 2
+    }
   ],
   "via": [
-    {"id": "wdh", "name": "Windhoek airport", "at": [17.47205, -22.4822], "label": "e"},
-    {"id": "deadvlei", "name": "Deadvlei", "at": [15.2925, -24.7593], "label": "s"},
-    {"id": "solitaire", "name": "Solitaire", "at": [16.00632, -23.89365], "label": "e"},
-    {"id": "walvis", "name": "Walvis Bay", "at": [14.50711, -22.95576], "label": "w"},
-    {"id": "sandwich", "name": "Sandwich Harbour", "at": [14.47467, -23.39092], "label": "w"},
-    {"id": "henties", "name": "Henties Bay", "at": [14.28266, -22.11597], "label": "w"},
-    {"id": "uis", "name": "Uis", "at": [14.87092, -21.22077], "label": "e"},
-    {"id": "twyfelfontein", "name": "Twyfelfontein", "at": [14.36936, -20.57122], "label": "n"},
-    {"id": "khorixas", "name": "Khorixas", "at": [14.96042, -20.37384], "label": "n"},
-    {"id": "outjo", "name": "Outjo", "at": [16.15669, -20.11186], "label": "e"},
-    {"id": "halali", "name": "Halali", "at": [16.4724, -19.0346], "label": "s"},
-    {"id": "tsumeb", "name": "Tsumeb", "at": [17.71622, -19.24672], "label": "e"},
-    {"id": "okahandja", "name": "Okahandja", "at": [16.91282, -21.97923], "label": "e"}
+    {
+      "id": "wdh",
+      "name": "Windhoek airport",
+      "at": [
+        17.47205,
+        -22.4822
+      ],
+      "label": "e"
+    },
+    {
+      "id": "deadvlei",
+      "name": "Deadvlei",
+      "at": [
+        15.2925,
+        -24.7593
+      ],
+      "label": "s"
+    },
+    {
+      "id": "solitaire",
+      "name": "Solitaire",
+      "at": [
+        16.00632,
+        -23.89365
+      ],
+      "label": "e"
+    },
+    {
+      "id": "walvis",
+      "name": "Walvis Bay",
+      "at": [
+        14.50711,
+        -22.95576
+      ],
+      "label": "w"
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwich Harbour",
+      "at": [
+        14.47467,
+        -23.39092
+      ],
+      "label": "w"
+    },
+    {
+      "id": "henties",
+      "name": "Henties Bay",
+      "at": [
+        14.28266,
+        -22.11597
+      ],
+      "label": "w"
+    },
+    {
+      "id": "uis",
+      "name": "Uis",
+      "at": [
+        14.87092,
+        -21.22077
+      ],
+      "label": "e"
+    },
+    {
+      "id": "twyfelfontein",
+      "name": "Twyfelfontein",
+      "at": [
+        14.36936,
+        -20.57122
+      ],
+      "label": "n"
+    },
+    {
+      "id": "khorixas",
+      "name": "Khorixas",
+      "at": [
+        14.96042,
+        -20.37384
+      ],
+      "label": "n"
+    },
+    {
+      "id": "outjo",
+      "name": "Outjo",
+      "at": [
+        16.15669,
+        -20.11186
+      ],
+      "label": "e"
+    },
+    {
+      "id": "halali",
+      "name": "Halali",
+      "at": [
+        16.4724,
+        -19.0346
+      ],
+      "label": "s"
+    },
+    {
+      "id": "tsumeb",
+      "name": "Tsumeb",
+      "at": [
+        17.71622,
+        -19.24672
+      ],
+      "label": "e"
+    },
+    {
+      "id": "okahandja",
+      "name": "Okahandja",
+      "at": [
+        16.91282,
+        -21.97923
+      ],
+      "label": "e"
+    }
   ],
   "legs": [
-    {"mode": "road", "path": ["wdh", "windhoek"]},
-    {"mode": "road", "path": ["windhoek", [17.11, -22.84], [17.07, -23.32], [16.79, -23.41], [16.7, -23.69], [16.43, -24.12], [16.17, -24.44], "sesriem"]},
-    {"mode": "road", "path": ["sesriem", [15.47, -24.73], "deadvlei"], "daytrip": true},
-    {"mode": "road", "path": ["sesriem", [15.88, -24.28], [15.97, -24.05], "solitaire", [15.76, -23.49], [15.66, -23.33], [15.0, -23.05], "walvis", "swakopmund"]},
-    {"mode": "road", "path": ["walvis", [14.45, -23.1], "sandwich"], "daytrip": true},
-    {"mode": "road", "path": ["swakopmund", [14.48, -22.49], "henties", [14.7, -21.58], "uis", [14.85, -20.96], "madisa"]},
-    {"mode": "road", "path": ["madisa", "twyfelfontein", [14.7, -20.43], "khorixas", [15.63, -20.23], "outjo", [15.94, -19.33], "okaukuejo"]},
-    {"mode": "road", "path": ["okaukuejo", [16.12, -19.12], "halali", [16.69, -18.96], "namutoni"]},
-    {"mode": "road", "path": ["namutoni", [17.51, -19.08], "tsumeb", [17.35, -19.63], [16.75, -20.59], [16.81, -21.22], "okahandja", "windhoek"]}
+    {
+      "mode": "road",
+      "path": [
+        "wdh",
+        "windhoek"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "windhoek",
+        [
+          17.11,
+          -22.84
+        ],
+        [
+          17.07,
+          -23.32
+        ],
+        [
+          16.79,
+          -23.41
+        ],
+        [
+          16.7,
+          -23.69
+        ],
+        [
+          16.43,
+          -24.12
+        ],
+        [
+          16.17,
+          -24.44
+        ],
+        "sesriem"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "sesriem",
+        [
+          15.47,
+          -24.73
+        ],
+        "deadvlei"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "sesriem",
+        [
+          15.88,
+          -24.28
+        ],
+        [
+          15.97,
+          -24.05
+        ],
+        "solitaire",
+        [
+          15.76,
+          -23.49
+        ],
+        [
+          15.66,
+          -23.33
+        ],
+        [
+          15.0,
+          -23.05
+        ],
+        "walvis",
+        "swakopmund"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "walvis",
+        [
+          14.45,
+          -23.1
+        ],
+        "sandwich"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "swakopmund",
+        [
+          14.48,
+          -22.49
+        ],
+        "henties",
+        [
+          14.7,
+          -21.58
+        ],
+        "uis",
+        [
+          14.85,
+          -20.96
+        ],
+        "madisa"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "madisa",
+        [
+          14.566,
+          -20.651
+        ],
+        [
+          14.5,
+          -20.55
+        ],
+        "twyfelfontein"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "madisa",
+        [
+          14.85,
+          -20.6
+        ],
+        [
+          15.0,
+          -20.47
+        ],
+        "khorixas",
+        [
+          15.63,
+          -20.23
+        ],
+        "outjo",
+        [
+          15.94,
+          -19.33
+        ],
+        "okaukuejo"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "okaukuejo",
+        [
+          16.12,
+          -19.12
+        ],
+        "halali",
+        [
+          16.69,
+          -18.96
+        ],
+        "namutoni"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "namutoni",
+        [
+          17.51,
+          -19.08
+        ],
+        "tsumeb",
+        [
+          17.35,
+          -19.63
+        ],
+        [
+          16.75,
+          -20.59
+        ],
+        [
+          16.81,
+          -21.22
+        ],
+        "okahandja",
+        "windhoek"
+      ]
+    }
   ],
   "legend": "se",
-  "bbox": [13.7, -25.1, 18.4, -18.4]
+  "bbox": [
+    13.7,
+    -25.1,
+    18.4,
+    -18.4
+  ]
 }
