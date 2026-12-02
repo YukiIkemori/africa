@@ -1,0 +1,134 @@
+# Fix brief after a blind score (Tanzania English)
+
+Your guide was scored blind by a senior editor. Read the score file named in your task
+(`/home/user/africa/.work/scores/<slug>-<round>.md`) and apply every edit it lists, in order of effect, until the
+guide would score 8.5 or more. Keep `/home/user/africa/.work/writer-brief.md` rules (never/own files/no git).
+
+Edition-wide decisions (coordinator, 1 December 2026) — apply them where your guide touches the topic:
+
+1. **Park fees, one wording.** State each fee as the amount a visitor pays now, VAT included, per adult per 24 hours:
+   Serengeti USD 82.60, Tarangire, Lake Manyara and Arusha National Park USD 59, Kilimanjaro USD 82.60 per day.
+   TANAPA's tariff has a lower rate from 15 March to 15 May (Serengeti USD 70.80; the other three parks USD 53.10):
+   write "less from 15 March to 15 May" once where the season matters, with the amounts only in safari-tanzania and
+   best-time-tanzania. Cite ONLY TANAPA's tariff PDF for TANAPA fees (its net rate plus its stated 18% VAT; the
+   arithmetic and the 2023/24 year basis go in `review.notes`, not in the prose); do not cite operator fee tables for
+   public fees (business pages support only their own prices). Exceptions, because the Ngorongoro authority lists no
+   amounts on a readable page: the Ngorongoro Conservation Area fee (USD 70.80 per adult per 24 hours) and the crater
+   service fee (USD 295 per vehicle per descent), both VAT included, are written once as "operators list ..." with
+   one operator fee page as the source. No "before VAT" figures in reader copy except one short line in
+   `safari-tanzania` (the owner) if needed. Concession fees (TANAPA tariff item 9): say "plus a concession fee per
+   person per night at lodges and camps inside the parks", with the amounts only in `safari-tanzania`.
+2. **No research narrative.** Never "the page was not available", "in the pages we could read", "we could not";
+   a gap is one plain reader sentence ("Ngorongoro's fees are paid through your operator; ask for them as a
+   separate line") or nothing.
+3. **The source is not the subject.** Do not open sentences with "the UK says / Germany says" except where the
+   attribution changes trust (a government warning, two governments disagreeing). State the fact; the source list
+   carries who said it.
+4. **Business pages only for their own business.** An airline's, operator's or hotel's page supports only that
+   business's own prices, schedules and services, never climate, migration timing or public rules.
+6. **Road distances, one figure each** (OpenStreetMap routing, 1 December 2026): Arusha–Seronera about 306 km
+   (a full day with game viewing; about 7 hours of driving), JRO–Arusha about 56 km, JRO–Moshi about 47 km,
+   ZNZ–Stone Town about 8 km, ZNZ–Nungwi about 63 km, ZNZ–Kendwa about 61 km, ZNZ–Paje about 51 km,
+   ZNZ–Jambiani about 57 km. Source: an OpenStreetMap directions link.
+7. **Flight fares.** Flightlink's regional fare sheet gives public gross return fares (Arusha–Zanzibar USD 319,
+   Kilimanjaro–Zanzibar USD 292, Dar es Salaam–Zanzibar USD 60, valid 15 July 2026 to 28 February 2027). Its
+   safari sheet gives agent NET one-way fares (Arusha–Seronera USD 120, Seronera–Arusha USD 210, Seronera–Zanzibar
+   USD 395): never present a net fare as the reader's price or put it in an answer box; if used, say "operators book
+   these seats; Flightlink's agent fare sheet lists USD 120 one way from Arusha to Seronera before any operator
+   mark-up". Always give the direction.
+8. **Ngorongoro transit.** Vehicles driving to the Serengeti cross the Ngorongoro Conservation Area and pay its
+   conservation fee (USD 70.80 per adult per 24 hours) for that crossing; do not say "in each direction" unless an
+   operator fee page says so (cite it).
+9. **Hotels.** Use the named hotels and rates in `/home/user/africa/.work/facts/hotels.md` and
+   `content/tanzania/en/where-to-stay-tanzania.json` (same name, same rate wording) when your guide names a hotel.
+10. Inline links to any of the 21 slugs are fine even if the file does not exist yet (they will).
+
+After editing: `python3 tools/article_check.py tanzania <slug>` (only "published without review.factCheckedOn"
+may remain) and `python3 tools/edition_lint.py tanzania` (nothing naming your guide). Update `review.notes` for
+what changed. Reply in at most 10 lines: what you changed, what you could not fix and why.
+
+Update (round 2): **Planning guides name no hotel or camp and give no camp rate in the answer box** (rules 9 and 14:
+only where-to-stay, itineraries and trip cost name hotels). **A shared/group price that needs a minimum party
+size** (e.g. six travellers) must say so where it is quoted and cannot be the answer box's headline price for two.
+**Ramadan 2027** starts around 8 February 2027 (moon sighting); mention it where a guide recommends February on
+Zanzibar, linking festivals-and-events-tanzania.
+
+Update (round 3): **Rain seasons, one wording** (owner best-time-tanzania): "the long rains, from about mid-March to
+May" and "the short rains, from about late October to mid-December". Use exactly this wherever a guide names the
+rainy seasons. **Ndutu** lies in the Ngorongoro Conservation Area: its fee is the NCA fee (operators list USD 70.80).
+
+Update (round 4): **Arusha–Zanzibar one way.** Flightlink publishes only return fares (Arusha–Zanzibar USD 319,
+Kilimanjaro–Zanzibar USD 292); its sheet says one-way fares are set in its booking system. Never write a one-way
+figure derived from the return (no "about USD 160"). Write "Flightlink's published return fare is USD 319 per
+person; one-way fares are quoted in its booking system", and in budgets either price the return fare as the ceiling
+("up to USD 319 per person") or use the return trip if the plan returns. Direct ARK–ZNZ departures 10:00, 13:00,
+15:00, 17:00 and 18:30 (about 1 h 15 min; the 18:30 is printed at 1 h 45 min) may be given with the validity dates.
+**Seronera flight time:** no readable source; give none anywhere (no "about an hour"). **Arusha–Seronera road:**
+only decision 6 (about 306 km, a full day with game viewing, about 7 hours of driving); no "320 km" or "8 to 10
+hours". **Ferry crossing time:** none published on a readable page; say "Azam lists sailings and times when you
+book" once, no estimate.
+
+Update (round 5): **Fee basis, one sentence.** Any guide that gives a TANAPA park fee may say once, where the fee
+first appears: "These are TANAPA's published tariff rates, in force since July 2023, plus 18% VAT." Nothing more on
+the year in reader copy. **US visa:** the USD 100 multiple-entry visa that US citizens must take is bought online
+before flying (entry-tanzania); never tell US citizens to bring USD 100 cash for a visa on arrival.
+**Sources named in sentences:** never "on OpenStreetMap routing" or a company name inside a sentence; the source
+list carries it (a business may be named only as the seller of its own price, once).
+
+Update (round 6): **Arusha to the Ngorongoro Lodoare gate, one figure:** "about 160 km, about two hours of
+driving" (the Ngorongoro Conservation Area Authority's figure; OSM routing gives 159 km). Use it in
+safari-tanzania, ngorongoro-crater, tanzania-7-days, tanzania-10-days and where-to-stay; no other time for this
+leg. **Arusha to Tarangire:** "about 120 km" (TANAPA gives 121 km); a time only if TANAPA's own page gives one.
+**Operator packages:** when a guide prices an operator's package, say in one clause what it includes and excludes
+(park, crater and concession fees, crater descent) exactly as that operator's page states; never generalise one
+operator's terms to others.
+
+Update (round 7, replaces the round-4 line on Seronera flight time): Flightlink's own safari timetable (same
+fare-sheet page) gives its scheduled departure and arrival times; a guide may give a flight time from it, as
+Flightlink's schedule, with the validity dates. In an all-in budget a fly-in leg may use the agent net fare only
+as a floor ("at least USD 120 per person one way; operators add their mark-up"), never as the reader's price.
+
+Update (round 8): **tanzaniatourism.com is "Tanzania Tourism Gateways", a private tour company** (its footer says so),
+not the Tanzania Tourist Board. It cannot support public facts (park sizes, altitudes, seasons, wildlife). Replace
+it with TANAPA, the NCAA's old site (ngorongorocrater.org, as the edition uses), UNESCO, or a government advisory,
+or cut the fact. Never label it "Tanzania Tourist Board". **Fee basis:** use the round-5 sentence word for word
+("These are TANAPA's published tariff rates, in force since July 2023, plus 18% VAT."); do not print the tariff's
+end date. **Zanzibar airport distances:** decision 6 figures only (Paje 51, Kendwa 61, Nungwi 63, Jambiani 57,
+Stone Town 8 km).
+
+Update (round 9, replaces the round-2 Ramadan date): the only cited source (Canada) says Ramadan 2027 begins "on or
+around 7 February". Write "Ramadan begins on or around 7 February 2027, depending on the moon sighting" (festivals
+owns it). The coordinator will sweep remaining "8 February" mentions at the end.
+
+Update (round 10, cancels round 9): festivals-and-events-tanzania now cites a source for "around 8 February 2027"
+(astronomical projection). Keep "Ramadan begins around 8 February 2027, depending on the moon sighting" everywhere
+and link festivals-and-events-tanzania; no "7 February".
+
+Update (round 11): **KLA mid-range circuit, one total.** safari-tanzania and serengeti price the same KLA five-day
+circuit for two with one total only: about USD 4,950 (package USD 3,810 + Arusha night + tips + visas and inbound
+insurance + 10% buffer, as safari-tanzania computes it). The package lists park fees as included; say once:
+"make sure the quote names the crater service fee, the Conservation Area fees and the concession fee". No second
+"if not in the quote" total.
+
+## Round 12 updates (21:05)
+- Kilimanjaro climbing months (owner: best-time-tanzania): "late June to October, and late December to February". kilimanjaro.json follows it.
+- First Mara River crossings: "from mid or late July" (serengeti wording) in every guide; Grumeti River crossings "June and early July".
+- Ramadan 2027: "around 8 February 2027, depending on the moon sighting", sourced to the same projection festivals-and-events-tanzania cites (The National). Never cite a page that says 7 February for it.
+- Zanzibar temperatures: describe only what the cited WMO/climate table shows (no "coolest months" claim the table contradicts).
+- Arusha–Karatu: "about 144 km" with no drive time (transport-tanzania); Karatu–Lodoare gate about 15 km. Arusha–Tarangire "about 120 km". JRO is given only as distances from Arusha (56 km) and Moshi (47 km); never place it on the Arusha–Moshi road arithmetic.
+- Calving wording (all guides): "the herds are on the southern short-grass plains around Ndutu from about December to March, with calving peaking in February".
+- The Ngorongoro Conservation Area fee is paid for every 24-hour period spent in the area: the crossing to or from the Serengeti AND the crater day each count (see tanzania-7-days for the worked count).
+- Itinerary/cost headlines (7-days, 10-days, trip-cost, first-trip): price the season the reader is most likely booking (from 16 December 2026 onwards, or the guide's recommended 2027 months), never a rate that ends within weeks of publication; a short-season price may follow as one line.
+- A vehicle-with-guide day rate is usable only from an operator page that states what it includes (fuel, guide's lodging, vehicle/guide park entries); otherwise use an operator's published private package for the same route, quoted with its includes/excludes.
+- Each separate entry into the Ngorongoro Conservation Area is a new permit (the permit is per entry, valid 24 hours).
+- REPLACES the round-12 crossing line: Mara River crossings "from about July to October, peaking in August and September" (National Geographic / NASA Earth Observatory support July–October). Do not write "mid or late July" (no non-business source).
+- Safari flight floors (all guides): exactly three agent fares, as floors before operator mark-up, from the Flightlink safari sheet: Arusha–Seronera USD 120, Seronera–Arusha USD 210, Seronera–Zanzibar USD 395. No other net fares.
+- CONCRETE headline season for all cost models (trip-cost, 7-days, 10-days, first-trip, solo, beaches): a February 2027 trip, priced at each place's rate covering February 2027 (e.g. 16 Dec 2026–31 Mar 2027 or Jan–Mar 2027). Not the Christmas fortnight. Where a place publishes no 2027 rate, say "its 2026 rate for the same months" once.
+
+## Round 13 decisions (2026-12-02)
+- **Vehicle hire (Joagro):** Joagro publishes two pages. Each itinerary uses the rate that matches its own hire length and says so in one clause: the car-hire page's USD 220 a day applies to hires of six to eight days (fuel, unlimited km, driver-guide's meals and bed included); for shorter hires use the cost page's USD 250–300 a day (top of range). The vehicle's and guide's own park and Conservation Area entries are priced from the TANAPA tariff and the NCAA fee page, never pushed into the buffer.
+- **Concession and campsite amounts:** printed only in safari-tanzania; other guides link there.
+- **Tips:** sourced to money-tanzania's guideline (or the operator's own), the same figure in every guide.
+- **Floors and "from" rates:** a "from" price is a floor; label it "from" and never present it as the model's rate unless no dated rate exists (then say "from" once).
+- **Every cost model** for a trip that lands at JRO includes the JRO–Arusha transfer.
+- **Hotel rates, whose page wins:** where the hotel publishes its own rates, those win over any agent's or reseller's table; an agent's table is used only when the hotel publishes none (and the text says it is an agent's rate). Ahadi Lodge: its own page (USD 150 December/July/August, 130 rest of year, 110 March–May, double B&B, tax included) replaces the African Spice Safaris table everywhere.
