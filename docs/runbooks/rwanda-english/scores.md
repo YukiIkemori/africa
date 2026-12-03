@@ -121,3 +121,4 @@
 | musanze | final rescore rf 8.6 (blind) | PASSED; polish |
 | akagera | final rescore rf 8.6 (blind) | PASSED; polish (07:30 boat not in total) |
 | kigali | final rescore rf 8.8 (blind) | PASSED; polish |
+| where-to-stay-rwanda | rescore rf2 8.4 (blind, no wrong fact) | restructuring pass (fix-where-to-stay-rf2.md) |
