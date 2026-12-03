@@ -151,3 +151,5 @@
 | first-trip-rwanda | confirm 8.6 (blind, no wrong fact) | PASSED; then nine-day cost line priced from rwanda-9-days -> confirm2 |
 | volcanoes-national-park | confirm 8.7 (blind, no wrong fact) | PASSED; then Day 4 caves report at Kinigi HQ (RDB) -> confirm2 |
 | food-rwanda | confirm 8.6 (blind, no wrong fact) | PASSED |
+| first-trip-rwanda | confirm2 8.5 (blind, no wrong fee) | PASSED; then answer box order and three-season cost -> confirm3 |
+| volcanoes-national-park | confirm2 8.7 (blind, no wrong fact) | PASSED (final) |
