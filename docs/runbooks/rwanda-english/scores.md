@@ -114,3 +114,4 @@
 | where-to-stay-rwanda | final rescore rf 8.4 (blind) | fix (fix-where-to-stay-rf.md) |
 | volcanoes-national-park | final rescore rf 8.6 (blind, no wrong fact) | PASSED; polish in polish-wave.md |
 | gorilla-trekking-rwanda | final rescore rf 8.8 (blind, no wrong fact) | PASSED; polish in polish-wave.md |
+| rwanda-9-days | final rescore rf 8.6 (blind, arithmetic verified) | PASSED; polish in polish-wave.md |

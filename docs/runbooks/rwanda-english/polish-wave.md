@@ -39,3 +39,9 @@
 - "90-minute drive from Kigali" -> name the start (from Nyabugogo, RDB); same-day return to Kigali: leave Kinigi by about 14:30.
 - Season copy: September–November short rains, October wet and full price.
 - Voice: cut "This guide covers…", merge the duplicated jobs line, fix the RDB-guides sentence.
+## rwanda-9-days (rf 8.6, passed)
+- Day 3: "pack the breakfast and lunch that its rate includes" conflicts with day 9 (no packed road lunch at the lodges; Ruzizi sheet names none): fix to the lunch rule.
+- Day 9: MGVL is privately run: "the three park lodges" -> "the lodges".
+- FAQ 3: Canada asks for "a high degree of caution" in the border section; it does not advise against travel there.
+- Daylight rule once (day 7), not 6–7 times.
+- Optional: cost section with a subtotal table (rooms 2,898; 4x4 3,190; parks 1,200; permits 2,100; other 277; 10%; total 10,640); Huye museum one line.
