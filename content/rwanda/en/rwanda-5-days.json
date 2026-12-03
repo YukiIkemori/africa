@@ -50,7 +50,7 @@
       "asOf": "2026-12-01",
       "paragraphs": [
         "The second morning starts at the same office at 07:00, with the golden monkey permit you bought together with the gorilla permit (USD 100 per foreign visitor, minimum age 12). Golden monkeys live in two trackable groups in the park, one on the slopes of Mount Karisimbi and one in the bamboo forest of Mount Sabyinyo, and the tracking leaves Kinigi once a day. The monkeys have bright orange fur against the green forest, and the rangers lead the group to wherever the troop is that morning.",
-        "Two other mornings can replace the golden monkeys, both arranged through RDB on a first come, first served basis, and both start with the 07:00 report at the park's visitor information and registration centre. The Musanze Cave is a 2 km cave in volcanic rock just outside the town, entered through a mouth the size of a cathedral, with a bat colony and shafts of light falling through collapsed roofs. The mouth lies about 4 km west of Musanze and about 11 km (a quarter of an hour) by road from the park office. The guided visit takes about two and a half hours (USD 50, minimum age 12). The cave was also the site of a massacre during the genocide, so visit it quietly. The hike to Dian Fossey's grave starts at the office in Kinigi with a 30-minute drive to the trailhead. It then climbs for an hour to an hour and a half through hagenia forest, home to forest hogs and forest elephants, to Karisoke, the research camp she founded in the saddle between Karisimbi and Bisoke. She lies there in the gorilla graveyard, next to her favourite, Digit; the hike takes three to four hours in all (USD 75, minimum age 15).",
+        "Two other mornings can replace the golden monkeys, both booked through RDB on a first come, first served basis, and both start at 07:00 at the park headquarters at Kinigi, which RDB's cave page calls the Park Headquarters in Musanze. The Musanze Cave is a 2 km cave in volcanic rock just outside the town, entered through a mouth the size of a cathedral, with a bat colony and shafts of light falling through collapsed roofs. The mouth lies about 4 km west of Musanze and about 11 km (a quarter of an hour) by road from the park office. The guided visit takes about two and a half hours (USD 50, minimum age 12). The cave was also the site of a massacre during the genocide, so visit it quietly. The hike to Dian Fossey's grave starts at the office in Kinigi with a 30-minute drive to the trailhead. It then climbs for an hour to an hour and a half through hagenia forest, home to forest hogs and forest elephants, to Karisoke, the research camp she founded in the saddle between Karisimbi and Bisoke. She lies there in the gorilla graveyard, next to her favourite, Digit; the hike takes three to four hours in all (USD 75, minimum age 15).",
         "In the afternoon, drive about 38 km (40 minutes) east to the Musangabo viewpoint over the twin lakes of Burera and Ruhondo; boats can be hired for a lake cruise, which is not in the total. Third and last night at Mountain Gorilla View Lodge."
       ]
     },
@@ -83,11 +83,11 @@
     },
     {
       "q": "Can I get the cheaper gorilla permit on this route?",
-      "a": "No. The 30% discount, from November to May, needs two paid nights in Akagera and/or Nyungwe, or one night in each in a row, plus one paid activity there; you apply online through RDB's 'Low season discount' service with the lodge's payment receipt, which takes about a day. The nine-day route includes both parks."
+      "a": "No. The 30% discount, from November to May, needs two paid nights in Akagera and/or Nyungwe, or one night in each in a row, plus one paid activity there; you buy the discounted permit on RDB's 'Low season discount' service with the lodge's payment receipt, and processing takes one day. The nine-day route includes both parks."
     },
     {
       "q": "What if I fall ill before the trek?",
-      "a": "Rangers may turn you away with a cold or flu, and a no-show forfeits the permit, so move the date as soon as you can. Rescheduling costs 20% of the permit, USD 300 at the full price (USD 210 on the USD 1,050 low-season permit); more than seven days ahead it is approved automatically, within seven days only with RDB's approval."
+      "a": "Rangers may turn you away with a cold or flu, and a no-show forfeits the permit, so move the date as soon as you can. Each reschedule costs 20% of the permit, USD 300 at the full price (USD 210 on the USD 1,050 low-season permit); more than seven days ahead it is approved automatically, within seven days only with RDB's approval."
     }
   ],
   "airport": {
@@ -344,7 +344,8 @@
       "Hotel rates for Flame Tree Village and Mountain Gorilla View Lodge come from African Spice Safaris' rate tables, written as 'about'; the hotels' own sites showed no rates. Flame Tree Village's street (KG 274 St) is from a booking-site listing (W7, hotels.json).",
       "Driver-guide: USD 350 a day is Visit Rwanda's March 2024 day-excursion rate, named once in the copy; the driver's allowance (USD 40 a day) is Rwanda Car Rental's published charge.",
       "The gorilla permit page does not state whether Volcanoes park entry is included; no separate park entry fee is listed on the RDB portal.",
-      "The US State Department advisory page returns 403 to scripts; its level is not cited."
+      "The US State Department advisory page returns 403 to scripts; its level is not cited.",
+      "Review deep check (Claude, 2026-12-03): 3 text fixes (cave/Fossey reporting place now the park headquarters at Kinigi with RDB's 'Park Headquarters in Musanze' quoted; low-season discount as buying the permit on RDB's discount service, processing one day; 'Each reschedule costs 20%') and 5 ledger fixes (two plan sequences ok -> general; three rewritten claims re-verified with quotes on their own pages); booking walk-through re-added: 1,250 + 3,200 + 1,620 + 192.5 + 10% = 6,888.8 -> USD 6,900, 4 nights; African Spice 2026-2027 tables carry no season dates; open: RDB portal ten gorilla families vs Visit Rwanda twelve (unchanged)."
     ]
   },
   "photos": [
