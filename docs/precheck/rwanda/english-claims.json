@@ -15605,10 +15605,10 @@
    "path": "intro",
    "sentence": "Below are the British, Canadian, German and French positions side by side, the places they single out, and what to arrange with a travel clinic and an insurer before you book.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "general",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Take normal security precautions in Rwanda.",
+   "note": "Own structure sentence."
   },
   {
    "id": "health-and-safety-rwanda:da39ff2413a0",
@@ -15616,10 +15616,10 @@
    "path": "answer",
    "sentence": "None of the four governments (UK, Canada, Germany, France) advises against Kigali, Musanze, Akagera or the eastern approach to Nyungwe.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance ; https://travel.gc.ca/destinations/rwanda ; https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-securite",
+   "evidence": "FCDO advises against all but essential travel to the parts of Rusizi District || Exercise a high degree of caution in the following parts of Rubavu and Rusizi districts || Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten || Il convient d’être particulièrement prudent lors de ses déplacements aux abords de la frontière avec la RDC",
+   "note": "None of the four pages names Kigali, Musanze, Akagera or the eastern Nyungwe approach as a place to avoid. Germany's border regions are undefined (stated in the next sentences)."
   },
   {
    "id": "health-and-safety-rwanda:9558dd1d3654",
@@ -15627,9 +15627,9 @@
    "path": "answer",
    "sentence": "The UK advises against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, Lake Kivu islands and Kamembe Airport included.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance",
+   "evidence": "FCDO advises against all but essential travel to the parts of Rusizi District which are within 10km of the border with the Democratic Republic of Congo (DRC), including the Rwandan islands in Lake Kivu and Kamembe Airport.",
    "note": ""
   },
   {
@@ -15638,10 +15638,10 @@
    "path": "answer",
    "sentence": "Germany advises against non-essential travel to the border regions with the DR Congo without defining them, and notes a terror risk near Volcanoes National Park, in Nyungwe and on the Rusizi–Nyamagabe road; Canada asks for a high degree of caution in the park's border section.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten || Exercise a high degree of caution in the section of Volcanoes National Park (Musanze district) along the border with the DRC",
+   "note": "Terror risk near Volcanoes, in Nyungwe and on the Rusizi-Nyamagabe road: DE Terrorismus section (quote in table verdict)."
   },
   {
    "id": "health-and-safety-rwanda:e62c0f73bc81",
@@ -15649,9 +15649,9 @@
    "path": "answer",
    "sentence": "Trek only with park guides and drive the Nyungwe forest road by day.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Wanderungen im Nyungwe-Forest- und/oder Volcanoes-Nationalpark nur mit staatlich registrierten Führern möglich sind || grundsätzlich nur bei Tag durchgeführt werden",
    "note": ""
   },
   {
@@ -15726,10 +15726,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "| Government | Rwanda overall | Areas singled out | Incidents and the parks |\n| --- | --- | --- | --- |\n| United Kingdom | No warning for most of the country | Advises against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, including the Lake Kivu islands and Kamembe Airport | 2022: artillery fire from the DRC hit Kinigi sector, where the Volcanoes park office stands.",
    "kind": "date",
-   "verdict": "fixed",
+   "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance ; https://travel.gc.ca/destinations/rwanda ; https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/rwanda/",
-   "evidence": "parts of Rusizi District which are within 10km of the border || the area between roads NR11 and NR2 and the border with the DRC, including the town of Gisenyi || Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten || Le Parc National des Volcans doit être visité avec un guide",
-   "note": "Table verified row by row. France row lacked the 2 Dec 2026 three-border-zone alert and the Volcanoes guide rule: added. UK row: 'suspected militants'."
+   "evidence": "FCDO advises against all but essential travel to the parts of Rusizi District which are within 10km of the border || Exercise a high degree of caution in the section of Volcanoes National Park (Musanze district) along the border with the DRC || Von nicht notwendigen Reisen in die Grenzregionen zur Demokratischen Republik Kongo wird abgeraten || Le Parc National des Volcans doit être visité avec un guide",
+   "note": "Each row re-read 2026-12-03: UK 'Still current at 3 December 2026'; Canada 19 Nov 2026; Germany Stand 03.12.2026; France security page 16 Oct, alerts 2 Dec. Germany row terror/past-attack text: Terrorismus section; France 'zone des trois frontières' alert added."
   },
   {
    "id": "health-and-safety-rwanda:fe7d8c5f4880",
@@ -15748,10 +15748,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "18 June 2023: suspected militants fired on a bus on the Nyamagabe–Rusizi road in Nyungwe Forest, killing two |\n| Canada | Take normal security precautions | High degree of caution between roads NR11 and NR2 and the DRC border, including Gisenyi; within 10 km of the land border in Rusizi District, including Rusizi town, the Lake Kivu islands and Kamembe Airport | High degree of caution in the section of Volcanoes National Park along the DRC border; shelling reported in Rubavu District |\n| Germany | No general warning | Advises against non-essential travel to the border regions with the DRC; special care in Rusizi District | Past armed attacks, some terrorist, in the DRC and Uganda border areas north of the RN4 and RN8 roads and on the Burundi border; terror risk in Nyungwe, on the Rusizi–Nyamagabe road and near Volcanoes; security forces considerably reinforced since; hikes in both parks only with state-registered guides |\n| France | Whole country yellow (heightened vigilance) | Particular care near the DRC border, where armed groups move regularly, and on the Burundi border; since 2 December 2026 also on any journey in the three-border zone (Rwanda, DRC, Uganda) | Volcanoes National Park only with a guide; Nyungwe hikes only on organised tours or through the park's own registration |",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks ; https://travel.gc.ca/destinations/rwanda",
+   "evidence": "2 people were killed and 6 were injured when suspected militants opened fire on a public passenger bus on Nyamagabe-Rusizi road, in Nyungwe Forest || the area between roads NR11 and NR2 and the border with the DRC, including the town of Gisenyi in Rubavu District || within 10 km of the land border in Rusizi District, including the town of Rusizi. This includes the Rwandan islands on Lake Kivu and Kamembe Airport",
+   "note": "Canada row and incident verified."
   },
   {
    "id": "health-and-safety-rwanda:16d278162de2",
@@ -15759,10 +15759,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Gisenyi adjoins Goma on the lake's north shore and lies inside Canada's caution area; the 2023 shooting in the table happened there.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda ; https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks",
+   "evidence": "the area between roads NR11 and NR2 and the border with the DRC, including the town of Gisenyi in Rubavu District || a Congolese soldier crossed into Rwanda at Gisenyi and fired on civilians",
+   "note": "Gisenyi-Goma adjacency is geography."
   },
   {
    "id": "health-and-safety-rwanda:6ae447ecccac",
@@ -15770,9 +15770,9 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "The UK warns that your travel insurance could be invalidated if you travel against its advice, and that advice covers a flight into Kamembe or a stay within 10 km of the border in Rusizi.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance",
+   "evidence": "Your travel insurance could be invalidated if you travel against advice from the Foreign, Commonwealth & Development Office (FCDO). || FCDO advises against all but essential travel to the parts of Rusizi District which are within 10km of the border",
    "note": ""
   },
   {
@@ -15803,10 +15803,10 @@
    "path": "sections[0].paragraphs[4]",
    "sentence": "France adds that the land border at Goma has been closed because of Ebola.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/conseils-aux-voyageurs/conseils-par-pays-destination/rwanda/",
+   "evidence": "la frontière terrestre avec Goma (Nord Kivu) a été fermée",
+   "note": "France's alert of 10 Sep 2026; its security page (16 Oct) still lists the post as open by day, so the text keeps both statements."
   },
   {
    "id": "health-and-safety-rwanda:8045b99faa2e",
@@ -15825,9 +15825,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Gorilla trekkers gather at the Kinigi park office at 07:00 and set off in groups of up to eight with Rwanda Development Board guides and trackers, and park rangers watch over each gorilla family.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/ ; https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Visitors gather at the Volcanoes National Park headquarters in Kinigi at 7am || Maximum of 8 visitors per group. || constantly monitored and protected by park rangers",
    "note": ""
   },
   {
@@ -15836,9 +15836,9 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Hikes in the park and in Nyungwe are possible only with state-registered guides.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Wanderungen im Nyungwe-Forest- und/oder Volcanoes-Nationalpark nur mit staatlich registrierten Führern möglich sind",
    "note": ""
   },
   {
@@ -15858,10 +15858,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "From Kigali the drive to the Uwinka visitor centre is 213 km and takes five to six hours, via Huye and then west into the forest on the Nyamagabe–Rusizi road.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf ; https://visitnyungwe.org/uwinka/",
+   "evidence": "213km to Uwinka Visitor Center || It can be reached via Huye, a 5-hour drive",
+   "note": "Nyamagabe-Rusizi road: UK and Germany name it."
   },
   {
    "id": "health-and-safety-rwanda:7db4bbf12ff2",
@@ -15869,9 +15869,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Germany notes a risk of terrorist attacks in the Nyungwe park and on this road, and the June 2023 bus attack in the table happened on it inside the forest, in Nyamagabe District.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks",
+   "evidence": "Im Gebiet des Nationalparks Nyungwe-Forest und auf der Verbindungsstraße zwischen Rusizi (früher Cyangugu) und Nyamagabe (früher Gikongoro) … bestehen Risiken für terroristische Angriffe || on Nyamagabe-Rusizi road, in Nyungwe Forest, Nyamgabe District",
    "note": ""
   },
   {
@@ -15880,10 +15880,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "None of the four governments advises against the park itself, so plan the drive around daylight: leave Kigali in the morning and arrive by 17:00, drive the forest stretch with your driver-guide, sleep at Uwinka or east of it, and go no further west than Uwinka towards Rusizi.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "grundsätzlich nur bei Tag durchgeführt werden",
+   "note": "'Arrive by 17:00' and 'no further west than Uwinka' are the edition's own routing rulings (round 7), not an advisory claim."
   },
   {
    "id": "health-and-safety-rwanda:410b3f10b2cd",
@@ -15891,10 +15891,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Chimpanzee tracking starts at 05:30, before sunrise.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/primate-tracking/",
+   "evidence": "Tracking starts early, at 5.30am",
+   "note": "'Before sunrise' (about 06:00) per edition ruling round 7."
   },
   {
    "id": "health-and-safety-rwanda:012513288b48",
@@ -15902,9 +15902,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Both go with park guides and are booked with the park, as set out in the Nyungwe guide.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf ; https://visitnyungwe.org/uwinka/",
+   "evidence": "All park activities are guided. || The booking is done from the park microsite || This suspended canopy walkway provides an exhilarating perspective",
    "note": ""
   },
   {
@@ -15924,9 +15924,9 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Some off-limits military zones in Kigali may be poorly lit and not signposted, and walking into one can get you arrested, so take extra care on quiet streets at night.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "Some off-limits military zones in Kigali may not be well lit or signposted. You could be arrested and detained if you enter these areas.",
    "note": ""
   },
   {
@@ -16056,9 +16056,9 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A fever of 38°C or above starting more than a week after arrival, or any malaria-like symptoms up to a year after you return, needs immediate medical care; say where you have travelled.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travelhealthpro.org.uk/country/187/rwanda",
+   "evidence": "Travellers who develop a fever of 38°C [100°F] or higher more than one week after being in a malaria risk area, or who develop any symptoms suggestive of malaria within a year of return should seek immediate medical care.",
    "note": ""
   },
   {
@@ -16078,10 +16078,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "No case had been confirmed in Rwanda by 3 December 2026, but undetected cases are likely because of the busy border traffic between the DR Congo, Uganda and Rwanda.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Bislang gibt es keine bestätigten Fälle in Ruanda. || mit bisher nicht erkannten Fällen zu rechnen",
+   "note": "Germany Stand 03.12.2026."
   },
   {
    "id": "health-and-safety-rwanda:801c8ffc940f",
@@ -16089,10 +16089,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "Rwanda has introduced health screening at Kigali International Airport and refuses entry to foreign travellers who were in the DR Congo in the 30 days before arrival, transit included.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements ; https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "the Government of Rwanda has introduced health-screening measures at Kigali International Airport || Dies gilt auch, wenn nur ein Transitaufenthalt in der DR Kongo erfolgt ist. || in den 30 Tagen vor der geplanten Einreise nach Ruanda in der DR Kongo aufgehalten haben, wird die Einreise nach Ruanda verweigert",
+   "note": "Canada says 21 days; 30 (Germany, the stricter) used per ruling."
   },
   {
    "id": "health-and-safety-rwanda:9b35c6bf1cd4",
@@ -16100,10 +16100,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "While the outbreak lasts, Germany advises against unnecessary visits to hospitals, funerals and large crowds, and against touching wild animals or eating bushmeat.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Sehen Sie von nicht notwendigen Besuchen in Krankenhäusern und Gesundheitseinrichtungen, der Teilnahme an Beerdigungen und dem Aufenthalt in großen Menschenmengen ab. || Berühren Sie keine lebendigen und toten Wildtiere und verzehren Sie keine Wildtierprodukte.",
+   "note": "France also says 'ne pas consommer ni manipuler de viande de brousse'."
   },
   {
    "id": "health-and-safety-rwanda:1eccdb4760a7",
@@ -16111,9 +16111,9 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "If you develop symptoms within 21 days of being in an affected area, phone a doctor before going to a clinic.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "bis zu 21 Tage nach Aufenthalt in der betroffenen Region telefonisch bei einem ärztlichen Dienst",
    "note": ""
   },
   {
@@ -16133,9 +16133,9 @@
    "path": "sections[4].paragraphs[4]",
    "sentence": "After any bite or scratch, wash the wound with soap and water for about 15 minutes and get medical care as soon as possible.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "wash the wound right away with soap and clean water for about 15 minutes || get medical care as soon as possible",
    "note": ""
   },
   {
@@ -16144,10 +16144,10 @@
    "path": "sections[4].paragraphs[4]",
    "sentence": "Rabies vaccine and immunoglobulin are in short supply: Germany says they are barely available in Rwanda, and the US CDC says the vaccine may only be available in larger urban medical facilities, so post-exposure treatment may mean getting to Kigali or another larger town.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda",
+   "evidence": "Beachten Sie, dass Tollwutimpfstoffe und Immunglobuline nicht oder nur sehr begrenzt im Land erhältlich sind. || rabies vaccines may only be available in larger suburban/urban medical facilities",
+   "note": "Canada says treatment is 'often available'; the text states the two stricter sources by name."
   },
   {
    "id": "health-and-safety-rwanda:c92b66cf0cce",
@@ -16210,9 +16210,9 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Rangers may refuse entry to anyone sick with a cold, flu or other contagious illness, because gorillas catch human diseases.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "You may be denied access to the Park if you are sick with a cold, flu or other contagious illness. || To minimize possible transmission of human diseases",
    "note": ""
   },
   {
@@ -16221,10 +16221,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "There is no refund for absence or a trek missed for your own reasons, so a cold on the day can cost the whole USD 1,500 permit.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking ; https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "No Refund is made in case of late arrivals or flight delay, absence or cancellation of trip for any other reason. || Cost US $1500 per person per day",
+   "note": "'Whole permit' is arithmetic on the no-refund rule."
   },
   {
    "id": "health-and-safety-rwanda:fa868928591c",
@@ -16232,10 +16232,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Rescheduling costs 20% of the permit: USD 300 on the USD 1,500 permit, USD 210 on the low-season permit (USD 1,050 from November to May, which needs two paid nights in Akagera and/or Nyungwe, or one in each, consecutive, plus one paid activity there).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/reschedule-permit ; https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Processing Fee: 20% of the Application Fee || Only Applicable: From November to May || Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). || Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "USD 300 = 20% of 1,500; USD 210 = 20% of 1,050 (30% discount). Permit price USD 1,500: Visit Rwanda gorilla page 'Cost US $1500 per person per day'."
   },
   {
    "id": "health-and-safety-rwanda:77581e92647d",
@@ -16243,10 +16243,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "It is approved automatically more than seven days ahead, but within seven days only with RDB's approval.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/reschedule-permit",
+   "evidence": "Rescheduling before 7 days is automatically approved but rescheduling within 7 days is subject to RDB approval.",
+   "note": "Page says 'before 7 days'; text says 'more than seven days ahead' (same meaning, as in the gorilla guide)."
   },
   {
    "id": "health-and-safety-rwanda:f50b4b7673b4",
@@ -16309,9 +16309,9 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "In Kigali, King Faisal Hospital (KN 544 St 10) has an emergency unit open 24 hours a day, and the University Teaching Hospital of Kigali (CHUK) has its own accident and emergency department.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.kfh.rw/ ; https://www.chuk.rw/",
+   "evidence": "Fully equipped emergency unit available 24/7 || KN 544 St 10 || Our emergency team is available to provide immediate care and support.",
    "note": ""
   },
   {
@@ -16375,9 +16375,9 @@
    "path": "sections[8].paragraphs[0]",
    "sentence": "After dark, many roads outside the towns are unlit and driving standards are poor: Canada advises against travelling outside major cities after dark, Germany says to drive inland only by day, and France says to avoid driving at night outside Kigali where possible.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security ; https://travel.gc.ca/destinations/rwanda ; https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 ; https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-securite",
+   "evidence": "After dark, many roads outside of larger urban centres are unlit and driving standards are poor. || don’t venture out alone or travel outside major cities after dark || grundsätzlich nur bei Tag durchgeführt werden || Éviter, autant que possible, de circuler en voiture la nuit en dehors de Kigali",
    "note": ""
   },
   {
@@ -16397,10 +16397,10 @@
    "path": "sections[8].paragraphs[3]",
    "sentence": "| Service | Number |\n| --- | --- |\n| Police and ambulance | 112 |\n| Medical assistance | 912 |\n| Fire | 111 |\n| Gender-based violence | 3512 |\n| Isange One Stop Centre (gender-based violence care) | 3029 |\n| Questions about the Ebola entry checks (free line) | 114 |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda ; https://www.gov.uk/foreign-travel-advice/rwanda/getting-help ; https://www.rib.gov.rw/contact-us ; https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "police: 112 medical assistance: 912 || Fire: 111 || 3512 – Reporting domestic and/or Gender Based Violence || 3029 – Isange One Stop Centre || Rückfragen können unter der kostenlosen Rufnummer 114 gestellt werden",
+   "note": "114: Germany ties it to the Ebola entry checks."
   },
   {
    "id": "health-and-safety-rwanda:771ecd49f610",
@@ -16419,10 +16419,10 @@
    "path": "faqs[1].a",
    "sentence": "Plan your lake time elsewhere: the UK and Canada single out parts of its shore, and Germany advises against non-essential travel to the border regions with the DR Congo.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "general",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance",
+   "evidence": "FCDO advises against all but essential travel to the parts of Rusizi District",
+   "note": "Advice built on the table; no new number."
   },
   {
    "id": "health-and-safety-rwanda:c1c76ab57627",
@@ -16430,9 +16430,9 @@
    "path": "faqs[3].a",
    "sentence": "You may be turned away with no refund, so move the date if you fall ill.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "You may be denied access to the Park if you are sick with a cold, flu or other contagious illness. || No Refund is made in case of late arrivals or flight delay, absence or cancellation of trip for any other reason.",
    "note": ""
   },
   {
