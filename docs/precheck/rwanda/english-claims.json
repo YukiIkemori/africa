@@ -926,380 +926,6 @@
    "note": ""
   },
   {
-   "id": "food-rwanda:ca1e1c982390",
-   "slug": "food-rwanda",
-   "path": "answer",
-   "sentence": "Afrika Bite's all-you-can-eat buffet in Kimihurura costs about RWF 6,000–7,000 (about USD 4–5) per person, and two goat, beef or chicken brochettes with chips and salad cost RWF 12,000 (about USD 8) at SipStack, a café-restaurant in Kimironko.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:57a9b36f6aa5",
-   "slug": "food-rwanda",
-   "path": "answer",
-   "sentence": "Book Question Coffee's seed-to-cup masterclass (USD 70) ahead if you want one hands-on food experience in Kigali.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:a910cbbe929f",
-   "slug": "food-rwanda",
-   "path": "season",
-   "sentence": "The dishes are the same all year; coffee cherries ripen from about February to May.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:8eb0112cd157",
-   "slug": "food-rwanda",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "Afrika Bite, in a villa garden at 7 KG 674 St in Kimihurura, cooks its stews in clay pots over embers and serves them all-you-can-eat for about RWF 6,000–7,000 (about USD 4–5) per person, at lunch (12:00–15:00) and dinner (18:00–22:30) from Monday to Saturday; it is closed on Sundays.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:3f8f0a03f345",
-   "slug": "food-rwanda",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "SipStack, a café-restaurant in Kimironko that grills brochettes and nyama choma, charges RWF 12,000 (about USD 8) for two goat, beef or chicken brochettes with chips and salad.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:d9d3ddf2183b",
-   "slug": "food-rwanda",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "To cook the food yourself, Heaven, a boutique hotel and restaurant in Kiyovu, runs a four-hour culinary half day: a guide takes you to a farmers' market to taste local fruit and shop for ingredients, then you cook with its Rwandan chef in a hands-on class and eat what you made for lunch.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:f0aef2d58316",
-   "slug": "food-rwanda",
-   "path": "sections[0].paragraphs[3]",
-   "sentence": "It starts from Heaven Tours at No 5 KN 29 Street, two streets from the National Bank of Rwanda, and it is booked online, with a full refund if you cancel at least 24 hours ahead.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:07ce55d53aaa",
-   "slug": "food-rwanda",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "Kigali's milk bars, called amata meza or milk zones, sell fresh and fermented milk by the jug from early morning until late evening; the dairy company Inyange Industries alone has 76 milk zones in the city, opened as franchises, and there is a busy independent one facing Kimironko market.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:7896c651b5fd",
-   "slug": "food-rwanda",
-   "path": "sections[2].paragraphs[1]",
-   "sentence": "Bottled beer means Primus, brewed in Rwanda by Bralirwa, a brewery founded in 1957 and part of the Heineken group since 1971.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:6346b9d33f54",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "Missionaries brought coffee to Rwanda in 1904.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:a8d8e4defce1",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "Today about 450,000 smallholders grow it, and about 95% of the beans are Bourbon Arabica, with a silky body and notes of lemon, orange blossom and caramel.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:a95738aa8336",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "The cherries ripen from about February to May and are washed, sorted by hand and dried in the sun on raised screens.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:a4469067014e",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "For a farm visit, Huye Mountain Coffee, 15 minutes from Huye town and about 133 km from Kigali, grows its coffee above 1,800 m and runs guided farm tours every day: a guide walks you through how the beans are planted, grown and processed, and at the end you can buy freshly roasted coffee and crafts by local artisans.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:70e05665aab5",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Tours are booked by email.",
-   "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:9d93d8c34b11",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "Question Coffee, at KG 8 Avenue in Gishushu, roasts beans from Rwandan cooperatives, several of them women-led: Nyampinga, a women's cooperative in the south whose name means 'beautiful women', and Twongere Umusaruro, a female-driven cooperative whose coffee is the base of its espresso blend.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:0c7ca7f426dc",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "Its coffee centre has a café and tasting room (07:00–18:00 on weekdays, 08:00–17:00 at weekends), and a seed-to-cup masterclass, in which you pick cherries in its coffee garden, roast and blend your own coffee, costs USD 70 for foreign visitors.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:8c222dd58ed6",
-   "slug": "food-rwanda",
-   "path": "sections[3].paragraphs[3]",
-   "sentence": "Tea came later, in 1952, and is now one of Rwanda's largest exports, mostly black tea from large estates in the hills.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:ff140bf321a9",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "Mountain Gorilla View Lodge at Kinigi is sold full board or half board on African Spice Safaris' 2026–2027 rate table, with a packed lunch for the trek as an extra.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:f86a64839a67",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "The raw potatoes are sold at the Musanze Agri Market, a hall of fruit and vegetables from across Rwanda, open daily from 07:00 to 21:00.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:3a1fd40ebd21",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[2]",
-   "sentence": "Red Rocks, a community tourism project at Nkotsi, about 9 km by road south of Musanze's bus park, runs urwagwa making and tasting with local brewers, with songs and dancing while the beer is made, as well as basket weaving and village visits.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:720bee77f4cc",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[2]",
-   "sentence": "The brew is alcoholic, so keep it for a rest day rather than the evening before a 07:00 trek briefing; our Musanze guide covers the town and its other day trips.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:c0d999c7ee87",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[3]",
-   "sentence": "Question Coffee's café at the park office in Kinigi is open only to visitors with a Volcanoes National Park permit, so you can have a cup before your gorilla trek.",
-   "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:0aa2ea846f94",
-   "slug": "food-rwanda",
-   "path": "sections[4].paragraphs[3]",
-   "sentence": "In Nyungwe, the café at Uwinka reception sells food from 07:00 to 17:00, and the Uwinka Guesthouse nearby is a self-catering cottage with a kitchen equipped with pots, pans and crockery, so bring your own food if you sleep there.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:f47a269a0fd7",
-   "slug": "food-rwanda",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "| Level | Place and meal | Price |\n| --- | --- | --- |\n| Buffet | Afrika Bite, Kimihurura: the all-you-can-eat buffet, lunch or dinner | about RWF 6,000–7,000 |\n| Café | SipStack, Kimironko: chicken fried rice | RWF 10,000 |\n| Café | SipStack, Kimironko: two goat, beef or chicken brochettes with chips and salad | RWF 12,000 |\n| Drinks | SipStack, Kimironko: mineral water, a bottle of Coca-Cola or Fanta, or a black coffee | RWF 1,500, RWF 2,000 or RWF 2,500 |\n| Experience | Question Coffee, Gishushu: the seed-to-cup masterclass, per foreign visitor | USD 70 |",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:fe5d2ec290ed",
-   "slug": "food-rwanda",
-   "path": "sections[5].paragraphs[2]",
-   "sentence": "At these December 2026 prices, lunch and dinner for two in Kigali come to about RWF 45,000–47,000 (about USD 30–32): the buffet at Afrika Bite at midday, then two brochettes, a soda and a black coffee each at SipStack in the evening.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:19908b047773",
-   "slug": "food-rwanda",
-   "path": "sections[5].paragraphs[2]",
-   "sentence": "Dollar figures are rounded at the National Bank of Rwanda's average rate of 1 December 2026, RWF 1,478 to the dollar.",
-   "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:ca42ecfc28a2",
-   "slug": "food-rwanda",
-   "path": "sections[5].paragraphs[3]",
-   "sentence": "Heaven's cooking class, the Huye Mountain Coffee farm tour and the banana-beer session at Red Rocks publish no prices, so ask each for a quote when you book.",
-   "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:0971649de300",
-   "slug": "food-rwanda",
-   "path": "sections[6].paragraphs[0]",
-   "sentence": "Pay for meals and drinks in Rwandan francs (RWF), in cash or by card where a restaurant accepts it; Visa is more widely taken than Mastercard.",
-   "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:730d55cfb2bb",
-   "slug": "food-rwanda",
-   "path": "faqs[1].a",
-   "sentence": "A buffet lunch at Afrika Bite costs about RWF 6,000–7,000 (about USD 4–5) per person, and two goat, beef or chicken brochettes with chips and salad cost RWF 12,000 (about USD 8) at SipStack, a café-restaurant in Kimironko.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:6be971d436fe",
-   "slug": "food-rwanda",
-   "path": "faqs[4].a",
-   "sentence": "Huye Mountain Coffee, 15 minutes from Huye, the town you pass through on the way to Nyungwe, runs guided farm tours every day.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:75db605c651e",
-   "slug": "food-rwanda",
-   "path": "faqs[4].a",
-   "sentence": "In Kigali, Question Coffee's masterclass lets you pick cherries in its coffee garden and roast your own blend for USD 70.",
-   "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:22951465b9f0",
-   "slug": "food-rwanda",
-   "path": "food[0].whereToLook",
-   "sentence": "SipStack, a café-restaurant in Kimironko: two goat, beef or chicken brochettes with chips and salad, RWF 12,000.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:1c241f4ff59f",
-   "slug": "food-rwanda",
-   "path": "food[1].whereToLook",
-   "sentence": "On the buffet at Afrika Bite, 7 KG 674 St, Kimihurura.",
-   "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "food-rwanda:7ef4cfc50ff8",
-   "slug": "food-rwanda",
-   "path": "food[1].mealPlan",
-   "sentence": "Lunch on a Kigali day, between 12:00 and 15:00 from Monday to Saturday.",
-   "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
    "id": "entry-rwanda:440501ead0f6",
    "slug": "entry-rwanda",
    "path": "title",
@@ -15209,10 +14835,10 @@
    "path": "answer",
    "sentence": "Buy the gorilla permit first: **USD 1,500** per person.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Foreigner $ 1500 -",
+   "note": "permit price"
   },
   {
    "id": "solo-female-travel-rwanda:a00b46966b52",
@@ -15220,10 +14846,10 @@
    "path": "answer",
    "sentence": "Then book one night in Kigali and three at Kinigi, and the airport ride before you land; take car taxis rather than moto-taxis, and sleep where there is a staffed reception.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "the guide's own booking advice (nights, ride, car taxis, staffed reception); the underlying rules are checked at the sections below"
   },
   {
    "id": "solo-female-travel-rwanda:284d86d523c6",
@@ -15231,10 +14857,10 @@
    "path": "answer",
    "sentence": "Those five days, with a private driver-guide and mid-range lodges, cost about **USD 4,770** alone, all in except meals in Musanze and on the road, against about USD 3,450 each for two sharing.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "Extra Charge of USD 40 for the driver's allowance, Accommodation",
+   "note": "total is derived: table re-added today (1400+160+60+1600+150+840+14+50+3+60 = 4,337; +10% = 434; 4,771 = about 4,770); inputs verified at their rows below"
   },
   {
    "id": "solo-female-travel-rwanda:dd0fe443d662",
@@ -15242,10 +14868,10 @@
    "path": "answer",
    "sentence": "By daytime bus to Musanze, with a 4x4 only for the two trek mornings, they come to about USD 3,030 on the same basis.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/INTERCITY_PUBLIC_TRANSPORT_TARIFF_2026.pdf",
+   "evidence": "45. NYABUGOGO - MUSANZE 3,821",
+   "note": "bus total re-added: 700+18+1600+92+240+14+50+3+40 = 2,757 + 276 = 3,033 = about 3,030; scanned PDF read as image (pages/money-rura-inter-02.png)"
   },
   {
    "id": "solo-female-travel-rwanda:78d0888c357a",
@@ -15253,10 +14879,10 @@
    "path": "answer",
    "sentence": "Save 112 for police and ambulance and 3512 for gender-based violence.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "police: 112 medical assistance: 912 gender- based violence: 3512",
+   "note": "also UK getting-help: Police: 112"
   },
   {
    "id": "solo-female-travel-rwanda:73a2dde007f4",
@@ -15264,10 +14890,10 @@
    "path": "duration",
    "sentence": "Read before booking the first night and the transfers; the five-day cost below shows what one person pays.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "pointer sentence, no figure"
   },
   {
    "id": "solo-female-travel-rwanda:1941e54e0d79",
@@ -15275,10 +14901,10 @@
    "path": "season",
    "sentence": "Park lodges charge their low-season rates from 1 March to 31 May and from 1 October to 14 December.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/06/RUZIZI-TENTED-LODGE-RACK-RATES-2026-2027.pdf",
+   "evidence": "Low season: 01 March - 31 May & 01 Oct to 14 Dec",
+   "note": "same dates on Nyungwe sheet for Munazi"
   },
   {
    "id": "solo-female-travel-rwanda:f8084bea8ccd",
@@ -15286,10 +14912,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "First, be indoors or in a booked car after dark: Canada advises against going out alone, travelling outside the major cities or using public transport after dark, and France against walking alone at night or at dusk on empty, poorly lit streets.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "don’t venture out alone or travel outside major cities after dark",
+   "note": "Canada: \"Don't use public transportation at night\"; France: \"Éviter de marcher seul(e) la nuit ou à la tombée de la nuit dans les rues désertes et peu ou pas éclairées\""
   },
   {
    "id": "solo-female-travel-rwanda:64be5d79816d",
@@ -15297,10 +14923,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "Second, take car taxis rather than moto-taxis, by day as well as by night, as France advises; the UK notes that shared minibuses and moto-taxis are very vulnerable to accidents.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-securite",
+   "evidence": "Privilégier les taxis voitures plutôt que les motos taxis, de jour comme de nuit.",
+   "note": "UK: \"Shared taxis (mini vans) and motorbike taxis ... are very vulnerable to accidents.\""
   },
   {
    "id": "solo-female-travel-rwanda:4009be426be1",
@@ -15308,10 +14934,10 @@
    "path": "sections[1].title",
    "sentence": "Landing at Kigali: book the ride to your door",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "heading"
   },
   {
    "id": "solo-female-travel-rwanda:e2443f86f860",
@@ -15319,10 +14945,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "An airport–hotel transfer costs USD 60 per vehicle one way in Visit Rwanda's priced packages (2024), and a solo traveller pays all of it.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Airport - hotel transfer - US$ 60 per vehicle (one-way)",
+   "note": "PDF March 2024 (pdftotext)"
   },
   {
    "id": "solo-female-travel-rwanda:92d6c31402e4",
@@ -15330,10 +14956,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "On the five-day route below you pay it only on arrival: on day 5 the driver-guide drops you at the airport.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "follows the guide's own 5-day itinerary (driver-guide drops you at the airport on day 5)"
   },
   {
    "id": "solo-female-travel-rwanda:819577b2b8fb",
@@ -15341,10 +14967,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Some Kigali hotels include it: Hotel Chez Lando offers complimentary airport transfers and a 24-hour reception, according to the UN's list of Kigali hotels (July 2026).",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://ozone.unep.org/system/files/documents/MOP38_List_of_Hotel_%2520in_Kigali_Jul26.pdf",
+   "evidence": "Standard Single: USD92 ... Complimentary airport transfers ... 24 Hour guest reception and security",
+   "note": "UN/UNDSS list (July 2026); \"in Remera\" removed (no district on the list)"
   },
   {
    "id": "solo-female-travel-rwanda:5f65e0baccbf",
@@ -15352,10 +14978,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "If you take a taxi instead, use the ranks outside the arrival gate, where two taxi services work 24 hours a day: ATAK, whose cars are painted sky blue, and Volkswagen's Move.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rac.co.rw/stores-and-duty-free-shops",
+   "evidence": "ATAK Taxis painted in sky-blue ... These airport transport taxis are available 24/7 at designated taxi/cabs ranks. Kindly look for taxi drivers outside the arrival gate.",
+   "note": "fixed: \"licensed\" removed (RAC does not say licensed); Move = Volkswagen Mobility Solutions (MOVE), same page"
   },
   {
    "id": "solo-female-travel-rwanda:73c313c33afc",
@@ -15363,10 +14989,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "RURA's taxi tariff of June 2019 sets 1,500 Rwandan francs (RWF) for the first kilometre and RWF 700 for each further kilometre up to 30 km, so the 12 km to the city centre comes to about RWF 9,200.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Annoncement_fare__for_Tax_cabs__1_.pdf",
+   "evidence": "The first one kilometre travelled remains charged at one thousand five hundred (1,500) Rwandan Francs; The additional distance travelled between one (1) and thirty (30) kilometres will be charged at seven hundred (700) Rwandan Francs per kilometre. ... effective from 15th June 2019",
+   "note": "arithmetic 1,500 + 11 x 700 = 9,200 for 12 km; date added to text; scanned PDF read as image"
   },
   {
    "id": "solo-female-travel-rwanda:d7aa9afe1cff",
@@ -15374,10 +15000,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Agree the fare before you set off, and have the hotel's full address and phone number saved offline and on paper.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Confirm the fare with the driver before departing",
+   "note": "advice; Canada"
   },
   {
    "id": "solo-female-travel-rwanda:a771618fd34b",
@@ -15385,10 +15011,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "The entry guide explains the visa on arrival and what not to pack.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-link to the entry guide"
   },
   {
    "id": "solo-female-travel-rwanda:63ced63e4ca3",
@@ -15396,10 +15022,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "For an evening out, book the car home before you go, or ask the restaurant or your hotel to call one, and keep valuables out of sight.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "the guide's own advice (backed by Canada/France after-dark advice, claim f8084bea8ccd)"
   },
   {
    "id": "solo-female-travel-rwanda:5c7f847fa4d0",
@@ -15407,9 +15033,9 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Some off-limits military zones in Kigali are badly lit and not always signposted, and walking into one can get you arrested: another reason to ride rather than walk on quiet streets at night.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "Some off-limits military zones in Kigali may not be well lit or signposted. You could be arrested and detained if you enter these areas.",
    "note": ""
   },
   {
@@ -15418,9 +15044,9 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "The last Saturday of the month is Umuganda, the national day of community service, when most normal services close from 07:00 to 11:00, and Kigali gives its roads over to car-free mornings from 07:00 to 10:00 on the first and third Sunday.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The last Saturday of each month is Umuganda ... Most normal services close from 7am to 11am. Kigali also has a car-free morning from 7am to 10am on the first and third Sunday",
    "note": ""
   },
   {
@@ -15429,10 +15055,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "Fares and the other ways of getting around are in the transport guide.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-link to the transport guide"
   },
   {
    "id": "solo-female-travel-rwanda:71f8e48cb32a",
@@ -15440,10 +15066,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The Flame Tree Village and Mountain Gorilla View Lodge rates are African Spice Safaris' 2026–2027 rates, Chez Lando's come from the UN's Kigali hotel list (July 2026), and the two park lodges' are their own rate sheets.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/flame-tree-village-kigali/",
+   "evidence": "2026-2027 Flame Tree Village Kigali Accommodation Rates Per Night",
+   "note": "labels: African Spice Safaris 2026-2027 (Flame Tree, MGVL pages), UN list July 2026, park sheets"
   },
   {
    "id": "solo-female-travel-rwanda:319205be1e2f",
@@ -15451,10 +15077,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "| A night at | Alone | Two sharing |\n| --- | --- | --- |\n| Flame Tree Village, Kigali, with breakfast | about USD 150 | about USD 200 |\n| Hotel Chez Lando, Kigali, with breakfast | about USD 92 | about USD 115 |\n| Mountain Gorilla View Lodge, Kinigi, full board | about USD 280 | about USD 350 |\n| Munazi Lodge, Nyungwe, full board (low / high season) | USD 285 / 350 | USD 370 / 460 |\n| Ruzizi Tented Lodge, Akagera, full board (low / high season) | USD 325 / 367 | USD 454 / 516 |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/mountain-gorilla-view-lodge-volcanoes-national-park-rwanda/",
+   "evidence": "Full Board 280 US Dollars 350 US Dollars",
+   "note": "rows: Flame Tree 150/200 B&B (VAT incl.); Chez Lando Standard Single USD92 / Double USD115 B&B (UN list); MGVL full board 280/350; Munazi 185+100=285 / 230+120=350 alone, 185x2=370 / 230x2=460 for two (Nyungwe sheet \"Standard A-frame - Sharing $185 $230; Single Supplement $100 $120\"); Ruzizi 227+98=325 / 258+109=367, 454/516 (Ruzizi sheet \"Standard tent (per person sharing) $227 $258 ... Single Supplement $98 $109\"); Munazi \"Accommodation, all meals, soda & water\", Ruzizi \"Dinner, Breakfast and Lunch\" = full board"
   },
   {
    "id": "solo-female-travel-rwanda:363094170416",
@@ -15462,10 +15088,10 @@
    "path": "sections[3].paragraphs[3]",
    "sentence": "The hotels price a single room, while the two park lodges quote per person sharing and add a single supplement (USD 100 or 120 at Munazi, USD 98 or 109 at Ruzizi); either way, one guest pays roughly three-quarters of a couple's price.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Standard A-frame - Sharing $185 $230 ... Standard A-frame – Single Supplement $100 $120",
+   "note": "Ruzizi supplement $98/$109 (Ruzizi sheet); three-quarters is derived: 285/370 = 0.77, 325/454 = 0.72, 350/460 = 0.76, hotels 150/200 = 0.75, 92/115 = 0.80"
   },
   {
    "id": "solo-female-travel-rwanda:8a0d07e73e3b",
@@ -15473,9 +15099,9 @@
    "path": "sections[3].paragraphs[3]",
    "sentence": "Low season at the park lodges runs from 1 March to 31 May and from 1 October to 14 December.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Low season: 01 March - 31 May & 01 Oct - 14 Dec | High Season: 15 Dec – 28 Feb & 01 June - 30 Sept",
    "note": ""
   },
   {
@@ -15484,10 +15110,10 @@
    "path": "sections[3].paragraphs[4]",
    "sentence": "In Nyungwe, the park's own Uwinka Guesthouse at the visitor centre is self-catering and costs USD 95 a night in the low season and USD 120 in the high season for single occupancy, and USD 115 and USD 145 for double occupancy.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "UWINKA GUEST HOUSE - PER PERSON PER NIGHT ... Single Occupancy $95 $120; Double Occupancy $115 $145",
+   "note": "fixed: now says single/double occupancy as listed. The sheet heading says \"per person per night\" but prices rise by occupancy (quadruple 175); read as per cottage like nyungwe guide - flagged to coordinator. Self-catering: nyungwe/food guides cite visitnyungwe.org/uwinka"
   },
   {
    "id": "solo-female-travel-rwanda:83bbe7ae6fe8",
@@ -15495,10 +15121,10 @@
    "path": "sections[3].paragraphs[4]",
    "sentence": "A park tent with bedding at the Uwinka campsite costs USD 65 per person a night, the USD 15 camping fee plus USD 50 for the tent, so USD 130 for two.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Camping per person per night - International & Africa visitors $15 ... Tent hire/per person per night + bedding (Uwinka) (Maximum 2 people) $50",
+   "note": "15+50 = 65 pp, 130 for two (coordinator ruling)"
   },
   {
    "id": "solo-female-travel-rwanda:6f0260a87199",
@@ -15506,10 +15132,10 @@
    "path": "sections[3].paragraphs[4]",
    "sentence": "Alone, the tent is the cheaper bed; for two in the low season, the guesthouse is.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "comparison derived from the two prices above (65 vs 95 alone; 130 vs 115 for two low season); depends on per-cottage reading of the guesthouse rate"
   },
   {
    "id": "solo-female-travel-rwanda:cc1f80fe4162",
@@ -15517,10 +15143,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A driver-guide with a 4x4 is the easiest way for a woman alone to link Kigali, Volcanoes National Park, Nyungwe and Akagera.",
    "kind": "number",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "guide's own judgement; \"most visitors\" removed"
   },
   {
    "id": "solo-female-travel-rwanda:819599c1f051",
@@ -15528,10 +15154,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A 4x4 (five or seven seats) with a driver costs USD 350 a day in the same 2024 Visit Rwanda packages.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Private car - US$ 350 per day ... Transport in 4X4 Jeep (5 & 7 seaters) - US$ 350",
+   "note": "Visit Rwanda priced packages March 2024"
   },
   {
    "id": "solo-female-travel-rwanda:7a64c7dab730",
@@ -15539,10 +15165,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "That is a vehicle price: two people sharing pay USD 175 each per day, but a solo traveller pays all USD 350.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Transport in 4X4 Jeep (5 & 7 seaters) - US$ 350",
+   "note": "vehicle price, 350/2 = 175"
   },
   {
    "id": "solo-female-travel-rwanda:aaff99dc835f",
@@ -15550,10 +15176,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "A car with a driver but no guiding costs less at Rwanda Car Rental in Remera: from about USD 100 a day with a four-door Toyota RAV4 or USD 140 with a Land Cruiser TZ, plus fuel.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "Toyota Rav4 4 Doors | 4 Pax | USD 65 | USD 60 ... Toyota Land cruiser TZ | 5 Pax | USD 100 | USD100 ... USD 40",
+   "note": "60+40=100, 100+40=140; office Remera Kigali, 100m Off Kanombe Airport (contact-us.html); fuel is not in the inclusions"
   },
   {
    "id": "solo-female-travel-rwanda:1d694c60b89e",
@@ -15561,9 +15187,9 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "That is the car (RAV4 USD 60 in the low season and USD 65 in the high season, Land Cruiser USD 100, with comprehensive insurance and unlimited mileage) plus USD 40 a day for the driver's allowance and accommodation.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "All Drivers hired from Rwanda car rental will be suggested to an Extra Charge of USD 40 for the driver’s allowance, Accommodation. Our Rates Includes Comprehensive car insurance Unlimited mileage/ kilometers",
    "note": ""
   },
   {
@@ -15572,9 +15198,9 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "In the parks, the driver is not your trek guide: hikes in Nyungwe and Volcanoes go out only with state-registered guides.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Bitte beachten Sie, dass Wanderungen im Nyungwe-Forest- und/oder Volcanoes-Nationalpark nur mit staatlich registrierten Führern möglich sind.",
    "note": ""
   },
   {
@@ -15583,10 +15209,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "Ritco runs direct services from Nyabugogo, Kigali's main bus station, to Musanze, about 90 km away and a 90-minute drive, and the regulated fare is RWF 3,821; seats can be reserved in Ritco's app or by phone, so book a morning departure.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/INTERCITY_PUBLIC_TRANSPORT_TARIFF_2026.pdf",
+   "evidence": "45. NYABUGOGO - MUSANZE 3,821",
+   "note": "Ritco routes page: \"Nyabugogo Musanze\", \"Reserve seats in the RITCO app\", \"Call (+250) 788 319 333\"; 90 min / 90 km: RDB \"Muzanze is 90 minute drive from Rwanda's capital city\" (no start point stated; OSRM 92 km Nyabugogo-Musanze, pattern)"
   },
   {
    "id": "solo-female-travel-rwanda:29cb749a3eaf",
@@ -15594,9 +15220,9 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "Kinigi, where the treks start, is 13 km from Musanze.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/destinations/musanze/",
+   "evidence": "with the Kinigi headquarters 13km away",
    "note": ""
   },
   {
@@ -15605,10 +15231,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "For a 07:00 start at the park office, though, hire a 4x4 with driver for the whole morning in Musanze town, at the same USD 350 a day: the park office is 13 km away and the trek starts from a trailhead beyond it.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Vehicles can be hired for this purpose in Musanze town.",
+   "note": "fixed: \"licensed operator\" and \"buses do not reach the trailheads\" removed; trailhead beyond the office is consistent with RDB \"get to Kinigi, where the trip begins\" and the guide's own rule; USD 350 as above"
   },
   {
    "id": "solo-female-travel-rwanda:58db7f770778",
@@ -15616,10 +15242,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "A standard single room at La Palme Hotel in Musanze costs USD 80.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://lapalmehotel.rw/",
+   "evidence": "Standard King Size ... Single: $80",
+   "note": "hotel's own site"
   },
   {
    "id": "solo-female-travel-rwanda:43412bbcb038",
@@ -15627,10 +15253,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "Akagera is different: buses go only as far as Kabarondo, 24 km short of the gate, and the park itself does not recommend public transport, so go by car.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/FAQ_Akagera-NP_compressed.pdf",
+   "evidence": "It is possible, but not recommended, to get public transport to Akagera ... Public transport on buses is available from Kigali as far to Kabarondo ... Travel 24km, following the signs for Akagera, until reaching Akagera Entrance Gate",
+   "note": "FAQ also says \"Kabarondo to Akagera (28kms)\" in the public-transport answer; the directions answer gives 24 km to the gate; kept 24 (pattern)"
   },
   {
    "id": "solo-female-travel-rwanda:38199361fd34",
@@ -15638,10 +15264,10 @@
    "path": "sections[4].paragraphs[3]",
    "sentence": "In Akagera, the park runs its own game drives with a vehicle, driver and guide for up to seven people: USD 200 for half a day (06:30 to 11:30 or 12:00 to 17:00) and USD 350 for a full day, the same as a private 4x4.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "Game drive day (AMC operated) ½ day max. 5hrs/vehicle, driver, guide/max. 7 200 ... Full day / vehicle, driver, guide / max. 7 pax 350",
+   "note": "Half day drives are from 6.30am – 11.30am in the morning and 12 – 5pm in the afternoon"
   },
   {
    "id": "solo-female-travel-rwanda:418cbf944c23",
@@ -15649,9 +15275,9 @@
    "path": "sections[4].paragraphs[3]",
    "sentence": "Both are priced per vehicle, so a solo guest pays the whole amount; pick-ups are in the south of the park only.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "Game drives operated by AMC include the vehicle, driver and a guide. Pick-up and drop-off locations are within the south of the park only.",
    "note": ""
   },
   {
@@ -15660,9 +15286,9 @@
    "path": "sections[4].paragraphs[3]",
    "sentence": "The scheduled boat trips are priced per person, USD 35 by day and USD 45 at sunset, so a solo guest pays no more than anyone else, while the night drive (USD 40 per person) needs at least two guests.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "Boat trip – scheduled morning/day Price pp / 1 hrs 35 ... scheduled sunset trip 45 ... Night drive (operated by AMC) pp/2.5hrs / vehicle, driver, guide/min. 2/max. 12 40",
    "note": ""
   },
   {
@@ -15671,10 +15297,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "The table prices it all in except meals in Musanze and on the road, with rooms, Kigali meals, transport, permits, visa, data, tips and 10% for drinks and extras: with a driver-guide for the four days on the road, for one person and for each of two people sharing, and by bus for one person, with a 4x4 only for the two trek mornings.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "All Drivers hired from Rwanda car rental will be suggested to an Extra Charge of USD 40 for the driver’s allowance, Accommodation.",
+   "note": "scope sentence: inputs checked at their own claims; Musanze/road meals out per coordinator meal ruling 2 Dec"
   },
   {
    "id": "solo-female-travel-rwanda:c85155cbe8fb",
@@ -15682,9 +15308,9 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Franc prices are converted at the National Bank of Rwanda's rate of 1 December 2026, about RWF 1,480 to the dollar.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://fxrates.bnr.rw/currency_history/?currency_name=USD&start_date=01/12/2026&end_date=01/12/2026",
+   "evidence": "\"average_rate\":\"1478.27\",\"post_date\":\"01-Dec-26\"",
    "note": ""
   },
   {
@@ -15693,10 +15319,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "The totals hold all year, because this route does not qualify for the low-season permit discount.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks",
+   "note": "the 5-day route has no Akagera/Nyungwe night (guide's own route), so no discount"
   },
   {
    "id": "solo-female-travel-rwanda:5101ebad0b38",
@@ -15704,10 +15330,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "| USD | Alone, driver-guide | Each of two, driver-guide | Alone, by bus |\n| --- | --- | --- | --- |\n| 4x4 with driver at USD 350 a day (4 days; by bus, the 2 trek days) | 1,400 | 700 | 700 |\n| Driver's allowance and accommodation, USD 40 a day | 160 | 80 | – |\n| Airport transfer; by bus, taxis and bus fares | 60 | 30 | 18 |\n| Gorilla and golden monkey permits | 1,600 | 1,600 | 1,600 |\n| Kigali night | 150 | 100 | 92 |\n| Three nights at Kinigi or Musanze | 840 | 525 | 240 |\n| Kigali dinner and lunch | 14 | 14 | 14 |\n| Visa (free for many passports) | 50 | 50 | 50 |\n| Data (MTN 7 GB) | 3 | 3 | 3 |\n| Tips | 60 | 30 | 40 |\n| 10% for drinks and extras | 434 | 313 | 276 |\n| **Total** | **about 4,770** | **about 3,450** | **about 3,030** |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "USD 40 for the driver's allowance, Accommodation",
+   "note": "fixed row label (\"room and meals\" -> \"allowance and accommodation\"); all rows re-added (see 3b19ad942487 and answer); Kigali meals 14,000+7,000 RWF = USD 14.2; data MTN 7GB 5,000 RWF = USD 3.4; permits 1,500+100 (RDB golden monkeys \"Foreigner $ 100\"); taxis 8,500+10,600+2x3,821 = RWF 26,742 = USD 18.1"
   },
   {
    "id": "solo-female-travel-rwanda:431151998270",
@@ -15715,10 +15341,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "The meals outside them are a dinner in Kigali on day 1 (two brochettes with chips, salad and a soda, RWF 14,000) and a buffet lunch in Kigali on day 5 (RWF 7,000); the lunch on the drive north on day 2 and every meal in Musanze are not in the total, because no restaurant there publishes its prices.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "2 Chicken Brochette served with Chips and Salad ... 12,000 RWF; Coca Fanta Plastic bottle 2,000 RWF",
+   "note": "dinner 12,000+2,000 = 14,000; Afrika Bite https://www.afrikabite.com/: \"Lunch and dinner buffet, all-you-can-eat · approx. 6,000–7,000 RWF per person\" (upper figure 7,000); no Musanze menu published (coordinator meal ruling)"
   },
   {
    "id": "solo-female-travel-rwanda:245a861c0c77",
@@ -15726,9 +15352,9 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Tips are USD 10 a day for the driver-guide and USD 10 for the guide on each trek day.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "As a rough guide, tip professional guides and drivers US $10 per day, trekking porters US $2.",
    "note": ""
   },
   {
@@ -15737,10 +15363,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "Alone, the trip costs about USD 1,320 more than each share of a couple, almost all of it in the car and the rooms.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "arithmetic from the table: 4,770 - 3,450 = 1,320"
   },
   {
    "id": "solo-female-travel-rwanda:7c128b895785",
@@ -15748,10 +15374,10 @@
    "path": "sections[5].paragraphs[2]",
    "sentence": "If your visa is free, take off USD 55.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/immigration-visas/",
+   "evidence": "The visa fees must not exceed 50 USD for single entry visa",
+   "note": "50 + 10% = 55"
   },
   {
    "id": "solo-female-travel-rwanda:badd28d6d3c5",
@@ -15759,10 +15385,10 @@
    "path": "sections[5].paragraphs[3]",
    "sentence": "Sleep the first night at Hotel Chez Lando, airport transfer included; on day 2 take a taxi to Nyabugogo (about 11 km, RWF 8,500 on the regulated tariff) and the morning bus to Musanze (RWF 3,821); sleep three nights at La Palme; and on day 5 take the bus back and a taxi from Nyabugogo to the airport (about 14 km, RWF 10,600).",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Annoncement_fare__for_Tax_cabs__1_.pdf",
+   "evidence": "1,500 ... 700 ... per kilometre",
+   "note": "11 km: 1,500+10x700 = 8,500; 14 km: 1,500+13x700 = 10,600; km from OSRM (source in guide); Chez Lando stop location from OSM, UN list gives no address; bus RWF 3,821 (row 45)"
   },
   {
    "id": "solo-female-travel-rwanda:9f74ab612ad6",
@@ -15770,10 +15396,10 @@
    "path": "sections[5].paragraphs[3]",
    "sentence": "The trek-morning 4x4 is counted at the USD 350 day rate; no Musanze half-day rate is published.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Private vehicle - US$ 350 ... Private car - US$ 350 per day",
+   "note": "no half-day rate in the packages PDF"
   },
   {
    "id": "solo-female-travel-rwanda:1caf48ecd6d2",
@@ -15781,9 +15407,9 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "At Volcanoes National Park, eight permits are issued per gorilla family each day, for 96 permits in all.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Eight tracking permits are issued per troop per day ... With only 96 permits available each day in Rwanda",
    "note": ""
   },
   {
@@ -15792,10 +15418,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "You report at the park office at Kinigi at 07:00, where each visitor is allocated a gorilla family according to fitness and briefed on the rules; trackers and guides lead each group of up to eight, and the time with the gorillas is limited to one hour.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Visitors gather at the Volcanoes National Park headquarters in Kinigi at 7am, and are allocated a family group on the day according to fitness levels, as well as being briefed on protocols and rules",
+   "note": "RDB: \"Maximum of 8 visitors per group\"; \"a strict maximum of one hour per day\"; expert trackers and guides lead small groups"
   },
   {
    "id": "solo-female-travel-rwanda:72b6b756fcd5",
@@ -15803,10 +15429,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Porters are available at the start for a small charge to carry your bag and help with your footing; the usual tip is USD 2.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Porters are available to help you carry your daypack for a small charge.",
+   "note": "fixed: \"muddy slopes\" -> \"help with your footing\" (Visit Rwanda/RDB: \"helping you with your footing\"); tip USD 2 from visitrwanda money page"
   },
   {
    "id": "solo-female-travel-rwanda:dc14665e0b87",
@@ -15814,9 +15440,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The gorilla permit costs **USD 1,500** per foreign visitor, so a solo traveller pays the same as each member of a couple.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Foreigner $ 1500 -",
    "note": ""
   },
   {
@@ -15825,10 +15451,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "From November to May the permit falls to USD 1,050 if you also stay two nights in Akagera and/or Nyungwe (or one night in each, consecutive) with one paid activity there; apply online on RDB's low-season service with the hotels' payment receipts.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May ... 30% Discount ... Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "1,500 less 30% = 1,050 (Yuki ruling)"
   },
   {
    "id": "solo-female-travel-rwanda:2afc7e1bf218",
@@ -15836,10 +15462,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Buy it on the Rwanda Development Board's portal or through a licensed operator; the gorilla trekking guide explains the low-season discount and the rules.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "If you would like to book through a private company, we advise you to do so using licensed operators and tour guides.",
+   "note": "RDB portal named as booking route: visitrwandabookings.rdb.rw"
   },
   {
    "id": "solo-female-travel-rwanda:ca7002bb8af0",
@@ -15847,9 +15473,9 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "In Nyungwe, chimpanzee tracking costs USD 150 per person, guide included, with at most eight people per community.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "CHIMPANZEE TRACKING – PER PERSON Maximum 8 adults per community. Rate includes services of a guide. International & Africa visitor $150",
    "note": ""
   },
   {
@@ -15858,10 +15484,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "Tracking starts at 05:30, before sunrise, so reaching the trailhead means driving the forest road in the dark, which the after-dark advice at the top of this page rules out; the nine-day route uses Nyungwe's daytime walks instead, colobus tracking and the canopy walk.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/primate-tracking/",
+   "evidence": "Tracking starts early, at 5.30am",
+   "note": "coordinator round-7 ruling (05:30 before sunrise; advisory advice daylight driving: Germany/France night driving); voice rewritten"
   },
   {
    "id": "solo-female-travel-rwanda:5fe16efa70ac",
@@ -15869,10 +15495,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "Those, like guided birding and the night walk, cost USD 40 per person, with a minimum of two and a maximum of eight guests, and a guest on her own pays for two, USD 80.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "CANOPY WALK, GUIDED BIRDING, PRIMATE TRACKING AND NIGHT TREKS – PER PERSON Minimum 2 & maximum 8 guests per activity ... International & Africa visitor $40",
+   "note": "activity sheet: \"Minimal group size 2 (if one then pays for 2)\"; 2 x 40 = 80"
   },
   {
    "id": "solo-female-travel-rwanda:7fddf33c6392",
@@ -15880,10 +15506,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "Groups are joined only on primate treks and night walks, so on those a solo guest can share a group and pay USD 40; on the canopy walk and guided birding, budget USD 80.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/02/2025-2026-Activity-Prices-in-Nyungwe-National-Park.pdf",
+   "evidence": "Groups could be joined specifically when on primate or night walking (includes Guide)",
+   "note": "2025-26 activity sheet; also pricing scheme \"Different groups can be joined when on a primate trek or night walk\""
   },
   {
    "id": "solo-female-travel-rwanda:ff2855bb4d55",
@@ -15891,10 +15517,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "The Nyungwe guide covers the trails and the park fee.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-link to the Nyungwe guide"
   },
   {
    "id": "solo-female-travel-rwanda:1cba9c492a62",
@@ -15902,10 +15528,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "Kigali's evenings are easiest in company you have booked.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "guide's own advice"
   },
   {
    "id": "solo-female-travel-rwanda:ef636a20ae08",
@@ -15913,10 +15539,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "A guided Kigali Nightlife tour runs from 18:00 to 23:00 with transport and a guide: Mount Kigali by night, the car-free zone in Nyamirambo, a lounge and a traditional dance performance at Hôtel des Mille Collines.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Kigali Nightlife ... Sightseeing and relaxation stopovers at Mount Kigali; Nyamirambo Car Free Zone; Chillax Lounge; Rwandan traditional dance performance at Hotel des Mille Collines; Duration: 6:00 pm - 11:00 pm",
+   "note": "Includes transport and a professional guide"
   },
   {
    "id": "solo-female-travel-rwanda:9ae1a1840c08",
@@ -15924,10 +15550,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "It costs USD 325 for one person, USD 200 each for two and USD 150 each for three to six (2024 package rates).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "1 pax - USD 325 2 pax - USD 200 per person 3 - 6 pax - USD 150 per person",
+   "note": "March 2024 packages, labelled 2024"
   },
   {
    "id": "solo-female-travel-rwanda:5aed0d8647e6",
@@ -15935,9 +15561,9 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "For a morning in company, the Kigali Genocide Memorial in Gisozi, ten minutes' drive from the centre, has free entry and a guided tour in mixed groups that starts daily at 09:30.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://kgm.rw/know-before-you-go/",
+   "evidence": "Entrance to the Memorial is free ... join a guided tour once daily starting at 09:30AM in mixed groups ... Gisozi, ten minutes drive from the centre of town",
    "note": ""
   },
   {
@@ -15946,10 +15572,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "The memorial stands on the hillside chosen for the mass graves of the city's 250,000 residents murdered in the Genocide against the Tutsi, and its exhibitions, among them 'Jenoside' and 'Tomorrow Lost', with photographs of children who were killed, take at least an hour and a half.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://kgm.rw/visit/",
+   "evidence": "Kigali’s authorities chose this hillside in Gisozi for mass graves where the city’s 250,000 residents murdered during the genocide could have their final resting-place",
+   "note": "exhibitions Jenoside, Tomorrow Lost (photographs of children); \"at least an hour and a half\" on kgm.rw/know-before-you-go (pattern)"
   },
   {
    "id": "solo-female-travel-rwanda:a2be1662fc5b",
@@ -15957,10 +15583,10 @@
    "path": "sections[7].paragraphs[2]",
    "sentence": "By day, the Kigali Fashion Tour (10:00 to 15:00) visits the Nyamirambo Women's Centre, a fabrics market and Kigali designers, at USD 325 for one person, USD 200 each for two and USD 150 each for three to six, with lunch (2024 package rates).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Kigali Fashion Tour ... Nyamirambo Women’s Centre ... Fabrics market ... Duration: 10:00 am - 3:00 pm ... Cost with lunch: 1 Pax - USD 325; 2 pax - USD 200 per person; 3 - 6 pax - USD 150 per person",
+   "note": "fixed: \"designers' studios\" -> \"designers\" (page lists designers, not studios)"
   },
   {
    "id": "solo-female-travel-rwanda:9104f52bd4df",
@@ -15968,10 +15594,10 @@
    "path": "sections[7].paragraphs[2]",
    "sentence": "Book either tour through a tour operator.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Booking & reservations: Accommodation and Gorilla Trekking Permits upon availability",
+   "note": "fixed: \"licensed\" dropped; the PDF names no booking channel for the Kigali tours (writer's gap closed with a plain sentence); the transport-included claim was also narrowed to the Nightlife tour only (Fashion tour lists no transport line)"
   },
   {
    "id": "solo-female-travel-rwanda:4e822b10d305",
@@ -15979,9 +15605,9 @@
    "path": "sections[7].paragraphs[3]",
    "sentence": "Buy drinks only from bars and shops you trust, because methanol in drinks cannot be tasted.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "It is not possible to identify methanol in alcoholic drinks by taste or smell.",
    "note": ""
   },
   {
@@ -15990,9 +15616,9 @@
    "path": "sections[7].paragraphs[3]",
    "sentence": "If you meet someone you know only online, choose a busy public place and keep your own way back in your hands.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Be especially cautious if you decide to meet someone you met online",
    "note": ""
   },
   {
@@ -16001,10 +15627,10 @@
    "path": "sections[8].paragraphs[1]",
    "sentence": "| For | Number |\n| --- | --- |\n| Police and ambulance | 112 |\n| Medical assistance | 912 |\n| Gender-based or domestic violence | 3512 |\n| Isange One Stop Centre | 3029 |\n| Rwanda Investigation Bureau: emergency or reporting a crime | 166 |",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rib.gov.rw/contact-us",
+   "evidence": "166 – Emergence Call or sharing crime related information; 3512 – Reporting domestic and/or Gender Based Violence; 3029 – Isange One Stop Centre",
+   "note": "112 police/ambulance: UK getting-help; 112, 912, 3512 Canada page"
   },
   {
    "id": "solo-female-travel-rwanda:189f959d0ed9",
@@ -16012,10 +15638,10 @@
    "path": "sections[8].paragraphs[2]",
    "sentence": "The first centre opened in June 2009 at Kacyiru Police Hospital in Gasabo District, Kigali, and Muhima Hospital in Nyarugenge District has its own; 3029 is the Isange hotline.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.muhimahospital.gov.rw/1/services/paramedical-services/isange-one-stop-center",
+   "evidence": "the first \"One Stop\" Centre was established in June 2009, at Kacyiru Police Hospital, Gasabo District, Kigali ... Muhima District Hospital ... NYARUGENGE District",
+   "note": "fixed: \"go to the centre at Kacyiru ... others across the country\" replaced by what the page states (first centre 2009; Muhima has its own); no current Kacyiru address page readable (isange.rib.gov.rw is a script app)"
   },
   {
    "id": "solo-female-travel-rwanda:01c640271a3a",
@@ -16023,10 +15649,10 @@
    "path": "sections[8].paragraphs[2]",
    "sentence": "The Rwanda Investigation Bureau's emergency hotlines are available 24 hours a day at weekends and on public holidays.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rib.gov.rw/contact-us",
+   "evidence": "Weekends & Public Holidays: Emergency hotlines available 24/7",
+   "note": "fixed: \"answer 24 hours a day, weekends and public holidays included\" -> 24 h at weekends and on public holidays (page gives office hours Monday-Friday 8:00-5:00)"
   },
   {
    "id": "solo-female-travel-rwanda:fce93518eb45",
@@ -16034,9 +15660,9 @@
    "path": "sections[8].paragraphs[3]",
    "sentence": "Time matters: under WHO guidelines, care after rape includes HIV post-exposure prophylaxis within 72 hours and emergency contraception within five days.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/availability-of-post-rape-care",
+   "evidence": "Appropriate medical care: includes provision of HIV PEP within 72 hours, STI post-exposure prophylaxis, emergency contraception within 5 days of exposure",
    "note": ""
   },
   {
@@ -16045,10 +15671,10 @@
    "path": "faqs[1].a",
    "sentence": "On five days with one night in Kigali and three at Kinigi, a private driver-guide and mid-range lodges, about USD 4,770 alone, all in except meals in Musanze and on the road, against about USD 3,450 each for two sharing.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "All Drivers hired from Rwanda car rental will be suggested to an Extra Charge of USD 40 for the driver’s allowance, Accommodation.",
+   "note": "FAQ repeats answer-box totals 4,770 / 3,450; same derivation as claim 284d86d523c6; inputs verified at their rows"
   },
   {
    "id": "solo-female-travel-rwanda:354ae86b512e",
@@ -16056,10 +15682,10 @@
    "path": "faqs[1].a",
    "sentence": "By bus with a 4x4 only for the trek mornings, about USD 3,030 alone on the same basis.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/INTERCITY_PUBLIC_TRANSPORT_TARIFF_2026.pdf",
+   "evidence": "45. NYABUGOGO - MUSANZE 3,821",
+   "note": "same derivation as answer box (3,033 = about 3,030)"
   },
   {
    "id": "solo-female-travel-rwanda:65ffa8ab9bfe",
@@ -16067,9 +15693,9 @@
    "path": "faqs[2].a",
    "sentence": "An airport–hotel transfer costs USD 60 per vehicle one way, paid in full by a solo traveller.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Airport - hotel transfer - US$ 60 per vehicle (one-way)",
    "note": ""
   },
   {
@@ -16078,9 +15704,9 @@
    "path": "faqs[3].a",
    "sentence": "Everyone treks in a group of up to eight with Rwanda Development Board guides and trackers, so a solo traveller joins others at Kinigi at 07:00.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Visitors gather at the Volcanoes National Park headquarters in Kinigi at 7am ... Maximum of 8 visitors per group (RDB portal)",
    "note": ""
   },
   {
@@ -16089,9 +15715,9 @@
    "path": "faqs[3].a",
    "sentence": "The permit is USD 1,500 per person.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Foreigner $ 1500 -",
    "note": ""
   },
   {
@@ -16100,10 +15726,10 @@
    "path": "faqs[4].a",
    "sentence": "Call 112 for police and an ambulance, 3512 to report gender-based violence, or 3029 for the Isange One Stop Centre.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "police: 112 medical assistance: 912 gender- based violence: 3512",
+   "note": "3029 Isange: RIB contact page"
   },
   {
    "id": "solo-female-travel-rwanda:9be7b32795f3",
@@ -16111,9 +15737,9 @@
    "path": "faqs[4].a",
    "sentence": "HIV post-exposure prophylaxis must start within 72 hours, so go at once.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.who.int/data/gho/indicator-metadata-registry/imr-details/availability-of-post-rape-care",
+   "evidence": "d. STI and HIV post-exposure prophylaxis (within 72 hours of sexual assault)",
    "note": ""
   },
   {
@@ -16122,10 +15748,10 @@
    "path": "title",
    "sentence": "Best time to visit Rwanda: dry months, rains and cheaper gorilla permits",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "title, no fact"
   },
   {
    "id": "best-time-rwanda:60c7d4f1f737",
@@ -16133,10 +15759,10 @@
    "path": "description",
    "sentence": "Rain and temperatures month by month for Kigali and Musanze, gorilla treks in the rains, the November–May permit discount and the dates that change a trip.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "description of the guide contents; the figures are checked where they appear"
   },
   {
    "id": "best-time-rwanda:c7e33bb53057",
@@ -16144,10 +15770,10 @@
    "path": "intro",
    "sentence": "Kigali's afternoons stay between about 26 °C and 28 °C all year, and Musanze, the town below the gorilla volcanoes, is a few degrees cooler with chilly nights.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali maxTemp 25.9-28.2 (May-Sep); Musanze maxTemp 23.1-24.9, minTemp 10.7-13.0 (WMO 1507 monthly)",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:bc97d370b1bd",
@@ -16155,10 +15781,10 @@
    "path": "intro",
    "sentence": "What changes is how often it rains: barely at all in June and July, on most days of April and October in the north.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali raindays Jun 2, Jul 1; Musanze raindays Apr 23, Oct 22 (of 30/31 days)",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:a1b4691b3c2f",
@@ -16166,10 +15792,10 @@
    "path": "intro",
    "sentence": "Gorilla permits are issued for every day, and the wetter months bring a 30% permit discount, so choosing a month means weighing dry trails against a lower price.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "With only 96 permits available each day in Rwanda",
+   "note": "rewritten (was: treks run on every day of the year, no page says so); 30% discount from the RDB low-season page"
   },
   {
    "id": "best-time-rwanda:c17c7fb66e00",
@@ -16177,10 +15803,10 @@
    "path": "answer",
    "sentence": "For the driest trails, go from **June to August**: Kigali averages 11.4 mm of rain in July and Musanze 16.6 mm.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali July rainfall 11.4 mm; Musanze July rainfall 16.6 mm",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:f31f8283d5fe",
@@ -16188,10 +15814,10 @@
    "path": "answer",
    "sentence": "To pay less for the gorillas, go between **November and May**, when a permit costs **USD 1,050** instead of **USD 1,500** if you also spend two paid nights in Akagera and/or Nyungwe (or one night in each, on consecutive nights) with one paid activity there.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "USD 1,500 -> 1,050 = 30% off; foreigner fee USD 1,500 on the RDB portal"
   },
   {
    "id": "best-time-rwanda:62b94ceafb87",
@@ -16199,10 +15825,10 @@
    "path": "answer",
    "sentence": "Those months include the long rains of February to May, with April the wettest, but the short rains tail off in December: December and January have rain on 13 to 16 days a month at Musanze, against 23 in April.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze raindays Dec 16, Jan 13, Apr 23; UK FCDO: April is the height of the rainy season",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:8405dacdf29b",
@@ -16210,10 +15836,10 @@
    "path": "answer",
    "sentence": "Whatever the month, buy the permit before anything else, months ahead for June to August: there are 96 a day.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "With only 96 permits available each day in Rwanda, it is highly recommended to book in advance",
+   "note": "\"months ahead for June to August\" is the guide's advice (RDB and Visit Rwanda say book in advance)"
   },
   {
    "id": "best-time-rwanda:995e89829e09",
@@ -16221,10 +15847,10 @@
    "path": "duration",
    "sentence": "Choose the month first, then book permits and lodges",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "the guide's own planning advice, no figure"
   },
   {
    "id": "best-time-rwanda:61991d79ae95",
@@ -16232,10 +15858,10 @@
    "path": "season",
    "sentence": "Driest June to August; rains February to May and September to December, tailing off in December; April the wettest; gorilla permit discount November to May.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The rainy season runs from February to May and from September to December. April is the height of the rainy season.",
+   "note": "summary line; dry months and permit discount from WMO and RDB as checked elsewhere"
   },
   {
    "id": "best-time-rwanda:78b8d23bd8b3",
@@ -16243,10 +15869,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "Rwanda's rains come in two seasons, February to May and September to December, with April the wettest month.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The rainy season runs from February to May and from September to December. April is the height of the rainy season.",
+   "note": "Canada and Germany give the same months"
   },
   {
    "id": "best-time-rwanda:c38cbcb5a592",
@@ -16254,10 +15880,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "June to August is the long dry season; September is the turn, lighter in Kigali (69.6 mm on 10 days) but already wet at Musanze (124.4 mm on 18 days).",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali September rainfall 69.6 mm, 10 rain days; Musanze September 124.4 mm, 18 rain days",
+   "note": "fixed: \"dry in Kigali (69.6 mm)\" -> \"lighter in Kigali (69.6 mm on 10 days)\"; June-August as the guide's reading of the WMO table (Canada says long dry season June to September)"
   },
   {
    "id": "best-time-rwanda:32f985aa48e8",
@@ -16265,10 +15891,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "The short rains tail off in December, so December and January form a second, shorter drier spell: wetter than July, drier than April.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze rainfall Dec 83.0, Jan 71.0, Jul 16.6, Apr 173.8 mm",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:a6295ce6c618",
@@ -16276,10 +15902,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "Kigali's average daily high moves only between 25.9 °C in May and 28.2 °C in September, and its nights stay around 15 °C to 16 °C all year.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali maxTemp May 25.9, Sep 28.2; minTemp 15.0-16.2",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:6b40bc82ef77",
@@ -16287,10 +15913,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "Musanze, at about 1,700 m and the base for Volcanoes National Park, peaks at 23 °C to 25 °C and drops to about 11 °C to 13 °C at night, and the gorilla treks climb higher still, to between 2,500 m and 4,000 m.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze maxTemp 23.1-24.9; minTemp 10.7-13.0",
+   "note": "altitude 1,700 m: RDB portal \"At 1,700m above sea level\"; trek altitudes 2,500-4,000 m: Visit Rwanda gorilla page"
   },
   {
    "id": "best-time-rwanda:130aeb91ef75",
@@ -16298,10 +15924,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Heavy storms in the rainy seasons can cause landslides and floods that damage roads, especially in rural areas, so in April or October leave slack in long drives such as the five-to-six-hour run to Nyungwe through Huye.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Überschwemmungen und insbesondere in ländlichen Regionen zu Sturzbächen und Erdrutschen kommen",
+   "note": "UK: roads can be damaged by landslides in the rainy season; park page .work pages/ft-uwinka.txt: Uwinka \"can be reached via Huye, a 5-hour drive\"; park FAQ: \"It takes 5 to 6 hours to drive from Kigali to Nyungwe (213km to Uwinka Visitor Center)\"; leave slack = advice"
   },
   {
    "id": "best-time-rwanda:f3869eb479d4",
@@ -16309,10 +15935,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "The table gives long-term averages (1961–1990) for Kigali, where every trip starts, and Musanze, the town nearest the gorillas; rain days are the average number of days with rain in the month.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Climate datab 1961, datae 1990 for both stations (JSON \"climate\")",
+   "note": "Kigali and Musanze are WMO stations of the Rwanda Meteorology Agency"
   },
   {
    "id": "best-time-rwanda:909265faeb60",
@@ -16320,10 +15946,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "| Month | Kigali rain (rain days) | Musanze rain (rain days) | Kigali high / low | Musanze high / low |\n|---|---|---|---|---|\n| January | 76.9 mm (11) | 71.0 mm (13) | 26.9 / 15.6 °C | 24.6 / 10.7 °C |\n| February | 91.0 mm (11) | 93.2 mm (15) | 27.4 / 15.8 °C | 24.9 / 11.2 °C |\n| March | 114.2 mm (15) | 141.9 mm (20) | 26.9 / 15.7 °C | 24.4 / 11.4 °C |\n| April | 154.2 mm (18) | 173.8 mm (23) | 26.2 / 16.1 °C | 23.7 / 12.6 °C |\n| May | 88.1 mm (13) | 152.3 mm (19) | 25.9 / 16.2 °C | 23.1 / 13.0 °C |\n| June | 18.6 mm (2) | 39.2 mm (7) | 26.4 / 15.3 °C | 23.1 / 11.5 °C |\n| July | 11.4 mm (1) | 16.6 mm (3) | 27.1 / 15.0 °C | 23.7 / 10.8 °C |\n| August | 31.1 mm (4) | 48.7 mm (8) | 28.0 / 16.0 °C | 24.4 / 11.6 °C |\n| September | 69.6 mm (10) | 124.4 mm (18) | 28.2 / 16.0 °C | 24.4 / 11.3 °C |\n| October | 105.7 mm (17) | 162.2 mm (22) | 27.2 / 15.9 °C | 24.2 / 11.2 °C |\n| November | 112.7 mm (17) | 147.4 mm (22) | 26.1 / 15.5 °C | 23.8 / 11.0 °C |\n| December | 77.4 mm (14) | 83.0 mm (16) | 26.4 / 15.6 °C | 24.2 / 10.7 °C |",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "all 12 rows compared with climateMonth rainfall/raindays/maxTemp/minTemp for both stations: 0 differences",
+   "note": "script compare, 12 rows x 4 columns"
   },
   {
    "id": "best-time-rwanda:484d727b6718",
@@ -16331,10 +15957,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "**June to August** is the clear dry season: Kigali has rain on one to four days a month and Musanze on three to eight, and Visit Rwanda says roads and paths are easier to navigate in the dry season.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali raindays Jun 2, Jul 1, Aug 4; Musanze Jun 7, Jul 3, Aug 8",
+   "note": "fixed: \"trails at their firmest\" (no page) -> Visit Rwanda weather page: \"The roads and paths tend to be easier to navigate in this period.\" https://visitrwanda.com/plan-your-trip/weather/"
   },
   {
    "id": "best-time-rwanda:8ddcd179bc1e",
@@ -16342,10 +15968,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "**September** is the turn of the season, so a September gorilla trek is more likely to be wet than a September day in the capital.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze September 18 rain days vs Kigali 10",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:275f95c1eff4",
@@ -16353,10 +15979,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "**October and November** are fully wet in the north, with 22 rain days a month in Musanze.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze raindays Oct 22, Nov 22",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:cede62770e9f",
@@ -16364,10 +15990,10 @@
    "path": "sections[1].paragraphs[3]",
    "sentence": "**December and January** bring Musanze back down to 83 mm and 71 mm, less than half of the April total, before February climbs to 93.2 mm as the long rains begin; all three months fall inside the gorilla permit discount.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze rainfall Dec 83.0, Jan 71.0, Feb 93.2, Apr 173.8 (half = 86.9)",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:73145b4bf6d5",
@@ -16375,10 +16001,10 @@
    "path": "sections[1].paragraphs[3]",
    "sentence": "**March to May** is the long rainy season: April is the wettest month at both stations, with 154.2 mm in Kigali and 173.8 mm on 23 days in Musanze, and May stays wet in the north (152.3 mm) even as Kigali eases off.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Apr Kigali 154.2 mm; Musanze Apr 173.8 mm, 23 days; May Musanze 152.3 mm",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:26bae11d5a00",
@@ -16386,10 +16012,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Permits are issued every day, 96 a day in all: 12 habituated families, eight visitors each, one hour with the gorillas.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Eight tracking permits are issued per troop per day ... With only 96 permits available each day in Rwanda",
+   "note": "fixed: \"run every day of the year\" removed. 12 families = Visit Rwanda (\"twelve gorilla families ... fully habituated\"; names 12); RDB older page says ten: open item, coordinator"
   },
   {
    "id": "best-time-rwanda:38eff8830ab0",
@@ -16397,10 +16023,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "The season does not change the hour you spend with them; it changes the walk there.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Viewing time is limited to one hour.",
+   "note": "the walk changes with the season is the guide's inference"
   },
   {
    "id": "best-time-rwanda:34c9bc86f98b",
@@ -16408,10 +16034,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Treks last from 30 minutes to four hours or more on bamboo-covered slopes between 2,500 m and 4,000 m, and rain makes the same slopes wetter underfoot.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Hikes up to their various locations can last anything from 30 minutes to four or more hours, reaching an altitude of between 2,500m and 4,000m.",
+   "note": "fixed: \"steep, slippery and muddy\" (Visit Rwanda says it for chimpanzee tracking, not gorillas) -> \"rain makes the same slopes wetter underfoot\"; \"bamboo-covered slopes\" same page"
   },
   {
    "id": "best-time-rwanda:f85a9a5b9d74",
@@ -16419,10 +16045,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "Visitors report at 07:00 at the park office in Kinigi in every season.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "you must present yourself for briefing at the RDB Tourism & Conservation offices situated at the prefecture offices in Kinigi at 7:00 AM",
+   "note": "\"Reporting times ... at Park entry is 07h00\""
   },
   {
    "id": "best-time-rwanda:0b3dd1d682bc",
@@ -16430,10 +16056,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Porters are available for a small charge to carry your daypack and help with your footing.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Porters are available to help you carry your daypack for a small charge.",
+   "note": "\"helping you with your footing\": Visit Rwanda gorilla page \"Porters ... a helping hand along the route\""
   },
   {
    "id": "best-time-rwanda:3fd2fd7bac36",
@@ -16441,10 +16067,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "A permit costs USD 1,500 per person at full price, and no one under 15 may trek; our gorilla trekking guide covers booking, refunds and fitness.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Foreigner $ 1500 - ... Minimum age: 15 years",
+   "note": "Tourist permit fee table"
   },
   {
    "id": "best-time-rwanda:c7644f5f8197",
@@ -16452,10 +16078,10 @@
    "path": "sections[3].title",
    "sentence": "The November–May gorilla permit discount",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "section title; period from RDB low-season page \"Only Applicable: From November to May\""
   },
   {
    "id": "best-time-rwanda:971295038136",
@@ -16463,10 +16089,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "From November to May, RDB takes 30% off the gorilla permit, from USD 1,500 to **USD 1,050**, for visitors who also stay in Rwanda's other national parks.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Low Season Discount (Gorilla Trekking) Only Applicable: From November to May ... 30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP)",
+   "note": "1,500 x 0.7 = 1,050"
   },
   {
    "id": "best-time-rwanda:2d9bf7cf4d3d",
@@ -16474,10 +16100,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Each person gets one discounted permit per three-day, two-night stay in the parks, so a second trek needs another two nights.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "each person is only eligible for 1 discounted gorilla trekking permit for 3 days / 2 nights stay in either Akagera and/or Nyungwe National Parks. Should someone choose to trek gorillas more than once, additional three days/ 2nights ... will be required.",
+   "note": "fixed: \"per two-night stay\" -> \"per three-day, two-night stay\""
   },
   {
    "id": "best-time-rwanda:cac0432f247e",
@@ -16485,10 +16111,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "To claim it, apply online on RDB's \"Low season discount\" service with the hotel's payment receipt for the two nights and the paid activity and RDB gives the processing time as one day.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Processing Time: 1 Day ... (Confirmation Payment receipt from the hotel and one activity paid)",
+   "note": "fixed: dropped \"before you buy the permit\" and \"the order of the parks does not matter\" (page says neither; shared-facts line 59 conflicts with the nyungwe finding in patterns.md)"
   },
   {
    "id": "best-time-rwanda:7875c8975a2b",
@@ -16496,10 +16122,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "For each person the discount saves USD 450.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+   "evidence": "Foreigner $ 1500",
+   "note": "1,500 - 1,050 = 450 (derived)"
   },
   {
    "id": "best-time-rwanda:bafeaaf42b08",
@@ -16507,10 +16133,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "Two Nyungwe nights cost USD 150 in park fees plus USD 40 for the canopy walkway or the colobus walk, USD 190 per person.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Adult park fees (per person per night) $100 $150 $200 (1, 2, 3 nights) ... CANOPY WALK, GUIDED BIRDING, PRIMATE TRACKING AND NIGHT TREKS - PER PERSON ... International & Africa visitor $40",
+   "note": "2025-2026 sheet, newest on 3 Dec; 150 + 40 = 190"
   },
   {
    "id": "best-time-rwanda:86ac97fb5b06",
@@ -16518,10 +16144,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "Chimpanzee tracking (USD 150) would make it USD 300, but it starts at 05:30, before sunrise, which means driving the forest road in the dark, and the travel advice is to avoid driving after dark, so the itineraries in these guides use the daytime walks.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/primate-tracking/",
+   "evidence": "Tracking starts early, at 5.30am",
+   "note": "USD 150: Nyungwe sheet \"CHIMPANZEE TRACKING - PER PERSON ... International & Africa visitor $150\"; Canada: \"avoid travelling after dark\" (travel.gc.ca); sunrise about 06:00 per coordinator round-7 ruling; 150+150 = 300"
   },
   {
    "id": "best-time-rwanda:dfe2422b1147",
@@ -16529,10 +16155,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "Two Akagera nights cost USD 150 in entry plus USD 35 for the Lake Ihema boat, USD 185.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "International Visitor 100 150 200 (1 day/night, 2 nights, 3 nights) ... Boat trip - scheduled morning/day Price pp / 1 hrs 35",
+   "note": "150 + 35 = 185; Lake Ihema: Akagera FAQ boat safaris on Lake Ihema"
   },
   {
    "id": "best-time-rwanda:b16a7136da07",
@@ -16540,10 +16166,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "The lodge comes on top: two nights at Munazi Lodge, the park's own lodge in Nyungwe, cost USD 370 per person sharing with all meals in the discount months that are also its low season, March to May and 1 November to 14 December.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Standard A-frame - Sharing $185 $230 ... Low season: 01 March - 31 May & 01 Oct - 14 Dec ... INCLUDED Accommodation, all meals, soda & water.",
+   "note": "2 x 185 = 370; \"owned and operated by Nyungwe National Park, managed in partnership with RDB and African Parks\"; discount months that are also low season = Mar-May and 1 Nov-14 Dec"
   },
   {
    "id": "best-time-rwanda:8d139589970e",
@@ -16551,10 +16177,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "If Akagera or Nyungwe is already on your route, the discount is a straight saving of USD 450 per person: see Akagera for a savannah safari or Nyungwe for the colobus monkeys and the canopy walkway.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "30% Discount requirements are: ... Two nights from one of the mentioned parks",
+   "note": "saving 450 derived; links are guide cross-references"
   },
   {
    "id": "best-time-rwanda:e04bc6660f10",
@@ -16562,10 +16188,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "If you would add a park only for the discount, it costs more than it saves.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "conclusion of the arithmetic in the next sentences (checked there); the guide's own comparison"
   },
   {
    "id": "best-time-rwanda:48cbceef1ccd",
@@ -16573,10 +16199,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "From March to May, two Nyungwe nights with the canopy walkway cost USD 190 in fees plus USD 370 at Munazi, about USD 110 per person after the saving; in January the lodge charges its high-season USD 460, so the add-on is about USD 200.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Standard A-frame - Sharing $185 $230 (low/high); Park fees 2 nights $150; canopy walk $40",
+   "note": "190 + 370 - 450 = 110; January high season 2 x 230 = 460; 190 + 460 - 450 = 200 (derived)"
   },
   {
    "id": "best-time-rwanda:56cd00ded5f7",
@@ -16584,10 +16210,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "On top come the driving days: Nyungwe is 213 km and five to six hours from Kigali each way, and a 4x4 with driver costs about USD 350 a day on Visit Rwanda's 2024 package prices, plus about USD 40 for the driver's allowance and accommodation (Rwanda Car Rental's charge).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "All Drivers hired from Rwanda car rental will be suggested to an Extra Charge of USD 40 for the driver's allowance, Accommodation.",
+   "note": "fixed: \"room and meals\" -> \"allowance and accommodation\". USD 350: Visit Rwanda priced packages (March 2024) \"Transport in 4X4 Jeep (5 & 7 seaters) - US$ 350\" https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf; 213 km, 5 to 6 hours: Nyungwe FAQ PDF"
   },
   {
    "id": "best-time-rwanda:e7c6c9e02b3e",
@@ -16595,10 +16221,10 @@
    "path": "sections[3].paragraphs[3]",
    "sentence": "For a trip that includes a park anyway, December and January remain the best compromise between price and weather: the same Nyungwe stay costs about USD 90 more per person than in the long rains, for rain on 13 to 16 days a month at Musanze instead of 19 to 23.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Standard A-frame - Sharing $185 $230",
+   "note": "460 - 370 = 90; Musanze rain days Dec 16 / Jan 13 vs 19-23 (WMO 1507); fixed \"13 days\" -> \"13 to 16 days\""
   },
   {
    "id": "best-time-rwanda:5c19b18ecd1a",
@@ -16606,10 +16232,10 @@
    "path": "sections[4].title",
    "sentence": "Permits and park-lodge prices by season",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "section title"
   },
   {
    "id": "best-time-rwanda:7928a37a9cee",
@@ -16617,10 +16243,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "June to August combines the driest trails with the full permit price, and the park-run lodges in Akagera and Nyungwe charge high-season rates from 1 June to 30 September and from 15 December to 28 February, so for those dates book the lodges when you buy the permits.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/06/RUZIZI-TENTED-LODGE-RACK-RATES-2026-2027.pdf",
+   "evidence": "Low season: 01 March - 31 May & 01 Oct to 14 Dec High Season: 15 Dec - 28 Feb & 01 June - 30 Sept",
+   "note": "Nyungwe sheet same dates: \"High Season: 15 Dec - 28 Feb & 01 June - 30 Sept\"; full permit price June-Oct (RDB 1,500; discount only Nov-May)"
   },
   {
    "id": "best-time-rwanda:5be45ad768f1",
@@ -16628,10 +16254,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "Their low season, 1 March to 31 May and 1 October to 14 December, lowers the rooms as well: a standard tent at Ruzizi Tented Lodge in Akagera costs USD 227 per person sharing with all meals instead of USD 258, and a standard cabin at Munazi Lodge in Nyungwe USD 185 instead of USD 230.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/06/RUZIZI-TENTED-LODGE-RACK-RATES-2026-2027.pdf",
+   "evidence": "Standard tent (per person sharing) $227 $258 ... INCLUSIONS Dinner, Breakfast and Lunch",
+   "note": "Munazi: Nyungwe sheet \"Standard A-frame - Sharing $185 $230\""
   },
   {
    "id": "best-time-rwanda:2f8ee63599b7",
@@ -16639,10 +16265,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "The cheap lodges and the permit discount overlap from March to May and from 1 November to 14 December; October has the cheaper lodges but the full permit price, and mid-December to February the discount but high-season lodges.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May",
+   "note": "lodge seasons from the Ruzizi and Nyungwe sheets (low 1 Mar-31 May, 1 Oct-14 Dec); overlap derived"
   },
   {
    "id": "best-time-rwanda:7c7ac466473d",
@@ -16650,10 +16276,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "From June to September the park's lodge and guesthouses accept no provisional reservations; in other months a provisional booking is held for 14 days.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Provisional reservations will be held for a period of 14 days where after it needs to be confirmed, or it will automatically release. Provisional reservations are not accepted during peak season (June - September).",
+   "note": "fixed: \"will not hold a room without the deposit\" -> exact rule; the reservation section is in the Nyungwe camps sheet (Munazi, Gisovu, Uwinka)"
   },
   {
    "id": "best-time-rwanda:e1ea7b194406",
@@ -16661,9 +16287,9 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "In every season a 25% deposit confirms a room and the balance is due 45 days before arrival; cancelling costs 25% more than 45 days ahead, 50% at 30 to 45 days and 100% inside 30 days or for a no-show.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "A 25% deposit is required to confirm a reservation. Full and final payment is due 45 days prior to arrival. More than 45 days prior to arrival: 25% cancellation fee 30 - 45 days prior to arrival: 50% cancellation fee Less than 30 days prior to arrival: 100% cancellation fee No show: 100% cancellation fee",
    "note": ""
   },
   {
@@ -16672,10 +16298,10 @@
    "path": "sections[4].paragraphs[3]",
    "sentence": "For the whole trip, the ten-day trip-cost plan (nine nights, per person, two sharing, flights excluded) comes to USD 4,650 budget, 5,490 mid-range and 6,520 comfort from 1 November to 14 December and in March to May; 5,140, 5,980 and 7,010 in October; 4,750, 5,650 and 7,140 from 15 December to February; and 5,250, 6,150 and 7,640 from June to September.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-reference: totals copied from rwanda-trip-cost (checked in that guide) and shared-facts round-7 NEW TOTALS (all twelve figures present in trip-cost JSON); meal sentence per Yuki MEAL RULING; closes writer open item. Auditor: treat as derived, verified in trip-cost."
   },
   {
    "id": "best-time-rwanda:86eb8b3d4848",
@@ -16683,10 +16309,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "**Nyungwe** is mountain rainforest, with trails between 1,600 m and 2,950 m.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Hiking in Nyungwe National Park requires a certain level of physical fitness when you consider the elevation of 1600m-2950m ABSL.",
+   "note": "\"mountain rainforest\": Visit Rwanda canopy page \"lush montane rainforest of Nyungwe\""
   },
   {
    "id": "best-time-rwanda:f775e2d3f0e6",
@@ -16694,9 +16320,9 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "**Akagera** has warm days and cool nights all year, and November to April is its best season.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/",
+   "evidence": "Akagera has an extremely pleasant climate, temperatures remaining consistently warm in the day and cool at night year-round. Best time to visit is November to April.",
    "note": ""
   },
   {
@@ -16705,10 +16331,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "Those months include rain, and a 4x4 is recommended in the wet season: the low-lying Kilala and Mohana plains and the Giraffe area, also among its game hot-spots, are prone to flooding, so ask the guides or reception which areas are flooded or closed before you set off.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/FAQ_Akagera-NP_compressed.pdf",
+   "evidence": "In rainy season, speak to the guides or reception staff before setting off to alert you to any areas which may be flooded or temporarily closed. Please make sure you are travelling in a 4 x 4 or high ground clearance vehicles.",
+   "note": "Kilala, Mohana, Giraffe Area \"low-lying areas ... prone to flooding\" (coasters section); same three are the park's game hot-spots; fixed wording \"ask the guides or reception\" and \"game hot-spots\""
   },
   {
    "id": "best-time-rwanda:fecc82e0c910",
@@ -16716,10 +16342,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "**Kwibuka**, the 100 days of national remembrance of the 1994 genocide against the Tutsi, begins on 7 April, Genocide Memorial Day; the week following 7 April is an official week of mourning.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The week following Genocide Memorial Day on 7 April is an official week of mourning.",
+   "note": "fixed: \"first week ... when memorials hold commemorations\" (unsupported) -> UK wording; 100 days from 7 April: https://kgm.rw/visit/ \"burns for the 100 days of genocide commemoration from April to July\"; \"start of Kwibuka\": kgm.rw know-before-you-go"
   },
   {
    "id": "best-time-rwanda:96fbb6443ff2",
@@ -16727,10 +16353,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "On 7 April the Kigali Genocide Memorial lights its Flame of Remembrance, which burns through the 100 days of commemoration into July, and the memorial is normally closed to the public that morning; all national museums close for the whole day.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://kgm.rw/know-before-you-go/",
+   "evidence": "Normally it is also closed to the public on the morning of April 7th each year (the start of Kwibuka).",
+   "note": "Flame: https://kgm.rw/visit/ \"The flame is lit on the 7th of April each year, and burns for the 100 days of genocide commemoration from April to July\"; museums: https://www.rwandaheritage.gov.rw/en/visit-national-museums \"On 7th April, all museums are closed\""
   },
   {
    "id": "best-time-rwanda:1d3d10f8b0ae",
@@ -16738,10 +16364,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "In 2027, 7 April falls on a Wednesday; plan those visits for later in the week.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.mifotra.gov.rw/fileadmin/user_upload/Mifotra/Publication/4.PRESIDENTIAL_ORDERS/PO_on_Mission__delegations_of_powers_and_public_holidays_2022__1_.pdf",
+   "evidence": "7 April (Memorial Day of Genocide perpetrated against the Tutsi in 1994)",
+   "note": "7 April 2027 is a Wednesday (calendar computed with Python)"
   },
   {
    "id": "best-time-rwanda:2a09ed5f439e",
@@ -16749,10 +16375,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "The memorial and the museums also close on 25 December and 1 January.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rwandaheritage.gov.rw/en/visit-national-museums",
+   "evidence": "On 25th December (Christmas Day) and 1st January (First Day of the year), all museums are closed.",
+   "note": "memorial: kgm.rw know-before-you-go \"closed annually on Christmas Day and New Year's Day\""
   },
   {
    "id": "best-time-rwanda:e4139fa0da0e",
@@ -16760,10 +16386,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "**Umuganda**, the national day of community service, falls on the last Saturday of every month: most services close from 07:00 to 11:00, so do not plan an airport transfer or a long drive for that morning.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The last Saturday of each month is Umuganda, a national day of community service. Most normal services close from 7am to 11am.",
+   "note": "\"do not plan an airport transfer or a long drive\" is the guide's advice"
   },
   {
    "id": "best-time-rwanda:2c8d7e1c99f1",
@@ -16771,10 +16397,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The Kigali Genocide Memorial opens only from 13:00 that day, and the national museums from 12:00.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://kgm.rw/know-before-you-go/",
+   "evidence": "On the last Saturday of each month, the Memorial is open from 1:00pm to 5:00pm due to Umuganda community work.",
+   "note": "museums: RCHA \"At Umuganda Rusange ... all museums open at 12:00 pm\" https://www.rwandaheritage.gov.rw/en/visit-national-museums"
   },
   {
    "id": "best-time-rwanda:ebd3ae1b7efb",
@@ -16782,9 +16408,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Kigali also has car-free mornings from 07:00 to 10:00 on the first and third Sunday of the month.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "Kigali also has a car-free morning from 7am to 10am on the first and third Sunday of the month",
    "note": ""
   },
   {
@@ -16793,10 +16419,10 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "The Umuganda Saturdays in 2027 are 30 January, 27 February, 27 March, 24 April, 29 May, 26 June, 31 July, 28 August, 25 September, 30 October, 27 November and 25 December.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The last Saturday of each month is Umuganda",
+   "note": "last Saturdays of 2027 computed with Python: 30 Jan, 27 Feb, 27 Mar, 24 Apr, 29 May, 26 Jun, 31 Jul, 28 Aug, 25 Sep, 30 Oct, 27 Nov, 25 Dec"
   },
   {
    "id": "best-time-rwanda:f2abfc512713",
@@ -16804,10 +16430,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "**Kwita Izina**, the gorilla-naming ceremony, was first held as a national ceremony in 2005; the 21st took place in Kinigi, at the foot of the volcanoes, on Friday 4 September 2026.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://kwitaizina.rw/about-kwita-izina/",
+   "evidence": "Rwanda organised the first official Kwita Izina Gorilla Naming Ceremony in 2005 ... The 21st Kwita Izina Gorilla Naming Ceremony will take place on Friday, 4 September 2026 , at the foothills of Volcanoes National Park in Kinigi, Musanze District.",
+   "note": "page read 3 Dec (saved pages/bt-kwita.txt); \"took place\" is today's date; no 2027 date published"
   },
   {
    "id": "best-time-rwanda:91a116037334",
@@ -16815,10 +16441,10 @@
    "path": "sections[6].paragraphs[3]",
    "sentence": "Two more dates for 2027: the **Tour du Rwanda** cycle race runs from 19 to 28 February 2027, with its 919 km stage race from 21 to 26 February, and **Umuganura**, the national harvest festival, is a public holiday on Friday 6 August 2027.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://tourdurwanda.rw/the-race",
+   "evidence": "19 – 28 Feb 2027 ... 21 – 26 Feb 2027 919 km",
+   "note": "Umuganura: New Times \"celebrated on the first Friday of August each year\"; Gazette (Presidential Order 062/01) \"Friday of the first week of August: Umuganura Day\"; 6 August 2027 is a Friday (computed); Office Holidays \"First Friday of August\" secondary"
   },
   {
    "id": "best-time-rwanda:255ef1796fe3",
@@ -16826,10 +16452,10 @@
    "path": "sections[6].paragraphs[3]",
    "sentence": "Our festivals and events guide has the full race programme and the other 2027 holidays and festivals.",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "cross-reference to another guide"
   },
   {
    "id": "best-time-rwanda:3e53278371c6",
@@ -16837,10 +16463,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "| Month | Musanze rain days | Gorilla permit | Park lodges |\n|---|---|---|---|\n| January | 13 | USD 1,050 with two park nights | High season |\n| February | 15 | USD 1,050 with two park nights | High season |\n| March | 20 | USD 1,050 with two park nights | Low season |\n| April | 23 | USD 1,050 with two park nights | Low season |\n| May | 19 | USD 1,050 with two park nights | Low season |\n| June | 7 | USD 1,500 | High season |\n| July | 3 | USD 1,500 | High season |\n| August | 8 | USD 1,500 | High season |\n| September | 18 | USD 1,500 | High season |\n| October | 22 | USD 1,500 | Low season |\n| November | 22 | USD 1,050 with two park nights | Low season |\n| December | 16 | USD 1,050 with two park nights | Low to 14 December, then high |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "raindays Jan 13, Feb 15, Mar 20, Apr 23, May 19, Jun 7, Jul 3, Aug 8, Sep 18, Oct 22, Nov 22, Dec 16",
+   "note": "permit column RDB low-season (Nov-May, 1,500 otherwise); lodge seasons Ruzizi/Nyungwe sheets; checked row by row"
   },
   {
    "id": "best-time-rwanda:8be5f4d4aaf7",
@@ -16848,9 +16474,9 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**For the driest trails**, choose July, at full permit price and high-season lodge rates.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Musanze July 3 rain days, 16.6 mm (driest); permit full price June-Oct; high season 1 Jun-30 Sep (Ruzizi sheet)",
    "note": ""
   },
   {
@@ -16859,10 +16485,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**For price and weather together**, choose December or January; the first half of December adds low-season lodge rates.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Dec 16 and Jan 13 rain days; Nyungwe/Ruzizi low season ends 14 Dec",
+   "note": "guide's recommendation"
   },
   {
    "id": "best-time-rwanda:b7cf7cb32f89",
@@ -16870,10 +16496,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**For the lowest total**, choose March, May, November or 1–14 December, when the cheaper lodges and the permit discount overlap, and accept the rain.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May",
+   "note": "low lodge season Mar-May and 1 Oct-14 Dec (Ruzizi sheet): overlap = Mar, Apr, May, Nov, 1-14 Dec; the guide skips April as the wettest"
   },
   {
    "id": "best-time-rwanda:0ef8fe50ffe5",
@@ -16881,9 +16507,9 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**For Akagera**, November to April is the park's best season.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/",
+   "evidence": "Best time to visit is November to April.",
    "note": ""
   },
   {
@@ -16892,10 +16518,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "**Avoid April** if you can: it is the wettest month.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "April is the height of the rainy season.",
+   "note": "Musanze April 173.8 mm WMO 1507"
   },
   {
    "id": "best-time-rwanda:da92735abf76",
@@ -16903,10 +16529,10 @@
    "path": "faqs[0].a",
    "sentence": "July is the driest month in both Kigali (11.4 mm) and Musanze (16.6 mm).",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Kigali July 11.4 mm (lowest of 12); Musanze July 16.6 mm (lowest)",
+   "note": "WMO WWIS normals 1961-1990 (saved .work/precheck/rwanda/pages/wmo-254.txt, wmo-1507.txt), compared programmatically with the guide."
   },
   {
    "id": "best-time-rwanda:dd0636817e9d",
@@ -16914,10 +16540,10 @@
    "path": "faqs[0].a",
    "sentence": "For a cheaper gorilla permit with far fewer rainy days than April, choose December or January.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://worldweather.wmo.int/en/json/1507_en.json",
+   "evidence": "Dec 16 and Jan 13 rain days vs Apr 23",
+   "note": "guide advice; discount from RDB Nov-May"
   },
   {
    "id": "best-time-rwanda:81b1b1193953",
@@ -16925,10 +16551,10 @@
    "path": "faqs[1].q",
    "sentence": "Can I trek gorillas in the rainy season?",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "FAQ question"
   },
   {
    "id": "best-time-rwanda:052852c2feb8",
@@ -16936,10 +16562,10 @@
    "path": "faqs[1].a",
    "sentence": "Permits are issued every day, in every season.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "With only 96 permits available each day in Rwanda",
+   "note": "fixed: \"Treks run every day of the year\" (unsupported) -> \"Permits are issued every day\""
   },
   {
    "id": "best-time-rwanda:ccfa66d6b93a",
@@ -16947,10 +16573,10 @@
    "path": "faqs[2].q",
    "sentence": "When is the gorilla permit cheaper?",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "FAQ question"
   },
   {
    "id": "best-time-rwanda:74c05de176c3",
@@ -16958,9 +16584,9 @@
    "path": "faqs[2].a",
    "sentence": "From November to May the permit costs USD 1,050 instead of USD 1,500 if you also spend two paid nights in Akagera and/or Nyungwe, or one night in each on consecutive nights, with one paid activity there.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
    "note": ""
   },
   {
@@ -16969,9 +16595,9 @@
    "path": "faqs[3].a",
    "sentence": "November to April is the park's best season.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/",
+   "evidence": "Best time to visit is November to April.",
    "note": ""
   },
   {
@@ -16980,10 +16606,10 @@
    "path": "faqs[3].a",
    "sentence": "It is open daily; in the rains a 4x4 is recommended and the low-lying plains can flood.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/",
+   "evidence": "Akagera is a self-drive park, so visitors can explore at their own pace in their own vehicles, from 6am to 6pm daily.",
+   "note": "fixed: \"open all year\" (no page) -> \"open daily\"; 4x4 recommended and low-lying areas flood: Akagera FAQ PDF"
   },
   {
    "id": "best-time-rwanda:506aebc3c71b",
@@ -16991,10 +16617,10 @@
    "path": "faqs[4].q",
    "sentence": "Is April a bad time to go?",
    "kind": "date",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "FAQ question"
   },
   {
    "id": "best-time-rwanda:860aabc35471",
@@ -17002,10 +16628,10 @@
    "path": "faqs[4].a",
    "sentence": "It is the wettest month, with 173.8 mm on 23 days in Musanze, and the week after 7 April is the official week of mourning.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The week following Genocide Memorial Day on 7 April is an official week of mourning. April is the height of the rainy season.",
+   "note": "Musanze April 173.8 mm, 23 rain days (WMO 1507); fixed \"week from 7 April\" -> \"week after 7 April\""
   },
   {
    "id": "best-time-rwanda:824587048154",
@@ -17013,10 +16639,10 @@
    "path": "faqs[4].a",
    "sentence": "Treks still run and the permit discount applies, but expect rain on most days.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May",
+   "note": "April is inside Nov-May; treks run: RDB portal books by slot; \"expect rain on most days\" = Musanze 23 rain days"
   },
   {
    "id": "musanze:c9a9a24ec4ae",
@@ -17797,6 +17423,380 @@
    "verdict": "",
    "source": "",
    "evidence": "",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:ca1e1c982390",
+   "slug": "food-rwanda",
+   "path": "answer",
+   "sentence": "Afrika Bite's all-you-can-eat buffet in Kimihurura costs about RWF 6,000–7,000 (about USD 4–5) per person, and two goat, beef or chicken brochettes with chips and salad cost RWF 12,000 (about USD 8) at SipStack, a café-restaurant in Kimironko.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.afrikabite.com/",
+   "evidence": "Lunch and dinner buffet, all-you-can-eat · approx. 6,000–7,000 RWF per person; SipStack: 2 Goat Brochette served with Chips and Salad ... 12,000 RWF (SipStack food page: BBQ & Brochettes). 12,000/1,478.27 = USD 8.1; 6,000-7,000 = USD 4.1-4.7",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:1ba321957415",
+   "slug": "food-rwanda",
+   "path": "answer",
+   "sentence": "Question Coffee's seed-to-cup masterclass (USD 70 for foreign visitors) is the hands-on food experience in Kigali with a published price.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.questioncoffee.com/coffee-tours/masterclass/",
+   "evidence": "Cost: $70 foreigner, $50 Rwandan and EAC residents; per person",
+   "note": "Sentence rewritten in precheck (counted as fixed): Old text said 'book ahead': no page asks for advance booking; now states the published price only"
+  },
+  {
+   "id": "food-rwanda:a910cbbe929f",
+   "slug": "food-rwanda",
+   "path": "season",
+   "sentence": "The dishes are the same all year; coffee cherries ripen from about February to May.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/coffee/",
+   "evidence": "the coffee cherries turning a deep cranberry red when the harvest is ready, usually between February and May",
+   "note": "'Dishes same all year' is the guide's own statement (general); the ripening months are Visit Rwanda's"
+  },
+  {
+   "id": "food-rwanda:8eb0112cd157",
+   "slug": "food-rwanda",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "Afrika Bite, in a villa garden at 7 KG 674 St in Kimihurura, cooks its stews in clay pots over embers and serves them all-you-can-eat for about RWF 6,000–7,000 (about USD 4–5) per person, at lunch (12:00–15:00) and dinner (18:00–22:30) from Monday to Saturday; it is closed on Sundays.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.afrikabite.com/",
+   "evidence": "7 KG 674 St, Kimihurura, Kigali, Rwanda; Monday – Saturday · Lunch 12:00 – 15:00; Monday – Saturday · Dinner 18:00 – 22:30; Sunday Closed; Lunch and dinner buffet, all-you-can-eat · approx. 6,000–7,000 RWF per person; Embers & Clay Pots",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:3f8f0a03f345",
+   "slug": "food-rwanda",
+   "path": "sections[0].paragraphs[1]",
+   "sentence": "SipStack, a café-restaurant in Kimironko that grills brochettes and nyama choma, charges RWF 12,000 (about USD 8) for two goat, beef or chicken brochettes with chips and salad.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "Local food, brochettes and nyama choma ... our café-resto is in Kimironko; 2 Goat Brochette served with Chips and Salad 12,000 RWF",
+   "note": "12,000/1,478.27 = USD 8.1. Page lists goat, beef and chicken brochette variants"
+  },
+  {
+   "id": "food-rwanda:d9d3ddf2183b",
+   "slug": "food-rwanda",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "To cook the food yourself, Heaven, a boutique hotel and restaurant in Kiyovu, runs a four-hour culinary half day: a guide takes you to a farmers' market to taste local fruit and shop for ingredients, then you cook with its Rwandan chef in a hands-on class and eat what you made for lunch.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://lokalee.app/tours/kigali-culinary-half-day-tour-and-cooking-class-with-lunch",
+   "evidence": "4 hours; Taste the local fruits at a farmers market, and shop with our guides for special ingredients; private cooking class with our Rwandan Chef",
+   "note": "Heaven's own page https://www.heavenrwanda.com/experiences confirms the cooking class and farmers' markets, 'Heaven Boutique Hotel ... Kiyovu neighbourhood' (heavenrwanda.com); the 4-hour format is on the Lokalee listing"
+  },
+  {
+   "id": "food-rwanda:fb49f3042adf",
+   "slug": "food-rwanda",
+   "path": "sections[0].paragraphs[3]",
+   "sentence": "It starts from Heaven Tours at No 5 KN 29 Street, two streets from the National Bank of Rwanda, and the Lokalee booking site lists it and refunds in full if you cancel at least 24 hours before the start.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://lokalee.app/tours/kigali-culinary-half-day-tour-and-cooking-class-with-lunch",
+   "evidence": "Heaven Tours is located at No 5 KN 29 Street in Kigali 2 streets from the National Bank of Rwanda; For a full refund, cancel at least 24 hours before the scheduled departure time.",
+   "note": "Sentence rewritten in precheck (counted as fixed): Old text said it is booked online with refund as Heaven's rule; it is the Lokalee reseller's terms, now named"
+  },
+  {
+   "id": "food-rwanda:184d4adeafd9",
+   "slug": "food-rwanda",
+   "path": "sections[2].paragraphs[0]",
+   "sentence": "Kigali's milk bars, called amata meza or milk zones, sell fresh and fermented milk by the jug; Inyange Industries alone has 76 milk zones in the city, opened as franchises, and one of them serves from 07:00 to 22:00 (a June 2026 newspaper report), and there is a busy independent one facing Kimironko market.",
+   "kind": "time",
+   "verdict": "unverifiable",
+   "source": "https://en.ara.cat/sunday/bars-that-only-serve-milk-healthy-trend-in-kigali_130_5776565.html",
+   "evidence": "Alexis Musoni, 26, works in one of the 76 Inyange milk zones currently in Kigali; 'from seven in the morning until ten at night'; milk bar franchises throughout the city; In front of the popular Kimironko market ... a milk bar",
+   "note": "Newspaper report (June 2026), attributed in the text; inyange.com returned nothing readable. 'Early morning until late evening' narrowed to the one zone's 07:00-22:00"
+  },
+  {
+   "id": "food-rwanda:7896c651b5fd",
+   "slug": "food-rwanda",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Bottled beer means Primus, brewed in Rwanda by Bralirwa, a brewery founded in 1957 and part of the Heineken group since 1971.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.bralirwa.co.rw/",
+   "evidence": "BRALIRWA Plc was established in 1957 and has been part of the HEINEKEN Group since 1971; Primus ... Rwanda's first beer",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:6346b9d33f54",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Missionaries brought coffee to Rwanda in 1904.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/coffee/",
+   "evidence": "Since the introduction of coffee trees to Rwanda by missionaries in 1904",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:a8d8e4defce1",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "Today about 450,000 smallholders grow it, and about 95% of the beans are Bourbon Arabica, with a silky body and notes of lemon, orange blossom and caramel.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/coffee/",
+   "evidence": "About 95% of beans are the high quality Arabica varietal Bourbon, with a silky creamy body and hints of lemon and orange blossom, and caramel in the aftertaste; A patchwork of 450,000 small growers",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:a95738aa8336",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[0]",
+   "sentence": "The cherries ripen from about February to May and are washed, sorted by hand and dried in the sun on raised screens.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/coffee/",
+   "evidence": "usually between February and May; beans are taken to washing stations, where they are sorted by hand, pulped, fermented and graded. They are then dried in the sun on raised screens",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:a4469067014e",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "For a farm visit, Huye Mountain Coffee, 15 minutes from Huye town and about 133 km from Kigali, grows its coffee above 1,800 m and runs guided farm tours every day: a guide walks you through how the beans are planted, grown and processed, and at the end you can buy freshly roasted coffee and crafts by local artisans.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://huyemountaincoffee.com/coffee-tour-experience/",
+   "evidence": "133 KM from Kigali; 15 Min from Huye City; Our professional tour guide takes you through the process used to plant, grow and process the coffee beans; purchase fresh roasted coffee as well as hand-crafts made by local artisans",
+   "note": "Home page https://huyemountaincoffee.com/: 'Cultivated at 1,800+ meters'; 'Farm Tours Daily'"
+  },
+  {
+   "id": "food-rwanda:70e05665aab5",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "Tours are booked by email.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://huyemountaincoffee.com/coffee-tour-experience/",
+   "evidence": "Book Your Tour Today info@huyemountaincoffee.com",
+   "note": "Page offers an email address and Book Now button; the shared-facts line says book by email (W4)"
+  },
+  {
+   "id": "food-rwanda:9d93d8c34b11",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Question Coffee, at KG 8 Avenue in Gishushu, roasts beans from Rwandan cooperatives, several of them women-led: Nyampinga, a women's cooperative in the south whose name means 'beautiful women', and Twongere Umusaruro, a female-driven cooperative whose coffee is the base of its espresso blend.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.questioncoffee.com/now-brewing/",
+   "evidence": "Nyampinga, a name that translates to \"Beautiful Women,\" is a women's cooperative in southern Rwanda; This female-driven co-op ... TUK's coffee is used as the base blender for Question Coffee's best-selling wholesale espresso blend",
+   "note": "Address 'Gishushu - KG8 #8' from https://www.questioncoffee.com/visit/"
+  },
+  {
+   "id": "food-rwanda:0c7ca7f426dc",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Its coffee centre has a café and tasting room (07:00–18:00 on weekdays, 08:00–17:00 at weekends), and a seed-to-cup masterclass, in which you pick cherries in its coffee garden, roast and blend your own coffee, costs USD 70 for foreign visitors.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.questioncoffee.com/visit/",
+   "evidence": "Gishushu - KG8 #8, Kigali, Rwanda Monday-Friday: 7:00 a.m. - 6:00 p.m. Saturday-Sunday: 8:00 a.m. - 5:00 p.m.",
+   "note": "Masterclass: https://www.questioncoffee.com/coffee-tours/masterclass/ 'Guests will pick coffee cherries straight from the trees ... tasting and making your very own coffee blend'; 'Cost: $70 foreigner'"
+  },
+  {
+   "id": "food-rwanda:d0a859b3aacb",
+   "slug": "food-rwanda",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "Tea came later, in 1952, and is now one of Rwanda's largest exports; Rwanda mainly produces black tea.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/tea/",
+   "evidence": "Tea was introduced in Rwanda in 1952 and is now one of the country's largest exports; Rwanda mainly produces black tea",
+   "note": "Sentence rewritten in precheck (counted as fixed): Old text 'mostly black tea from large estates in the hills': the page says mainly black tea; 'large estates in the hills' removed"
+  },
+  {
+   "id": "food-rwanda:ff140bf321a9",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[0]",
+   "sentence": "Mountain Gorilla View Lodge at Kinigi is sold full board or half board on African Spice Safaris' 2026–2027 rate table, with a packed lunch for the trek as an extra.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/mountain-gorilla-view-lodge-volcanoes-national-park-rwanda/",
+   "evidence": "Half Board 325 US Dollars; Full Board 350 US Dollars; * Extra packed lunch",
+   "note": "Ruzizi: https://visitakagera.org/wp-content/uploads/2026/06/RUZIZI-TENTED-LODGE-RACK-RATES-2026-2027.pdf 'Dinner, Breakfast and Lunch'; Munazi: Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf 'Accommodation, all meals, soda & water' (both read via curl+pdftotext)"
+  },
+  {
+   "id": "food-rwanda:c15c6be3e3de",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[1]",
+   "sentence": "The raw potatoes are sold at the Musanze Agri Market, a fruit and vegetable market; no official opening hours are published.",
+   "kind": "time",
+   "verdict": "unverifiable",
+   "source": "https://gorillahighlands.com/musanze-agri-market/",
+   "evidence": "Open daily from 7am to 9pm., the market displays a bounty of fruits and vegetables from across Rwanda",
+   "note": "Only a tour-operator blog describes the market; no official page found. Hours removed from the text (softened to 'no official opening hours are published'); the fruit-and-vegetable description stays unverifiable"
+  },
+  {
+   "id": "food-rwanda:460ce2d24580",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "Red Rocks, a community tourism project at Nkotsi, about 9 km by road south of Musanze's bus park, offers banana-beer making, traditional dance, basket weaving and village visits with local communities.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.redrocksrwanda.com/cultural-activities",
+   "evidence": "Take part in traditional dance, learn the art of basket weaving, discover the craft of banana beer making, and share meaningful moments with local communities",
+   "note": "Sentence rewritten in precheck (counted as fixed): About 9 km: OSRM bus park (29.64157,-1.51169) to Red Rocks (29.6360697,-1.5604384) = 8,925.9 m, south of Musanze. Old text 'songs and dancing while the beer is made' and 'local brewers' came from Lonely Planet, not the project's page; now the page's list"
+  },
+  {
+   "id": "food-rwanda:85bfac56a615",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "Banana beer is alcoholic, so do not drink it the evening before a 07:00 trek briefing.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "you must present yourself for briefing at the RDB Tourism & Conservation offices situated at the prefecture offices in Kinigi at 7:00 AM",
+   "note": "Voice rewrite: caution kept once"
+  },
+  {
+   "id": "food-rwanda:c0d999c7ee87",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[3]",
+   "sentence": "Question Coffee's café at the park office in Kinigi is open only to visitors with a Volcanoes National Park permit, so you can have a cup before your gorilla trek.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.questioncoffee.com/visit/",
+   "evidence": "This park cafe is exclusive for visitors who have permits to Kinigi Volcanoes National Park",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:bae13b4c7530",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[3]",
+   "sentence": "In Nyungwe, the café at Uwinka reception sells food from 07:00 to 17:00, and the Uwinka Guesthouse nearby is a self-catering cottage with a kitchen equipped with pots, pans and crockery.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/uwinka/",
+   "evidence": "The café at Uwinka reception has food available for purchase and is open daily from 7am to 5 pm; The kitchen is equipped with cooking utensils, cutlery, crockery, pots and pans; self-catering cottage",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:0be657ed5ae6",
+   "slug": "food-rwanda",
+   "path": "sections[4].paragraphs[3]",
+   "sentence": "The nearest groceries are in Gisakura, 5 km away.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/uwinka/",
+   "evidence": "Fresh vegetables and basic grocery shopping can be purchased in Gisakura town, 5 km away towards Kamembe",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:f47a269a0fd7",
+   "slug": "food-rwanda",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "| Level | Place and meal | Price |\n| --- | --- | --- |\n| Buffet | Afrika Bite, Kimihurura: the all-you-can-eat buffet, lunch or dinner | about RWF 6,000–7,000 |\n| Café | SipStack, Kimironko: chicken fried rice | RWF 10,000 |\n| Café | SipStack, Kimironko: two goat, beef or chicken brochettes with chips and salad | RWF 12,000 |\n| Drinks | SipStack, Kimironko: mineral water, a bottle of Coca-Cola or Fanta, or a black coffee | RWF 1,500, RWF 2,000 or RWF 2,500 |\n| Experience | Question Coffee, Gishushu: the seed-to-cup masterclass, per foreign visitor | USD 70 |",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "Afrika Bite: Lunch and dinner buffet, all-you-can-eat · approx. 6,000–7,000 RWF per person; SipStack: Chicken Fried Rice 10,000 RWF; 2 brochettes 12,000 RWF; Mineral water 1,500 RWF; Coca Fanta Plastic bottle 2,000 RWF; Brewed Coffee/Black Coffee 2,500 RWF; masterclass $70 foreigner",
+   "note": "SipStack variants (goat/beef/chicken) each listed at 12,000 on the food page"
+  },
+  {
+   "id": "food-rwanda:fe5d2ec290ed",
+   "slug": "food-rwanda",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "At these December 2026 prices, lunch and dinner for two in Kigali come to about RWF 45,000–47,000 (about USD 30–32): the buffet at Afrika Bite at midday, then two brochettes, a soda and a black coffee each at SipStack in the evening.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "Arithmetic: buffet 6,000-7,000 x 2 = 12,000-14,000; each person's evening: 12,000 + 2,000 + 2,500 = 16,500, x 2 = 33,000; total 45,000-47,000 RWF; /1,478.27 = USD 30.4-31.8",
+   "note": "Prices from Afrika Bite and SipStack pages quoted above"
+  },
+  {
+   "id": "food-rwanda:19908b047773",
+   "slug": "food-rwanda",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "Dollar figures are rounded at the National Bank of Rwanda's average rate of 1 December 2026, RWF 1,478 to the dollar.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://fxrates.bnr.rw/currency_history/?currency_name=USD&start_date=01/12/2026&end_date=01/12/2026",
+   "evidence": "\"average_rate\":\"1478.27\",\"post_date\":\"01-Dec-26\"",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:0971649de300",
+   "slug": "food-rwanda",
+   "path": "sections[6].paragraphs[0]",
+   "sentence": "Pay for meals and drinks in Rwandan francs (RWF), in cash or by card where a restaurant accepts it; Visa is more widely taken than Mastercard.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "Expect to pay for local services in cash, in Rwandan francs; A growing number of places accept credit and debit cards, with Visa being more widely accepted than Mastercard",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:730d55cfb2bb",
+   "slug": "food-rwanda",
+   "path": "faqs[1].a",
+   "sentence": "A buffet lunch at Afrika Bite costs about RWF 6,000–7,000 (about USD 4–5) per person, and two goat, beef or chicken brochettes with chips and salad cost RWF 12,000 (about USD 8) at SipStack, a café-restaurant in Kimironko.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.afrikabite.com/",
+   "evidence": "Lunch and dinner buffet, all-you-can-eat · approx. 6,000–7,000 RWF per person; SipStack: 2 Goat Brochette served with Chips and Salad ... 12,000 RWF (SipStack food page: BBQ & Brochettes)",
+   "note": "Lunch is part of the all-you-can-eat 'lunch and dinner buffet'"
+  },
+  {
+   "id": "food-rwanda:6be971d436fe",
+   "slug": "food-rwanda",
+   "path": "faqs[4].a",
+   "sentence": "Huye Mountain Coffee, 15 minutes from Huye, the town you pass through on the way to Nyungwe, runs guided farm tours every day.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://huyemountaincoffee.com/coffee-tour-experience/",
+   "evidence": "15 Min from Huye City; Farm Tours Daily (home page)",
+   "note": "Huye on the way to Nyungwe: park route via Huye (visitnyungwe.org FAQ, per shared facts)"
+  },
+  {
+   "id": "food-rwanda:75db605c651e",
+   "slug": "food-rwanda",
+   "path": "faqs[4].a",
+   "sentence": "In Kigali, Question Coffee's masterclass lets you pick cherries in its coffee garden and roast your own blend for USD 70.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.questioncoffee.com/coffee-tours/masterclass/",
+   "evidence": "Guests will pick coffee cherries straight from the trees ... tasting and making your very own coffee blend; Cost: $70 foreigner",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:22951465b9f0",
+   "slug": "food-rwanda",
+   "path": "food[0].whereToLook",
+   "sentence": "SipStack, a café-restaurant in Kimironko: two goat, beef or chicken brochettes with chips and salad, RWF 12,000.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "2 Goat Brochette served with Chips and Salad ... 12,000 RWF (SipStack food page: BBQ & Brochettes)",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:1c241f4ff59f",
+   "slug": "food-rwanda",
+   "path": "food[1].whereToLook",
+   "sentence": "On the buffet at Afrika Bite, 7 KG 674 St, Kimihurura.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.afrikabite.com/",
+   "evidence": "7 KG 674 St, Kimihurura, Kigali, Rwanda; Isombe",
+   "note": ""
+  },
+  {
+   "id": "food-rwanda:7ef4cfc50ff8",
+   "slug": "food-rwanda",
+   "path": "food[1].mealPlan",
+   "sentence": "Lunch on a Kigali day, between 12:00 and 15:00 from Monday to Saturday.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.afrikabite.com/",
+   "evidence": "Monday – Saturday · Lunch 12:00 – 15:00",
    "note": ""
   }
  ],
