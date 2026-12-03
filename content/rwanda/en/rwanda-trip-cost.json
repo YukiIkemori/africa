@@ -385,7 +385,8 @@
       "Automated URL check: visitakagera.org/ruzizi-tented-lodge returns 403 to the link checker (bot protection); the page was read the same day.",
       "edition_lint flags 'CityBlue' and 'RwandAir' as possible missing spaces: Urban by CityBlue and RwandAir are the official names.",
       "Kigali Genocide Memorial (day 2 of the route) is free to enter; nothing is counted for it.",
-      "Nyungwe prices are from the 2025-2026 scheme, the newest on visitnyungwe.org on 1 December 2026; 2027 lodge rates were not published."
+      "Nyungwe prices are from the 2025-2026 scheme, the newest on visitnyungwe.org on 1 December 2026; 2027 lodge rates were not published.",
+      "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (CityBlue, RwandAir), kept as their owners write them."
     ]
   },
   "photos": [

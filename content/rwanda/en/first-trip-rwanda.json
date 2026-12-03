@@ -338,7 +338,8 @@
    "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording.",
    "Last-score fix (3 Dec): booking order now pays the Akagera lodge and activity, applies for the discount, then buys the USD 1,050 permit (RDB low-season page); season differences 980 / 1,000 from rwanda-trip-cost.",
    "Confirm-score fix (3 Dec): answer box prices the nine-day plan from rwanda-9-days (5,320 / 10,640 low; 5,980 / 11,960 June-Sep) instead of the ten-day per-day figure.",
-   "Confirm2 fix (3 Dec): answer box gives the discount order (lodge and activity, application, then permit) and the nine-day cost by the three rwanda-9-days seasons."
+   "Confirm2 fix (3 Dec): answer box gives the discount order (lodge and activity, application, then permit) and the nine-day cost by the three rwanda-9-days seasons.",
+   "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (MoMo, OpenStreetMap), kept as their owners write them."
   ]
  },
  "photos": [
