@@ -131,3 +131,7 @@
 | nyungwe | final (post-polish) 8.6 (blind) | PASSED |
 | volcanoes-national-park | final (post-polish) 8.6 (blind) | PASSED; Fossey house sentence to fix |
 | gorilla-trekking-rwanda | final (post-polish) 8.8 (blind) | PASSED |
+| musanze | final (post-polish) 8.5 (blind) | PASSED; Day 3 Ruhondo boat wording fixed after |
+| akagera | final (post-polish) 8.6 (blind) | PASSED |
+| kigali | final (post-polish) 8.8 (blind) | PASSED |
+| volcanoes / money / musanze / transport | small factual fixes after final score (Fossey house, MoMo fees, Ruhondo boat, two drive rows) | last blind rescore pending |
