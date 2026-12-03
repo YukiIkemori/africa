@@ -2,7 +2,7 @@
 
 ## Stage
 
-**english-prechecked (2026-12-03), review in progress.** Precheck record below ("English precheck").
+**english-prechecked (2026-12-03); review done up to step 4 (marking), which waits for Yuki** (see "English review"). Precheck record below ("English precheck").
 Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
 acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
 Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
@@ -155,3 +155,35 @@ Branch `claude/lucid-fermat-kh523i` (draft PR #22); `main` was already contained
   (undated Visit Rwanda page); Nyandungu hours (2022 RDB notice); yellow-fever transit (no Rwandan page);
   MoMo registration and an airport ATM (no page); no Kinigi budget lodge or dated Musanze mid-range rate; Bisate and
   Magashi levies; One&Only rate; timings that rest on sunrise or dusk (no official page) are unverifiable.
+
+## English review (2026-12-03) — done up to marking
+
+Acceptor: Claude (same acceptance session as the precheck; every audit, score and closure check used fresh workers).
+Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
+
+- **Audit:** 40-claim recheck (seed 51203) 35/40; 30 `general` 29/30; 10 shared facts identical; blind scores (seed
+  6613) entry 7.5, first-trip 8.0, food 7.0, health-and-safety 8.0, nyungwe 7.0. No scorer found a wrong fact.
+- **Fixes after the audit:** edit passes to the five contracts; deep check of the booking-critical guides (gorilla,
+  Volcanoes, Musanze; transport, rwanda-9-days, trip-cost; rwanda-5-days, Akagera); audit-pattern pass on the other
+  eleven; alignment. Main changes:
+  - caves and Fossey report at 07:00 at the park headquarters at Kinigi (RDB's cave page: "Park Headquarters in Musanze");
+  - the low-season permit is bought through RDB's discount service with the lodge receipt (no separate "apply" step),
+    one per person per three days / two nights; every reschedule costs 20%, within 7 days only with RDB's approval;
+  - **rwanda-9-days totals corrected** (Kigali meals were USD 50 against named meals of RWF 38,000 = USD 26):
+    low 10,600 / 5,300 (was 10,640 / 5,320), October 11,600 / 5,800, 15 Dec–Feb 10,940 / 5,470, June–Sep
+    11,920 / 5,960, with flights 11,900–12,600; first-trip follows; day 4 is about six and a half hours;
+  - nyungwe all-in USD 2,370 / 2,550 for two, no errands west of Uwinka; entry, food and health voice passes;
+  - one photo near Rubengera (Lake Kivu side) replaced by Huye cathedral.
+- **Closure by checklist:** first-trip, health-and-safety and nyungwe passed; entry (duplicate paragraphs) and food
+  (gap sentence for the Kigali dishes) were closed by the acceptor afterwards. Open, stated as plain gaps or logged:
+  Rusumo not named (no page names it as the Tanzania crossing), akabanga, Primus and milk-bar prices, zipline start,
+  Mayebe distance, chimp health rules, driving side and Kigali ride-hailing (no official page), SIM purchase steps,
+  operator-licence check, evacuation price, MoMo registration, Musanze mid-range and Kinigi budget rates, Bisate and
+  Magashi levies, Uwinka café payment, Kwita Izina access, Hobe and Film Festival dates, Uganda/DRC alternatives.
+- **Region map** built from `docs/research/area-maps/regions-rwanda.json` (first-trip, best-time, where-to-stay;
+  preview checked: Lake Kivu side in no area). Area names need the 14 languages at translation.
+- **Checks:** `claims.py check` 0 problems (1,614 claims: ok 1,396, general 187, unverifiable 31); article_check
+  only the factCheckedOn error; edition_lint 0 errors; unit tests OK; build 150 pages, 0 indexable; validate fails
+  only on the three region maps ("no published guide") until the guides are marked reviewed.
+- **Not done (waits for Yuki):** step 4 — setting `review.status: "published"`, `factCheckedOn`, `photosApprovedOn`,
+  `offersCheckedOn` and the registry status. The country stays `hidden`; `site/country-policy.json` untouched.
