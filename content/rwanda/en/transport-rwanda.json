@@ -1,420 +1,420 @@
 {
- "slug": "transport-rwanda",
- "kind": "planning",
- "region": "",
- "name": "Getting around Rwanda",
- "title": "Getting around Rwanda: driver-guides, hire cars, buses and the airport",
- "description": "A driver-guide with a 4x4, a hire car or the intercity buses for Kigali, the gorillas, Akagera and Nyungwe: distances, fares, driving rules and airport taxis.",
- "intro": "Rwanda has no railway, so a trip to the gorillas, Akagera and Nyungwe is a road trip, with helicopter charters for those short of time. The roads are good and the distances short: the gorilla park office at Kinigi is about 105 km from Kigali city centre, and Ruzizi Tented Lodge on Lake Ihema, in Akagera, about 109 km. What changes the trip is who drives. A driver-guide with a 4x4 suits the parks, a hire car costs less but leaves the early starts and the park tracks to you, and public buses stop at the towns.",
- "answer": "For the parks, hire a driver-guide with a 4x4 from a licensed operator, at about **USD 350 a day** (Visit Rwanda's 2024 package prices). Self-drive costs less, from USD 60 a day for a RAV4 at Rwanda Car Rental in Kigali, but needs an International Driving Permit and daylight driving. Ritco runs buses from Kigali's Nyabugogo station to Musanze (**RWF 3,821**), and Ritco and Horizon Express to Huye (RWF 5,068); buses stop at the towns, so inside the parks you need your own vehicle. From the airport, a taxi from the airport ranks costs about **RWF 9,200** on RURA's 2019 tariff for the 12 km into the centre, or book a transfer for about USD 60 per vehicle (Visit Rwanda's 2024 package price).",
- "duration": "Half a day to the gorillas or Akagera; most of a day to Nyungwe",
- "base": "Kigali International Airport (KGL) and Nyabugogo bus station in Kigali",
- "season": "Rain from February to May and September to December can damage roads with landslides; on the last Saturday of each month most services stop from 07:00 to 11:00.",
- "searchIntent": "How to get around Rwanda: driver-guide and 4x4 costs, self-drive rules and hire rates, buses from Kigali to Musanze and Huye, airport taxis, moto-taxis, helicopter transfers and drive times to the parks.",
- "keywords": [
-  "getting around Rwanda",
-  "Rwanda driver guide cost",
-  "self drive Rwanda",
-  "Kigali to Musanze bus",
-  "Kigali airport to city",
-  "Rwanda car hire"
- ],
- "province": "Rwanda",
- "airport": {
-  "iata": "KGL",
-  "name": "Kigali International Airport",
-  "address": "Kigali International Airport, Kanombe, Kigali, Rwanda"
- },
- "sections": [
-  {
-   "title": "Who drives: the options side by side",
-   "paragraphs": [
-    "The parks set the choice. Volcanoes National Park expects you at its Kinigi office at 07:00, and Akagera is toured in your own vehicle or one of the park's. The table compares the four ways visitors move.",
-    "| Option | Best for | Example | What it costs |\n| --- | --- | --- | --- |\n| Driver-guide with a 4x4 | The full circuit, first-time visitors | Kigali to Kinigi, Akagera and Nyungwe | About USD 350 a day (Visit Rwanda's 2024 package prices) |\n| Hire car, self-drive | Confident drivers, Akagera game drives | Toyota RAV4 or Land Cruiser from Kigali | From USD 60 a day (RAV4) or USD 100 (Land Cruiser) at Rwanda Car Rental, plus fuel |\n| Intercity bus | Towns: Musanze, Huye, Kayonza | Nyabugogo to Musanze | RWF 3,821 (regulated fare) |\n| Helicopter charter | A short trip with little time | Kigali to Akagera in 25 minutes | USD 3,360 one way, USD 7,500 to the volcanoes and back, USD 11,400 to Nyungwe and back (2024 package prices) |",
-    "Most visitors combine them: a driver-guide for the parks, and a taxi or a walk in Kigali. The [first-trip guide](rwanda/first-trip-rwanda) shows how the nights fall on a five-day and a nine-day trip."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "transport-rwanda",
+  "kind": "planning",
+  "region": "",
+  "name": "Getting around Rwanda",
+  "title": "Getting around Rwanda: driver-guides, hire cars, buses and the airport",
+  "description": "A driver-guide with a 4x4, a hire car or the intercity buses for Kigali, the gorillas, Akagera and Nyungwe: distances, fares, driving rules and airport taxis.",
+  "intro": "Rwanda has no railway, so a trip to the gorillas, Akagera and Nyungwe is a road trip, with helicopter charters for those short of time. The roads are good and the distances short: the gorilla park office at Kinigi is about 105 km from Kigali city centre, and Ruzizi Tented Lodge on Lake Ihema, in Akagera, about 109 km. What changes the trip is who drives. A driver-guide with a 4x4 suits the parks, a hire car costs less but leaves the early starts and the park tracks to you, and public buses stop at the towns.",
+  "answer": "For the parks, hire a driver-guide with a 4x4 from a licensed operator, at about **USD 350 a day** (Visit Rwanda's 2024 package prices). Self-drive costs less, from USD 60 a day for a RAV4 at Rwanda Car Rental in Kigali, but needs an International Driving Permit and daylight driving. Ritco runs buses from Kigali's Nyabugogo station to Musanze (**RWF 3,821**), and Ritco and Horizon Express to Huye (RWF 5,068); buses stop at the towns, so inside the parks you need your own vehicle. From the airport, a taxi from the airport ranks costs about **RWF 9,200** on RURA's 2019 tariff for the 12 km into the centre, or book a transfer for about USD 60 per vehicle (Visit Rwanda's 2024 package price).",
+  "duration": "Half a day to the gorillas or Akagera; most of a day to Nyungwe",
+  "base": "Kigali International Airport (KGL) and Nyabugogo bus station in Kigali",
+  "season": "Rain from February to May and September to December can damage roads with landslides; on the last Saturday of each month most services stop from 07:00 to 11:00.",
+  "searchIntent": "How to get around Rwanda: driver-guide and 4x4 costs, self-drive rules and hire rates, buses from Kigali to Musanze and Huye, airport taxis, moto-taxis, helicopter transfers and drive times to the parks.",
+  "keywords": [
+    "getting around Rwanda",
+    "Rwanda driver guide cost",
+    "self drive Rwanda",
+    "Kigali to Musanze bus",
+    "Kigali airport to city",
+    "Rwanda car hire"
+  ],
+  "province": "Rwanda",
+  "airport": {
+    "iata": "KGL",
+    "name": "Kigali International Airport",
+    "address": "Kigali International Airport, Kanombe, Kigali, Rwanda"
   },
-  {
-   "title": "Kigali International Airport and the ride into town",
-   "paragraphs": [
-    "Kigali International Airport (KGL) is where RwandAir, the national airline, is based; it flies to London and Brussels on Airbus A330s and to Doha, and has a codeshare agreement with Qatar Airways. The airport lies about 12 km by road east of the city centre and 13 km from the Kigali Genocide Memorial.",
-    "Rwanda Airports Company lists two airport taxi services, both at the ranks outside the arrivals gate at any hour: the sky-blue cars of ATAK and the cars of Move, Volkswagen's mobility service. RURA's 2019 taxi tariff sets fares by distance: RWF 1,500 for the first kilometre and RWF 700 for each further kilometre up to 30 km, so the 12 km to the city centre comes to about RWF 9,200, plus RWF 1,500 for every 15 minutes of waiting after the first 15. A private airport-to-hotel transfer booked ahead costs about **USD 60 per vehicle** one way (Visit Rwanda's 2024 package prices). Do not photograph the airport.",
-    "On the last Saturday of each month, Umuganda, the national morning of community work, closes most services from 07:00 to 11:00. If your flight lands that morning, book the pickup in advance rather than counting on a taxi, and do not plan to leave Kigali for the parks until late morning."
-   ],
-   "asOf": "2026-12-01"
+  "sections": [
+    {
+      "title": "Who drives: the options side by side",
+      "paragraphs": [
+        "The parks set the choice. Volcanoes National Park expects you at its Kinigi office at 07:00, and Akagera is toured in your own vehicle or one of the park's. The table compares the four ways visitors move.",
+        "| Option | Best for | Example | What it costs |\n| --- | --- | --- | --- |\n| Driver-guide with a 4x4 | The full circuit, first-time visitors | Kigali to Kinigi, Akagera and Nyungwe | About USD 350 a day (Visit Rwanda's 2024 package prices) |\n| Hire car, self-drive | Confident drivers, Akagera game drives | Toyota RAV4 or Land Cruiser from Kigali | From USD 60 a day (RAV4) or USD 100 (Land Cruiser) at Rwanda Car Rental, plus fuel |\n| Intercity bus | Towns: Musanze, Huye, Kayonza | Nyabugogo to Musanze | RWF 3,821 (regulated fare) |\n| Helicopter charter | A short trip with little time | Kigali to Akagera in 25 minutes | USD 3,360 one way, USD 7,500 to the volcanoes and back, USD 11,400 to Nyungwe and back (2024 package prices) |",
+        "Most visitors combine them: a driver-guide for the parks, and a taxi or a walk in Kigali. The [first-trip guide](rwanda/first-trip-rwanda) shows how the nights fall on a five-day and a nine-day trip."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Kigali International Airport and the ride into town",
+      "paragraphs": [
+        "Kigali International Airport (KGL) is where RwandAir, the national airline, is based; it flies to London and Brussels on Airbus A330s and to Doha, and has a codeshare agreement with Qatar Airways. The airport lies about 12 km by road east of the city centre and 13 km from the Kigali Genocide Memorial.",
+        "Rwanda Airports Company lists two airport taxi services, both at the ranks outside the arrivals gate at any hour: the sky-blue cars of ATAK and the cars of Move, Volkswagen's mobility service. RURA's 2019 taxi tariff sets fares by distance: RWF 1,500 for the first kilometre and RWF 700 for each further kilometre up to 30 km, so the 12 km to the city centre comes to about RWF 9,200, plus RWF 1,500 for every 15 minutes of waiting after the first 15. A private airport-to-hotel transfer booked ahead costs about **USD 60 per vehicle** one way (Visit Rwanda's 2024 package prices). Do not photograph the airport.",
+        "On the last Saturday of each month, Umuganda, the national morning of community work, closes most services from 07:00 to 11:00. If your flight lands that morning, book the pickup in advance rather than counting on a taxi, and do not plan to leave Kigali for the parks until late morning."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Distances and drive times to the parks",
+      "paragraphs": [
+        "Distances are short and the main roads from Kigali to the towns are good, though landslides can damage them in the rainy seasons.",
+        "| Route | Distance | Time on the road |\n| --- | --- | --- |\n| Kigali city centre to Musanze | about 92 km (about 90 km from Nyabugogo bus station) | about 90 minutes of driving |\n| Musanze to the park office at Kinigi | 13 km | about 20 minutes of driving |\n| Kigali city centre to the park office at Kinigi | about 105 km | plan about 2 hours 30 minutes |\n| Kigali airport to the park office at Kinigi | about 117 km | plan about 3 hours |\n| Kigali city centre to Ruzizi Tented Lodge, Akagera (Lake Ihema, about 6 km inside the south gate) | about 109 km | 2 hours to 2 hours 30 minutes |\n| Kigali to the Uwinka Visitor Centre, Nyungwe, via Muhanga and Huye | about 213 km | 5 to 6 hours |\n| Ruzizi Tented Lodge, Akagera, to Kinigi, through Kigali | about 216 km | about 4 hours 30 minutes to 5 hours of driving; about 6 hours 30 minutes door to door with a lunch stop |\n| Kinigi to Munazi Lodge, Nyungwe, through Kigali and Huye | about 310 km | about 7 hours 30 minutes to 8 hours 30 minutes of driving; plan about 10 hours 30 minutes door to door with stops |",
+        "The short legs are driving times. For the trek, plan on the two and a half hours that Visit Rwanda's 2024 packages allow from Kigali to Kinigi; from the airport, add the 12 km across the city, about 20 minutes more.",
+        "Reach Nyungwe from the east, through Muhanga and Huye, and stay on the eastern side of the park, at Uwinka, Kitabi or Munazi Lodge by the Pindura junction, rather than taking the Lake Kivu road. The Kigali–Rusizi highway crosses the forest, and Munazi Lodge lies 1.2 km off it, up a two-track road from the Pindura junction. Nyungwe's chimpanzee tracking starts early, at 05:30, and Germany advises driving inland by day only, so our [nine-day itinerary](rwanda/rwanda-9-days) uses the park's daytime walks instead. The UK advises against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, including the Lake Kivu islands and Kamembe Airport; Canada asks for a high degree of caution between the NR11 and NR2 roads and the border, including Gisenyi; and Germany advises against non-essential travel to the border regions with the DRC. For lake time, use Burera and Ruhondo near Musanze or Ihema in Akagera rather than Lake Kivu.",
+        "The road from Akagera to the volcanoes runs through Kigali, so that leg is a travel day, not a morning, and the volcanoes to Nyungwe, about 310 km back through Kigali and on through Huye, is the longest leg of the circuit. The nine-day itinerary gives each of these drives its own day: it leaves Ruzizi at about 09:30 and reaches Kinigi by about 16:00, and leaves Kinigi at 06:00 to reach Munazi by about 16:30."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Driver-guides and 4x4s",
+      "paragraphs": [
+        "A driver-guide drives you in the operator's 4x4 (five or seven seats) for the whole trip and guides you along the way. Book through a licensed operator or tour guide; the same operators can buy your gorilla permits.",
+        "A 4x4 with driver-guide costs about USD 350 a day (Visit Rwanda's 2024 package prices; see the table). On a multi-day trip, budget about USD 40 a day more for the driver's allowance and accommodation, which Rwanda Car Rental charges for its drivers: on the nine-day route, 8 × USD 350 and 8 × USD 40 come to about USD 3,120, shared by everyone in the vehicle. A car with a driver but no guiding costs less at Rwanda Car Rental in Remera: the car hire described below plus that USD 40 allowance, from about USD 100 a day with a four-door Toyota RAV4 or USD 140 with a Land Cruiser TZ, plus fuel.",
+        "Tipping is in cash and up to you; about USD 10 a day is a rough guide for a professional guide or driver."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Hiring a car and driving yourself",
+      "paragraphs": [
+        "Self-drive suits Akagera, where you can tour the park in your own vehicle with an optional park guide (USD 25 for half a day, USD 40 for a full day). International visitors pay USD 100 to enter for one day or night, and the car pays USD 10 if it is registered in Rwanda, USD 40 if registered abroad. Rwanda Car Rental, on the airport road in Remera, lists a four-door Toyota RAV4 at USD 60 a day in the low season and USD 65 in the high season, and a Land Cruiser TZ at USD 100, with comprehensive insurance, unlimited mileage and 24-hour roadside assistance included. Akagera asks for a 4x4 or a high-clearance vehicle and recommends a 4x4 in the wet season, so book the Land Cruiser for the rains. Fuel is extra: RURA's maximum pump prices, in force from 4 April 2026, are RWF 2,303 a litre for petrol and RWF 2,205 for diesel.",
+        "You need an International Driving Permit together with your national licence; British drivers need the 1949 version, which can only be bought in the UK. Third-party insurance is compulsory. Main roads are good, but most other roads are unpaved, poorly lit and shared with livestock, so drive outside towns only by day.",
+        "Expect roadblocks: stop at every checkpoint, even if it looks unattended, show your documents and let the police search the car if they ask. Speed cameras cover the main roads. Official motorcades have priority over everyone, pedestrians included; pull over to the right-hand edge of the road and wait until the whole convoy has passed. Drink-driving brings heavy fines, a driving ban and jail."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Buses between towns",
+      "paragraphs": [
+        "Intercity buses and minibuses leave Nyabugogo, Kigali's main bus station, for every province. Ritco runs direct services from Nyabugogo to Musanze, Huye and Kitabi, and from Huye to Kitabi; Horizon Express covers the Southern Province from Kigali, with departures from 04:30 to 22:20 every day. Fares are set by the Rwanda Utilities Regulatory Authority (RURA). Ritco seats can be reserved in its app or by phone, and more than 60 percent of intercity bus operators take the Tap&Go card.",
+        "| Route | Regulated fare (from 6 April 2026) |\n| --- | --- |\n| Nyabugogo to Musanze | RWF 3,821 |\n| Musanze to Kinigi | RWF 436 |\n| Nyabugogo to Kayonza | RWF 3,129 |\n| Nyabugogo to Huye | RWF 5,068 |\n| Huye to Kitabi | RWF 2,495 |\n| Huye to Pindura | RWF 3,901 |",
+        "The bus gets you to the towns, not into the parks. For the gorillas, take the bus to Musanze, about 90 km from Nyabugogo: the drive takes about 90 minutes. If you go on to sleep at Kinigi the day before, the regulated fare for the last 13 km from Musanze is RWF 436. On trek day the bus is no help: you report at Kinigi at 07:00, and after the briefing you drive on to the start of the trail by vehicle. Hire one in Musanze town for the morning; no price list is published, so agree the fee, including the wait during the trek, before setting off. Towards Akagera, buses from Nyabugogo reach Kayonza (RWF 3,129) and go on to Kabarondo, 24 km from the south gate, with reception 3 km further in. From Kabarondo, irregular minibuses run only as far as the last town before the gate, and moto-taxis, which do reach it, may not enter the park; without your own vehicle the only way in is a park game drive collected from the entrance (USD 200 per vehicle for half a day). Buses from Huye reach Kitabi, and RURA sets a fare to the Pindura junction by Munazi Lodge; the park's visitor centres are spread along the main road, so a vehicle is the practical way to reach the trails. Use licensed bus companies only, settle the fare before boarding a minibus, and avoid public transport at night."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "In Kigali: buses, taxis and moto-taxis",
+      "paragraphs": [
+        "Kigali's city buses take no cash: you pay with a Tap&Go smart card, and fares are set by distance, from RWF 237 for up to 2 km to RWF 504 for 10 km. AC Mobility, which runs Tap&Go, has more than 1,000 registered agents, and its app tops up the card. Taxis work in Kigali and the larger towns, on the same distance tariff as the airport run: a 5 km ride comes to about RWF 4,300. On the first and third Sunday of the month Kigali holds car-free mornings from 07:00 to 10:00, so plan a Sunday-morning taxi or airport run around them.",
+        "Moto-taxis, motorbikes that carry one passenger, are common in every town, but they are accident-prone and travel insurance may not cover them. Take a car taxi instead, by day and by night, and in the evening book it through your hotel."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Helicopters and domestic flights",
+      "paragraphs": [
+        "For a short trip, Akagera Aviation flies helicopter charters to Akagera, Volcanoes and Nyungwe. The flights take about 25 minutes to Akagera, 30 minutes to the volcanoes and 45 minutes to Nyungwe. The prices in the table are the helicopter legs of published packages: USD 3,360 for an Akagera day trip that flies out and drives back, USD 7,500 to the volcanoes and back, and USD 11,400 for a two-day Nyungwe trip that flies both ways. Kamembe Airport has scheduled flights but lies inside the UK's advisory zone by the DR Congo border described above, so the parks are reached by road or by helicopter."
+      ],
+      "asOf": "2026-12-01"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I get from Kigali airport to the city?",
+      "a": "Take an airport taxi from the ranks outside arrivals, at any hour: on RURA's 2019 tariff the 12 km to the city centre costs about RWF 9,200. A private transfer booked ahead costs about USD 60 per vehicle (Visit Rwanda 2024 package price)."
+    },
+    {
+      "q": "How much is a driver-guide in Rwanda?",
+      "a": "About USD 350 a day (Visit Rwanda's 2024 package prices) for a 4x4 with driver-guide, plus about USD 40 a day for the driver's allowance and accommodation on a multi-day trip (Rwanda Car Rental's charge)."
+    },
+    {
+      "q": "Can I take a bus to see the gorillas?",
+      "a": "To Musanze, yes: the bus from Nyabugogo costs RWF 3,821; the drive is about 90 km and about 90 minutes. For trek day you need a vehicle from Musanze, because after the 07:00 briefing at Kinigi you drive on to the trailhead."
+    },
+    {
+      "q": "Can I drive myself in Rwanda?",
+      "a": "Yes, with an International Driving Permit and your national licence, and third-party insurance. Stop at every roadblock and pull over for official motorcades."
+    },
+    {
+      "q": "Are moto-taxis safe in Rwanda?",
+      "a": "They are common but accident-prone, and travel insurance may not cover them. A car taxi is the safer choice, day and night."
+    },
+    {
+      "q": "How long is the drive from Kigali to Nyungwe?",
+      "a": "About 213 km to the Uwinka Visitor Centre, five to six hours by road through Muhanga and Huye."
+    }
+  ],
+  "related": [
+    "first-trip-rwanda",
+    "rwanda-9-days",
+    "akagera",
+    "volcanoes-national-park",
+    "nyungwe",
+    "health-and-safety-rwanda"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-03",
+  "sources": [
+    {
+      "label": "Visit Rwanda · Getting around",
+      "url": "https://visitrwanda.com/facts/getting-around/",
+      "supports": "Well-surfaced roads between major towns, car the most convenient way to travel; tour operators arrange vehicles with driver, agencies rent cars and 4x4s; taxis in larger towns; travel insurance may not cover motorbike taxis; no rail services, shared minibuses the most popular public transport; Kigali buses use the Tap&Go smart card; Akagera Aviation provides helicopter transfers.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Visit Rwanda · Priced packages (PDF, March 2024)",
+      "url": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+      "supports": "4x4 (5 and 7 seats) with driver USD 350; airport–hotel transfer USD 60 per vehicle one way; road transfer 2 hours 30 minutes Kigali–Akagera and Kigali–Volcanoes, 6 hours Kigali–Nyungwe; gorilla day: briefing at the head office, then drive to the start of the trail 07:10–07:20; helicopter transfers: Akagera day trip USD 3,360 (about 25 minutes out, road back), Volcanoes USD 7,500 to and fro (30 minutes), Nyungwe two-day trip USD 11,400 (45 minutes, helicopter both ways).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Visit Rwanda · RwandAir",
+      "url": "https://visitrwanda.com/facts/rwandair/",
+      "supports": "RwandAir based at Kigali International Airport; London and Brussels flights on Airbus A330; Doha among the latest routes; codeshare with Qatar Airways; Kamembe also has scheduled flights.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Visit Rwanda · Gorilla tracking",
+      "url": "https://visitrwanda.com/interests/gorilla-tracking/",
+      "supports": "Book through licensed operators and tour guides; visitors gather at the Kinigi headquarters at 07:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Visit Rwanda · Primate tracking",
+      "url": "https://visitrwanda.com/interests/primate-tracking/",
+      "supports": "Chimpanzee tracking in Nyungwe starts early, at 5.30am.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Visit Rwanda · Money",
+      "url": "https://visitrwanda.com/facts/money/",
+      "supports": "Tipping discretionary and in cash; rough guide USD 10 per day for professional guides and drivers.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Rwanda Airports Company · Airport transport",
+      "url": "https://www.rac.co.rw/stores-and-duty-free-shops",
+      "supports": "Airport taxis available 24/7 at the ranks outside the arrival gate: ATAK (sky-blue taxis) and Volkswagen Mobility Solutions (Move).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Rwanda Development Board · Mountain gorilla tracking",
+      "url": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
+      "supports": "Musanze is a 90-minute drive from Kigali; private car or public minibus to Musanze, vehicles can be hired in Musanze town to reach Kinigi; briefing at 07:00 at the RDB office in Kinigi.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Akagera National Park · Home",
+      "url": "https://visitakagera.org/",
+      "supports": "Akagera two hours' drive (110 km) from Kigali, on the Tanzanian border; Lake Ihema in the south; 4x4 vehicles recommended in the wet season.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Akagera Management Company · Pricing 2026–2027 (PDF)",
+      "url": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+      "supports": "International visitor entry USD 100 for one day or night; Entry fee doubles as the self-drive permit; vehicle fee USD 10 Rwandan/EAC-registered, USD 40 foreign-registered; guide for a self-drive game drive USD 25 half day, USD 40 full day. Park-run game drive USD 200 per vehicle for half a day (up to 7 people).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Nyungwe National Park · Frequently asked questions (PDF)",
+      "url": "https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf",
+      "supports": "Kigali to the Uwinka Visitor Centre 213 km, five to six hours by road.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Kigali city centre to Musanze bus park",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;29.64157,-1.51169?overview=false",
+      "supports": "About 92 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Kigali airport to Kigali city centre",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;30.05934,-1.94383?overview=false",
+      "supports": "About 12 km and 17 minutes' driving time by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "OSRM · Kigali city centre to Ruzizi Tented Lodge, Akagera",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;30.71707,-1.90655?overview=false",
+      "supports": "About 109 km by road (108.7, OpenStreetMap data).",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "OSRM · Kigali airport to the Kigali Genocide Memorial",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;30.06026,-1.9317?overview=false",
+      "supports": "About 14 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Ruzizi Tented Lodge, Akagera, to Kinigi",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.71707,-1.90655;29.55599,-1.42818?overview=false",
+      "supports": "About 216 km by road, through Kigali (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "RURA · Intercity public transport tariff from 6 April 2026 (PDF)",
+      "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/INTERCITY_PUBLIC_TRANSPORT_TARIFF_2026.pdf",
+      "supports": "Nyabugogo–Musanze RWF 3,821; Musanze–Kinigi RWF 436; Nyabugogo–Kayonza RWF 3,129; Nyabugogo–Huye RWF 5,068; Huye–Kitabi RWF 2,495; Huye–Pindura RWF 3,901.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ritco · Routes",
+      "url": "https://www.ritco.rw/routes",
+      "supports": "Direct services from Nyabugogo to Musanze, Huye and Kitabi, and from Huye to Kitabi; seats reserved in the RITCO app or by phone.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Horizon Express · Home",
+      "url": "https://horizonexpress.rw/",
+      "supports": "Southern Province services from Kigali, 04:30 to 22:20 Monday to Sunday; Kigali–Huye RWF 5,068.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "AC Mobility · Tap&Go",
+      "url": "https://www.acgroup.rw/",
+      "supports": "Tap&Go cashless fare system on Kigali's public transport and used by more than 60 percent of intercity bus operators; more than 1,000 registered agents; the Tap&Go app tops up the card balance.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Rwanda Car Rental · Rates",
+      "url": "https://www.rwandacarrental.com/rates.html",
+      "supports": "Toyota RAV4 4 doors (4 pax) USD 60 low season, USD 65 high season; Toyota Land Cruiser TZ (5 pax) USD 100 high and low season; drivers carry an extra charge of USD 40 for the driver's allowance and accommodation; rates include comprehensive car insurance and unlimited mileage; 24/7 roadside assistance.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Rwanda Car Rental · Home",
+      "url": "https://www.rwandacarrental.com/",
+      "supports": "Office on the Kigali Airport Road (KN 5), Remera.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Akagera Aviation · Home",
+      "url": "https://www.akageraaviation.com/",
+      "supports": "Rwanda-based helicopter charters to Akagera, Nyungwe and Volcanoes national parks.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO · Rwanda safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+      "supports": "1949 International Driving Permit plus UK licence, IDP only available in the UK; roads from Kigali to major towns good but can be damaged by landslides in the rains; roads outside towns unlit after dark; shared taxis and motorbike taxis very vulnerable to accidents; Umuganda on the last Saturday of each month, most services closed 07:00–11:00; rainy seasons February–May and September–December; Kigali car-free mornings 07:00–10:00 on the first and third Sunday of the month.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UK FCDO · Rwanda warnings and insurance",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance",
+      "supports": "Advice against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, including the Rwandan islands in Lake Kivu and Kamembe Airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · Rwanda travel advice",
+      "url": "https://travel.gc.ca/destinations/rwanda",
+      "supports": "Main roads good, most other roads unpaved, poor lighting and stray livestock; speed cameras on all main roads; roadblocks common, ID checks and searches, do not pass a checkpoint without stopping; ask about roadside assistance when renting; International Driving Permit required; third-party insurance required; use only licensed bus and taxi companies, confirm the fare first, no public transport at night. High degree of caution between roads NR11 and NR2 and the DRC border, including Gisenyi, and within 10 km of the land border in Rusizi District.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswärtiges Amt · Ruanda: Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+      "supports": "Drive in the interior only by day; official motorcades have priority over all road users, who must stop at the right-hand edge until the convoy has passed; International Driving Permit valid only with the national licence; drink-driving brings heavy fines, a driving ban and jail; no photography of Kigali airport; advice against non-essential travel to the border regions with the DR Congo.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "France Diplomatie · Rwanda, sécurité",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-securite",
+      "supports": "Prefer car taxis to moto-taxis, by day and by night; avoid driving at night outside Kigali.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Visit Rwanda · Musanze",
+      "url": "https://visitrwanda.com/destinations/musanze/",
+      "supports": "Musanze a convenient base for gorilla tracking, with the Kinigi headquarters 13 km away.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Kigali airport to Volcanoes National Park headquarters",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;29.59528,-1.43165?overview=false",
+      "supports": "About 117 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Kigali city centre to Volcanoes National Park headquarters",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;29.59528,-1.43165?overview=false",
+      "supports": "About 105 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "RURA · Taxi cab fares (public announcement)",
+      "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Annoncement_fare__for_Tax_cabs__1_.pdf",
+      "supports": "Taxi cab fares from 15 June 2019, listed on RURA's tariffs page: RWF 1,500 for the first kilometre; RWF 700 per kilometre from 1 to 30 km; RWF 500 per kilometre beyond 30 km; 15 minutes' free waiting, then RWF 1,500 per 15 minutes.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "RURA · Pump prices and public transport tariffs (communiqué, 3 April 2026)",
+      "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Applicaple_pump_prices_and_Public_Transport_tariffs.pdf",
+      "supports": "From 4 April 2026, maximum retail prices including VAT: petrol RWF 2,303 a litre, diesel RWF 2,205 a litre.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Munazi Lodge (Nyungwe National Park)",
+      "url": "https://visitnyungwe.org/munazi-lodge/",
+      "supports": "Munazi Lodge 1.2 km off the Kigali–Rusizi highway near Pindura; the park is reached by a two-track road from Pindura junction.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Musanze bus park to Volcanoes National Park headquarters",
+      "url": "https://router.project-osrm.org/route/v1/driving/29.64157,-1.51169;29.59528,-1.43165?overview=false",
+      "supports": "About 16 minutes' driving time (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Volcanoes National Park headquarters to Huye",
+      "url": "https://router.project-osrm.org/route/v1/driving/29.59528,-1.43165;29.74015,-2.60534?overview=false",
+      "supports": "About 220 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM · Huye to the Uwinka Visitor Centre, Nyungwe",
+      "url": "https://router.project-osrm.org/route/v1/driving/29.74015,-2.60534;29.20015,-2.47873?overview=false",
+      "supports": "About 91 km by road (OpenStreetMap data).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Akagera National Park · Frequently asked questions (PDF, July 2026)",
+      "url": "https://visitakagera.org/wp-content/uploads/2026/07/FAQ_Akagera-NP_compressed.pdf",
+      "supports": "About 110 km and 2 to 2.5 hours from Kigali via Rwamagana, Kayonza and Kabarondo; Kabarondo to the entrance gate 24 km, park reception 3 km further; buses from Kigali as far as Kabarondo; minibuses irregular and only as far as the last town before the park entrance; moto-taxis not allowed in the park; without a vehicle the only option is a park game drive collected from the entrance; self-drivers need a 4x4 or high ground clearance vehicle.",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "RURA · City of Kigali public transport tariff, April 2026 (PDF)",
+      "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/City_of_Kigali_Public_Transport_tariff_April_2026.pdf",
+      "supports": "Distance-based city bus fares: RWF 237 for 1-2 km, RWF 504 for 10 km.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Nyungwe National Park · Uwinka",
+      "url": "https://visitnyungwe.org/uwinka/",
+      "supports": "Uwinka can be reached via Huye, a 5-hour drive, or a 1.5-hour drive from Kamembe.",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "Nyungwe National Park · Day visitors",
+      "url": "https://visitnyungwe.org/day-visitors/",
+      "supports": "Visitor centres dotted through the park, open 7am to 5pm, situated along the main road.",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "label": "OSRM · Nyabugogo bus station to Musanze bus park",
+      "url": "https://router.project-osrm.org/route/v1/driving/30.04450,-1.93920;29.64157,-1.51169?overview=false",
+      "supports": "About 92 km by road (92.0, OpenStreetMap data); Nyabugogo at 30.0445,-1.9392.",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Round 3 (2 Dec): drive table rebuilt so times add up: Kigali centre-Kinigi 2 h-2 h 30 (RDB 90 min to Musanze + about 20 min; Visit Rwanda 2 h 30); Akagera-Kinigi 4-5 h and Kinigi-Uwinka 7-8 h 30 are sums of the sourced legs; Huye folded into the Nyungwe row because no page gives a Kigali-Huye time (OSRM's 92 min understates: its Kigali-Musanze is 73 min vs RDB 90).",
+      "Musanze-Kinigi 13 km (Visit Rwanda Musanze page); 20 minutes rests on OSRM (16 min). Kigali points named: city centre (Kigali City Tower), Nyabugogo (bus), KGL (117 km).",
+      "Kinigi-Uwinka about 310 km via Kigali and Huye (OSRM 220 + 91); OSRM's shorter route uses the Lake Kivu road and is not used.",
+      "Taxi fares from RURA's taxi tariff (announcement of 10 June 2019, in force 15 June 2019, still the taxi document on rura.rw/publications/tariffs); city bus fares from RURA's City of Kigali tariff of April 2026; fuel caps from RURA's communiqué of 3 April 2026. All RURA PDFs are scans read as page images.",
+      "Akagera access (Kabarondo, minibuses, moto-taxis barred, park drive from the entrance, 4x4 or high clearance) read in the park FAQ PDF of July 2026 with pdftotext; 'recommended in the wet season' read on visitakagera.org with readpage.",
+      "Gaps: no published price for a day vehicle in Musanze (the guide says prices are agreed locally); no Ritco timetable, frequency or Kigali-Musanze bus time; Volcano Express site unreachable, so no second Musanze operator is named; no official page states the side of the road (Canada, FCDO and police.gov.rw checked; police traffic page errors), so Germany's motorcade 'right-hand edge' wording is used; no source describes the scenery of the Musanze road, so only the Kigali-Rusizi highway and Munazi's two-track road are described (Munazi page).",
+      "Not opened: Qatar Airways, KLM, Turkish, Emirates, Brussels Airlines and Kenya Airways route pages (only RwandAir named); move.rw, yego.rw and airtel.co.rw render by script (no ride-hailing claims). RURA moto-taxi fare (August 2022) left out as the older document.",
+      "Helicopter prices: Visit Rwanda priced packages PDF (March 2024) lists Akagera USD 3,360 for a day trip flying out and driving back, Volcanoes USD 7,500 'to and fro', Nyungwe USD 11,400 for a two-day trip with flights both ways; stated on that basis.",
+      "Rwanda Car Rental (Remera) is the business source for hire rates and the car-with-driver figure (USD 100 + USD 40).",
+      "Photo captions transport-rwanda-2/-3 fixed in photos.json by the coordinator.",
+      "edition_lint flags 'OpenStreetMap' and 'RwandAir' as missing spaces: official names, kept. --urls (1 Dec): visitakagera.org returns 403 to the checker (bot protection).",
+      "Advisory line is the shared brief's wording, once, where it changes the route to Nyungwe.",
+      "Round 4 (2 Dec): driver allowance USD 40 and the nine-day vehicle line (8 x 350 + 8 x 40 = USD 3,120) match trip-cost; Akagera-Kinigi now 216 km from Ruzizi to Kinigi (OSRM, same points as rwanda-9-days); helicopter prices described on the packages' own basis; Akagera entry USD 100 added; no Kigali-Musanze bus time published (said in copy). Kigali-Kampala buses not added (no readable operator page checked).",
+      "Round 7 consistency fixes (2 December 2026): Kigali–Kinigi time now 'about 2 hours 30 minutes' (round-7 ruling, Visit Rwanda priced packages 2024); the Ruzizi–Kinigi (4 h 30–5 h) and Kinigi–Uwinka (7 h 30–8 h 30) rows re-added from it and the sourced Kigali–Akagera (2–2.5 h) and Kigali–Uwinka (5–6 h) legs. The table still shows RDB's 90 minutes to Musanze plus 20 minutes on; the gap to 2 h 30 is left as the two official figures stand. Rwanda Car Rental re-read today (rates.html): car with driver 'from about USD 100 (four-door RAV4) or USD 140 (Land Cruiser TZ)', same wording as solo-female-travel-rwanda. USD 60 transfer labelled Visit Rwanda priced packages (2024). Chimpanzee 05:30 start (Visit Rwanda primate page re-read today) stated once with the daylight-driving rule (Auswärtiges Amt 'grundsätzlich nur bei Tag', France Diplomatie 'éviter ... de circuler en voiture la nuit en dehors de Kigali', both re-read today); itinerary link moved to it from the distances section.",
+      "Polish wave (3 December 2026): drive table reconciled: short legs labelled driving times, Kigali–Kinigi 'plan about 2 hours 30 minutes' (Visit Rwanda packages 2024) with one line on leaving Kigali and Musanze; airport–Kinigi 'plan about 3 hours' (2 h 30 plus OSRM's 17 minutes airport–centre, re-read today); Akagera row now City Tower–Ruzizi about 109 km (OSRM re-read today, 108.7 km), Ruzizi 6 km inside the south gate (ruling); Uwinka row the park FAQ's 213 km only (OSRM Kigali–Huye 125 km dropped, it did not add up); long rows give driving time plus rwanda-9-days' figures with stops (about 6 hours with lunch, Kinigi by about 16:00; 8 hours or more, 06:00 start, Munazi by about 16:30), row renamed Kinigi to Munazi Lodge (MGVL–Huye 223 + Huye–Pindura 87 = 310). Kabarondo–gate 24 km, reception 3 km further, minibuses only to the last town before the gate (Akagera FAQ PDF re-read today); USD 40 allowance labelled Rwanda Car Rental's; 'fuel and park vehicle fees can be extra' cut (section 3 and FAQ); yardstick sentence cut; chimpanzee/daylight sentence moved from the opener to the Nyungwe paragraph.",
+      "Final-score fix (3 Dec): two long drive-table rows now give door-to-door times matching the itinerary text (09:30-16:00, 06:00-16:30).",
+      "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (RwandAir, OpenStreetMap), kept as their owners write them.",
+      "Prechecked by Claude (acceptance session) on 2026-12-03: 67 claims (ok 64, fixed 0, softened 0, removed 0, unverifiable 0, general 3; text fixed before the final count: 'licensed' airport taxis (RAC page does not say licensed), 'driver-guide guides on Akagera game drives' (package adds a park guide), Nyungwe 'trails along the forest road' (now visitor centres along the main road), 'only scheduled domestic flights' (Kamembe 'also has' flights), fuel 'capped since' (now 'maximum prices in force from'), 'no bus enters the parks', unnamed RAV4 firm, no-source 'no company publishes a journey time'); voice rewritten; open: Musanze-Kinigi 'about 20 minutes' is OSRM 16 min rounded up (edition-wide); Akagera FAQ gives Kabarondo-gate 24 km (directions) and 28 km (public-transport answer); RURA lists Nyabugogo-Kabarondo as 3,940 and 5,010 on two rows (not quoted); Germany AA warns of terror risk on the Rusizi-Nyamagabe road through Nyungwe (not in the guide); Ruzizi-Kinigi and Kinigi-Munazi times are sums of sourced legs; helicopter 'one way' for Akagera read from the package itinerary."
+    ]
   },
-  {
-   "title": "Distances and drive times to the parks",
-   "paragraphs": [
-    "Distances are short and the main roads from Kigali to the towns are good, though landslides can damage them in the rainy seasons.",
-    "| Route | Distance | Time on the road |\n| --- | --- | --- |\n| Kigali city centre to Musanze | about 92 km (about 90 km from Nyabugogo bus station) | about 90 minutes of driving |\n| Musanze to the park office at Kinigi | 13 km | about 20 minutes of driving |\n| Kigali city centre to the park office at Kinigi | about 105 km | plan about 2 hours 30 minutes |\n| Kigali airport to the park office at Kinigi | about 117 km | plan about 3 hours |\n| Kigali city centre to Ruzizi Tented Lodge, Akagera (Lake Ihema, about 6 km inside the south gate) | about 109 km | 2 hours to 2 hours 30 minutes |\n| Kigali to the Uwinka Visitor Centre, Nyungwe, via Muhanga and Huye | about 213 km | 5 to 6 hours |\n| Ruzizi Tented Lodge, Akagera, to Kinigi, through Kigali | about 216 km | about 4 hours 30 minutes to 5 hours of driving; about 6 hours 30 minutes door to door with a lunch stop |\n| Kinigi to Munazi Lodge, Nyungwe, through Kigali and Huye | about 310 km | about 7 hours 30 minutes to 8 hours 30 minutes of driving; plan about 10 hours 30 minutes door to door with stops |",
-    "The short legs are driving times. For the trek, plan on the two and a half hours that Visit Rwanda's 2024 packages allow from Kigali to Kinigi; from the airport, add the 12 km across the city, about 20 minutes more.",
-    "Reach Nyungwe from the east, through Muhanga and Huye, and stay on the eastern side of the park, at Uwinka, Kitabi or Munazi Lodge by the Pindura junction, rather than taking the Lake Kivu road. The Kigali–Rusizi highway crosses the forest, and Munazi Lodge lies 1.2 km off it, up a two-track road from the Pindura junction. Nyungwe's chimpanzee tracking starts early, at 05:30, and Germany advises driving inland by day only, so our [nine-day itinerary](rwanda/rwanda-9-days) uses the park's daytime walks instead. The UK advises against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, including the Lake Kivu islands and Kamembe Airport; Canada asks for a high degree of caution between the NR11 and NR2 roads and the border, including Gisenyi; and Germany advises against non-essential travel to the border regions with the DRC. For lake time, use Burera and Ruhondo near Musanze or Ihema in Akagera rather than Lake Kivu.",
-    "The road from Akagera to the volcanoes runs through Kigali, so that leg is a travel day, not a morning, and the volcanoes to Nyungwe, about 310 km back through Kigali and on through Huye, is the longest leg of the circuit. The nine-day itinerary gives each of these drives its own day: it leaves Ruzizi at about 09:30 and reaches Kinigi by about 16:00, and leaves Kinigi at 06:00 to reach Munazi by about 16:30."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Driver-guides and 4x4s",
-   "paragraphs": [
-    "A driver-guide drives you in the operator's 4x4 (five or seven seats) for the whole trip and guides you along the way. Book through a licensed operator or tour guide; the same operators can buy your gorilla permits.",
-    "A 4x4 with driver-guide costs about USD 350 a day (Visit Rwanda's 2024 package prices; see the table). On a multi-day trip, budget about USD 40 a day more for the driver's allowance and accommodation, which Rwanda Car Rental charges for its drivers: on the nine-day route, 8 × USD 350 and 8 × USD 40 come to about USD 3,120, shared by everyone in the vehicle. A car with a driver but no guiding costs less at Rwanda Car Rental in Remera: the car hire described below plus that USD 40 allowance, from about USD 100 a day with a four-door Toyota RAV4 or USD 140 with a Land Cruiser TZ, plus fuel.",
-    "Tipping is in cash and up to you; about USD 10 a day is a rough guide for a professional guide or driver."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Hiring a car and driving yourself",
-   "paragraphs": [
-    "Self-drive suits Akagera, where you can tour the park in your own vehicle with an optional park guide (USD 25 for half a day, USD 40 for a full day). International visitors pay USD 100 to enter for one day or night, and the car pays USD 10 if it is registered in Rwanda, USD 40 if registered abroad. Rwanda Car Rental, on the airport road in Remera, lists a four-door Toyota RAV4 at USD 60 a day in the low season and USD 65 in the high season, and a Land Cruiser TZ at USD 100, with comprehensive insurance, unlimited mileage and 24-hour roadside assistance included. Akagera asks for a 4x4 or a high-clearance vehicle and recommends a 4x4 in the wet season, so book the Land Cruiser for the rains. Fuel is extra: RURA's maximum pump prices, in force from 4 April 2026, are RWF 2,303 a litre for petrol and RWF 2,205 for diesel.",
-    "You need an International Driving Permit together with your national licence; British drivers need the 1949 version, which can only be bought in the UK. Third-party insurance is compulsory. Main roads are good, but most other roads are unpaved, poorly lit and shared with livestock, so drive outside towns only by day.",
-    "Expect roadblocks: stop at every checkpoint, even if it looks unattended, show your documents and let the police search the car if they ask. Speed cameras cover the main roads. Official motorcades have priority over everyone, pedestrians included; pull over to the right-hand edge of the road and wait until the whole convoy has passed. Drink-driving brings heavy fines, a driving ban and jail."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Buses between towns",
-   "paragraphs": [
-    "Intercity buses and minibuses leave Nyabugogo, Kigali's main bus station, for every province. Ritco runs direct services from Nyabugogo to Musanze, Huye and Kitabi, and from Huye to Kitabi; Horizon Express covers the Southern Province from Kigali, with departures from 04:30 to 22:20 every day. Fares are set by the Rwanda Utilities Regulatory Authority (RURA). Ritco seats can be reserved in its app or by phone, and more than 60 percent of intercity bus operators take the Tap&Go card.",
-    "| Route | Regulated fare (from 6 April 2026) |\n| --- | --- |\n| Nyabugogo to Musanze | RWF 3,821 |\n| Musanze to Kinigi | RWF 436 |\n| Nyabugogo to Kayonza | RWF 3,129 |\n| Nyabugogo to Huye | RWF 5,068 |\n| Huye to Kitabi | RWF 2,495 |\n| Huye to Pindura | RWF 3,901 |",
-    "The bus gets you to the towns, not into the parks. For the gorillas, take the bus to Musanze, about 90 km from Nyabugogo: the drive takes about 90 minutes. If you go on to sleep at Kinigi the day before, the regulated fare for the last 13 km from Musanze is RWF 436. On trek day the bus is no help: you report at Kinigi at 07:00, and after the briefing you drive on to the start of the trail by vehicle. Hire one in Musanze town for the morning; no price list is published, so agree the fee, including the wait during the trek, before setting off. Towards Akagera, buses from Nyabugogo reach Kayonza (RWF 3,129) and go on to Kabarondo, 24 km from the south gate, with reception 3 km further in. From Kabarondo, irregular minibuses run only as far as the last town before the gate, and moto-taxis, which do reach it, may not enter the park; without your own vehicle the only way in is a park game drive collected from the entrance (USD 200 per vehicle for half a day). Buses from Huye reach Kitabi, and RURA sets a fare to the Pindura junction by Munazi Lodge; the park's visitor centres are spread along the main road, so a vehicle is the practical way to reach the trails. Use licensed bus companies only, settle the fare before boarding a minibus, and avoid public transport at night."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "In Kigali: buses, taxis and moto-taxis",
-   "paragraphs": [
-    "Kigali's city buses take no cash: you pay with a Tap&Go smart card, and fares are set by distance, from RWF 237 for up to 2 km to RWF 504 for 10 km. AC Mobility, which runs Tap&Go, has more than 1,000 registered agents, and its app tops up the card. Taxis work in Kigali and the larger towns, on the same distance tariff as the airport run: a 5 km ride comes to about RWF 4,300. On the first and third Sunday of the month Kigali holds car-free mornings from 07:00 to 10:00, so plan a Sunday-morning taxi or airport run around them.",
-    "Moto-taxis, motorbikes that carry one passenger, are common in every town, but they are accident-prone and travel insurance may not cover them. Take a car taxi instead, by day and by night, and in the evening book it through your hotel."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Helicopters and domestic flights",
-   "paragraphs": [
-    "For a short trip, Akagera Aviation flies helicopter charters to Akagera, Volcanoes and Nyungwe. The flights take about 25 minutes to Akagera, 30 minutes to the volcanoes and 45 minutes to Nyungwe. The prices in the table are the helicopter legs of published packages: USD 3,360 for an Akagera day trip that flies out and drives back, USD 7,500 to the volcanoes and back, and USD 11,400 for a two-day Nyungwe trip that flies both ways. Kamembe Airport has scheduled flights but lies inside the UK's advisory zone by the DR Congo border described above, so the parks are reached by road or by helicopter."
-   ],
-   "asOf": "2026-12-01"
-  }
- ],
- "faqs": [
-  {
-   "q": "How do I get from Kigali airport to the city?",
-   "a": "Take an airport taxi from the ranks outside arrivals, at any hour: on RURA's 2019 tariff the 12 km to the city centre costs about RWF 9,200. A private transfer booked ahead costs about USD 60 per vehicle (Visit Rwanda 2024 package price)."
-  },
-  {
-   "q": "How much is a driver-guide in Rwanda?",
-   "a": "About USD 350 a day (Visit Rwanda's 2024 package prices) for a 4x4 with driver-guide, plus about USD 40 a day for the driver's allowance and accommodation on a multi-day trip (Rwanda Car Rental's charge)."
-  },
-  {
-   "q": "Can I take a bus to see the gorillas?",
-   "a": "To Musanze, yes: the bus from Nyabugogo costs RWF 3,821; the drive is about 90 km and about 90 minutes. For trek day you need a vehicle from Musanze, because after the 07:00 briefing at Kinigi you drive on to the trailhead."
-  },
-  {
-   "q": "Can I drive myself in Rwanda?",
-   "a": "Yes, with an International Driving Permit and your national licence, and third-party insurance. Stop at every roadblock and pull over for official motorcades."
-  },
-  {
-   "q": "Are moto-taxis safe in Rwanda?",
-   "a": "They are common but accident-prone, and travel insurance may not cover them. A car taxi is the safer choice, day and night."
-  },
-  {
-   "q": "How long is the drive from Kigali to Nyungwe?",
-   "a": "About 213 km to the Uwinka Visitor Centre, five to six hours by road through Muhanga and Huye."
-  }
- ],
- "related": [
-  "first-trip-rwanda",
-  "rwanda-9-days",
-  "akagera",
-  "volcanoes-national-park",
-  "nyungwe",
-  "health-and-safety-rwanda"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-03",
- "sources": [
-  {
-   "label": "Visit Rwanda · Getting around",
-   "url": "https://visitrwanda.com/facts/getting-around/",
-   "supports": "Well-surfaced roads between major towns, car the most convenient way to travel; tour operators arrange vehicles with driver, agencies rent cars and 4x4s; taxis in larger towns; travel insurance may not cover motorbike taxis; no rail services, shared minibuses the most popular public transport; Kigali buses use the Tap&Go smart card; Akagera Aviation provides helicopter transfers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Visit Rwanda · Priced packages (PDF, March 2024)",
-   "url": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
-   "supports": "4x4 (5 and 7 seats) with driver USD 350; airport–hotel transfer USD 60 per vehicle one way; road transfer 2 hours 30 minutes Kigali–Akagera and Kigali–Volcanoes, 6 hours Kigali–Nyungwe; gorilla day: briefing at the head office, then drive to the start of the trail 07:10–07:20; helicopter transfers: Akagera day trip USD 3,360 (about 25 minutes out, road back), Volcanoes USD 7,500 to and fro (30 minutes), Nyungwe two-day trip USD 11,400 (45 minutes, helicopter both ways).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Visit Rwanda · RwandAir",
-   "url": "https://visitrwanda.com/facts/rwandair/",
-   "supports": "RwandAir based at Kigali International Airport; London and Brussels flights on Airbus A330; Doha among the latest routes; codeshare with Qatar Airways; Kamembe also has scheduled flights.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Visit Rwanda · Gorilla tracking",
-   "url": "https://visitrwanda.com/interests/gorilla-tracking/",
-   "supports": "Book through licensed operators and tour guides; visitors gather at the Kinigi headquarters at 07:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Visit Rwanda · Primate tracking",
-   "url": "https://visitrwanda.com/interests/primate-tracking/",
-   "supports": "Chimpanzee tracking in Nyungwe starts early, at 5.30am.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Visit Rwanda · Money",
-   "url": "https://visitrwanda.com/facts/money/",
-   "supports": "Tipping discretionary and in cash; rough guide USD 10 per day for professional guides and drivers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Rwanda Airports Company · Airport transport",
-   "url": "https://www.rac.co.rw/stores-and-duty-free-shops",
-   "supports": "Airport taxis available 24/7 at the ranks outside the arrival gate: ATAK (sky-blue taxis) and Volkswagen Mobility Solutions (Move).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Rwanda Development Board · Mountain gorilla tracking",
-   "url": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking",
-   "supports": "Musanze is a 90-minute drive from Kigali; private car or public minibus to Musanze, vehicles can be hired in Musanze town to reach Kinigi; briefing at 07:00 at the RDB office in Kinigi.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Akagera National Park · Home",
-   "url": "https://visitakagera.org/",
-   "supports": "Akagera two hours' drive (110 km) from Kigali, on the Tanzanian border; Lake Ihema in the south; 4x4 vehicles recommended in the wet season.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Akagera Management Company · Pricing 2026–2027 (PDF)",
-   "url": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
-   "supports": "International visitor entry USD 100 for one day or night; Entry fee doubles as the self-drive permit; vehicle fee USD 10 Rwandan/EAC-registered, USD 40 foreign-registered; guide for a self-drive game drive USD 25 half day, USD 40 full day. Park-run game drive USD 200 per vehicle for half a day (up to 7 people).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Nyungwe National Park · Frequently asked questions (PDF)",
-   "url": "https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf",
-   "supports": "Kigali to the Uwinka Visitor Centre 213 km, five to six hours by road.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Kigali city centre to Musanze bus park",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;29.64157,-1.51169?overview=false",
-   "supports": "About 92 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Kigali airport to Kigali city centre",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;30.05934,-1.94383?overview=false",
-   "supports": "About 12 km and 17 minutes' driving time by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-03"
-  },
-  {
-   "label": "OSRM · Kigali city centre to Ruzizi Tented Lodge, Akagera",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;30.71707,-1.90655?overview=false",
-   "supports": "About 109 km by road (108.7, OpenStreetMap data).",
-   "checkedOn": "2026-12-03"
-  },
-  {
-   "label": "OSRM · Kigali airport to the Kigali Genocide Memorial",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;30.06026,-1.9317?overview=false",
-   "supports": "About 14 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Ruzizi Tented Lodge, Akagera, to Kinigi",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.71707,-1.90655;29.55599,-1.42818?overview=false",
-   "supports": "About 216 km by road, through Kigali (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "RURA · Intercity public transport tariff from 6 April 2026 (PDF)",
-   "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/INTERCITY_PUBLIC_TRANSPORT_TARIFF_2026.pdf",
-   "supports": "Nyabugogo–Musanze RWF 3,821; Musanze–Kinigi RWF 436; Nyabugogo–Kayonza RWF 3,129; Nyabugogo–Huye RWF 5,068; Huye–Kitabi RWF 2,495; Huye–Pindura RWF 3,901.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ritco · Routes",
-   "url": "https://www.ritco.rw/routes",
-   "supports": "Direct services from Nyabugogo to Musanze, Huye and Kitabi, and from Huye to Kitabi; seats reserved in the RITCO app or by phone.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Horizon Express · Home",
-   "url": "https://horizonexpress.rw/",
-   "supports": "Southern Province services from Kigali, 04:30 to 22:20 Monday to Sunday; Kigali–Huye RWF 5,068.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "AC Mobility · Tap&Go",
-   "url": "https://www.acgroup.rw/",
-   "supports": "Tap&Go cashless fare system on Kigali's public transport and used by more than 60 percent of intercity bus operators; more than 1,000 registered agents; the Tap&Go app tops up the card balance.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Rwanda Car Rental · Rates",
-   "url": "https://www.rwandacarrental.com/rates.html",
-   "supports": "Toyota RAV4 4 doors (4 pax) USD 60 low season, USD 65 high season; Toyota Land Cruiser TZ (5 pax) USD 100 high and low season; drivers carry an extra charge of USD 40 for the driver's allowance and accommodation; rates include comprehensive car insurance and unlimited mileage; 24/7 roadside assistance.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Rwanda Car Rental · Home",
-   "url": "https://www.rwandacarrental.com/",
-   "supports": "Office on the Kigali Airport Road (KN 5), Remera.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Akagera Aviation · Home",
-   "url": "https://www.akageraaviation.com/",
-   "supports": "Rwanda-based helicopter charters to Akagera, Nyungwe and Volcanoes national parks.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO · Rwanda safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
-   "supports": "1949 International Driving Permit plus UK licence, IDP only available in the UK; roads from Kigali to major towns good but can be damaged by landslides in the rains; roads outside towns unlit after dark; shared taxis and motorbike taxis very vulnerable to accidents; Umuganda on the last Saturday of each month, most services closed 07:00–11:00; rainy seasons February–May and September–December; Kigali car-free mornings 07:00–10:00 on the first and third Sunday of the month.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UK FCDO · Rwanda warnings and insurance",
-   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/warnings-and-insurance",
-   "supports": "Advice against all but essential travel to the parts of Rusizi District within 10 km of the DRC border, including the Rwandan islands in Lake Kivu and Kamembe Airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · Rwanda travel advice",
-   "url": "https://travel.gc.ca/destinations/rwanda",
-   "supports": "Main roads good, most other roads unpaved, poor lighting and stray livestock; speed cameras on all main roads; roadblocks common, ID checks and searches, do not pass a checkpoint without stopping; ask about roadside assistance when renting; International Driving Permit required; third-party insurance required; use only licensed bus and taxi companies, confirm the fare first, no public transport at night. High degree of caution between roads NR11 and NR2 and the DRC border, including Gisenyi, and within 10 km of the land border in Rusizi District.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt · Ruanda: Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
-   "supports": "Drive in the interior only by day; official motorcades have priority over all road users, who must stop at the right-hand edge until the convoy has passed; International Driving Permit valid only with the national licence; drink-driving brings heavy fines, a driving ban and jail; no photography of Kigali airport; advice against non-essential travel to the border regions with the DR Congo.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "France Diplomatie · Rwanda, sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-securite",
-   "supports": "Prefer car taxis to moto-taxis, by day and by night; avoid driving at night outside Kigali.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Visit Rwanda · Musanze",
-   "url": "https://visitrwanda.com/destinations/musanze/",
-   "supports": "Musanze a convenient base for gorilla tracking, with the Kinigi headquarters 13 km away.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Kigali airport to Volcanoes National Park headquarters",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.13807,-1.96836;29.59528,-1.43165?overview=false",
-   "supports": "About 117 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Kigali city centre to Volcanoes National Park headquarters",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.05934,-1.94383;29.59528,-1.43165?overview=false",
-   "supports": "About 105 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "RURA · Taxi cab fares (public announcement)",
-   "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Annoncement_fare__for_Tax_cabs__1_.pdf",
-   "supports": "Taxi cab fares from 15 June 2019, listed on RURA's tariffs page: RWF 1,500 for the first kilometre; RWF 700 per kilometre from 1 to 30 km; RWF 500 per kilometre beyond 30 km; 15 minutes' free waiting, then RWF 1,500 per 15 minutes.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "RURA · Pump prices and public transport tariffs (communiqué, 3 April 2026)",
-   "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Applicaple_pump_prices_and_Public_Transport_tariffs.pdf",
-   "supports": "From 4 April 2026, maximum retail prices including VAT: petrol RWF 2,303 a litre, diesel RWF 2,205 a litre.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Munazi Lodge (Nyungwe National Park)",
-   "url": "https://visitnyungwe.org/munazi-lodge/",
-   "supports": "Munazi Lodge 1.2 km off the Kigali–Rusizi highway near Pindura; the park is reached by a two-track road from Pindura junction.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Musanze bus park to Volcanoes National Park headquarters",
-   "url": "https://router.project-osrm.org/route/v1/driving/29.64157,-1.51169;29.59528,-1.43165?overview=false",
-   "supports": "About 16 minutes' driving time (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Volcanoes National Park headquarters to Huye",
-   "url": "https://router.project-osrm.org/route/v1/driving/29.59528,-1.43165;29.74015,-2.60534?overview=false",
-   "supports": "About 220 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM · Huye to the Uwinka Visitor Centre, Nyungwe",
-   "url": "https://router.project-osrm.org/route/v1/driving/29.74015,-2.60534;29.20015,-2.47873?overview=false",
-   "supports": "About 91 km by road (OpenStreetMap data).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Akagera National Park · Frequently asked questions (PDF, July 2026)",
-   "url": "https://visitakagera.org/wp-content/uploads/2026/07/FAQ_Akagera-NP_compressed.pdf",
-   "supports": "About 110 km and 2 to 2.5 hours from Kigali via Rwamagana, Kayonza and Kabarondo; Kabarondo to the entrance gate 24 km, park reception 3 km further; buses from Kigali as far as Kabarondo; minibuses irregular and only as far as the last town before the park entrance; moto-taxis not allowed in the park; without a vehicle the only option is a park game drive collected from the entrance; self-drivers need a 4x4 or high ground clearance vehicle.",
-   "checkedOn": "2026-12-03"
-  },
-  {
-   "label": "RURA · City of Kigali public transport tariff, April 2026 (PDF)",
-   "url": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/City_of_Kigali_Public_Transport_tariff_April_2026.pdf",
-   "supports": "Distance-based city bus fares: RWF 237 for 1-2 km, RWF 504 for 10 km.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Nyungwe National Park · Uwinka",
-   "url": "https://visitnyungwe.org/uwinka/",
-   "supports": "Uwinka can be reached via Huye, a 5-hour drive, or a 1.5-hour drive from Kamembe.",
-   "checkedOn": "2026-12-03"
-  },
-  {
-   "label": "Nyungwe National Park · Day visitors",
-   "url": "https://visitnyungwe.org/day-visitors/",
-   "supports": "Visitor centres dotted through the park, open 7am to 5pm, situated along the main road.",
-   "checkedOn": "2026-12-03"
-  },
-  {
-   "label": "OSRM · Nyabugogo bus station to Musanze bus park",
-   "url": "https://router.project-osrm.org/route/v1/driving/30.04450,-1.93920;29.64157,-1.51169?overview=false",
-   "supports": "About 92 km by road (92.0, OpenStreetMap data); Nyabugogo at 30.0445,-1.9392.",
-   "checkedOn": "2026-12-03"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Round 3 (2 Dec): drive table rebuilt so times add up: Kigali centre-Kinigi 2 h-2 h 30 (RDB 90 min to Musanze + about 20 min; Visit Rwanda 2 h 30); Akagera-Kinigi 4-5 h and Kinigi-Uwinka 7-8 h 30 are sums of the sourced legs; Huye folded into the Nyungwe row because no page gives a Kigali-Huye time (OSRM's 92 min understates: its Kigali-Musanze is 73 min vs RDB 90).",
-   "Musanze-Kinigi 13 km (Visit Rwanda Musanze page); 20 minutes rests on OSRM (16 min). Kigali points named: city centre (Kigali City Tower), Nyabugogo (bus), KGL (117 km).",
-   "Kinigi-Uwinka about 310 km via Kigali and Huye (OSRM 220 + 91); OSRM's shorter route uses the Lake Kivu road and is not used.",
-   "Taxi fares from RURA's taxi tariff (announcement of 10 June 2019, in force 15 June 2019, still the taxi document on rura.rw/publications/tariffs); city bus fares from RURA's City of Kigali tariff of April 2026; fuel caps from RURA's communiqué of 3 April 2026. All RURA PDFs are scans read as page images.",
-   "Akagera access (Kabarondo, minibuses, moto-taxis barred, park drive from the entrance, 4x4 or high clearance) read in the park FAQ PDF of July 2026 with pdftotext; 'recommended in the wet season' read on visitakagera.org with readpage.",
-   "Gaps: no published price for a day vehicle in Musanze (the guide says prices are agreed locally); no Ritco timetable, frequency or Kigali-Musanze bus time; Volcano Express site unreachable, so no second Musanze operator is named; no official page states the side of the road (Canada, FCDO and police.gov.rw checked; police traffic page errors), so Germany's motorcade 'right-hand edge' wording is used; no source describes the scenery of the Musanze road, so only the Kigali-Rusizi highway and Munazi's two-track road are described (Munazi page).",
-   "Not opened: Qatar Airways, KLM, Turkish, Emirates, Brussels Airlines and Kenya Airways route pages (only RwandAir named); move.rw, yego.rw and airtel.co.rw render by script (no ride-hailing claims). RURA moto-taxi fare (August 2022) left out as the older document.",
-   "Helicopter prices: Visit Rwanda priced packages PDF (March 2024) lists Akagera USD 3,360 for a day trip flying out and driving back, Volcanoes USD 7,500 'to and fro', Nyungwe USD 11,400 for a two-day trip with flights both ways; stated on that basis.",
-   "Rwanda Car Rental (Remera) is the business source for hire rates and the car-with-driver figure (USD 100 + USD 40).",
-   "Photo captions transport-rwanda-2/-3 fixed in photos.json by the coordinator.",
-   "edition_lint flags 'OpenStreetMap' and 'RwandAir' as missing spaces: official names, kept. --urls (1 Dec): visitakagera.org returns 403 to the checker (bot protection).",
-   "Advisory line is the shared brief's wording, once, where it changes the route to Nyungwe.",
-   "Round 4 (2 Dec): driver allowance USD 40 and the nine-day vehicle line (8 x 350 + 8 x 40 = USD 3,120) match trip-cost; Akagera-Kinigi now 216 km from Ruzizi to Kinigi (OSRM, same points as rwanda-9-days); helicopter prices described on the packages' own basis; Akagera entry USD 100 added; no Kigali-Musanze bus time published (said in copy). Kigali-Kampala buses not added (no readable operator page checked).",
-   "Round 7 consistency fixes (2 December 2026): Kigali–Kinigi time now 'about 2 hours 30 minutes' (round-7 ruling, Visit Rwanda priced packages 2024); the Ruzizi–Kinigi (4 h 30–5 h) and Kinigi–Uwinka (7 h 30–8 h 30) rows re-added from it and the sourced Kigali–Akagera (2–2.5 h) and Kigali–Uwinka (5–6 h) legs. The table still shows RDB's 90 minutes to Musanze plus 20 minutes on; the gap to 2 h 30 is left as the two official figures stand. Rwanda Car Rental re-read today (rates.html): car with driver 'from about USD 100 (four-door RAV4) or USD 140 (Land Cruiser TZ)', same wording as solo-female-travel-rwanda. USD 60 transfer labelled Visit Rwanda priced packages (2024). Chimpanzee 05:30 start (Visit Rwanda primate page re-read today) stated once with the daylight-driving rule (Auswärtiges Amt 'grundsätzlich nur bei Tag', France Diplomatie 'éviter ... de circuler en voiture la nuit en dehors de Kigali', both re-read today); itinerary link moved to it from the distances section.",
-   "Polish wave (3 December 2026): drive table reconciled: short legs labelled driving times, Kigali–Kinigi 'plan about 2 hours 30 minutes' (Visit Rwanda packages 2024) with one line on leaving Kigali and Musanze; airport–Kinigi 'plan about 3 hours' (2 h 30 plus OSRM's 17 minutes airport–centre, re-read today); Akagera row now City Tower–Ruzizi about 109 km (OSRM re-read today, 108.7 km), Ruzizi 6 km inside the south gate (ruling); Uwinka row the park FAQ's 213 km only (OSRM Kigali–Huye 125 km dropped, it did not add up); long rows give driving time plus rwanda-9-days' figures with stops (about 6 hours with lunch, Kinigi by about 16:00; 8 hours or more, 06:00 start, Munazi by about 16:30), row renamed Kinigi to Munazi Lodge (MGVL–Huye 223 + Huye–Pindura 87 = 310). Kabarondo–gate 24 km, reception 3 km further, minibuses only to the last town before the gate (Akagera FAQ PDF re-read today); USD 40 allowance labelled Rwanda Car Rental's; 'fuel and park vehicle fees can be extra' cut (section 3 and FAQ); yardstick sentence cut; chimpanzee/daylight sentence moved from the opener to the Nyungwe paragraph.",
-   "Final-score fix (3 Dec): two long drive-table rows now give door-to-door times matching the itinerary text (09:30-16:00, 06:00-16:30).",
-   "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (RwandAir, OpenStreetMap), kept as their owners write them.",
-   "Prechecked by Claude (acceptance session) on 2026-12-03: 67 claims (ok 64, fixed 0, softened 0, removed 0, unverifiable 0, general 3; text fixed before the final count: 'licensed' airport taxis (RAC page does not say licensed), 'driver-guide guides on Akagera game drives' (package adds a park guide), Nyungwe 'trails along the forest road' (now visitor centres along the main road), 'only scheduled domestic flights' (Kamembe 'also has' flights), fuel 'capped since' (now 'maximum prices in force from'), 'no bus enters the parks', unnamed RAV4 firm, no-source 'no company publishes a journey time'); voice rewritten; open: Musanze-Kinigi 'about 20 minutes' is OSRM 16 min rounded up (edition-wide); Akagera FAQ gives Kabarondo-gate 24 km (directions) and 28 km (public-transport answer); RURA lists Nyabugogo-Kabarondo as 3,940 and 5,010 on two rows (not quoted); Germany AA warns of terror risk on the Rusizi-Nyamagabe road through Nyungwe (not in the guide); Ruzizi-Kinigi and Kinigi-Munazi times are sums of sourced legs; helicopter 'one way' for Akagera read from the package itinerary."
+  "photos": [
+    "transport-rwanda-1",
+    "transport-rwanda-2",
+    "transport-rwanda-3",
+    "transport-rwanda-5"
   ]
- },
- "photos": [
-  "transport-rwanda-1",
-  "transport-rwanda-2",
-  "transport-rwanda-3",
-  "transport-rwanda-5"
- ]
 }
