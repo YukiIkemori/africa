@@ -30,23 +30,23 @@ texts in `.work/rwanda/scores/` (git-ignored).
 
 | Guide | Scores | Final | Main fixes | Open items for the acceptor |
 |---|---|---:|---|---|
-| first-trip-rwanda | 8.3, 8.5, 8.6, CONFIRM_FT | CONFIRM_FT | Totals from trip-cost round 7; booking order: lodge + activity, discount application, then the USD 1,050 permit | No "before you fly" block (malaria, SIM, tips, USD 10,000 declaration) |
+| first-trip-rwanda | 8.3, 8.5, 8.6, 8.6, 8.5, CONFIRM_FT | CONFIRM_FT | Totals from trip-cost round 7; answer box prices the nine-day plan by season (5,320 / 5,480 / 5,980 per person); booking order: lodge + activity, discount application, then the USD 1,050 permit | No "before you fly" block (malaria, SIM, tips, USD 10,000 declaration) |
 | entry-rwanda | 8.3, 8.6, 8.2, 8.8 | 8.8 | East Africa Tourist Visa now Rwanda + Uganda only, with Kenya's own eTA (USD 30) and insurance, as entry-kenya; RRA duty-free allowances | Yellow-fever transit rests on the 2023 WHO list (no transit clause); CDC 403; eac.int 403 |
 | transport-rwanda | 8.2, 8.2, 8.5, 8.6, 8.5, 8.6 | 8.6 | Door-to-door times for the two long days; Akagera bus access; chimpanzee 05:30 ruling | No readable source for driving side or Kigali ride-hailing; Musanze trek-morning vehicle "agreed locally" (musanze budgets USD 350) |
 | best-time-rwanda | 8.3, 8.4, 8.4, 8.7, 8.7 | 8.7 | WMO station tables (Kigali 254, Musanze 1507); lodge seasons | No whole-trip cost by season (link to trip-cost would lift it) |
 | where-to-stay-rwanda | 8.3, 8.4, 8.2, 8.4, 8.7, 8.4, 8.4, 8.6 | 8.6 | Restructured: two-nights-all-in tables; Kinigi top lodges (Bisate, Singita, One&Only named); Uwinka band | Lint: Kinigi, Musanze and Nyungwe boxes lack one band (no Kinigi budget lodge, no dated Musanze mid-range rate); Munazi banded upper; One&Only no rate; Bisate/Magashi levy unpublished |
 | festivals-and-events-rwanda | 7.8, 8.4 ×6, 8.6, 8.6 | 8.6 | Restructured; coordinator pass replaced unsourced lines with sourced ones; lodge seasons sourced | Kwita Izina access for independent visitors unclear on kwitaizina.rw; Hobe and Film Festival rest on an undated Visit Rwanda page; 2027 Eid dates differ by a day from festivals-and-events-kenya (moon-dependent) |
-| food-rwanda | 7.8, 8.4, 8.2, 8.2, 8.4, 8.6, 8.4, FOOD_CONFIRM | FOOD_CONFIRM | Named Kigali places with menu prices; meal ruling outside Kigali; FOOD_FIX | Musanze, Uwinka and Huye restaurants publish no prices (meal ruling) |
+| food-rwanda | 7.8, 8.4, 8.2, 8.2, 8.4, 8.6, 8.4, 8.6 | 8.6 | Named Kigali places with menu prices; meal ruling outside Kigali; "What a meal costs" section; lodge meal basis from the rate sheets | Musanze, Uwinka and Huye restaurants publish no prices (meal ruling); food box only 3 Kigali items; Musanze Agri Market hours rest on a tour blog (musanze dropped them); no Primus price |
 | money-rwanda | 8.2, 8.4, 8.3, 8.3, 8.4, 8.4, 8.7, 8.6, 8.7 | 8.7 | Per-day table = trip-cost ÷ 10 in four seasons; park payment rules; MoMo fees as MTN's page states them | How a visitor registers MoMo unsourced; no airport ATM or bureau source; SipStack dish wording differs from food |
 | health-and-safety-rwanda | 7.9, 8.4, 8.6, 8.7, 8.7 | 8.7 | Four-government advisory table; Germany's terror-risk note for Nyungwe and the Rusizi–Nyamagabe road; 05:30 chimp start | No evacuation provider with a published price; US page 403, not cited |
 | solo-female-travel-rwanda | 7.8, 8.3, 8.4, 8.4, 8.5, 8.6, 8.6 | 8.6 | Solo costs priced for one; Isange One Stop Centre | No SIM or ride-hailing step; no source for checking an operator licence |
 | rwanda-trip-cost | 8.2, 8.4, 8.6, 8.7, 8.8 | 8.8 | Round-7 totals (USD 4,650 / 5,490 / 6,520 per person low season); every activity in the totals | Meals outside Kigali left out by ruling; most 2027 lodge rates unpublished (2026 labelled) |
-| kigali | 8.3, 8.4, 8.4, 8.6, 8.8, 8.8 | 8.8 | Memorial package, closures and under-12 rule; RURA taxi fares | One Nominatim URL (Rebero) returns 403: replace with an OSM object link |
+| kigali | 8.3, 8.4, 8.4, 8.6, 8.8, 8.8 | 8.8 | Memorial package, closures and under-12 rule; RURA taxi fares | Nyandungu hours date from 2022 |
 | musanze | 8.0, 8.2, 8.4, 8.4, 8.5, 8.6, 8.5, 8.5 | 8.5 | Caves about 4 km west of town, 11 km from Kinigi; Ruhondo boat wording | Cave logistics (trek morning vs afternoon add-on); no dated mid-range hotel; Hotel Muhabura and Red Rocks have no published price |
-| volcanoes-national-park | 8.4, 8.3, 8.5, 8.6, 8.6, 8.7, CONFIRM_V | CONFIRM_V | Fossey house sentence (only the graveyard remains); box bands as musanze | Amakoro 2027 rates unpublished; Kwita Izina wording |
+| volcanoes-national-park | 8.4, 8.3, 8.5, 8.6, 8.6, 8.7, 8.7, 8.7 | 8.7 | Fossey house sentence (only the graveyard remains); box bands as musanze; caves report at the Kinigi HQ at 07:00 | Amakoro 2027 rates unpublished (research wording still in s7); Kwita Izina 438 count probably to 2025; no "when to go" paragraph; Kinigi–Munazi time wording differs slightly from rwanda-9-days |
 | gorilla-trekking-rwanda | 8.3, 8.6, 8.8, 8.8, 8.8 | 8.8 | Refund, reschedule (20%) and low-season rules from the RDB portal | No Uganda/DRC alternatives; RDB "90-minute drive" is to Musanze from Nyabugogo |
 | akagera | 8.4, 8.3, 8.6, 8.6, 8.6 | 8.6 | 07:30 boat in the total; 2026-27 price list | Totals unrounded with no buffer; driver's park entry and lunches not in the total; Karenge guide fee RWF 20,000 vs 30,000 between park pages |
-| nyungwe | 8.3, 8.4, 8.4, 8.6, 8.6, 8.6 | 8.6 | Uwinka campsite USD 130 for two; no pre-dawn chimp trek; 2025-26 price PDF | Colobus walk start time unpublished; Uwinka café cash policy inferred; Kitabi lodges' park agreement unknown |
+| nyungwe | 8.3, 8.4, 8.4, 8.6, 8.6, 8.6 | 8.6 | Uwinka campsite USD 130 for two; no pre-dawn chimp trek; 2025-26 price PDF | Colobus walk start time unpublished; one Nominatim lookup URL returns 403 (replace with an OSM object link); Uwinka café cash policy inferred; Kitabi lodges' park agreement unknown |
 | rwanda-5-days | 8.4, 8.6, 8.6, 8.8 | 8.8 | USD 6,900 for two (3,450 each) | Memorial closures and under-12 rule could be added |
 | rwanda-9-days | 8.3, 8.4, 8.6, 8.6, 8.6 | 8.6 | Day 8 colobus walk + canopy walkway; loop about 840 km; four season totals | No "what to book, in order" section; free visa nationalities not stated in the cost section |
 
@@ -71,4 +71,15 @@ texts in `.work/rwanda/scores/` (git-ignored).
 
 ## Checks at handover
 
-CHECKS
+Run on 3 Dec 2026 after the last content change:
+
+- `article_check.py`: all 19 report only "published without review.factCheckedOn" (expected for drafts).
+- `edition_lint.py rwanda`: 0 errors, 28 warnings. 25 flag official names (RwandAir, OpenStreetMap, MoMo,
+  DirectPay, CityBlue, EcoCenter); 3 are where-to-stay hotel boxes without one band each (Kinigi has no budget
+  lodge with a dated rate, Musanze no dated mid-range rate, Nyungwe only the park-run lodges). Each is explained in
+  the guide's `review.notes`.
+- `edition_lint.py rwanda --urls`: no 404. 403/000/406/500 only from bot-protected or slow hosts: visitakagera.org
+  and visitnyungwe.org (403; their PDFs were read), visitrwanda.com (000/500 on some pages), millecollines.rw and
+  kariburwanda.com (406), wisc.pb.unizin.org and Nominatim (403), theculturetrip.com, rdb.rw and kwitaizina.rw (000).
+- Build and validate with `--origin https://africavela.com`: 150 pages, 0 indexable (drafts are not built).
+- Unit tests: 344 passed.
