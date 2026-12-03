@@ -45,3 +45,10 @@
 - FAQ 3: Canada asks for "a high degree of caution" in the border section; it does not advise against travel there.
 - Daylight rule once (day 7), not 6–7 times.
 - Optional: cost section with a subtotal table (rooms 2,898; 4x4 3,190; parks 1,200; permits 2,100; other 277; 10%; total 10,640); Huye museum one line.
+## health-and-safety-rwanda (rf 8.7, passed)
+- Answer box and S1: Germany's terror-risk note for Nyungwe and the Rusizi–Nyamagabe road once, at the drive.
+- S1: one sentence that the 05:30 chimpanzee start means driving before sunrise, ruled out by the daylight advice; point to the daytime walks.
+- Reschedule figures in S5 and FAQ only (cut from the answer box); answer box about 120 words.
+- S4: two "Germany says" attributions as plain facts (keep the source).
+## visa wording sweep (first-trip, money, trip-cost)
+- "at most USD 50" -> "USD 50 (single entry)" as entry-rwanda (Visit Rwanda: fee "must not exceed 50 / 70 USD"; High Commission "$50").
