@@ -122,3 +122,12 @@
 | akagera | final rescore rf 8.6 (blind) | PASSED; polish (07:30 boat not in total) |
 | kigali | final rescore rf 8.8 (blind) | PASSED; polish |
 | where-to-stay-rwanda | rescore rf2 8.4 (blind, no wrong fact) | restructuring pass (fix-where-to-stay-rf2.md) |
+| rwanda-9-days | final (post-polish) 8.6 (blind, arithmetic verified) | PASSED |
+| rwanda-5-days | final (post-polish) 8.8 (blind, arithmetic verified) | PASSED |
+| solo-female-travel-rwanda | final (post-polish) 8.6 (blind) | PASSED |
+| transport-rwanda | final (post-polish) 8.5 (blind) | PASSED; drive-table row times to align |
+| rwanda-trip-cost | final (post-polish) 8.8 (blind, all arithmetic verified) | PASSED |
+| money-rwanda | final (post-polish) 8.6 (blind) | PASSED; MoMo shop-payment sentence wrong (not booking-critical) |
+| nyungwe | final (post-polish) 8.6 (blind) | PASSED |
+| volcanoes-national-park | final (post-polish) 8.6 (blind) | PASSED; Fossey house sentence to fix |
+| gorilla-trekking-rwanda | final (post-polish) 8.8 (blind) | PASSED |
