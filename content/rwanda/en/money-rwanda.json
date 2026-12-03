@@ -361,7 +361,8 @@
       "Photos (2 Dec): money-rwanda-2 (Bank of Kigali branch, bank logo and card-network logos on the ATM) and money-rwanda-3 (1,000-franc banknote; banknote images are not allowed) removed; replaced by money-rwanda-5 (Kigali street scene 2016, ITU, CC BY 2.0) and money-rwanda-6 (Local market, Musanze, Camilopiz, CC0).",
       "Final-score fix (3 Dec): MoMo charges sentence now quotes mtn.co.rw/momo (re-read 3 Dec: bills and recharge no extra fees, cash-out to bank 2%).",
       "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (MoMo, DirectPay, OpenStreetMap), kept as their owners write them.",
-      "Link check at handover (3 Dec): the visitakagera.org and visitnyungwe.org price PDFs return 403 to the link checker (bot protection); both were read in full with readpage or pdftotext, not bypassed."
+      "Link check at handover (3 Dec): the visitakagera.org and visitnyungwe.org price PDFs return 403 to the link checker (bot protection); both were read in full with readpage or pdftotext, not bypassed.",
+      "Prechecked by Claude (acceptance session) on 2026-12-03: 55 claims (ok 31, fixed 16, softened 7, removed 0, unverifiable 0, general 1); voice rewritten; MoMo fees now from MTN's tariff page (mtn.co.rw/momo-tarrif), SipStack row aligned with food-rwanda (two brochettes with chips and salad, RWF 12,000); open: no MTN page on how a visitor registers MoMo, no readable KGL page lists an airport ATM or bureau, per-day half-values (465, 475, 525, 565, 615) rounded inconsistently but shown as in rwanda-trip-cost."
     ]
   },
   "photos": [
