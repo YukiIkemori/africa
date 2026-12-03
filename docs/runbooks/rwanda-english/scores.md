@@ -137,3 +137,5 @@
 | volcanoes / money / musanze / transport | small factual fixes after final score (Fossey house, MoMo fees, Ruhondo boat, two drive rows) | last blind rescore pending |
 | where-to-stay-rwanda | restructuring rf2 applied (all-in table, Kinigi top lodges) | last blind rescore pending |
 | where-to-stay-rwanda | last 8.6 (blind, no wrong fact) | PASSED |
+| food-rwanda | last 8.4 (blind, no wrong fact) | fix (fix-food-last.md) |
+| festivals-and-events-rwanda | last 8.6 (blind, no wrong fact) | PASSED |
