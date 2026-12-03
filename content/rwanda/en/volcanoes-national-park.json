@@ -182,7 +182,7 @@
           "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
           "band": "upper",
           "note": "Eight cottages on a seven-acre plot outside Kinigi, facing Muhabura, Gahinga and Sabyinyo; full board with house drinks.",
-          "rate": "USD 1,850 for two, full board with house drinks, until 14 December 2026 and USD 2,420 from 15 December 2026 to 5 January 2027, when the table ends; 2027 rates not yet published (African Spice Safaris 2026 rate table)."
+          "rate": "USD 1,850 for two, full board with house drinks, until 14 December 2026 and USD 2,420 from 15 December 2026 to 5 January 2027, when the table ends (African Spice Safaris 2026 rate table)."
         }
       ]
     },
@@ -192,16 +192,9 @@
       "note": "Cheaper hotels, restaurants, ATMs and the bus park, a short drive from the park office.",
       "hotels": [
         {
-          "name": "Hotel Muhabura",
-          "address": "Opposite the Musanze District headquarters, Musanze, Rwanda",
-          "band": "budget",
-          "note": "A volcanic-stone hotel from the 1950s in the town centre, where Dian Fossey stayed on visits down from Karisoke.",
-          "rate": "No dated rate is published; ask the hotel for a quote."
-        },
-        {
           "name": "La Palme Hotel",
           "address": "NR2, Muhoza, Musanze, Rwanda",
-          "band": "mid",
+          "band": "budget",
           "note": "A three-star hotel on the main road with a restaurant and bar, close to the caves and the bus park.",
           "rate": "USD 90 for a standard double (hotel's own site, December 2026)"
         },
@@ -526,7 +519,8 @@
       "Consistency (2026-12-02, W7 ruling in shared-facts): Hotel Muhabura's undated USD 80 (Karibu Rwanda) removed from text, box and source summary; box uses where-to-stay's 'No dated rate is published; ask the hotel for a quote.' No budget or plan in this guide used it, so no arithmetic changed.",
       "Round 7 consistency fix (2026-12-02): Amakoro Songa windows copied from African Spice Safaris' table (re-read 2 Dec; every window from 6 Jan 2026 to 5 Jan 2027 assigned), same wording as where-to-stay-rwanda; African Spice Safaris named in the lodge prose and boxes; Kigali-Kinigi one wording, about two and a half hours (Visit Rwanda 2024 packages); MGVL about 6 km / 10 minutes from the park office (OSRM, new source); day 4 split: caves only on the Kigali ending, the Nyungwe ending leaves Kinigi by 07:00 without them (about 310 km, arrival in daylight), so the USD 6,580 total stands for the Kigali ending and is USD 100 less for Nyungwe; discount condition in full in the plan budget.",
       "Polish wave (2026-12-02, fixer): Day 4 Nyungwe ending leaves Kinigi about 06:00, about 310 km and 7 h 30-8 h 30 on the road, at Munazi before 17:00 (as rwanda-9-days and transport-rwanda). Caves placed on the NR2 about 4 km west of Musanze and about 11 km / a quarter of an hour from the park office (OSRM re-run 2 Dec, two new sources). Budget: meal-ruling sentence for the road-day lunches, second porter sentence cut, 10% buffer labelled for drinks and extras, cost table added (5,978 + 598 = 6,576, about USD 6,580; totals unchanged), discount condition given in full once (section 1) and referred to in the budget. Amakoro: 2026 table re-read; only the remaining 2026 windows given as dates, 2027 rates not yet published, same wording as where-to-stay-rwanda. Kwita Izina count in festivals' wording (kwitaizina.rw about page, re-read: 'Since 2005, 438 mountain gorillas have been named', on the page announcing the 21st ceremony). Fossey: RDB tomb page re-read; it says both that only the graveyard remains and that the house where she was murdered is at the site; copy follows the coordinator's ruling (house can still be seen). '13 km' cut from the drive paragraph, the stay FAQ and the Musanze box note.",
-      "Final-score fix (3 Dec): Fossey house sentence now follows the RDB tomb page ('All that remains today is the graveyard')."
+      "Final-score fix (3 Dec): Fossey house sentence now follows the RDB tomb page ('All that remains today is the graveyard').",
+      "Last-score consistency fix (3 Dec): box bands La Palme budget as in musanze and where-to-stay; Hotel Muhabura (no dated rate) kept in the text, out of the box; Amakoro box rate without the 'not yet published' clause. Lint: Musanze box has 2 named hotels because no dated mid-range Musanze rate is readable."
     ]
   }
 }

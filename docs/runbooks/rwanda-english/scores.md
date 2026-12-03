@@ -139,3 +139,11 @@
 | where-to-stay-rwanda | last 8.6 (blind, no wrong fact) | PASSED |
 | food-rwanda | last 8.4 (blind, no wrong fact) | fix (fix-food-last.md) |
 | festivals-and-events-rwanda | last 8.6 (blind, no wrong fact) | PASSED |
+| first-trip-rwanda | last 8.6 (blind, no wrong fact) | PASSED; then booking-order sentence (discount before USD 1,050 permit) and 980/1,000 season gaps fixed -> confirm score |
+| best-time-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
+| volcanoes-national-park | last 8.7 (blind, no wrong fact) | PASSED; then box band La Palme budget, Muhabura out of box, Amakoro clause cut -> confirm score |
+| musanze | last 8.5 (blind, no wrong fact) | PASSED |
+| transport-rwanda | last 8.6 (blind, no wrong fact) | PASSED |
+| entry-rwanda | last 8.8 (blind, no wrong fact) | PASSED |
+| health-and-safety-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
+| money-rwanda | last 8.7 (blind, no wrong fact) | PASSED |

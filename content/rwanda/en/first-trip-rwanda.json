@@ -58,7 +58,7 @@
    "title": "What a day costs",
    "paragraphs": [
     "Most of a Rwanda budget is paid in US dollars: permits, park fees, lodges and the vehicle. Rwandan francs (RWF) cover meals in town, drinks, small shops and tips. On 1 December 2026 the National Bank of Rwanda's average rate was about RWF 1,480 to the US dollar.",
-    "The recommended trip is the nine-day circuit plus a last night in Kigali, ten days in all. Two people sharing pay about USD 460 to 650 per person per day all in from November to mid-December and March to May, from budget rooms to comfort lodges, and about USD 520 to 760 from June to September; at mid-range that is about USD 550 a day in the low season and USD 610 in the high season. Those figures cover rooms, meals in Kigali and at full-board lodges, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for drinks and extras. Lunches on the road, and on a budget the meals in Musanze and at Uwinka, are not in the total: no restaurant there publishes its prices. October costs two people about USD 990 more than the low season, because lodges are still on low rates but the permit is full price, and mid-December to February about USD 990 less than June to September, because the permit stays at USD 1,050 while lodges charge high-season rates. The [trip-cost guide](rwanda/rwanda-trip-cost) itemises all three levels.",
+    "The recommended trip is the nine-day circuit plus a last night in Kigali, ten days in all. Two people sharing pay about USD 460 to 650 per person per day all in from November to mid-December and March to May, from budget rooms to comfort lodges, and about USD 520 to 760 from June to September; at mid-range that is about USD 550 a day in the low season and USD 610 in the high season. Those figures cover rooms, meals in Kigali and at full-board lodges, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for drinks and extras. Lunches on the road, and on a budget the meals in Musanze and at Uwinka, are not in the total: no restaurant there publishes its prices. October costs two people about USD 980 more than the low season, because lodges are still on low rates but the permit is full price, and mid-December to February about USD 1,000 less than June to September, because the permit stays at USD 1,050 while lodges charge high-season rates. The [trip-cost guide](rwanda/rwanda-trip-cost) itemises all three levels.",
     "The international flight comes on top: a return economy flight from Brussels to Kigali typically costs about USD 650 to 1,000 per person. The gorillas-only trip in the [5-day itinerary](rwanda/rwanda-5-days) comes to about USD 3,450 per person all in, two sharing, or about USD 690 a day, because the drive and the permit are spread over fewer days.",
     "The permit is the one cost you cannot shrink: lodges range from park campsites to rooms costing thousands of dollars a night, but every trekker pays the same RDB price. The [money guide](rwanda/money-rwanda) explains cards, ATMs and mobile money."
    ],
@@ -92,7 +92,7 @@
   {
    "title": "What to book first",
    "paragraphs": [
-    "Book in this order. First choose the dates and buy the gorilla permits, because only 96 are issued a day and they set every other night. On the low-season circuit, book and pay for the two Akagera nights and one activity there, such as the Lake Ihema sunset boat, at the same time (two paid nights in Nyungwe, or one night in each park in a row, with one paid activity, qualify too), then apply for the discount online with the lodge's receipt. Then book the Kinigi lodge, the driver-guide, the international flights and a Kigali room for the first night; the [where-to-stay guide](rwanda/where-to-stay-rwanda) names places in each area.",
+    "Book in this order. First choose the dates and the gorilla trek day, because only 96 permits are issued a day and they set every other night; at the full USD 1,500, buy the permits straight away. On the low-season circuit, book and pay for the two Akagera nights and one activity there, such as the Lake Ihema sunset boat, at the same time (two paid nights in Nyungwe, or one night in each park in a row, with one paid activity, qualify too), then apply for the discount online with the lodge's receipt and, once it is approved (about a day), buy the permits at USD 1,050. Then book the Kinigi lodge, the driver-guide, the international flights and a Kigali room for the first night; the [where-to-stay guide](rwanda/where-to-stay-rwanda) names places in each area.",
     "Leave the other activities, such as golden monkeys and Nyungwe's colobus walk and canopy walkway, to the second round. Golden monkey permits come from RDB like the gorilla permit, and Akagera and Nyungwe take cards and mobile money but no cash."
    ]
   }
@@ -132,7 +132,7 @@
   "entry-rwanda"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-02",
+ "modifiedAt": "2026-12-03",
  "sources": [
   {
    "label": "Rwanda Development Board · Mountain gorilla tracking permit",
@@ -335,7 +335,8 @@
    "Region map: spec docs/research/area-maps/regions-rwanda.json (after section 0); areamaps file not built.",
    "Advisory line is the shared brief's wording, once, in the circuit paragraph where it explains the inland route.",
    "edition_lint --urls: visitakagera.org and visitnyungwe.org home pages return 403 to the URL checker: bot protection, not a dead page.",
-   "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording."
+   "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording.",
+   "Last-score fix (3 Dec): booking order now pays the Akagera lodge and activity, applies for the discount, then buys the USD 1,050 permit (RDB low-season page); season differences 980 / 1,000 from rwanda-trip-cost."
   ]
  },
  "photos": [
