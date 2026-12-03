@@ -6,7 +6,7 @@
  "title": "Your first trip to Rwanda: gorillas only, or Akagera and Nyungwe too",
  "description": "Five days for Kigali and the gorillas, or nine with Akagera's savannah and Nyungwe's rainforest: nights, permits, daily costs and what to book first.",
  "intro": "Most first trips to Rwanda are planned around one hour. A ranger leads a group of eight up the bamboo slopes of the Virunga volcanoes to a family of mountain gorillas, and the USD 1,500 permit for that hour shapes both the route and the budget. The real choice is what surrounds it: a short trip from Kigali to the volcanoes and back, or a loop that adds the lakes and plains of Akagera in the east and the rainforest of Nyungwe in the south-west, which also makes the permit cheaper from November to May.",
- "answer": "Book the gorilla permit before anything else: **USD 1,500 per person** from the Rwanda Development Board, or **USD 1,050** from November to May if you also spend two paid nights in Akagera and/or Nyungwe, or one night in each in a row, with one paid activity there. For the gorillas alone, allow five days: one night in Kigali and three at Kinigi, by Volcanoes National Park. With nine days, add two nights in Akagera and two in Nyungwe, where the colobus walk and the canopy walkway cost USD 40 a person each. Travel with a driver-guide and a 4x4 for the whole trip; all in, allow about USD 550 per person a day at mid-range in the low season, two sharing.",
+ "answer": "Book the gorilla permit before anything else: **USD 1,500 per person** from the Rwanda Development Board, or **USD 1,050** from November to May if you also spend two paid nights in Akagera and/or Nyungwe, or one night in each in a row, with one paid activity there. For the gorillas alone, allow five days: one night in Kigali and three at Kinigi, by Volcanoes National Park. With nine days, add two nights in Akagera and two in Nyungwe, where the colobus walk and the canopy walkway cost USD 40 a person each. Travel with a driver-guide and a 4x4 for the whole trip; all in, the nine-day plan costs about USD 5,320 per person (USD 10,640 for two) at mid-range from November to May, two sharing, and about USD 5,980 (USD 11,960) from June to September.",
  "duration": "5 days (4 nights) for the gorillas; 9 days (8 nights) for the circuit with Akagera and Nyungwe",
  "base": "Kigali, then Kinigi for Volcanoes National Park; on the circuit also Akagera and the eastern side of Nyungwe",
  "season": "June to August is the driest time in the volcanoes; from November to May the gorilla permit costs 30% less when combined with Akagera or Nyungwe nights.",
@@ -336,7 +336,8 @@
    "Advisory line is the shared brief's wording, once, in the circuit paragraph where it explains the inland route.",
    "edition_lint --urls: visitakagera.org and visitnyungwe.org home pages return 403 to the URL checker: bot protection, not a dead page.",
    "Meal ruling (2 Dec): coverage sentence now says meals in Kigali and at full-board lodges; meals in Musanze and at Nyungwe outside full board are out of the total, said once with the ruling's wording.",
-   "Last-score fix (3 Dec): booking order now pays the Akagera lodge and activity, applies for the discount, then buys the USD 1,050 permit (RDB low-season page); season differences 980 / 1,000 from rwanda-trip-cost."
+   "Last-score fix (3 Dec): booking order now pays the Akagera lodge and activity, applies for the discount, then buys the USD 1,050 permit (RDB low-season page); season differences 980 / 1,000 from rwanda-trip-cost.",
+   "Confirm-score fix (3 Dec): answer box prices the nine-day plan from rwanda-9-days (5,320 / 10,640 low; 5,980 / 11,960 June-Sep) instead of the ten-day per-day figure."
   ]
  },
  "photos": [

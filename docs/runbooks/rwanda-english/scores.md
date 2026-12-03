@@ -148,3 +148,5 @@
 | health-and-safety-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
 | money-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
 | food-rwanda | fix-food-last applied (meal-cost section, lodge meal basis, box cut to named places) | confirm score pending |
+| first-trip-rwanda | confirm 8.6 (blind, no wrong fact) | PASSED; then nine-day cost line priced from rwanda-9-days -> confirm2 |
+| volcanoes-national-park | confirm 8.7 (blind, no wrong fact) | PASSED; then Day 4 caves report at Kinigi HQ (RDB) -> confirm2 |
