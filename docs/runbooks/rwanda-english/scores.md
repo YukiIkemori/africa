@@ -147,3 +147,4 @@
 | entry-rwanda | last 8.8 (blind, no wrong fact) | PASSED |
 | health-and-safety-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
 | money-rwanda | last 8.7 (blind, no wrong fact) | PASSED |
+| food-rwanda | fix-food-last applied (meal-cost section, lodge meal basis, box cut to named places) | confirm score pending |
