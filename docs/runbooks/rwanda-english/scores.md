@@ -108,3 +108,4 @@
 | festivals-and-events-rwanda | score7 8.4 -> coordinator pass -> score8 8.6 (blind) | PASSED; polish applied (permit condition in full, Liberation Day venues) |
 | (edition) | consistency audit (audit-consistency.md) and photo audit (audit-photos.md) | round-7 rulings; audit fixers on 15 guides |
 | nyungwe | final rescore rf 8.6 (blind) | PASSED; accuracy polish in polish-wave.md |
+| rwanda-5-days | final rescore rf 8.6 (blind, no wrong fact) | PASSED; polish in polish-wave.md |
