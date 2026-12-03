@@ -14,3 +14,9 @@
 - Add one malaria line (risk throughout, Kigali included, per health-and-safety-rwanda wording) with a link to health-and-safety-rwanda.
 - Umuganda sentence: one plan per case (day 2 or day 5 the last Saturday).
 - Optional: a small cost table (rooms 1,250; permits 3,200; driver-guide + allowance + transfer 1,620; Kigali meals ~30; visas 100; tips 60; data 7; 10% ~630; total 6,900).
+## solo-female-travel-rwanda (rf 8.6, passed)
+- Answer box: drop the USD 1,050 bracket for a route that does not qualify (or tie it to the nine-day route's paid nights).
+- "About USD 1,330 more" -> 1,320 (totals as shown).
+- Nyungwe walks sentence: night walks are not daytime walks.
+- Return transfer USD 120 in prose vs USD 60 in the table: explain (driver-guide drops you at the airport on day 5).
+- Kayonza bus option: how to get the 28 km to the gate without a moto-taxi, or cut it.
