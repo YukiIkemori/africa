@@ -2,7 +2,8 @@
 
 ## Stage
 
-**english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
+**english-prechecked (2026-12-03), review in progress.** Precheck record below ("English precheck").
+Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
 acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
 Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
 country stays `hidden`; `site/country-policy.json` was not touched.
@@ -101,3 +102,56 @@ Each guide changed after it passed got one more blind score; the table gives tha
 - The RURA fuel-cap communiqué is an image PDF and was read the same way.
 - One&Only Gorilla's Nest returned no readable text; it is named without a price.
 - Some sources re-read on 3 Dec before midnight UTC still carry `checkedOn` 2026-12-02; sources read later carry 2026-12-03.
+
+## English precheck (2026-12-03)
+
+Prechecker: Claude, acceptance session (did not write, fix or score the drafts), with one fresh worker per guide.
+Branch `claude/lucid-fermat-kh523i` (draft PR #22); `main` was already contained. Head after the precheck: see
+`git log` (commit "Rwanda precheck: ledger evidence for the trip-cost extras sentence").
+
+- **Claims ledger** `docs/precheck/rwanda/english-claims.json`: 1,618 claims, `claims.py check` 0 problems.
+  ok 1,404, general 180, unverifiable 34 (none above 5.3% of a guide); resolved 161 (fixed and softened sentences).
+  Every ok has a page quote; sentences resting on two pages name the second in `note` ("also: URL — 'quote'");
+  derived totals list their inputs and arithmetic.
+- **Fixes by kind** (about 600 strings in 19 guides, two claims rounds plus two cross-guide sweeps):
+  - *Wrong fact:* Ebola rule now Rwanda Biomedical Centre's (30 days, transit included); visa ("everyone else pays
+    USD 50" wrong: free 30-day visas for AU, Commonwealth and Francophonie citizens, free 90-day visas for some others);
+    Akagera boat times and sunset trip; memorial visit "at least an hour and a half", closures, under-12 rule; Kwita
+    Izina 2026 = 18 babies (not 22; "438 named" dropped); MoMo fees are published (MTN tariff page); La Palme USD 120
+    is the executive suite; King Faisal Hospital address; Mille Collines "premier" (not "first") grand hotel; Nyungwe
+    has no day rate; activity cancellation terms; Akagera Karenge fee (both park figures stated).
+  - *Booking-critical / plan:* rwanda-9-days day 3 was not feasible in daylight (Akagera crossing "at least 5-6 hours",
+    exit by 18:00): now turns at Mihindi, back by 17:00 (also akagera); booking order (Akagera lodge + activity, then the
+    low-season application with the receipt); "what to book, in order" added to 9-days; full low-season condition
+    everywhere, "in either order" removed; Musanze budget now includes the USD 40 driver allowance (USD 4,620 for two,
+    3,630 Nov-May); akagera totals rounded with a 10% line (USD 2,960 / 3,090).
+  - *Condition / label:* driver USD 40 = "allowance and accommodation" (Rwanda Car Rental); USD 350 / 60 labelled
+    Visit Rwanda's 2024 package prices; taxi fares RURA's 2019 tariff; airport taxis "listed" not "licensed" by RAC;
+    WMO tables labelled 1961-1990 averages; reseller rates named.
+  - *Consistency:* Kinigi-Munazi day (7 h 30-8 h 30 driving, about 10 h 30 door to door, arrive about 16:30); Musanze
+    about 1,850 m; twelve gorilla families; Uwinka Guesthouse "USD 115 a night for double occupancy"; road numbers (NR6,
+    NR18...) removed from reader copy; first-trip gets a "Before you fly" section; best-time gets the season totals.
+  - *Voice:* research narrative, unsupported comparatives ("most visitors", "usual", "first", "far less"), "ask for a
+    quote" and "before sunrise" phrasing removed; chimpanzee 05:30 start now cites Germany's day-only driving advice.
+  - *Sources:* Wikivoyage, a tour blog and an unreadable Culture Trip page removed; the 403 Nominatim URL replaced with
+    OSM node links.
+- **Totals re-added** (trip-cost all 12 cells, 9-days four seasons, 5-days USD 6,900, where-to-stay 13 two-night
+  totals): all correct. Open: 9-days' combined "Kigali meals, visas, SIM data and tips" line carries the ruled USD 50
+  for Kigali meals while its named meals come to about USD 26; the four 9-days totals are marked unverifiable.
+- **Self-measured samples** (`docs/precheck/rwanda/precheck-samples.md`): seed 31203 **9 of 40 missed** (patterns:
+  second page not named, derived totals, wording drift) -> second claims round across all 19 guides; seed 41203
+  **3 of 40 missed** (limit 1): permit USD 1,050 derivation not named, Ubumuntu USD 20 option, a Musanze FAQ add-on;
+  each fixed across the edition. No third sample (two rounds is the limit); the review draws its own.
+- **Photos** (review step, done early): 84 opened, 22 flagged, 16 replaced, 1 recaptioned, heroes and order fixed;
+  57 licences spot-checked, all match.
+- **Hard-to-translate sentences rewritten** (check in every language at translation): the low-season permit condition
+  (split, condition kept in full) in gorilla, money, best-time, health, festivals, where-to-stay; the reschedule
+  sentence (20% on every change; RDB approval inside seven days); Ebola entry sentence; "which the daylight advice
+  rules out" (nyungwe, transport); Kigali answer box "there"; the Isange paragraph (solo); the 5-days Umuganda "it"
+  sentence; the trip-cost "costs less between November and May, because..." sentence.
+- **Open for the reviewer / Yuki:** Musanze altitude (RDB 1,700 m vs Visit Rwanda 1,850 m; guides use 1,850);
+  gorilla families (Visit Rwanda 12 vs RDB 10; guides use 12); Karenge guide fee (RWF 20,000 vs 30,000);
+  Ruhondo Beach Resort boat hire (operator page only); Eid 2027 (expected dates only); Hobe and Rwanda Film Festival
+  (undated Visit Rwanda page); Nyandungu hours (2022 RDB notice); yellow-fever transit (no Rwandan page);
+  MoMo registration and an airport ATM (no page); no Kinigi budget lodge or dated Musanze mid-range rate; Bisate and
+  Magashi levies; One&Only rate; timings that rest on sunrise or dusk (no official page) are unverifiable.
