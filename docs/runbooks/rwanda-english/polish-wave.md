@@ -59,3 +59,15 @@
 - Description: not "rooms and meals" (some meals are outside the total).
 - June–Sep mid per day: write it so 6,150 / 10 reads right (615, or "about 610" consistently with money and first-trip: keep 610 everywhere if unchanged).
 - Write out National Bank of Rwanda once.
+## musanze (rf 8.6, passed)
+- Caves: name the reporting point plainly: the Volcanoes park headquarters at Kinigi (RDB: "Park Headquarters in Musanze", i.e. Musanze District), 13 km from town; the cave is about 11 km back towards town; match volcanoes-national-park and rwanda-5-days. Day 3 timing must still leave town after sunrise.
+- Hotel box: Hotel Muhabura (no dated rate) out of the box into prose, as where-to-stay now does; La Palme the budget pick.
+- "Other half days": asOf and one access fact each, or trim.
+## akagera (rf 8.6, passed)
+- The plan's 07:30 first boat (USD 35 pp) must be in the total, or be marked optional and outside it: recompute the answer box and budget (2,618/2,742 -> 2,688/2,812; self-drive 1,788/1,912).
+- 9-day cross-reference: describe what rwanda-9-days now does (read it): no "June to August" limit.
+- Day north: a turnaround time so the drive back reaches Ruzizi before dark.
+- Flooding/reception caution in the answer and section 1 only.
+## kigali (rf 8.8, passed)
+- Source or drop "about 800 m behind the Convention Centre roundabout"; harmonise Kandt's title (intro vs section 3).
+- Umuganda: answer box plus one line each under memorial and museum hours.

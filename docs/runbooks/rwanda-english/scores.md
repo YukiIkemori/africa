@@ -118,3 +118,6 @@
 | entry-rwanda | final rescore rf 8.2 (blind) | fix (fix-entry-rf.md): EATV vs Kenya eTA |
 | health-and-safety-rwanda | final rescore rf 8.7 (blind, all checked live) | PASSED; polish in polish-wave.md |
 | rwanda-trip-cost | final rescore rf 8.7 (blind, all arithmetic verified) | PASSED; polish in polish-wave.md |
+| musanze | final rescore rf 8.6 (blind) | PASSED; polish |
+| akagera | final rescore rf 8.6 (blind) | PASSED; polish (07:30 boat not in total) |
+| kigali | final rescore rf 8.8 (blind) | PASSED; polish |
