@@ -110,3 +110,4 @@
 | nyungwe | final rescore rf 8.6 (blind) | PASSED; accuracy polish in polish-wave.md |
 | rwanda-5-days | final rescore rf 8.6 (blind, no wrong fact) | PASSED; polish in polish-wave.md |
 | solo-female-travel-rwanda | final rescore rf 8.6 (blind) | PASSED; polish in polish-wave.md |
+| transport-rwanda | final rescore rf 8.6 (blind, no wrong fact) | PASSED; polish in polish-wave.md |

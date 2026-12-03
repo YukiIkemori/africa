@@ -20,3 +20,9 @@
 - Nyungwe walks sentence: night walks are not daytime walks.
 - Return transfer USD 120 in prose vs USD 60 in the table: explain (driver-guide drops you at the airport on day 5).
 - Kayonza bus option: how to get the 28 km to the gate without a moto-taxi, or cut it.
+## transport-rwanda (rf 8.6, passed)
+- Drive table: Kigali–Musanze 90 min + Musanze–Kinigi 20 min vs Kigali–Kinigi 2 h 30: reconcile (e.g. "about 90 minutes to 2 hours" for Musanze, or one line on town traffic and the climb); airport–Kinigi row gets a time; Uwinka row legs must add up (park: 213 km).
+- Long rows: driving time plus the itinerary figure with stops, same as rwanda-9-days (follow 9-days' final wording).
+- Kabarondo to the gate 24 km (reception 3 km further), as akagera; Akagera 109 km City Tower–Ruzizi per ruling.
+- Label the USD 40 allowance as Rwanda Car Rental's; drop the unsourced "fuel and park vehicle fees can be extra"; cut the second "yardstick" sentence.
+- Move the chimp/daylight paragraph out of the opener into the Nyungwe paragraph.
