@@ -1,7 +1,7 @@
 # Rwanda English edition: writer's handoff
 
 Writer: Claude, 2026-12-01 to 2026-12-03. Branch `claude/lucid-fermat-kh523i` (this session could not push to
-`claude/rwanda-english`, the branch of draft PR YukiIkemori/africa#11; the working branch holds all of #11's
+`claude/rwanda-english`, the branch of draft PR YukiIkemori/africa#11; draft PR YukiIkemori/africa#22 replaces it, and the working branch holds all of #11's
 commits plus `main`). Plan and lineup: `docs/rwanda-plan.md`; brief: `docs/rwanda-writing-brief.md`; research:
 `YukiIkemori/others`, `research/africa/rwanda/`. Every guide is `review.status: "drafted"` with no
 `factCheckedOn`, `photosApprovedOn` or `offersCheckedOn`. The country stays `hidden`; `site/country-policy.json`
