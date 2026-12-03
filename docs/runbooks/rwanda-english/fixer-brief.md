@@ -1,6 +1,6 @@
 # Fixer brief (AfricaVela Rwanda, one guide per fixer)
 
-Repository /home/user/africa, branch claude/rwanda-english checked out. Today is 2026-12-02.
+Repository /home/user/africa, branch claude/rwanda-english checked out. Today is 2026-12-03 (UTC).
 Do NOT run git. Edit only `content/rwanda/en/<slug>.json` (and its routemap if it is an itinerary). Never edit
 another guide, registry.json, country.json, photos.json or site/. If another guide needs aligning, write one line to
 `/home/user/africa/.work/rwanda/decisions.md` instead (append; create the folder if needed).
@@ -14,9 +14,9 @@ calm, warm, precise voice for a first-time visitor: the answer first, each cauti
 no research narrative, no source as sentence subject, no first person, no mention of AI, no "checked on DATE" in a
 sentence. New facts only from pages you re-open today with `python3 tools/readpage.py URL "regex"` (never get around a
 403, TLS error or bot wall; a blocked page is at most one plain sentence and a review.notes line). Never invent a
-fact to satisfy a fix: soften or cut the claim and list it in review.notes. Every new source gets `checkedOn`
-2026-12-02. Currencies explicit (RWF, USD). Keep `photos`, `review.status: "drafted"`, no factCheckedOn; move
-`modifiedAt` to 2026-12-02; add one review.notes line for this round. Re-read the JSON from disk right before you
+fact to satisfy a fix: soften or cut the claim and list it in review.notes. Every source you re-open today gets `checkedOn`
+2026-12-03. Currencies explicit (RWF, USD). Keep `photos`, `review.status: "drafted"`, no factCheckedOn; move
+`modifiedAt` to 2026-12-03; add one review.notes line for this round. Re-read the JSON from disk right before you
 write it (json.load / json.dump with ensure_ascii=False, indent as the file has it).
 
 Finish: `python3 tools/article_check.py rwanda <slug>` (only the factCheckedOn complaint allowed) and
