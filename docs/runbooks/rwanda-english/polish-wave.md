@@ -33,3 +33,9 @@
 - Day 4 caves: where they are (NR2, about 4 km west of Musanze, about 11 km / a quarter hour from the park office).
 - Kwita Izina count: "438 gorillas named by 2026" ambiguous -> match festivals (the page that announced the 21st ceremony); Fossey: RDB says the house where she died can still be seen.
 - Cut repetitions ("13 km" six times; low-season condition in full twice).
+## gorilla-trekking-rwanda (rf 8.8, passed)
+- Trek-day cost: add the driver's allowance (USD 40) and the RDB trek-guide tip (USD 10): about USD 3,410 for two full price, USD 2,510 discounted (recompute).
+- Bus travellers: car with driver for the trek morning: Rwanda Car Rental from about USD 100 (RAV4) / 140 (Land Cruiser) a day plus USD 40 allowance and fuel (transport wording).
+- "90-minute drive from Kigali" -> name the start (from Nyabugogo, RDB); same-day return to Kigali: leave Kinigi by about 14:30.
+- Season copy: September–November short rains, October wet and full price.
+- Voice: cut "This guide covers…", merge the duplicated jobs line, fix the RDB-guides sentence.
