@@ -154,3 +154,16 @@ Solo five-day all-in (W1, final after polish; supersedes earlier solo lines): al
   each, consecutive) plus one paid activity there; a September date pays USD 1,500.
 - **Uwinka campsite:** USD 50 per person plus the USD 15 per person camping fee, so USD 130 for two, as nyungwe and
   trip-cost give.
+
+## NEW TOTALS (round 7, 3 Dec 2026; chimpanzees out, boat USD 35 and night drive USD 40 in, road lunches out at every level)
+Trip-cost (10 days / 9 nights), per person / for two:
+| Season | Budget | Mid-range | Comfort | Per day pp (b/m/c) |
+|---|---|---|---|---|
+| 1 Nov–14 Dec, Mar–May (low) | 4,650 / 9,300 | 5,490 / 10,980 | 6,520 / 13,040 | 460 / 550 / 650 |
+| October | 5,140 / 10,280 | 5,980 / 11,960 | 7,010 / 14,020 | 510 / 600 / 700 |
+| 15 Dec–Feb | 4,750 / 9,500 | 5,650 / 11,300 | 7,140 / 14,280 | 480 / 570 / 710 |
+| June–Sep | 5,250 / 10,500 | 6,150 / 12,300 | 7,640 / 15,280 | 520 / 610 / 760 |
+Mid-range with flight (Brussels, KAYAK USD 650–1,000): 6,140–6,490 pp, 12,280–12,980 for two. Park fees and activities USD 600 pp.
+rwanda-9-days, mid-range for two / pp: low 10,640 / 5,320; October 11,620 / 5,810; 15 Dec–Feb 10,960 / 5,480; June–Sep 11,960 / 5,980; with flight (low) 11,940–12,640 for two.
+Day 8 Nyungwe: colobus walk (morning) + canopy walkway (afternoon), USD 40 each, from Uwinka. Both loops about 840 km.
+SUPERSEDES: 11,040 / 5,520 (trip-cost mid low), 4,690/5,520/6,560 and 5,280/6,190/7,680 pp, 10,700 / 12,040 (9-days), per-day 470/550/660 etc.
