@@ -52,3 +52,10 @@
 - S4: two "Germany says" attributions as plain facts (keep the source).
 ## visa wording sweep (first-trip, money, trip-cost)
 - "at most USD 50" -> "USD 50 (single entry)" as entry-rwanda (Visit Rwanda: fee "must not exceed 50 / 70 USD"; High Commission "$50").
+## rwanda-trip-cost (rf 8.7, passed)
+- Flame Tree hotel box: "nights": 2 with note "Nights 1 and 9" books two nights in a row: set 1 night and say night 9 is a separate booking (stayText agrees).
+- Four-season table (per person and for two: low, October, 15 Dec–Feb, June–Sep from NEW TOTALS) instead of the ±990 paragraph.
+- The meals-not-in-total note once, after the totals table; table row "Meals in Kigali".
+- Description: not "rooms and meals" (some meals are outside the total).
+- June–Sep mid per day: write it so 6,150 / 10 reads right (615, or "about 610" consistently with money and first-trip: keep 610 everywhere if unchanged).
+- Write out National Bank of Rwanda once.

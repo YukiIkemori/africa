@@ -117,3 +117,4 @@
 | rwanda-9-days | final rescore rf 8.6 (blind, arithmetic verified) | PASSED; polish in polish-wave.md |
 | entry-rwanda | final rescore rf 8.2 (blind) | fix (fix-entry-rf.md): EATV vs Kenya eTA |
 | health-and-safety-rwanda | final rescore rf 8.7 (blind, all checked live) | PASSED; polish in polish-wave.md |
+| rwanda-trip-cost | final rescore rf 8.7 (blind, all arithmetic verified) | PASSED; polish in polish-wave.md |
