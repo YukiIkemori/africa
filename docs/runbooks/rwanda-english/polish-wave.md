@@ -26,3 +26,10 @@
 - Kabarondo to the gate 24 km (reception 3 km further), as akagera; Akagera 109 km City Tower–Ruzizi per ruling.
 - Label the USD 40 allowance as Rwanda Car Rental's; drop the unsourced "fuel and park vehicle fees can be extra"; cut the second "yardstick" sentence.
 - Move the chimp/daylight paragraph out of the opener into the Nyungwe paragraph.
+## volcanoes-national-park (rf 8.6, passed)
+- Day 4 Nyungwe ending: leave Kinigi at first light, about 06:00, 310 km, 7 h 30–8 h 30 on the road, at Munazi before 17:00 (as rwanda-9-days / transport).
+- Budget: add the meal-ruling sentence for the road lunches (days 1 and 4); cut the second porter sentence; optional short table.
+- Amakoro: same wording as where-to-stay after its fix (2026 table labelled, runs to 5 Jan 2027; no past windows as bookable).
+- Day 4 caves: where they are (NR2, about 4 km west of Musanze, about 11 km / a quarter hour from the park office).
+- Kwita Izina count: "438 gorillas named by 2026" ambiguous -> match festivals (the page that announced the 21st ceremony); Fossey: RDB says the house where she died can still be seen.
+- Cut repetitions ("13 km" six times; low-season condition in full twice).
