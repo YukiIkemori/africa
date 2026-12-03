@@ -16749,10 +16749,10 @@
    "path": "answer",
    "sentence": "From November to May it costs **USD 1,050** with the low-season discount, which needs paid nights and one paid activity in Akagera and/or Nyungwe (conditions below); pay the lodge and activity first, apply with the receipt, then buy the permit.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May | 30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "also: https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking — 'Foreigner $ 1500'; USD 1,050 = 1,500 less 30%; 'Processing Time: 1 Day'. Receipt-first order follows from the RDB 'Confirmation Payment receipt' requirement."
   },
   {
    "id": "first-trip-rwanda:c1a7e3939116",
@@ -16782,10 +16782,10 @@
    "path": "answer",
    "sentence": "All in at mid-range, two sharing, the five-day trip costs about USD 3,450 per person and the nine-day plan about USD 5,320 (USD 10,640 for two) in the low season (1 November to 14 December and March to May); the trip-cost guide gives the other seasons.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "unverifiable",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "derived: nine-day low-season total 5,320 pp / 10,640 for two and 5-day 3,450 pp (6,900 for two) are the round-7 totals of rwanda-trip-cost and rwanda-5-days (inputs: permit 1,500/1,050, park fees, driver-guide 350+40 a day, lodges, visa 50, 10% buffer); no single official page; unchanged from the verified answer, only the other three seasons removed."
   },
   {
    "id": "first-trip-rwanda:c3abe626175c",
@@ -16826,10 +16826,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "| Trip | Nights | Gorilla permit | Suits |\n| --- | --- | --- | --- |\n| Gorillas only, 5 days | Kigali 1, Kinigi 3 | USD 1,500 all year | A short trip, or a stop on the way to Kenya or Tanzania |\n| The circuit, 9 days | Kigali 1, Akagera 2, Kinigi 3, Nyungwe 2 | USD 1,050 from November to May with the low-season discount (conditions below), USD 1,500 from June to October | A first trip that wants savannah, gorillas and rainforest |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May | 30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "also: https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking — 'Foreigner $ 1500'; USD 1,050 = 1,500 less 30% (Nov-May only per RDB); nights 1+3 / 1+2+3+2 = 4 and 8 nights as the duration field."
   },
   {
    "id": "first-trip-rwanda:d380f665d913",
@@ -16859,10 +16859,10 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "The leg from the volcanoes to Nyungwe, about 310 km back through Kigali and on through Huye, takes 7 hours 30 minutes to 8 hours 30 minutes of driving and about 10 hours 30 minutes door to door with a lunch stop: leave Kinigi at about 06:00 and you arrive by about 16:30.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2024/06/Frequently-Asked-Questions.pdf",
+   "evidence": "It takes 5 to 6 hours to drive from Kigali to Nyungwe (213km to Uwinka Visitor Center)",
+   "note": "derived: Kinigi-Kigali 2 h 30 (also: https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf — '2hrs 30 minutes road transfer') + Kigali-Uwinka 5-6 h = 7 h 30-8 h 30 of driving; about 310 km = OSRM Kinigi-Huye 220 + Huye-Uwinka 91 (sources); 10 h 30 door to door and 06:00 start / 16:30 arrival as rwanda-9-days (stops are the guide's own planning)."
   },
   {
    "id": "first-trip-rwanda:3ac793b262f3",
@@ -16881,10 +16881,10 @@
    "path": "sections[0].paragraphs[4]",
    "sentence": "Check your own government's travel advice before you book; the health and safety guide covers the border areas.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice to check one's own government's advice; no figure"
   },
   {
    "id": "first-trip-rwanda:387c2073350d",
@@ -16936,10 +16936,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Canada asks for a high degree of caution in the section of the park along the DR Congo border, and Germany says park hikes are possible only with state-registered guides.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Exercise a high degree of caution in the section of Volcanoes National Park (Musanze district) along the border with the DRC",
+   "note": "also: Auswaertiges Amt (https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026) — 'Wanderungen im Nyungwe-Forest- und/oder Volcanoes-Nationalpark nur mit staatlich registrierten Führern möglich sind'. No RDB or Visit Rwanda page states the registered-guide rule; credit stays with Germany."
   },
   {
    "id": "first-trip-rwanda:bdcc13218dd8",
@@ -16980,10 +16980,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "From November to May it costs **USD 1,050** with the low-season discount, which applies if you also stay two paid nights in Akagera and/or Nyungwe, or one paid night in each in a row, with one paid activity there.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May | 30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "also: https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/mountain-gorilla-tracking — 'Foreigner $ 1500'; 1,050 = 70% of 1,500. 'paid' = hotel payment receipt."
   },
   {
    "id": "first-trip-rwanda:274bcaacde31",
@@ -17090,10 +17090,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "International visitors pay **USD 150 each for two nights**, a Rwandan-registered vehicle USD 10, and the sunset boat USD 45 per person.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "International Visitor 100 150 200 [1 Day/Night, 2 Nights, 3 Nights] | Vehicle fee Vehicle / Minibus (Rwandan/EAC registered) 10 | Boat trip - scheduled sunset trip Price pp / 1 hrs 45 30",
+   "note": "Akagera NP Pricing List 2026-2027 (PDF, text extracted with pdftotext; pdftotext layout: sunset USD 45 adult, 30 child)."
   },
   {
    "id": "first-trip-rwanda:c9987810670e",
@@ -17112,10 +17112,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "From the Uwinka visitor centre a park guide leads the colobus walk to the forest's supergroup of black-and-white colobus monkeys, and the canopy walkway is a suspension bridge through the treetops; in the latest price list the park publishes (2025–2026), each costs USD 40 per person and park entry for international adults is USD 150 for two nights.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "CANOPY WALK, GUIDED BIRDING, PRIMATE TRACKING AND NIGHT TREKS - PER PERSON ... International & Africa visitor $40 | PARK FEES - INTERNATIONAL GUESTS 1 NIGHT 2 NIGHTS 3 NIGHTS Adult park fees (per person per night) $100 $150 $200",
+   "note": "also: https://visitnyungwe.org/ — 'Track a \"super troop\" of more than 400 Angolan black and white colobus monkeys, starting from Uwinka Visitor Centre.' 2025-2026 sheet is still the newest published (checked 3 Dec 2026). Page text saved from pdftotext."
   },
   {
    "id": "first-trip-rwanda:d6faa5ec8a66",
@@ -17123,10 +17123,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Chimpanzee tracking exists too, at **USD 150 per person** (no under-15s), but it starts at 05:30, before the daylight driving this plan keeps to, so the nine-day circuit spends its Nyungwe day on the colobus walk and the canopy walkway.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "CHIMPANZEE TRACKING - PER PERSON Maximum 8 adults per community. ... No children under the age of 15 years ... International & Africa visitor $150",
+   "note": "also: https://visitrwanda.com/interests/primate-tracking/ — 'Tracking starts early, at 5.30am'. The reason for not planning it (daylight driving, Germany 'grundsaetzlich nur bei Tag') is the edition's planning choice."
   },
   {
    "id": "first-trip-rwanda:e8752288b38b",
@@ -17244,10 +17244,10 @@
    "path": "sections[4].paragraphs[0]",
    "sentence": "Airport taxis (ATAK and Move) wait at the ranks outside the arrivals gate at any hour and cost about RWF 9,200 to the centre on RURA's 2019 taxi tariff (RWF 1,500 for the first kilometre, RWF 700 for each kilometre after); a private transfer booked ahead costs about USD 60 per vehicle (Visit Rwanda's 2024 package prices).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rac.co.rw/stores-and-duty-free-shops",
+   "evidence": "These airport transport taxis are available 24/7 at designated taxi/cabs ranks. Kindly look for taxi drivers outside the arrival gate.",
+   "note": "unchanged sentence apart from dropping 'as Rwanda Airports Company lists them'; also: ATAK and Volkswagen Mobility Solutions (MOVE) on the same page; RURA tariff (RWF 1,500 first km, 700/km) and Visit Rwanda priced packages (airport transfer USD 60 per vehicle) as before; RWF 9,200 = 1,500 + 11 x 700 for 12 km (OSRM)."
   },
   {
    "id": "first-trip-rwanda:8d3731863efc",
@@ -17431,10 +17431,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Buy travel insurance that covers the gorilla permit and medical evacuation; the health and safety guide explains why.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "advice (buy insurance covering the permit and evacuation); supported by the health guide: UK warnings page insurance, France 'contrat d'assistance ... rapatriement'; no figure"
   },
   {
    "id": "first-trip-rwanda:6608a8fc5c8c",
@@ -17486,10 +17486,10 @@
    "path": "sections[6].paragraphs[2]",
    "sentence": "Tips are given in cash; a rough guide is USD 10 a day for professional guides and drivers and USD 2 for trekking porters.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "Tipping is discretionary and appreciated. Cash is usually preferred. As a rough guide, tip professional guides and drivers US $10 per day, trekking porters US $2.",
+   "note": "attribution to Visit Rwanda moved to sources"
   },
   {
    "id": "first-trip-rwanda:443403dc7764",
@@ -17585,10 +17585,10 @@
    "path": "sections[8].paragraphs[0]",
    "sentence": "On the low-season circuit, book and pay for the two Akagera nights and one activity there, such as the Lake Ihema sunset boat, at the same time, then apply for the discount online with the lodge's receipt and, once it is approved (about a day), buy the permits at USD 1,050 (conditions in the gorilla section above).",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May | 30% Discount requirements are: * For combined trips to other National Parks in Rwanda (Akagera NP and/or Nyungwe NP) - Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "also: 'Processing Time: 1 Day'; sunset boat USD 45 at Akagera price list; USD 1,050 = 1,500 less 30%"
   },
   {
    "id": "first-trip-rwanda:26ed862bae92",
@@ -17673,10 +17673,10 @@
    "path": "faqs[3].a",
    "sentence": "Self-drive is possible with an International Driving Permit.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "You must carry an International Driving Permit.",
+   "note": "Canada advice"
   },
   {
    "id": "first-trip-rwanda:7f4a7853d649",
@@ -17695,10 +17695,10 @@
    "path": "faqs[4].a",
    "sentence": "From November to May it drops to USD 1,050 with the low-season discount (conditions in the permit answer above), in exchange for more rain: February to May is a rainy season, with April the wettest month.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May | 30% Discount requirements are",
+   "note": "also: https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security — rainy seasons February to May and September to December, April the peak (as source list)"
   },
   {
    "id": "first-trip-rwanda:c1f5ca47a469",
