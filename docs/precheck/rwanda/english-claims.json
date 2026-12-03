@@ -16067,10 +16067,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "British, Canadian, French and other free-visa nationals who cross into Uganda and come back to Kigali for their flight simply get a new free 30-day visa on arrival.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-entree-sejour",
+   "evidence": "Les ressortissants français peuvent obtenir à leur arrivée au Rwanda un visa touristique gratuit d’une validité maximale de 30 jours avec entrée simple. Après toute sortie du territoire, il faut déposer une nouvelle demande de visa pour entrer au Rwanda.",
+   "note": "also: https://visitrwanda.com/facts/immigration-visas/ — 'Citizens of country members to the African Union, Commonwealth and La Francophonie can get free visas upon arrival in Rwanda for a visit of 30 days.'"
   },
   {
    "id": "entry-rwanda:900abe8dda5e",
@@ -16078,10 +16078,10 @@
    "path": "sections[0].paragraphs[2]",
    "sentence": "Paying nationals should read the East Africa Tourist Visa section below before they go.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Pointer to the section below."
   },
   {
    "id": "entry-rwanda:247b5b9a0fc8",
@@ -16089,9 +16089,9 @@
    "path": "sections[0].paragraphs[3]",
    "sentence": "Applied for through the High Commission in London instead of on arrival, the single- and multiple-entry visas cost GBP 40 and GBP 50, take seven working days and need a hotel booking or invitation letter, a return flight confirmation and proof of funds.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.rwandainuk.gov.rw/services/service-details/visa-application",
+   "evidence": "Entry Visa V1-S Single 30 Days £40.00 | Entry Visa V1-M Multiple 90 Days £50.00 | Processing time: 7 working days | Invitation letter + passport/ID of host (Rwandan or resident) If no host: hotel booking confirmation | Return flight confirmation or itinerary | Evidence of sufficient funds",
    "note": ""
   },
   {
@@ -16309,10 +16309,10 @@
    "path": "sections[2].paragraphs[5]",
    "sentence": "The joint visa saves money only on a paying passport that comes back into Rwanda, by USD 20.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.immigration.go.ug/services/east-african-tourist-visa",
+   "evidence": "The Fee payable is USD 100.",
+   "note": "Derived: Rwanda multiple-entry USD 70 (also: https://visitrwanda.com/facts/immigration-visas/ — 'The visa fees must not exceed 50 USD for single entry visa or 70 USD for multiple entry.') plus Uganda single-entry USD 50 (also: https://www.immigration.go.ug/services/tourist-visa — 'The visas cost USD 50.') = USD 120; 120 - 100 = USD 20."
   },
   {
    "id": "entry-rwanda:9eb1ee4970ae",
@@ -16320,10 +16320,10 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Your passport must be valid for at least six months beyond the date you leave Rwanda, with at least one blank page for the entry stamps.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements",
+   "evidence": "To enter Rwanda, your passport must have an ‘expiry date’ at least 6 months after the date you arrive and at least one blank page for entry stamps.",
+   "note": "Strictest reading kept: Germany, https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 — 'Reisedokumente müssen im Zeitpunkt der Einreise noch mindestens sechs Monate über die Reise hinaus gültig sein.'"
   },
   {
    "id": "entry-rwanda:6e7d68fc1cb6",
@@ -16375,9 +16375,9 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "Germany's advice of 3 December 2026 reports no confirmed case in Rwanda.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Stand - 03.12.2026 ... Bislang gibt es keine bestätigten Fälle in Ruanda.",
    "note": ""
   },
   {
@@ -16386,10 +16386,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "Questions go to the free health line 114.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.rbc.gov.rw/PHSEPR/about-ebola-2/",
+   "evidence": "For health information or to report symptoms, the public is encouraged to contact the Rwanda Biomedical Centre hotline: 114.",
+   "note": "also: https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026 — 'Rückfragen können unter der kostenlosen Rufnummer 114 gestellt werden'"
   },
   {
    "id": "entry-rwanda:1dd594e02e82",
@@ -16430,10 +16430,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "**Drones** do not come in: Germany says their import is not allowed, and the UK says a declared drone may be confiscated or held until you leave.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Die Einfuhr von Drohnen und E-Zigaretten ist nicht erlaubt.",
+   "note": "also: https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements — 'You must declare drones when you arrive. They may be confiscated or held until you leave the country.'"
   },
   {
    "id": "entry-rwanda:366cbaad2f6a",
@@ -16617,10 +16617,10 @@
    "path": "faqs[2].a",
    "sentence": "It depends on your passport: free-visa nationals get a new free visa on return, and paying nationals need the multiple-entry or East Africa Tourist visa.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/rwanda/conseils-aux-voyageurs-entree-sejour",
+   "evidence": "Après toute sortie du territoire, il faut déposer une nouvelle demande de visa pour entrer au Rwanda.",
+   "note": "also: https://visitrwanda.com/facts/immigration-visas/ — 'The visa fees must not exceed 50 USD for single entry visa or 70 USD for multiple entry.'; https://www.immigration.go.ug/services/east-african-tourist-visa — 'The Fee payable is USD 100.'"
   },
   {
    "id": "entry-rwanda:a28b6d5da817",
@@ -16628,10 +16628,10 @@
    "path": "faqs[2].a",
    "sentence": "The table in the East Africa Tourist Visa section above gives the costs.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Pointer to the table in section 2."
   },
   {
    "id": "entry-rwanda:b54516a80483",
@@ -16650,10 +16650,10 @@
    "path": "faqs[3].a",
    "sentence": "Only on a paying passport that goes from Rwanda to Uganda and back; see the table in the East Africa Tourist Visa section above, which also covers Kenya's separate eTA and insurance.",
    "kind": "rule",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Pointer to the table in section 2 (its sums are verified there)."
   },
   {
    "id": "entry-rwanda:4c90e5bda287",
