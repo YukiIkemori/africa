@@ -153,3 +153,4 @@
 | food-rwanda | confirm 8.6 (blind, no wrong fact) | PASSED |
 | first-trip-rwanda | confirm2 8.5 (blind, no wrong fee) | PASSED; then answer box order and three-season cost -> confirm3 |
 | volcanoes-national-park | confirm2 8.7 (blind, no wrong fact) | PASSED (final) |
+| first-trip-rwanda | confirm3 8.6 (blind, no wrong fact) | PASSED (final) |

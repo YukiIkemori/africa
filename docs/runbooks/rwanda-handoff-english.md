@@ -30,7 +30,7 @@ texts in `.work/rwanda/scores/` (git-ignored).
 
 | Guide | Scores | Final | Main fixes | Open items for the acceptor |
 |---|---|---:|---|---|
-| first-trip-rwanda | 8.3, 8.5, 8.6, 8.6, 8.5, CONFIRM_FT | CONFIRM_FT | Totals from trip-cost round 7; answer box prices the nine-day plan by season (5,320 / 5,480 / 5,980 per person); booking order: lodge + activity, discount application, then the USD 1,050 permit | No "before you fly" block (malaria, SIM, tips, USD 10,000 declaration) |
+| first-trip-rwanda | 8.3, 8.5, 8.6, 8.6, 8.5, 8.6 | 8.6 | Totals from trip-cost round 7; answer box prices the nine-day plan by season (5,320 / 5,480 / 5,980 per person); booking order: lodge + activity, discount application, then the USD 1,050 permit | No "before you fly" block (malaria, SIM, tips, USD 10,000 declaration); s3 still calls the trip-cost route "ten days" beside the nine-day plan |
 | entry-rwanda | 8.3, 8.6, 8.2, 8.8 | 8.8 | East Africa Tourist Visa now Rwanda + Uganda only, with Kenya's own eTA (USD 30) and insurance, as entry-kenya; RRA duty-free allowances | Yellow-fever transit rests on the 2023 WHO list (no transit clause); CDC 403; eac.int 403 |
 | transport-rwanda | 8.2, 8.2, 8.5, 8.6, 8.5, 8.6 | 8.6 | Door-to-door times for the two long days; Akagera bus access; chimpanzee 05:30 ruling | No readable source for driving side or Kigali ride-hailing; Musanze trek-morning vehicle "agreed locally" (musanze budgets USD 350) |
 | best-time-rwanda | 8.3, 8.4, 8.4, 8.7, 8.7 | 8.7 | WMO station tables (Kigali 254, Musanze 1507); lodge seasons | No whole-trip cost by season (link to trip-cost would lift it) |

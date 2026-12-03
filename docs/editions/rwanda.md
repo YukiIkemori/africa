@@ -24,7 +24,7 @@ country stays `hidden`; `site/country-policy.json` was not touched.
 | best-time-rwanda | 8.7 | nyungwe | 8.6 |
 | entry-rwanda | 8.8 | rwanda-5-days | 8.8 |
 | festivals-and-events-rwanda | 8.6 | rwanda-9-days | 8.6 |
-| first-trip-rwanda | FTFINAL | rwanda-trip-cost | 8.8 |
+| first-trip-rwanda | 8.6 | rwanda-trip-cost | 8.8 |
 | food-rwanda | 8.6 | solo-female-travel-rwanda | 8.6 |
 | gorilla-trekking-rwanda | 8.8 | transport-rwanda | 8.6 |
 | health-and-safety-rwanda | 8.7 | volcanoes-national-park | 8.7 |
