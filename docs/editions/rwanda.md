@@ -9,7 +9,7 @@ country stays `hidden`; `site/country-policy.json` was not touched.
 
 - Branch: `claude/lucid-fermat-kh523i` (all of `claude/rwanda-english` plus `main`; this session could not push to
   `claude/rwanda-english`). Draft PR: see the PR named in `docs/runbooks/rwanda-handoff-english.md`. Keep it a draft.
-- Head commit: HEADCOMMIT (see `git log -1 origin/claude/lucid-fermat-kh523i`).
+- Head commit: content and scores final at `12c4c54`; later commits only touch these handover docs (`git log -1 origin/claude/lucid-fermat-kh523i`).
 - Guides: 19 in `content/rwanda/en/`. Every guide has `review.status: drafted` and no `factCheckedOn`,
   `photosApprovedOn` or `offersCheckedOn`.
 - Photos: 4-6 per guide, 84 entries in `content/rwanda/photos.json`, none reused, every one used.
