@@ -135,3 +135,4 @@
 | akagera | final (post-polish) 8.6 (blind) | PASSED |
 | kigali | final (post-polish) 8.8 (blind) | PASSED |
 | volcanoes / money / musanze / transport | small factual fixes after final score (Fossey house, MoMo fees, Ruhondo boat, two drive rows) | last blind rescore pending |
+| where-to-stay-rwanda | restructuring rf2 applied (all-in table, Kinigi top lodges) | last blind rescore pending |
