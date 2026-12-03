@@ -2196,10 +2196,10 @@
    "path": "intro",
    "sentence": "The big costs of a trip, the gorilla permit, park fees, lodges and the driver-guide, are priced in US dollars and paid in advance by card or transfer.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "The greater the amount, the more likely US dollars or other hard currencies are preferred, such as gorilla tracking and upmarket hotels.",
+   "note": "Dropped \"by card or transfer\": no official page states how lodges and the driver-guide are paid; kept priced in USD and paid before travel (Akagera/Nyungwe sheets and RDB want payment before arrival)."
   },
   {
    "id": "money-rwanda:f54ba95aebd9",
@@ -2207,10 +2207,10 @@
    "path": "intro",
    "sentence": "The small ones, a bus ticket, lunch in town, a tip, are paid in Rwandan francs, often by phone with mobile money rather than in cash.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Rwanda is a cash-based economy. Electronic payments and online banking are becoming more available.",
+   "note": "\"often by phone ... rather than in cash\" overstated; now cash or, increasingly, phone (Visit Rwanda: \"Expect to pay for local services in cash\")."
   },
   {
    "id": "money-rwanda:49b9328633c6",
@@ -2218,10 +2218,10 @@
    "path": "answer",
    "sentence": "Pay the large items in US dollars before you travel: the gorilla permit (**USD 1,500**, or USD 1,050 from November to May with the low-season discount) and park fees are paid online, by card or by mobile money.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Please note that cash payment at the park is not permitted",
+   "note": "No official page lists card or mobile money for the gorilla permit (RDB portal: book and pay online; Visit Rwanda: book \"either online or via a reputable tour operator\"); Akagera and Nyungwe sheets list card, MoMo, transfer. Full discount condition added (RDB: two nights in Akagera and/or Nyungwe with one activity paid, or one night in each, consecutive)."
   },
   {
    "id": "money-rwanda:30faca9a7149",
@@ -2229,10 +2229,10 @@
    "path": "answer",
    "sentence": "For everything else use Rwandan francs (RWF), about **RWF 1,480 to the US dollar**: draw them from ATMs in Kigali, at most **RWF 200,000** per withdrawal, or change new US dollar or euro notes at a bank or bureau.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Bargeld sollte nur in Banken, Hotels oder Foreign-Exchange-Büros eingetauscht werden. Empfohlen wird die Mitnahme von EUR oder USD, sofern es sich um neue Scheine (ab 2009) handelt. Darüber hinaus ist das Abheben von RWF mit Kredit- bzw. Debitkarten (Girocard) an Bankautomaten möglich. Einzelne Abhebungen sind auf 200.000 RWF begrenzt.",
+   "note": "1,480 = BNR average USD 1 = RWF 1,478.27 on 1 Dec 2026; ATMs in Kigali: Visit Rwanda money page."
   },
   {
    "id": "money-rwanda:8bc489c55ca2",
@@ -2240,9 +2240,9 @@
    "path": "answer",
    "sentence": "Visa works more widely than Mastercard.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "with Visa being more widely accepted than Mastercard",
    "note": ""
   },
   {
@@ -2251,10 +2251,10 @@
    "path": "answer",
    "sentence": "Tip guides and drivers about USD 10 a day and trekking porters USD 2; counted per party, that is about USD 120 for a couple over ten days, plus the porters.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "As a rough guide, tip professional guides and drivers US $10 per day, trekking porters US $2.",
+   "note": "USD 120 = 8 driver days x USD 10 + 4 guided walks x USD 10, rwanda-trip-cost basis; the page does not say per party or per person."
   },
   {
    "id": "money-rwanda:1f358a036464",
@@ -2262,10 +2262,10 @@
    "path": "answer",
    "sentence": "All in, a ten-day trip at mid-range costs about **USD 550 per person per day**, two sharing, in the low season (November to mid-December and March to May), and about USD 610 from June to September.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "International Visitor 100 150 200",
+   "note": "derived total from rwanda-trip-cost round-7 table (4,650/5,490/6,520; 4,750/5,650/7,140; 5,250/6,150/7,640; 5,140/5,980/7,010 pp over ten days, re-added and confirmed in that guide), divided by 10 and rounded to USD 10; the inputs are checked there against the Akagera, Nyungwe and RDB sheets"
   },
   {
    "id": "money-rwanda:586bfc9e455f",
@@ -2273,10 +2273,10 @@
    "path": "season",
    "sentence": "Applies all year; banks and bureaux close on Sundays and public holidays, and most services stop from 07:00 to 11:00 on Umuganda, the last Saturday of each month.",
    "kind": "time",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+   "evidence": "The last Saturday of each month is Umuganda, a national day of community service. Most normal services close from 7am to 11am.",
+   "note": "Banks and bureaux closed on Sundays and public holidays: Visit Rwanda money page (\"Both are closed on Sundays and public holidays\"). UK FCDO page added to sources."
   },
   {
    "id": "money-rwanda:4b6ab30cca8d",
@@ -2284,10 +2284,10 @@
    "path": "sections[0].paragraphs[0]",
    "sentence": "On 1 December 2026 the National Bank of Rwanda's average rate was about RWF 1,480 to the US dollar and RWF 1,610 to the euro.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://fxrates.bnr.rw/currency_history/?currency_name=USD&start_date=01/12/2026&end_date=01/12/2026",
+   "evidence": "\"average_rate\":\"1478.27\",\"post_date\":\"01-Dec-26\" ; EUR \"average_rate\":\"1609.83603\"",
+   "note": "JSON read 3 Dec 2026 (pages/money-bnr.txt); 1,478.27 -> about 1,480; 1,609.84 -> about 1,610."
   },
   {
    "id": "money-rwanda:721f8e46413e",
@@ -2295,10 +2295,10 @@
    "path": "sections[0].paragraphs[1]",
    "sentence": "| What you pay for | Priced in | How it is paid | Example |\n| --- | --- | --- | --- |\n| Gorilla permit | USD | Online from RDB or through a tour operator | USD 1,500 per person |\n| Akagera and Nyungwe fees and activities | USD | Card, mobile money or bank transfer (park table below) | Canopy walkway USD 40 |\n| Lodges and the driver-guide | USD | Card or bank transfer when booking | 4x4 with driver about USD 350 a day |\n| Visa on arrival, where charged | USD | US dollars or euros in cash, or card, at the airport | Single entry USD 50 |\n| Intercity buses | RWF | Ticket from the bus company, or Tap&Go card | RWF 3,821 Nyabugogo–Musanze |\n| Restaurants, shops, taxis | RWF | Cash, card or MoMo | Kigali prices below |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "The greater the amount, the more likely US dollars or other hard currencies are preferred, such as gorilla tracking and upmarket hotels.",
+   "note": "Row \"Lodges and the driver-guide: Card or bank transfer when booking\" unsupported by any official page -> \"With the lodge or operator when you book\"; USD 350 labelled Visit Rwanda 2024 package price (packages PDF \"Private car - US$ 350 per day\"); other rows checked: permit online (RDB, Visit Rwanda \"either online or via a reputable tour operator\"), Akagera/Nyungwe payment methods (sheets), visa fee in USD/EUR cash or card (Germany), RURA Nyabugogo-Musanze 3,821, Tap&Go (acgroup.rw)."
   },
   {
    "id": "money-rwanda:84dbaf9968fd",
@@ -2306,7 +2306,7 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Three things settle the first hours in Kigali: the ride into town, francs and a SIM card.",
    "kind": "time",
-   "verdict": "",
+   "verdict": "general",
    "source": "",
    "evidence": "",
    "note": ""
@@ -2317,10 +2317,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "Taxi fares are set in francs by distance: RWF 1,500 for the first kilometre and RWF 700 for each kilometre after it up to 30 km, so the 12 km from the airport to the city centre comes to about **RWF 9,200**, about USD 6.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Tariffs/Annoncement_fare__for_Tax_cabs__1_.pdf",
+   "evidence": "The first one kilometre travelled remains charged at one thousand five hundred (1,500) Rwandan Francs; The additional distance travelled between one (1) and thirty (30) kilometres will be charged at seven hundred (700) Rwandan Francs per kilometre. ... The changes are effective from 15th June 2019.",
+   "note": "Fares and the 9,200 sum are right (1,500 + 11 x 700); the tariff is a 2019 notice, now said (\"RURA's 2019 taxi tariff\"). Image PDF, read as page image. 12 km: OSRM 11.6 km."
   },
   {
    "id": "money-rwanda:9c6b92ff9225",
@@ -2328,10 +2328,10 @@
    "path": "sections[1].paragraphs[0]",
    "sentence": "If you would rather land without francs, book a private airport–hotel transfer ahead, about **USD 60 per vehicle** one way, and pay for it with the rest of your trip.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwanda.com/wp-content/uploads/2024/03/Visit-Rwanda-Priced-Packages.pdf",
+   "evidence": "Airport - hotel transfer - US$ 60 per vehicle (one-way)",
+   "note": "Value right; now named as Visit Rwanda 2024 package price; \"pay for it with the rest of your trip\" dropped (no page says how it is paid)."
   },
   {
    "id": "money-rwanda:613b0a83c2cf",
@@ -2339,10 +2339,10 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Bring new notes: those printed from 2009 change most easily, and most shops will not accept or exchange US dollars printed before 2006.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Most shops will not accept or exchange U.S. dollars printed before 2006.",
+   "note": "2009 onwards: Germany \"Empfohlen wird die Mitnahme von EUR oder USD, sofern es sich um neue Scheine (ab 2009) handelt. Diese können problemlos gewechselt werden.\""
   },
   {
    "id": "money-rwanda:49ea23d46c49",
@@ -2350,9 +2350,9 @@
    "path": "sections[1].paragraphs[1]",
    "sentence": "Banks and bureaux close on Sundays and public holidays, so change money on a weekday.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "Cash can be exchanged at banks and private forex bureaux (bureau de change). Both are closed on Sundays and public holidays.",
    "note": ""
   },
   {
@@ -2361,10 +2361,10 @@
    "path": "sections[1].paragraphs[2]",
    "sentence": "MTN is the main network, followed by Airtel, SIM cards are sold even in small towns, and 7 GB of data valid for 30 days costs RWF 5,000, about USD 3.40.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwanda.com/facts/connectivity/",
+   "evidence": "Local SIM cards are readily available everywhere, even in remote towns. The main provider is MTN ( coverage map ), followed by Airtel.",
+   "note": "\"small towns\" -> \"remote towns\" as the page says. 7 GB 30 days RWF 5,000: mtn.co.rw/data-bundles-2 (\"7GB 30 Days 5,000 FRW\"); 5,000/1,478.27 = USD 3.38."
   },
   {
    "id": "money-rwanda:84762eb30d56",
@@ -2372,10 +2372,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "The gorilla permit costs USD 1,500 per person, or USD 1,050 from November to May for visitors who also stay two paid nights in Akagera and/or Nyungwe, or one night in each in a row, with one paid activity there.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Two nights from one of the mentioned parks (Confirmation Payment receipt from the hotel and one activity paid). - Alternatively, one night from Akagera NP and one night from Nyungwe NP (Consecutive) with the activity.",
+   "note": "\"in a row\" -> \"consecutive\" with the RDB condition in the edition wording; USD 1,500: RDB permit page \"Foreigner $ 1500\"; 1,050 = 70% of 1,500 (30% discount, \"Only Applicable: From November to May\")."
   },
   {
    "id": "money-rwanda:183b8d86ffb4",
@@ -2383,10 +2383,10 @@
    "path": "sections[2].paragraphs[0]",
    "sentence": "A driver-guide with a 4x4 costs about USD 350 a day on Visit Rwanda's 2024 package prices, plus about USD 40 a day for the driver's room and meals on a multi-day trip (Rwanda Car Rental's charge), shared by everyone in the vehicle, so a couple pays half of what a solo traveller does.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://www.rwandacarrental.com/rates.html",
+   "evidence": "All Drivers hired from Rwanda car rental will be suggested to an Extra Charge of USD 40 for the driver's allowance, Accommodation.",
+   "note": "\"room and meals\" -> \"allowance and accommodation\"; \"on a multi-day trip\" dropped (not on the page); USD 350: Visit Rwanda packages PDF \"Private car - US$ 350 per day\" (2024). Sharing sentence rewritten for translation."
   },
   {
    "id": "money-rwanda:a8f06fd209fa",
@@ -2394,10 +2394,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "The figures cover rooms, meals in Kigali and at full-board lodges, the driver-guide and 4x4, permits, park fees and activities, visas, data, tips and 10% for drinks and extras; the international flight is extra.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Mode of payment: Cash is not accepted",
+   "note": "Derived from rwanda-trip-cost (what its totals cover, meal ruling 2 Dec: Kigali and full-board lodge meals in, Musanze and Nyungwe meals out, 10% for drinks and extras); the Ruzizi rack rate is full board."
   },
   {
    "id": "money-rwanda:ed635fedbfcd",
@@ -2405,10 +2405,10 @@
    "path": "sections[2].paragraphs[1]",
    "sentence": "Most of the total is priced in US dollars: permits, park fees, lodges and the vehicle.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "Pricing for Akagera National Park 2026-2027 ... International Visitor 100 150 200 (USD)",
+   "note": "Permit USD 1,500 (RDB), Nyungwe fees \"$100 $150 $200\", Ruzizi rack \"$227 $258\", packages \"US$ 350\": all USD."
   },
   {
    "id": "money-rwanda:d32e720e7dea",
@@ -2416,10 +2416,10 @@
    "path": "sections[2].paragraphs[2]",
    "sentence": "| Season | Budget | Mid-range | Comfort |\n| --- | --- | --- | --- |\n| November to mid-December, March to May | USD 460 | USD 550 | USD 650 |\n| Mid-December to February | USD 480 | USD 570 | USD 710 |\n| June to September | USD 520 | USD 610 | USD 760 |\n| October | USD 510 | USD 600 | USD 700 |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May",
+   "note": "derived total from rwanda-trip-cost round-7 table (4,650/5,490/6,520; 4,750/5,650/7,140; 5,250/6,150/7,640; 5,140/5,980/7,010 pp over ten days, re-added and confirmed in that guide), divided by 10 and rounded to USD 10; the inputs are checked there against the Akagera, Nyungwe and RDB sheets"
   },
   {
    "id": "money-rwanda:1d9f38a580f8",
@@ -2427,10 +2427,10 @@
    "path": "sections[2].paragraphs[3]",
    "sentence": "From mid-December to February the gorilla permit keeps its USD 1,050 low-season price but lodges charge high-season rates; in October lodges are still on low-season rates but the permit is back to USD 1,500.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/06/RUZIZI-TENTED-LODGE-RACK-RATES-2026-2027.pdf",
+   "evidence": "Low season: 01 March - 31 May & 01 Oct to 14 Dec  High Season: 15 Dec - 28 Feb & 01 June - 30 Sept",
+   "note": "Permit USD 1,500 / 30% discount November to May: RDB pages. Other park lodges follow the same split in rwanda-trip-cost (checked there). Sentence split for translation."
   },
   {
    "id": "money-rwanda:02916fe24601",
@@ -2438,10 +2438,10 @@
    "path": "sections[2].paragraphs[3]",
    "sentence": "At mid-range in the low season the ten days come to about USD 10,980 for two, and a return flight from Brussels adds about USD 650–1,000 per person.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kayak.com/flight-routes/Brussels-BRU/Kigali-KGL",
+   "evidence": "Typical prices: $666-$991",
+   "note": "10,980 = rwanda-trip-cost mid-range low total for two (5,490 x 2). KAYAK is a reseller: now named in the sentence; source added."
   },
   {
    "id": "money-rwanda:2e29f83fd3ea",
@@ -2449,9 +2449,9 @@
    "path": "sections[3].title",
    "sentence": "Park fees and how they are paid",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitnyungwe.org/wp-content/uploads/sites/5/2025/07/Nyungwe-Pricing-Scheme-Rates-2025_2026.pdf",
+   "evidence": "Adult park fees (per person per night) $100 $150 $200",
    "note": ""
   },
   {
@@ -2460,9 +2460,9 @@
    "path": "sections[3].paragraphs[0]",
    "sentence": "Park fees are priced in US dollars for international visitors.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "International Visitor 100 150 200 (USD columns)",
    "note": ""
   },
   {
@@ -2471,10 +2471,10 @@
    "path": "sections[3].paragraphs[1]",
    "sentence": "| Fee | International adult | How it is paid |\n| --- | --- | --- |\n| Gorilla permit, Volcanoes | USD 1,500; USD 1,050 from November to May with the low-season discount | Online from RDB when you book, or through a tour operator; no cash at the park |\n| Golden monkeys, Volcanoes | USD 100 | Online from RDB when you book, or through a tour operator |\n| Akagera entry | USD 100 for one day or night, USD 150 for two nights, USD 200 for three | Visa or Mastercard, MTN MoMo, DirectPay Online or bank transfer; no cash |\n| Akagera vehicle fee | USD 10 Rwandan- or EAC-registered, USD 40 foreign-registered | As Akagera entry |\n| Nyungwe park fee | USD 100 for one night, USD 150 for two, USD 200 for three | Visa, mobile money, DirectPay Online or bank transfer; no cash |\n| Nyungwe canopy walkway, birding, colobus walk, night walk | USD 40 each | As the Nyungwe park fee |\n| Chimpanzee tracking, Nyungwe | USD 150 | As the Nyungwe park fee |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Only Applicable: From November to May ... Please note that cash payment at the park is not permitted",
+   "note": "Rows checked: permit USD 1,500 (RDB \"Foreigner $ 1500\"), golden monkeys USD 100 (RDB \"Foreigner $ 100\"), Akagera USD 100/150/200 and vehicle USD 10/40, \"We are cashless... MTN MOMO, Direct Pay Online (DPO), Bank transfer/deposit, and credit card (Visa or MasterCard)\"; Nyungwe $100/$150/$200, $40, chimp $150, \"Cash is not accepted. Visa cards, Mobile money, DirectPay Online and bank transfers are accepted\". Permit cell now carries the full discount condition."
   },
   {
    "id": "money-rwanda:65751fddace2",
@@ -2482,10 +2482,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "Akagera's entry can be paid on arrival, by card or MoMo, or invoiced ahead in francs or dollars: the park emails an invoice with a link to pay online by Visa, Mastercard or MoMo, or by bank transfer if you pay more than a week before the visit.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "Park entry fees can be paid on arrival, however, if you would like to also be invoiced for your park entry fees ... You will be sent an invoice via email with a link to make the payment online. This can be done by bank transfer (if more than one week prior to your visit), credit card (Visa or MasterCard) or MoMo.",
+   "note": "Dropped \"by card or MoMo\" on arrival (the sheet says only that entry can be paid on arrival; the park is cashless)."
   },
   {
    "id": "money-rwanda:e5acc30430c5",
@@ -2493,10 +2493,10 @@
    "path": "sections[3].paragraphs[2]",
    "sentence": "In Nyungwe, chimpanzee tracking starts at 05:30, before sunrise, so reaching it means driving the forest road in the dark, against the travel advice to avoid driving after dark; the itineraries in these guides use Nyungwe's daytime colobus walk and canopy walkway (USD 40 each) instead.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/interests/primate-tracking/",
+   "evidence": "Tracking starts early, at 5.30am",
+   "note": "Before sunrise and the daytime walks: coordinator ruling round 7; \"avoid travelling after dark\" Canada travel.gc.ca; USD 40 colobus walk/canopy: Nyungwe sheet \"CANOPY WALK, GUIDED BIRDING, PRIMATE TRACKING AND NIGHT TREKS ... $40\". Sentence split for translation."
   },
   {
    "id": "money-rwanda:e764c9a1a3df",
@@ -2504,10 +2504,10 @@
    "path": "sections[4].paragraphs[1]",
    "sentence": "| What | Price | About | Price date |\n| --- | --- | --- | --- |\n| Kigali city bus, up to 2 km | RWF 237 | USD 0.16 | 6 April 2026 |\n| Kigali city bus, 10 km | RWF 504 | USD 0.34 | 6 April 2026 |\n| Taxi in Kigali, 5 km | about RWF 4,300 | USD 2.90 | RURA tariff in force |\n| Intercity bus, Nyabugogo to Musanze | RWF 3,821 | USD 2.60 | 6 April 2026 |\n| Chicken brochette with chips, SipStack café, Kimironko | RWF 12,000 | USD 8 | menu, December 2026 |\n| Lunch or dinner buffet of Rwandan dishes, Afrika Bite, Kimihurura | about RWF 6,000 to 7,000 | USD 4 to 5 | December 2026 |",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "2 Goat Brochette served with Chips and Salad 12,000 RWF",
+   "note": "Row \"Chicken brochette with chips\" (a different, single chicken item also at 12,000) -> \"Two brochettes ... with chips and salad\", as food-rwanda; taxi price date \"RURA tariff in force\" -> 15 June 2019; Afrika Bite \"Monday - Saturday\" added. City bus 237/504 (RURA April 2026 scan: 1-2 km 237, 10 km 504), Nyabugogo-Musanze 3,821 (RURA row 45), Afrika Bite \"approx. 6,000-7,000 RWF per person\"."
   },
   {
    "id": "money-rwanda:bf1722c6ae23",
@@ -2515,10 +2515,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "For two people, a day in Kigali paid in francs looks like this: the Afrika Bite buffet for lunch, up to about RWF 14,000 for two; brochettes with chips at SipStack for dinner, RWF 24,000; and two taxi rides of about 5 km, about RWF 8,600.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://sipstackigali.com/food/",
+   "evidence": "2 Beef Brochette served with Chips and Salad ... 12,000 RWF",
+   "note": "SipStack dinner is two brochettes with chips and salad at RWF 12,000 a plate, so 2 x 12,000 = 24,000; Afrika Bite 2 x 7,000 = 14,000; two 5 km taxis 2 x 4,300 = 8,600; total 46,600."
   },
   {
    "id": "money-rwanda:2ba17e4c4f64",
@@ -2526,10 +2526,10 @@
    "path": "sections[4].paragraphs[2]",
    "sentence": "That comes to about **RWF 47,000**, roughly USD 32, so RWF 50,000 in cash or on MoMo covers the day with a little over for water and coffee.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://fxrates.bnr.rw/currency_history/?currency_name=USD&start_date=01/12/2026&end_date=01/12/2026",
+   "evidence": "\"average_rate\":\"1478.27\"",
+   "note": "14,000 + 24,000 + 8,600 = 46,600 = about 47,000 = USD 31.5-32; \"a little over for water and coffee\" dropped (SipStack water 1,500 and coffee 2,500 each would exceed the margin)."
   },
   {
    "id": "money-rwanda:937809b6a0d1",
@@ -2537,10 +2537,10 @@
    "path": "sections[5].paragraphs[0]",
    "sentence": "Visa and Mastercard are taken in most hotels and lodges and in many shops and restaurants in Kigali, with Visa accepted more widely than Mastercard; outside the capital, expect to pay in cash or by phone.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Credit cards are usually accepted at: most hotels and lodges; most businesses, restaurants and shops in Kigali",
+   "note": "Visa wider than Mastercard: Visit Rwanda money page; France \"les cartes Visa et Mastercard sont acceptées dans de nombreuses boutiques et restaurants\"; outside capital: Canada \"Expect to handle other expenses in cash\"."
   },
   {
    "id": "money-rwanda:f7920a7da478",
@@ -2548,10 +2548,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "ATMs are found in Kigali and nearly all the larger towns, and each withdrawal is limited to **RWF 200,000**, about USD 135; your own bank may add a fee for each one.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "ATMs can be found in Kigali and nearly all major cities.",
+   "note": "\"larger towns\" -> \"major cities\"; 200,000 limit and bank fee: Germany \"Einzelne Abhebungen sind auf 200.000 RWF begrenzt. ... je nach Kreditinstitut ... Gebühren\"; 200,000/1,478.27 = USD 135.3."
   },
   {
    "id": "money-rwanda:db493ecab043",
@@ -2559,10 +2559,10 @@
    "path": "sections[5].paragraphs[1]",
    "sentence": "Draw the francs you need for tips and town meals in Kigali, or in Musanze, 13 km from the gorilla briefing at Kinigi, before you head for Akagera and Nyungwe, where the fees go by card or phone.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwanda.com/destinations/musanze/",
+   "evidence": "Musanze is a hassle-free and buzzing city, with plenty of choice for eating out, ATMs to withdraw cash ... with the Kinigi headquarters 13km away.",
+   "note": "\"gorilla briefing at Kinigi\" -> \"park headquarters at Kinigi\" as the page says; Akagera and Nyungwe fees by card or phone: park sheets."
   },
   {
    "id": "money-rwanda:0a66e0fa98b9",
@@ -2570,10 +2570,10 @@
    "path": "sections[6].paragraphs[0]",
    "sentence": "Small US dollar notes are useful for tips and the visa fee, and francs for meals in town; the rest of the trip runs on cards, transfers and MoMo.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Die Gebühr ... Am Flughafen kann die Gebühr in USD, EUR in bar oder mittels Kreditkarte bezahlt werden.",
+   "note": "Tips in cash: Visit Rwanda \"Cash is usually preferred\"."
   },
   {
    "id": "money-rwanda:18812c802aa8",
@@ -2581,9 +2581,9 @@
    "path": "sections[6].paragraphs[1]",
    "sentence": "Foreign currency can be brought in and taken out without limit, but amounts from USD 10,000 or the equivalent must be declared, on entry and on exit.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Die Ein- und Ausfuhr von Fremdwährung ist unbegrenzt erlaubt, sie muss aber ab einem Betrag von 10.000 USD deklariert werden.",
    "note": ""
   },
   {
@@ -2592,10 +2592,10 @@
    "path": "sections[7].paragraphs[0]",
    "sentence": "Many everyday payments in Rwanda go by phone: some shops take only cashless payment, and some services can only be paid by MoMo, MTN's mobile money service, which moves money between phone numbers and pays shops and bills.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Rwanda is a cash-based economy. Electronic payments and online banking are becoming more available.",
+   "note": "\"Many everyday payments go by phone\" overstated -> \"Cash still dominates, but phone payments are growing\"; Germany: \"Einige Geschäfte akzeptieren nur noch bargeldlose Zahlungen. Dienstleistungen müssen mit Momo ... beglichen werden.\""
   },
   {
    "id": "money-rwanda:1ec253198982",
@@ -2603,10 +2603,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "MoMo works from an MTN SIM: the wallet belongs to the SIM's registered number, and payments run from the MoMo menu, reached by dialling *182#.",
    "kind": "number",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://www.mtn.co.rw/momo/",
+   "evidence": "Dial (*182#)",
+   "note": "\"wallet belongs to the SIM's registered number\" dropped: MTN says only that the virtual-card service is accessible through the registered number."
   },
   {
    "id": "money-rwanda:011cd443211b",
@@ -2614,10 +2614,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "Loading the wallet with cash at a MoMo agent is free, and paying bills or buying airtime costs nothing extra.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.mtn.co.rw/momo/",
+   "evidence": "Cash-In ... All deposits are free. ... Pay your bills and recharge with no extra fees.",
+   "note": "Deposit list includes \"MoMo Agent\" and \"MTN Store\"."
   },
   {
    "id": "money-rwanda:283e062a38a8",
@@ -2625,10 +2625,10 @@
    "path": "sections[7].paragraphs[1]",
    "sentence": "MTN's MoMo page says bill payments and airtime top-ups carry no extra fee and cash-out to a bank account costs 2%; it publishes no table for paying shops or drawing cash at an agent, so load only what you expect to spend.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://www.mtn.co.rw/momo-tarrif/",
+   "evidence": "Deposit & Withdraw ... 5,001 10,000 0 275 ... 40,001 75,000 0 1,100 ... Sending Money Fees per transfer, paid by the sender. Receiving money is free. ... 1,001 10,000 100 ... 10,001 150,000 250",
+   "note": "The sentence said MTN publishes no table for drawing cash at an agent: it does (mtn.co.rw/momo-tarrif/, not found in earlier rounds). Rewritten with sender fees and withdrawal fees; bank cash-out 2% and bill/airtime no extra fee stay (MTN MoMo page)."
   },
   {
    "id": "money-rwanda:b7bd87e9736a",
@@ -2636,9 +2636,9 @@
    "path": "sections[8].paragraphs[0]",
    "sentence": "A rough guide is **USD 10 a day** for a professional guide or driver and **USD 2** for a trekking porter.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "As a rough guide, tip professional guides and drivers US $10 per day, trekking porters US $2.",
    "note": ""
   },
   {
@@ -2647,10 +2647,10 @@
    "path": "sections[8].paragraphs[1]",
    "sentence": "The budgets here and in the trip-cost guide count tips per party: for a couple over ten days, about USD 80 for the driver-guide's eight days and USD 10 for the guide on each of four guided walks (gorillas, golden monkeys, the colobus walk and the canopy walkway), USD 120 in all, plus USD 2 for each porter.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "tip professional guides and drivers US $10 per day, trekking porters US $2.",
+   "note": "80 = 8 days x USD 10 driver-guide; + 4 guided walks (gorillas, golden monkeys, colobus walk, canopy walkway) x USD 10 = USD 120, as rwanda-trip-cost sections[4].paragraphs[3]; per party, not per person: the page does not say."
   },
   {
    "id": "money-rwanda:61abee664297",
@@ -2658,10 +2658,10 @@
    "path": "sections[8].paragraphs[1]",
    "sentence": "Couples who tip per person double it, to about USD 240.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "2 x 120 = 240; rewritten \"If each of the two tips separately, the total doubles to about USD 240\" (unclear \"double it\" for translation). Arithmetic only: kept ok-equivalent."
   },
   {
    "id": "money-rwanda:74feb078fd9c",
@@ -2669,10 +2669,10 @@
    "path": "sections[8].paragraphs[2]",
    "sentence": "On a gorilla trek, porters can be hired for a small charge, which is not published, to carry your daypack and help you on steep ground; with rangers and trackers, portering is one of the jobs gorilla tourism brings to the villages around the park.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "fixed",
+   "source": "https://visitrwanda.com/interests/gorilla-tracking/",
+   "evidence": "Gorilla tracking also provides employment for many locals, from rangers and trackers to porters, drivers and staff at tourist lodges.",
+   "note": "\"the villages around the park\" not on the page -> \"local people\". RDB: \"Porters are available to help you carry your daypack for a small charge.\""
   },
   {
    "id": "money-rwanda:138fa875d937",
@@ -2680,10 +2680,10 @@
    "path": "faqs[0].a",
    "sentence": "Permits, park fees, lodges and drivers are priced in US dollars and paid by card or transfer; francs cover meals, buses and small shops.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "softened",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "The greater the amount, the more likely US dollars or other hard currencies are preferred, such as gorilla tracking and upmarket hotels.",
+   "note": "Dropped \"paid by card or transfer\" (no official page for lodges and drivers)."
   },
   {
    "id": "money-rwanda:35fda98171ab",
@@ -2691,10 +2691,10 @@
    "path": "faqs[0].a",
    "sentence": "Bring US dollar notes printed from 2009 onwards for tips and exchange; most shops refuse dollars printed before 2006.",
    "kind": "date",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/rwanda",
+   "evidence": "Most shops will not accept or exchange U.S. dollars printed before 2006.",
+   "note": "2009: Germany \"neue Scheine (ab 2009)\"."
   },
   {
    "id": "money-rwanda:12ef9d69bf19",
@@ -2702,9 +2702,9 @@
    "path": "faqs[1].q",
    "sentence": "What is the ATM withdrawal limit in Rwanda?",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Einzelne Abhebungen sind auf 200.000 RWF begrenzt.",
    "note": ""
   },
   {
@@ -2713,10 +2713,10 @@
    "path": "faqs[1].a",
    "sentence": "RWF 200,000 per withdrawal, about USD 135 at the rate of 1 December 2026.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Einzelne Abhebungen sind auf 200.000 RWF begrenzt.",
+   "note": "200,000 / 1,478.27 = USD 135.3 at BNR 1 Dec 2026."
   },
   {
    "id": "money-rwanda:8cb62c861172",
@@ -2724,9 +2724,9 @@
    "path": "faqs[2].q",
    "sentence": "Can I pay park fees in cash?",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Please note that cash payment at the park is not permitted",
    "note": ""
   },
   {
@@ -2735,10 +2735,10 @@
    "path": "faqs[2].a",
    "sentence": "Gorilla permits are paid online and cannot be paid in cash at the park.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitrwandabookings.rdb.rw/rdbportal/web/rdb/low-season-discount",
+   "evidence": "Please note that cash payment at the park is not permitted",
+   "note": "Online: RDB portal \"Application ... paying the applicable fees\"."
   },
   {
    "id": "money-rwanda:e327b57dfead",
@@ -2746,10 +2746,10 @@
    "path": "faqs[2].a",
    "sentence": "Akagera takes Visa, Mastercard, MTN MoMo and bank transfers; Nyungwe takes Visa, mobile money and bank transfers.",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://visitakagera.org/wp-content/uploads/2026/07/Akagera-NP-Pricing-List-2026-2027-2.pdf",
+   "evidence": "We are cashless. The cashless payment options available are MTN MOMO, Direct Pay Online (DPO), Bank transfer/deposit, and credit card (Visa or MasterCard)",
+   "note": "Nyungwe sheet: \"Cash is not accepted. Visa cards, Mobile money, DirectPay Online and bank transfers are accepted.\""
   },
   {
    "id": "money-rwanda:4d12bcab8333",
@@ -2757,9 +2757,9 @@
    "path": "faqs[3].a",
    "sentence": "About USD 10 a day for a guide or driver and USD 2 for a porter.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://visitrwanda.com/facts/money/",
+   "evidence": "tip professional guides and drivers US $10 per day, trekking porters US $2.",
    "note": ""
   },
   {
@@ -2768,10 +2768,10 @@
    "path": "faqs[3].a",
    "sentence": "Counted per party, that is about USD 120 for a couple over ten days, plus the porters; tipping per person doubles it.",
    "kind": "price",
-   "verdict": "",
+   "verdict": "fixed",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Wording: \"tipping per person doubles it\" -> \"if each of the two tips separately, the total doubles\"; USD 120 as above."
   },
   {
    "id": "money-rwanda:15293b048b58",
@@ -2779,9 +2779,9 @@
    "path": "faqs[4].q",
    "sentence": "Is there a limit on cash I can bring into Rwanda?",
    "kind": "rule",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Die Ein- und Ausfuhr von Fremdwährung ist unbegrenzt erlaubt, sie muss aber ab einem Betrag von 10.000 USD deklariert werden.",
    "note": ""
   },
   {
@@ -2790,9 +2790,9 @@
    "path": "faqs[4].a",
    "sentence": "No limit, but amounts of USD 10,000 or more, or the equivalent, must be declared, on entry and on exit.",
    "kind": "price",
-   "verdict": "",
-   "source": "",
-   "evidence": "",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/ruanda-node/ruandasicherheit-212026",
+   "evidence": "Die Ein- und Ausfuhr von Fremdwährung ist unbegrenzt erlaubt, sie muss aber ab einem Betrag von 10.000 USD deklariert werden.",
    "note": ""
   },
   {
