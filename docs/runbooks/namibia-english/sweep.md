@@ -26,3 +26,4 @@
 - Chameleon day 1 now "rest of the day at leisure" (N/a'an ku sê visit gone): check guides that cite it.
 - Sossusvlei shuttle concession holder: Namibian.org "About Africa Co." vs sossusvlei "About Adelt Sossusvlei Management" -> check.
 - first-trip answer NAD 71,700 vs trip-cost budget 76,900 -> check.
+- After last scores (coordinator, mechanical): where-to-stay box note inside the gate = Sossus Dune Lodge and Sesriem Campsite; 10-days and 14-days drop "easiest climb" (Dune 45); 10-days "about NAD 260"; 10-days Big Daddy source should be the Gondwana blog, not Namibian.org.
