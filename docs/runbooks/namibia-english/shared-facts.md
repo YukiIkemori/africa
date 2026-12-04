@@ -163,3 +163,4 @@ Owners must re-open the source and write the final value here as soon as they ha
 - Solitaire's bake: "apple cake" (food-namibia, Getaway), not "apple crumble".
 - SAA Frankfurt fare EUR 1,693 is no longer shown on SAA's rotating fare pages (a fixer saw Munich-Windhoek from EUR 1,403 for September 2027 on 4 Dec). The past-tense line with checkedOn 2026-12-01 stays; trip-cost owns any change.
 
+- Direct flight (first-trip-namibia, 4 Dec): Condor newsroom, 24 June 2026: Frankfurt–Windhoek three times a week from the end of June 2027 (Tue, Thu, Sat out, back the next day); no fare read. The first-trip budget rows at line ~112 (70,700 / 77,600) are stale: first-trip now uses trip-cost's totals.
