@@ -129,3 +129,4 @@ transport-namibia | 8.8 PASS | (r8) final. Open: coast shuttle/Intercape fares f
 fish-river-canyon | fix r6 applied (full gate rule; rim late afternoon / after sunrise; FRL for canyon sunset; Amarula cheesecake; health rule from ministry sheet; FRL DBB per chalet; Day 3 7.5 h; OSM note) | rescore r7
 money-namibia | fix r6 applied (per-day cost from trip-cost; everyday price table; guide tips row; arrival money section; research narrative cut; coordinator dropped unsourced NAD 300 attendant row, cash total 8,140) | rescore r7
 first-trip-namibia | 8.7 PASS | (r8) final; coordinator: SADC scope (also etosha, 10-days). Open: 4x4 row excess, season paragraph, repeats, rate list, 14-day cost line
+where-to-stay-namibia | fix applied (Sesriem cheapest bed Desert Quiver 3,180; one-night-for-two tables Sossusvlei/Etosha; Windhoek v2; Beyond the loop Fish River; lodge descriptions; inside gate SDL + Sesriem Campsite; NWR child rule; 55 sources) | rescore
