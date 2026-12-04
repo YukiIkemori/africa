@@ -362,7 +362,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Polish wave (3 December 2026): visa sentence 'at most USD 50 for a single entry' -> 'USD 50 for a single-entry visa', as entry-rwanda. Per-day ranges (460-650, 520-760; mid 550 / 610), the ±990 season sentence and the 5-day USD 3,450 re-checked against the round-7 NEW TOTALS (unchanged); chimpanzee ruling sentence in place.",
       "Round 7 numbers sweep (2 Dec; supersedes the earlier per-day note): per-day ranges from rwanda-trip-cost round-7 totals (shared-facts NEW TOTALS): low 4,650/5,490/6,520 pp = 460-650 a day (mid 550); June-Sep 5,250/6,150/7,640 = 520-760 (mid 610); October +990 and 15 Dec-Feb -990 for two unchanged. Gorillas-only USD 3,450 pp (690 a day) from rwanda-5-days, unchanged. Chimpanzee ruling: the circuit's Nyungwe day now matches rwanda-9-days day 8 (colobus walk and canopy walkway, USD 40 each; Nyungwe 2025-2026 sheet and Visit Rwanda primate page re-read 2 Dec); chimps kept with USD 150 and the 05:30 pre-dawn caveat said once; \"without driving in the dark yourself\" cut. Discount condition in full in the answer, booking order and FAQs. Meals-out sentence matches trip-cost. USD 60/350 labelled Visit Rwanda 2024, USD 40 Rwanda Car Rental.",
@@ -382,8 +382,12 @@
       "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (MoMo, OpenStreetMap), kept as their owners write them.",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 94 claims (ok 73, fixed 4, softened 8, removed 0, unverifiable 5, general 16); voice rewritten; new 'Before you fly' section (malaria, SIM, cash, USD 10,000 declaration, tips); s3 'ten days' now says the trip-cost version adds a Kigali night; open: derived totals and the KAYAK flight range are unverifiable against an official page (operator lodge tables); Akagera/Nyungwe price PDFs are not machine-readable by readpage (checked with pdftotext, text in .work/precheck/rwanda/pages/); France advisory (three-borders caution, Volcanoes with a guide) not cited; US advisory not used.",
       "Review edit pass (Claude, 2026-12-03) to the blind-score contract: fixed 1, 2, 3, 4 (advisories moved to Lake Kivu/Rusizi and the park section, own-government line added), 5, 6, 7, 8; open: state-registered-guide rule stays credited to Germany (no RDB or Visit Rwanda page states it); items marked NOT TAKEN (meal ruling, chimp round-7 ruling) unchanged.",
-      "Review pattern pass (Claude, 2026-12-03): 4 fixes (discount is part of buying the permit, three places; Nyungwe birds 322); briefing at Kinigi 07:00 now ok (RDB gorilla page); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 4 fixes (discount is part of buying the permit, three places; Nyungwe birds 322); briefing at Kinigi 07:00 now ok (RDB gorilla page); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "photos": [
     "first-trip-rwanda-1",

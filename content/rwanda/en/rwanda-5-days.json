@@ -330,7 +330,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Prechecked by Claude (acceptance session) on 2026-12-03: 70 claims (ok 36, fixed 9, softened 10, removed 0, unverifiable 0, general 15); 40 rewritten sentences re-verified ok, final ledger 78 claims (ok 63, general 15); voice rewritten, five hard sentences split; closed: memorial closures (25 Dec, 1 Jan, normally morning of 7 April), under-12 rule, no photos inside, 'at least an hour and a half' (kgm.rw know-before-you-go) and the Ebola 30-day entry rule (Rwanda Biomedical Centre, 16 June 2026) added; KGL to memorial now 13 km (OSRM 13,461 m, was 14); driver cost now 'allowance and accommodation'; open: Visit Rwanda says twelve gorilla families, the RDB portal page says ten (guide keeps Visit Rwanda's twelve and 96 permits); Kimironko market rests on a Culture Trip page the checker cannot reach; Lake Ruhondo cruise has no published price (said as not in the total); Visit Rwanda priced-packages PDF read with curl and pdftotext.",
       "Polish wave (3 December 2026, after the 8.6 pass): malaria line on day 1 in health-and-safety-rwanda's wording (high risk all year everywhere, Kigali included; German Federal Foreign Office re-read 3 December: 'ganzjährig hohes Infektionsrisiko im ganzen Land inklusive der Städte') with a link to that guide; Umuganda sentence gives one plan per case (day 2: drive north after 11:00 and see the memorial on day 5; day 5: leave Kinigi after 11:00, evening flight); day 1 case dropped as the fix list names only days 2 and 5; new section 'What the five days cost' with a table (rooms 1,250, permits 3,200, driver-guide 1,620, Kigali meals 28.4 + visas 100 + tips 60 + data 6.8 = 195.2 -> 200, buffer 626.5 -> 630; total 6,891.7 -> 6,900 for two; per person 630 + 1,600 + 810 + 100 + 310 = 3,450). No figure or total changed.",
@@ -345,8 +345,12 @@
       "Driver-guide: USD 350 a day is Visit Rwanda's March 2024 day-excursion rate, named once in the copy; the driver's allowance (USD 40 a day) is Rwanda Car Rental's published charge.",
       "The gorilla permit page does not state whether Volcanoes park entry is included; no separate park entry fee is listed on the RDB portal.",
       "The US State Department advisory page returns 403 to scripts; its level is not cited.",
-      "Review deep check (Claude, 2026-12-03): 3 text fixes (cave/Fossey reporting place now the park headquarters at Kinigi with RDB's 'Park Headquarters in Musanze' quoted; low-season discount as buying the permit on RDB's discount service, processing one day; 'Each reschedule costs 20%') and 5 ledger fixes (two plan sequences ok -> general; three rewritten claims re-verified with quotes on their own pages); booking walk-through re-added: 1,250 + 3,200 + 1,620 + 192.5 + 10% = 6,888.8 -> USD 6,900, 4 nights; African Spice 2026-2027 tables carry no season dates; open: RDB portal ten gorilla families vs Visit Rwanda twelve (unchanged)."
-    ]
+      "Review deep check (Claude, 2026-12-03): 3 text fixes (cave/Fossey reporting place now the park headquarters at Kinigi with RDB's 'Park Headquarters in Musanze' quoted; low-season discount as buying the permit on RDB's discount service, processing one day; 'Each reschedule costs 20%') and 5 ledger fixes (two plan sequences ok -> general; three rewritten claims re-verified with quotes on their own pages); booking walk-through re-added: 1,250 + 3,200 + 1,620 + 192.5 + 10% = 6,888.8 -> USD 6,900, 4 nights; African Spice 2026-2027 tables carry no season dates; open: RDB portal ten gorilla families vs Visit Rwanda twelve (unchanged).",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "photos": [
     "rwanda-5-days-2",

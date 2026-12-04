@@ -325,7 +325,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "URL check 2026-12-01: visitnyungwe.org pages answer 403 to the edition_lint client (Cloudflare bot protection) but were read in full with tools/readpage.py the same day; the PDFs download normally. visitrwanda.com/destinations/nyungwe-national-park-2/ returned 000 to the checker (the page also shows a WordPress error block below its intro, which was read).",
       "Writer W3, 2026-12-01. africanparks.org park pages answer 403 to scripts; not used. Facts come from visitnyungwe.org (run by the park with African Parks and RDB), Visit Rwanda and the RDB booking portal.",
@@ -348,8 +348,12 @@
       "Sweep 2026-12-03 (group B): first-afternoon walkway timing now 'first day' (no start time published); Uwinka Guesthouse 'a night'; groceries at Gisakura 5 km; Visit Rwanda 2024 label.",
       "Round 2 claims pass by Claude (2026-12-03, pattern brief): two-page sources annotated with also: pages; derived totals listed input by input; 'direct buses' and 'a few kilometres' removed; still-dark/sunrise claim marked unverifiable (no official sunrise page).",
       "Review edit pass (Claude, 2026-12-03) to the blind-score contract: fixed 1 (single rationale wording in answer and chimp section, 'explains why' cut), 2 (groceries: bring food from Huye; rope course and Gisakura lodges on the road west not used; same in where-to-stay-rwanda), 3 (all-in USD 2,370 / 2,550 first, Huye lunches out once), 4 (drive-section advisories cut to UK Rusizi, Canada Rusizi border, Germany Nyungwe road), 5 (booking channel in answer and section 6; colobus 'visitor centre opens 07:00'), 6 (season: park climate line; chimp kit cut to boots and rain jacket), 7 (second-night cost kept once); open: no official page gives the Mayebe trailhead distance from Uwinka (park map shows only 'north-east'), the zipline start point (no park page or map text states it; table cell stays a dash), or chimpanzee visitor health rules (none published on the park or Visit Rwanda pages); first-trip 'about 300' birds to be aligned by coordinator.",
-      "Review pattern pass (Claude, 2026-12-03): 3 fixes (discount is part of buying the permit; Munazi 'closest comfortable bed' superlative dropped, 4 km kept); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 3 fixes (discount is part of buying the permit; Munazi 'closest comfortable bed' superlative dropped, 4 km kept); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "food": [
     {

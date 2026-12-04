@@ -505,7 +505,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer W2, 2026-12-01. Replaces the lake-kivu guide (safety gate failed). The Lake Kivu sentence uses the brief's shared advisory wording.",
       "Bus companies Kigali-Musanze: no operator page found; the guide gives the RURA regulated fare (scanned PDF, read from the page images) and RDB's 90-minute drive, and names no company. Musanze-Kinigi drive time (about 20 minutes) is from OSRM routing on OSM data (13.5 km, 16 min), not an operator page.",
@@ -529,7 +529,11 @@
       "Prechecked by Claude (acceptance session) on 2026-12-03: 74 claims (ok 43, fixed 12, softened 4, removed 7, unverifiable 3, general 5); voice rewritten; open: cave start (RDB gives 07:00 from 'Park Headquarters in Musanze', read as Kinigi, and also an afternoon add-on after the gorillas); USD 350 day rate is Visit Rwanda's 2024 package price for a private 4x4 (Rwanda Car Rental adds USD 40 a day for its drivers; 5-days and trip-cost add it, this plan does not); Ruhondo Beach Resort boat hire rests on a tour operator's page (resort site unreachable); no dated mid-range hotel and no Muhabura or Red Rocks price are published.",
       "Sweep 2026-12-03 (group B): driver's allowance added (2 car days x USD 40 = USD 80, Rwanda Car Rental, as rwanda-5-days and trip-cost; the guide prices no Musanze-based driver). Arithmetic for two: 3,000 + 700 + 80 + 270 + 100 + 10.34 + 6.76 + 34 = 4,201.10 x 1.1 = 4,621.2, about USD 4,620 (2,310 each); November-May 3,301.10 x 1.1 = 3,631.2, about USD 3,630 (1,815 each). Road numbers removed from prose; Agri Market source dropped (tour-operator blog).",
       "Round 2 claims pass by Claude (2026-12-03, pattern brief): two-page sources annotated with also: pages; trip-cost total listed input by input; wording drift fixed (market town, Kinigi, fare wording, rain, La Palme).",
-      "Review deep check (Claude, 2026-12-03): 4 fixes (caves start quotes RDB's 'Park Headquarters in Musanze' as the Kinigi office, inferred 'after the district' dropped; low-season discount as one purchase through RDB's form; FAQ drive to Kinigi aligned to about 20 minutes; Five Volcanoes 2026 table end stated); ledger: quotes from second pages moved from evidence to 'also:' notes (10 claims), Kinigi-lodge claim re-sourced; three-night total 4,620 / 3,630 for two re-added; open: Ruhondo Beach Resort boat hire rests on an operator page only."
-    ]
+      "Review deep check (Claude, 2026-12-03): 4 fixes (caves start quotes RDB's 'Park Headquarters in Musanze' as the Kinigi office, inferred 'after the district' dropped; low-season discount as one purchase through RDB's form; FAQ drive to Kinigi aligned to about 20 minutes; Five Volcanoes 2026 table end stated); ledger: quotes from second pages moved from evidence to 'also:' notes (10 claims), Kinigi-lodge claim re-sourced; three-night total 4,620 / 3,630 for two re-added; open: Ruhondo Beach Resort boat hire rests on an operator page only.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   }
 }

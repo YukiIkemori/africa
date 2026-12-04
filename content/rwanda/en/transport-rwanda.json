@@ -389,7 +389,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Round 3 (2 Dec): drive table rebuilt so times add up: Kigali centre-Kinigi 2 h-2 h 30 (RDB 90 min to Musanze + about 20 min; Visit Rwanda 2 h 30); Akagera-Kinigi 4-5 h and Kinigi-Uwinka 7-8 h 30 are sums of the sourced legs; Huye folded into the Nyungwe row because no page gives a Kigali-Huye time (OSRM's 92 min understates: its Kigali-Musanze is 73 min vs RDB 90).",
       "Musanze-Kinigi 13 km (Visit Rwanda Musanze page); 20 minutes rests on OSRM (16 min). Kigali points named: city centre (Kigali City Tower), Nyabugogo (bus), KGL (117 km).",
@@ -409,8 +409,12 @@
       "Final-score fix (3 Dec): two long drive-table rows now give door-to-door times matching the itinerary text (09:30-16:00, 06:00-16:30).",
       "Lint warnings at handover (3 Dec): 'missing spaces' flags official names (RwandAir, OpenStreetMap), kept as their owners write them.",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 67 claims (ok 64, fixed 0, softened 0, removed 0, unverifiable 0, general 3; text fixed before the final count: 'licensed' airport taxis (RAC page does not say licensed), 'driver-guide guides on Akagera game drives' (package adds a park guide), Nyungwe 'trails along the forest road' (now visitor centres along the main road), 'only scheduled domestic flights' (Kamembe 'also has' flights), fuel 'capped since' (now 'maximum prices in force from'), 'no bus enters the parks', unnamed RAV4 firm, no-source 'no company publishes a journey time'); voice rewritten; open: Musanze-Kinigi 'about 20 minutes' is OSRM 16 min rounded up (edition-wide); Akagera FAQ gives Kabarondo-gate 24 km (directions) and 28 km (public-transport answer); RURA lists Nyabugogo-Kabarondo as 3,940 and 5,010 on two rows (not quoted); Germany AA warns of terror risk on the Rusizi-Nyamagabe road through Nyungwe (not in the guide); Ruzizi-Kinigi and Kinigi-Munazi times are sums of sourced legs; helicopter 'one way' for Akagera read from the package itinerary.",
-      "Review deep check (Claude, 2026-12-03): 0 fixes; every transfer, fare, time and booking channel re-read (RURA tariffs page still lists the 3 April 2026 pump prices and 6 April 2026 fares as current; Ritco and Horizon Express pages; Akagera FAQ/price list); open: driver-guide USD 350 and transfer USD 60 rest on Visit Rwanda's March 2024 packages, taxi fares on RURA's 2019 tariff (both dated in the text)."
-    ]
+      "Review deep check (Claude, 2026-12-03): 0 fixes; every transfer, fare, time and booking channel re-read (RURA tariffs page still lists the 3 April 2026 pump prices and 6 April 2026 fares as current; Ritco and Horizon Express pages; Akagera FAQ/price list); open: driver-guide USD 350 and transfer USD 60 rest on Visit Rwanda's March 2024 packages, taxi fares on RURA's 2019 tariff (both dated in the text).",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "photos": [
     "transport-rwanda-1",

@@ -325,7 +325,7 @@
   "publishedAt": "2026-12-01",
   "modifiedAt": "2026-12-03",
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Drafted by W1 on 2026-12-01 from official pages re-opened that day; revised after blind scores round 1 (7.9), round 2 (8.4) and round 3 (8.6, accuracy fixes).",
       "Advisories compared: UK FCDO (updated 4 Sep 2026, still current 1 Dec 2026), Canada (19 Nov 2026), Germany (Stand 1 Dec 2026), France (16 Oct 2026; zones 12 Mar 2026). The US State Department page returns 403 to scripts: its level and zones are not cited.",
@@ -342,8 +342,12 @@
       "Polish wave (2026-12-03, polish-wave.md): Germany's terror-risk note for Nyungwe and the Rusizi–Nyamagabe road added once, at the drive in S1, and in the answer box (Auswärtiges Amt re-read 2026-12-03, Stand 03.12.2026: 'Im Gebiet des Nationalparks Nyungwe-Forest und auf der Verbindungsstraße zwischen Rusizi ... und Nyamagabe ... sowie in der Nähe des Volcanoes-Nationalparks bestehen Risiken für terroristische Angriffe'). S1 adds the 05:30 chimpanzee start (Visit Rwanda primate page, re-read) as driving before sunrise, ruled out by the daylight advice, and points to the colobus walk and canopy walkway from Uwinka (round 7 ruling). Reschedule figures cut from the answer box (now about 120 words; they stay in S5 and FAQ 3). S4: Germany's two Ebola attributions (no approved vaccine or treatment; undetected cases expected) stated as plain facts, source kept; both still on the page. 'No case confirmed by 1 December 2026' unchanged (AA still says none on 3 Dec).",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 68 claims (ok 46, fixed 15, softened 2, removed 0, unverifiable 0, general 5); voice rewritten; open: US advisory not cited (403); no evacuation provider with a published price; 'before sunrise' for the 05:30 chimpanzee start rests on the edition ruling (about 06:00); Germany lists local elections 10 Oct-15 Dec 2026 (not in the text).",
       "Review edit pass (Claude, 2026-12-03) to the blind-score contract: fixed 1 (answer box), 2 (German advice once; Musanze/Kinigi sentence), 3 (reschedule shortened), 4 (Ebola attributed; RBC page now opened), 5 (RIB 166); open: 6 (card/ATM fraud: no government page states it; typhoid added from TravelHealthPro and Canada).",
-      "Review pattern pass (Claude, 2026-12-03): 3 fixes (RDB reschedule: 20% with the 7-day approval condition in the answer and FAQ; chimpanzee rationale as nyungwe); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 3 fixes (RDB reschedule: 20% with the 7-day approval condition in the answer and FAQ; chimpanzee rationale as nyungwe); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "airport": {
     "iata": "KGL",

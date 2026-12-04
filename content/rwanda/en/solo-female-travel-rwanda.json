@@ -388,7 +388,7 @@
   "publishedAt": "2026-12-01",
   "modifiedAt": "2026-12-03",
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Drafted by W1 on 2026-12-01 from official pages re-opened that day; revised after blind scores round 1 (7.8), round 2 (8.3), rounds 3 and 4 (8.4), the meal ruling of 2026-12-02 and the polish after the passing score (8.5).",
       "None of the UK, Canadian, German or French pages gives Rwanda-specific advice for women; the after-dark rule (Canada, France) and the car-taxi rule (France) are stated in the first section and the answer box only.",
@@ -404,8 +404,12 @@
       "Round 7 consistency fixes (2 December 2026): Rwanda Car Rental re-read today (rates.html): car with driver now 'from about USD 100 (four-door RAV4, USD 60 low / 65 high) or USD 140 (Land Cruiser TZ, USD 100)' plus the USD 40 allowance, same wording as transport-rwanda; inclusions (comprehensive insurance, unlimited mileage) from the same page; fuel not among them. Reseller labels in the prose: Visit Rwanda priced packages (2024) at the USD 60 transfer and USD 350 day rate, African Spice Safaris' 2026-2027 rates and the UN Kigali hotel list (July 2026) before the room table. Chimpanzee tracking: 05:30 start (Visit Rwanda primate page re-read today: 'starts early, at 5.30am') stated at the booking with the after-dark rule; the nine-day route's daytime walks offered instead (round-7 ruling). No total changed (4,770 / 3,450 / 3,030): the Rwanda Car Rental figure is a comparison, not a table line.",
       "Polish wave (3 December 2026): answer drops the USD 1,050 low-season bracket (the five-day route does not qualify); airport transfer explained (USD 60 paid on arrival only, the driver-guide drops you at the airport on day 5); Uwinka campsite USD 65 pp (USD 15 camping + USD 50 tent with bedding), USD 130 for two, against the guesthouse's USD 95/120 alone and 115/145 for two (Nyungwe pricing scheme 2025-2026 re-read today); 'about USD 1,320 more' (4,770 - 3,450); Nyungwe daytime walks named (colobus tracking, canopy walk), night walk no longer called a daytime walk; Kayonza bus option cut: buses only to Kabarondo, 24 km from the gate, park does not recommend public transport (Akagera FAQ PDF re-read today). No total changed.",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 83 claims (ok 71, fixed 14 strings, softened 0, removed 0, unverifiable 0, general 12); voice rewritten; open: no official page gives Chez Lando's district (removed), no public register for checking an operator licence (Visit Rwanda only advises licensed operators), Uwinka Guesthouse sheet is headed 'per person per night' but priced by occupancy (read per cottage), no SIM or ride-hailing step (no readable official page), Kacyiru Isange centre's current address unconfirmed (isange.rib.gov.rw unreadable), Visit Rwanda USD 350 car-with-driver plus USD 40 driver allowance is the coordinator's conservative method.",
-      "Review pattern pass (Claude, 2026-12-03): 2 fixes (discount is part of buying the permit; 4x4 for a morning at a day rate); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 2 fixes (discount is part of buying the permit; 4x4 for a morning at a day rate); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "airport": {
     "iata": "KGL",

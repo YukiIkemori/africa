@@ -363,7 +363,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "2027 holiday dates are derived from Presidential Order N° 062/01 of 19/10/2022 (Articles 27-28, MIFOTRA PDF) and the calendar; no official 2027 list was found on mifotra.gov.rw. Eid dates are the expected dates on Office Holidays (Tuesday 9 March, Sunday 16 May 2027), subject to the Rwanda Muslim Community's announcement; Monday 17 May follows Article 28 (weekend holiday moves to the next working day), which Office Holidays states but does not list as a date.",
       "Umuganda on Saturday 25 December 2027 (Christmas) follows the calendar rule; no announcement yet on how it is held, so the guide says to plan the morning as an Umuganda morning.",
@@ -383,8 +383,12 @@
       "Link check at handover (3 Dec): the visitakagera.org and visitnyungwe.org price PDFs return 403 to the link checker (bot protection); both were read in full with readpage or pdftotext, not bypassed.",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 89 claims (ok 66, fixed 12, softened 3, removed 0, unverifiable 2, general 21; fixed and softened sentences are counted in ok after rewriting); voice rewritten; open: Eid al-Fitr (expected 9 March) and Eid al-Adha (expected 16 May 2027) come only from Office Holidays and are moon-dependent, the Rwanda Muslim Community announces the real dates; Hobe and Rwanda Film Festival rest on the undated Visit Rwanda festivals page (no organiser page readable); Kwita Izina has no visitor ticketing on kwitaizina.rw (tours per Visit Rwanda only); 2026 Kwibuka, Liberation Day and Dutarame programme lines rest on New Times previews; New Times pre-ceremony '22 babies' conflicts with the organiser's list of 18 (18 used); Umuganura gazette wording is 'Friday of the first week of August' while New Times says first Friday (6 Aug 2027 either way if first week starts 2 Aug).",
       "Round 2 claims pass by Claude (2026-12-03, pattern brief): multi-page sentences annotated with also: pages; 2027 weekdays and holiday moves checked by calendar computation and listed; wording drift fixed (Ebola 'reported', Liberation Day weekend in 2026).",
-      "Review pattern pass (Claude, 2026-12-03): 1 fix (Ebola no-case line attributed to Germany's advice of 3 December 2026); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 1 fix (Ebola no-case line attributed to Germany's advice of 3 December 2026); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "photos": [
     "festivals-and-events-rwanda-1",

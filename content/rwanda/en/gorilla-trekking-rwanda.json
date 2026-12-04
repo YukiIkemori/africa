@@ -346,7 +346,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer W2, 2026-12-01. Visit Rwanda's gorilla-tracking page reset the connection for W2 on 1 Dec 2026 (one try, not retried); its text was read from the copy W1 saved the same day (.work/rwanda/w1/vr-gorilla.html). The 96-permit, twelve-family, 10% revenue and fitness-allocation facts rest on that copy.",
       "RDB's permit page still describes ten families with older group sizes; the guide follows Visit Rwanda's twelve families and uses RDB only for the ranging of Susa and Sabyinyo.",
@@ -362,7 +362,11 @@
       "Prechecked by Claude (acceptance session) on 2026-12-03: 104 claims in the final text (ok 89, general 14, unverifiable 1); 23 strings rewritten (fixed 9, softened 5, removed 5); voice rewritten; open: no 2027 Kwita Izina date on RDB pages; Musanze altitude differs between RDB (1,700 m) and Visit Rwanda (1,850 m), guide gives the range; Visit Rwanda's direct-booking link opens RDB's portal on irembo.gov.rw, guide names visitrwandabookings.rdb.rw; sample-day times are from a March 2024 package PDF image.",
       "Sweep 2026-12-03 (group B): Ebola rule now Rwanda Biomedical Centre (30 days in or through the DRC, denied entry); 'in either order' dropped; 'treks run every day' replaced by 'permits are issued every day'; long/short rains dropped; Musanze altitude about 1,850 m (Visit Rwanda).",
       "Round 2 claims pass by Claude (2026-12-03, pattern brief): two-page sources annotated with also: pages; derived totals listed input by input; wording drift fixed (permits a day, 20% reschedule fee applies to every change, silverback family, 30-day balance, discount months, altitude sentence, guided treks); Kwita Izina 2027 absence verified; 14:30 dusk figure marked unverifiable.",
-      "Review deep check (Claude, 2026-12-03): 5 fixes (jobs sentence now Visit Rwanda's own claim instead of 'all work from the same permits'; low-season discount described as buying the permit through RDB's discount form with the hotel receipt, not a separate apply step (2 strings); intro reschedule line adds the 7-day RDB approval; driver-guide sentence without an inferred 07:00 claim); booking steps re-read end to end (permit, reschedule, 07:00 Kinigi report, transfers, trek-day totals 3,410 / 2,510 re-added); open: no 2027 Kwita Izina date; RDB portal still lists ten families against Visit Rwanda's twelve."
-    ]
+      "Review deep check (Claude, 2026-12-03): 5 fixes (jobs sentence now Visit Rwanda's own claim instead of 'all work from the same permits'; low-season discount described as buying the permit through RDB's discount form with the hotel receipt, not a separate apply step (2 strings); intro reschedule line adds the 7-day RDB approval; driver-guide sentence without an inferred 07:00 claim); booking steps re-read end to end (permit, reschedule, 07:00 Kinigi report, transfers, trek-day totals 3,410 / 2,510 re-added); open: no 2027 Kwita Izina date; RDB portal still lists ten families against Visit Rwanda's twelve.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   }
 }

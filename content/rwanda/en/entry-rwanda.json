@@ -313,7 +313,7 @@
   "publishedAt": "2026-12-01",
   "modifiedAt": "2026-12-03",
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Drafted by W1 on 2026-12-01 from official pages re-opened that day; revised after blind scores round 1 (8.3) and round 2 (8.6, light polish).",
       "Could not open: migration.gov.rw (Directorate General of Immigration and Emigration; connection reset on three attempts) and rbc.gov.rw's Ebola page (connection reset). Visa facts rest on Visit Rwanda (RDB), the High Commission of Rwanda in London and the UK, Canadian, German and French pages; the Ebola rule on Germany (30 days) and Canada (21 days), with the stricter 30 days in the text.",
@@ -332,8 +332,12 @@
       "Fix round rf (2026-12-03, fix-entry-rf.md): S2, the answer box and FAQ 3 now agree with the accepted entry-kenya: the East Africa Tourist Visa still covers Rwanda and Uganda (immigration.go.ug, High Commission London, Canada), but Kenya asks every non-exempt visitor for its own eTA (USD 30) and, since 5 October 2026, its travel health insurance, and lists its East African Tourist eTA as 'coming soon' (etakenya.go.ke eligibility and general-information, Kenya High Commission London, re-read 2026-12-03). The 'saves money' claim is redone as a table for Rwanda and Uganda only: the joint visa saves USD 20 only for a paying passport re-entering Rwanda. 'Kenyan embassy' dropped from where to buy it. S0 table EATV row moved into S2. S1 postal document list cut to one clause in S0's London sentence. S3 yellow-fever transit: WHO's country-requirements list (revised 3 Jan 2023, PDF readable) gives Rwanda no transit clause; CDC's Yellow Book page returns 403 (not used). S4 customs: exact EAC allowances from the Rwanda Revenue Authority's traveller pages (readable 2026-12-03); eac.int returns 403 (not used). Dates: re-read sources and modifiedAt carry 2026-12-03, the day they were read.",
       "Prechecked by Claude (acceptance session) on 2026-12-03: 82 claims (ok 73, fixed 5, softened 4, removed 1, unverifiable 0, general 9; fixed/softened/removed counted from the rewritten sentences, the final ledger holds the new text as ok); voice rewritten; open: yellow-fever rule for a plane change in Addis Ababa or Nairobi (WHO list of January 2023 has no transit clause, no Rwandan page found; CDC 403); Gatuna reopening cited from The New Times (news, not an official page); migration.gov.rw and irembo.gov.rw unreadable; Canada's 21-day Ebola figure dropped because the Rwanda Biomedical Centre notice (16 June 2026) states 30 days.",
       "Review edit pass (Claude, 2026-12-03) to the blind-score contract: fixed 1,2,3,4,5; item 6 London sentence fixed, open: Rusumo not named (the Rwanda Revenue Authority border-posts page lists a customs office 'Rusumo' but no official page found says it is the Tanzania crossing).",
-      "Review pattern pass (Claude, 2026-12-03): 1 fix (WHO emergency date attributed to Germany and France); open: none."
-    ]
+      "Review pattern pass (Claude, 2026-12-03): 1 fix (WHO emergency date attributed to Germany and France); open: none.",
+      "Reviewed by Claude (acceptance session), 2026-12-03/04: precheck claims ledger (every sentence with a number, fee, time or rule checked against official pages with quotes; two claims rounds), two cross-guide sweeps, review audit (40-claim recheck seed 51203: 35/40; 30 general: 29/30; 10 shared facts identical; 5 blind scores), deep check of the booking-critical guides, closure by checklist, photos opened and replaced where flagged (Commons licences spot-checked). Stay22 boxes only (no offers). Blocked hosts (visitakagera.org and visitnyungwe.org to the link checker, travel.state.gov, CDC) not bypassed; their PDFs or other official pages were read. Country stays hidden."
+    ],
+    "factCheckedOn": "2026-12-04",
+    "photosApprovedOn": "2026-12-04",
+    "offersCheckedOn": "2026-12-04"
   },
   "airport": {
     "iata": "KGL",
