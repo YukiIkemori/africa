@@ -17,3 +17,7 @@
 - first-trip names Sossus Dune Lodge and Madisa (rules 9/14: first-trip names no hotel) -> cut in sweep; entry-namibia 'direct flight from Europe' vs first-trip SAA only -> check.
 - swakopmund day 4 bullet: split Etosha road (B2 to Karibib, C33) from Damaraland road (C34 past the Zeila, Cape Cross, then C35); faqs[2] Mola Mola Sandwich Harbour line.
 - shared-facts line 105 solo self-drive figures stale (now ~2,000 km, diesel ~NAD 4,500, total NAD 55,300 with own rooms).
+- money-namibia: NAD 5 fuel-attendant tip rests on Expert Africa's South Africa sentence -> use "a small tip" (Namibian.org) as self-drive.
+- Ruling: park fee wording "each time you enter" (used edition-wide) stands; shared-facts line 38 "no per entry" is superseded.
+- Namibia2Go FAQ recommends a 4x4 for Sossusvlei and Damaraland; edition line (2x4 does the loop in dry months) stands, self-drive states the recommendation once.
+- tools/readpage.py sends a browser User-Agent (Chrome string): flag to Yuki at handover; not changed here.

@@ -88,3 +88,4 @@ fish-river-canyon | fix r4 applied (plan answer box, Gondwana trails discontinue
 first-trip-namibia | 8.6 PASS | (r6) polish: flight options from Europe (entry says direct flight); Chameleon sentence; hotel names out (rules 9/14: Sossus Dune Lodge, Madisa); tour row meals; Swakop sight; MTC SIM line; Sesriem/UNESCO sources; 80 km/h x3
 swakopmund | 8.6 PASS | (r5) polish: two-night total + Delight/Alte Brücke; day 4 route wrong (Etosha road B2/C33 passes neither Zeila nor Henties Bay); FAQ Mola Mola SH; price-at-booking x4; cultural sight; answer shorter
 solo-female-travel-namibia | restructured r8 (Kenya model; 3 all-in figures; one cost section; where-to-sleep tests) | rescore r9
+self-drive-namibia | fix r5 applied (seasonal like-for-like table, airport v2, road rules section, firm by party) | rescore r6
