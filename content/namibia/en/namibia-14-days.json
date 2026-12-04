@@ -6,7 +6,7 @@
   "title": "Namibia in 14 days: dunes, coast, Damaraland and Etosha by hire car",
   "description": "Thirteen nights by hire car: Sossusvlei at sunrise, three nights in Swakopmund, desert elephants and rock art in Damaraland, and four nights in Etosha.",
   "intro": "Two weeks lets Namibia's classic loop breathe. The route is the ten-day circuit of the Sossusvlei dunes, Swakopmund and Etosha, with three additions: a third night on the coast for the dunes that run into the sea at Sandwich Harbour, two nights in Damaraland for the desert-adapted elephants and the engravings of Twyfelfontein, and a fourth night in Etosha so that the east of the park gets a full day. One hire car, collected at the airport, covers about 2,500 km. Prices are in Namibian dollars (NAD), which are pegged to the South African rand (ZAR); rand notes are accepted at par.",
-  "answer": "Book thirteen nights: one in Windhoek, two at Sesriem beside the Sossusvlei gate, three in Swakopmund, two in Damaraland, two at Okaukuejo and two at Namutoni inside Etosha, and a last night in Windhoek before you fly home on day 14. Book the hire car and the Etosha camps of Namibia Wildlife Resorts (NWR) first, months ahead for July to October, then a room beside the Sesriem gate and a desert-elephant tracking drive in Damaraland. A Toyota Hilux 4x4 costs **NAD 2,270 a day** in high season, and each national park charges **NAD 280 per adult** from outside southern Africa plus NAD 60 for the car. At mid-range, two people sharing spend about **NAD 156,900** on the ground, about NAD 78,400 each, before flights.",
+  "answer": "Book thirteen nights: one in Windhoek, two at Sesriem beside the Sossusvlei gate, three in Swakopmund, two in Damaraland, two at Okaukuejo and two at Namutoni inside Etosha, and a last night in Windhoek before you fly home on day 14. Book the hire car and the Etosha camps of Namibia Wildlife Resorts (NWR) first, months ahead for July to October, then a room beside the Sesriem gate and a desert-elephant tracking drive in Damaraland. A Toyota Hilux 4x4 costs **NAD 2,270 a day** in high season, and each national park charges **NAD 280 per adult** from outside southern Africa plus NAD 60 for the car. At mid-range, two people sharing spend about **NAD 156,200** on the ground, about NAD 78,100 each, before flights.",
   "duration": "14 days / 13 nights",
   "base": "Windhoek (1), Sesriem (2), Swakopmund (3), Damaraland (2), Okaukuejo in Etosha (2), Namutoni in Etosha (2), Windhoek (1)",
   "season": "May to October, when the roads are dry and Etosha's animals gather at the waterholes; July to October is the busiest and dearest stretch.",
@@ -77,10 +77,11 @@
       "Fuel: about 2,500 km (OSRM: 45 + 340 + 345 + 280 + 110 Madisa-Twyfelfontein and back + 320 + 155 + 545 + 45, plus about 120 km into the dunes, about 20 km to Burnt Mountain and about 200 km of Etosha game drives) at 7.3 l/100 km (182.5 l) and about NAD 31 a litre = 5,658, shown as about 5,700.",
       "The Deadvlei concession shuttle fare (NAD 260 per person) rests on Namibian.org's report; the private-car ban beyond the 2x4 parking is the ministry's notice of 14 April 2026 linked from ATTA. Sesriem gate: no clock times published.",
       "Flight line from South African Airways only; Lufthansa Group, Condor and Discover pages were behind bot walls. The fare window overlaps only the start of the model season; the text says so.",
-      "Damaraland order matches the damaraland guide: day 8 tracking only (07:00, 6-8 h), Twyfelfontein on the morning of day 9, then about 340 km Twyfelfontein-Okaukuejo (OSRM 4 Dec: Madisa-Twyfelfontein 53 km, Twyfelfontein-Okaukuejo 341 km, Swakopmund-Madisa 278 km). Madisa's 2027 rates are not yet published; lunch packs are 'request at reception' with no price, so day 9's lunch is estimated at about NAD 300 pp (between Madisa's NAD 240 breakfast and NAD 460 dinner), replacing the NAD 300 Okaukuejo lunch: food subtotal unchanged.",
+      "Damaraland order matches the damaraland guide: day 8 tracking only (07:00, 6-8 h), Twyfelfontein on the morning of day 9, then about 340 km Twyfelfontein-Okaukuejo (OSRM 4 Dec: Madisa-Twyfelfontein 53 km, Twyfelfontein-Okaukuejo 341 km, Swakopmund-Madisa 278 km). Madisa's 2027 rates are not yet published; its lunch packs are 'request at reception' with no price, so day 9's lunch is left out of the total and the text says so (coordinator, no estimate).",
       "Etosha waterholes: Viatu (tour operator) dropped; descriptions now rest on MEFT, NWR resort pages and Africa Geographic's 2015 magazine story; Okondeka, Olifantsbad and Klein Namutoni kept only with OSM/OSRM distances; Goas dropped. No official waterhole guide found.",
-      "Exact budget arithmetic (.work/namibia/namibia-14-days/ledger.txt): rooms 69,328; food 12,898; car 31,780; diesel 5,700 (about 2,490 km, kept at 2,500 x 7.3 l/100 km x NAD 31); activities 19,380 (park 1,240, shuttle 520, tours 17,620 incl. Lake Otjikoto 2 x NAD 250 from the NHC gazette); visas and SIM 3,518; subtotal 142,604; 10% 14,260; total 156,864, shown as about 156,900 (78,432 pp, about 78,400). Change from 156,300: Lake Otjikoto's fee added.",
-      "Fix round 2 (2026-12-04): hotel names out of the answer; airport v2 wording; day 8/9 reorder; one Madisa/Twyfelfontein-Okaukuejo figure; Swakopmund Museum and Woermannhaus described, jetty = iron-and-concrete pier of 1912; Lake Otjikoto described and sourced (The Namibian 2017, NHC gazette fee); food box: Bienenstich by dish with its own meal, Etosha braai added for the northern legs, kabeljou kept in the day text, kapana FMD as one plain clause; Delight 'no season stated' removed (Gondwana shows NAD 2,106 pp sharing B&B with no validity dates); budget table first, subtotals rounded to NAD 10. visitnamibia.com.na fails the TLS handshake (not re-read; NTB sources keep checkedOn 2026-12-01). Gate-time sentence no longer says the table changes every Monday."
+      "Exact budget arithmetic (.work/namibia/namibia-14-days/ledger.txt): rooms 69,328; food 12,298 (round-1 12,898 less the day 9 Okaukuejo lunch, 2 x 300; Madisa's unpriced lunch packs not counted); car 31,780; diesel 5,700 (about 2,490 km, kept at 2,500 x 7.3 l/100 km x NAD 31); activities 19,380 (park 1,240, shuttle 520, tours 17,620 incl. Lake Otjikoto 2 x NAD 250 from the NHC gazette); visas and SIM 3,518; subtotal 142,004; 10% 14,200; total 156,204, shown as about 156,200 (78,102 pp, about 78,100). Change from 156,300: Otjikoto fee +500, day 9 lunch -600, buffer -10.",
+      "Fix round 2 (2026-12-04): hotel names out of the answer; airport v2 wording; day 8/9 reorder; one Madisa/Twyfelfontein-Okaukuejo figure; Swakopmund Museum and Woermannhaus described, jetty = iron-and-concrete pier of 1912; Lake Otjikoto described and sourced (The Namibian 2017, NHC gazette fee); food box: Bienenstich by dish with its own meal, Etosha braai added for the northern legs, kabeljou kept in the day text, kapana FMD as one plain clause; Delight 'no season stated' removed (Gondwana shows NAD 2,106 pp sharing B&B with no validity dates); budget table first, subtotals rounded to NAD 10. visitnamibia.com.na fails the TLS handshake (not re-read; NTB sources keep checkedOn 2026-12-01). Gate-time sentence no longer says the table changes every Monday.",
+      "Sources cut from 55 to 39 by merging pages of one site (Namib Trails, Heinitzburg, Schweizerhaus, The Tug, Turnstone, Madisa, NWR resort pages, Namibia Tourism Board regional pages, OSRM routes); the merged entries name the pages in their label."
     ]
   },
   "hotelBases": [
@@ -210,7 +211,7 @@
       "title": "Day 9 · Twyfelfontein's engravings, then east to Etosha",
       "paragraphs": [
         "Leave Madisa straight after breakfast for the 55 km to **Twyfelfontein**, Namibia's first UNESCO World Heritage site, and take the first guided walk of the morning, while the rock is still cool. On its red sandstone slabs are about 2,500 engravings, most more than 6,000 years old and believed to be the work of San people: giraffe, rhino, elephant, lions and the footprints of animals and people, cut through the dark skin of the rock. The guided visit costs NAD 270 per international adult. The visitor centre publishes no opening hours, so ask at Madisa's reception the evening before when the first walk leaves. About 10 km south by road, **Burnt Mountain**, a hill of blackened shale with a purple sheen, and the **Organ Pipes**, a gorge lined with six-sided columns of dolerite, cost NAD 250 more with a guide.",
-        "Leave the valley by late morning. Twyfelfontein to Okaukuejo is about 340 km, 4 to 5 hours of driving: the D2612 back to the C39, east past the Petrified Forest to Khorixas, mostly on gravel, then the C38 on tar through Outjo to **Andersson Gate**. Fill the tank in Khorixas and eat Madisa's lunch packs on the way. Etosha's gates and camp gates open at sunrise and close at sunset, about 06:10 to 19:20 in early December and 07:30 to 18:30 in early July. Pay the park fee at the gate, NAD 280 per adult and NAD 60 per car; it is charged each time you enter, and as all four Etosha nights are inside the park, you pay it once.",
+        "Leave the valley by late morning. Twyfelfontein to Okaukuejo is about 340 km, 4 to 5 hours of driving: the D2612 back to the C39, east past the Petrified Forest to Khorixas, mostly on gravel, then the C38 on tar through Outjo to **Andersson Gate**. Fill the tank in Khorixas, and take lunch packs from Madisa's reception for the road. Etosha's gates and camp gates open at sunrise and close at sunset, about 06:10 to 19:20 in early December and 07:30 to 18:30 in early July. Pay the park fee at the gate, NAD 280 per adult and NAD 60 per car; it is charged each time you enter, and as all four Etosha nights are inside the park, you pay it once.",
         "Sleep two nights in a bush chalet at **Okaukuejo Camp**, 17 km inside the gate: NAD 2,680 per person sharing with breakfast from July to October 2027, NAD 2,210 from November to June. Its floodlit waterhole draws black rhino, lion and elephant after dark, a few metres from the wall where guests sit. Etosha and Damaraland are in a malaria area: high risk December to April, low May to November; Windhoek, Sossusvlei and the coast are very low risk."
       ],
       "asOf": "2026-12-04"
@@ -259,10 +260,10 @@
     {
       "title": "What the fourteen days cost for two",
       "paragraphs": [
-        "| Mid-range, two people, July to October 2027 | NAD |\n|---|---:|\n| Rooms: Heinitzburg 2 nights, Sossusvlei Lodge 2, The Delight 3, Madisa 2 (with breakfast and dinner), Okaukuejo 2, Namutoni 2 | 69,330 |\n| Food: lunches and dinners from the menus named in each day | 12,900 |\n| Hilux 4x4, 14 days at NAD 2,270 | 31,780 |\n| Diesel, about 2,500 km | 5,700 |\n| Park fees, Namib-Naukluft and Etosha | 1,240 |\n| Deadvlei shuttle, at the reported fare | 520 |\n| Living Desert, Sandwich Harbour, elephant tracking, Twyfelfontein, Burnt Mountain, Lake Otjikoto, the night drive and the Namutoni morning drive | 17,620 |\n| Visas, 2 adults | 3,200 |\n| MTC SIM data, 10 GB each | 320 |\n| Drinks, snacks, tips and the unexpected, 10% | 14,260 |\n| **All-in for two** | **about 156,900** |\n| **Per person** | **about 78,400** |",
-        "**About NAD 156,900 for two, about NAD 78,400 each**, on the ground and before flights, for two people sharing at mid-range on a trip between July and October 2027: the six places above, the Hilux for fourteen days of hire (collected at the airport on day 1 and returned there on day 14), every meal and the tours named in each day. Prices are in NAD.",
-        "The lunches counted are Joe's on day 1, Sossusvlei Lodge on days 2 and 3, Café Anton on day 5 and the Etosha camp restaurants on days 10 and 12, with lunch packs on days 4, 9, 11 and 13 and Café Anton rolls on day 7; the Sandwich Harbour tour and the elephant tracking include lunch. Madisa prices its lunch packs at reception, so they are counted at about NAD 300 each, between its breakfast and dinner prices, and Madisa's room and meals are at its 2026 rates. Visas cost NAD 1,600 each for adults and children aged 11 and above; the [entry guide](namibia/entry-namibia) lists the passports that need none. Diesel is about 180 litres at about NAD 31 a litre for the Hilux's 7.3 litres per 100 km.",
-        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, the start of the season modelled here, which brings the trip to about NAD 110,400 per person. The [trip-cost guide](namibia/namibia-trip-cost) prices the ten-day version at three levels."
+        "| Mid-range, two people, July to October 2027 | NAD |\n|---|---:|\n| Rooms: Heinitzburg 2 nights, Sossusvlei Lodge 2, The Delight 3, Madisa 2 (with breakfast and dinner), Okaukuejo 2, Namutoni 2 | 69,330 |\n| Food: lunches and dinners from the menus named in each day | 12,300 |\n| Hilux 4x4, 14 days at NAD 2,270 | 31,780 |\n| Diesel, about 2,500 km | 5,700 |\n| Park fees, Namib-Naukluft and Etosha | 1,240 |\n| Deadvlei shuttle, at the reported fare | 520 |\n| Living Desert, Sandwich Harbour, elephant tracking, Twyfelfontein, Burnt Mountain, Lake Otjikoto, the night drive and the Namutoni morning drive | 17,620 |\n| Visas, 2 adults | 3,200 |\n| MTC SIM data, 10 GB each | 320 |\n| Drinks, snacks, tips and the unexpected, 10% | 14,200 |\n| **All-in for two** | **about 156,200** |\n| **Per person** | **about 78,100** |",
+        "**About NAD 156,200 for two, about NAD 78,100 each**, on the ground and before flights, for two people sharing at mid-range on a trip between July and October 2027: the six places above, the Hilux for fourteen days of hire (collected at the airport on day 1 and returned there on day 14), every meal and the tours named in each day. Prices are in NAD.",
+        "The lunches counted are Joe's on day 1, Sossusvlei Lodge on days 2 and 3, Café Anton on day 5 and the Etosha camp restaurants on days 10 and 12, with lunch packs on days 4, 11 and 13 and Café Anton rolls on day 7; the Sandwich Harbour tour and the elephant tracking include lunch. Madisa sells lunch packs at reception; no price is published, so day 9's lunch is not in the total. Madisa's room and meals are at its 2026 rates. Visas cost NAD 1,600 each for adults and children aged 11 and above; the [entry guide](namibia/entry-namibia) lists the passports that need none. Diesel is about 180 litres at about NAD 31 a litre for the Hilux's 7.3 litres per 100 km.",
+        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, the start of the season modelled here, which brings the trip to about NAD 110,100 per person. The [trip-cost guide](namibia/namibia-trip-cost) prices the ten-day version at three levels."
       ],
       "asOf": "2026-12-04"
     }
@@ -301,33 +302,15 @@
       "checkedOn": "2026-12-04"
     },
     {
-      "label": "Namib Trails 4x4 · Vehicles and rates",
+      "label": "Namib Trails 4x4 · Vehicles and rates; terms and conditions",
       "url": "https://namibia4x4.rentals/landing-pages/namibtrails4x4-vehicles-rates.html",
-      "supports": "Toyota Hilux Double Cab 4x4, no camping, 7-14 days: NAD 2,270 a day high season, NAD 2,070 low season; camping-equipped Hilux for one or two people NAD 2,370 a day high season; insurance and unlimited kilometres included; 'Airport Pickup' listed with all rentals; standard excess NAD 30,000, zero excess NAD 450 a day; 7.3 l/100 km; season dates not published (request a quote).",
+      "supports": "Toyota Hilux Double Cab 4x4, no camping, 7-14 days: NAD 2,270 a day high season, NAD 2,070 low season; camping-equipped Hilux for one or two people NAD 2,370 a day high season; insurance and unlimited kilometres included; 'Airport Pickup' listed with all rentals; standard excess NAD 30,000, zero excess NAD 450 a day; 7.3 l/100 km; season dates not published (request a quote). 80 km/h on gravel, 120 km/h on tar; vehicle tracker; speeding voids all insurance and reduced excesses; no driving on long-distance roads between sunset and sunrise.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Namib Trails 4x4 · Terms and conditions",
-      "url": "https://namibia4x4.rentals/assets/documents/Terms-and-Conditions.pdf",
-      "supports": "80 km/h on gravel, 120 km/h on tar; vehicle tracker; speeding voids all insurance and reduced excesses; no driving on long-distance roads between sunset and sunrise.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Hotel Heinitzburg · Rates",
+      "label": "Hotel Heinitzburg · Rates, history and Leo's at the Castle menu",
       "url": "https://heinitzburg.com/en/booking/rates",
-      "supports": "Per room per night with breakfast: Twin Standard Deluxe NAD 5,616.00 and Double Superior Deluxe NAD 7,182.78 (2027, 1 January-31 December).",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Hotel Heinitzburg · History",
-      "url": "https://heinitzburg.com/en/about/history",
-      "supports": "Built in 1914 by the architect Wilhelm Sander; turrets and stained glass; 16 rooms; restaurant Leo's at the Castle.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Hotel Heinitzburg · Leo's at the Castle menu",
-      "url": "https://www.heinitzburg.com/en/menus/leos-at-the-castle-menu",
-      "supports": "Oryx loin NAD 510; springbok carpaccio NAD 275; fresh Walvis Bay oysters NAD 225.",
+      "supports": "Per room per night with breakfast: Twin Standard Deluxe NAD 5,616.00 and Double Superior Deluxe NAD 7,182.78 (2027, 1 January-31 December). Built in 1914 by the architect Wilhelm Sander; turrets and stained glass; 16 rooms; restaurant Leo's at the Castle. Oryx loin NAD 510; springbok carpaccio NAD 275; fresh Walvis Bay oysters NAD 225.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -349,16 +332,10 @@
       "checkedOn": "2026-12-04"
     },
     {
-      "label": "OSRM car routing on OpenStreetMap data · Windhoek to Sesriem",
+      "label": "OSRM car routing on OpenStreetMap data · Route legs and Etosha waterhole distances",
       "url": "https://router.project-osrm.org/route/v1/driving/17.07727,-22.57761;15.79849,-24.48713?overview=false",
-      "supports": "Road distance about 340 km; the same router gives Hosea Kutako airport-Windhoek about 45 km, about 40 minutes on the B6, Sesriem-Swakopmund about 345 km, Swakopmund-Okaukuejo about 515 km, Okaukuejo-Namutoni via Halali about 155 km and Namutoni-Windhoek about 545 km on the tar via Tsumeb.",
+      "supports": "Road distance about 340 km; the same router gives Hosea Kutako airport-Windhoek about 45 km, about 40 minutes on the B6, Sesriem-Swakopmund about 345 km, Swakopmund-Okaukuejo about 515 km, Okaukuejo-Namutoni via Halali about 155 km and Namutoni-Windhoek about 545 km on the tar via Tsumeb. Swakopmund-Madisa Camp about 280 km; Madisa-Twyfelfontein about 55 km; Twyfelfontein-Okaukuejo about 340 km by the D2612, the C39 through Khorixas and the C38 through Outjo. From Okaukuejo: Okondeka about 22 km, Nebrownii about 9 km, Olifantsbad about 24 km, Halali about 85 km; from Halali: Etosha Lookout about 24 km, Goas about 14 km; from Namutoni: Chudob about 7 km, Klein Namutoni about 3 km.",
       "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "OSRM car routing on OpenStreetMap data · Swakopmund, Madisa Camp, Twyfelfontein and Okaukuejo",
-      "url": "https://router.project-osrm.org/route/v1/driving/14.52806,-22.67526;14.6825,-20.7264;14.36936,-20.57122;15.91658,-19.17793?overview=false",
-      "supports": "Swakopmund-Madisa Camp about 280 km; Madisa-Twyfelfontein about 55 km; Twyfelfontein-Okaukuejo about 340 km by the D2612, the C39 through Khorixas and the C38 through Outjo.",
-      "checkedOn": "2026-12-04"
     },
     {
       "label": "UK FCDO · Namibia safety and security",
@@ -376,12 +353,6 @@
       "label": "Desert Quiver Camp · Rates",
       "url": "https://www.desertquivercamp.com/rates.html",
       "supports": "2027 high season (1 July-30 November): NAD 2,385 per person sharing with dinner, bed and breakfast at Sossusvlei Lodge; Sossusvlei Lodge meals 2027: breakfast NAD 200, lunch NAD 290, dinner NAD 460, lunch pack NAD 150; 5 km from the park gate.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Namibia Wildlife Resorts · Sossus Dune Lodge",
-      "url": "https://www.nwr.com.na/resorts/sossus-dune-lodge/",
-      "supports": "Inside the Namib-Naukluft Park; guests can reach Sossusvlei before sunrise and stay until after sunset.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -409,21 +380,9 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Namibia Tourism Board · Southern region",
-      "url": "https://visitnamibia.com.na/2022/03/southern-region/",
-      "supports": "Sossusvlei formed where the dunes blocked the Tsauchab; the pan can be dry for years and hold water up to a year after heavy rain; Deadvlei is a 1.1 km walk through the dunes, with a white clay floor and dead camelthorn trunks.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Namibia Wildlife Resorts · Sesriem Campsite",
-      "url": "https://www.nwr.com.na/resorts/sesriem-campsite/",
-      "supports": "Sesriem Canyon about 1 km long and 30-40 m deep; filling station and shop at Sesriem; Sossusvlei 60 km.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Namibia Tourism Board · Western and coastal region",
+      "label": "Namibia Tourism Board · Regional pages: southern, western and coastal, central; Twyfelfontein Heritage Site",
       "url": "https://visitnamibia.com.na/2022/03/western-coastal-region/",
-      "supports": "Swakopmund founded in 1892; Woermannhaus; Swakopmund Museum with natural history, mineralogy and ethnological displays; Walvis Bay lagoon, one of the most important wetlands in southern Africa, with flamingos.",
+      "supports": "Swakopmund founded in 1892; Woermannhaus; Swakopmund Museum with natural history, mineralogy and ethnological displays; Walvis Bay lagoon, one of the most important wetlands in southern Africa, with flamingos. Sossusvlei formed where the dunes blocked the Tsauchab; the pan can be dry for years and hold water up to a year after heavy rain; Deadvlei is a 1.1 km walk through the dunes, with a white clay floor and dead camelthorn trunks. Okahandja, 70 km north of Windhoek, has two craft markets selling Kavango wood carvings. Namibia's first UNESCO World Heritage site (2007); about 2,500 engravings, most more than 6,000 years old, believed carved by San people; visitor centre with rock-art routes, some only with guides.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -445,15 +404,9 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Hotel Schweizerhaus · Café Anton",
+      "label": "Hotel Schweizerhaus · Café Anton and its menus",
       "url": "https://www.schweizerhaus.net/cafe-anton/",
-      "supports": "Café Anton in Hotel Schweizerhaus, 1 Bismarck Street, Swakopmund; open daily 07:30-18:00; cakes such as Black Forest, Florentines and Bienenstich.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Hotel Schweizerhaus · Café Anton menus",
-      "url": "https://www.schweizerhaus.net/menu/",
-      "supports": "Half Brötchen with egg salad NAD 35; cappuccino NAD 34; lunch 12:00-14:00, hake NAD 155, schnitzel NAD 160.",
+      "supports": "Café Anton in Hotel Schweizerhaus, 1 Bismarck Street, Swakopmund; open daily 07:30-18:00; cakes such as Black Forest, Florentines and Bienenstich. Half Brötchen with egg salad NAD 35; cappuccino NAD 34; lunch 12:00-14:00, hake NAD 155, schnitzel NAD 160.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -475,46 +428,22 @@
       "checkedOn": "2026-12-04"
     },
     {
-      "label": "The Tug · Menu (19 November 2026)",
+      "label": "The Tug · Food menu (19 November 2026) and wine and beverage menu",
       "url": "https://www.the-tug.com/menu/The-Tug-Menu-Digital.pdf",
-      "supports": "A. Schad Promenade, Molen Road, at the jetty, Swakopmund; six Walvis Bay oysters NAD 270; Skeleton Coast kabeljou NAD 395; hake NAD 235; kingklip NAD 375; Monday-Saturday 17:00-22:00, Sunday 12:00-22:00.",
+      "supports": "A. Schad Promenade, Molen Road, at the jetty, Swakopmund; six Walvis Bay oysters NAD 270; Skeleton Coast kabeljou NAD 395; hake NAD 235; kingklip NAD 375; Monday-Saturday 17:00-22:00, Sunday 12:00-22:00. Windhoek Lager NAD 30; Hansa Draught 500 ml on tap NAD 40.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "The Tug · Wine and beverage menu",
-      "url": "https://www.the-tug.com/menu/The-Tug-Wine-and-Beverage-Menu-New.pdf",
-      "supports": "Windhoek Lager NAD 30; Hansa Draught 500 ml on tap NAD 40.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Turnstone Tours · Rates 2026 and 2027",
+      "label": "Turnstone Tours · Rates 2026 and 2027; day tours",
       "url": "https://www.turnstone-tours.com/rates.htm",
-      "supports": "Sandwich Harbour tour 2027: NAD 3,520 per person for two to four seats, plus NAD 120 per person concession fee from April 2026; picnic lunch, soft drinks and park permits included; pickup from Swakopmund hotels.",
+      "supports": "Sandwich Harbour tour 2027: NAD 3,520 per person for two to four seats, plus NAD 120 per person concession fee from April 2026; picnic lunch, soft drinks and park permits included; pickup from Swakopmund hotels. Day tours leave between 08:30 and 08:45 and return around 16:00-16:30; collection from and return to your hotel; lunch, drinks, park permits and taxes included; Sandwich Harbour picnic of home-made cakes, savouries, salads, fruit and drinks.",
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Turnstone Tours · Day tours",
-      "url": "https://www.turnstone-tours.com/day-tours.htm",
-      "supports": "Day tours leave between 08:30 and 08:45 and return around 16:00-16:30; collection from and return to your hotel; lunch, drinks, park permits and taxes included; Sandwich Harbour picnic of home-made cakes, savouries, salads, fruit and drinks.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Madisa Camp · Stay",
+      "label": "Madisa Camp · Stay and experiences",
       "url": "https://madisacamp.com/stay.html",
-      "supports": "Safari tents among granite boulders with open-air bathrooms, sold bed only at NAD 1,400 per person sharing (2026); breakfast NAD 240 and dinner NAD 460 to pre-book, served at the poolside dining area; lunch packs on request at reception.",
+      "supports": "Safari tents among granite boulders with open-air bathrooms, sold bed only at NAD 1,400 per person sharing (2026); breakfast NAD 240 and dinner NAD 460 to pre-book, served at the poolside dining area; lunch packs on request at reception. Desert elephant tracking in an open game-viewer, departure 07:00, about 6-8 hours, light lunch and refreshments included; 2026 adult rate NAD 1,900.",
       "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Madisa Camp · Experiences",
-      "url": "https://madisacamp.com/experiences.html",
-      "supports": "Desert elephant tracking in an open game-viewer, departure 07:00, about 6-8 hours, light lunch and refreshments included; 2026 adult rate NAD 1,900.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia Tourism Board · Twyfelfontein Heritage Site",
-      "url": "https://visitnamibia.com.na/2022/02/twyfelfontein-heritage-site/",
-      "supports": "Namibia's first UNESCO World Heritage site (2007); about 2,500 engravings, most more than 6,000 years old, believed carved by San people; visitor centre with rock-art routes, some only with guides.",
-      "checkedOn": "2026-12-01"
     },
     {
       "label": "Government Gazette 8206, General Notice 559 of 2023 (National Heritage Council fees)",
@@ -535,9 +464,9 @@
       "checkedOn": "2026-12-01"
     },
     {
-      "label": "Namibia Wildlife Resorts · Okaukuejo Resort",
-      "url": "https://www.nwr.com.na/resorts/okaukuejo-resort/",
-      "supports": "17 km from the southern entrance of the park; floodlit waterhole; restaurant, bar, shop, pool and filling station.",
+      "label": "Namibia Wildlife Resorts · Resort pages: Sossus Dune Lodge, Sesriem Campsite, Okaukuejo, Halali and Namutoni",
+      "url": "https://www.nwr.com.na/resorts/",
+      "supports": "17 km from the southern entrance of the park; floodlit waterhole; restaurant, bar, shop, pool and filling station. Inside the Namib-Naukluft Park; guests can reach Sossusvlei before sunrise and stay until after sunset. Sesriem Canyon about 1 km long and 30-40 m deep; filling station and shop at Sesriem; Sossusvlei 60 km. At the base of a dolomite hill among mopane trees whose thick cover draws leopard, rhino and elephant; some of the park's most popular waterholes close by; floodlit waterhole. Built into a German fort of 1897; overlooks the floodlit King Nehale waterhole; close to Fischer's Pan, a hotspot for birders.",
       "checkedOn": "2026-12-04"
     },
     {
@@ -569,30 +498,6 @@
       "url": "https://africageographic.com/stories/exploring-etosha/",
       "supports": "Waterholes include natural springs and man-made boreholes; 'white elephants' coloured by the clay of the pan, which they smear on to cool down, best seen at Nebrownii with ostrich, springbok, zebra, gemsbok, giraffe and wildebeest; the Sueda, Salvadora and Rietfontein stretch rich in sightings, lionesses with cubs; Chudob near Von Lindequist Gate, animals coming and going at sunset with time to reach the gate; Halali's man-made waterhole and its honey badgers; flamingos and migratory birds on the pans in January and February.",
       "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "OpenStreetMap and OSRM car routing · Etosha waterholes",
-      "url": "https://router.project-osrm.org/route/v1/driving/15.91658,-19.17793;15.86771,-18.99481?overview=false",
-      "supports": "From Okaukuejo: Okondeka about 22 km, Nebrownii about 9 km, Olifantsbad about 24 km, Halali about 85 km; from Halali: Etosha Lookout about 24 km, Goas about 14 km; from Namutoni: Chudob about 7 km, Klein Namutoni about 3 km.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Namibia Wildlife Resorts · Halali Resort",
-      "url": "https://www.nwr.com.na/resorts/halali-resort/",
-      "supports": "At the base of a dolomite hill among mopane trees whose thick cover draws leopard, rhino and elephant; some of the park's most popular waterholes close by; floodlit waterhole.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia Wildlife Resorts · Namutoni Resort",
-      "url": "https://www.nwr.com.na/resorts/namutoni-resort/",
-      "supports": "Built into a German fort of 1897; overlooks the floodlit King Nehale waterhole; close to Fischer's Pan, a hotspot for birders.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia Tourism Board · Central region",
-      "url": "https://visitnamibia.com.na/2022/03/central-region/",
-      "supports": "Okahandja, 70 km north of Windhoek, has two craft markets selling Kavango wood carvings.",
-      "checkedOn": "2026-12-01"
     },
     {
       "label": "The Namibian · Lake Otjikoto, Tsumeb's wonder of nature (24 October 2017)",
