@@ -21,3 +21,4 @@
 - Ruling: park fee wording "each time you enter" (used edition-wide) stands; shared-facts line 38 "no per entry" is superseded.
 - Namibia2Go FAQ recommends a 4x4 for Sossusvlei and Damaraland; edition line (2x4 does the loop in dry months) stands, self-drive states the recommendation once.
 - tools/readpage.py sends a browser User-Agent (Chrome string): flag to Yuki at handover; not changed here.
+- sossusvlei (passed 8.6): Elim Dune sunset for guests outside the gate contradicts gate-closes-at-sunset; camper budget must include breakfasts; Big Daddy 'estimated 380 m' vs NWR 'up to 325 m' and 10-days 'one of the highest'. Fix in polish wave + last score.

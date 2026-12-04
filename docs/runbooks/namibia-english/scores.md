@@ -90,3 +90,4 @@ swakopmund | 8.6 PASS | (r5) polish: two-night total + Delight/Alte Brücke; day
 solo-female-travel-namibia | restructured r8 (Kenya model; 3 all-in figures; one cost section; where-to-sleep tests) | rescore r9
 self-drive-namibia | fix r5 applied (seasonal like-for-like table, airport v2, road rules section, firm by party) | rescore r6
 windhoek | 8.2 | (r5) duplicate Alte Feste paragraph with olive trivia -> Independence Memorial Museum paragraph; daylight repeats x6 -> 2, fill tank once; car with confirmed airport handover or say once; 'in high season' -> 'its higher rate'; Germany advisories merged; Uhland budget line; inland diesel note
+sossusvlei | 8.6 PASS | (r5) polish: Elim Dune sunset vs gate closes at sunset for outside guests; camper budget no breakfasts (+4 NWR packs 165 -> ~7,800); food box local dishes; research lines; Big Daddy height (NWR up to 325 m); lodge choice wider
