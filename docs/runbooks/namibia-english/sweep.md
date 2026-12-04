@@ -6,3 +6,6 @@
 - namibia-10-days Solitaire "apple crumble" vs food "apple cake" (sent to the 10-days fixer).
 - From the 2 Dec log: airport v2 wording, one diesel figure, trip-cost totals in first-trip and money, Madisa-Okaukuejo
   distance, rooftop-tent count, Sossus Dune Lodge figure in where-to-stay, transport's "before sunrise at Dune 45".
+- namibia-trip-cost section 3 still has the pre-v2 "No hotel or transfer company publishes a fare..." airport line (10-days and 14-days fixers told to use v2).
+- SAA Frankfurt fare EUR 1,693 no longer shown on SAA pages (fares rotate); trip-cost owns the flight line; first-trip keeps it past tense with checkedOn 1 Dec.
+- Note for handoff: tools/readpage.py sends a browser User-Agent (project tool); PDFs fetched with "AfricaVela-research/1.0".

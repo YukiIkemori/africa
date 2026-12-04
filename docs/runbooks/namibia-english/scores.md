@@ -80,3 +80,4 @@ festivals-and-events-namibia | 8.7 PASS | (r5) polish: Windhoek room first + SA 
 money-namibia | 8.5 PASS | (r5) polish: per-day cost; guide tips + farm stall in cash table; research lines x4 + source attributions; local prices; repeats; airport SIM 2024 source
 damaraland | 8.5 PASS | (r5) polish: Kipwe inclusive package vs itemised; White Lady day ~350 km; food box Damaraland dishes; Palmwag/rhino; align day order + Madisa-Okaukuejo with 14-days; FAQ 4x4 "November to April"; date tags; Madisa out of answer
 food-namibia | 8.6 PASS | (r5) polish: lodge dinners section + bobotie; FMD once; day of meals for two; menu date out of copy; butchery; tap water line
+first-trip-namibia | fix r5 applied (trip-cost 3 levels table, airport v2, flights, entry split, rollovers) | rescore r6
