@@ -15,3 +15,4 @@
 - where-to-stay-namibia table: 'Sossus Dune Lodge NAD 3,180 room only' is wrong (NWR rack: NAD 4,030 pp sharing DBB Jan-Jun, 7,000 Jul-Oct; 3,180 is Onkoshi). Fix in sweep.
 - Ruling: Hobas to main viewpoint 'about 10 km' (ministry fact sheet). shared-facts round-3 row still lists Gondwana slackpacking trails: discontinued (gondwana-collection.com/home/canyon-klipspringer-trail); check other guides.
 - first-trip names Sossus Dune Lodge and Madisa (rules 9/14: first-trip names no hotel) -> cut in sweep; entry-namibia 'direct flight from Europe' vs first-trip SAA only -> check.
+- swakopmund day 4 bullet: split Etosha road (B2 to Karibib, C33) from Damaraland road (C34 past the Zeila, Cape Cross, then C35); faqs[2] Mola Mola Sandwich Harbour line.
