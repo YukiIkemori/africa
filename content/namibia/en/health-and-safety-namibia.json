@@ -89,7 +89,7 @@
       "title": "Vaccines, rabies and the seals on the coast",
       "asOf": "2026-12-01",
       "paragraphs": [
-        "Hepatitis A is recommended for previously unvaccinated travellers, typhoid for most travellers and a tetanus booster if your last dose was more than ten years ago, because medical facilities can be far away; hepatitis B is worth considering. Namibia has circulating vaccine-derived polio, so make sure your polio vaccinations are complete. Namibia has no yellow fever, but travellers older than nine months need a certificate if they arrive from a country with a risk of yellow fever, or after more than 12 hours in transit at an airport in one; our [entry guide](namibia/entry-namibia) has the rule.",
+        "Hepatitis A is recommended for previously unvaccinated travellers, typhoid for most travellers and a tetanus booster if your last dose was more than ten years ago, because medical facilities can be far away; hepatitis B is worth considering. Namibia has circulating vaccine-derived polio, so make sure your polio vaccinations are complete. Namibia has no yellow fever, but travellers older than nine months need a certificate if they arrive from a country with a risk of yellow fever, or after more than 12 hours in transit at an airport in one, and citizens of yellow-fever countries need one whichever route they fly; our [entry guide](namibia/entry-namibia) has the rule.",
         "Rabies is carried by dogs and some wildlife, and on this coast also by Cape fur seals: rabies has been confirmed in seals in Namibia and South Africa. The seals at Cape Cross and around Walvis Bay look tame, but do not approach or touch them, even if a boat crew or anyone else says it is safe. A rabies vaccine course before travel is recommended for water sports along the coast and for trips far from medical care. After any bite or scratch from an animal, wash the wound with soap and water for about 15 minutes and get medical care straight away: rabies vaccine and immunoglobulin are scarce in the country.",
         "Other risks are smaller. Cholera, rare in travellers, was reported in Kunene and Otjozondjupa in 2025. Schistosomiasis, a parasite in fresh water, occurs mostly in the northern rivers of Kavango and Zambezi, so do not swim or wade in rivers and lakes there. Ticks in the bush can carry African tick-bite fever: check your skin after walks. Namibia has one of the world's highest HIV rates, about 11.8% of adults, so use condoms and avoid contact with blood."
       ]
@@ -160,7 +160,23 @@
     "windhoek"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-02",
+  "modifiedAt": "2026-12-04",
+  "photos": [
+    "health-and-safety-namibia-1",
+    "health-and-safety-namibia-2",
+    "health-and-safety-namibia-3",
+    "health-and-safety-namibia-4",
+    "health-and-safety-namibia-5"
+  ],
+  "coordinates": [
+    17.0836,
+    -22.5609
+  ],
+  "airport": {
+    "iata": "WDH",
+    "name": "Hosea Kutako International Airport",
+    "address": "B6, about 45 km east of Windhoek, Khomas, Namibia"
+  },
   "sources": [
     {
       "label": "Government of Canada · Namibia travel advice and advisories",
@@ -317,23 +333,8 @@
       "Fix round 2 (writer G, 2026-12-01): advisory scope sentence in answer and FAQ; crime lines stated directly; elephants (Madisa Camp, Canada, Germany for flash floods in riverbeds) and the C34 salt road (ATI Holidays, a Windhoek operator; no government or Roads Authority page on salt roads was found; headlights from France); hospital distances by OSRM (Namutoni-Ongwediva 177 km via C38/B1/C46; Okaukuejo-Ongwediva via the park = 155 + 177 km; around the park 534 km); roadblock line from France. The FCDO gives the Windhoek ambulance as 211111 without a dialling code from a mobile, so no 061 form is added. SPF figure dropped (no source figure kept).",
       "Fix round 3 (writer G, 2026-12-01): repeats cut (flood, 5 litres, campsite rule, own-government check, night driving, Germany's season); s3 split into roads and 'Police checks, theft and accidents'; elephants moved to the wildlife section on Canada's wording; Madisa Camp and ATI Holidays removed: no official page names the C34 salt road, so the coast paragraph keeps only the fog (NTB climate) and dipped headlights (France). 100 km/h from France (as self-drive-namibia); Etosha 50 km/h from Gondwana's Etosha tips, as in the etosha guide (NWR regulations give no figure). Heat figure from NTB climate; WMO Windhoek figure cut. Theft reporting from France ('déposer plainte'); 'the insurer needs the statement' is general insurance practice. Ongwediva 177 km from Namutoni (OSRM).",
       "Fix round 4 (writer G, 2026-12-02): park speed 60 km/h from The Brief (June 2023) reporting MEFT, not the regulations; Gondwana Etosha tips dropped. MRA emergency number from the 'Emergency call' button on Westair's aeromedical page. Mediclinic Otjiwarongo from its own page; distances OSRM. No official page gives 211111 in a mobile dialling form, so none is added. Windhoek tap water: City of Windhoek media statement reported by The Namibian (25 May 2026). France does not name the districts for knife attacks, so the clause is cut. Kudu/warthog and dust from oncoming cars: no cited official source names them (UK says 'wildlife and livestock'), so not added. Swakopmund beach geography from the swakopmund guide.",
-      "Round 5 (2026-12-02): yellow fever line aligned with entry-namibia (TravelHealthPro); advisory wording 'advises against travel' with Canada's nationwide high degree of caution in the answer and FAQ 1."
+      "Round 5 (2026-12-02): yellow fever line aligned with entry-namibia (TravelHealthPro); advisory wording 'advises against travel' with Canada's nationwide high degree of caution in the answer and FAQ 1.",
+      "Coordinator 2026-12-04: yellow-fever line adds the passport rule (as entry-namibia, ministry fact sheet)."
     ]
-  },
-  "photos": [
-    "health-and-safety-namibia-1",
-    "health-and-safety-namibia-2",
-    "health-and-safety-namibia-3",
-    "health-and-safety-namibia-4",
-    "health-and-safety-namibia-5"
-  ],
-  "coordinates": [
-    17.0836,
-    -22.5609
-  ],
-  "airport": {
-    "iata": "WDH",
-    "name": "Hosea Kutako International Airport",
-    "address": "B6, about 45 km east of Windhoek, Khomas, Namibia"
   }
 }
