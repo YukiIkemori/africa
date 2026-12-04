@@ -35,7 +35,7 @@ texts in `.work/namibia/scores/` (git-ignored).
 | transport-namibia | 7.7, 8.0, 7.8, 7.8, 7.8, 8.4, 8.8 | 8.8 | Coast shuttles and Intercape have no fare from their own pages; FlyNamibia Safari 2027 dates unpublished; whole-cab taxi NAD 60 is 4 x the regulated NAD 15 seat fare (practice unsourced) |
 | self-drive-namibia | 8.0, 8.3, 8.2, 8.4, 8.2, 8.7, 8.8 | 8.8 | Answer dense; child park fee missing; no December 2026 fuel price was readable (November gazette used) |
 | best-time-namibia | 7.7, 8.3, 8.4, 8.6 | 8.6 | Optional polish list in scores.md |
-| where-to-stay-namibia | 7.8, 8.3, 8.6, 8.2, see scores.md | see scores.md | Region map not built (validate rejects area maps for unpublished guides); Deadvlei shuttle NAD 260 rests on Namibian.org |
+| where-to-stay-namibia | 7.8, 8.3, 8.6, 8.2, 8.8 | 8.8 | Region map not built (validate rejects area maps for unpublished guides); Swakopmund has no real upper-band hotel; the cheapest-bed column mixes meal bases; Deadvlei shuttle NAD 260 rests on Namibian.org |
 | festivals-and-events-namibia | 7.8, 8.0, 8.2, 8.4, 8.7 | 8.7 | Lint flags official names (KiKaWi, JuKa, NamEvents) |
 | food-namibia | 8.3, 8.4, 8.4, 8.6 | 8.6 | Lint flags McGregor (bakery's name) |
 | money-namibia | 8.0, 8.2, 8.3, 8.0, 8.5, 8.4, 8.7 | 8.7 | Per-day levels not in a table; first cash not in the answer; N$10 coin to check on bon.com.na |
