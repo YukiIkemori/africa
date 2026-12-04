@@ -1,0 +1,256 @@
+{
+  "stops": [
+    {
+      "id": "cape-town",
+      "guide": "cape-town",
+      "name": "Cape Town",
+      "at": [
+        18.41722,
+        -33.92883
+      ],
+      "label": "nw",
+      "nights": 4
+    },
+    {
+      "id": "stellenbosch",
+      "name": "Stellenbosch",
+      "at": [
+        18.86917,
+        -33.93444
+      ],
+      "label": "n",
+      "nights": 2
+    },
+    {
+      "id": "knysna",
+      "name": "Knysna",
+      "at": [
+        23.04848,
+        -34.03573
+      ],
+      "label": "n",
+      "nights": 3
+    }
+  ],
+  "via": [
+    {
+      "id": "cpt",
+      "name": "Cape Town airport",
+      "at": [
+        18.60211,
+        -33.97185
+      ],
+      "label": "s"
+    },
+    {
+      "id": "cape-point",
+      "name": "Cape Point",
+      "at": [
+        18.485,
+        -34.348
+      ],
+      "label": "s"
+    },
+    {
+      "id": "boulders",
+      "name": "Boulders",
+      "at": [
+        18.451,
+        -34.197
+      ],
+      "label": "w"
+    },
+    {
+      "id": "franschhoek",
+      "name": "Franschhoek",
+      "at": [
+        19.11944,
+        -33.90917
+      ],
+      "label": "ne"
+    },
+    {
+      "id": "hermanus",
+      "name": "Hermanus",
+      "at": [
+        19.23611,
+        -34.4175
+      ],
+      "label": "s"
+    },
+    {
+      "id": "robberg",
+      "name": "Robberg",
+      "at": [
+        23.392,
+        -34.105
+      ],
+      "label": "sw"
+    },
+    {
+      "id": "storms-river",
+      "name": "Storms River Mouth",
+      "at": [
+        23.88591,
+        -34.02212
+      ],
+      "label": "n"
+    },
+    {
+      "id": "grj",
+      "name": "George Airport",
+      "at": [
+        22.37536,
+        -34.00507
+      ],
+      "label": "n"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "cpt",
+        "cape-town"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "cape-town",
+        [
+          18.36,
+          -34.03
+        ],
+        [
+          18.35,
+          -34.09
+        ],
+        [
+          18.4,
+          -34.2
+        ],
+        "cape-point"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "cape-point",
+        "boulders",
+        [
+          18.45,
+          -34.1
+        ],
+        "cape-town"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "cape-town",
+        "stellenbosch"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "stellenbosch",
+        "franschhoek"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "stellenbosch",
+        [
+          18.95,
+          -34.1
+        ],
+        "hermanus"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "hermanus",
+        [
+          19.43,
+          -34.23
+        ],
+        [
+          20.42,
+          -34.03
+        ],
+        [
+          21.42,
+          -34.15
+        ],
+        [
+          22.13,
+          -34.18
+        ],
+        [
+          22.46,
+          -33.99
+        ],
+        "knysna"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "knysna",
+        "robberg",
+        "storms-river"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "knysna",
+        [
+          22.46,
+          -34.05
+        ],
+        [
+          22.13,
+          -34.22
+        ],
+        [
+          21.42,
+          -34.2
+        ],
+        [
+          20.42,
+          -34.08
+        ],
+        [
+          19.9,
+          -34.17
+        ],
+        [
+          19.43,
+          -34.17
+        ],
+        [
+          19.02,
+          -34.13
+        ],
+        "cpt"
+      ]
+    }
+  ],
+  "legend": "nw",
+  "width": 960,
+  "bbox": [
+    17.85,
+    -34.6,
+    24.15,
+    -33.55
+  ]
+}

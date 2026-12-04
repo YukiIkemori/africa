@@ -1,0 +1,21 @@
+{
+  "stops": [
+    {"id": "amboseli", "at": [37.2654966, -2.7062701], "guide": "amboseli", "name": "Amboseli", "nights": 2, "label": "e"},
+    {"id": "naivasha", "at": [36.4206983, -0.7725432], "guide": "lake-naivasha-and-hells-gate", "name": "Lake Naivasha", "nights": 1, "label": "nw"},
+    {"id": "maasai-mara", "at": [35.2073069, -1.4431757], "guide": "maasai-mara", "name": "Maasai Mara", "nights": 2, "label": "sw"},
+    {"id": "nairobi", "at": [36.8088297, -1.3222748], "guide": "nairobi", "name": "Nairobi", "nights": 1, "label": "ne"},
+    {"id": "diani", "at": [39.5968261, -4.2686140], "guide": "diani-beach", "name": "Diani Beach", "nights": 3, "label": "e"}
+  ],
+  "via": [
+    {"id": "jkia", "at": [36.9288569, -1.3169486], "name": "Nairobi JKIA", "label": "se"}
+  ],
+  "legs": [
+    {"mode": "road", "path": ["jkia", [37.2, -1.75], [37.4755210, -2.0819150], "amboseli"]},
+    {"mode": "road", "path": ["amboseli", [37.4755210, -2.0819150], [36.95, -1.40], [36.6393103, -1.1158645], "naivasha"]},
+    {"mode": "road", "path": ["naivasha", [36.5856896, -0.9827242], [35.8714916, -1.0886931], "maasai-mara"]},
+    {"mode": "road", "path": ["maasai-mara", [35.8714916, -1.0886931], [36.55, -1.05], "nairobi"]},
+    {"mode": "flight", "path": ["nairobi", "diani"]}
+  ],
+  "legend": "ne",
+  "width": 630
+}
