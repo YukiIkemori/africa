@@ -1,0 +1,179 @@
+{
+  "stops": [
+    {
+      "id": "cape-town",
+      "guide": "cape-town",
+      "name": "Cape Town",
+      "at": [
+        18.41722,
+        -33.92883
+      ],
+      "label": "nw",
+      "nights": 4
+    },
+    {
+      "id": "knysna",
+      "name": "Knysna",
+      "at": [
+        23.04848,
+        -34.03573
+      ],
+      "label": "n",
+      "nights": 4
+    },
+    {
+      "id": "hermanus",
+      "name": "Hermanus",
+      "at": [
+        19.23611,
+        -34.4175
+      ],
+      "label": "s",
+      "nights": 1
+    },
+    {
+      "id": "skukuza",
+      "guide": "kruger-national-park",
+      "name": "Kruger (Skukuza)",
+      "at": [
+        31.59144,
+        -24.99361
+      ],
+      "label": "e",
+      "nights": 4
+    }
+  ],
+  "via": [
+    {
+      "id": "stellenbosch",
+      "name": "Stellenbosch",
+      "at": [
+        18.86917,
+        -33.93444
+      ],
+      "label": "ne"
+    },
+    {
+      "id": "storms-river",
+      "name": "Storms River Mouth",
+      "at": [
+        23.88591,
+        -34.02212
+      ],
+      "label": "e"
+    },
+    {
+      "id": "jnb",
+      "name": "Johannesburg",
+      "at": [
+        28.04972,
+        -26.205
+      ],
+      "label": "w"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "cape-town",
+        "stellenbosch"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "cape-town",
+        [
+          18.95,
+          -34.1
+        ],
+        [
+          19.43,
+          -34.23
+        ],
+        [
+          20.42,
+          -34.03
+        ],
+        [
+          21.42,
+          -34.15
+        ],
+        [
+          22.13,
+          -34.18
+        ],
+        [
+          22.46,
+          -33.99
+        ],
+        "knysna"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "knysna",
+        "storms-river"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "knysna",
+        [
+          22.46,
+          -34.05
+        ],
+        [
+          22.13,
+          -34.22
+        ],
+        [
+          21.42,
+          -34.2
+        ],
+        [
+          20.42,
+          -34.08
+        ],
+        [
+          19.6,
+          -34.3
+        ],
+        "hermanus"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "hermanus",
+        [
+          18.95,
+          -34.15
+        ],
+        "cape-town"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "cape-town",
+        "skukuza"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "skukuza",
+        "jnb"
+      ],
+      "bend": -1
+    }
+  ],
+  "legend": "nw",
+  "width": 1100
+}

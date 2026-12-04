@@ -1,0 +1,48 @@
+{
+  "title": "Rwanda travel guides: gorillas, Kigali, Nyungwe and Akagera",
+  "description": "Plan a gorilla trek in Volcanoes National Park, a night or two in Kigali, chimpanzees in Nyungwe and a savannah safari in Akagera, with guides to permits, entry, costs and safety.",
+  "heading": "Rwanda",
+  "intro": "Most trips to Rwanda are built around one hour with a family of mountain gorillas on the slopes of the Virunga volcanoes, a permit that costs more than the rest of many holidays. Kigali, two to three hours' drive away, is where the trip starts and where the Genocide Memorial asks for an unhurried morning. Add the rainforest of Nyungwe in the south-west or the lakes and plains of Akagera in the east, and the gorilla permit can cost less in the low season. Choose the trek first, then fit the nights, the driver-guide and the season around it.",
+  "regions": [
+    {
+      "slug": "kigali",
+      "name": "Kigali",
+      "intro": "The capital and the arrival city: the Genocide Memorial, markets and craft studios, and a first and last night near the airport."
+    },
+    {
+      "slug": "north",
+      "name": "Volcanoes National Park and Musanze",
+      "intro": "Gorilla and golden monkey treks from the park office at Kinigi, Dian Fossey's grave, and lodges between Musanze town and the forest edge."
+    },
+    {
+      "slug": "west",
+      "name": "Nyungwe",
+      "intro": "Montane rainforest in the south-west, reached from Huye: chimpanzee tracking, the canopy walkway and forest trails."
+    },
+    {
+      "slug": "east",
+      "name": "Akagera",
+      "intro": "Rwanda's savannah park on the Tanzanian border, with lakes, boat trips and game drives in your own vehicle or the park's."
+    }
+  ],
+  "sections": [
+    {
+      "slug": "destinations",
+      "name": "Destinations",
+      "title": "Which places to put together",
+      "description": "Choose between the gorillas of the north, the forest of Nyungwe and the savannah of Akagera, with Kigali at the start and end."
+    },
+    {
+      "slug": "planning",
+      "name": "Plan your trip",
+      "title": "Before you commit to the trip",
+      "description": "Work out the gorilla permit, entry, money, the season, a driver-guide and what ten days cost for two."
+    },
+    {
+      "slug": "itineraries",
+      "name": "Itineraries",
+      "title": "Follow the route night by night",
+      "description": "Five days for Kigali and the gorillas, or nine with Akagera and Nyungwe."
+    }
+  ]
+}
