@@ -105,3 +105,5 @@ namibia-14-days | 8.6 PASS | (r3) polish: what-to-book section; day 14 excess wo
 first-trip-namibia | sweep polish applied (hotel names out, jetty, Condor direct flight, tour row meals, stale notes trimmed) | last score
 solo-female-travel-namibia | sweep polish applied (twin share + supplement, airport transfers, Deadvlei shuttle, repeats, visa scope; 45 sources) | last score
 namibia-10-days | sweep polish applied (flight past tense, shuttle wording, Day 2/6 road numbers, season line) | last score
+swakopmund | 8.7 PASS | (r6, last score after sweep) polish not applied except coordinator fix: day-4 road names M63; open: Cape Cross hours, Mondesa/DRC tour, Dune 7, answer "two nights" wording, Go2 both ways
+money-namibia | 8.4 | (r6, last score after tip change) per-day cost section from trip-cost ÷10 + everyday prices from named menus; guide tips row for two guided outings; drop "allowance"; research narrative x3; arrival money paragraph; duration field
