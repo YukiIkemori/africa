@@ -87,22 +87,6 @@
     "namibia-trip-cost-4",
     "namibia-trip-cost-5"
   ],
-  "review": {
-    "status": "drafted",
-    "notes": [
-      "Exact arithmetic is in .work/namibia/namibia-trip-cost/ledger.txt (script .work/namibia/gen-a/ledger.py). Rooms NAD 31,040 / 51,356 / 72,845.56 (shown 72,846); food NAD 7,464 / 10,168 / 12,488; getting around 22,440 / 27,700 / 32,200; subtotal 69,922 / 98,202 / 129,072; 10% rounded to whole NAD; totals 76,914 / 108,022 / 141,979, rounded to 76,900 / 108,000 / 142,000; per person half of that.",
-      "Airport transfers (edition decision, fix round 1): no published WDH-Windhoek transfer fare was found on a page that opens (Heinitzburg, Uhland and The Weinberg: 'on request'; Namibia2Go excludes 'Airport to Windhoek Transfers'); the model collects and returns the car at the airport, ten hire days (day 1 to day 10, counted per calendar day as the cautious case). Namibia2Go's home page names Hosea Kutako as a handover point; Namib Trails' 'Airport Pickup' does not say whether it is a vehicle handover or a shuttle, hence 'confirm when you book'.",
-      "Hotel Uhland shows 'from NAD 1,460' with no season or year: the lowest published rate, labelled as such; the July-October rate may be higher. The Delight (NAD 2,106 pp) shows no season either: the rate shown on 1 Dec 2026.",
-      "Fuel: about 2,200 km (OSRM legs 340 + 345 + 515 + 155 + 545 = 1,900; about 120 km into the dunes and 120 km of Etosha game drives; 2 x 45 km to the airport). Diesel 160.6 l x about NAD 31 = 4,979, shown as about NAD 5,000; petrol 94.6 l x about NAD 29 = 2,743, shown as about NAD 2,700. Prices from The Namibian's report of the November 2026 Walvis Bay price; lac.org.na and mme.gov.na did not open. Namibia2Go gives about 4.3 l/100 km for the hybrid only.",
-      "Windhoek taxis (budget only): 'about NAD 60 a ride' assumes all four seats at the regulated NAD 15 a seat (The Brief, May 2026), as the windhoek guide does; an estimate, not a published fare.",
-      "Leo's at the Castle: no glass price for wine was confirmed on the wine menu, so the Leo's dinners count food only and drinks there come out of the 10%.",
-      "Self-catering budget meals could not be priced: Shoprite, Checkers and Woermann Brock sites returned 403, so every level eats from menus or NWR/lodge meal rates.",
-      "The Deadvlei concession shuttle fare (NAD 260 per person) rests on Namibian.org's report of April 2026; no operator page was found.",
-      "Flight line: South African Airways fare pages only; Lufthansa, Condor, Eurowings, Discover and Edelweiss pages were behind bot walls; Qatar, KLM, Air France, Emirates and Turkish did not load. The fare window (28 Jun-28 Jul 2027) overlaps only the start of the model season; the text says so.",
-      "The January-June figure: rooms 44,436 (Heinitzburg 11,232, Sossusvlei Lodge 11,620, Delight 8,424, Okaukuejo 8,840, Namutoni 4,320), car 20,700; total (98,202 - 6,920 - 2,000) x 1.1 = 98,210.",
-      "Sweep (4 Dec): airport sentence to EDITION DECISION v2 reader wording."
-    ]
-  },
   "sections": [
     {
       "title": "The ten-day totals",
@@ -127,7 +111,7 @@
     {
       "title": "Food: every lunch and dinner on the route",
       "paragraphs": [
-        "Breakfast is included everywhere, and at Sesriem dinner too; day 10 has breakfast only before the flight. The other meals are priced from the menus where the route puts you on each day. On the dune morning and the long drives of days 6, 8 and 9 the plan takes packed lunches. A beer counts with dinner at Joe's Beerhouse and The Tug; other drinks come out of the 10%.",
+        "Breakfast is included everywhere, and at Sesriem dinner too; day 10 has breakfast only before the flight. The other meals are priced from the menus where the route puts you on each day. On the drive north on day 4 and the long drives of days 6, 8 and 9 the plan takes packed lunches. A beer counts with dinner at Joe's Beerhouse and The Tug; other drinks come out of the 10%.",
         "| Per person (NAD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Windhoek · 1 lunch, 2 dinners | 504 | 1,188 | 1,892 |\n| Sesriem · 2 lunches, 1 lunch pack | 730 | 730 | 865 |\n| Swakopmund · 1 lunch, 2 dinners | 583 | 1,216 | 1,387 |\n| Etosha and the road north · 4 lunches, 3 dinners | 1,915 | 1,950 | 2,100 |\n| **Ten days, per person** | **3,732** | **5,084** | **6,244** |",
         "**Windhoek.** At Joe's Beerhouse, 160 Nelson Mandela Avenue, Kapana & Pap and the Classic Burger cost NAD 135, the Game Loin Steak NAD 289 and a large Hansa draught NAD 33. Every level has lunch there on day 1: a burger or kapana with a Hansa (NAD 168), or the game loin at comfort level (NAD 322). For the two dinners, the budget level goes back to Joe's for kapana and a Hansa (NAD 168); mid-range eats the oryx loin at Leo's at the Castle in Hotel Heinitzburg (NAD 510), and the comfort level adds Leo's springbok carpaccio (NAD 275), NAD 785 a head.",
         "**Sesriem.** Sossusvlei Lodge's 2027 meal rates are NAD 290 for lunch and NAD 150 for a lunch pack: lunch at the lodge on days 2 and 3 and a pack for the drive north on day 4. The comfort level pays NWR's rates at Sossus Dune Lodge, NAD 300 for lunch and NAD 265 for a lunch pack.",
@@ -175,7 +159,7 @@
     {
       "title": "The flight from Frankfurt, and the totals in euros",
       "paragraphs": [
-        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, at the start of the season these budgets price, and from EUR 1,795 (about NAD 34,000) for May 2027; no fare was shown for August to October. With the July fare, the ten days come to about NAD 70,450 per person on a budget, NAD 86,000 at mid-range and NAD 103,000 at comfort level.",
+        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, at the start of the season these budgets price, and from EUR 1,795 (about NAD 34,000) for May 2027. Condor flies direct from Frankfurt to Windhoek three times a week from the end of June 2027, out on Tuesdays, Thursdays and Saturdays and back the next day; no Condor fare was published when these budgets were made. With the July fare, the ten days come to about NAD 70,450 per person on a budget, NAD 86,000 at mid-range and NAD 103,000 at comfort level.",
         "At the European Central Bank's rate of 1 December 2026, ZAR 18.9137 to the euro (the Namibian dollar is pegged to the rand at par), the mid-range trip on the ground, NAD 54,000 per person, is about EUR 2,850."
       ],
       "asOf": "2026-12-01"
@@ -433,6 +417,29 @@
       "url": "https://visitnamibia.com.na/climate/",
       "supports": "Winter May to September; main rains December to April; the coast is cool and mostly dry, with fog that lifts mid-morning.",
       "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Condor newsroom · Condor returns to Windhoek (24 June 2026)",
+      "url": "https://condor-newsroom.condor.com/en/de/news-article/condor-returns-to-windhoek/",
+      "supports": "Frankfurt-Windhoek direct service in the summer 2027 schedule, three times a week from the end of June; departures from Frankfurt on Tuesdays, Thursdays and Saturdays, returns from Windhoek the following day (Wednesdays, Fridays, Sundays).",
+      "checkedOn": "2026-12-04"
     }
-  ]
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Exact arithmetic is in .work/namibia/namibia-trip-cost/ledger.txt (script .work/namibia/gen-a/ledger.py). Rooms NAD 31,040 / 51,356 / 72,845.56 (shown 72,846); food NAD 7,464 / 10,168 / 12,488; getting around 22,440 / 27,700 / 32,200; subtotal 69,922 / 98,202 / 129,072; 10% rounded to whole NAD; totals 76,914 / 108,022 / 141,979, rounded to 76,900 / 108,000 / 142,000; per person half of that.",
+      "Airport transfers (edition decision, fix round 1): no published WDH-Windhoek transfer fare was found on a page that opens (Heinitzburg, Uhland and The Weinberg: 'on request'; Namibia2Go excludes 'Airport to Windhoek Transfers'); the model collects and returns the car at the airport, ten hire days (day 1 to day 10, counted per calendar day as the cautious case). Namibia2Go's home page names Hosea Kutako as a handover point; Namib Trails' 'Airport Pickup' does not say whether it is a vehicle handover or a shuttle, hence 'confirm when you book'.",
+      "Hotel Uhland shows 'from NAD 1,460' with no season or year: the lowest published rate, labelled as such; the July-October rate may be higher. The Delight (NAD 2,106 pp) shows no season either: the rate shown on 1 Dec 2026.",
+      "Fuel: about 2,200 km (OSRM legs 340 + 345 + 515 + 155 + 545 = 1,900; about 120 km into the dunes and 120 km of Etosha game drives; 2 x 45 km to the airport). Diesel 160.6 l x about NAD 31 = 4,979, shown as about NAD 5,000; petrol 94.6 l x about NAD 29 = 2,743, shown as about NAD 2,700. Prices from The Namibian's report of the November 2026 Walvis Bay price; lac.org.na and mme.gov.na did not open. Namibia2Go gives about 4.3 l/100 km for the hybrid only.",
+      "Windhoek taxis (budget only): 'about NAD 60 a ride' assumes all four seats at the regulated NAD 15 a seat (The Brief, May 2026), as the windhoek guide does; an estimate, not a published fare.",
+      "Leo's at the Castle: no glass price for wine was confirmed on the wine menu, so the Leo's dinners count food only and drinks there come out of the 10%.",
+      "Self-catering budget meals could not be priced: Shoprite, Checkers and Woermann Brock sites returned 403, so every level eats from menus or NWR/lodge meal rates.",
+      "The Deadvlei concession shuttle fare (NAD 260 per person) rests on Namibian.org's report of April 2026; no operator page was found.",
+      "Flight line: South African Airways fare pages only; Lufthansa, Condor, Eurowings, Discover and Edelweiss pages were behind bot walls; Qatar, KLM, Air France, Emirates and Turkish did not load. The fare window (28 Jun-28 Jul 2027) overlaps only the start of the model season; the text says so.",
+      "The January-June figure: rooms 44,436 (Heinitzburg 11,232, Sossusvlei Lodge 11,620, Delight 8,424, Okaukuejo 8,840, Namutoni 4,320), car 20,700; total (98,202 - 6,920 - 2,000) x 1.1 = 98,210.",
+      "Sweep (4 Dec): airport sentence to EDITION DECISION v2 reader wording.",
+      "Coordinator 2026-12-04 after last score (8.7): packed-lunch days corrected to day 4, 6, 8 and 9 (table and namibia-10-days have lodge lunches on days 2 and 3); Condor direct flight added from its newsroom (as first-trip), no fare."
+    ]
+  }
 }
