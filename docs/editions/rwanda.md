@@ -2,7 +2,7 @@
 
 ## Stage
 
-**english-prechecked (2026-12-03); review done up to step 4 (marking), which waits for Yuki** (see "English review"). Precheck record below ("English precheck").
+**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`: **translation starts from this commit** (when Yuki asks). The country stays `hidden`. Precheck record below ("English precheck").
 Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
 acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
 Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
@@ -156,7 +156,7 @@ Branch `claude/lucid-fermat-kh523i` (draft PR #22); `main` was already contained
   MoMo registration and an airport ATM (no page); no Kinigi budget lodge or dated Musanze mid-range rate; Bisate and
   Magashi levies; One&Only rate; timings that rest on sunrise or dusk (no official page) are unverifiable.
 
-## English review (2026-12-03) — done up to marking
+## English review (2026-12-03/04) — english-reviewed
 
 Acceptor: Claude (same acceptance session as the precheck; every audit, score and closure check used fresh workers).
 Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
@@ -185,5 +185,9 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 - **Checks:** `claims.py check` 0 problems (1,614 claims: ok 1,396, general 187, unverifiable 31); article_check
   only the factCheckedOn error; edition_lint 0 errors; unit tests OK; build 150 pages, 0 indexable; validate fails
   only on the three region maps ("no published guide") until the guides are marked reviewed.
-- **Not done (waits for Yuki):** step 4 — setting `review.status: "published"`, `factCheckedOn`, `photosApprovedOn`,
-  `offersCheckedOn` and the registry status. The country stays `hidden`; `site/country-policy.json` untouched.
+- **Marked reviewed (Yuki approved, 2026-12-04):** all 19 guides `review.status: "published"`, `factCheckedOn`,
+  `photosApprovedOn`, `offersCheckedOn` 2026-12-04, registry `published`. The country stays `hidden` (noindex, not in
+  the sitemaps); `site/country-policy.json` untouched. `site/official-sources.json` gained the Rwanda advisory links
+  (UK, Germany, France) the build needed. Build 169 pages, 0 indexable; validate OK (63 published articles); CI green.
+- **Merged:** PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. A Codex review was still running at
+  merge time; any findings go into a follow-up PR.
