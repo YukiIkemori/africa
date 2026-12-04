@@ -78,3 +78,5 @@ sossusvlei | 8.3 | (r4) sunrise promise vs gate rule -> timed gate-opener mornin
 # Resume session (4 Dec 2026); scorers use Kenya/Rwanda accepted guides as the 9 standard
 festivals-and-events-namibia | 8.7 PASS | (r5) polish: Windhoek room first + SA school-holiday overlap; Kolmanskop/Küska/Gaob research lines; run-on; Okahandja direction; Herero Day one rule; Show price year
 money-namibia | 8.5 PASS | (r5) polish: per-day cost; guide tips + farm stall in cash table; research lines x4 + source attributions; local prices; repeats; airport SIM 2024 source
+damaraland | 8.5 PASS | (r5) polish: Kipwe inclusive package vs itemised; White Lady day ~350 km; food box Damaraland dishes; Palmwag/rhino; align day order + Madisa-Okaukuejo with 14-days; FAQ 4x4 "November to April"; date tags; Madisa out of answer
+food-namibia | 8.6 PASS | (r5) polish: lodge dinners section + bobotie; FMD once; day of meals for two; menu date out of copy; butchery; tap water line
