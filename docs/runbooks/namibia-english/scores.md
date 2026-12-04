@@ -127,3 +127,4 @@ namibia-trip-cost | 8.7 PASS | (last, after airport v2) final; coordinator: pack
 entry-namibia | 8.8 PASS | (last, after yellow-fever FAQ) final. Open: cash FAQ yes/no, African passport fee NAD 1,200/600, cruise NAD 300/day, neighbours' visas (KAZA), Mata-Mata conditions
 transport-namibia | 8.8 PASS | (r8) final. Open: coast shuttle/Intercape fares from own pages; FlyNamibia Safari 2027 dates; whole-cab NAD 60 (4 x regulated NAD 15) practice unsourced; dense S3/S5; OSRM legs in source
 fish-river-canyon | fix r6 applied (full gate rule; rim late afternoon / after sunrise; FRL for canyon sunset; Amarula cheesecake; health rule from ministry sheet; FRL DBB per chalet; Day 3 7.5 h; OSM note) | rescore r7
+money-namibia | fix r6 applied (per-day cost from trip-cost; everyday price table; guide tips row; arrival money section; research narrative cut; coordinator dropped unsourced NAD 300 attendant row, cash total 8,140) | rescore r7
