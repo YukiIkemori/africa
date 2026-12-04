@@ -189,5 +189,7 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
   `photosApprovedOn`, `offersCheckedOn` 2026-12-04, registry `published`. The country stays `hidden` (noindex, not in
   the sitemaps); `site/country-policy.json` untouched. `site/official-sources.json` gained the Rwanda advisory links
   (UK, Germany, France) the build needed. Build 169 pages, 0 indexable; validate OK (63 published articles); CI green.
-- **Merged:** PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. A Codex review was still running at
-  merge time; any findings go into a follow-up PR.
+- **Merged:** PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. The Codex review of #22 finished after the merge
+  with one finding (P2): health-and-safety's answer box said only the Lake Kivu strip is singled out, leaving out
+  Canada's caution for the Volcanoes National Park border section. Fixed in PR #24; **translation starts from #24's
+  merge commit** on `main`.
