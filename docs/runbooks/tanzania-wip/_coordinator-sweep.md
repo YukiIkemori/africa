@@ -28,3 +28,7 @@
 - (2026-12-02) Festivals r7: add dated Stay22 boxes / calendar rows for the Kilimanjaro Marathon (5-7 Feb 2027, Moshi) and Sauti za Busara (19-22 Mar 2027, Stone Town) in site/stay-boxes.json and site/calendar.json if the format supports it.
 - (2026-12-02) Ahadi Lodge: arusha cites the hotel page with lower prices (USD 110-150) than hotels.md/where-to-stay (180/150): reconcile in where-to-stay after its r5 score. Kahawa House has no page of its own (arusha dropped it): check which source safari/solo/trip-cost use for USD 310.
 - (2026-12-02) where-to-stay + hotels.md + trip-cost: switch Ahadi Lodge to its own rates page (ahadilodge.com/rates) after where-to-stay r5 score.
+- (2026-12-04, food r6 scorer) tanzania-10-days prices Lukmaan 'about USD 10 per person with a drink' on a blog range; food-tanzania leaves Lukmaan unpriced. Align (cut the 10-days figure unless a menu source exists).
+- (2026-12-04 money r10) first-trip still quotes Jaynevy "USD 385-665 per climber" Kili tips: use USD 300 (money/kilimanjaro).
+- (2026-12-04 arusha r5) Usa River: OSM 21 km from Arusha, 36 km from JRO; tanzania-7-days says 20/25 km from the inn's page. Align 7-days to OSM.
+- (2026-12-04) health-and-safety PASSED r8 8.5: do not edit except photo swap (then a last score).

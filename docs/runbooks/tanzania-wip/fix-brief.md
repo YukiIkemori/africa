@@ -132,3 +132,17 @@ insurance + 10% buffer, as safari-tanzania computes it). The package lists park 
 - **Floors and "from" rates:** a "from" price is a floor; label it "from" and never present it as the model's rate unless no dated rate exists (then say "from" once).
 - **Every cost model** for a trip that lands at JRO includes the JRO–Arusha transfer.
 - **Hotel rates, whose page wins:** where the hotel publishes its own rates, those win over any agent's or reseller's table; an agent's table is used only when the hotel publishes none (and the text says it is an agent's rate). Ahadi Lodge: its own page (USD 150 December/July/August, 130 rest of year, 110 March–May, double B&B, tax included) replaces the African Spice Safaris table everywhere.
+
+## Round 14 decisions (2026-12-04, resume session)
+- **KLA mid-range circuit is no longer bookable** (SafariBookings t113438: "This tour is unavailable for new bookings",
+  re-read 4 Dec 2026). safari-tanzania (owner) replaces it with a currently bookable private 5-day / 4-night Arusha
+  circuit with two central-Serengeti nights and a crater drive, with a dated 2027 rate for two, and recomputes the
+  model. serengeti, tanzania-trip-cost, tanzania-10-days (and first-trip, solo if they use it) follow safari's new
+  package, total and per-person figure word for word once safari's fixer has finished: the coordinator passes the
+  new values in their fix tasks. Never cite an unavailable tour.
+- **Go Serengeti budget camping:** 2027 rates (USD 1,738 each for two, USD 1,943 single) everywhere, as
+  solo-female-travel-tanzania.
+- **Agent's room rate tables** (e.g. African Spice Safaris for an Arusha guesthouse) are labelled "an agent's rate"
+  where quoted; a hotel's own page wins (round 13).
+- **Every model that lands at JRO** prices the JRO-Arusha arrival transfer as its own line (USD 60 per person each way,
+  one operator's price as transport-tanzania gives it), unless the package's own page includes it (say so in a clause).
