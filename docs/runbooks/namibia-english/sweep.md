@@ -23,3 +23,6 @@
 - tools/readpage.py sends a browser User-Agent (Chrome string): flag to Yuki at handover; not changed here.
 - sossusvlei (passed 8.6): Elim Dune sunset for guests outside the gate contradicts gate-closes-at-sunset; camper budget must include breakfasts; Big Daddy 'estimated 380 m' vs NWR 'up to 325 m' and 10-days 'one of the highest'. Fix in polish wave + last score.
 - fish-river airport.onward says 'Collect a hire car in Windhoek' -> v2 airport wording.
+- Chameleon day 1 now "rest of the day at leisure" (N/a'an ku sê visit gone): check guides that cite it.
+- Sossusvlei shuttle concession holder: Namibian.org "About Africa Co." vs sossusvlei "About Adelt Sossusvlei Management" -> check.
+- first-trip answer NAD 71,700 vs trip-cost budget 76,900 -> check.
