@@ -32,3 +32,9 @@
 - (2026-12-04 money r10) first-trip still quotes Jaynevy "USD 385-665 per climber" Kili tips: use USD 300 (money/kilimanjaro).
 - (2026-12-04 arusha r5) Usa River: OSM 21 km from Arusha, 36 km from JRO; tanzania-7-days says 20/25 km from the inn's page. Align 7-days to OSM.
 - (2026-12-04) health-and-safety PASSED r8 8.5: do not edit except photo swap (then a last score).
+- (2026-12-04 7-days r4 passed 8.6 but must change: KLA comparison (unavailable), Kati Kati dates (table stops 31 Dec 2026), agent not named, 6,700 vs 6,710, Kahawa House address, picnics, Usa River OSM, flight midpoint. Fix after safari's new values, then a last score.)
+- (2026-12-04 stone-town r7) where-to-stay calls Kelele Square 'inland'; OSM and stone-town say the western tip of the seafront quarter. Fix in where-to-stay.
+- (2026-12-04 beaches/trip-cost r8/r4) Zuri Zanzibar rate PDFs 404 (site now Beachcomber): where-to-stay (owner) re-sources; beaches, trip-cost, 10-days follow. 10-days still has Zuri USD 1,160 (2026).
+- (2026-12-04 beaches r8) Nungwi tide wording, one line edition-wide (owner zanzibar-beaches): "the sea goes out less far than on the east coast; Kendwa swims at every tide". Sweep where-to-stay, first-trip, solo, photos.json caption zanzibar-beaches-1.
+- (2026-12-04 beaches r8) first-trip cites "Paje ... USD 3,020, the lower of the two models": beaches has three models, Paje USD 3,040 with the Menai Bay dhow.
+- (2026-12-04 where-to-stay r5) Treetops: Elewana's own 2026 rates page wins (USD 849 pps = 1,698 double FB 4 Jan-31 Mar & 1 Nov-19 Dec; 1,038 pps 20 Dec-3 Jan). tarangire also names Treetops.

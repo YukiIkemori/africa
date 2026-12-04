@@ -146,3 +146,16 @@ insurance + 10% buffer, as safari-tanzania computes it). The package lists park 
   where quoted; a hotel's own page wins (round 13).
 - **Every model that lands at JRO** prices the JRO-Arusha arrival transfer as its own line (USD 60 per person each way,
   one operator's price as transport-tanzania gives it), unless the package's own page includes it (say so in a clause).
+- **No source may cite the unavailable KLA tour (t113438)** in any guide, for tips or anything else: tips cite
+  money-tanzania's guideline source (or the operator whose package the guide prices).
+- **Visa wording everywhere:** "USD 50 for most nationalities (USD 100 for US and Irish citizens; US citizens take
+  the multiple-entry visa online before flying)", as entry-tanzania.
+- **Open-jaw:** any model that starts at JRO and ends on Zanzibar prices the long-haul ticket as an open-jaw
+  (into Kilimanjaro, home from Zanzibar), with tanzania-trip-cost's wording and figure.
+- **Long-haul flight line (replaces the "USD 1,250 midpoint stand-in"):** no midpoint or stand-in figure. Each
+  model gives the London-Kilimanjaro (open-jaw where the trip ends on Zanzibar) economy fare as a "from about" figure
+  for February 2027 departures from one readable fare page, converted at one cited exchange rate (Kenya's
+  model: "costs from about GBP 535 per person, about USD 710 each at the Central Bank of Kenya's rate"). The value
+  is found once (kilimanjaro fixer, round 14) and then copied word for word by every guide that prices the flight;
+  if no readable page gives a February fare, the totals are given without the flight and the flight is one
+  separate line with the published monthly range.

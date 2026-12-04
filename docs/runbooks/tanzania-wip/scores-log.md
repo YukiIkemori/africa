@@ -13,6 +13,15 @@ are in STATUS.md. Each score from this session is appended here in full.
 | arusha | r5 | 8.4 | nairobi |
 | health-and-safety-tanzania | r8 | 8.5 | health-and-safety-kenya |
 | tarangire-and-lake-manyara | r5 | 8.4 | samburu |
+| solo-female-travel-tanzania | r6 | 8.4 | solo-female-travel-kenya |
+| best-time-tanzania | r11 | 8.3 | best-time-kenya |
+| ngorongoro-crater | r6 | 8.6 | amboseli |
+| kilimanjaro | r8 | 8.4 | gorilla-trekking-rwanda |
+| tanzania-7-days | r4 | 8.6 | kenya-7-days |
+| zanzibar-stone-town | r7 | 8.4 | nairobi |
+| where-to-stay-tanzania | r5 | 7.9 | where-to-stay-kenya |
+| zanzibar-beaches | r8 | 8.4 | diani-beach |
+| tanzania-trip-cost | r4 | 8.3 | kenya-trip-cost |
 
 ## food-tanzania r6 (8.4)
 
@@ -241,3 +250,247 @@ SCORE: 8.4
 6. Tarangire-night option: give the net extra for two (Baobab USD 420 + two concession fees + 1% levy, less the Karatu night the package would include), or say the package price changes and by how much the operator quotes.
 7. airport: JRO as gateway with ARK as alternative (as serengeti.json), since the model lands at Kilimanjaro International.
 8. Move the round-5 fee-basis sentence to the first full fee statement (or keep it but drop the duplicated "VAT included" right before it so the two do not read as contradictory).
+
+## solo-female-travel-tanzania r6 (8.4)
+
+SCORE: 8.4
+
+## 1. Booking help
+- The answer box does its job, as Kenya's does: "twelve nights", the bases, the order of booking (safari, then "the morning flight from Arusha to Zanzibar (up to USD 319)", then "a beach hotel with a staffed gate"), two key prices, the total and 112. The minimum of six is stated where USD 1,943 is quoted. Spot-checked: SafariBookings t55518 gives USD 1,943 single and 1,738 for two in 2027, "minimum of 6 people to run", tips at USD 10; Altezza gives USD 3,210, 3-11 Feb 2027, "price are fixed, even if you're a solo traveller"; FCDO gives the "700 US dollars or more" fine; GoZanzibar gives USD 20 and 45 per car.
+- The budget adds up: 1,993 + 246 + 549 + 440 + 549 + 143 = 3,920, plus 10% = 4,312 (shown as 4,310). The flight line is wrong for this route, though. The trip ends on Zanzibar (there is a "USD 45 from Nungwi to the airport" car), but the line prices "a return economy ticket from London to Kilimanjaro". Nothing gets her back to JRO. tanzania-trip-cost, first-trip and transport call this an open-jaw ticket (into JRO, home from ZNZ).
+- Arusha room: the guide still uses the African Spice Safaris table ("single room on half board at USD 120 ... its 2026 rate"), which fix-brief round 13 says must be replaced everywhere. Ahadi's own rates page (checked today) lists 1 pax USD 95 B&B, taxes included, for the "High (rest of year)" season, which covers February, plus a half-board supplement of USD 20, so USD 115 a night. Arusha comes to about USD 240, not 250.
+- Stone Town: "the budget hotel's 2026 rate table gives a single room at USD 120". That table is an agent's (African Spice Safaris), and round 13 requires the text to say so.
+- Package clause (rounds 6 and 11): the Go Serengeti page also excludes "Government imposed increase of taxes and/or park fees" and "additional accommodation before and at the end". The guide gives only "tips are extra" and never says to check that the quote names the crater service fee, the Conservation Area fees and the concession fee.
+
+## 2. Voice
+- Mostly warm and direct, with no research narrative and no "checked on" in sentences. Ramadan is said three times (the season field, S3 and again in S6: "so those lunches are eaten in the restaurant"). Flightlink is named twice in one paragraph. The cautions are kept to one per booking. The safety cautions in S2 and S5 are long but specific (white plates, staff ID, drinks).
+
+## 3. Content value
+- Places are described, not only managed: the crater floor "610 m below the rim" with black rhino, Stone Town's UNESCO trade and slave-port history, Paje's seaweed farmers at sunrise and its tide, Nungwi's dhow building, and the Forodhani night market ("octopus, lobster claws ... sugarcane juice pressed with ginger and lime"). As a planning guide it correctly carries no food or hotel box. The choice between the two safaris ("company against control", "USD 734 less") is a real decision aid.
+
+## 4. Consistency
+- These lines match the edition: JRO 56 km, ZNZ to Stone Town 8 km and Nungwi 63 km, the ARK-ZNZ times and return fare, Ramadan "around 8 February 2027", the USD 60 Jaynevy transfer and the Easy Travel walk.
+- These do not: Ahadi (see 1); the flight line (other guides say open-jaw); the visa line, "USD 50 (USD 100 for US citizens ...)", where entry-tanzania, kilimanjaro and trip-cost also have Irish citizens paying USD 100.
+
+## 5. Advisories
+- Well scoped. The UK, Canada and France are quoted once on women; the four Zanzibar places Canada names are given exactly; the northern parks, Kilimanjaro and Zanzibar are placed outside every warned zone, with a link to the health-and-safety guide and "your own government may draw a wider line". Nothing on the route is in an advised-against area.
+
+## Edits to 9, in order of effect
+1. S6 flight paragraph and the FAQ/answer total: say the route ends on Zanzibar, so the ticket is an open-jaw, into Kilimanjaro and home from Zanzibar. Reuse trip-cost's wording ("the totals use USD 1,250 ... as a stand-in for the open-jaw ticket in February").
+2. S6 Arusha (and the 250 line): replace the African Spice Ahadi source with ahadilodge.com/rates. For one person in February that is USD 95 B&B, taxes included, plus USD 20 half board, so USD 115 a night. Arusha becomes about 240; recompute the buffer and the totals (about 4,300 and 5,550) in the answer, S6 and the FAQ.
+3. S6 Stone Town: write "Tembo House's 2026 rates, as listed by an agent (African Spice Safaris): single USD 120 with breakfast, half board USD 25", or the same in unnamed-hotel form, but say it is an agent's table.
+4. S1 Go Serengeti clause: add its exclusions as the page states them (tips at USD 10 a day, nights before and after, any government increase in park fees) and one line: "make sure the quote names the crater service fee, the Conservation Area fees and the concession fee".
+5. S6 visa: "USD 50 (USD 100 for US and Irish citizens; US citizens take the multiple-entry visa online before flying)".
+6. Cut the third Ramadan mention in S6, and name Flightlink once in S2 ("Direct flights from Arusha (ARK) ...").
+
+## best-time-tanzania r11 (8.3)
+
+SCORE: 8.3
+
+1. Booking help
+- The answer gives months for all four trips, the base (JRO/Arusha), nights, what to book first ("Book that camp first, a year or more ahead for June to October") and two prices. But both prices are fees with no season attached ("Serengeti fee is USD 82.60 ... NCA fee ... USD 70.80"). The reader of a best-time guide wants to see the seasonal price gap; Kenya's answer gives a low/high pair.
+- "the seven-day route spends six nights in the northern parks": one of the six is the Arusha night (tanzania-7-days: Arusha 1, Tarangire 1, Serengeti 2, highlands 2). The same applies to "the ten-day route five".
+- The cost section is thin next to Kenya's dated season table. There is one unnamed camp rate (USD 820/400), park fees and the 3-day sum (247.80/212.40). Nothing shows what a crossing-season trip costs against a February trip.
+- "Book the camp, and the operator who will drive you there, before the flights" contradicts the answer, which says the crossings are "usually a fly-in trip".
+- The duration field is a run-on ("Six nights ... two of them at Ndutu instead of ...; three nights near Kogatende ..., usually flown in; nine with Zanzibar ...").
+2. Voice
+- Calm and descriptive, with no hedging, no research narrative and no "checked on". Problems are repetition and clumsy references:
+- The Ramadan date appears 3 times (answer, S5, S7), and "around 8 February 2027, depending on the moon sighting" twice word for word. Both S5 and S7 end with "the festivals guide has both".
+- The table's December cell reads "the northern camp priced below charges its peak rate from 20 December", which points the reader to a table further down the page.
+- "nine nights, five on safari and four on the island" appears in the answer, the duration and S7.
+3. Content value
+- Good: calving (500,000 calves, predators), the Mara scene, Moru Kopjes/Seronera, Namiri cheetahs, Tarangire's river and elephants, the crater (260 km2, 610 m, 25,000 animals), Kilimanjaro's five zones and summit crater.
+- Missing against Kenya's 9:
+  - no mosquito/malaria season note (Kenya: mosquitoes multiply 4-8 weeks after the rains);
+  - no "who each month suits" view for Kilimanjaro and Zanzibar in the table;
+  - northern climate comes only from JRO (acceptable, said once).
+4. Consistency
+- Matches serengeti (three herd nights, Kaskaz 820/400, Kogatende), 7-/10-days (night counts, Ndutu swap), safari-tanzania (crossing wording, concession July-September higher) and festivals (7 Feb marathon, 19-21 March Sauti, 8 Feb Ramadan). No conflicting figure found.
+5. Advisories
+- The UK roads and Ramadan advice is stated once and in scope. Nothing is routed into an advised-against area.
+Spot-checks (all correct):
+- TANAPA PDF: 70/60 and 50/45 net, low season 15 Mar-15 May, concession 60/50 July-Sept.
+- Nasikia PDF: Kaskaz 820 (1 Jul-31 Oct and 20-31 Dec) and 400.
+- DWD KIA: highs 25.8/25.7/33.3; lows 15.4-14.5; rain days 3.7...6.5.
+- WMO Zanzibar: Feb 32.8, Jul 28.6, Aug-Sep 20.0/19.7, rain days 7/4/12/17/15/5/5/6/5/7/13/13.
+- NCAA: 260 km2, 610 m, 25,000 animals. Marathon: 11,000 runners.
+
+Edits to reach 9, in order of effect:
+1. S6 "Prices by season": add a small dated table (dates | Serengeti fee per adult/24 h | concession, higher/lower | Kogatende camp pps full board). Rows (2027, the camp's sheet year): 1 Jan-14 Mar (82.60; USD 400), 15 Mar-15 May (70.80; 400), 16 May-30 Jun (82.60; 400), 1 Jul-31 Oct (82.60; 820; higher concession Jul-Sep), 1 Nov-19 Dec (82.60; 400), 20-31 Dec (82.60; 820). Then one line totalling 3 nights for two at that camp: about USD 4,920 in July-October against USD 2,400 in the green season, plus fees. All figures come from the cited TANAPA and Nasikia sheets.
+2. Answer box: replace the second fee with the seasonal pair, e.g. "a Kogatende camp lists USD 820 per person sharing a night from July to October against USD 400 from January to June". Keep the Serengeti fee. Cut "which covers Ndutu" and shorten the box by about a third.
+3. Answer box: "the seven-day route spends a night in Arusha and five in the parks" (ten-day: Arusha 1 + four in the parks + four on Zanzibar). Rewrite the duration as "6 to 9 nights: five in the northern parks after an Arusha night, or three fly-in nights at Kogatende for the crossings; add four on Zanzibar".
+4. S6 last sentence: "Book the camp first, then the operator and the safari flights" (fly-in), not "the operator who will drive you there".
+5. Cut the S5/S7 repeats: give the Ramadan date once in S5 (keep the answer's), make S7 "the same week as the start of Ramadan", and link festivals once. Drop the "nine nights, five ... four" restatement in S7.
+6. Table, December cell: "Quieter until 20 December, when the Kogatende camp in the price table returns to its peak rate", with no "camp priced below".
+7. Add one sentence to S2 or S1 on mosquitoes and malaria after the rains, linking health-and-safety-tanzania, from an official health source (NaTHNaC or CDC).
+
+## ngorongoro-crater r6 (8.6)
+
+SCORE: 8.6
+
+**1. Booking help.** The answer box has everything it needs: one night, Karatu or the rim, "book a licensed operator first", both fees ("USD 70.80 per adult per 24 hours ... USD 295 per vehicle") and two totals for two. Gates, roads and timings are concrete: "Seneto for going down only, Lerai for coming up only", "Seneto descent gate ... closes at 16:00", "on the crater floor at about 07:00". Spot checks all match their sources: Jaynevy 2-day "US$775 budget", day trip "From US$533", fee page US$70.80 and US$295; NCAA "160km ... about two hours"; Ang'ata USD 890/900 plus the 1% levy; Joagro "USD 250–300 per vehicle per day, including fuel, the guide's salary, meals and lodging"; Lilac menu (wali nyama 12,000, samosa and soda 2,000, 8am-8pm). The Karatu table adds up (1,550 + 60 + 160 = 1,770). The rim table's rounded rows add up to 2,230 against "about USD 2,220", which is within the one-unit rounding the rules allow.
+Gaps: (a) The rim total is called all-in, but "Ang'ata also charges the Conservation Area's camping fee ... not in this total". The answer box gives "about USD 2,220 for two" without saying a camping fee comes on top. (b) The two plans are not like for like. The cheaper Karatu plan includes a full Tarangire day, while the rim plan has no park day and uses the mid-band camp (USD 890) instead of the budget-band Tortilis (USD 550), so the rim premium looks larger than it is. (c) `airport` is ARK as the gateway, but international flights land at JRO. serengeti and arusha use JRO with ARK as the alternative.
+
+**2. Voice.** Calm and descriptive, with few cautions and no "checked on" dates in sentences. Small problems: "states no season for that price" reads as research narrative. The 24-hour rule is explained twice ("charges each adult for every 24 hours from the time they enter" in the first paragraph of section 2, then "Operators count the area fee in 24-hour periods from entry ..." in the rim paragraph). "Operators list" opens three sentences. The title "Karatu or the rim, and a crater morning for two" is awkward.
+
+**3. Content value.** Strong. The intro describes the bowl, and section 0 gives the caldera ("about 260 square kilometres ... some 610 metres below the rim"), Lake Magadi's flamingos, the Lerai Forest, the lions and black rhino. The descent paragraph says what you see on the way down, and Olduvai gets Zinjanthropus, the Laetoli cast and the Shifting Sands ("9 metres high and 100 metres long"). Empakaai, Olmoti and Ndutu are covered. The food box is the weak part: four items, the minimum. Three are eaten in Arusha rather than on the crater route, two come from one café, and "Samosas ... a snack" is not a distinct dish of the place.
+
+**4. Consistency.** Fees, 160 km/two hours, Karatu–gate 15 km, gate–Seneto 32 km/50 min, Tarangire about 120 km, the rains and calving wording, Joagro's top-of-range rate for short hires, NCA vehicle TZS 35,000 and guide TZS 1,500 (as in tanzania-7-days), tips at the top of money-tanzania's USD 10-15: all match. Rates match where-to-stay-tanzania, but the labels do not. Five box rates say "(operator rate table)" where where-to-stay says "(African Spice Safaris, agent's rate table)", and Tloma in this same box already says that. This breaks decision 9 ("same rate wording") and round 13 ("the text says it is an agent's rate").
+
+**5. Advisories.** None needed, and none stretched. Nothing routes the reader into an advised area.
+
+Source defects: source 7 (Jaynevy park-fee page) has a `supports` field copied from the NCAA fee schedule ("with no amounts printed"), so nothing in `sources` states the USD 70.80 and USD 295 the guide rests on. Source 22 (a SafariBookings KLA tour page) carries the tip figure, while the body points to money-tanzania.
+
+Edits to reach 9, most effect first:
+1. answer + section 2, rim table: either price Ang'ata's camping fee or say once, in the answer and next to the total, "plus the Conservation Area camping fee per person per night, which is not published". Do not call 2,220 all-in without it.
+2. hotelBases: change "(operator rate table)" to "(African Spice Safaris, agent's rate table)" for Country Lodge, Farm House, Tortilis, Ang'ata and Lemala, word for word as where-to-stay. Tortilis rate: "USD 550 double, full board, 16-31 December 2026; January-February 2027 at its 2026 rate", not "from 16 December 2026".
+3. sources[7].supports: rewrite to what the page says: "Ngorongoro Conservation Area US$70.80 per adult per 24 hours and crater service fee US$295 per vehicle per descent, VAT included; fees run 24 hours from entry."
+4. section 2: add one sentence with the rim plan at Tortilis (USD 550, so about USD 1,850 for two by the same table) and say that the Karatu plan's price includes a Tarangire day the rim plan lacks.
+5. section 2, rim paragraph: cut the second 24-hour explanation and keep only "leave within 24 hours of entering and one fee covers you; stay longer and a second USD 70.80 per adult is due". Cut "and states no season for that price" (keep "from" once).
+6. airport: JRO as the gateway ("about 56 km to Arusha"), with ARK as the alternative, as in serengeti.
+7. food: replace the samosa item with a distinct dish at a named place on the Karatu/crater route, so that two of the items belong to the crater road. Keep at most two items per business.
+8. sources[22]: cite money-tanzania's guideline source for the USD 15 tip, or relabel it "KLA Adventures' tipping guideline".
+
+## kilimanjaro r8 (8.4)
+
+SCORE: 8.4
+
+**1. Booking help.** Strong and close to the gorilla reference. Answer box: nights ("eight nights for a seven-day climb"), base (Moshi), what to book first (an operator on IMEC's list), two prices (USD 955.80 park fees, USD 3,210 package). Spot-checks pass: TANAPA tariff PDF (Kili conservation USD 70, camping 50, huts 60, rescue 20, child 20/10/20, crew fee TZS 5,000, so 82.60/59/70.80/23.60 with VAT; 955.80, 873.20 and 1,097.40 all add up), Altezza group page (USD 3,210, 3 Feb 2027, "dates and the price are fixed", ages 12-70), NIC (USD 44), Canada ("seriously injured or killed on the mountain every year"), Cheapflights (GBP 691 March, GBP 1,211 July), IMEC list (Altezza listed). Budget lines add up: 3,210+300+300+50+44+25 = 3,929 + 10% = about 4,320. Gaps: no guide-to-climber ratio or park rule on who may guide; "Operators set their own age limits for a summit climb" is a general claim that only Altezza's 12-70 supports; the flight line's "February falls between them, so the budget allows USD 1,250" is a midpoint, not a February figure.
+**2. Voice.** Mostly an editor's voice; one advisory, cautions once, no research narrative, no "checked on". But it leans on one operator: Altezza is named about ten times and "the February departure priced in this guide" / "the operator priced in this guide" / "the package priced in this guide" recur, so parts read like a package sheet. "The seven-day schedule answers this" (Altitude) is a claim the facts do not bear out (see 3).
+**3. Content value.** Good: the three cones, the Saddle, the climate belts, Lava Tower, the day-by-day with distances and times, Chagga country and Materuni. Missing: sleeping heights. The day-by-day gives none except Uhuru, although the source page lists them (Shira 3,750 m, Karanga 3,995 m, Barafu 4,673 m, Mweka Gate 1,640 m, Lava Tower 4,600 m). Without them the reader cannot see that Machame Camp to Shira and Karanga to Barafu each add far more than the "no more than 500 m of extra sleeping height a day" the guide quotes, so "the seven-day schedule answers this" overstates it. The "Six routes" section names TANAPA's six (with Londorosi) and then tabulates a different six (Northern Circuit instead of Londorosi; the Shira route is in neither). Food box: four distinct dishes at two named Moshi places, priced and tied to the budget meals (fine). A Chagga dish (mtori, or mbege banana beer) would give it local colour.
+**4. Consistency.** Matches money-tanzania (955.80, tips about USD 300), tanzania-trip-cost (4,320), transport/arusha/festivals (JRO-Moshi 47 km), best-time (climbing months, rain wording, round-5 fee sentence word for word). Drift elsewhere: first-trip-tanzania prices the same nine-day Machame climb at "about USD 6,200, or USD 3,100 per climber" and gives crew tips of "USD 385 to 665 per climber", against this guide's USD 4,320 and USD 300. health-and-safety-tanzania says our Kilimanjaro guide "shows each day's heights": it does not.
+**5. Advisories and sourcing.** Canada's warning is quoted once, in the right place, with its scope. Decision 4 is broken: business pages carry public facts. Altezza's best-time article is the only source for "Rain can fall on Kilimanjaro in any month", for the rains bringing "snow and ice to the summit" and for "February ... one of the warmest and clearest months on the mountain". Altezza's routes page carries route geography and character ("The most popular", Lemosho/Machame/Umbwe meeting at Barranco, "the only route up the northern slope"). The headline "late June to October and late December to February" has no source in this guide at all (best-time cites Lonely Planet). "Climbers must go up with a local guide" rests on National Geographic, not the park.
+
+Edits that would bring the guide to 9, in order of effect:
+1. Seven-day Machame section: add each night's sleeping height from the Altezza itinerary (Machame Camp, Shira 3,750 m, Barranco, Karanga 3,995 m, Barafu 4,673 m, Millennium, Mweka Gate 1,640 m), plus Lava Tower 4,600 m on day 3. In "Altitude and rescue cover", replace "The seven-day schedule answers this ..." with an accurate sentence: the route gains more than 500 m on some nights, and it offsets this with afternoon walks above camp and the climb high to Lava Tower before sleeping lower at Barranco. This also makes health-and-safety's "shows each day's heights" true.
+2. Re-source the public facts: add best-time's non-business source (Lonely Planet) for the climbing months. Source the rains and the summit snow and ice to FCDO (already listed) or that source, or cut them. Cut or re-source "February ... one of the warmest and clearest months" (no business page). Cite a non-business page for "most popular" and the route geography, or recast them as Altezza's route descriptions in the table caption. Find a TANAPA/KINAPA page for the compulsory guide if one exists.
+3. "Six routes" section: make the heading, the TANAPA list and the table agree. For example, "TANAPA lists six routes ...; operators sell them as the following climbs", with the Northern Circuit explained as a Londorosi/Lemosho start, and the Shira route mentioned or deliberately left out.
+4. Fix the cross-guide drift (coordinator): first-trip-tanzania's Kilimanjaro line should use this guide's USD 4,320 per climber (USD 8,650 for two) and USD 300 tips, or link here without a figure.
+5. Cut the self-references: replace "the February departure priced in this guide" / "the operator priced in this guide" (4-5 times) with "the February departure" or "Altezza" once per section, and keep Altezza's name to the cost, crew and Moshi sections.
+6. "What the park charges": change "Operators set their own age limits for a summit climb" to "The February departure takes climbers aged 12 to 70" (the source supports only this), or add the park's own age rule if a TANAPA page states one.
+7. Flight line: give Cheapflights' March and July averages and say February falls between them without inventing a February figure, or keep USD 1,250 explicitly as "about, between the two".
+8. Optional: add one Chagga dish to the food box (mtori, or mbege at a named Moshi place) if a menu or page supports it. In the four-meals note, say that the package hotel may be Aishi Machame, 23 km out, so town meals depend on which hotel the departure uses.
+
+## tanzania-7-days r4 (8.6)
+
+SCORE: 8.6
+
+**1. Booking help.** Strong. Answer box has nights per base, "Book the Serengeti camp first, then a private Land Cruiser", two key prices ("USD 82.60 per adult per 24 hours", "crater descent USD 295 per vehicle") and one all-in total for a dated February 2027 trip. The totals table comes first, then the model, then itemised lines. I recomputed it: rooms 2,410, fees 1,168.20, concessions 330.40, vehicle 1,320, vehicle/guide entries about 100.60 (TZS, x1.18, /2,681), transfers 240, meals 158.80, tips 180, visas/insurance 188, buffer 609.60, **exact total 6,705.60**. The July-September variant (6,830), the KLA comparison (2 x 2,464 + 180 + 188 + 10% = 5,830; "USD 870 more") and the party-of-four figure (1,320 + 100 + 295 = about 1,710) all check. The NCA count of three permits follows decision round 12. Joagro's USD 220 for 6-8 days (driver-guide meals and bed, fuel, unlimited km) checks against its page. Weak points:
+- "Kati Kati's rate runs from 16 December 2026 to 31 March 2027" is wrong. The agent's table ends at "16th Dec 2026 - 31st Dec 2026". February is its 2026 rate (1 Jan-31 Mar 2026: USD 430), the same as the other three camps. The hotelBases note repeats "16 December 2026-31 March 2027".
+- The hotel rates come from an agent's table (African Spice Safaris), but the body never says so: "priced at their 2026 rates". This breaks the round-13 rule. where-to-stay ("agent's rate table") and the Kenya model ("rates African Spice Safaris, a Kenyan tour operator, lists") both say so.
+- The rounded lines add to 6,710, and the exact figure rounds to 6,710 at USD 10, but the table and answer box show 6,700 (per person 3,350).
+- Kahawa House's address is "Coffee farm, Arusha, Tanzania", not a street address, so the Stay22 button has no property to open. The Arusha guide dropped this hotel ("no page of its own").
+**2. Voice.** Calm and editorial, with few cautions (tsetse once, the escort FAQ, the mandated "make sure the quote names ..."). There is no "checked on" phrase and no research narrative. Small method notes leak into the copy: "the table uses USD 1,250 each, the midpoint of that range, as a stand-in for February" and "Figures are rounded to USD 10, line by line". The answer box gives the USD 295 crater fee bare; decision 1 wants operator-listed NCA figures marked "operators list", as the cost section does.
+**3. Content value.** Very good. Tarangire (2,850 km², swamps, oryx, lovebirds, 3,000-year baobabs), the kopjes, Olduvai (Zinjanthropus 1.75 million years, Laetoli 3.6 million) and the crater floor (610 m, 260 km², five-vehicle rule) are all described, not just routed to. Food box: four items, but two pairs at two businesses. "Chapati ... plus TZS 1,000 per item to take away" is padding. Chipsi mayai, called "street-food", is placed at a country-inn restaurant at TZS 16,000. Lilac's prices come from an April 2025 menu.
+**4. Consistency.** Fees, distances (120, 258, 149, 160 km; 56 km JRO), NCA wording, tips (USD 15, money guide's top of range) and the Joagro clause match the 10-days guide and the decisions. Meals are counted two ways: Baobab's departure-day picnic is "part of its full board", but Kati Kati's day-5 picnic is charged as extra (USD 15 pp) under the same full-board pattern.
+**5. Advisories.** None needed for the northern circuit. The camp-after-dark FAQ and the malaria FAQ are scoped correctly.
+
+Spot-checks: TANAPA tariff (Serengeti 70, Tarangire 50, low season 15 Mar-15 May, concession 50/60 and 40, vehicle 2,001-3,000 kg TZS 35,000, crew TZS 3,500, VAT exclusive), NCAA regulations (06:00 gates, Seneto 16:00) and NCAA fees ("valid for one entry (half day)") all OK. Jaynevy NCA 70.80 and crater 295 OK. Joagro OK. Kati Kati range: **fails**, as noted above. The Kati Kati page charges "Special Camping fees ... 71 USD" (seasonal campsite). TANAPA's Oct-Jun seasonal campsite rate equals the concession rate (USD 50 + VAT = 59), so February's money is right.
+
+Edits to reach 9, in order of effect:
+1. Section "What the trip costs" paragraph 2 and Kati Kati's hotelBases note: replace "Kati Kati's rate runs from 16 December 2026 to 31 March 2027; Kahawa House, Baobab Tented Camp and the Farm House are priced at their 2026 rates" with "All four stays are priced at their 2026 rates for the same months, as African Spice Safaris, a safari agent, lists them; none has published 2027 rates." In the hotelBases note, write "January-March (2026 rate)".
+2. Fix the total: either show 6,710 / 3,360 (and with the flight 9,210 / 4,610) in the answer box, both tables and the "USD 870 more" line (becomes 880), or keep 6,700 and drop the "line by line, USD 10" sentence for one "about".
+3. Meals: count Kati Kati's day-5 picnic the same way as Baobab's day-3 picnic. Either both are included in full board (remove the USD 30 and the "Kati Kati's picnic lunch on day 5 (USD 15 per person)" clause), or both are extra.
+4. Kahawa House: give a street or estate address that a booking site resolves. If none exists, swap to Ahadi Lodge (its own page: USD 130 Jan-Feb, double B&B, taxes in; Moravian Street, Kiranyi) and reprice night 1 (-180 before buffer).
+5. Answer box: "operators list the crater descent at USD 295 per vehicle". Cut "the table uses ... as a stand-in for February". Give the flight line as the London range plus the total with USD 1,250 each.
+6. Food box: replace chapati (and its take-away charge) with a distinct local dish on the route (e.g. ndizi nyama or mishkaki at a Karatu or Arusha place with a menu price). Place chipsi mayai at a street stall or local café, or cut it.
+
+## zanzibar-stone-town r7 (8.4)
+
+SCORE: 8.4
+
+**1. Booking help.** Strong answer box: nights, base, room first, and four prices ("Flightlink's published return fare is USD 319", "fast ferry is USD 35 one way", "fixed car ... USD 20", "spice-farm half-day costs USD 65 per person for two"). Spot-checks pass: Azam economy USD 35, Mercury Museum 09:00-20:00 and USD 8/6, Easy Travel spice farm 95/65/50, UK USD 700 dress fine. Budget adds up (310+160+40+260=770, +80 = 850). Gaps: the sights you enter alone have no fee or hours ("take their entrance fees at the door and publish no fee list"): cathedral/slave-market exhibit, Palace Museum, Hamamni, and Jozani's own entry, which zanzibar-beaches leaves to this guide. Nairobi gives a fee and hours for every sight. Food in the budget is "about USD 20 per person a meal, the price of a main course at the Tea House". That is a rooftop lunch price applied to Lukmaan and Forodhani too; tanzania-10-days prices Lukmaan at about USD 10. Jaynevy's "USD 105 per person each for a private group" names no party size.
+**2. Voice.** Mostly an editor's voice, describing then advising ("settle yours before it goes on the fire"). Few hedges. Repeats: "carry small notes" (section 1 and FAQ 2), "for anyone who skips the seafood" (section 4 and food box). One plain gap line on Changuu ("neither their fare nor the island's fee has a published list") is acceptable. Unsourced colour: "one of the few women Zanzibar's history remembers by name", "a restored merchant's house" (Emerson source gives only the address), and "about 5,862", an exact count written with "about".
+**3. Content value.** Very good. The doors (Indian versus Arab styles, lotus, chains), the cathedral over the whipping post, the Hamamni chambers, the Palace Museum, the House of Wonders collapse, the fort's taarab amphitheatre, Mercury House, Forodhani stalls, Changuu's history and tortoises. The food box has 5 distinct items at places on the route (pizza, urojo, mishkaki, pilau at Lukmaan, kahawa at Jaws Corner). Missing compared with a must-cover list: a sunset dhow trip or the Nakupenda sandbank. Photos: two of five are Forodhani; none shows the cathedral memorial, the House of Wonders or the tortoises.
+**4. Consistency.** Fares, insurance, 8 km, Easy Travel walk, Ramadan, Sauti and rain wording all match the edition. Hotels drift from where-to-stay (decision 9 / round 13):
+- Serena "USD 370 to 494 per room ... seasonal range". Go2Africa's headline USD 185-247 pp includes the passed June-October 2026 period. Where-to-stay gives dated USD 400 / 480 / 411 (Jan) / 494 (Feb) / 411 (Mar).
+- Beyt Al Salaam "no 2027 rate is published yet". Siyabona lists "23 Dec 2026 - 06 Jan 2027 from $188", as where-to-stay says.
+- Tembo House "(2026 rates)" without "agent's rate (African Spice Safaris)".
+- Kelele Square is "the western tip of the same [seafront] quarter" here but "inland" in where-to-stay; this guide plus OSM look right, so fix it in where-to-stay.
+**5. Advisories.** UK dress warning: correct scope, once. Canada: its Zanzibar line is only "exercise increased caution in and around Stone Town, Nungwi, Paje, Jambiani". "Snatching from passing motorcycles or cars is frequent" and "Avoid walking outside after dark" are country-wide bullets, but the guide pins them on Stone Town ("where bags are snatched"). No line saying other governments may draw it differently.
+
+**Edits to reach 9, in order of effect**
+1. Section [2]/[3] and [7]: give a door fee and hours for the slave-market exhibit and cathedral, the Palace Museum, Hamamni and Jozani (independent entry) from the site's own or a government page. Where none exists, one plain line per sight in its own paragraph, and keep "carry small notes" once.
+2. `hotelBases`: convert to the `hotels` structure (one Shangani/Stone Town base, three named hotels) with where-to-stay's exact names, addresses and dated rate wording. Serena: dated per-period rates, not "370 to 494". Beyt: add "from USD 188, 23 December 2026-6 January 2027" and drop "no 2027 rate". Tembo: add "agent's rate (African Spice Safaris)".
+3. Section [10] food line: price each meal at its own place. Lukmaan about USD 10 (the 10-days wording and basis), the Tea House USD 14-25 from its menu, and Forodhani as "about" with a basis. Recompute food, buffer and total.
+4. Section [4] advisory: "Canada advises increased caution in and around Stone Town (and Nungwi, Paje and Jambiani)". Give the snatching and after-dark advice as country-wide, add one "other governments may draw the line differently; read your own" clause, and keep the taxi-after-dinner advice.
+5. Section [5]: say the party size Jaynevy's USD 105 applies to, or cut the Jaynevy sentence.
+6. Cut or source "one of the few women Zanzibar's history remembers by name" and "a restored merchant's house". Write "5,862" without "about". Remove the repeated "anyone who skips the seafood" (section 4 or the mishkaki `mealPlan`).
+7. Optional: one short paragraph on a sunset dhow or Nakupenda from an operator's own price page. Swap one Forodhani photo for the slave-market memorial or Changuu tortoises.
+8. Where-to-stay (not this file): Kelele Square "inland" contradicts OSM and this guide.
+
+## where-to-stay-tanzania r5 (7.9)
+
+SCORE: 7.9
+
+**1. Booking help.** Strong frame: the answer gives nights per base, "Book the Serengeti camp first", camp ranges and two fees ("USD 82.60 per adult per 24 hours in the Serengeti ... USD 70.80 at Ndutu"); the ten-base table checks out against the sections (ranges recomputed). But one rate is wrong: Elewana Tarangire Treetops is "USD 1,530 to 19 December 2026 ... USD 1,530 from 4 January" from the agent table, while Elewana's own "Rates & Seasons 2026" page (elewanacollection.com/tarangire-treetops/rates-and-seasons, read today) lists USD 849 pp sharing full board for 4 Jan-31 Mar and 1 Nov-19 Dec (USD 1,698 double) and USD 1,038 for 20 Dec-3 Jan (USD 2,076). Round 13 says the hotel's own page wins, and the guide already does this for Arusha Coffee Lodge from the same Elewana site, so the rule is applied unevenly (the agent page itself now shows 2027 rows: USD 1,550 for 4 Jan-31 Mar 2027). Cap 8.0. Zanzibar beaches are thin on prices: Amaan and Paje by Night have no rate, Seconda Stella only "from USD 80 ... 1 April to 14 June" (outside the guide's months), Langi Langi an undated from-rate; section 0's "the other two hotels on each coast give the range" is false for Paje/Jambiani (only Kisiwa does). Kisiwa omits the 4-night minimum from 20 Dec-10 Jan and the compulsory Christmas/New Year dinner supplements its source lists (Zuri's minimum is given). Getting to each base has no price: the Kenya model gives flight times and fares per base; here "operators also book seats on the small aircraft" with no floor fare, no Arusha-Zanzibar fare, no Stone Town transfer price (the cited transfer site lists USD 20) and "ferry arrival" with no ferry line. Only one worked camp night (Kati Kati, "about USD 710 before the vehicle"); Kenya prices a day total per camp.
+**2. Voice.** Mostly calm and helpful; few cautions, no "checked on". Lapses: section 0 "Most northern rates come from one safari agent's published tables, African Spice Safaris" (company named in a sentence, research narrative; round 5); "about USD 400" for Serena while its other figures from the same table carry no "about"; typo "USD 360 full board from 1 to 15 December 2026 USD 500 from 16 December" (missing comma).
+**3. Content value.** Good descriptions of most bases (Karatu's coffee estates and Oldeani view, the rim's "old acacia forest", Seronera kopjes, Ndutu's lakes, Stone Town's alleys). Contradiction: "Kelele Square, inland, is quieter" but Serena "stands right on the Stone Town seafront at Kelele Square" (its own OSM source: "western end of the Shangani seafront"). Kogatende and Paje sections are mostly rate lists. Photo 2 caption ("the American consulate in the 1800s") has no source in the guide. No food box: correct for a stay guide.
+**4. Consistency.** Fees, distances (306, 160, 120, 56, 8, 63, 51 km), crossings, calving and rain wording follow the decisions. Serena range differs from zanzibar-stone-town ("USD 370 to 494" there, "about USD 400 ... 494" here). Kati Kati: here "its 2026 rate for those months", tanzania-7-days says its rate "runs from 16 December 2026 to 31 March 2027" (the agent page shows 2026 rows only; 7-days is the one to fix). tanzania-10-days prices Zuri at USD 1,160 vs this guide's USD 1,220 (2027 PDF): 10-days drifted. Treetops in tarangire-and-lake-manyara must change with this guide.
+**5. Advisories.** Canada's list (Stone Town, Nungwi, Paje, Jambiani) is quoted exactly (checked on travel.gc.ca) and France's Paje/Jambiani warning once, with "read your own". But it sits under Paje only although it also covers Stone Town and Nungwi, which the reader has already read; move it to section 0's Zanzibar paragraph or the first Zanzibar section.
+
+Spot-checks: Canada Zanzibar list OK; Kisiwa USD 495/545 OK (495 for Jan-Mar is the 2026 row); GoZanzibar USD 45 to Nungwi/Kendwa/Paje/Jambiani OK; NCAA "160km ... about two hours" OK; Treetops WRONG (above).
+
+Edits to reach 9, in order of effect:
+1. hotelBases Tarangire + section 4 + table: Treetops from Elewana's own 2026 page: USD 1,698 double full board (849 pp) to 19 Dec 2026 and 4 Jan-31 Mar, USD 2,076 (1,038 pp) 20 Dec-3 Jan; table Tarangire becomes "USD 250 to 2,076" / "USD 300 to 1,698"; source = Elewana page. Re-check the other camps whose owners publish rates (Lemala, Dunia/Asilia, Ang'ata) and apply round 13 the same way.
+2. Section 11 + Paje hotelBases: drop "the other two hotels on each coast give the range" from section 0; give Seconda Stella's high-season or January figure if its booking page shows one, else replace Paje by Night/Seconda Stella with a mid-range Paje/Jambiani hotel that publishes a dated rate; same for Amaan in Nungwi. Add Kisiwa's 4-night minimum (20 Dec-10 Jan) and Christmas dinner supplements.
+3. Add a short "Getting to each base" line per base: Flightlink floor "at least USD 120 per person one way Arusha-Seronera before operator mark-up" (decision 7/round 12 wording), Arusha-Zanzibar "published return fare USD 319", Stone Town car USD 20 from the airport, "Azam lists sailings and times when you book" for the ferry.
+4. Section 8: add a three-row day-total table (Tarangire Baobab, Seronera Kati Kati, rim Ang'ata: room + park/NCA fee for two + concession, link safari-tanzania for amounts) and one clause that a crater descent adds the USD 295 vehicle fee operators list.
+5. Section 9: fix "Kelele Square, inland" (it is on the seafront at the west end of Shangani; say the alleys behind it are quieter). Align Serena wording with zanzibar-stone-town.
+6. Section 0: cut the African Spice Safaris sentence (the boxes already say whose rate); move the Canada/France paragraph to the first Zanzibar section.
+7. Section 3 missing comma; Serena "about" removed; photo-2 caption: cut the consulate clause or add its source.
+
+## zanzibar-beaches r8 (8.4)
+
+SCORE: 8.4
+Blind score, zanzibar-beaches r8, 4 Dec 2026. Reference: content/kenya/en/diani-beach.json (about 9).
+
+## 1. Booking help
+- Answer box gives everything it should: "three or four nights", the base, "Book the beach hotel first", USD 45 car, USD 110 Mnemba dhow "with the USD 25 marine fee included". Spot-checks match the sources: Spanish Dancer "$110 per person (For pre-booking $99)", 6-7 h; GoZanzibar USD 45 with 60-75/55-70/50-65 min; The Citizen Mnemba USD 25/10, under-fives free; ZRA infrastructure tax USD 1-5 per person per day; Safari Blue USD 85/45.
+- The three-level all-in table adds up (1,110 / 3,040 / 6,630; with flights 3,000-4,600 etc.). Gaps: the Langi Langi model costs only lunch and dinner ("lunch and dinner are at the Fish Market") on a from-rate with "no ... meal plan", so breakfast counts as zero. The USD 5 top infrastructure rate is used for every hotel, a worst case rather than a typical figure.
+- "the Menai Bay dhow day ... USD 85 per person with a hotel pickup" (answer box, s7) is GoZanzibar's own "Safari Blue" (from $85, "additional pickup charges may apply" outside the main areas). Its page does not name Safari Blue the company, whose FAQ warns "others might use our name", and the guide calls it the same day ("GoZanzibar Transfers sells it").
+- Menai Bay fee missing: The Citizen (already a source) gives USD 10 per adult per day for non-East Africans in MBCA; neither the Safari Blue nor the GoZanzibar inclusions name it.
+- Source risk: zurizanzibar.com now redirects to beachcomber-hotels.com, and both rack-rate PDFs (sources 24, 25) return 404 (4 Dec), so the Zuri USD 1,220 headline rate and the hotel box have no live source.
+## 2. Voice
+- Calm and concrete, with no hedging stacks or research narrative, and no "checked on" in sentences. "Frommer's rates the diving around Nungwi as excellent" makes the source the subject (decision 3). The diving paragraph is one shop's catalogue ("Spanish Dancer Divers ... lists the sites it dives").
+- Unsourced asides: "the tide sheet your hotel hands out shows the times", "Bwejuu, just north".
+## 3. Content value
+- Strong: dhow builders, the Mnarani pond, the seaweed farmers "on the ebbing tide", Mnemba's reef with Napoleon wrasse, dive sites with depths, The Rock. Missing: a short day-by-day for the four nights (Diani has one) and Kizimkazi (south coast dolphins).
+- Food box: four items, below the 4-5 standard. Two are at one resort (Kendwa Rocks mishkaki and pilau), and those are generic East African dishes. Samaki wa kupaka has no price. The octopus line carries logistics ("serves no alcohol ... bring their own drinks").
+- Tide facts and the turtle-pond fee rest on kendwa.com and nungwi.com, which are tour-booking portals ("Book a Tour", tours "from $55"), so business pages are carrying public facts.
+## 4. Consistency
+- The central tide claim contradicts itself. The intro says "On Zanzibar's north coast the water stays deep enough to swim all day"; photo zanzibar-beaches-1 says "Nungwi ... deep enough to swim at every tide"; the hotel-base note says "The north-west tip swims at every tide". Against that, the table has Nungwi as "Mostly; the sea goes out less far", and the answer and FAQ say the same. where-to-stay, first-trip and solo say Nungwi swims "at any hour".
+- first-trip-tanzania cites "four nights at Paje on half board with a Mnemba snorkelling trip (about USD 3,020, the lower of the two models)". This guide has three models, and its Paje model is USD 3,040 with the Menai Bay dhow.
+- Hotels, the USD 45 car, the decision-6 distances, the rain wording, Ramadan "around 8 February", visa USD 50/100 and insurance USD 44 all match the other guides.
+## 5. Advisories
+- Stated once, in scope and tied to the booking (Canada, France for Paje/Jambiani, UK), with the "other governments" line. The dala-dala line in s4 is a separate piece of advice, so it is not a repeat. No issue.
+
+## Edits to reach 9, in order of effect
+1. Pick one Nungwi wording, "the sea goes out less far than on the east coast; Kendwa swims at every tide", and use it in the intro, the photo-1 caption (content/tanzania/photos.json), the hotelBases[0].note, where-to-stay, first-trip and solo.
+2. Re-source the Zuri rates from Beachcomber's own Zuri page or rate sheet. If no 2027 rate can be read, rebuild the top model on a hotel with a live published rate.
+3. Menai Bay day: price Safari Blue's own USD 85 plus its own transport add-on, or present GoZanzibar's tour as its own product with its includes and "from" and stop calling it the same day. Add the MBCA fee (USD 10 per adult per day, The Citizen) or say the tour includes it, and fix the Paje model if the fee is extra.
+4. Langi Langi model: add breakfast (a priced item from a Nungwi menu), and label the with-flights cell "from" like the others. Use the infrastructure-tax band for each hotel's star rating if it can be found; otherwise say once that the top rate is used.
+5. Food box: replace one Kendwa Rocks item with a coastal Zanzibari dish that has a price and a place on the route (for example pweza wa nazi, octopus in coconut), add a fifth dish, give samaki wa kupaka a price, and cut the alcohol note.
+6. Replace kendwa.com and nungwi.com as the sources for tide behaviour and the pond fee: use Frommer's for tide (it already covers both coasts) and present the pond fee as "about USD 10, cash", with a non-portal source or none.
+7. s6: open with the reef and drop "Frommer's rates..."; cut the hotel tide-sheet claim. Add a four-line day plan for the four nights (beach day, sea day, village or pond, Michamvi or a dive).
+8. Ask the first-trip owner to cite the Paje model correctly (USD 3,040, Menai Bay, middle of three models).
+
+## tanzania-trip-cost r4 (8.3)
+
+SCORE: 8.3
+**1. Booking help.** Strong: the answer box gives nights, bases, what to book first ("Book the safari operator first, then the seat from Arusha to Zanzibar") and two key prices (packages USD 1,080/1,905/2,835; return fare USD 319). The totals table comes first, then subtotals; every line re-adds (5,088 / 7,273 / 14,399 for two; beach days 206 / 425 / 1,592; Christmas +443). Packages carry their includes/excludes as each operator states them (round 6), Flightlink return fare as ceiling and times with validity (round 4/7), JRO transfer in every level (round 13). Spot-checks: Flightlink sheet (USD 319 return, 10:00-18:30, 18:30 lands 20:15, valid 15 Jul 2026-28 Feb 2027), Ahadi USD 130 "High (rest of year)", Avocet USD 1,080 for 2027, GoZanzibar USD 20/45, Easy Travel USD 65/95: all correct. Zuri's 2027 rack-rate PDF (source 11) now returns 404 and zurizanzibar.com is branded "Beachcomber Resorts": the comfort level's largest line (USD 3,660 + levy) has no live source.
+Gaps: "Night 1 is at Kizumba Camp" / "Night 1 is at Farm of Dreams" / "Night 1 is at Escarpment" clash with the trip's "Night 1 is in Arusha". The model is a February trip, yet all three packages sleep in the central Serengeti while "the herds are on the southern short-grass plains around Ndutu"; the swap is mentioned but not priced.
+**2. Voice.** Calm and factual; no "checked on", one "make sure" (the mandated round-11 line). Note style in the answer box: "Stone Town 1 and Nungwi 3". Research phrasing: "the totals use USD 1,250 each, the midpoint of that range, as a stand-in for the open-jaw ticket". Clumsy: "In February the herds are ... from about December to March"; "Without Zanzibar, the same safari lines, the package, the Arusha night, ...".
+**3. Content value.** Section 1 describes the route (Tarangire's baobabs and elephants, Stone Town's seaborne-trade heritage) in one paragraph; fine for a cost guide. No food box (correct). Photos: two of four are Stone Town streets, none of a beach or the crater.
+Invented-looking numbers: every north-coast meal at budget and mid-range ("Maisha Nungwi's beach-bar menu ... USD 11 ... USD 15 ... USD 16", "grilled octopus ... with a glass of South African wine for USD 19 to 20") has no `sources` entry (Maisha Nungwi was dropped as a source in zanzibar-beaches). About USD 210 of each food subtotal rests on them. "Avocado toast" is not what the place eats.
+**4. Consistency.** Matches where-to-stay on Ahadi, Arusha Coffee Lodge, Langi Langi and Zuri (USD 1,220 for 10 Jan-31 Mar 2027); tanzania-10-days still uses Zuri at USD 1,160 (its 2026 rate) for the same February, which is that guide's error, not this one's. Fee wording, Ndutu/NCA, calving, Ramadan, distances (56/63/61 km) and the TANAPA basis sentence follow the decisions. Problems: (a) Tembo House and Kahawa House rates come from African Spice Safaris' agent table, but the text says "Tembo House ... lists" / "Kahawa House ... lists" (round 13: say it is an agent's rate; where-to-stay does). (b) "about USD 4,950 for two, the circuit our safari guide prices" quotes another guide's total and, by this guide's own lines, omits the JRO transfer (round 13) and the eSIM. (c) "a seven-day Machame group climb ... about USD 4,320 per climber" is another guide's total, off topic (rule 14: do not quote another guide's total). (d) Budget's Arusha-hotel-to-Arusha-Airport car is a Suntransfers from-rate per car (EUR 54.35), while serengeti and solo price the same leg at Jaynevy's USD 60 per person.
+**5. Advisories.** Ramadan conduct once, in scope (Zanzibar), with the festivals link. Visa/insurance correct and scoped (NIC when the mainland is first entry; US visa bought online). Nothing routed into an advised area.
+**Edits to reach 9, in order of effect**
+1. Sections 2-3 food paragraphs: source the north-coast meals from a named Nungwi restaurant's own dated menu (add the `sources` entry with dish prices), or replace them with Langi Langi's own menu or a Nungwi place already cited in the edition; use local dishes (fish curry, octopus, pilau, chapati and chai), not avocado toast. Recompute food, buffer and totals.
+2. Comfort (section 4, hotelBases, source 11): replace the dead Zuri 2027 PDF with Beachcomber's current Zuri rate page or a working copy of the 2027 rack rates; if the 2027 rate cannot be read, use what is readable and say so once in plain words, then recompute.
+3. Sections 2-3 and hotelBases notes: say Tembo House's and Kahawa House's rates are an agent's rate table ("an agent's table lists USD 130"), as where-to-stay does.
+4. Section 3 last paragraph: cut the "Without Zanzibar ... USD 4,950" sentence (keep the Day 7 sum). Section 5 last paragraph: cut the Kilimanjaro USD 4,320 / seven-day sentence; `related` already links both.
+5. Sections 2-4: "Night 1 is at ..." -> "The first safari night is at ..." (and "the last safari night").
+6. Section 1: add one priced line for the February reader: swapping the Serengeti nights for Ndutu adds the NCA fee (operators list USD 70.80 per adult per 24 hours) per night, with where-to-stay's Ndutu rates linked; rewrite the opener as "From about December to March the herds ...".
+7. Answer box: "a night in Stone Town and three in Nungwi" for "Stone Town 1 and Nungwi 3". Section 0: "the totals use USD 1,250 each for an open-jaw ticket in February" without "midpoint ... stand-in".
+8. Section 5: price the hotel-to-Arusha-Airport car as serengeti and solo do (Jaynevy USD 60 per person each way) or say once it is a per-car "from" rate; swap one Stone Town photo for Nungwi beach or the crater.
