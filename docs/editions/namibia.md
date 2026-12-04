@@ -2,31 +2,35 @@
 
 ## Stage
 
-english-drafted, in blind-score fix rounds. **Paused 2026-12-02 06:45 UTC** on Yuki's instruction (one country at
-a time after the usage reset; Namibia resumes when the coordinator says so). No translation (Yuki, 2026-12-02).
-Branch `claude/namibia-english`; all 20 guides exist in `content/namibia/en/`. Working notes for the resume are in
-`docs/runbooks/namibia-english/` (copies of the git-ignored `.work/namibia/` files): `scores.md` (every blind score
-and the fixes it asked for, newest last), `shared-facts.md` (edition decisions: airport handover v2 wording, diesel,
-fees), `shared-hotels.md`, `scorer-brief.md` (the blind-scorer prompt), `writer-brief.md`.
+english-drafted, **all 20 guides at 8.5 or more from a fresh blind scorer** (4 Dec 2026). Ready for the English
+acceptance stage (`africavela-precheck-english` -> `africavela-review-english`). No translation (Yuki). Branch
+`claude/namibia-english`; draft PR into `main`. The country stays `hidden`; `site/country-policy.json` untouched.
+Every guide is `review.status: "drafted"`.
 
-## Blind scores at pause (target 8.5 from a fresh third-party scorer)
+Handoff: `docs/runbooks/namibia-handoff-english.md` (scores by round, open items per guide, rulings, blocked
+hosts). Working notes: `docs/runbooks/namibia-english/` (`scores.md` every blind score and fix, newest last;
+`shared-facts.md` with the EDITION DECISION blocks, including the resume-session block of 4 Dec; `sweep.md`;
+`scorer-brief.md`; `fixer-brief.md`; `STATUS.md`).
 
-- Passed: entry-namibia 8.5, etosha 8.5, health-and-safety-namibia 8.6, where-to-stay-namibia 8.6,
-  best-time-namibia 8.6, namibia-trip-cost 8.6 (best-time and trip-cost have optional polish lists in scores.md).
-- Fix list sent, not yet applied or partly applied: windhoek 7.9 (r5: airport v2, where-to-sleep, advisories),
-  swakopmund 8.4 (r4, partly applied), sossusvlei 8.3 (r5), fish-river-canyon 8.3 (r4), namibia-10-days 8.3,
-  namibia-14-days 8.3 (day 8 re-timing), solo-female-travel-namibia 8.0 (r8).
-- Fixed, awaiting rescore: festivals-and-events-namibia (r4), money-namibia (r4 + diesel/airport alignment),
-  damaraland (r3), food-namibia (r3).
-- Last scored below 8.5, fixes in progress: transport-namibia 7.8 (partly applied), self-drive-namibia 8.2,
-  first-trip-namibia 7.9.
+## Final blind scores (4 Dec 2026)
 
-## After the scores
+entry 8.8, transport 8.8, self-drive 8.8, health-and-safety 8.8, where-to-stay 8.8, namibia-10-days 8.8,
+first-trip 8.7, festivals-and-events 8.7, money 8.7, namibia-trip-cost 8.7, swakopmund 8.7, sossusvlei 8.7,
+namibia-14-days 8.7, best-time 8.6, food 8.6, solo-female-travel 8.6, windhoek 8.6, fish-river-canyon 8.6,
+etosha 8.5, damaraland 8.5. Two last scores capped guides at 8.0 for booking-critical errors (fish-river: the park
+gate rule; first-trip: the yellow-fever passport rule); both were fixed and passed on a fresh score.
 
-Consistency sweep (airport v2 wording, one diesel figure, trip-cost totals in first-trip and money, Madisa-Okaukuejo
-distance, rooftop-tent count, Sossus Dune Lodge figure in where-to-stay, transport's "before sunrise at Dune 45"),
-region map, finish gate (article_check, edition_lint and `--urls`, build + validate, unit tests), handoff runbook,
-draft PR on main.
+## Checks at handover (4 Dec 2026, after the last content change)
+
+- `article_check.py`: all 20 report only "published without review.factCheckedOn" (expected for drafts).
+- `edition_lint.py namibia`: 0 errors, 6 warnings, all official names in source text (KiKaWi, JuKa, NamEvents,
+  McGregor x2, TransNamib).
+- `edition_lint.py namibia --urls`: two 404s fixed (Joe's contact page -> home page; FNB ATM locator dropped).
+  Remaining 403/000/406 are bot-protected or slow hosts, not dead pages: lac.org.na gazette PDFs (406), thebrief.com.na
+  (403), flynam.com schedule (403 to the checker; read by a fixer), westair.com.na (403), alter-action.info (406),
+  we.com.na, namibiansun.com, mme.gov.na, flynamibia.com.na and travel.gc.ca/zambia (000).
+- Build and validate with `--origin https://africavela.com`: 169 pages, 0 indexable.
+- Unit tests: 344 passed.
 
 ## Start here
 

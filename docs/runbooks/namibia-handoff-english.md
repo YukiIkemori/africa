@@ -73,4 +73,12 @@ texts in `.work/namibia/scores/` (git-ignored).
 
 ## Checks at handover
 
-See the "Checks at handover" section of `docs/editions/namibia.md`.
+See the "Checks at handover" section of `docs/editions/namibia.md` (article_check, edition_lint 0 errors / 6
+warnings, `--urls` with two 404s fixed, build + validate 169 pages / 0 indexable, 344 unit tests).
+
+A read-only check of the coordinator's post-score wording edits found small slips, all fixed in the last commit:
+Turnstone's NAD 120 concession fee (Turnstone adds it to the bill), the Sesriem morning drive (campsite guests),
+SADC punctuation, an unsourced rain-month bracket in self-drive, the fuel-card wording and night-driving
+attribution in windhoek, the Condor clause in trip-cost, the solo satellite phone per day, a doubled shuttle clause
+in both itineraries. One difference is left for the acceptor: namibia-trip-cost says the main rains fall from
+December to April (NTB), while best-time and first-trip say November to April.
