@@ -89,3 +89,4 @@ first-trip-namibia | 8.6 PASS | (r6) polish: flight options from Europe (entry s
 swakopmund | 8.6 PASS | (r5) polish: two-night total + Delight/Alte Brücke; day 4 route wrong (Etosha road B2/C33 passes neither Zeila nor Henties Bay); FAQ Mola Mola SH; price-at-booking x4; cultural sight; answer shorter
 solo-female-travel-namibia | restructured r8 (Kenya model; 3 all-in figures; one cost section; where-to-sleep tests) | rescore r9
 self-drive-namibia | fix r5 applied (seasonal like-for-like table, airport v2, road rules section, firm by party) | rescore r6
+windhoek | 8.2 | (r5) duplicate Alte Feste paragraph with olive trivia -> Independence Memorial Museum paragraph; daylight repeats x6 -> 2, fill tank once; car with confirmed airport handover or say once; 'in high season' -> 'its higher rate'; Germany advisories merged; Uhland budget line; inland diesel note
