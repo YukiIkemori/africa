@@ -103,3 +103,4 @@ windhoek | 8.6 PASS | (r6) polish: answer base area + key price on the plan + se
 namibia-10-days | 8.7 PASS | (r3) polish: flight line present tense -> past as trip-cost; park fee wording (ruling stands); Big Daddy wording = sossusvlei; Day 2 escarpment road; Day 6 B2/C33/M63/C38; Day 9 stop; elephant count source; season-dates line
 namibia-14-days | 8.6 PASS | (r3) polish: what-to-book section; day 14 excess wording (only if damaged, T&C cl. 7); zero-excess mention; day 3 dawn plan; Big Daddy; Sandwich Harbour sights; malaria to day 7; SADC in answer; flight range; kapana gap; transport row 14-day leg wrong; Heinitzburg split nights
 first-trip-namibia | sweep polish applied (hotel names out, jetty, Condor direct flight, tour row meals, stale notes trimmed) | last score
+solo-female-travel-namibia | sweep polish applied (twin share + supplement, airport transfers, Deadvlei shuttle, repeats, visa scope; 45 sources) | last score
