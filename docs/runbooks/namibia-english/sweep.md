@@ -9,3 +9,5 @@
 - namibia-trip-cost section 3 still has the pre-v2 "No hotel or transfer company publishes a fare..." airport line (10-days and 14-days fixers told to use v2).
 - SAA Frankfurt fare EUR 1,693 no longer shown on SAA pages (fares rotate); trip-cost owns the flight line; first-trip keeps it past tense with checkedOn 1 Dec.
 - Note for handoff: tools/readpage.py sends a browser User-Agent (project tool); PDFs fetched with "AfricaVela-research/1.0".
+- Swakopmund jetty: not "the long wooden jetty" (Gondwana blog: iron-and-concrete jetty from 1912) — told the 10-days and 14-days fixers.
+- Swakopmund Guesthouse: "five-minute walk" no longer on its site ("within walking distance"): fix where-to-stay-namibia and shared-hotels.md.
