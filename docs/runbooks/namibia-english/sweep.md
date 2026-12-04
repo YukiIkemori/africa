@@ -11,3 +11,4 @@
 - Note for handoff: tools/readpage.py sends a browser User-Agent (project tool); PDFs fetched with "AfricaVela-research/1.0".
 - Swakopmund jetty: not "the long wooden jetty" (Gondwana blog: iron-and-concrete jetty from 1912) — told the 10-days and 14-days fixers.
 - Swakopmund Guesthouse: "five-minute walk" no longer on its site ("within walking distance"): fix where-to-stay-namibia and shared-hotels.md.
+- Asco shuttle hours: FAQ says 07:30-16:00, services page and register 07:30-15:30 (kept 15:30).
