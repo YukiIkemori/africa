@@ -97,3 +97,5 @@ self-drive-namibia | 8.7 PASS | (r6) polish: Namibia2Go "no deposit" vs "20% at 
 windhoek | fix r5 applied (museum paragraph restored; daylight repeats cut; Namibia2Go airport handover; advisories merged; budget ~NAD 24,000 for two; Uhland line) | rescore r6
 namibia-10-days | fix r3 applied (what to book section; Etosha days 7-8 waterholes + 60 km/h; airport v2; food box; Otjikoto cut; 40 sources; total 108,000 unchanged) | rescore r?
 namibia-14-days | fix applied (damaraland basis; Madisa lunch out of total, 156,200; sources split back to 55, reason in notes) | rescore
+transport-namibia | 8.4 | (r7) answer ~90 words led by transport prices; driving basics paragraph; flights: Eros-Ondangwa times, fare or gap, light-aircraft bags, FlyNamibia regional routes worded as plan; Namib Trails season dates + Hilux year; journeys described; Go2 Windhoek-Etosha row; cut "how most visitors"
+solo-female-travel-namibia | 8.6 PASS | (r9) polish: NAD 58,300 assumes a matched twin share (supplement on request, same-sex share?); camping tour airport shuttle; Deadvlei 2x4 parking + shuttle; what you see; repeats; visa line scope
