@@ -126,3 +126,4 @@ health-and-safety-namibia | 8.8 PASS | (last, after yellow-fever line) final; co
 namibia-trip-cost | 8.7 PASS | (last, after airport v2) final; coordinator: packed-lunch days 4/6/8/9; Condor direct flight (no fare). Open: unrounded subtotal table, hotelBases hotels arrays, intro, fuel "plus a little", taxi NAD 60 estimate
 entry-namibia | 8.8 PASS | (last, after yellow-fever FAQ) final. Open: cash FAQ yes/no, African passport fee NAD 1,200/600, cruise NAD 300/day, neighbours' visas (KAZA), Mata-Mata conditions
 transport-namibia | 8.8 PASS | (r8) final. Open: coast shuttle/Intercape fares from own pages; FlyNamibia Safari 2027 dates; whole-cab NAD 60 (4 x regulated NAD 15) practice unsourced; dense S3/S5; OSRM legs in source
+fish-river-canyon | fix r6 applied (full gate rule; rim late afternoon / after sunrise; FRL for canyon sunset; Amarula cheesecake; health rule from ministry sheet; FRL DBB per chalet; Day 3 7.5 h; OSM note) | rescore r7
