@@ -104,3 +104,4 @@ namibia-10-days | 8.7 PASS | (r3) polish: flight line present tense -> past as t
 namibia-14-days | 8.6 PASS | (r3) polish: what-to-book section; day 14 excess wording (only if damaged, T&C cl. 7); zero-excess mention; day 3 dawn plan; Big Daddy; Sandwich Harbour sights; malaria to day 7; SADC in answer; flight range; kapana gap; transport row 14-day leg wrong; Heinitzburg split nights
 first-trip-namibia | sweep polish applied (hotel names out, jetty, Condor direct flight, tour row meals, stale notes trimmed) | last score
 solo-female-travel-namibia | sweep polish applied (twin share + supplement, airport transfers, Deadvlei shuttle, repeats, visa scope; 45 sources) | last score
+namibia-10-days | sweep polish applied (flight past tense, shuttle wording, Day 2/6 road numbers, season line) | last score
