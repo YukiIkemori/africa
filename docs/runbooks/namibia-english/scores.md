@@ -115,3 +115,4 @@ sossusvlei | 8.7 PASS | (r6, last score after sweep) final. Cross-guide: where-t
 first-trip-namibia | 8.0 CAP | (r7, last score after sweep) BOOKING-CRITICAL: yellow fever "only if you arrive from" omits the passport rule (citizens of YF countries, whichever route); NWR lodge pre-sunrise on guided drive NAD 750; flight sentence placement; comfort Swakopmund rate
 solo-female-travel-namibia | 8.6 PASS | (r10, last score after sweep) final; coordinator fixed cost note (2,270 + 450 = 2,720) and Sesriem drive scope. Open: own-room tour price unpublished, flight line, deferrals
 entry-namibia, health-and-safety-namibia | coordinator yellow-fever fix (passport rule added to FAQ / health line) | last score
+self-drive-namibia | 8.8 PASS | (r7, last score after sweep) final; coordinator: cut "(94.6 litres exactly)", rains November-April vs 4x4 October-April
