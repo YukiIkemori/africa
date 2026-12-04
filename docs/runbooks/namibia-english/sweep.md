@@ -16,3 +16,4 @@
 - Ruling: Hobas to main viewpoint 'about 10 km' (ministry fact sheet). shared-facts round-3 row still lists Gondwana slackpacking trails: discontinued (gondwana-collection.com/home/canyon-klipspringer-trail); check other guides.
 - first-trip names Sossus Dune Lodge and Madisa (rules 9/14: first-trip names no hotel) -> cut in sweep; entry-namibia 'direct flight from Europe' vs first-trip SAA only -> check.
 - swakopmund day 4 bullet: split Etosha road (B2 to Karibib, C33) from Damaraland road (C34 past the Zeila, Cape Cross, then C35); faqs[2] Mola Mola Sandwich Harbour line.
+- shared-facts line 105 solo self-drive figures stale (now ~2,000 km, diesel ~NAD 4,500, total NAD 55,300 with own rooms).
