@@ -12,3 +12,4 @@
 - Swakopmund jetty: not "the long wooden jetty" (Gondwana blog: iron-and-concrete jetty from 1912) — told the 10-days and 14-days fixers.
 - Swakopmund Guesthouse: "five-minute walk" no longer on its site ("within walking distance"): fix where-to-stay-namibia and shared-hotels.md.
 - Asco shuttle hours: FAQ says 07:30-16:00, services page and register 07:30-15:30 (kept 15:30).
+- where-to-stay-namibia table: 'Sossus Dune Lodge NAD 3,180 room only' is wrong (NWR rack: NAD 4,030 pp sharing DBB Jan-Jun, 7,000 Jul-Oct; 3,180 is Onkoshi). Fix in sweep.

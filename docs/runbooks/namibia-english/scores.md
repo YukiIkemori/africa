@@ -83,3 +83,4 @@ food-namibia | 8.6 PASS | (r5) polish: lodge dinners section + bobotie; FMD once
 first-trip-namibia | fix r5 applied (trip-cost 3 levels table, airport v2, flights, entry split, rollovers) | rescore r6
 swakopmund | fix r4 finished (where-to-sleep 4 paras, Turnstone pickup, Levo, jetty, Alter Action, oxtail potjie) | rescore r5
 windhoek | fix r4 applied (airport v2, one-tier budget NAD 21,500 for two, where-to-sleep, advisories once) | rescore r5
+sossusvlei | fix r4 applied (dune morning timed to gate, camper total 7,100, shuttles, C19 B&B, booking channel) | rescore r5
