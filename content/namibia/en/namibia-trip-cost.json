@@ -159,7 +159,7 @@
     {
       "title": "The flight from Frankfurt, and the totals in euros",
       "paragraphs": [
-        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, at the start of the season these budgets price, and from EUR 1,795 (about NAD 34,000) for May 2027. Condor flies direct from Frankfurt to Windhoek three times a week from the end of June 2027, out on Tuesdays, Thursdays and Saturdays and back the next day; no Condor fare was published when these budgets were made. With the July fare, the ten days come to about NAD 70,450 per person on a budget, NAD 86,000 at mid-range and NAD 103,000 at comfort level.",
+        "A return economy ticket from Frankfurt to Windhoek on South African Airways, connecting in Johannesburg, was advertised from EUR 1,693 (about NAD 32,000) for travel between 28 June and 28 July 2027, at the start of the season these budgets price, and from EUR 1,795 (about NAD 34,000) for May 2027. Condor flies direct from Frankfurt to Windhoek three times a week from the end of June 2027, out on Tuesdays, Thursdays and Saturdays and back the next day; Condor's fares are not priced here. With the July fare, the ten days come to about NAD 70,450 per person on a budget, NAD 86,000 at mid-range and NAD 103,000 at comfort level.",
         "At the European Central Bank's rate of 1 December 2026, ZAR 18.9137 to the euro (the Namibian dollar is pegged to the rand at par), the mid-range trip on the ground, NAD 54,000 per person, is about EUR 2,850."
       ],
       "asOf": "2026-12-01"
@@ -439,7 +439,8 @@
       "Flight line: South African Airways fare pages only; Lufthansa, Condor, Eurowings, Discover and Edelweiss pages were behind bot walls; Qatar, KLM, Air France, Emirates and Turkish did not load. The fare window (28 Jun-28 Jul 2027) overlaps only the start of the model season; the text says so.",
       "The January-June figure: rooms 44,436 (Heinitzburg 11,232, Sossusvlei Lodge 11,620, Delight 8,424, Okaukuejo 8,840, Namutoni 4,320), car 20,700; total (98,202 - 6,920 - 2,000) x 1.1 = 98,210.",
       "Sweep (4 Dec): airport sentence to EDITION DECISION v2 reader wording.",
-      "Coordinator 2026-12-04 after last score (8.7): packed-lunch days corrected to day 4, 6, 8 and 9 (table and namibia-10-days have lodge lunches on days 2 and 3); Condor direct flight added from its newsroom (as first-trip), no fare."
+      "Coordinator 2026-12-04 after last score (8.7): packed-lunch days corrected to day 4, 6, 8 and 9 (table and namibia-10-days have lodge lunches on days 2 and 3); Condor direct flight added from its newsroom (as first-trip), no fare.",
+      "Coordinator 2026-12-04 (final check): Condor clause no longer claims no fare was published (its newsroom says tickets are on sale)."
     ]
   }
 }

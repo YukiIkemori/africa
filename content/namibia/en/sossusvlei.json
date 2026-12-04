@@ -56,7 +56,7 @@
    "asOf": "2026-12-01",
    "paragraphs": [
     "The park gate at Sesriem opens at sunrise and closes at sunset: the park regulations make it an offence to cross the park boundary between sunset and sunrise, so the opening time moves by more than an hour and a half through the year (the clock times are in the dune-morning plan above). Sesriem Campsite lies inside the gate, so campers skip the queue there, but the same regulations forbid leaving a rest camp before sunrise: they set off at sunrise too.",
-    "Sossusvlei, like Etosha, charges the national park fee in force since 1 April 2026: NAD 280 per person aged 16 and over for nationals of countries outside the Southern African Development Community (SADC) (a NAD 140 park entrance fee plus a NAD 140 conservation fee), NAD 180 for ages 9 to 15, nothing for children aged 8 and under, plus NAD 60 for a car with 10 seats or fewer. If you sleep outside the park, you pay it each time you enter. SADC nationals pay NAD 180 (adults) and NAD 100 (ages 9-15); Namibian citizens NAD 60 (adults), children free. Pay at the Sesriem gate. All prices are in Namibian dollars (NAD); the South African rand (ZAR) is accepted at par.",
+    "Sossusvlei, like Etosha, charges the national park fee in force since 1 April 2026: NAD 280 per person aged 16 and over for nationals of countries outside the Southern African Development Community (SADC), a NAD 140 park entrance fee plus a NAD 140 conservation fee, NAD 180 for ages 9 to 15, nothing for children aged 8 and under, plus NAD 60 for a car with 10 seats or fewer. If you sleep outside the park, you pay it each time you enter. SADC nationals pay NAD 180 (adults) and NAD 100 (ages 9-15); Namibian citizens NAD 60 (adults), children free. Pay at the Sesriem gate. All prices are in Namibian dollars (NAD); the South African rand (ZAR) is accepted at par.",
     "Sesriem is about 340 km from Windhoek by road, much of it on gravel: about 4 to 5 hours of driving within the hire companies' 80 km/h gravel limit, most of a day with stops, so leave in the morning. Plan the drive for daylight: after dark, wildlife and livestock wander onto the unlit roads. Sesriem has a filling station and a shop at the NWR campsite; fill up there before the dune morning. The [self-drive guide](namibia/self-drive-namibia) covers car hire and gravel driving. Without a car, the Go2 Tourism Shuttle runs from Windhoek to Sesriem via Namib Desert Lodge for NAD 850 per person one way (Gondwana's transfer list, valid 1 November 2026 to 31 October 2027)."
    ]
   },
@@ -149,6 +149,105 @@
  ],
  "publishedAt": "2026-12-01",
  "modifiedAt": "2026-12-04",
+ "photos": [
+  "sossusvlei-1",
+  "sossusvlei-2",
+  "sossusvlei-3",
+  "sossusvlei-4",
+  "sossusvlei-5"
+ ],
+ "food": [
+  {
+   "name": "Bobotie",
+   "description": "Spiced, curried mince baked under a savoury egg custard, the Cape Malay dish that kitchens across southern Africa make their own; in Namibia it is often made with game.",
+   "whereToLook": "Joe's Beerhouse, 160 Nelson Mandela Avenue, Windhoek: Namibian bobotie of curried game mince with a rice timbale, NAD 195.",
+   "mealPlan": "Dinner in Windhoek the night before the drive south."
+  },
+  {
+   "name": "Braai: boerewors and lamb chops",
+   "description": "Namibia's barbecue over wood coals: coiled boerewors sausage spiced with coriander, chops and maize porridge (pap) with a tomato-and-onion relish on the side.",
+   "whereToLook": "NWR's prepaid braai dinner at Sesriem (NAD 400 per person), or your own fire at Sesriem Campsite with meat bought in Windhoek.",
+   "mealPlan": "The second evening, after the dune morning and a rest."
+  },
+  {
+   "name": "Grills and stir-fries at the lodge buffet",
+   "description": "Meat grilled and stir-fries tossed to order at a cooking station, with salads, side dishes, desserts and cheeses around them.",
+   "whereToLook": "The dinner buffet at Sossusvlei Lodge, on the terrace above its floodlit waterhole; it is included in the lodge's and Desert Quiver Camp's dinner, bed and breakfast rates.",
+   "mealPlan": "Dinner on either night if you sleep at the gate."
+  },
+  {
+   "name": "Apple cake at Solitaire",
+   "description": "A deep apple cake sold by the slice at Moose McGregor's Desert Bakery, at the filling station of Solitaire, the roadside stop where the C19 from Sesriem meets the C14 to Walvis Bay. It publishes no prices.",
+   "whereToLook": "Solitaire, about 80 km north of Sesriem on the road to Swakopmund.",
+   "mealPlan": "Mid-morning on the day you drive north."
+  }
+ ],
+ "foodSection": 6,
+ "stayProfile": "nature",
+ "hotelBases": [
+  {
+   "name": "Sesriem, at the park gate",
+   "address": "Sesriem, Namib-Naukluft Park, Namibia",
+   "note": "The shortest drive to the dunes: NWR's Sossus Dune Lodge inside the gate, Sossusvlei Lodge beside it and Desert Quiver Camp 5 km away. Campers book NWR's Sesriem Campsite, also inside the gate (NAD 670 per person a night).",
+   "hotels": [
+    {
+     "name": "Desert Quiver Camp",
+     "address": "C27/D826, Sesriem, Namibia",
+     "band": "budget",
+     "note": "Self-catering units 5 km from the gate, with dinner and breakfast at Sossusvlei Lodge.",
+     "rate": "NAD 2,250 per person sharing with dinner and breakfast, January to June 2027; NAD 2,385 from July to November 2027 (room only NAD 1,590 / 1,725)."
+    },
+    {
+     "name": "Sossusvlei Lodge",
+     "address": "C27, Sesriem, Namibia",
+     "band": "mid",
+     "note": "A large lodge just outside the gate, with a floodlit waterhole, buffet dinners and an activity desk for balloons and guided drives.",
+     "rate": "NAD 2,725 per person sharing, dinner, bed and breakfast, in December 2026; NAD 2,905 from January to June 2027; NAD 3,905 from July to November 2027."
+    },
+    {
+     "name": "Sossus Dune Lodge",
+     "address": "Sesriem, Namib-Naukluft Park, Namibia",
+     "band": "upper",
+     "note": "NWR's chalets inside the park, with dinner and breakfast included.",
+     "rate": "NAD 4,030 per person sharing, dinner, bed and breakfast, to June 2027; NAD 7,000 from July to October 2027."
+    }
+   ]
+  },
+  {
+   "name": "C19, 60 km north of Sesriem",
+   "address": "C19, 60 km north of Sesriem, Namibia",
+   "note": "Quieter lodges on a private reserve, about an hour's drive from the gate or with their own guided dune mornings.",
+   "hotels": [
+    {
+     "name": "Namib Desert Camping2Go",
+     "address": "C19, 60 km north of Sesriem, Namibia",
+     "band": "budget",
+     "note": "Gondwana's eight self-catering safari tents with four beds, an en-suite shower and an outdoor kitchen.",
+     "rate": "NAD 1,150 per person sharing, self-catering, as quoted in December 2026."
+    },
+    {
+     "name": "Namib Desert Lodge",
+     "address": "C19, 60 km north of Sesriem, Namibia",
+     "band": "mid",
+     "note": "Gondwana's 66-room lodge below fossil dunes, with two pools, a waterhole and a guided Sossusvlei excursion.",
+     "rate": "NAD 2,542 per person sharing, bed and breakfast, as quoted in December 2026; dinner extra."
+    },
+    {
+     "name": "The Desert Grace",
+     "address": "C19, 60 km north of Sesriem, Namibia",
+     "band": "upper",
+     "note": "Gondwana's upmarket lodge a few kilometres from Namib Desert Lodge, with the same guided excursions.",
+     "rate": "NAD 5,930 per person sharing, bed and breakfast, as quoted in December 2026; dinner extra."
+    }
+   ]
+  }
+ ],
+ "staySection": 5,
+ "stayText": "For the dune morning, sleep at Sesriem: {places}, from self-catering units to NWR's chalets inside the park; campers book Sesriem Campsite, and the C19 lodges trade the early start for space.",
+ "coordinates": [
+  15.29236,
+  -24.73947
+ ],
  "sources": [
   {
    "label": "Ministry of Environment, Forestry and Tourism · Public notice: Sossusvlei shuttle services and Deadvlei access (14 April 2026)",
@@ -388,106 +487,8 @@
    "Day 2 late afternoon is Sossusvlei Lodge's sundowner drive on its private reserve (NAD 500 pp sharing), outside the park, so the two-entry budget stands; it is optional and outside the all-in total.",
    "Food box (round 3): every dish tied to a named place on the route - bobotie and gemsbok-cucumber cheesecake at Namib Desert Lodge (Gondwana food blog, 2013; dated, menus may have changed), NWR braai NAD 400 (meal rates), Sossusvlei Lodge picnic breakfast and NAD 150 lunch pack (lodge pages), apple cake at Moose McGregor's Desert Bakery, Solitaire (Getaway 2013, as food-namibia). Potjiekos, gemsbok steak and biltong dropped: no menu or shop on the route names them.",
    "Fix round 4 (2026-12-04, blind 8.3): retitled to 'the dune morning' and rebuilt section 2 as a timed gate-opener morning (USNO sunrise 06:00 / 07:41 + 45 and 60 km at 60 km/h; arithmetic, not a timetable); Dune 45 no longer promised at sunrise. Section 3 'only two kinds' rewritten: MEFT concession + registered lodge guides, NWR's own shuttle stated separately (rack rates 2026-2027). Sossusvlei Lodge excursion now says what it is and that the park fee is included (activities page). Answer gives the booking channel (NWR: booking system unavailable, email reservations@nwr.com.na on its resort pages) and the all-in range. Camper budget: 2,680 (4 x 670) + 1,400 dinners + 1,060 lunch packs + 620 entry + 360 NWR shuttle (4 x 180 replaced by 2 x 180) + 350 diesel = 6,470, +10% = 7,117, about 7,100 (was 7,300 with the concession shuttle). Food: picnic and the 2013 Gondwana blog dishes (bobotie and gemsbok-cucumber cheesecake at Namib Desert Lodge) replaced by current menus: Joe's Beerhouse bobotie NAD 195, NWR braai NAD 400 (meal-rate letter 23 Sep 2026, scanned, read as image), Sossusvlei Lodge buffet (restaurant page); apple cake kept as food-namibia. Picnic breakfast and NWR breakfast pack NAD 165 moved into the morning plan. Climb times and 2x4 parking facilities: one gap sentence (no official page; Gondwana blog gives none). Gondwana C19 rates show no season on the lodge pages (booking engine is script-only): 'as quoted in December 2026', B&B with dinner extra.",
-   "Fix round 5 (2026-12-04, blind 8.6): Elim Dune sunset only for guests inside the gate (NWR Sesriem Campsite 'Sunset Drive to Elim Dune'; NWR Sossus Dune Lodge page 'stay until after sunset'); guests outside the park come down before sunset and are through the gate before it closes (park regulations), with Sossusvlei Lodge's sundowner drive on its reserve for the sunset; Day 1 offers the one-entry option (canyon on the way out). Camper budget now includes 4 NWR breakfast packs at NAD 165 (meal-rate letter 23 Sep 2026, re-read): 2,680 + 1,400 + 660 + 1,060 + 620 + 360 + 350 = 7,130, +10% = 7,843, about 7,800 (answer, s7, FAQ). Dune heights: NWR park page re-read, 'up to 325 m when measured from the base' (no dune named); Big Daddy now 'one of the highest dunes around the pans' as in namibia-10-days, Gondwana's 'estimated up to 380 m' dropped from the text. Shuttle operator: MEFT notice of 14 April 2026 re-read (scanned PDF): 'Grow Namibia trading as About Adelt Sossusvlei Management', unchanged; Namibian.org names the concession holder 'About Africa Co.' and quotes the notice's name."
+   "Fix round 5 (2026-12-04, blind 8.6): Elim Dune sunset only for guests inside the gate (NWR Sesriem Campsite 'Sunset Drive to Elim Dune'; NWR Sossus Dune Lodge page 'stay until after sunset'); guests outside the park come down before sunset and are through the gate before it closes (park regulations), with Sossusvlei Lodge's sundowner drive on its reserve for the sunset; Day 1 offers the one-entry option (canyon on the way out). Camper budget now includes 4 NWR breakfast packs at NAD 165 (meal-rate letter 23 Sep 2026, re-read): 2,680 + 1,400 + 660 + 1,060 + 620 + 360 + 350 = 7,130, +10% = 7,843, about 7,800 (answer, s7, FAQ). Dune heights: NWR park page re-read, 'up to 325 m when measured from the base' (no dune named); Big Daddy now 'one of the highest dunes around the pans' as in namibia-10-days, Gondwana's 'estimated up to 380 m' dropped from the text. Shuttle operator: MEFT notice of 14 April 2026 re-read (scanned PDF): 'Grow Namibia trading as About Adelt Sossusvlei Management', unchanged; Namibian.org names the concession holder 'About Africa Co.' and quotes the notice's name.",
+   "Coordinator 2026-12-04 (final check): bracket punctuation."
   ]
- },
- "photos": [
-  "sossusvlei-1",
-  "sossusvlei-2",
-  "sossusvlei-3",
-  "sossusvlei-4",
-  "sossusvlei-5"
- ],
- "food": [
-  {
-   "name": "Bobotie",
-   "description": "Spiced, curried mince baked under a savoury egg custard, the Cape Malay dish that kitchens across southern Africa make their own; in Namibia it is often made with game.",
-   "whereToLook": "Joe's Beerhouse, 160 Nelson Mandela Avenue, Windhoek: Namibian bobotie of curried game mince with a rice timbale, NAD 195.",
-   "mealPlan": "Dinner in Windhoek the night before the drive south."
-  },
-  {
-   "name": "Braai: boerewors and lamb chops",
-   "description": "Namibia's barbecue over wood coals: coiled boerewors sausage spiced with coriander, chops and maize porridge (pap) with a tomato-and-onion relish on the side.",
-   "whereToLook": "NWR's prepaid braai dinner at Sesriem (NAD 400 per person), or your own fire at Sesriem Campsite with meat bought in Windhoek.",
-   "mealPlan": "The second evening, after the dune morning and a rest."
-  },
-  {
-   "name": "Grills and stir-fries at the lodge buffet",
-   "description": "Meat grilled and stir-fries tossed to order at a cooking station, with salads, side dishes, desserts and cheeses around them.",
-   "whereToLook": "The dinner buffet at Sossusvlei Lodge, on the terrace above its floodlit waterhole; it is included in the lodge's and Desert Quiver Camp's dinner, bed and breakfast rates.",
-   "mealPlan": "Dinner on either night if you sleep at the gate."
-  },
-  {
-   "name": "Apple cake at Solitaire",
-   "description": "A deep apple cake sold by the slice at Moose McGregor's Desert Bakery, at the filling station of Solitaire, the roadside stop where the C19 from Sesriem meets the C14 to Walvis Bay. It publishes no prices.",
-   "whereToLook": "Solitaire, about 80 km north of Sesriem on the road to Swakopmund.",
-   "mealPlan": "Mid-morning on the day you drive north."
-  }
- ],
- "foodSection": 6,
- "stayProfile": "nature",
- "hotelBases": [
-  {
-   "name": "Sesriem, at the park gate",
-   "address": "Sesriem, Namib-Naukluft Park, Namibia",
-   "note": "The shortest drive to the dunes: NWR's Sossus Dune Lodge inside the gate, Sossusvlei Lodge beside it and Desert Quiver Camp 5 km away. Campers book NWR's Sesriem Campsite, also inside the gate (NAD 670 per person a night).",
-   "hotels": [
-    {
-     "name": "Desert Quiver Camp",
-     "address": "C27/D826, Sesriem, Namibia",
-     "band": "budget",
-     "note": "Self-catering units 5 km from the gate, with dinner and breakfast at Sossusvlei Lodge.",
-     "rate": "NAD 2,250 per person sharing with dinner and breakfast, January to June 2027; NAD 2,385 from July to November 2027 (room only NAD 1,590 / 1,725)."
-    },
-    {
-     "name": "Sossusvlei Lodge",
-     "address": "C27, Sesriem, Namibia",
-     "band": "mid",
-     "note": "A large lodge just outside the gate, with a floodlit waterhole, buffet dinners and an activity desk for balloons and guided drives.",
-     "rate": "NAD 2,725 per person sharing, dinner, bed and breakfast, in December 2026; NAD 2,905 from January to June 2027; NAD 3,905 from July to November 2027."
-    },
-    {
-     "name": "Sossus Dune Lodge",
-     "address": "Sesriem, Namib-Naukluft Park, Namibia",
-     "band": "upper",
-     "note": "NWR's chalets inside the park, with dinner and breakfast included.",
-     "rate": "NAD 4,030 per person sharing, dinner, bed and breakfast, to June 2027; NAD 7,000 from July to October 2027."
-    }
-   ]
-  },
-  {
-   "name": "C19, 60 km north of Sesriem",
-   "address": "C19, 60 km north of Sesriem, Namibia",
-   "note": "Quieter lodges on a private reserve, about an hour's drive from the gate or with their own guided dune mornings.",
-   "hotels": [
-    {
-     "name": "Namib Desert Camping2Go",
-     "address": "C19, 60 km north of Sesriem, Namibia",
-     "band": "budget",
-     "note": "Gondwana's eight self-catering safari tents with four beds, an en-suite shower and an outdoor kitchen.",
-     "rate": "NAD 1,150 per person sharing, self-catering, as quoted in December 2026."
-    },
-    {
-     "name": "Namib Desert Lodge",
-     "address": "C19, 60 km north of Sesriem, Namibia",
-     "band": "mid",
-     "note": "Gondwana's 66-room lodge below fossil dunes, with two pools, a waterhole and a guided Sossusvlei excursion.",
-     "rate": "NAD 2,542 per person sharing, bed and breakfast, as quoted in December 2026; dinner extra."
-    },
-    {
-     "name": "The Desert Grace",
-     "address": "C19, 60 km north of Sesriem, Namibia",
-     "band": "upper",
-     "note": "Gondwana's upmarket lodge a few kilometres from Namib Desert Lodge, with the same guided excursions.",
-     "rate": "NAD 5,930 per person sharing, bed and breakfast, as quoted in December 2026; dinner extra."
-    }
-   ]
-  }
- ],
- "staySection": 5,
- "stayText": "For the dune morning, sleep at Sesriem: {places}, from self-catering units to NWR's chalets inside the park; campers book Sesriem Campsite, and the C19 lodges trade the early start for space.",
- "coordinates": [
-  15.29236,
-  -24.73947
- ]
+ }
 }

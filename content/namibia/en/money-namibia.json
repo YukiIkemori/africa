@@ -62,7 +62,7 @@
    "title": "Arriving: the first day's money",
    "asOf": "2026-12-04",
    "paragraphs": [
-    "Hosea Kutako International Airport has a bureau de change in the terminal: change enough there for the first fuel stop. MTC's airport shop, open daily from 04:00 to 22:00, sells SIM cards and eSIMs, so you can be online before you collect the hire car. The first day is only the 45 km drive into Windhoek, about 40 minutes on the B6, in daylight. In town, draw the first cash at a machine inside a mall: FNB has an ATM at Maerua Mall, on the corner of Jan Jonker and Centaurus Road, where MTC also has a shop on the upper level."
+    "Hosea Kutako International Airport has a bureau de change in the terminal: change enough there for the first fuel stop. MTC's airport shop, open daily from 04:00 to 22:00, sells SIM cards and eSIMs, so you can be online before you collect the hire car. The first day is only the 45 km drive into Windhoek, about 40 minutes on the B6, in daylight. In town, draw the first cash at a bank machine inside a shopping centre; Maerua Mall, on the corner of Jan Jonker and Centaurus Road, also has an MTC shop on the upper level."
    ]
   },
   {
@@ -354,12 +354,6 @@
    "checkedOn": "2026-12-04"
   },
   {
-   "label": "FNB Namibia · ATM locator",
-   "url": "https://www.fnbnamibia.com.na/locator/",
-   "supports": "FNB ATM at Maerua Mall, Shop 35A, Maerua Mall Shopping Complex, Windhoek.",
-   "checkedOn": "2026-12-04"
-  },
-  {
    "label": "Maerua Mall",
    "url": "https://www.maeruamall.com/",
    "supports": "Corner of Jan Jonker and Centaurus Road, Windhoek.",
@@ -390,7 +384,8 @@
    "Fix round 5 (2026-12-04): fuel-attendant and car-guard amounts removed. The NAD 5 and NAD 5-10 figures were Expert Africa's, whose filling-station sentence names South Africa; namibian.org's tipping page (Gondwana, October 2026, re-read 2026-12-04) gives no attendant amount ('a small tip is appreciated') and for car guards only 'a few Namibia Dollars for a short stop, or somewhat more after a longer stay', which the copy follows (table row, tipping paragraph, FAQ). Personal Africa's notes (re-read) name neither. The cash-table row of about NAD 300 is now worded as an allowance, not a rate; total unchanged at about NAD 7,440. Expert Africa source dropped (nothing else used it). self-drive-namibia dropped the same figure in its fix round 6.",
    "Fix round 6 (2026-12-04, score r6 8.4): answer and duration lead with namibia-trip-cost's per-day figures copied exactly (about NAD 3,800 / 5,400 / 7,100 per person a day, two sharing, July-October 2027). New section 'What a day in Namibia costs' with everyday prices from menus re-read 2026-12-04 (Café Anton lunch and beverage PDFs uploaded January 2025; Joe's and Leo's online menus, undated, read December 2026; The Tug drinks PDF created July 2026; NWR meal letter 23 Sep 2026; Deadvlei shuttle NAD 260 as reported by namibian.org, April 2026). No supermarket price: no shop page is cited in the edition. Cash table: guide-tip row at Personal Africa's grid (re-read): 'Local Safari Guides at camps/lodges NAD 300 per person per day' for the Etosha night drive and 'Guides for City Sightseeing (Half Day) NAD 200' applied to the 4-5 hour Living Desert tour (closest stated rate); 2 x (300 + 200) = 1,000; total 5,000 + 1,240 + 1,000 + 900 + 300 = 8,440. Attendant/car-guard row keeps about NAD 300 without 'allowance' (namibian.org gives no amount; coordinator kept the row). Farm-stall sentence cut (no sourced figure). Research narrative cut (debit-at-pump, HKIA ATM list, NWR drive guideline; NTB name out of the table cell). New 'Arriving: the first day's money' paragraph: HKIA bureau (airports.com.na), MTC airport store open daily 04:00-22:00 on MTC's 2026 Windhoek store list (replaces the January 2024 Windhoek Express report, source dropped), FNB ATM at Maerua Mall Shop 35A (FNB ATM locator). FAQ on the daily cost added.",
    "Coordinator 2026-12-04: the 'about 300' row for attendant and car-guard tips removed (no Namibian source gives an amount; no estimated prices); cash total 5,000 + 1,240 + 1,000 + 900 = 8,140; the answer says small change for attendants and car guards.",
-   "Coordinator 2026-12-04 after r7 (8.7): 'its fuel' (the budget level is a petrol Corolla Cross in trip-cost); diesel row labelled as the mid-range Hilux."
+   "Coordinator 2026-12-04 after r7 (8.7): 'its fuel' (the budget level is a petrol Corolla Cross in trip-cost); diesel row labelled as the mid-range Hilux.",
+   "Coordinator 2026-12-04: FNB's ATM locator URL returns 404 at handover (link check), so the named FNB ATM is cut and the source dropped; the advice stays general (a bank machine inside a shopping centre), with Maerua Mall's MTC shop from MTC's store list."
   ]
  }
 }
