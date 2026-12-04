@@ -135,7 +135,7 @@
   "name": "Hosea Kutako International Airport",
   "address": "Hosea Kutako International Airport, Windhoek, Namibia",
   "mode": "gateway",
-  "onward": "Collect a hire car in Windhoek and drive about 640 km south to Hobas, or enter by road from South Africa at Noordoewer, about 165 km away."
+  "onward": "Collect the hire car at Hosea Kutako airport on arrival and return it there before the flight home. Hobas is about 680 km south of the airport by road, about seven and a half hours, so spend the first night in Windhoek, 45 km away; or enter by road from South Africa at Noordoewer, about 165 km from Hobas."
  },
  "related": [
   "sossusvlei",
@@ -335,6 +335,12 @@
    "checkedOn": "2026-12-04"
   },
   {
+   "label": "OSRM car routing on OpenStreetMap data · Hosea Kutako airport to Hobas",
+   "url": "https://router.project-osrm.org/route/v1/driving/17.4709,-22.4799;17.71596,-27.61891?overview=false",
+   "supports": "Hosea Kutako International Airport (terminal) to Hobas 678 km, about 7.5 hours, by the B6 into Windhoek, then the B1 south, the C12 and the C37.",
+   "checkedOn": "2026-12-04"
+  },
+  {
    "label": "Gondwana Collection · Canyon Klipspringer Camps and Fish River Canyon Trails discontinued",
    "url": "https://www.gondwana-collection.com/home/canyon-klipspringer-trail",
    "supports": "The Canyon Klipspringer Camps have been discontinued until further notice, and Gondwana's multi-day Fish River Canyon Hikes that used them have been cancelled.",
@@ -398,7 +404,8 @@
    "Budget: Hobas unit called 'room' throughout (NWR's rack rate category is 'bush chalet'; NWR's lodge page says six en-suite rooms). Park fee counted at Hobas and again at /Ai-/Ais as a precaution. Fish River Lodge 8,184 / 2 = about 4,090 per person sharing.",
    "Food (round 3): braai NWR NAD 400 (meal rates); oryx sosatie at Canyon Roadhouse and vetkoek at Canyon Village (Gondwana food blog 2013); oryx steak at Kalahari Anib Lodge labelled as a B1 stop (2016 blog). Amarula cheesecake dropped as not a local dish; no other sourced local dish at a canyon place was found, so the box has four dishes. Current menus are not online.",
    "Fix round 4 (2026-12-04, scorer 8.3): answer box rewritten as the plan (Hobas then /Ai-/Ais, NWR email, NAD 11,600 / 13,200 for two); park fee one rule (budget it at each gate, Hobas and /Ai-/Ais), precaution narration removed; Hobas-main viewpoint now 'about 12 km' (OSRM 12.3 km from the park gate; shared-facts still says 'about 10 km' after the ministry fact sheet and Rough Guides); Hell's Corner = river bend between the main and Hiker's viewpoints (Lonely Planet; ministry: one of the two most popular views); Sulphur Springs viewpoint 6 km track, 4WD only (Rough Guides; OSM ways tagged 4wd_only, about 7 km), FAQ 4 and night 2 updated; permit paragraph split, 'with fewer than three' now ComeHike (no dated 2027 trip; 2026 date removed) and Fish River Lodge's two-night Rim to River Hike (about 27 km by its stage distances, no price published); Gondwana's Fish River Canyon Trails removed: Gondwana's page says they and the Klipspringer camps are discontinued; 'A day on the trail' paragraph from the ministry fact sheet and precautions sheet; food box: braai item described from Gondwana's braai blog (no 'sheep farms' claim; NWR's meal sheet does not list braai contents), Kalahari Anib B1 dish replaced by braai and pot bread at Canyon Lodge (Gondwana blog 2013); FAQ 5 answered as a plan (NWR rack rates list no /Ai-/Ais day ticket). info-namibia.com hiking page returned a bot check (not used).",
-   "Coordinator (4 Dec): Hobas-main viewpoint set to the ministry fact sheet's 10 km (official) instead of the OSRM 12 km."
+   "Coordinator (4 Dec): Hobas-main viewpoint set to the ministry fact sheet's 10 km (official) instead of the OSRM 12 km.",
+   "Fix round (2026-12-04): airport.onward now opens with the EDITION DECISION v2 handover (hire car collected at Hosea Kutako on arrival, returned there before the flight home); the distance is recomputed from the airport: OSRM airport terminal-Hobas 678 km, about 7.5 hours (B6, B1, C12, C37), written 'about 680 km' and 'about seven and a half hours' (source added; 39 sources). Windhoek-Hobas 'about 640 km' elsewhere in the guide is unchanged."
   ]
  },
  "photos": [
