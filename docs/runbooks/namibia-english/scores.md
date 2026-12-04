@@ -107,3 +107,4 @@ solo-female-travel-namibia | sweep polish applied (twin share + supplement, airp
 namibia-10-days | sweep polish applied (flight past tense, shuttle wording, Day 2/6 road numbers, season line) | last score
 swakopmund | 8.7 PASS | (r6, last score after sweep) polish not applied except coordinator fix: day-4 road names M63; open: Cape Cross hours, Mondesa/DRC tour, Dune 7, answer "two nights" wording, Go2 both ways
 money-namibia | 8.4 | (r6, last score after tip change) per-day cost section from trip-cost ÷10 + everyday prices from named menus; guide tips row for two guided outings; drop "allowance"; research narrative x3; arrival money paragraph; duration field
+self-drive-namibia | sweep polish applied (security deposit wording, table headers, season dates, gazette fuel price, voice, 4x4 months October-April; petrol kept at about NAD 2,700 as trip-cost) | last score
