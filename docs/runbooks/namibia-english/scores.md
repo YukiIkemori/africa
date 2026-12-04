@@ -93,3 +93,7 @@ windhoek | 8.2 | (r5) duplicate Alte Feste paragraph with olive trivia -> Indepe
 sossusvlei | 8.6 PASS | (r5) polish: Elim Dune sunset vs gate closes at sunset for outside guests; camper budget no breakfasts (+4 NWR packs 165 -> ~7,800); food box local dishes; research lines; Big Daddy height (NWR up to 325 m); lodge choice wider
 fish-river-canyon | 8.7 PASS | (r5) polish: food box 5 dishes; split viewpoints para; /Ai-/Ais drive time; park-fee line; airport.onward v2; FAQ 4 voice
 transport-namibia | restructured r6 (Kenya model; leg-times table; high-season zero-excess rows; Go2 loop; taxis whole cab; flights) | rescore r7
+self-drive-namibia | 8.7 PASS | (r6) polish: Namibia2Go "no deposit" vs "20% at booking"; table header zero excess vs Asco 40,000; Namib Trails season dates; Corolla fuel 2,755 -> ~2,800; fuel price Dec; July gate sheet year; voice x2; park fee per entry vs per day
+windhoek | fix r5 applied (museum paragraph restored; daylight repeats cut; Namibia2Go airport handover; advisories merged; budget ~NAD 24,000 for two; Uhland line) | rescore r6
+namibia-10-days | fix r3 applied (what to book section; Etosha days 7-8 waterholes + 60 km/h; airport v2; food box; Otjikoto cut; 40 sources; total 108,000 unchanged) | rescore r?
+namibia-14-days | fix applied (damaraland basis; Madisa lunch out of total, 156,200; sources split back to 55, reason in notes) | rescore
