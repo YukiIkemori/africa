@@ -131,3 +131,4 @@ money-namibia | fix r6 applied (per-day cost from trip-cost; everyday price tabl
 first-trip-namibia | 8.7 PASS | (r8) final; coordinator: SADC scope (also etosha, 10-days). Open: 4x4 row excess, season paragraph, repeats, rate list, 14-day cost line
 where-to-stay-namibia | fix applied (Sesriem cheapest bed Desert Quiver 3,180; one-night-for-two tables Sossusvlei/Etosha; Windhoek v2; Beyond the loop Fish River; lodge descriptions; inside gate SDL + Sesriem Campsite; NWR child rule; 55 sources) | rescore
 fish-river-canyon | 8.6 PASS | (r7) final; coordinator: SADC scope. Open: answer length, curfew repeated, food box (2013 blog items, Amarula cheesecake), fact-sheet narrative, diesel basis, related link
+money-namibia | 8.7 PASS | (r7) final; coordinator: "its fuel", diesel row = mid-range Hilux. Open: per-day table, first cash in answer, Deadvlei row placement, FAQ wording, N$10 coin
