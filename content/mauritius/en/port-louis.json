@@ -84,7 +84,7 @@
    "paragraphs": [
     "Most visitors sleep on the coast and drive in for the day: the [Grand Baie guide](mauritius/grand-baie-and-the-north) covers the north coast and the [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) the west, about 26 km and 25 km away.",
     "A night by Le Caudan Waterfront suits an early start at the Aapravasi Ghat or an evening at the restaurants, and our [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the beach bases.",
-    "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and the UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district. A night curfew imposed after unrest in October 2026 ended on 19 October; Germany notes that new curfews can be ordered at short notice, and advises staying away from demonstrations."
+    "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and the UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district. Canada draws the wider line: it advises against walking alone after dark anywhere in Mauritius, warns of theft at markets and near street ATMs, and says pickpocketing is more frequent in Port Louis at night; France advises against carrying valuables in town centres in the evening. A night curfew imposed after unrest in October 2026 ended on 19 October; Germany notes that new curfews can be ordered at short notice, and advises staying away from demonstrations and large crowds. Check your own government's advice before you travel."
    ],
    "asOf": "2026-12-01"
   }
@@ -112,7 +112,7 @@
   },
   {
    "q": "Is Port Louis safe for visitors?",
-   "a": "By day, with care: petty crime is common, and pickpockets work the markets. The UK advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district."
+   "a": "By day, with care: petty crime is common, and pickpockets work the markets. The UK advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district, and Canada against walking alone after dark anywhere in Mauritius."
   }
  ],
  "airport": {
@@ -304,10 +304,10 @@
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Airports of Mauritius · Public bus",
-   "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/public-bus",
-   "supports": "Bus route 198 between the airport and Port Louis every 15 minutes, with its journey time.",
-   "checkedOn": "2026-12-01"
+   "label": "Airports of Mauritius · Route 198 timetable",
+   "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
+   "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 71 minutes, about 70 minutes, between the airport and Port Louis).",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Mauritius Tourism Promotion Authority · Getting around",
@@ -330,8 +330,20 @@
   {
    "label": "Auswärtiges Amt · Mauritius travel and security advice",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "The night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations; pickpocketing especially at the markets of Port Louis.",
+   "supports": "The night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations and large crowds; pickpocketing especially at the markets of Port Louis.",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Government of Canada · Mauritius travel advice",
+   "url": "https://travel.gc.ca/destinations/mauritius",
+   "supports": "Take normal security precautions; petty crime such as pickpocketing and bag snatching more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; theft frequent in markets, public beaches, hotel rooms and at or near street ATMs; avoid walking alone after dark; avoid poorly lit and isolated areas.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "France Diplomatie · Maurice, sécurité",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-securite",
+   "supports": "Do not walk, especially at night, in places deserted by the public, or carry valuables in the evening in town centres or outlying districts, to limit the risk of theft; assaults rare but rising since 2025.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "WMO World Weather Information Service · Port Louis",

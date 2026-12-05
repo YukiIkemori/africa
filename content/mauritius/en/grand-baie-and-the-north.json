@@ -55,7 +55,7 @@
    "paragraphs": [
     "The Sir Seewoosagur Ramgoolam Botanic Garden at Pamplemousses, 14 km south of Grand Baie, began as the vegetable garden of the Mon Plaisir estate, which the French governor Mahé de Labourdonnais bought in 1736; Pierre Poivre, appointed intendant in 1767, filled it with spice and exotic plants. Today it covers 33 hectares. Its rectangular pond holds the giant Amazon water lily, Victoria amazonica, whose huge floating leaves have upturned rims; each flower opens in the late afternoon, creamy white and fragrant, and turns pink the next day. Lotus ponds, more than 80 kinds of palm, including the talipot, which flowers once with the largest flower head in the plant kingdom and then dies, and a park of deer and Aldabra giant tortoises fill the rest. Mauritian fruit bats, an endemic species, nest in the trees.",
     "The garden opens every day, public holidays included, from 08:30 to 17:30. Non-Mauritian citizens aged 5 and over without a residence permit pay MUR 300; under-5s go free. Parking is free. Authorised guides charge MUR 50 to 100 per visitor over 12, depending on group size, free for children aged 12 or under, paid directly to the guide after the tour. The garden is sometimes closed for official visits, announced in the press. Allow about two hours, and come at the 08:30 opening, before the heat.",
-    "L'Aventure du Sucre, at Beau Plan, next to the Pamplemousses garden, tells the history of Mauritius through sugar cane. The ticket includes the temporary exhibition and tastings of more than 30 cane products, among them natural brown sugars, rums, vanilla, jams and honeys. It opens Monday to Saturday, public holidays included, from 10:00 to 16:00; last entry is recommended at 15:00, and the ticket office closes at 15:15. Adults pay MUR 1,200 and children aged 6 to 13 MUR 600, and a guided tour costs MUR 300 per person extra, from age 15. A visit takes from 45 minutes to three hours.",
+    "L'Aventure du Sucre, at Beau Plan, next to the Pamplemousses garden, tells the history of Mauritius through sugar cane. The ticket includes the temporary exhibition and tastings of more than 30 cane products, among them natural brown sugars, rums, vanilla, jams and honeys. It opens Monday to Saturday, public holidays included, from 10:00 to 16:00, except 24 to 26 December and 31 December to 2 January, when it is closed; last entry is recommended at 15:00, and the ticket office closes at 15:15. Adults pay MUR 1,200 and children aged 6 to 13 MUR 600, and a guided tour costs MUR 300 per person extra, from age 15. A visit takes from 45 minutes to three hours.",
     "The Château de Labourdonnais, about 6 km from the garden and 10 km from Grand Baie, is a restored mansion on an old sugar estate, built for Christian Wiehe between 1856 and 1859. Around it lie gardens and the Allée des Intendances, an avenue of ancient trees; an underground museum beside the old refinery chimney; an animal park; and tastings of the estate's rums, fruit juices and jellies. The estate opens daily from 09:00 to 17:00, with last admission at 15:45, and closes on 25 December and 1 and 2 January; general access and parking are free. The Classic Tour, a visit of the château at your own pace with the gardens and a tasting (about 1½ hours), costs MUR 750 for adults (12 and over) and MUR 600 for children aged 4 to 12. The full guided tour adds the underground museum, takes about two hours and costs MUR 950 and MUR 800; it leaves at 10:00 and 14:00, Monday to Saturday except public holidays. A tasting on its own (two juices, four fruit jellies and five rums) costs MUR 350, or MUR 250 for children, who get juices and jellies only. The château and the museum are not accessible to wheelchair users."
    ],
    "asOf": "2026-12-01"
@@ -113,7 +113,7 @@
    "paragraphs": [
     "Grand Baie suits those who want restaurants, bars and the boat departures on the doorstep. Pereybère, just up the coast, is smaller, with its own public beach and the restaurant strip within reach. Trou aux Biches and Mont Choisy, to the south-west, have the longest beaches and the sunsets, with resorts along the shore. Our [where-to-stay guide](mauritius/where-to-stay-mauritius) names three hotels in Grand Baie at different prices.",
     "Look for rentals registered with the Mauritius Tourism Authority, and add the EUR 3 tourist fee per guest aged 12 or over per night, collected by the hotel.",
-    "Petty crime is common in Grand Baie, as in Port Louis and Flic en Flac, including pickpocketing and bag snatching. Leave nothing in a parked car or on the beach, keep to lit streets at night, and do not walk alone on the beach after dark."
+    "Petty crime is common in Grand Baie, as in Port Louis and Flic en Flac, including pickpocketing and bag snatching. Leave nothing in a parked car or on the beach, keep to lit streets at night, and do not walk alone after dark, on the beach or in town: Canada advises against walking alone after dark anywhere in Mauritius."
    ],
    "asOf": "2026-12-01"
   }
@@ -141,7 +141,7 @@
   },
   {
    "q": "Is Grand Baie safe?",
-   "a": "Petty crime is the main risk: leave nothing in the car or on the beach, and keep to lit streets at night."
+   "a": "Petty crime is the main risk: leave nothing in the car or on the beach, and keep to lit streets at night, and do not walk alone after dark."
   }
  ],
  "airport": {
@@ -351,10 +351,10 @@
    "checkedOn": "2026-12-01"
   },
   {
-   "label": "Airports of Mauritius · Public bus",
-   "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/public-bus",
-   "supports": "Bus routes 9 (every 10 minutes), 10 (every 20 minutes) and 198 (every 15 minutes) via the airport, journey times and the bus stop in the car park; route 198 to Port Louis Victoria Square in about 70 minutes.",
-   "checkedOn": "2026-12-01"
+   "label": "Airports of Mauritius · Route 198 timetable",
+   "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
+   "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 70 minutes between the airport and Port Louis Victoria Square).",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Metro Express Mauritius · Interactive map",
@@ -407,8 +407,8 @@
   {
    "label": "L'Aventure du Sucre · Practical information",
    "url": "https://aventuredusucre.com/practical-information/",
-   "supports": "Open Monday to Saturday including public holidays, 10:00 to 16:00; last entry recommended 15:00; ticket office closes 15:15; visit of 45 minutes to three hours; ticket includes the temporary exhibition and tastings of over 30 sugarcane products (natural brown sugars, rums, vanilla, jams and honeys); general rates adult MUR 1,200, child (6 to 13) MUR 600; guided tour MUR 300 per person from age 15; at Beau Plan, neighbouring the Pamplemousses garden. By bus: get off at the Beau Plan or Mahogany Shopping Promenade stop, a few minutes' walk from the museum. It neighbours the Pamplemousses Botanical Garden and is about 15 km from Port Louis and Grand Baie; by car, leave the M2 at the Pamplemousses roundabout coming from Grand Baie or Port Louis.",
-   "checkedOn": "2026-12-01"
+   "supports": "Open Monday to Saturday including public holidays, 10:00 to 16:00; closed 24 to 26 December and 31 December to 2 January; last entry recommended 15:00; ticket office closes 15:15; visit of 45 minutes to three hours; ticket includes the temporary exhibition and tastings of over 30 sugarcane products (natural brown sugars, rums, vanilla, jams and honeys); general rates adult MUR 1,200, child (6 to 13) MUR 600; guided tour MUR 300 per person from age 15; at Beau Plan, neighbouring the Pamplemousses garden. By bus: get off at the Beau Plan or Mahogany Shopping Promenade stop, a few minutes' walk from the museum. It neighbours the Pamplemousses Botanical Garden and is about 15 km from Port Louis and Grand Baie; by car, leave the M2 at the Pamplemousses roundabout coming from Grand Baie or Port Louis.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Domaine de Labourdonnais · The estate",
@@ -473,8 +473,8 @@
   {
    "label": "Government of Canada · Mauritius travel advice",
    "url": "https://travel.gc.ca/destinations/mauritius",
-   "supports": "Riptides in some coastal waters; stonefish stings; wearing swimming shoes against reefs, rocks, corals and sea species.",
-   "checkedOn": "2026-12-01"
+   "supports": "Petty crime more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; avoid walking alone after dark; riptides in some coastal waters; stonefish stings; wearing swimming shoes against reefs, rocks, corals and sea species.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Mauritius Meteorological Services · Seasonal outlook",

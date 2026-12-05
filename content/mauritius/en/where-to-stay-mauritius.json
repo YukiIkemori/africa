@@ -6,7 +6,7 @@
   "title": "Where to stay in Mauritius: five coasts and fifteen named stays",
   "description": "Pick a coast first: Flic en Flac, Grand Baie, Le Morne, Belle Mare and Blue Bay compared, with three named stays each, their rates and meal plans.",
   "intro": "Mauritius is small, yet the coast you sleep on decides your evenings: sunsets over the sea in the west, a town of restaurants in the north, a mountain and a kite lagoon in the south-west, a long resort beach in the east and a quiet marine park beside the airport. Choose the coast first, then the stay.",
-  "answer": "For a seven-day trip, book six nights: three at **Flic en Flac** in the west, a beach village of restaurants facing the sunset, then three at **Grand Baie** in the north, and fly out on day 7. **Book first** the small hotels and guest houses, which have six to sixteen rooms, on a rate you can change if your dates fall in the cyclone season, 1 November to 15 May. Rooms for those six nights, with the tourist fee of EUR 3 per night for each guest aged 12 and over, come to about MUR 20,800 for two at budget level, MUR 54,700 at mid-range and MUR 170,100 at the upper picks, at early-December rates. The official airport taxi is MUR 3,000 to Flic en Flac and MUR 3,500 to Grand Baie. For a long resort beach instead of a town, swap Grand Baie for **Belle Mare** in the east; **Blue Bay**, 11 km from the airport, suits a first or last night.",
+  "answer": "For a seven-day trip, book six nights: three at **Flic en Flac** in the west, a beach village of restaurants facing the sunset, then three at **Grand Baie** in the north, and fly out on day 7. **Book first** the small hotels and guest houses, some with only six to sixteen rooms, on a rate you can change if your dates fall in the cyclone season, 1 November to 15 May. Rooms for those six nights, with the tourist fee of EUR 3 per night for each guest aged 12 and over, come to about MUR 20,800 for two at budget level, MUR 54,700 at mid-range and MUR 170,100 at the upper picks, at early-December rates. The official airport taxi is MUR 3,000 to Flic en Flac and MUR 3,500 to Grand Baie. For a long resort beach instead of a town, swap Grand Baie for **Belle Mare** in the east; **Blue Bay**, 11 km from the airport, suits a first or last night.",
   "duration": "Six nights: three in the west, three in the north",
   "base": "Flic en Flac, Grand Baie, Le Morne, Belle Mare and Blue Bay",
   "season": "The cyclone season runs from 1 November to 15 May.",
@@ -116,7 +116,7 @@
     },
     {
       "q": "Is the tourist fee included in these rates?",
-      "a": "No. The fee of EUR 3 per night for each guest aged 12 or over comes on top of the room rate, the LUX* euro rates included: the hotel, guest house or villa collects it and pays it to the Mauritius Revenue Authority."
+      "a": "No. The fee of EUR 3 per night for each guest aged 12 or over comes on top of the room rate: the hotel, guest house or villa collects it and pays it to the Mauritius Revenue Authority. The LUX* euro rates include taxes and fees without naming the tourist fee, so the totals in this guide add it to them too."
     }
   ],
   "airport": {
@@ -145,7 +145,7 @@
     {
       "label": "Veranda Resorts · Veranda Grand Baie",
       "url": "https://www.veranda-resorts.com/en/mauritius-hotel-veranda-grand-baie",
-      "supports": "Page title: four-star all-inclusive hotel; 'situated at the heart of Grand Baie', 'in the midst of the bay', a 25-metre overflowing pool and a beach bar overlooking the Grand Baie lagoon. The page's only street address (Village Labourdonnais, Mapou) is the group's, not the hotel's.",
+      "supports": "Page title: four-star all-inclusive hotel; 'situated at the heart of Grand Baie', 'in the midst of the bay', a 25-metre overflowing pool and a beach bar overlooking the Grand Baie lagoon.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -163,7 +163,7 @@
     {
       "label": "Mr & Mrs Smith · LUX* Grand Baie",
       "url": "https://www.mrandmrssmith.com/luxury-hotels/lux-grand-baie",
-      "supports": "Coastal Road address, on a crescent of sand, rooftop pool bar and beach club, 'Rates include breakfast', and the hotel-supplied cheapest double in the next 60 days, inclusive of taxes and fees, EUR 681. Neither the rate nor the page names the MRA tourist fee.",
+      "supports": "Coastal Road address, on a crescent of sand, rooftop pool bar and beach club, 'Rates include breakfast', and the hotel-supplied cheapest double in the next 60 days, inclusive of taxes and fees, EUR 681.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -175,7 +175,7 @@
     {
       "label": "KAYAK · Les 2 canons",
       "url": "https://www.kayak.com/Flic-en-Flac-Hotels-Les-2-canons.2920841.ksp",
-      "supports": "Klondike Road address, on the beachfront, six rooms, family rooms, pool, some sea views, buffet and à la carte breakfast, on-site restaurant; Deals from, cheapest rate per night for 2 guests, 1 room, nightly with fees ('Total includes estimated local taxes & fees payable on check out'): USD 227 for a deluxe room (stay 8 to 9 December 2026). Every deal row shows no inclusions (page data 'freebies' empty), so breakfast is not in the USD 227 rate. Low season May, high season December, December the most expensive month with an average 20% rise in price. Cancellation: 'Cancellation/prepayment policies vary by room type and provider.'",
+      "supports": "Klondike Road address, on the beachfront, six rooms, family rooms, pool, some sea views, buffet and à la carte breakfast, on-site restaurant; Deals from, cheapest rate per night for 2 guests, 1 room, nightly with fees ('Total includes estimated local taxes & fees payable on check out'): USD 227 for a deluxe room (stay 8 to 9 December 2026). No inclusions in the deal rows. Low season May, high season December, December the most expensive month with an average 20% rise in price. Cancellation: 'Cancellation/prepayment policies vary by room type and provider.'",
       "checkedOn": "2026-12-01"
     },
     {
@@ -241,13 +241,13 @@
     {
       "label": "Mr & Mrs Smith · LUX* Belle Mare",
       "url": "https://www.mrandmrssmith.com/luxury-hotels/lux-belle-mare",
-      "supports": "Coastal Road address, 'just back from' Belle Mare Beach, main pool one of the biggest on the island, kids' club and PADI dive centre, 'Rates usually include breakfast', the hotel-supplied cheapest double in the next 60 days, inclusive of taxes and fees, EUR 502 (rounded). Main pool with sections for children, open and manned by a lifeguard from 9am to 6pm; all ages welcome. Neither the rate nor the page names the MRA tourist fee.",
+      "supports": "Coastal Road address, 'just back from' Belle Mare Beach, main pool one of the biggest on the island, kids' club and PADI dive centre, 'Rates usually include breakfast', the hotel-supplied cheapest double in the next 60 days, inclusive of taxes and fees, EUR 502 (rounded). Main pool with sections for children, open and manned by a lifeguard from 9am to 6pm; all ages welcome.",
       "checkedOn": "2026-12-02"
     },
     {
       "label": "KAYAK · Astroea Beach Hotel",
       "url": "https://www.kayak.com/Blue-bay-Hotels-Astroea-Beach-Hotel---Adults-Only.2070116.ksp",
-      "supports": "Coastal Road address, 1 km from the centre of Blue Bay, sixteen rooms, restaurant and bar, continental breakfast among the amenities; Deals from, cheapest rate per night for 2 guests, 1 room, nightly with fees ('Total includes estimated local taxes & fees payable on check out'): USD 83 for a standard room and USD 147 for a deluxe room (stay 6 to 7 December 2026). Rooms open to balconies or patios. Every deal row shows no inclusions (page data 'freebies' empty). 'Continental breakfast' is among the amenities but 'Complimentary breakfast' is not (unlike Stella Rina and Sugar Beach), so breakfast is not in the USD 83 rate. Listing name 'Astroea Beach Hotel - Adults Only'.",
+      "supports": "Coastal Road address, 1 km from the centre of Blue Bay, sixteen rooms, restaurant and bar, continental breakfast among the amenities; Deals from, cheapest rate per night for 2 guests, 1 room, nightly with fees ('Total includes estimated local taxes & fees payable on check out'): USD 83 for a standard room and USD 147 for a deluxe room (stay 6 to 7 December 2026). Rooms open to balconies or patios. No inclusions in the deal rows; continental breakfast among the amenities. Listing name 'Astroea Beach Hotel - Adults Only'.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -295,7 +295,7 @@
     {
       "label": "Airport Taxi Owners Association · official airport taxi fare list",
       "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
-      "supports": "Fares from the airport effective January 2026: Blue Bay MUR 1,000, Flic en Flac and Wolmar MUR 3,000, Bel Ombre MUR 3,000 (resorts listed there), Grand Baie, Belle Mare and Le Morne MUR 3,500; estimated travel time from the airport: north 1 h to 1 h 30, west 1 h to 1 h 15, east 1 h to 1 h 30, Blue Bay about 20 minutes. Fare conditions: night time (23:00 to 05:00) 10-20% extra charge may be applied. The list gives fares from the airport; the model week uses the Belle Mare fare for the ride back.",
+      "supports": "Fares from the airport effective January 2026: Blue Bay MUR 1,000, Flic en Flac and Wolmar MUR 3,000, Bel Ombre MUR 3,000 (resorts listed there), Grand Baie, Belle Mare and Le Morne MUR 3,500; estimated travel time from the airport: north 1 h to 1 h 30, west 1 h to 1 h 15, east 1 h to 1 h 30, Blue Bay about 20 minutes. Fare conditions: night time (23:00 to 05:00) 10-20% extra charge may be applied.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -307,7 +307,7 @@
     {
       "label": "Mauritius Tourism Promotion Authority · Belle Mare Beach",
       "url": "https://mauritiusnow.com/blog/things-to-do/belle-mare-beach/",
-      "supports": "One of the longest beaches in Mauritius, about 10 km of white sand (converted from the page's figure) and aquamarine water, casuarina shade, sunrise walks.",
+      "supports": "One of the longest beaches in Mauritius, about six miles (10 km) of white sand and aquamarine water, casuarina shade, sunrise walks.",
       "checkedOn": "2026-12-01"
     },
     {
@@ -367,7 +367,7 @@
     {
       "label": "Mauritius Revenue Authority · Rate of exchange for customs, 30 Nov to 6 Dec 2026",
       "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
-      "supports": "EUR 1 = MUR 52.1352 and USD 1 = MUR 47.8163 for customs purposes in that week; used to convert each rate to rupees for the coast table (USD 64 = MUR 3,060, 227 = 10,854, 430 = 20,561, 68 = 3,251, 141 = 6,742, 127 = 6,073, 370 = 17,692, 49 = 2,343, 251 = 12,002, 83 = 3,969, 279 = 13,341; EUR 681 = MUR 35,504, EUR 501.99 = MUR 26,171; rounded to MUR 100) and the 7-day room totals (USD 192 = MUR 9,181, 204 = 9,754, 681 = 32,563, 423 = 20,226, 1,290 = 61,683; EUR 2,043 = MUR 106,512; tourist fee EUR 36 = MUR 1,877; rounded to MUR 100).",
+      "supports": "EUR 1 = MUR 52.1352 and USD 1 = MUR 47.8163 for customs purposes in that week; used to convert the rates to rupees, rounded to MUR 100.",
       "checkedOn": "2026-12-02"
     },
     {
@@ -440,21 +440,21 @@
           "address": "24 Morcellement Bismic, Flic en Flac, Mauritius",
           "band": "budget",
           "note": "A small bed and breakfast with a pool in the village, 400 m from Flic en Flac beach.",
-          "rate": "From USD 64 a night for two (double room). Breakfast included, continental or halal."
+          "rate": "From USD 64 a night for two (double room, for a night in early December 2026). Breakfast included, continental or halal."
         },
         {
           "name": "Les 2 canons",
           "address": "Klondike Road, Flic en Flac, Mauritius",
           "band": "mid",
           "note": "Six rooms by the beach, some with sea views, with a pool and a restaurant on site.",
-          "rate": "From USD 227 a night for two (deluxe room). Breakfast available (buffet or à la carte), not included in the rate."
+          "rate": "From USD 227 a night for two (deluxe room, for a night in early December 2026). Breakfast available (buffet or à la carte), not included in the rate."
         },
         {
           "name": "Sugar Beach",
           "address": "Coastal Road, Wolmar, Flic en Flac, Mauritius",
           "band": "upper",
           "note": "A five-star resort of 238 rooms on the beach at Wolmar, in Creole-style villas and a manor house.",
-          "rate": "From USD 430 a night for two (deluxe room). Breakfast included; the hotel also sells half board, full board and all inclusive."
+          "rate": "From USD 430 a night for two (deluxe room, for a night in early December 2026). Breakfast included; the hotel also sells half board, full board and all inclusive."
         }
       ]
     },
@@ -468,21 +468,21 @@
           "address": "Reservoir Road, Grand Baie, Mauritius",
           "band": "budget",
           "note": "An adults-only guest house with a pool, about 1 km from the centre, within walking distance of the restaurants.",
-          "rate": "From USD 68 a night for two (superior room). Breakfast included."
+          "rate": "From USD 68 a night for two (superior room, for a night in early December 2026). Breakfast included."
         },
         {
           "name": "Veranda Grand Baie",
           "address": "Royal Road, Grand Baie, Mauritius",
           "band": "mid",
           "note": "A four-star hotel about 1 km from the centre, with a beach bar looking over the lagoon and a kids club.",
-          "rate": "From USD 141 a night for two (king room). The cheapest rate shown is room only; the hotel also sells all inclusive."
+          "rate": "From USD 141 a night for two (king room, for a night in early December 2026). The cheapest rate shown is room only; the hotel also sells all inclusive."
         },
         {
           "name": "LUX* Grand Baie",
           "address": "Coastal Road, Grand Baie, Mauritius",
           "band": "upper",
           "note": "A five-star resort on a crescent of sand at Grand Baie, with a rooftop pool bar and a beach club.",
-          "rate": "From EUR 681 a night for two, taxes and fees included. Breakfast included; the hotel also sells all inclusive."
+          "rate": "From EUR 681 a night for two in December 2026 or January 2027, taxes and fees included. Breakfast included; the hotel also sells all inclusive."
         }
       ]
     },
@@ -496,21 +496,21 @@
           "address": "103 Rue des Manguiers, La Gaulette, Mauritius",
           "band": "budget",
           "note": "Garden rooms in La Gaulette village with inside and outside seating, some with a kitchen, about 4 km from Le Morne beach.",
-          "rate": "From USD 68 a night for two (double room)."
+          "rate": "From USD 68 a night for two (double room, for a night in early December 2026)."
         },
         {
           "name": "Happy Days Guest House",
           "address": "125 La Gaulette Village, Le Morne, Mauritius",
           "band": "mid",
           "note": "A guest house in La Gaulette village, about 4 km from the centre of Le Morne, where dinner can be ordered.",
-          "rate": "From USD 127 a night for two (deluxe room). Breakfast included."
+          "rate": "From USD 127 a night for two (deluxe room, for a night in early December 2026). Breakfast included."
         },
         {
           "name": "Hotel Riu Palace Mauritius",
           "address": "Pointe Sud Ouest, Le Morne, Mauritius",
           "band": "upper",
           "note": "An adults-only resort on the beach at Pointe Sud Ouest.",
-          "rate": "From USD 370 a night for two (king room). All inclusive (24-hour)."
+          "rate": "From USD 370 a night for two (king room, for a night in early December 2026). All inclusive (24-hour)."
         }
       ]
     },
@@ -524,21 +524,21 @@
           "address": "Ram Mandir Road (off the B58), Belle Mare, Mauritius",
           "band": "budget",
           "note": "A ten-room guest house with a pool and a restaurant, 0.3 km from the centre of Belle Mare and about 600 m from the beach.",
-          "rate": "From USD 49 a night for two (standard room)."
+          "rate": "From USD 49 a night for two (standard room, for a night in early December 2026)."
         },
         {
           "name": "Veranda Belle Mare",
           "address": "Coastal Road, Belle Mare, Mauritius",
           "band": "mid",
           "note": "A three-star resort on the lagoon, formerly Veranda Palmar Beach.",
-          "rate": "From USD 251 a night for two (double room). Breakfast included; the hotel also sells all inclusive."
+          "rate": "From USD 251 a night for two (double room, for a night in early December 2026). Breakfast included; the hotel also sells all inclusive."
         },
         {
           "name": "LUX* Belle Mare",
           "address": "Coastal Road, Belle Mare, Mauritius",
           "band": "upper",
           "note": "A five-star resort just back from Belle Mare beach, with one of the island's biggest pools, a kids' club and a PADI dive centre.",
-          "rate": "From EUR 502 a night for two, taxes and fees included. Breakfast usually included; the hotel also sells half board, full board and all inclusive."
+          "rate": "From EUR 502 a night for two in December 2026 or January 2027, taxes and fees included. Breakfast usually included; the hotel also sells half board, full board and all inclusive."
         }
       ]
     },
@@ -552,21 +552,21 @@
           "address": "Coastal Road, Blue Bay, Mauritius",
           "band": "budget",
           "note": "An adults-only hotel of sixteen rooms on the beach, with a restaurant and a bar, about 1 km from the centre of Blue Bay.",
-          "rate": "From USD 83 a night for two (standard room; deluxe from USD 147). Continental breakfast available."
+          "rate": "From USD 83 a night for two (standard room; deluxe from USD 147, for a night in early December 2026). Continental breakfast available."
         },
         {
           "name": "Chantauvent Guest House",
           "address": "Coastal Road, Pointe d'Esny, Blue Bay, Mauritius",
           "band": "mid",
           "note": "A guest house on its own stretch of beach at Pointe d'Esny, with a pool and a restaurant, about 0.5 km from the centre of Blue Bay.",
-          "rate": "From USD 127 a night for two (double room)."
+          "rate": "From USD 127 a night for two (double room, for a night in early December 2026)."
         },
         {
           "name": "Shandrani Beachcomber Resort & Spa",
           "address": "Blue Bay, Le Chaland 51510, Mauritius",
           "band": "upper",
           "note": "A four-star resort on a private peninsula beside the Blue Bay Marine Park, with three beaches, a kids club for ages 3 to 11 and an adults-only wing, Shandrani for 2.",
-          "rate": "From USD 279 a night for two (superior room). The cheapest rate shown is room only; the hotel also sells two packages, All-inclusive and Serenity Plus."
+          "rate": "From USD 279 a night for two (superior room, for a night in early December 2026). The cheapest rate shown is room only; the hotel also sells two packages, All-inclusive and Serenity Plus."
         }
       ]
     }
