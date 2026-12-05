@@ -2,44 +2,94 @@
 
 ## Stage
 
-**English: partly drafted, not complete (handed over early, 2026-12-01).** Branch `claude/mauritius-english`, draft [PR #9](https://github.com/YukiIkemori/africa/pull/9). The session ran out of usage, so the stage is not `english-drafted`: 16 of 20 planned guides exist as files, and only 8 of them have passed every check. No translation (Yuki, 2026-12-01: English only). Build and `validate.py` with origin `https://africavela.com` pass (106 pages, 0 indexable); Mauritius stays `hidden`. Nothing was blind-scored, `edition_lint --urls` was not run, no Stage-B work was started.
+**english-drafted (handed over for acceptance, 2026-12-05).** Branch `claude/mauritius-english`, draft
+[PR #9](https://github.com/YukiIkemori/africa/pull/9). Content head commit `d3ae253` (the docs commit that adds
+this log sits on top of it). 20 of 20 planned guides exist, each with `review.status: "drafted"`, no
+`factCheckedOn`, at least 4 photos, and `article_check` showing only the release-only `factCheckedOn` error.
+Mauritius stays `hidden` in `site/country-policy.json`. No translation (Yuki, 2026-12-01: English only). Nothing
+from Stage B was started.
 
-## Guides
+The 2026-12-02 pause note (`docs/runbooks/mauritius-english-resume.md`) is superseded by this log and by
+`docs/runbooks/mauritius-handoff-english.md`, which has the per-guide scores, fixes and open items.
 
-Complete (`article_check` shows only the release-only `factCheckedOn`; 4-5 photos each, `review.status` `drafted`):
-`entry-mauritius`, `health-and-safety-mauritius`, `solo-female-travel-mauritius`, `transport-mauritius`, `best-time-mauritius`, `festivals-and-events-mauritius`, `chamarel-and-black-river-gorges`, `belle-mare-and-the-east`.
+## Finish gate (2026-12-05, on `d3ae253`)
 
-Written but with open work (the writer was stopped mid-way; read each before relying on it):
-- `first-trip-mauritius`, `money-mauritius`: complete text; they link to `mauritius-trip-cost`, which does not exist yet (link error until it is written).
-- `where-to-stay-mauritius`: text written, 2 photos only (4 needed); hotel rates and meal plans partly unverified.
-- `food-mauritius`: text written, 0 photos.
-- `flic-en-flac-and-the-west`: text written, 0 photos.
-- `le-morne`: text written, 4 photos; one `article_check` problem not looked at.
-- `blue-bay-and-mahebourg`: text written with 5 photos; one `article_check` problem not looked at.
-- `mauritius-10-days`: text and route map written, 4 photos; one `article_check` problem not looked at (probably the missing trip-cost link).
+- `article_check` for each of the 20 guides: only `published without review.factCheckedOn`.
+- `edition_lint.py mauritius`: 20 articles, 0 errors, 0 warnings, 0 info.
+- `edition_lint.py mauritius --urls` (first run): 6 URLs not 2xx, all explained in the guides' `review.notes`:
+  allAfrica (2 x 403, food and festivals: bot protection), Nominatim search URLs (2 x 403, festivals: the API
+  refuses scripted requests), tourismauthority.mu curfew communiqué and accommodation-certificate page
+  (406, health-and-safety and solo-female-travel). None was worked around.
+- `generate.py` + `validate.py --origin https://africavela.com`: 169 pages, 0 indexable, validated.
+- `python3 -m unittest discover -s tools -p 'test_*.py'`: 344 tests OK (1 skipped).
+- `origin/main` merged on 2026-12-05 (`site/official-sources.json`: both sides kept, Mauritius row added after
+  South Africa, Kenya and Rwanda).
 
-Not written (empty stubs were removed from the branch; copies in `.work/stubs/`, not committed): `port-louis` (5 photos already approved in `photos.json`), `grand-baie-and-the-north`, `mauritius-7-days` (+ its route map), `mauritius-trip-cost`.
+## Blind scores
 
-`content/mauritius/registry.json` still lists all 20 planned guides (status `drafted`); the generator builds without the four missing ones.
+14 guides passed 8.5 with the earlier writer's scorers (1-2 December). The six that had not were taken through
+two more fix rounds on 2026-12-05 with a fresh blind scorer per guide and per round (guide copy without the
+`review` block, the editor brief, rules and the two AsiaVela references; no edition siblings, no earlier
+scores). **None of the six reached 8.5; the two-round stop rule closed them by checklist.** Calibration: the
+same scorer set gave two guides that had passed before 8.0 (grand-baie, passed at 8.6) and 7.5 (blue-bay, passed
+at 8.5), so it reads about 0.5-1.0 lower than the earlier scorers, and round-to-round noise was about ±0.4.
 
-## Still to do (for whoever continues)
+| Guide | 2026-12-05 scores (baseline, after round A, after round B) | Final |
+|---|---|---:|
+| where-to-stay-mauritius | 7.3, 7.0, 7.5 | 7.5 |
+| flic-en-flac-and-the-west | 7.3, 7.6, 7.4 | 7.4 |
+| le-morne | 7.5, 7.6, 7.6 | 7.6 |
+| mauritius-trip-cost | 7.5, 7.4, 7.0 | 7.0 |
+| mauritius-10-days | 7.4, 7.7, 7.5 | 7.5 |
+| mauritius-7-days | 7.5, 8.0, 7.8 | 7.8 |
 
-1. Write the four missing guides; photos for `food`, `flic-en-flac`, `le-morne`, `where-to-stay`; route map for the 7-day itinerary.
-2. `mauritius-trip-cost` must price **nine nights** (10 days = 9 nights), not "ten nights" as the plan table says; use the shared figures below.
-3. Add Mauritius rows to `site/official-sources.json`, `site/calendar.json` (2027 holidays from the festivals guide) and `site/stay-boxes.json`; `routes.json` rows if the generator needs them.
-4. The finish gate: `article_check` for each guide, `edition_lint mauritius` and `--urls`, build and validate, unit tests, then a blind score per guide by a worker that did not edit it (fix to 8.5).
-5. Two festivals/entry-level checks the reviewer owns: 2027 public holidays are official: Cabinet highlights of 28 August 2026, item 3 (PMO); the calendar rows follow that list; the keywords of `festivals-and-events-mauritius` and `food-mauritius` may need a third entry if the check asks for it.
+Passed earlier (unchanged in substance on 2026-12-05 except the shared budget figures in first-trip and money):
+entry, money, transport, health-and-safety, solo-female-travel, first-trip, food, port-louis,
+chamarel-and-black-river-gorges, belle-mare-and-the-east, grand-baie-and-the-north (8.6), festivals-and-events (8.5),
+best-time (8.5), blue-bay-and-mahebourg (8.5).
 
 ## Shared facts to keep identical across guides
 
-Tourist fee EUR 3 per night, age 12 and over, from 1 Oct 2025 (MRA). Customs rates 30 Nov to 6 Dec 2026: EUR 1 = Rs 52.1352, USD 1 = Rs 47.8163, GBP 1 = Rs 62.2915. Fuel from 29 Sep 2026: petrol Rs 77.70, diesel Rs 78.35 a litre (STC). Chamarel Geopark: non-resident adult Rs 800, child 5-11 Rs 400, under 5 free (venue FAQ); Ebony Forest Rs 600; distillery with tasting Rs 800. Cyclone season 1 November to 15 May (Mauritius Meteorological Services; France says November to April). Dolphin watching only 06:00 to noon, swimming with dolphins 06:00 to 09:00. Airport road distances (OSRM): Blue Bay 11 km, Flic en Flac 47 km, Port Louis 47 km, Belle Mare 48 km, Le Morne 49 km, Grand Baie 72 km. Emergency numbers 999/112 police, 114 ambulance, 995/115 fire, 177 coastguard.
+Tourist fee EUR 3 per person per night, age 12 and over, from 1 Oct 2025 (MRA), on top of every room rate. Customs
+rates 30 Nov to 6 Dec 2026: EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163, GBP 1 = MUR 62.2915 (reader copy: about 52.1 /
+47.8 / 62.3). Petrol MUR 77.70 a litre from 29 Sep 2026 (STC). Chamarel Geopark: non-resident adult MUR 800, child 5-11
+MUR 400. Cyclone season 1 November to 15 May (MMS). Dolphin watching only 06:00 to noon, swimming with dolphins
+06:00 to 09:00. Airport road distances: Blue Bay 11 km, Flic en Flac 47 km, Port Louis 47 km, Belle Mare 48 km,
+Le Morne 49 km, Grand Baie 72 km. Le Morne Brabant section 2 closed by the Trust's notice of 6 October 2026.
 
-## Open items and pages that could not be read
+Budget model (trip-cost round A, 2026-12-05): ten days for two at mid-range MUR 153,500 (76,700 each), about
+MUR 15,300 a day, MUR 8,800 of it besides the room; budget 102,100, upper 326,000. Breakfasts priced locally:
+Mugg & Bean near Mahébourg MUR 245 for Blue Bay, Wapalapam MUR 390 at Le Morne; the three mid-range Grand Baie
+breakfasts are outside the total (one plain sentence; no priced breakfast menu in Grand Baie). Seven days for two
+at mid-range MUR 129,000. first-trip and money quote the per-day figures.
 
-- US State Department advisory (403, Cloudflare): not read, said so in the guides; the "US Level 2" in the research came from a secondary report and is not used.
-- Not opened: Bank of Mauritius (TLS), the official All in One Travel Form site (404), tourismmauritius.mu / gov.mu / mobis.mu / ntc.mu (proxy errors), MCB and SBM bank pages (script-rendered), Mauritius Ministry of Health bulletins and the yellow-fever country list, the airport operator's site.
-- Hotel rates come from KAYAK and Mr & Mrs Smith (hotel own sites gave no rate text); meal plans partly unstated. LUX* Le Morne's closure (1 May to 31 October 2027) rests on the Mr & Mrs Smith page only.
-- Metro Express fares were read by eye from 2023 images on the official page; bus fares and hours from expat.com (secondary). Airport taxi fares come from the official 2026 fare list (Blue Bay MUR 1,000 to MUR 3,500 for the north, east and Le Morne; 10-20% night charge 23:00-05:00); hire car from Mauritius Car Rental (USD 61/65 per 24-hour day).
-- October 2026 unrest and curfew (Germany's page, updated 1 Dec 2026): referenced in `transport-mauritius` in one sentence; check `health-and-safety`, `first-trip` and `entry` against it. Ebola entry restrictions (DR Congo, South Sudan) are in `entry-mauritius`.
-- "Plaine Magnien" as the airport address is from OpenStreetMap, not an airport page.
-- No source for sea temperature or seasonal wind direction was found, so `best-time-mauritius` does not match coast winds as the plan asked; the line "the east takes the trade winds" in `country.json` is unsourced.
+## Open items for the acceptor
+
+- **Room rates** are KAYAK one-night "from" rates for stays of 3-9 December 2026 (LUX* from Mr & Mrs Smith, cheapest
+  double over the next 60 days from 1 December); hotels' own sites gave no readable rate text. Several stay
+  nights have now passed; December month averages are given separately. Rate refresh from hotel pages is open.
+- **Breakfast in Grand Baie** (mid-range) and **Île aux Aigrettes** (fee given only at booking; Mauritian Wildlife
+  Foundation site did not respond on 1 or 5 December) are outside the totals of trip-cost, 7-days and 10-days.
+- **Casela day ticket**: price shown only in a booking date picker, not as text; flic-en-flac gives the Good Morning
+  Safari (MUR 3,600) instead.
+- **Scorer asks not done (no source, or against edition rulings)**: all-in totals with rooms in destination guides
+  (rules section 14 keeps rooms in stay guides, itineraries and trip-cost; le-morne and flic-en-flac now give a
+  dated model "before the room"); sea temperature and wind by coast (no source); Martello Tower and salt-pan hours
+  and fees; La Tourelle guide channel; Karlos swim or watch-only; summit height of Le Morne Brabant; sources above
+  about 40 in le-morne (49), 10-days (98), trip-cost (57), 7-days (54).
+- **Calendar, stay-boxes, entry-table**: no Mauritius rows in `site/calendar.json`, `site/stay-boxes.json` or
+  `site/entry-table.json` (South Africa, Kenya and Rwanda have none either); the 2027 holidays from the festivals
+  guide (Cabinet highlights of 28 August 2026, PMO) are ready for them.
+- **Advisories**: UK, Canada, Germany and France read; the US State Department page answered 403 (Cloudflare), was
+  not read or worked around and is not cited; the research pack's "US Level 2" came from a secondary report and is
+  not used. Germany's October 2026 unrest/curfew note is in transport only.
+- Hotel source lines still name KAYAK stay dates (e.g. chamarel's Happy Days row, stay 3-4 December 2026), which
+  `tools/freshness.py` lists as expired.
+
+## Pages that could not be read (blocked or unreachable)
+
+travel.state.gov (403), Bank of Mauritius (TLS), the All in One Travel Form site (404), tourismmauritius.mu, gov.mu,
+mobis.mu and ntc.mu (proxy errors), MCB and SBM bank pages (script-rendered), the Ministry of Health yellow-fever
+country list, the airport operator's site, mauritian-wildlife.org (no response), the Turf Club, the Mahébourg
+council page (403), Ordermanzer town listings (script-rendered), allAfrica and Nominatim to scripted checks (403),
+tourismauthority.mu to the link checker (406).
