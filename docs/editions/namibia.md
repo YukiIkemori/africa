@@ -22,8 +22,9 @@
 | pt | translated | 20 | ERROR 0, WARNING 25 | 0 / 0 / 11 |
 | cs | translated | 20 | ERROR 0, WARNING 49 | 0 / 0 / 9 |
 | hu | translated | 20 | ERROR 0, WARNING 26 | 0 / 511 / 8 |
+| ro | translated | 20 | ERROR 0, WARNING 23 | 0 / 0 / 13 |
 
-Next language: `ro`.
+All 14 language sets are translated. The independent translation precheck and review are the next stage.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -72,10 +73,12 @@ Czech `country.json` description is 151 characters. Both number candidates are t
 
 Hungarian `country.json` description is 145 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. The 511 register candidates were checked: most contain `NAD` or `majd`, and the others are names, nouns, adjectives or third-person verbs that happen to end in a flagged pattern. All eight other-language candidates are original English source titles. The cross-language duplicate count is 0. The 26 check warnings comprise the 15 recorded for Norwegian, eight repeated 2027 anchors, two numeric month forms (May in `money-namibia` and October in `swakopmund`), and one preserved restriction, `Az egyetlen szállás`, in `fish-river-canyon`.
 
+Romanian `country.json` description is 164 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of the 13 other-language candidates, eight are original source titles and five are Romanian notes or tables misidentified by the detector. The cross-language duplicate count is 0. The 23 check warnings include the 15 recorded for Norwegian, four repeated 2027 anchors, two number-format detections for the hiking-season dates and the early 1900s, and two preserved limitations in `damaraland` and `fish-river-canyon`: no price is published and there is only one lodge on the canyon rim.
+
 ### English points for the pre-publication review
 
-- **Visa fees by age:** the opening summary, fee table, African-passport paragraph and FAQs in `entry-namibia` give child fees for ages 6–10 and adult fees from age 11. Yuki flagged that the Ministry of Home Affairs fact sheet v4 gives child fees to ages 6–11 (NAD 800 for eligible non-African passports and NAD 600 for eligible African passports) and adult fees from age 12. `money-namibia` repeats the 6–10 band, and `namibia-14-days` and `namibia-trip-cost` give the full rate from age 11. Review the matching statements in English and all 14 overlays together. [Ministry visa fact sheet, p. 6](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf#page=6)
-- **Passport validity:** Yuki flagged that Namibia Tourism Board's general entry FAQ measures the six months from entry, while the High Commission in the UK measures from departure in its tourist visa application materials. Check whether the two starting dates apply to different procedures before updating the English and corresponding overlays. `first-trip-namibia` also uses departure in the text while its UK FCDO source summary uses arrival. [Namibia Tourism Board FAQ](https://visitnamibia.com.na/faq/)
+- **Visa fees by age:** the opening summary, fee table, African-passport paragraph and FAQs in `entry-namibia` give child fees for ages 6–10 and adult fees from age 11. Yuki flagged that the Ministry of Home Affairs fact sheet v4 gives child fees to ages 6–11 (NAD 800 for eligible non-African passports and NAD 600 for eligible African passports) and adult fees from age 12. `money-namibia` repeats the 6–10 band in the cash section. Its `sources[33].supports` gives 11+ for adults and 6–11 for children, overlapping at age 11. The guides `namibia-14-days` and `namibia-trip-cost` give the full rate from age 11. Review the matching statements in English and all 14 overlays together. [Ministry visa fact sheet, p. 6](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf#page=6) · [UK FCDO entry requirements for British passport holders](https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements) · [Andersen Namibia fee summary](https://na.andersen.com/insights/do-you-need-a-visa-to-visit-namibia)
+- **Passport validity:** Yuki flagged that Namibia Tourism Board's general entry FAQ measures the six months from entry, while the High Commission in the UK measures from departure in its tourist visa application materials. Check whether the two starting dates apply to different procedures before updating the English and corresponding overlays. `first-trip-namibia` also uses departure in the text while its UK FCDO source summary uses arrival. [Namibia Tourism Board FAQ](https://visitnamibia.com.na/faq/) · [Namibian High Commission in the UK visa requirements](https://namibiahc.org.uk/visa-requirements.php)
 - **Park fee basis:** `where-to-stay-namibia` and `sossusvlei` state that separate visit days from outside the park incur a new fee. Check that distinction against the English acceptance ruling, which leaves the charging basis open and gives the daily cost as a contingency.
 - **Before sunrise at Sossusvlei:** `namibia-10-days`, `namibia-14-days`, `namibia-trip-cost` and `where-to-stay-namibia` refer to reaching the pans in the plural. The English acceptance ruling specifies Sossusvlei itself, with the lodge's guided drive. Check the Dune 45 sunrise photo caption in `namibia-10-days` against the Sesriem opening time and drive from the gate.
 - **Swakopmund and Etosha budgets:** the two-night Swakopmund option drops Sandwich Harbour and day 3 dinner, although the following paragraph says each option has the same tours and meals. `etosha` gives a July–October supplement of about NAD 3,150 for two, while the two Okaukuejo nights and one Namutoni night at the listed room rates imply NAD 2,860. The diesel source labels in those two articles say December, while the figures are from November 2026.
@@ -83,9 +86,11 @@ Hungarian `country.json` description is 145 characters. Both number candidates a
 
 ## Stage
 
-**english-reviewed (2026-12-05).** Accepted by an independent acceptor (section "Stage: english-reviewed" below);
-merged into `main` in PR #27, merge commit `5f08656ede664a7dff3e1db3361624ab3a338af6`: **translation starts from this commit** (when Yuki asks). The country stays
-`hidden`; `site/country-policy.json` untouched.
+**translated (2026-12-05).** All 20 guides and the country hub are translated into the 14 languages listed above. The overlays are stamped `translated` and the country stays `hidden`.
+
+### Previous stage
+
+**english-reviewed (2026-12-05).** The English guides were accepted independently and merged into `main` in PR #27 at `5f08656ede664a7dff3e1db3361624ab3a338af6`. Translation began from `42d62fecba1c40024a2ea14d5f237a3c2c012926`, after PR #28 recorded the English acceptance.
 
 Before that: english-drafted, **all 20 guides at 8.5 or more from a fresh blind scorer** (4 Dec 2026). Ready for the English
 acceptance stage (`africavela-precheck-english` -> `africavela-review-english`). No translation (Yuki). Branch
