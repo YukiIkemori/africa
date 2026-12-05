@@ -151,10 +151,6 @@ if PUBLIC_SLUGS and HOME_HERO not in IMAGES:
     raise ValueError(f'Home hero has no licensed image: {HOME_HERO!r}')
 RESIZED = {'en': 'Resized; displayed crops.', 'de': 'Verkleinert; beschnitten dargestellt.', 'fr': 'Images redimensionnées et recadrées à l’affichage.', 'it': 'Immagini ridimensionate e ritagliate nella visualizzazione.', 'es': 'Imágenes redimensionadas y recortadas al mostrarse.', 'sv': 'Storleken ändrad; beskurna vid visning.', 'nl': 'Verkleind; bij weergave bijgesneden.', 'da': 'Størrelsen ændret; beskåret ved visning.', 'no': 'Størrelsen endret; beskåret ved visning.', 'fi': 'Kokoa muutettu; rajattu näytettäessä.', 'pl': 'Zmieniono rozmiar; kadrowane podczas wyświetlania.', 'pt': 'Imagens redimensionadas e recortadas na apresentação.', 'cs': 'Změna velikosti; oříznutí při zobrazení.', 'hu': 'Átméretezve; megjelenítéskor körbevágva.', 'ro': 'Imagini redimensionate și decupate la afișare.'}
 LANGTAG = {'no': 'nb', 'pt': 'pt-PT'}
-# Sister sites (footer block). The last field lists the languages that are live (indexed) there; update it when AfricaVela
-# publishes a translated language (that site's site/country-policy.json liveLanguages).
-SISTER_SITES = (('asiavela', 'asiavela.com', 'Asia', set(LANGS)), ('menavela', 'menavela.com', 'Mena', set(LANGS)),
-                ('latamvela', 'latamvela.com', 'Latam', set(LANGS)))
 # hreflang: plain "pt" so Brazilian and other Portuguese searchers match too (2026-11-11 SEO audit); html lang stays pt-PT.
 HREFLANG = {**LANGTAG, 'pt': 'pt'}
 MONTHS = {
@@ -385,7 +381,7 @@ def photo_srcset(country, p):
     return ', '.join(small + [f'{photo_src(country, p["id"], 800)} 800w'] + mid + [f'{photo_src(country, p["id"])} {p["width"]}w'])
 
 
-# Card and link-preview photos use only CC 4.0, CC0 or public-domain images (2026-11-02 review, item 7):
+# Link-preview photos, and card photos where the guide has one, use only CC 4.0, CC0 or public-domain images (2026-11-02 review, item 7):
 # a breach of an older CC licence ends it at once, while 4.0 gives 30 days to fix the credit.
 MODERN_LICENCE = re.compile(r'^(CC0|Public domain|CC BY(-SA)? 4\.0)$')
 
@@ -755,16 +751,7 @@ def shell(lang, path, title, desc, body, country=None, indexable=False, lastmod=
                  f'<li><button type="button" class="footer-cookie" data-consent-open>{e(u["consentSettings"])}</button></li></ul></div></nav>'
                  f'<p class="footer-note">{e(u["footerConditions"])}' + (f' {e(u["offerDisclosure"])}' if 'stay22.com/' in body else '')
                  + (f' {e(re.split(r"(?<=[.!?])\s+", u["stay22Disclosure"])[0])}' if 'stay22.com/' in body else '') + '</p>')
-        # Sister sites by the same operator (Yuki 11/29, three sites 11/30): one block per site under the destinations, each
-        # one link to that site's front page (no per-country links: a sitewide cross-domain link list looks like a link network).
-        # A sister site's language that is not live yet (indexed) links to its English front page instead.
-        sites = ''.join('<a class="footer-sister-site" href="https://' + host + '/' + (lang if lang in live else 'en') + '/" hreflang="'
-                        + (LANGTAG.get(lang, lang) if lang in live else 'en') + '"><strong>' + mark + '<span>Vela</span></strong><span>'
-                        + e(u['sisterSites'][key]) + '</span></a>'
-                        for key, host, mark, live in SISTER_SITES if key in u['sisterSites'])
-        sister = ('<div class="footer-sister"><p class="footer-heading">' + e(u['sisterHeading']) + '</p>'
-                  '<div class="footer-sister-sites">' + sites + '</div></div>')
-        extra = extra.replace('</nav><p class="footer-note">', '</nav>' + sister + '<p class="footer-note">', 1)
+        # No sister-site block (Yuki, 2 December 2026: the cross-site footer links were removed from every site).
         # The affiliate sentences appear only on pages that carry such links (a Stay22 link).
         # Hidden by default; assets/site.js shows it while no choice is stored. Both buttons look the same.
         # The root language gate does not open it by itself (it covered the language links there, 2026-10-25 audit):
@@ -934,14 +921,14 @@ def card_img(src800, src480, alt, height800):
 def article_card(lang, data, a, meta=None):
     country = data['slug']
     p = card_photo(data, a)
+    if not p and a.get('photos'):
+        # No CC 4.0/CC0 photo in the guide: its own first photo, with its alt and a footer credit like every card photo.
+        # The country photo used to stand in, which showed one image on several cards with an empty alt and a single credit
+        # (external review, 2 December 2026: Tulum and Bacalar showed Oaxaca's photo).
+        p = photo_text(data, a['photos'][0], a)
     if p:
         img = card_img(photo_src(country, p["id"], 800), photo_src(country, p["id"], 480), p["alt"], round(800 * p["height"] / p["width"]))
         CARD_CREDITS.append((a['name'], p, country))
-    elif country in IMAGES and MODERN_LICENCE.match(IMAGES[country]['license']):
-        # No modern-licence photo in the guide: the country photo stands in.
-        stem = IMAGES[country]['file'].rsplit('.', 1)[0]
-        img = card_img(f'/assets/{stem}-800.webp', f'/assets/{stem}-480.webp', '', 533)
-        CARD_CREDITS.append((a['name'], {**IMAGES[country], 'file': f'/assets/{stem}-800.webp'}, country))
     else:
         img = ''
     return (f'<a class="guide-card" href="/{lang}/{country}/{a["slug"]}/"><div class="guide-card-cover">{img}</div>'

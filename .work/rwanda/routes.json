@@ -1,0 +1,29 @@
+{
+  "kigali": [
+    "volcanoes-national-park",
+    "musanze",
+    "akagera",
+    "nyungwe"
+  ],
+  "volcanoes-national-park": [
+    "musanze",
+    "kigali",
+    "nyungwe",
+    "akagera"
+  ],
+  "musanze": [
+    "volcanoes-national-park",
+    "kigali",
+    "nyungwe"
+  ],
+  "akagera": [
+    "kigali",
+    "volcanoes-national-park",
+    "nyungwe"
+  ],
+  "nyungwe": [
+    "kigali",
+    "volcanoes-national-park",
+    "akagera"
+  ]
+}
