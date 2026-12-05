@@ -8,7 +8,7 @@ acceptance PR; all its commits are included). All 21 guides `review.status: publ
 dates 2026-12-05 (approved by Yuki on the decision card, 5 December). The country stays `hidden`. Translations start
 from the merged commit.
 
-### Translations applied, independent precheck in progress (2026-12-05)
+### Translations applied, independent precheck did not pass (2026-12-05)
 
 - The branch `codex/tanzania-translation` starts at fetched `origin/main`
   `7c0be59fa4e8fa9315591c13b1e266b985d3b853` (merge of English acceptance PR #31).
@@ -20,6 +20,16 @@ from the merged commit.
   `.work/translations/tanzania/`. Inspect the existing maps and overlays before extracting again.
   A language is complete after all 22 files are present and its structural check, local number
   check and QA are recorded below. Keep guide overlays at `translated`.
+- The precheck is blocked at the residual-sample gate. German's second sample after the full
+  repeat review found 14 erroneous rows, 11 booking-critical, against limits of 5 and 1.
+  The fixes identified in the sample are recorded in this branch. The precheck procedure calls for
+  stopping after this resample. Keep PR #33 in draft and treat this checkpoint as a translation
+  work product that still requires quality review.
+- Resume from the verification table below. In German, carry forward the failed second-sample
+  patterns into the next independent review. In Spanish, Polish and Romanian, finish their
+  second full checks before sampling again. In Czech, finish the first review, then sample. Meet
+  the same first-review and sampling requirements for French, Italian, Swedish, Dutch, Danish,
+  Norwegian Bokmål, Finnish, European Portuguese and Hungarian.
 - The English `tanzania-trip-cost.json` has no `keywords` field. Because the translation check
   requires at least three keywords, supply three localized search phrases based on the guide
   through the overlay's existing `tanzania-trip-cost.json#keywords` array slot in the stable-ID
@@ -103,7 +113,7 @@ threshold of five real errors and one booking-critical error per 150 strings.
 
 | Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Second pass (groups, IDs, fixes / critical) | Residual sample |
 |---|---:|---:|---:|---:|---|---|
-| de | 4/4 | 4,006/4,006 | 224 | 77 | 4/4, 4,006, 185 / 81 | 17/150 real, 9 critical (seed 29365, fail) |
+| de | 4/4 | 4,006/4,006 | 224 | 77 | 4/4, 4,006, 185 / 81 | 17/150 real, 9 critical (seed 29365, fail); 14/150 real, 11 critical (seed 88647, fail) |
 | fr | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | it | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | es | 4/4 | 4,006/4,006 | 246 | 101 | — | 18/150 real, 12 critical (seed 61943, fail) |
@@ -114,11 +124,16 @@ threshold of five real errors and one booking-critical error per 150 strings.
 | fi | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | pl | 4/4 | 4,006/4,006 | 306 | 114 | — | 28/150 real, 13 critical (seed 71084, fail) |
 | pt | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| cs | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| cs | 2/4 | 2,062/4,006 | 209 | 88 | — | Pending |
 | hu | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | ro | 4/4 | 4,006/4,006 | 423 | 183 | — | 39/150 real, 18 critical (seed 45837, fail) |
 
 #### Cross-language corrections
+
+The cross-language check covered the requested booking, currency, safety and entry themes using
+paired English and all 14 localized values. Remaining cross-check work includes carrying findings
+from each subsequent fidelity group into the other languages and verifying airport, park,
+harbour, operator and law names across every guide.
 
 - Across the safari, trip-cost, and solo-travel guides, corrected the advertised price wording,
   accommodation-sharing eligibility, and rooms booked for a single traveller's private use.
@@ -127,7 +142,6 @@ threshold of five real errors and one booking-critical error per 150 strings.
 - The QA duplicate scan flags shared official airport names and a place-name list that is naturally
   identical in Italian and Portuguese. These matches were checked against the relevant English
   slots and do not indicate duplicated translated prose.
-
 - Norwegian Bokmål, `tanzania-7-days.json#sections[7].paragraphs[1]`: restored the upper bound
   in “by about 18:00” while retaining the 21:00 or later departure.
 - Danish, `transport-tanzania.json#sections[1].paragraphs[2]`: removed a stray preposition
@@ -151,7 +165,6 @@ threshold of five real errors and one booking-critical error per 150 strings.
   `money-tanzania.json#sources[35].supports` specify the price per direction.
 
 #### English source questions for separate review
-
 
 - The Serengeti NIC note in `serengeti.json#sources[31].supports` uses “USD 44 per person”, while
   `sections[12].paragraphs[1]` and the money guide `sources[13].supports` give child-specific rules.
