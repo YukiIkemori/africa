@@ -96,6 +96,15 @@
       "label": "w",
       "guide": "ngorongoro-crater",
       "indexGuide": false
+    },
+    {
+      "id": "gol",
+      "name": "Gol kopjes",
+      "at": [
+        35.09093,
+        -2.76799
+      ],
+      "label": "e"
     }
   ],
   "legs": [
@@ -163,6 +172,14 @@
         ],
         "serengeti"
       ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "serengeti",
+        "gol"
+      ],
+      "daytrip": true
     },
     {
       "mode": "road",
