@@ -1,0 +1,53 @@
+{
+ "title": "Maurícia: guias de viagem pelas praias, lagoas e costas | AfricaVela",
+ "description": "Planeie a viagem à Maurícia com uma costa ou três bases. Compare Grand Baie, Flic en Flac, Le Morne, Belle Mare e Blue Bay, com regras de entrada e época de ciclones.",
+ "heading": "Maurícia",
+ "intro": "A Maurícia é pequena, mas as suas costas são diferentes. O norte e o oeste são abrigados, o sudoeste tem a montanha e as praias de kitesurf, e a costa leste recebe os ventos alísios. Escolha uma base para cada etapa da viagem e consulte os meses de ciclones antes de reservar o voo.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norte",
+   "intro": "Grand Baie, Pereybère e os passeios de barco aos ilhéus do norte."
+  },
+  {
+   "slug": "west",
+   "name": "Oeste",
+   "intro": "Flic en Flac, Tamarin e a costa dos pores do sol."
+  },
+  {
+   "slug": "south",
+   "name": "Sul e sudoeste",
+   "intro": "Le Morne, Chamarel, as gargantas do rio Negro e Blue Bay com Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Leste",
+   "intro": "Belle Mare, Trou d'Eau Douce e Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "A capital, com o Aapravasi Ghat, o mercado central e o passeio marítimo de Caudan."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Onde ficar",
+   "description": "Escolha uma costa ou uma localidade como base e veja que passeios pode fazer."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a viagem",
+   "title": "Antes de reservar",
+   "description": "Regras de entrada, época de ciclones, transportes, dinheiro, saúde e segurança."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Uma semana ou dez dias",
+   "description": "Duas bases em sete dias, ou três bases à volta da ilha em dez dias."
+  }
+ ]
+}
