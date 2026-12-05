@@ -85,6 +85,10 @@ baseline. All delivered guides have status `translated`.
 
 - Norwegian Bokmål, `tanzania-7-days.json#sections[7].paragraphs[1]`: restored the upper bound
   in “by about 18:00” while retaining the 21:00 or later departure.
+- Danish, `transport-tanzania.json#sections[1].paragraphs[2]`: removed a stray preposition
+  beside the published return fare of USD 319 per person.
+- Romanian, `festivals-and-events-tanzania.json#answer`: kept the general airport-transfer
+  wording. The detailed paragraph still specifies round-trip transfers.
 
 #### English source questions for separate review
 
