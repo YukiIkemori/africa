@@ -20,26 +20,32 @@ from the merged commit.
   `.work/translations/tanzania/`. Inspect the existing maps and overlays before extracting again.
   A language is complete after all 22 files are present and its structural check, local number
   check and QA are recorded below. Keep guide overlays at `translated`.
+- The English `tanzania-trip-cost.json` has no `keywords` field. Because the translation check
+  requires at least three keywords, supply three localized search phrases based on the guide
+  through the overlay's existing `tanzania-trip-cost.json#keywords` array slot in the stable-ID
+  application. The 4,006 source-record count excludes these overlay-only search phrases.
 
-Local checkpoint (2026-12-05 15:37 UTC). The table covers 83 checked guide overlays in the translation workspace.
+Local checkpoint (2026-12-05 16:02 UTC). The table covers 115 checked guide overlays in the translation workspace.
 All 14 hubs have all 17 slots and descriptions of at most 170 characters. The repository's automated
 article checks cover the indicated guide count. Full-language checks and independent precheck are pending.
 
 | Language | Guides applied | ERROR | WARNING | QA short / register candidates / other-language |
 |---|---:|---:|---:|---|
-| de | 12/21 | 0 | 0 | 0/0/0 |
-| fr | 12/21 | 0 | 6 | 0/0/0 |
-| it | 11/21 | 0 | 54 | 0/0/0 |
-| es | 13/21 | 0 | 52 | 0/26/0 |
-| sv | 12/21 | 0 | 0 | 0/0/0 |
-| nl | 12/21 | 0 | 0 | 0/0/0 |
-| da | 11/21 | 0 | 1 | 0/53/0 |
+| de | 17/21 | 0 | 0 | 0/0/0 |
+| fr | 16/21 | 0 | 8 | 0/0/0 |
+| it | 15/21 | 0 | 96 | 0/0/0 |
+| es | 17/21 | 0 | 97 | 0/35/0 |
+| sv | 18/21 | 0 | 3 | 0/0/0 |
+| nl | 17/21 | 0 | 0 | 0/0/0 |
+| da | 15/21 | 0 | 3 | 0/72/0 |
 | no, fi, pl, pt, cs, hu, ro | 0/21 each | — | — | Hub translated, guide checks pending |
 
-- Warnings reviewed at this checkpoint: numeral detection of `IV` inside `IVA` in Italian and
-  Spanish, century wording and repeated years on date-range endpoints in French, Italian and
-  Spanish. The exclusion of park entry from the balloon fare is present in the Danish safari
-  guide (`safari-tanzania.json#sections[0].paragraphs[1]`), although the sentence matcher flags it.
+- Warnings reviewed at this checkpoint include numeral detection of `IV` inside `IVA` and the
+  localized forms of centuries, explicit years on both date-range endpoints, and the proper noun
+  `The Z Hotel`. Danish semantic warnings cover exclusion of park entry from the balloon fare
+  (`safari-tanzania.json#sections[0].paragraphs[1]`), admission to the national park alone
+  (`tanzania-trip-cost.json#sections[3].paragraphs[4]`), and less tidal recession
+  (`tanzania-trip-cost.json#sources[16].supports`). Each of those meanings is present.
   The Spanish and Danish register candidates were checked against the prescribed register. QA found
   zero cross-language duplicates in the available overlays.
 - Source comparison sampled the seven guide languages for yellow fever age and transit, insurance
@@ -122,7 +128,29 @@ article checks cover the indicated guide count. Full-language checks and indepen
   [GoZanzibar Transfers](https://gozanzibartransfers.com/tours/stone-town-tour)
 - Tarangire: `tarangire-and-lake-manyara.json#sources[16].supports` retains the agent's February 29,
   2026 endpoint quoted in the source annotation. The article uses February 2026 without the day.
+  The same invalid date appears in `tanzania-7-days.json#sources[16].supports`, where the body
+  gives February 28, and in `where-to-stay-tanzania.json#sources[9].supports`.
   [African Spice Safaris](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+- Trip cost: `tanzania-trip-cost.json#faqs[5].a` opens with “Only at comfort” but later describes
+  lower costs at budget and mid-range levels too. `faqs[1].a` says no Zanzibar park fee is added;
+  `sections[3].paragraphs[4]` and `sections[4].paragraphs[4]` mention park or marine fees included
+  in individual tours. Confirm whether the FAQ refers to an extra fee outside those tour prices.
+  `sections[4].paragraphs[0]` calls the crater visit a full day. Confirm operator timing and how
+  it relates to the NCAA half-day wording.
+  [SafariBookings itinerary](https://www.safaribookings.com/day/t89551)
+  [Ahadi Lodge rates](https://www.ahadilodge.com/rates/)
+  [Kahawa House rates](https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/)
+  [Arusha Coffee Lodge rates](https://elewanacollection.com/arusha-coffee-lodge/rates-and-seasons)
+  [Zuri Zanzibar listing](https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort)
+- Seven-day itinerary: compare the roughly USD 1,410 in
+  `tanzania-7-days.json#sections[8].paragraphs[1]` with the corresponding USD 1,080, 360,
+  100 and 70 items in `sections[9].paragraphs[2]` (USD 1,610 combined). Confirm the intended subtotal.
+- Medical time windows: `solo-female-travel-tanzania.json#sections[7].paragraphs[0]` and
+  `sources[46].supports` use 72 hours for emergency contraception and HIV PEP, matching the
+  FCDO Tanzania page. The NHS describes method-specific windows for emergency contraception.
+  Ask the source reviewer to confirm the methods available locally and the scope of the 72-hour statement.
+  [FCDO medical treatment guidance](https://www.gov.uk/government/publications/tanzania-information-for-victims-of-rape-and-sexual-assault/tanzania-information-for-victims-of-rape-and-sexual-assault#medical-treatment)
+  [NHS emergency contraception](https://www.nhs.uk/contraception/emergency-contraception/)
 
 ### English acceptance (2026-12-05)
 
