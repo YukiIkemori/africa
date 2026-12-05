@@ -1,0 +1,53 @@
+{
+ "title": "Mauricius: průvodci po plážích, lagunách a pobřeží ostrova | AfricaVela",
+ "description": "Naplánujte cestu po Mauriciu z jedné nebo tří základen. Porovnejte Grand Baie, Flic en Flac, Le Morne, Belle Mare a Blue Bay. Zjistěte podmínky vstupu a sezonu cyklonů.",
+ "heading": "Mauricius",
+ "intro": "Mauricius je malý, ale jednotlivá pobřeží se od sebe liší. Sever a západ jsou chráněné před větrem, na jihozápadě je hora a pláže pro kitesurfing a na východě vanou pasáty. Vyberte si základnu pro každou část cesty a před nákupem letenky si zjistěte, kdy hrozí cyklony.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Sever",
+   "intro": "Grand Baie, Pereybère a výlety lodí na severní ostrůvky."
+  },
+  {
+   "slug": "west",
+   "name": "Západ",
+   "intro": "Flic en Flac, Tamarin a pobřeží se západy slunce."
+  },
+  {
+   "slug": "south",
+   "name": "Jih a jihozápad",
+   "intro": "Le Morne, Chamarel, Black River Gorges a Blue Bay s Mahébourgem."
+  },
+  {
+   "slug": "east",
+   "name": "Východ",
+   "intro": "Belle Mare, Trou d’Eau Douce a Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Hlavní město: Aapravasi Ghat, centrální trh a Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kam se vydat",
+   "title": "Kde se ubytovat",
+   "description": "Vyberte si základnu na pobřeží nebo ve městě podle výletů, které vám vyhovují."
+  },
+  {
+   "slug": "planning",
+   "name": "Plánování cesty",
+   "title": "Než začnete rezervovat",
+   "description": "Podmínky vstupu, sezona cyklonů, doprava, peníze, zdraví a bezpečnost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Týden nebo deset dní",
+   "description": "Dvě základny na sedm dní nebo tři základny kolem ostrova na deset."
+  }
+ ]
+}

@@ -12,7 +12,7 @@
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
-- Completed languages: de, fr, it, es, sv, nl, da, no, pt. Check results and dispositions are recorded below.
+- Completed languages: de, fr, it, es, sv, nl, da, no, pt, cs. Check results and dispositions are recorded below.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
 ### Completed language checks
@@ -28,6 +28,7 @@
 | da | 20/20 + country top | 355 | 0 | 26 | 0 / 99 / 2 |
 | no | 20/20 + country top | 0 | 0 | 58 | 0 / 4 / 2 |
 | pt | 20/20 + country top | 0 | 0 | 112 | 0 / 0 / 9 |
+| cs | 20/20 + country top | 0 | 0 | 109 | 0 / 0 / 7 |
 
 **de.** All 3,745 stable IDs present. Country description 166 characters. Retranslated the five short candidates. The checker warnings cover 50 alternative limitation expressions (“verboten”, “weder … noch”, “freiwillig” or “statt”, and the official “Adults Only” listing), 39 numeric formatting or word-to-digit differences (“four-star” and “4-Sterne”, or “noon” and “12:00”), and one use of the operator's two quoted English tour names in `flic-en-flac-and-the-west#sources[45].supports`. The 15 register candidates are French proper names with “du”, such as Rivière du Rempart and L’Aventure du Sucre. The five language candidates are venue, menu and stop names and original French newspaper titles, including `festivals-and-events-mauritius#sources[42,44].label`. Matched the stable IDs for the advisories, yellow-fever age/countries/transit, the travel form, admissions and passports, room occupancy and night counts, booking deadlines, 24-hour and weekday/Sunday schedule differences, accident and swimming precautions, undirected transfers, round-trip fares and totals. The budget lines are “Posten” and the Rodrigues round-trip is “Hin- und Rückflug”.
 
@@ -47,6 +48,8 @@
 
 **pt.** All 3,745 stable IDs present. Country description 166 characters. European Portuguese uses third-person singular address forms, with “autocarro”, “comboio”, “telemóvel”, “pequeno-almoço”, “aluguer” and “alojamento” checked against Brazilian variants. The guide uses decimal commas and nonbreaking thousands spaces when grouping is needed. The 60 numeric warnings include IV/VI detected within IVA/VIH, leading zeros in 24-hour times, and explicit time and capacity forms. The 51 limitation warnings use wording such as “encerrado ao público”, “proibido”, “exclusiva”, “pouco prático”, “nada incluído” and original “Adults Only” listings. Under `mauritius-trip-cost#sources[18].supports`, quoted Chinese Garden dish names keep the English menu wording. Other-language hits include the original Le Mauricien headlines in `festivals-and-events-mauritius#sources[42,44].label`, official names and translated notes dominated by place names, including `port-louis#sources[7].supports` and `transport-mauritius#sources[31].supports`, and `le-morne#sources[51].supports`. Confirmed advisory scope, admission and passport vocabulary, return fares, occupancy and nights, booking deadlines, undirected airport transfers (“transfer aeroportuário”), per-person and two-person prices, local time and weekday/Sunday conditions, entry form and yellow-fever age/countries/transit, and the night/cyclone/swimming rules by stable ID.
 
+**cs.** All 3,745 stable IDs present. Country description 168 characters and all guide descriptions at most 170 characters. Retranslated eight short candidates. Reader address uses vy. The 16 numeric warnings include local 24-hour clocks, source quantities made explicit, and decade notation. Kept the latest Le Morne departure at 14:30 and the document section number (3.1). The 91 limitation warnings include “výhradně”, “uzavřeno”, “zákaz”, “není zahrnuto”, and original “Adults Only” listings. Rephrased two demonstratives that the register scan had matched in `health-and-safety-mauritius#sections[5].paragraphs[1]` and `money-mauritius#sections[4].paragraphs[4]`. The two English-word warnings are names of tours in `flic-en-flac-and-the-west#sources[45].supports` and dishes in `mauritius-trip-cost#sources[18].supports`. Other-language hits are Czech strings dominated by names, e.g. `le-morne#sources[51].supports`, `mauritius-trip-cost#sources[21].supports`, and the hotel table in `mauritius-trip-cost#sections[1].paragraphs[1]`. Checked source stable IDs for the scope of government advice, admissions and passports, room occupancy and number of nights, booking and timetable limits, one-person prices versus two-person totals, return fares, airport-transfer direction and the safety and entry conditions, including the yellow-fever age, list and transit wording.
+
 ### Scratch checkpoint, 2026-12-05 17:12 UTC
 
 The pending languages have all 23 country-top fields. This snapshot counts saved stable IDs for complete and partially drafted guides in the current Cloud workspace. Apply the complete collection and run all checks before committing a language.
@@ -55,7 +58,6 @@ The pending languages have all 23 country-top fields. This snapshot counts saved
 | --- | ---: | ---: |
 | fi | 17 | 3,231 |
 | pl | 17 | 3,148 |
-| cs | 17 | 3,296 |
 | hu | 15 | 2,782 |
 | ro | 11 | 2,025 |
 
