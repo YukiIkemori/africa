@@ -61,3 +61,7 @@ Strässler, CC BY-SA 2.0, now the lead photo). `arusha-7` and `food-tanzania-5` 
   Mto wa Mbu tour pages; 500: zanzibardiaspora.go.tz; 400: OSRM API root).
 - `generate.py` + `validate.py --origin https://africavela.com`: 169 pages validated.
 - Unit tests: 344 run, OK (1 skipped).
+
+## Finish pass, 2026-12-05
+
+Fix rounds 2-3 and sweeps after the handover are summarised in `docs/editions/tanzania.md` (section "Finish pass"); checklist results in `docs/runbooks/tanzania-english/finish-check-2026-12-05.md`.

@@ -16,6 +16,31 @@ Translation is out of scope until Yuki asks. The country stays `hidden`; `site/c
 - Writer's handoff with per-guide scores, fixes and open items: `docs/runbooks/tanzania-handoff-english.md`.
   Working briefs, edition decisions (rounds 1-14) and the score log: `docs/runbooks/tanzania-english/`.
 
+## Finish pass (2026-12-05, after the handover)
+
+Resumed from `claude/tanzania-english-wip` and merged back into `claude/tanzania-english`. Yuki's decisions:
+TANAPA fees in TZS first with an approximate USD beside them, everywhere (rates at TZS 2,681 per USD; the tariff
+says VAT is included). Fix rounds 2 and 3 (the last) on the 12 guides below 8.5, each followed by a consistency
+sweep. Then closed by checklist, not by re-scoring (review-english SKILL 2b; Yuki, 2026-12-05).
+
+- Round-3 blind scores (before the last fixes): first-trip 8.3, trip-cost 8.3, serengeti 8.4, solo-female 7.6,
+  ngorongoro 8.3, best-time 7.8, money 8.2, safari 8.2, transport 8.2, tarangire 7.8, stone-town 7.8, where-to-stay 7.8.
+- Checklist after round 3: no item MISSED; every undone item is recorded in its guide's review.notes. Every
+  booking-critical item is fixed except those with no readable source (below). Results per guide:
+  `docs/runbooks/tanzania-english/finish-check-2026-12-05.md`.
+- Totals now: trip-cost 5,660 / 8,540 / 15,250 for two (London 7,280 / 10,160 / 16,870); 7-days 6,820;
+  10-days 12,350; safari 5,650; Stone Town (January 2027) 670; first-trip Zanzibar-only 1,960.
+- NCA concession: lodges and tented camps USD 50 + VAT = 59, special campsites 60 + VAT = 70.80, Simba public
+  campsite 30 + VAT = 35.40; NCA child fee USD 20 + VAT (ages 5-15).
+- Open, no readable source (not invented): ZanFast crossing time; Zanzibar hotel card surcharge; Coastal's
+  departures by airstrip; Serengeti gate hours and Retima/visitor centre; Osupuko and Migunga WMA fees; Lake
+  Manyara gate hours; other airlines, Shabiby, Riverside and SGR fares; dala dala and scooter prices; Paje by
+  Night and Seconda Stella high-season rates; stand-alone entrance fees in Stone Town; Altezza single-tent and
+  single-room supplements; Arusha Coffee Lodge VAT basis; whether Embalakai is on a special campsite
+  (comfort total 15,280 if so).
+- Small leftovers: tanzania-10-days still counts Lukmaan at about USD 10 a person (food-tanzania now about
+  TZS 30,000 for two); where-to-stay says "three named hotels" but the east coast lists four.
+
 ## Last blind scores
 
 Target 8.5. Scores are the last blind score each guide received (fresh scorer each round). The final session
