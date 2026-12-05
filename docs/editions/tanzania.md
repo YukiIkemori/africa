@@ -52,6 +52,19 @@ article checks cover the indicated guide count. Full-language checks and indepen
   by first entry point, malaria altitude and geographic scope, the published return fare used as
   a ceiling for a one-way fare, and the Kilimanjaro costs per person and for two.
 
+#### Completed language deliveries
+
+The original stable IDs, complete guide sets and hub descriptions were checked against the English
+baseline. All delivered guides have status `translated`.
+
+| Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number fixes pending |
+|---|---|---:|---:|---:|---:|---|---:|
+| sv | 21 + hub | 4,006 | 144 | 0 | 38 | 0/0/0/0 | 0 |
+
+- **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
+  and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
+  overlay has the three localized search phrases described above.
+
 #### English source questions for separate review
 
 - Randilen: `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
@@ -129,7 +142,8 @@ article checks cover the indicated guide count. Full-language checks and indepen
 - Tarangire: `tarangire-and-lake-manyara.json#sources[16].supports` retains the agent's February 29,
   2026 endpoint quoted in the source annotation. The article uses February 2026 without the day.
   The same invalid date appears in `tanzania-7-days.json#sources[16].supports`, where the body
-  gives February 28, and in `where-to-stay-tanzania.json#sources[9].supports`.
+  gives February 28, and in `tanzania-10-days.json#sources[26].supports` and
+  `where-to-stay-tanzania.json#sources[9].supports`.
   [African Spice Safaris](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
 - Trip cost: `tanzania-trip-cost.json#faqs[5].a` opens with “Only at comfort” but later describes
   lower costs at budget and mid-range levels too. `faqs[1].a` says no Zanzibar park fee is added;
@@ -151,6 +165,19 @@ article checks cover the indicated guide count. Full-language checks and indepen
   Ask the source reviewer to confirm the methods available locally and the scope of the 72-hour statement.
   [FCDO medical treatment guidance](https://www.gov.uk/government/publications/tanzania-information-for-victims-of-rape-and-sexual-assault/tanzania-information-for-victims-of-rape-and-sexual-assault#medical-treatment)
   [NHS emergency contraception](https://www.nhs.uk/contraception/emergency-contraception/)
+- Serengeti concession: `solo-female-travel-tanzania.json#sections[1].paragraphs[3]` gives
+  TZS 153,300 as the latest rate, while `sources[51].supports` specifies July–September 2026.
+  Confirm which tariff applies to the February 2027 example.
+  [TANAPA concession tariff](https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Concession&pagination%5BpageSize%5D=1000)
+- Marathon count: `festivals-and-events-tanzania.json#sections[1].paragraphs[0]` says the
+  marathon has run annually since 2003 and calls 2027 the 25th anniversary. Confirm the
+  organizer's intended distinction between anniversary and edition number.
+  [Kilimanjaro Marathon](https://www.kilimanjaromarathon.com/)
+  [Organizer's event overview](https://www.kilimanjaromarathon.com/about/the-event/)
+- Museum tickets: `arusha.json#sections[2].paragraphs[1]` gives the USD 3 rate for foreign
+  students, while `sources[10].supports` also lists foreign college students with the USD 6
+  adult rate. Confirm how the museum distinguishes the categories.
+  [National Museums of Tanzania rates](https://www.nmt.go.tz/pages/nmt-fees)
 
 ### English acceptance (2026-12-05)
 
