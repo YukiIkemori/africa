@@ -197,14 +197,18 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 ## 翻訳作業ログ（2026-12-05）
 
 - 英語原稿の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。
-- 作業ブランチは `codex/rwanda-translation`。PR は同ブランチから `main` 向けにドラフトで作成。
-- **de: translated**。全19ガイドと `country.json`、計3,042安定ID。次は fr。
+- 作業ブランチは `codex/rwanda-translation`。ドラフト [PR #26](https://github.com/YukiIkemori/africa/pull/26) は同ブランチから `main` 向け。
+- **de: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `9c322b5`。
+- **fr: translated**。全19ガイドと `country.json`、計3,042安定ID。次は it。
 
 | 言語 | ステータス | ERROR | WARNING | short | register 候補 | 他言語候補 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | de | translated | 0 | 11 | 0 | 6 | 2 |
+| fr | translated | 0 | 10 | 0 | 0 | 2 |
 
 de の WARNING は数詞・時刻の表記差5件、引用・固有名・限定語の検出6件。register は Tour du Rwanda 等の固有名、他言語候補は英語の出典ラベル。数字整形候補2件は OSRM の座標・URL 断片だったため、原表記を保持した。注意箇所の対照検索では渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、期限、空港送迎、夜間・国境・マラリアの条件を確認した。トップ説明は165文字でキガリの1～2泊を保持。
+
+fr の WARNING は時刻表記差4件と、引用・固有名・限定語の検出6件。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は169文字でキガリの1～2泊を保持。
 
 英語原文の疑義（翻訳のみ、原文は未変更）:
 
