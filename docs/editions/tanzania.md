@@ -63,6 +63,7 @@ baseline. All delivered guides have status `translated`.
 | es | 21 + hub | 4,006 | 161 | 0 | 145 | 0/49/0/0 | 0 |
 | nl | 21 + hub | 4,006 | 162 | 0 | 0 | 0/0/0/0 | 0 |
 | fr | 21 + hub | 4,006 | 164 | 0 | 12 | 0/0/0/0 | 0 |
+| de | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -70,6 +71,7 @@ baseline. All delivered guides have status `translated`.
 - **es (2026-12-05):** Warnings are 136 IVA numeral matches, four XIX, two XX, two VIH and one match in the official name The Z Hotel. The 49 register candidates were checked against the tú form. Meanings were verified in context.
 - **nl (2026-12-05):** Numbers and QA completed with zero errors, warnings or register candidates. The hub and all 21 guides were checked for the hard translation points.
 - **fr (2026-12-05):** Warnings are five repeated years, four numeral matches in XIXe, two numeral matches in VIH, and one match in the official hotel name The Z Hotel.
+- **de (2026-12-05):** The only warning is a check on the official name The Z Hotel in the lodging table. Numbers and QA scans found no pending changes.
 
 #### English source questions for separate review
 
@@ -184,6 +186,20 @@ baseline. All delivered guides have status `translated`.
   students, while `sources[10].supports` also lists foreign college students with the USD 6
   adult rate. Confirm how the museum distinguishes the categories.
   [National Museums of Tanzania rates](https://www.nmt.go.tz/pages/nmt-fees)
+- Arusha park access: `arusha.json#sections[3].paragraphs[3]` combines the current 24-hour
+  tariff with older day-trip permit wording of twelve daylight hours. The next two paragraphs
+  describe walking in the park and guided activities, and `sources[50].supports` specifies
+  ranger-led walks. Check the permit terms and when a ranger is mandatory.
+  [TANAPA tariffs](https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff)
+- Baobab high-season rate: `where-to-stay-tanzania.json#sections[4].paragraphs[1]` and
+  `hotelBases[3].hotels[1].rate` give USD 490 for August or July–October.
+  `sources[9].supports` lists that rate for December 22, 2026–January 5, 2027.
+  [African Spice Safaris rate table](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+- Ten-day booking order: `tanzania-10-days.json#answer` puts the vehicle and evening flight after
+  the Serengeti camp. `sections[11].paragraphs[0]` puts the other five stays first after the camp,
+  then the flight and vehicle. Confirm the intended order. The one-way flight in
+  `sections[6].paragraphs[1]` is budgeted at the published return fare in `sections[12].paragraphs[5]`.
+  [Flightlink schedules and fares](https://www.flightlink.co.tz/documents/regional-domestic-schedules)
 
 ### English acceptance (2026-12-05)
 
