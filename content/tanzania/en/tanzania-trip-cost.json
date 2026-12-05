@@ -1,509 +1,508 @@
 {
- "slug": "tanzania-trip-cost",
- "name": "Tanzania trip cost",
- "kind": "planning",
- "region": "",
- "province": "Tanzania",
- "title": "Tanzania trip cost: nine nights from Arusha to Zanzibar for two",
- "description": "Three all-in budgets for nine nights in Tanzania in February for two: a five-day safari, the flight to Zanzibar and the beach, with every meal and transfer.",
- "intro": "Nine nights take you from Arusha through Tarangire's baobabs, the Serengeti plains and the Ngorongoro Crater to the old lanes of Stone Town and the beaches at Zanzibar's northern tip. The safari package is the biggest line at every level, and the beach hotel is the biggest swing at the top.",
- "answer": "Plan **ten days and nine nights**: a night in Arusha, a five-day safari package with four nights near Tarangire, in the Serengeti and near the crater, then the flight to Zanzibar for a night in Stone Town and three in Nungwi, or at comfort a second Arusha night and three on Kendwa beach. Book the safari operator first, then the seat from Arusha to Zanzibar. For two sharing a room in February 2027, everything on the ground comes to about **USD 5,070 on a budget, USD 7,800 at mid-range or USD 14,320 for comfort** (USD 2,540, 3,900 or 7,160 each); return flights from London add from about USD 810 each, which brings the trip to USD 6,690, 9,420 or 15,940 or more. The safari packages cost USD 1,080, 2,178 and 2,835 per person, and the published return fare from Arusha to Zanzibar is USD 319 per person.",
- "searchIntent": "Work out what ten days in Tanzania cost for two at three levels, with the safari package, the Zanzibar flight, rooms, meals and transfers counted, and what to book first.",
- "modifiedAt": "2026-12-05",
- "publishedAt": "2026-12-01",
- "airport": {
-  "iata": "JRO",
-  "name": "Kilimanjaro International Airport",
-  "address": "Kilimanjaro International Airport, Arusha–Moshi road, Tanzania"
- },
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Model: nine nights (N days = N-1 nights) in February 2027 per the fix-brief headline-season line. 2026 rates for the same months: Kahawa (1 Jan-31 Mar 2026, USD 310), Arusha Coffee Lodge (4 Jan-28 Feb 2026, USD 394 pp), Tembo (2026 table, no months). 2027 rate: Zuri USD 1,220 (10 Jan-31 Mar 2027). Langi Langi: undated from-rates (USD 100 / 150), no meal basis, so breakfast priced at Maisha. Packages and Flightlink fares cover February 2027 (Flightlink sheet valid to 28 Feb 2027).",
-   "Flight fit: Avocet returns to Arusha in the afternoon of day 6 and KLA ends with Lake Manyara then the ARK transfer, so both book the 18:30; Akondo's day 5 is a full crater day, so comfort sleeps a second night at Arusha Coffee Lodge and takes the 10:00 on day 7, skipping the Stone Town night (Stone Town walk from Kendwa with Easy Travel's beach-hotel rate, USD 95 pp for two). Mid-range safari lines 3,810 + 310 + 40 + 150 + 188 = 4,498, +10% = 4,948, matching safari-tanzania's USD 4,950.",
-   "Arithmetic for two: budget rooms 150 + 130x1.12 + 300x1.12 + 40 = 671.60; food 171 pp; transport 120 + 59.28 (EUR 54.35 x 1.0907) + 638 + 110 = 927.28; sights 150; eSIM 76; visas 188; tips 150; subtotal 4,664.88; +10% = 5,131.37. Mid rooms 310 + 150x1.12 + 450x1.12 + 40 = 1,022; food 184 pp; transport 748; subtotal 6,512; total 7,163.20. Comfort rooms 788x2 + 3,660x1.12 + 30 = 5,705.20; food 139.16 pp (Kendwa Rocks TZS 35,000 = USD 13.05 at 2,681.05); transport 35 + 638 + 90 = 763; walk 190; tips 100; subtotal 12,970.51; total 14,267.56. Infrastructure tax at the USD 5 ceiling; 12% levy added to every Zanzibar rate.",
-   "Not priced: Stone Town lunch and dinner beyond Tembo's half board (no Stone Town restaurant publishes prices; the plans eat lunch on the north coast). Flightlink's safari sheet text gives USD 395 (Seronera-Zanzibar, agent net) and an 11:30-14:15 Serengeti-Zanzibar leg; only those are used. London flight: Cheapflights monthly averages, no February figure, midpoint used.",
-   "2026-12-02 r2 pass (7.3): re-priced for February 2027; comfort gets a second Arusha night and the 10:00 flight; Kilimanjaro per kilimanjaro.json (USD 4,330, later 4,320); US and Irish USD 100 visa; camping fees named at budget; Wild To Sea, kendwa.com and Duma Explorer replaced (Frommer's, Nungwi.com, Kendwa Rocks menus, Tembo half board) or cut; Serengeti-Zanzibar FAQ via Arusha with the USD 395 net fare; ARK car priced (Suntransfers); Simba Campsite named; answer box with package prices and totals for two at every level.",
-   "2026-12-02 follow-up: Seronera-Zanzibar FAQ keeps only the sheet's 11:30-14:15 leg and USD 395 (scorer's other times dropped); London flight labelled as the midpoint of the March-July range standing in for February; Langi Langi kept as 'from' rates with no season claim. Kilimanjaro all-in now USD 4,320 per climber, following kilimanjaro.json r7.",
-   "2026-12-02 r3 pass (7.5): calving line (fix-brief wording, NASA Earth Observatory) and Ramadan line (The National, FCDO); open-jaw flight wording as tanzania-10-days; visa USD 200 for two for US/Irish; booking box now only the self-booked Arusha, Stone Town and beach hotels (named, with rates), safari bases dropped; JRO-Arusha transfer (USD 120 for two) at every level per round 13, package transfers used for the Arusha Airport drop; turtle pond, Nungwi.com and Frommer's cut; Flightlink named once; Christmas FAQ with the comfort difference (Zuri 3 x 120 x 1.12 x 1.1 = 443) and Ahadi's +30; ten-day itinerary cost difference explained. New totals for two: 5,109.37 / 7,273.20 / 14,399.56 (budget subtotal 4,644.88; mid 6,612; comfort 13,090.51).",
-   "2026-12-02 Ahadi per fix-brief round 13: its own rates page (USD 130 double B&B in February, half board +USD 20 pp) replaces the African Spice table; budget rooms 651.60, subtotal 4,624.88, total 5,087.37 (USD 5,090 for two, 2,540 each; 7,590 with flights). Christmas FAQ budget difference now +20 x 1.1 = 22.",
-   "Round 14 pass (5 December 2026): KLA t113438 unavailable for new bookings (re-read 5 Dec); mid-range safari now Nkollo Tours & Safaris t90563 (USD 2,178 pp for two in 2027, USD 1,688 pp for four; Farm of Dreams 1, Safari Haven Serengeti Camp 2, Farm of Dreams 1), as safari-tanzania. Mid-range: package 3,810 -> 4,356 (+546); subtotal 6,612 -> 7,158; buffer 715.80; total 7,873.80 -> USD 7,870 for two, 3,940 each (TZS 2,681 x 3,940 = 10,563,140, about TZS 10,560,000). Tips stay USD 15 pp/day (money-tanzania). Flight table and USD 1,250 midpoint removed per round-14 decision: totals without the flight plus kilimanjaro's GBP 625 / USD 810 line. Open: Zuri Zanzibar rate PDF now 404 (Beachcomber site), comfort rate not re-read.",
-   "Pass after blind score r4 (8.3), 5 December 2026 (with the round-14 re-price above): answer box in words; 'first safari night' wording; Tembo and Kahawa labelled as an agent's 2026 table (round 13); the cross-guide USD 5,480 and Kilimanjaro USD 4,320 sentences cut. r4 item 1: Maisha Nungwi's beach-bar menu re-read 5 Dec and added as a source; every north-coast price matches (8 + 3, 12 + 3, 13 + 3, 14-15 + 5); the menu carries no date. Not done: item 2 (Zuri PDF 404), item 6 (priced Ndutu swap), item 8 (ARK car, photo swap).",
-   "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/kilimanjaro-airport-pickup.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://www.jaynevytours.com/tanzania-safari-park-fees.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2026.pdf (404 now (page removed after it was read)); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2027.pdf (404 now (page removed after it was read)). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
-   "2026-12-05 round 15 sweep: TANAPA fee line now the 2026/27 tariff (Serengeti TZS 178,850 = 178,850 / 2,681 = 66.71, about USD 67; Tarangire, Lake Manyara, Arusha NP TZS 127,750 / 2,681 = 47.65, about USD 48) with the fee-basis sentence; March FAQ says TANAPA has not yet listed rates from 15 March 2027; 2023/24 PDF source replaced by the live tariff entry. No total recomputed: all three packages state park fees included, so 5,070 / 7,870 / 14,450 stand; no DIY fee model in this guide. Ngorongoro USD 70.80 and USD 295 unchanged.",
-   "2026-12-05 fix after-r0: (1) flight line stays the edition's 'from about GBP 625 / USD 810' (round-14 decision: no midpoint), column relabelled 'from', KAYAK's typical GBP 732-1,076 added as a range (732 x 1.2978 = 950; 1,076 x 1.2978 = 1,396), open-jaw sentence plus the Kilimanjaro-return variant (return half of the USD 319 fare, car USD 120). (2) Transfers: Nkollo and Akondo listings re-read ('You'll be collected from the airport'; getting-there pages: transfer from and back to Kilimanjaro or Arusha airport included), so mid-range and comfort no longer pay the USD 120 Kilimanjaro car; budget keeps it (Avocet: transfers extra) and its Arusha Airport car now starts in town. (3) Zuri: rack-rate PDFs are 404, so the rate is Go2Africa's (610 pps x 2 = 1,220; 670 x 2 = 1,340; 415 x 2 = 830), as where-to-stay and zanzibar-beaches; no Zanzibar rate used says it includes the levy, so it is added and the text says so; 'VAT included' cut. Kahawa: the agent's table excludes taxes, so 18% VAT added (310 x 0.18 = 55.80; TRA). (4) Fee-basis sentence kept word for word (round 15; tariff page re-read: 'All fees are inclusive of 18% VAT where applicable', now in supports); package-cover sentence rewritten from the listings' inclusions. (5) Long-rains FAQ: Ahadi 20 x 1.1 = 22; Kahawa 30 x 1.18 x 1.1 = 39; comfort (394 - 247) x 2 x 2 = 588 plus (1,220 - 830) x 3 x 1.12 = 1,310.40, x 1.1 = 2,088. (6) Avocet is a private tour (overview page); meals and drinks spelled out for all three. (7) Nungwi and Kendwa (Frommer's) and the central Serengeti (Wikivoyage) described. (8) 'not yet out' and 'not yet listed' cut; agent named once in the body; 'flies to Zanzibar'. (9) Sources 45 -> 44: Cheapflights, both Zuri PDFs and the Kuala Lumpur fee page cut, the two ZRA pages merged, ECB entry now USD per EUR only; hotel box split into Nungwi and Kendwa; bands for Tembo and Langi Langi stay 'budget' as in where-to-stay (owner), the notes say they serve two levels. Arithmetic for two: budget unchanged (subtotal 4,612.88, total 5,074.17). Mid-range rooms 365.80 + 168 + 504 + 40 = 1,077.80; food 182 pp = 364; getting around 638 + 110 = 748; subtotal 7,089.80; buffer 708.98; total 7,798.78 -> 7,800, 3,900 each (TZS 2,681 x 3,900 = 10,455,900). Comfort getting around 638 + 35 + 90 = 763; subtotal 13,020.52; buffer 1,302.05; total 14,322.57 -> 14,320, 7,160 each. With London flights from: 6,690 / 9,420 / 15,940. Flightlink's fare page returned only navigation, so its times and fare rest on the 1 December read."
+  "slug": "tanzania-trip-cost",
+  "name": "Tanzania trip cost",
+  "kind": "planning",
+  "region": "",
+  "province": "Tanzania",
+  "title": "Tanzania trip cost: nine nights from Arusha to Zanzibar for two",
+  "description": "Three all-in budgets for nine nights in Tanzania in February for two: a five-day safari, the flight to Zanzibar and the beach, with every meal and transfer.",
+  "intro": "Nine nights take you from Arusha through Tarangire's baobabs, the Serengeti plains and the Ngorongoro Crater to the old lanes of Stone Town and the beaches at Zanzibar's northern tip. The safari package is the biggest line at every level, and the beach hotel is the biggest swing at the top.",
+  "answer": "Plan **ten days and nine nights**: a night in Arusha, a five-day safari package through Tarangire, the Serengeti and the Ngorongoro Crater, then the flight to Zanzibar for Stone Town and three nights on the north-coast beaches, and on day 10 the flight back to Arusha for your plane home from Kilimanjaro. Book the safari operator first, then the Arusha–Zanzibar return flight. For two sharing a room in February 2027, everything on the ground comes to about **USD 5,420 on a budget, USD 8,230 at mid-range or USD 14,750 for comfort**. The five-day safari package costs from USD 1,080 per person, and Flightlink's Arusha–Zanzibar return fare is USD 319 per person.",
+  "searchIntent": "Work out what ten days in Tanzania cost for two at three levels, with the safari package, the Zanzibar flight, rooms, meals and transfers counted, and what to book first.",
+  "modifiedAt": "2026-12-05",
+  "publishedAt": "2026-12-01",
+  "airport": {
+    "iata": "JRO",
+    "name": "Kilimanjaro International Airport",
+    "address": "Kilimanjaro International Airport, Arusha–Moshi road, Tanzania"
+  },
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Model: nine nights (N days = N-1 nights) in February 2027 per the fix-brief headline-season line. 2026 rates for the same months: Kahawa (1 Jan-31 Mar 2026, USD 310), Arusha Coffee Lodge (4 Jan-28 Feb 2026, USD 394 pp), Tembo (2026 table, no months). 2027 rate: Zuri USD 1,220 (10 Jan-31 Mar 2027). Langi Langi: undated from-rates (USD 100 / 150), no meal basis, so breakfast priced at Maisha. Packages and Flightlink fares cover February 2027 (Flightlink sheet valid to 28 Feb 2027).",
+      "Flight fit: Avocet returns to Arusha in the afternoon of day 6 and KLA ends with Lake Manyara then the ARK transfer, so both book the 18:30; Akondo's day 5 is a full crater day, so comfort sleeps a second night at Arusha Coffee Lodge and takes the 10:00 on day 7, skipping the Stone Town night (Stone Town walk from Kendwa with Easy Travel's beach-hotel rate, USD 95 pp for two). Mid-range safari lines 3,810 + 310 + 40 + 150 + 188 = 4,498, +10% = 4,948, matching safari-tanzania's USD 4,950.",
+      "Arithmetic for two: budget rooms 150 + 130x1.12 + 300x1.12 + 40 = 671.60; food 171 pp; transport 120 + 59.28 (EUR 54.35 x 1.0907) + 638 + 110 = 927.28; sights 150; eSIM 76; visas 188; tips 150; subtotal 4,664.88; +10% = 5,131.37. Mid rooms 310 + 150x1.12 + 450x1.12 + 40 = 1,022; food 184 pp; transport 748; subtotal 6,512; total 7,163.20. Comfort rooms 788x2 + 3,660x1.12 + 30 = 5,705.20; food 139.16 pp (Kendwa Rocks TZS 35,000 = USD 13.05 at 2,681.05); transport 35 + 638 + 90 = 763; walk 190; tips 100; subtotal 12,970.51; total 14,267.56. Infrastructure tax at the USD 5 ceiling; 12% levy added to every Zanzibar rate.",
+      "Not priced: Stone Town lunch and dinner beyond Tembo's half board (no Stone Town restaurant publishes prices; the plans eat lunch on the north coast). Flightlink's safari sheet text gives USD 395 (Seronera-Zanzibar, agent net) and an 11:30-14:15 Serengeti-Zanzibar leg; only those are used. London flight: Cheapflights monthly averages, no February figure, midpoint used.",
+      "2026-12-02 r2 pass (7.3): re-priced for February 2027; comfort gets a second Arusha night and the 10:00 flight; Kilimanjaro per kilimanjaro.json (USD 4,330, later 4,320); US and Irish USD 100 visa; camping fees named at budget; Wild To Sea, kendwa.com and Duma Explorer replaced (Frommer's, Nungwi.com, Kendwa Rocks menus, Tembo half board) or cut; Serengeti-Zanzibar FAQ via Arusha with the USD 395 net fare; ARK car priced (Suntransfers); Simba Campsite named; answer box with package prices and totals for two at every level.",
+      "2026-12-02 follow-up: Seronera-Zanzibar FAQ keeps only the sheet's 11:30-14:15 leg and USD 395 (scorer's other times dropped); London flight labelled as the midpoint of the March-July range standing in for February; Langi Langi kept as 'from' rates with no season claim. Kilimanjaro all-in now USD 4,320 per climber, following kilimanjaro.json r7.",
+      "2026-12-02 r3 pass (7.5): calving line (fix-brief wording, NASA Earth Observatory) and Ramadan line (The National, FCDO); open-jaw flight wording as tanzania-10-days; visa USD 200 for two for US/Irish; booking box now only the self-booked Arusha, Stone Town and beach hotels (named, with rates), safari bases dropped; JRO-Arusha transfer (USD 120 for two) at every level per round 13, package transfers used for the Arusha Airport drop; turtle pond, Nungwi.com and Frommer's cut; Flightlink named once; Christmas FAQ with the comfort difference (Zuri 3 x 120 x 1.12 x 1.1 = 443) and Ahadi's +30; ten-day itinerary cost difference explained. New totals for two: 5,109.37 / 7,273.20 / 14,399.56 (budget subtotal 4,644.88; mid 6,612; comfort 13,090.51).",
+      "2026-12-02 Ahadi per fix-brief round 13: its own rates page (USD 130 double B&B in February, half board +USD 20 pp) replaces the African Spice table; budget rooms 651.60, subtotal 4,624.88, total 5,087.37 (USD 5,090 for two, 2,540 each; 7,590 with flights). Christmas FAQ budget difference now +20 x 1.1 = 22.",
+      "Round 14 pass (5 December 2026): KLA t113438 unavailable for new bookings (re-read 5 Dec); mid-range safari now Nkollo Tours & Safaris t90563 (USD 2,178 pp for two in 2027, USD 1,688 pp for four; Farm of Dreams 1, Safari Haven Serengeti Camp 2, Farm of Dreams 1), as safari-tanzania. Mid-range: package 3,810 -> 4,356 (+546); subtotal 6,612 -> 7,158; buffer 715.80; total 7,873.80 -> USD 7,870 for two, 3,940 each (TZS 2,681 x 3,940 = 10,563,140, about TZS 10,560,000). Tips stay USD 15 pp/day (money-tanzania). Flight table and USD 1,250 midpoint removed per round-14 decision: totals without the flight plus kilimanjaro's GBP 625 / USD 810 line. Open: Zuri Zanzibar rate PDF now 404 (Beachcomber site), comfort rate not re-read.",
+      "Pass after blind score r4 (8.3), 5 December 2026 (with the round-14 re-price above): answer box in words; 'first safari night' wording; Tembo and Kahawa labelled as an agent's 2026 table (round 13); the cross-guide USD 5,480 and Kilimanjaro USD 4,320 sentences cut. r4 item 1: Maisha Nungwi's beach-bar menu re-read 5 Dec and added as a source; every north-coast price matches (8 + 3, 12 + 3, 13 + 3, 14-15 + 5); the menu carries no date. Not done: item 2 (Zuri PDF 404), item 6 (priced Ndutu swap), item 8 (ARK car, photo swap).",
+      "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/kilimanjaro-airport-pickup.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://www.jaynevytours.com/tanzania-safari-park-fees.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2026.pdf (404 now (page removed after it was read)); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2027.pdf (404 now (page removed after it was read)). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
+      "2026-12-05 round 15 sweep: TANAPA fee line now the 2026/27 tariff (Serengeti TZS 178,850 = 178,850 / 2,681 = 66.71, about USD 67; Tarangire, Lake Manyara, Arusha NP TZS 127,750 / 2,681 = 47.65, about USD 48) with the fee-basis sentence; March FAQ says TANAPA has not yet listed rates from 15 March 2027; 2023/24 PDF source replaced by the live tariff entry. No total recomputed: all three packages state park fees included, so 5,070 / 7,870 / 14,450 stand; no DIY fee model in this guide. Ngorongoro USD 70.80 and USD 295 unchanged.",
+      "2026-12-05 fix after-r0: (1) flight line stays the edition's 'from about GBP 625 / USD 810' (round-14 decision: no midpoint), column relabelled 'from', KAYAK's typical GBP 732-1,076 added as a range (732 x 1.2978 = 950; 1,076 x 1.2978 = 1,396), open-jaw sentence plus the Kilimanjaro-return variant (return half of the USD 319 fare, car USD 120). (2) Transfers: Nkollo and Akondo listings re-read ('You'll be collected from the airport'; getting-there pages: transfer from and back to Kilimanjaro or Arusha airport included), so mid-range and comfort no longer pay the USD 120 Kilimanjaro car; budget keeps it (Avocet: transfers extra) and its Arusha Airport car now starts in town. (3) Zuri: rack-rate PDFs are 404, so the rate is Go2Africa's (610 pps x 2 = 1,220; 670 x 2 = 1,340; 415 x 2 = 830), as where-to-stay and zanzibar-beaches; no Zanzibar rate used says it includes the levy, so it is added and the text says so; 'VAT included' cut. Kahawa: the agent's table excludes taxes, so 18% VAT added (310 x 0.18 = 55.80; TRA). (4) Fee-basis sentence kept word for word (round 15; tariff page re-read: 'All fees are inclusive of 18% VAT where applicable', now in supports); package-cover sentence rewritten from the listings' inclusions. (5) Long-rains FAQ: Ahadi 20 x 1.1 = 22; Kahawa 30 x 1.18 x 1.1 = 39; comfort (394 - 247) x 2 x 2 = 588 plus (1,220 - 830) x 3 x 1.12 = 1,310.40, x 1.1 = 2,088. (6) Avocet is a private tour (overview page); meals and drinks spelled out for all three. (7) Nungwi and Kendwa (Frommer's) and the central Serengeti (Wikivoyage) described. (8) 'not yet out' and 'not yet listed' cut; agent named once in the body; 'flies to Zanzibar'. (9) Sources 45 -> 44: Cheapflights, both Zuri PDFs and the Kuala Lumpur fee page cut, the two ZRA pages merged, ECB entry now USD per EUR only; hotel box split into Nungwi and Kendwa; bands for Tembo and Langi Langi stay 'budget' as in where-to-stay (owner), the notes say they serve two levels. Arithmetic for two: budget unchanged (subtotal 4,612.88, total 5,074.17). Mid-range rooms 365.80 + 168 + 504 + 40 = 1,077.80; food 182 pp = 364; getting around 638 + 110 = 748; subtotal 7,089.80; buffer 708.98; total 7,798.78 -> 7,800, 3,900 each (TZS 2,681 x 3,900 = 10,455,900). Comfort getting around 638 + 35 + 90 = 763; subtotal 13,020.52; buffer 1,302.05; total 14,322.57 -> 14,320, 7,160 each. With London flights from: 6,690 / 9,420 / 15,940. Flightlink's fare page returned only navigation, so its times and fare rest on the 1 December read.",
+      "2026-12-05 fix round 2: (1) [bc] fixed: model now flies London-Kilimanjaro return; day 10 is Zanzibar-Arusha on the return half of Flightlink's USD 319 return (11:00 ZNZ-ARK 12:15, regional schedule PDF re-read 5 Dec via flightlink-0 firebase document) and the Arusha-Kilimanjaro car USD 120 for two (Jaynevy USD 60 pp each way, 1-1.5 h) at every level; open-jaw kept as one sentence (fare quoted at booking). (2) [bc] fixed as far as findable: Kahawa House (no own rates online; only agents, 2026), Tembo House (tembohotel.com publishes no rates), Arusha Coffee Lodge (Elewana page shows 'Rates & Seasons 2026' only; a second read hit a verification wall, not bypassed) stay on 2026 rates for the same months, said in one line; Langi Langi dated 'its own site, December 2026' (page undated); Zuri stays on Go2Africa 2027 (prices load by script now, rest on the earlier read); new finding: Zuri is now Beachcomber's and its own reservations resume 15 January 2027 (beachcomber-hotels.com), said once in copy. Open: Christmas FAQ still uses Go2Africa's 23 Dec 2026-9 Jan 2027 rate although direct booking reopens only 15 Jan 2027. (3) [bc] fixed: answer box gives nights, route, book-first, the three totals for two and two prices (safari from USD 1,080 pp, Flightlink USD 319 pp); per-person and with-flight figures only in the table; comfort detour dropped. (4) fixed: Easy Travel private half-day outings from beach hotels for two: spice farm 95 x 2 = 190 (budget), Jozani 135 x 2 = 270 (mid), Mnemba 135 x 2 = 270 (comfort). (5) fixed: one Kilimanjaro line (USD 4,320 per climber, about USD 300 crew tips, per kilimanjaro.json). (6) fixed: levy, VAT and TANAPA method sentences now plain statements; agent narrative cut from copy and hotel box; sources 44 -> 43 (Wikivoyage, three OSM routes and the Kuala Lumpur visa page cut, distances replaced by Jaynevy's 1-1.5 h; US multiple-entry now from the Washington embassy page; three Easy Travel tours and Beachcomber added). Arithmetic for two: budget subtotal 4,612.88 + 120 + 190 = 4,922.88, buffer 492.29, total 5,415.17 -> 5,420 (2,710 each); getting around 1,047.28, sights 320. Mid 7,089.80 + 120 + 270 = 7,479.80, buffer 747.98, total 8,227.78 -> 8,230 (4,110 each; 4,110 x 2,681 = 11,018,910, about TZS 11,020,000); getting around 868, sights 400. Comfort 13,020.52 + 120 + 270 = 13,410.52, buffer 1,341.05, total 14,751.57 -> 14,750 (7,380 each); getting around 883, sights 460. With London flights (+1,620): 7,040 / 9,850 / 16,370 (were 6,690 / 9,420 / 15,940). Christmas and long-rains FAQ differences unchanged."
+    ]
+  },
+  "duration": "10 days, nine nights",
+  "base": "Arusha, Tarangire, the Serengeti, Ngorongoro, Stone Town, Nungwi and Kendwa",
+  "season": "February 2027",
+  "sections": [
+    {
+      "title": "The nine-night totals",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "| Level | Per person (USD) | For two (USD) | For two with London flights, from (USD) |\n|---|---:|---:|---:|\n| Budget | 2,710 | 5,420 | 7,040 |\n| Mid-range | 4,110 | 8,230 | 9,850 |\n| Comfort | 7,380 | 14,750 | 16,370 |",
+        "The model is two adults sharing one room for nine nights in February 2027, between the short rains and the long rains. The safari packages, the flights within Tanzania, Ahadi Lodge and the Kendwa resort are priced at their rates for February 2027; Kahawa House, Tembo House and Arusha Coffee Lodge at their 2026 rates for the same months, and Langi Langi at the from-rates on its own site in December 2026. Prices are in US dollars, as lodges and operators quote them; at the Bank of Tanzania's mean rate of TZS 2,681 per USD on 1 December 2026, USD 4,110 is about TZS 11,020,000.",
+        "Night 1 is in Arusha and nights 2 to 5 belong to a five-day safari package. At the budget and mid-range levels you fly to Zanzibar on the evening of day 6, sleep in Stone Town and spend nights 7 to 9 in Nungwi. The comfort package's last day is a full day in the crater, so that plan spends night 6 in Arusha, flies to Zanzibar on the morning of day 7 and drives to Kendwa. The route follows our [ten-day itinerary](tanzania/tanzania-10-days), which costs more because it books its own camps, Kati Kati in the Serengeti among them, and a private vehicle by the day, where this guide buys the safari from one operator as a package.",
+        "| For two (USD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Rooms · Arusha and Zanzibar, with taxes | 650 | 1,080 | 5,710 |\n| Safari package · five days, four nights, park fees, meals, vehicle and guide | 2,160 | 4,360 | 5,670 |\n| Food · meals outside the room rates and the package | 330 | 360 | 280 |\n| Getting around · airport cars, flights Arusha–Zanzibar and back, island cars | 1,050 | 870 | 880 |\n| Sights · the guided Stone Town walk and one island outing | 320 | 400 | 460 |\n| SIM · a 10-day eSIM each | 80 | 80 | 80 |\n| Visas and inbound insurance | 190 | 190 | 190 |\n| Safari tips | 150 | 150 | 150 |\n| 10% buffer | 490 | 750 | 1,340 |\n| Total | 5,420 | 8,230 | 14,750 |",
+        "Figures are rounded to USD 10 after the arithmetic, so the lines can add up to USD 10 more than the total. The international flight is the only cost left out. The model flies London–Kilimanjaro return: a February 2027 economy return costs from about GBP 625 per person, about USD 810 each at the Bank of England's rate, and the last column of the first table adds USD 1,620 for two. Typical returns on the route run from GBP 732 to 1,076, about USD 950 to 1,400 each. An open-jaw ticket, into Kilimanjaro and home from Zanzibar, saves the day-10 flight and car to Kilimanjaro; its fare is quoted when you book."
+      ]
+    },
+    {
+      "title": "How the nine nights run",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "The route crosses two very different Tanzanias. The safari starts in Tarangire, baobab country known for its elephants, climbs over the crater highlands to the plains of the central Serengeti and comes back by the Ngorongoro Crater. On Zanzibar, Stone Town is a World Heritage old town shaped by centuries of seaborne trade between Asia and Africa. Nungwi, at the island's northern tip, is a large fishing village and Zanzibar's dhow-building capital, with beach bars along the sand and a sea that goes out less far at low tide than on the east coast. Kendwa, a little to the south, is a smaller fishing settlement on the same coast.",
+        "From about December to March the herds are on the southern short-grass plains around Ndutu, with calving peaking in February. All three packages sleep in the central Serengeti, not among the herds. A night at Ndutu, which lies in the Ngorongoro Conservation Area and pays its fee, puts you among the herds, and our [Serengeti guide](tanzania/serengeti) names the camps and prices a stay. Ramadan begins around 8 February 2027, depending on the moon sighting; on Zanzibar, avoid eating or drinking in public outside hotels and restaurants during the month, and our [festivals guide](tanzania/festivals-and-events-tanzania) has the dates.",
+        "Direct flights from Arusha to Zanzibar leave at 10:00, 13:00, 15:00, 17:00 and 18:30 on the airline's schedule for 15 July 2026 to 28 February 2027, taking about 1 hour 15 minutes (the 18:30 is timed at 1 hour 45 minutes and lands at 20:15). The budget and mid-range plans book the 18:30 on day 6, and the comfort plan the 10:00 on day 7. Back from Zanzibar, direct flights leave for Arusha at 08:00, 11:00, 15:00 and 16:45, taking 1 hour 15 minutes; the plans book the 11:00 on day 10, which lands at 12:15, and a car takes 1 to 1.5 hours on to Kilimanjaro airport for the flight home."
+      ],
+      "bullets": [
+        "Day 1: land at Kilimanjaro, 1 to 1.5 hours by car from Arusha, and sleep in Arusha.",
+        "Days 2 to 6: the safari package, with a night near Tarangire or Lake Manyara, two nights in the central Serengeti and a night near the crater. Budget and mid-range: back to Arusha on day 6 for the 18:30 flight and a night in Stone Town. Comfort: a full day in the crater and a second night in Arusha.",
+        "Day 7: budget and mid-range walk Stone Town in the morning and drive to Nungwi; comfort flies at 10:00 and drives to Kendwa.",
+        "Days 8 and 9: beach days with one half-day outing: the spice farm at budget, Jozani Forest at mid-range, and at comfort the Stone Town walk on day 8 and Mnemba snorkelling on day 9.",
+        "Day 10: the car to Zanzibar airport, 1 to 1.5 hours from Nungwi or Kendwa, the 11:00 flight to Arusha, a car to Kilimanjaro airport and the flight home."
+      ]
+    },
+    {
+      "title": "Budget: a camping safari and simple rooms",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "The safari is Avocet Tanzania Safaris' five-day budget tour, a private departure run for your party alone, at USD 1,080 per person for two or more sharing, the same in every month of 2026 and 2027. The first safari night is at Kizumba Camp, a budget tented camp near Mto wa Mbu, the Serengeti nights are at Seronera Campsite and the last night is at Simba Campsite on the crater rim, with a crater game drive on the last morning and a return to Arusha in the afternoon. The price includes non-resident park fees, camping equipment and a sleeping bag, the driver-guide and pop-up roof 4x4, all taxes, and every meal from lunch on the first day to lunch on the last, with drinks other than spirits; it leaves out airport transfers, bath towels, tips (the operator suggests USD 15 per person per day) and any government increase in park fees. On a camping safari the campsite fee takes the place of the lodge concession fee.",
+        "Rooms come to about USD 650 for two. Ahadi Lodge in Arusha lists USD 130 for a double with breakfast and taxes outside its peak and low seasons, February included, and a half-board supplement of USD 20 per person for dinner. On Shangani Street in Stone Town, Tembo House is USD 130 for a standard double with breakfast, with a half-board supplement of USD 25 per person. Langi Langi Beach Bungalows on Nungwi beach lists its garden-view rooms from USD 100 a night. Zanzibar hotels add a 12% hotel levy and an infrastructure tax of up to USD 5 per person per night, both counted in the totals.",
+        "Food comes to about USD 165 per person: dinner at Ahadi (USD 20) and at Tembo House (USD 25), then on the north coast, from Maisha Nungwi's beach-bar menu, avocado toast and a Zanzibari spiced coffee for USD 11 each morning, dagaa, the tiny Zanzibari fish, with green banana fries and a fresh juice for USD 13 at lunch and a fish curry with a Kilimanjaro beer for USD 16 at dinner.",
+        "A full beach day for two comes to about USD 200: the Langi Langi room from USD 100 with USD 22 of levy and tax, breakfast for USD 22, lunch for USD 26 and dinner for USD 32.",
+        "The outing is Easy Travel's private half-day spice tour to Kizimbani Spice Farm, where you walk among clove, cinnamon, vanilla and nutmeg plants and taste the spices and fruit: USD 95 per person for two from a beach hotel, USD 190 for two, with the farm's entrance and the return drive included and lunch extra."
+      ]
+    },
+    {
+      "title": "Mid-range: a private lodge safari and a sea view",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "The safari is Nkollo Tours & Safaris' private five-day tour at USD 2,178 per person for two sharing one room in 2027, the mid-range circuit our [safari guide](tanzania/safari-tanzania) lays out day by day. Nights 2 and 5 are at Farm of Dreams Lodge, a mid-range lodge 1 to 2 hours' drive from Tarangire and from the crater, and the Serengeti nights at Safari Haven Serengeti Camp, a tented camp in the central Serengeti, with the crater game drive on day 4 and a last game drive at Lake Manyara before the drive back to Arusha. The price includes non-resident park fees, all taxes and VAT, the driver-guide and vehicle, every meal from lunch on the first day to lunch on the last, with drinks other than spirits, and a transfer from and back to the airport, used here for the pickup at Kilimanjaro on day 1 and the drop at Arusha Airport on day 6; it leaves out tips and any government increase in park fees.",
+        "Rooms come to about USD 1,080 for two. Kahawa House, a guesthouse on a coffee farm outside Arusha, is USD 310 for a double with breakfast from January to March, plus 18% VAT, USD 56; dinner there is USD 20 per person. At Tembo House the double with a pool or sea view and a balcony is USD 150 with breakfast, with the same USD 25 half-board supplement, and Langi Langi lists its sea-view suites from USD 150 a night. The Zanzibar levy and tax are added as at the budget level.",
+        "Food comes to about USD 182 per person: the two dinners in Arusha and Stone Town; on the north coast the same USD 11 breakfast, a fish curry with a juice for USD 16 at lunch, and dinners of grilled octopus with a fresh coconut juice for USD 19 on two nights and the catch of the day with the same juice for USD 18 on the third.",
+        "Day 7 for two shows the island half: breakfast in the Tembo rate, the guided walk at USD 130, the car to Nungwi at USD 45, lunch for USD 32, dinner for USD 38 and the sea-view suite at USD 150 with USD 28 of levy and tax, about USD 420 in all.",
+        "The outing is Easy Travel's private half-day Jozani Forest tour in Jozani Chwaka Bay National Park, Zanzibar's only national park, with a forest walk to look for the endemic Zanzibar red colobus monkey and a mangrove boardwalk: USD 135 per person for two from a beach hotel, USD 270 for two, park entrance and the return drive included, lunch extra."
+      ]
+    },
+    {
+      "title": "Comfort: luxury camps and a beach resort",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "The safari is Akondo Adventures' private five-day tour at USD 2,835 per person for two sharing a room, the same for 2026 and 2027. The first safari night is at Escarpment Luxury Lodge above Lake Manyara, the Serengeti nights at Signature Serengeti Luxury Tented Safari Camp in the central Serengeti and the last night at Embalakai Ngorongoro Camp, a luxury tented camp less than an hour from the crater; the last day is a full game drive on the crater floor with a picnic lunch, then the drive back to Arusha. The price includes non-resident park fees, all taxes and VAT, the driver-guide and vehicle, every meal up to lunch on the last day, with drinks other than spirits on the first three days, and a transfer from and back to the airport, used here for the pickup at Kilimanjaro on day 1; it leaves out tips and any government increase in park fees.",
+        "Rooms come to about USD 5,710 for two. Arusha Coffee Lodge, on a coffee plantation in Sombetini near Arusha Airport, lists its Plantation Room with breakfast at USD 394 per person sharing from 4 January to 28 February, USD 788 a night for two, for night 1 and again for night 6. A Zuri Zanzibar bungalow on Kendwa beach is USD 1,220 a night for two on half board from 10 January to 31 March 2027 (USD 610 per person sharing through Go2Africa), so breakfast and dinner are in the rate; the Zanzibar levy and tax are added. The resort is now part of Beachcomber Resorts, and its own reservations reopen on 15 January 2027.",
+        "Food comes to about USD 139 per person: the lodge's pre-booked dinner in Arusha at USD 50 on each of the two nights, and three lunches at Kendwa Rocks on the same beach, a beef pilau with a fresh mango juice for TZS 35,000, about USD 13.",
+        "A beach day for two at Zuri with the Stone Town walk comes to about USD 1,590: the bungalow at USD 1,220 with about USD 156 of levy and tax, breakfast and dinner included, the walk with its return transfer from Kendwa at USD 190 and lunch for USD 26.",
+        "The outing is Easy Travel's private half-day Mnemba snorkelling trip: a local boat from the north-east coast to the coral reefs around Mnemba Island, with reef fish and a chance of dolphins, at USD 135 per person for two from a beach hotel, USD 270 for two, marine fees and the return drive included, lunch extra."
+      ]
+    },
+    {
+      "title": "Getting around, park fees and the rest",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "Flightlink's published return fare from Arusha to Zanzibar is USD 319 per person, USD 638 for two: the outbound half flies you to the island and the return half brings you back to Arusha on day 10. The mid-range and comfort packages collect you at Kilimanjaro airport on day 1 within their price, although the tour starts the next morning; only the room that night is extra. The camping safari includes no airport transfer, so the budget level pays a private car from Kilimanjaro airport to Arusha at USD 60 per person, USD 120 for two, and on day 6 a private car from Arusha town to Arusha Airport from EUR 54.35, about USD 60. The mid-range tour ends with its own drop at Arusha Airport. The comfort plan flies the morning after its tour ends and pays the lodge's car to Arusha Airport, USD 35 per vehicle. On day 10 every level pays the private car from Arusha to Kilimanjaro airport, USD 120 for two. On Zanzibar a fixed-price car costs USD 20 from the airport to Stone Town, USD 45 from Stone Town to Nungwi or Kendwa and USD 45 between the airport and the north coast, per car. Getting around comes to about USD 1,050 for two at the budget level, USD 870 at mid-range and USD 880 at comfort.",
+        "Park and conservation fees are inside all three packages. For scale, a non-resident adult pays TZS 178,850 (about USD 67) per 24 hours in the Serengeti and TZS 127,750 (about USD 48) in Tarangire, Lake Manyara and Arusha National Park. These are TANAPA's 2026/27 rates, VAT included. Operators list the Ngorongoro Conservation Area fee at USD 70.80 per adult per 24 hours, also due when a vehicle crosses the area to the Serengeti, and the crater service fee at USD 295 per vehicle per descent, both with VAT, and lodges and camps inside the parks add a concession fee per person per night. Each package price covers park fees for non-residents, every activity on its itinerary, the crater game drive among them, and all accommodation, the campsites on the camping safari included; our [safari guide](tanzania/safari-tanzania) sets out every fee.",
+        "Easy Travel's private half-day walk takes in Christ Church Cathedral on the site of the old slave market, the Old Fort, Forodhani Gardens and Freddie Mercury House, with the entrance fees of its stops included: USD 65 per person for two from a Stone Town hotel, or USD 95 each from a beach hotel with the return drive.",
+        "An Airalo Tanzania eSIM for 10 days costs USD 38 per person. The single-entry tourist visa is USD 50 per adult, USD 100 for two, and the totals use it; US and Irish citizens pay USD 100 each, USD 200 for two; for US citizens that is a 12-month multiple-entry visa. The compulsory inbound insurance is USD 44 per adult, bought from the National Insurance Corporation when the mainland is your first point of entry; our [entry guide](tanzania/entry-tanzania) covers both. Safari tips are USD 15 per person per day for the five days at every level, the figure our [money guide](tanzania/money-tanzania) uses and Avocet's guideline; Nkollo and Akondo suggest USD 10, which saves USD 50 for two. The 10% buffer covers drinks, tips on Zanzibar and small purchases.",
+        "Adding Kilimanjaro: our [Kilimanjaro guide](tanzania/kilimanjaro) prices a seven-day Machame climb on a group departure of 3 to 11 February 2027 at about USD 4,320 per climber on the ground, with about USD 300 of crew tips; the visa and insurance in that figure are already in these totals."
+      ]
+    }
+  ],
+  "hotelBases": [
+    {
+      "name": "Arusha",
+      "address": "Arusha, Tanzania",
+      "note": "Night 1 at every level, and night 6 at comfort.",
+      "hotels": [
+        {
+          "name": "Ahadi Lodge",
+          "address": "Moravian Street, Kiranyi, Arusha, Tanzania",
+          "band": "budget",
+          "note": "The budget night before the camping safari, with dinner on half board.",
+          "rate": "USD 130 double with breakfast and taxes, February included; USD 150 in December, July and August; USD 110 March to May."
+        },
+        {
+          "name": "Kahawa House",
+          "address": "Acacia Grove Avenue, Arusha, Tanzania",
+          "band": "mid",
+          "note": "The mid-range night, a guesthouse on a coffee farm outside town.",
+          "rate": "USD 300 double with breakfast 1-15 December 2026; USD 310 from 16 December and January-March (2026 rate for those months); 18% VAT extra."
+        },
+        {
+          "name": "Arusha Coffee Lodge",
+          "address": "Sombetini, off the Dodoma road, Arusha, Tanzania",
+          "band": "upper",
+          "note": "The comfort nights before and after the safari, near Arusha Airport.",
+          "rate": "USD 394 per person sharing with breakfast, 4 January to 28 February (2026 rate for those months)."
+        }
+      ]
+    },
+    {
+      "name": "Stone Town",
+      "address": "Shangani, Stone Town, Zanzibar, Tanzania",
+      "note": "Night 6 at budget and mid-range, after the evening flight.",
+      "hotels": [
+        {
+          "name": "Tembo House Hotel",
+          "address": "Shangani Street, Shangani, Stone Town, Zanzibar, Tanzania",
+          "band": "budget",
+          "note": "One hotel for two levels: a standard double at budget and a pool or sea-view double at mid-range, a short walk from the Old Fort.",
+          "rate": "USD 130 standard double, USD 150 pool or sea-view double, with breakfast (2026 rates); half board USD 25 per person more."
+        }
+      ]
+    },
+    {
+      "name": "Nungwi",
+      "address": "Nungwi, Zanzibar, Tanzania",
+      "note": "Nights 7 to 9 at budget and mid-range.",
+      "hotels": [
+        {
+          "name": "Langi Langi Beach Bungalows",
+          "address": "Nungwi Beach, Nungwi, Zanzibar, Tanzania",
+          "band": "budget",
+          "note": "One hotel for two levels: a garden-view room at budget and a sea-view suite at mid-range, on Nungwi beach.",
+          "rate": "From USD 100 for a garden-view room and from USD 150 for a sea-view suite a night (its own site, December 2026)."
+        }
+      ]
+    },
+    {
+      "name": "Kendwa",
+      "address": "Kendwa, Zanzibar, Tanzania",
+      "note": "Nights 7 to 9 at comfort.",
+      "hotels": [
+        {
+          "name": "Zuri Zanzibar",
+          "address": "Kendwa Beach, Zanzibar, Tanzania",
+          "band": "upper",
+          "note": "The comfort beach nights, bungalows in gardens on Kendwa beach.",
+          "rate": "USD 1,220 per room per night for two, half board, 10 January-31 March and 1 June-30 November 2027; USD 1,340 23 December 2026-9 January 2027; USD 830 1 April-31 May 2027 (Go2Africa). Own reservations reopen 15 January 2027."
+        }
+      ]
+    }
+  ],
+  "staySection": 4,
+  "stayText": "Book the rooms the packages leave to you: the Arusha, Stone Town and beach hotels priced above, in {places}. The safari nights come with the package.",
+  "related": [
+    "tanzania-10-days",
+    "safari-tanzania",
+    "tanzania-7-days",
+    "kilimanjaro",
+    "transport-tanzania",
+    "where-to-stay-tanzania"
+  ],
+  "faqs": [
+    {
+      "q": "How many nights does the budget cover?",
+      "a": "Nine nights, with departure on day 10: one in Arusha, four on the safari, then one in Stone Town and three in Nungwi, or at comfort a second night in Arusha and three in Kendwa. On day 10 you fly from Zanzibar back to Arusha and drive to Kilimanjaro airport for the flight home."
+    },
+    {
+      "q": "Are park fees inside the totals?",
+      "a": "Yes. All three safari packages list non-resident park fees as included, and none is added on Zanzibar for this route. A government increase in park fees after booking is excluded by all three operators and would be added to your bill."
+    },
+    {
+      "q": "What does the same trip cost over Christmas?",
+      "a": "The safari packages cost the same. At comfort the trip comes to about USD 440 more for two, because the Zuri Zanzibar rate is USD 1,340 a night from 23 December 2026 to 9 January 2027 instead of USD 1,220; at budget, Ahadi Lodge's December rate of USD 150 adds about USD 20."
+    },
+    {
+      "q": "Can we fly from the Serengeti straight to Zanzibar?",
+      "a": "Yes, with a stop in Arusha: the airline's safari schedule for 15 July 2026 to 28 February 2027 has a Serengeti to Zanzibar flight that leaves at 11:30 and lands at 14:15. Operators book the seats, and its agent fare sheet lists USD 395 one way from Seronera before any operator mark-up. The packages priced here end by road in Arusha."
+    },
+    {
+      "q": "Do the budgets work for a group of four?",
+      "a": "Yes. The mid-range circuit falls to USD 1,688 per person for four in two rooms, Akondo lists USD 2,763 per person for four people in two rooms, and Avocet keeps USD 1,080 per person for two or more sharing; the cars on Zanzibar are priced per car, so they cost the same for four."
+    },
+    {
+      "q": "Is the trip cheaper in the long rains?",
+      "a": "Only at comfort. Avocet, Nkollo and Akondo charge one price for the whole of 2027, so the safari costs the same. In April and May the budget trip is about USD 20 cheaper for two, on Ahadi Lodge's March-to-May rate of USD 110, and the mid-range trip about USD 40 cheaper, on Kahawa House's rate of USD 280. The comfort trip falls by about USD 2,090: Arusha Coffee Lodge's green-season rate is USD 247 per person sharing, and the Zuri Zanzibar rate is USD 830 a night from 1 April to 31 May 2027. Both months fall in the long rains, from about mid-March to May, which our [best-time guide](tanzania/best-time-tanzania) describes."
+    },
+    {
+      "q": "Can a solo traveller use these budgets?",
+      "a": "Only at budget: Avocet takes a single traveller on its five-day camping safari at USD 1,209 in 2027, while the Nkollo and Akondo circuits are not sold to solo travellers. Our [safari guide](tanzania/safari-tanzania) names a shared lodge safari that takes single travellers with a room of their own."
+    }
+  ],
+  "costSummary": {
+    "days": 10,
+    "months": [
+      [
+        2,
+        2
+      ]
+    ],
+    "currency": "USD",
+    "midPerPerson": 4110,
+    "eurRate": 1.0907,
+    "rateSource": [
+      "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-01&endPeriod=2026-12-01&format=csvdata"
+    ],
+    "rateCheckedOn": "2026-12-01"
+  },
+  "sources": [
+    {
+      "label": "SafariBookings, Avocet Tanzania Safaris 5-Day Tarangire, Serengeti and Ngorongoro Budget Tour: rates and inclusions",
+      "url": "https://www.safaribookings.com/rates/t8222",
+      "supports": "This operator's USD 1,080 per person for two or more sharing in 2026 and 2027; included: non-resident park fees, all activities, all accommodation, camping equipment, sleeping bag, driver-guide, transport, all taxes and VAT, meals and drinks as listed day by day; excluded: round-trip airport transfer, bath towels, tips (guideline USD 15 per person per day), personal items and any government increase of taxes or park fees; USD 1,209 for a solo traveller in 2027.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "SafariBookings, Avocet Tanzania Safaris budget tour: day by day",
+      "url": "https://www.safaribookings.com/day/t8222",
+      "supports": "This operator's nights: Kizumba Camp near Mto wa Mbu, Seronera Campsite for two nights, Simba Campsite near the crater; crater game drive on the last morning; arrival in Arusha in the afternoon for drop-off at your hotel; meals: lunch and dinner on day 1, all meals on days 2 to 4, breakfast and lunch on day 5, all drinks except spirits; airport transfers arranged at extra cost. The tour's overview page (https://www.safaribookings.com/tours/t8222) lists it as a private tour, organized exclusively for the party, open to solo travellers.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "SafariBookings, Akondo Adventures 5-Day Epic Safari in Tarangire, Serengeti & Ngorongoro: rates and inclusions",
+      "url": "https://www.safaribookings.com/rates/t89551",
+      "supports": "This operator's USD 2,835 per person for two sharing a room and USD 2,763 per person for four in two rooms, in 2026 and 2027, not sold to solo travellers; included: non-resident park fees, all activities, accommodation, driver-guide, transport, all taxes and VAT, round-trip airport transfer, meals and drinks as listed day by day; excluded: tips (guideline USD 10 per person per day), personal items and any government increase of taxes or park fees.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "SafariBookings, Akondo Adventures 5-Day Epic Safari: day by day",
+      "url": "https://www.safaribookings.com/day/t89551",
+      "supports": "This operator's nights (Escarpment Luxury Lodge Manyara, Signature Serengeti Luxury Tented Safari Camp for two nights, Embalakai Ngorongoro Camp less than an hour from the crater); day 5 a full-day crater game drive with a picnic lunch, then the drive back to Arusha; all meals on days 1 to 4, breakfast and lunch on day 5; all drinks except spirits on days 1 to 3, non-alcoholic drinks on day 4, drinking water on day 5; on arrival guests are collected from the airport, accommodation before the tour at extra cost, drop-off at the airport at the end. Its getting-there page (https://www.safaribookings.com/gettingthere/t89551) names Kilimanjaro Airport or Arusha Airport and states that a transfer from and back to the airport is included.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Ahadi Lodge, rates",
+      "url": "https://www.ahadilodge.com/rates/",
+      "supports": "This lodge's own bed-and-breakfast rates per room, taxes included: double or twin USD 110 (March to May), USD 130 (rest of the year) and USD 150 (December, July and August); half-board supplement USD 20 per person.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "African Spice Safaris, Kahawa House rates",
+      "url": "https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/",
+      "supports": "This agent's 2026 table for the guesthouse, double with breakfast: USD 310 for 1 January to 31 March, USD 280 for 1 April to 31 May; dinner USD 20 per person; rates exclude taxes.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Tanzania Revenue Authority, Value Added Tax",
+      "url": "https://tra.go.tz/page/value-added-tax-vat",
+      "supports": "Standard VAT rate of 18% on taxable supplies of goods and services in Mainland Tanzania.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Elewana Collection, Arusha Coffee Lodge rates and seasons 2026",
+      "url": "https://elewanacollection.com/arusha-coffee-lodge/rates-and-seasons",
+      "supports": "This lodge's 2026 Plantation Room bed and breakfast per person sharing: USD 394 for 4 January to 28 February, 1 June to 31 October and 20 December to 3 January; USD 247 in the green season, 1 April to 31 May; pre-booked dinner USD 50 per adult; Arusha Airport airstrip transfer USD 35 per vehicle.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "African Spice Safaris, Tembo House Hotel rates",
+      "url": "https://africanspicesafaris.com/tour/tembo-house-hotel-stone-town-zanzibar-tanzania/",
+      "supports": "This hotel's 2026 rates with breakfast: standard double USD 130, pool or sea-view double with balcony USD 150; half-board supplement USD 25 per person.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Langi Langi Beach Bungalows, Nungwi",
+      "url": "https://www.langilangizanzibar.com/",
+      "supports": "This hotel's position on Nungwi beach and its own room rates: standard garden-view rooms from USD 100 per night, sea-view suites from USD 150 per night.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Zuri Zanzibar, rates (Go2Africa)",
+      "url": "https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort",
+      "supports": "This agent's half-board rates per person sharing, lowest room per season: USD 670 for 23 December 2026-9 January 2027, USD 610 for 10 January-31 March 2027, USD 415 for 1 April-31 May 2027. Supports this agent's rates only.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Beachcomber Resorts, Zuri Zanzibar",
+      "url": "https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar",
+      "supports": "Zuri Zanzibar in Kendwa has joined Beachcomber Resorts; reservations are temporarily unavailable and will resume on 15 January 2027.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Zanzibar Revenue Authority, Hotel Levy and Infrastructure Tax",
+      "url": "https://www.zanrevenue.org/tax/hotel-levy",
+      "supports": "Hotel levy of 12% of the chargeable value of services at hotels and guesthouses; infrastructure tax of USD 1 to 5 per person per day by hotel star rating (tax page https://www.zanrevenue.org/tax/zrb).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Kendwa Rocks, à la carte menu",
+      "url": "https://www.kendwarocks.com/media/pdfs/a_la_carte_menu_kendwarocks_zanzibar.pdf",
+      "supports": "Kendwa Rocks' own price for a beef pilau: TZS 27,000.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Kendwa Rocks, drinks menu",
+      "url": "https://www.kendwarocks.com/media/pdfs/drinks_menu_kendwarocks_zanzibar.pdf",
+      "supports": "Kendwa Rocks' own price for a fresh mango juice: TZS 8,000.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "UNESCO, decision 24 COM X.C.1, Stone Town of Zanzibar",
+      "url": "https://whc.unesco.org/en/decisions/2501",
+      "supports": "Stone Town's inscription on the World Heritage List for its cultural fusion and centuries of seaborne trade between Asia and Africa.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Frommer's, Unguja coast",
+      "url": "https://www.frommers.com/destinations/unguja-coast/",
+      "supports": "Ras Nungwi on the north-western tip, a large fishing village and the dhow-building capital of Zanzibar, with beach bars, where the ocean does not recede as far during low tide as on the east coast; Kendwa, a little south of Nungwi, a smaller fishing settlement.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "NASA Earth Observatory, Circling the Serengeti",
+      "url": "https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/",
+      "supports": "Wildebeest congregate at Ndutu, at the southern tip of the Serengeti plains, from December to March and give birth there each February; Ndutu lies in the Ngorongoro Conservation Area.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "UAE Astronomy Centre projection, reported by The National, Ramadan 2027",
+      "url": "https://www.thenationalnews.com/news/uae/2026/10/06/ramadan-2027-uae-dates-eid-al-fitr-holiday/",
+      "supports": "Ramadan 2027 projected to begin on 8 February, subject to the moon sighting.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "UK FCDO, Tanzania safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
+      "supports": "A high proportion of Muslims on Zanzibar; during Ramadan avoid eating or drinking in public outside hotels or restaurants.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "TANAPA, Northern Zone quick reference (October 2024)",
+      "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf",
+      "supports": "Tarangire's elephants and ancient baobab trees; the vast plains of the northern parks.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Flightlink, Domestic & Regional Schedules & Fares, 15 July 2026 to 28 February 2027",
+      "url": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
+      "supports": "Schedule and fares valid 15 July 2026 to 28 February 2027: direct Arusha to Zanzibar departures at 10:00, 13:00, 15:00, 17:00 and 18:30 (about 1 h 15 min; 18:30 arriving 20:15), direct Zanzibar to Arusha departures at 08:00, 11:00 (arriving 12:15), 15:00 and 16:45, and the published Arusha-Zanzibar return fare of USD 319 gross per person, inclusive of taxes, fuel surcharge and fees.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Flightlink, Safari Schedules & Fares, 15 July 2026 to 28 February 2027",
+      "url": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
+      "supports": "Agent net fare of USD 395 one way from Seronera to Zanzibar, and a scheduled Serengeti to Zanzibar flight leaving at 11:30 and arriving at 14:15.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Jaynevy Tours, airport transfers",
+      "url": "https://www.jaynevytours.com/kilimanjaro-airport-pickup.html",
+      "supports": "This operator's private transfer between Kilimanjaro airport and Arusha at USD 60 per person each way, 1 to 1.5 hours by road; Zanzibar airport to Nungwi or Kendwa 1 to 1.5 hours.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Suntransfers, Arusha Airport to Arusha",
+      "url": "https://www.suntransfers.com/arusha-airport-to-arusha",
+      "supports": "This company's private transfer between Arusha Airport and Arusha from EUR 54.35, about 25 minutes.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "GoZanzibar Transfers, routes and prices",
+      "url": "https://gozanzibartransfers.com/routes",
+      "supports": "This company's fixed prices per car: airport to Stone Town USD 20, Stone Town to Nungwi or Kendwa USD 45, airport to or from Nungwi and Kendwa USD 45.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Easy Travel, Stone Town walking tour",
+      "url": "https://www.easytravel.co.tz/tours/stone-town-walking-tour/",
+      "supports": "This operator's private half-day walk: USD 65 per person for two from Stone Town hotels, USD 95 per person for two from beach hotels with return transfers; the Anglican cathedral and former slave market, the Old Fort, Forodhani Gardens, Freddie Mercury House and the House of Wonders area; entrance fees for the attractions on the tour included.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Easy Travel, Zanzibar spice tour",
+      "url": "https://www.easytravel.co.tz/tours/zanzibar-spice-tour/",
+      "supports": "This operator's private half-day tour to Kizimbani Spice Farm (cloves, cinnamon, vanilla, nutmeg; spice and fruit tastings): USD 95 per person for two from beach hotels, farm entrance and return transfer included, lunch excluded.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Easy Travel, Jozani Forest tour",
+      "url": "https://www.easytravel.co.tz/tours/jozani-forest-tour/",
+      "supports": "This operator's private half-day tour in Jozani Chwaka Bay National Park, Zanzibar's only national park (red colobus monkeys, forest walk, mangrove boardwalk): USD 135 per person for two from beach hotels, park entrance and return transfer included, lunch excluded.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Easy Travel, Mnemba Island snorkelling tour",
+      "url": "https://www.easytravel.co.tz/tours/mnemba-island-snorkeling-tour/",
+      "supports": "This operator's private half-day snorkelling trip by local boat from the north-east coast to the reefs around Mnemba Island, with a chance of dolphins: USD 135 per person for two from beach hotels, marine fees and return transfer included, lunch excluded.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Airalo, Tanzania eSIM",
+      "url": "https://www.airalo.com/tanzania-esim",
+      "supports": "This seller's Tanzania eSIM prices, including USD 38 for 10 days.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Tanzania National Parks (TANAPA) · Tariff 2026/27 (entrance fees)",
+      "url": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
+      "supports": "Entrance fees for a non-resident adult per 24 hours, listed in Tanzanian shillings, inclusive of 18% VAT where applicable, entry high season 16 May 2026 to 14 March 2027: Serengeti TZS 178,850; Tarangire, Lake Manyara and Arusha National Park TZS 127,750. About USD 67 and USD 48 at the Bank of Tanzania mean rate of TZS 2,681 per USD on 1 December 2026.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
+      "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
+      "supports": "This operator's listed Ngorongoro Conservation Area fee of USD 70.80 per adult per 24 hours including VAT, charged also when driving through to the Serengeti, and the crater service fee of USD 295 per vehicle per descent including VAT.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Embassy of Tanzania, Washington, visa information",
+      "url": "https://www.us.tzembassy.go.tz/services/category/visa-information",
+      "supports": "Ordinary visa USD 50, except USA USD 100 and Ireland USD 100; the visa for American citizens is USD 100, multiple entry, valid for 12 months.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Insurance Corporation of Tanzania, Inbound Travel Insurance",
+      "url": "https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7",
+      "supports": "Inbound travel insurance for foreign visitors at USD 44 per person.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Zanzibar Insurance Corporation, public notice on inbound insurance, 7 October 2026",
+      "url": "https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland",
+      "supports": "One policy covers the mainland and Zanzibar; the insurer is chosen by the first point of entry.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Bank of Tanzania, Exchange Rates",
+      "url": "https://www.bot.go.tz/ExchangeRate/excRates",
+      "supports": "Mean rate of TZS 2,681.0514 per USD on 1 December 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "European Central Bank, euro reference rate for the US dollar",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-01&endPeriod=2026-12-01&format=csvdata",
+      "supports": "USD 1.0907 per euro on 1 December 2026, used to convert the Arusha Airport car's euro price.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara (rates)",
+      "url": "https://www.safaribookings.com/rates/t90563",
+      "supports": "This operator's private-tour price per person: USD 2,178 for two in one room for 1 January-31 December 2027 (same in 2026), USD 1,688 per person for four in two rooms; not available to solo travellers; children of all ages, discount under 16, under-fives free; included non-resident park fees, all activities, accommodation, driver-guide, transport, taxes and VAT, round-trip airport transfer, meals and drinks as listed; excluded extra nights, tips (guideline USD 10 per person per day), personal items and government increases in taxes or park fees. Supports this business's price only.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara, day by day",
+      "url": "https://www.safaribookings.com/day/t90563",
+      "supports": "This operator's day-by-day route: day 1 Arusha to Tarangire, night at Farm of Dreams Lodge (mid-range, 1-2 hours from Tarangire); day 2 to the central Serengeti past the crater viewpoint; days 2-3 nights at Safari Haven Serengeti Camp (mid-range tented camp, central Serengeti); day 4 Ngorongoro Crater game drive, night at Farm of Dreams Lodge (1-2 hours from the crater); day 5 Lake Manyara National Park and back to Arusha. Private tour. Meals: lunch and dinner on day 1, all meals on days 2 to 4, breakfast and lunch on day 5, all drinks except spirits. On arrival guests are collected from the airport, accommodation before the tour at extra cost, drop-off at the airport at the end; its getting-there page (https://www.safaribookings.com/gettingthere/t90563) names Kilimanjaro Airport or Arusha Airport and states that a transfer from and back to the airport is included. Supports this business's itinerary only.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "KAYAK, Flights from London to Kilimanjaro",
+      "url": "https://www.kayak.co.uk/flight-routes/London-LON/Kilimanjaro-JRO",
+      "supports": "Comparison-site route page (not an airline): return deals London–Kilimanjaro for February 2027 departures from GBP 625 (1–15 February, more than one carrier) to GBP 664 (Qatar Airways, from 23 February) and GBP 680 (Kenya Airways, 6–17 and 8–19 February); typical return prices GBP 732–1,076.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Bank of England, Spot exchange rate, US dollars into sterling (XUDLUSS)",
+      "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxAZxSUx&FromSeries=1&ToSeries=50&DAT=RNG&FD=20&FM=Nov&FY=2026&TD=4&TM=Dec&TY=2026&FNY=Y&CSVF=TT&html.x=66&html.y=26&SeriesCodes=XUDLUSS&UsingCodes=Y&Filter=N&title=XUDLUSS&VPD=Y",
+      "supports": "USD 1.2978 per pound sterling on 3 December 2026, used to convert the London fare.",
+      "checkedOn": "2026-12-04"
+    },
+    {
+      "label": "Maisha Nungwi, beach-bar menu",
+      "url": "https://www.maishanungwi.com/beach-bar-menu",
+      "supports": "This restaurant's own menu prices in USD (undated): avocado toast 8, Zanzibari spiced coffee or tea 3, aubergine curry 12, fresh juice of the day 3, turmeric and coconut fish curry 13, octopus grilled 15, catch of the day 14, Kilimanjaro beer 3, a glass of South African False Bay white, red or rosé 5. Supports this business's prices only; dagaa 5, green banana fries 5, fresh coconut juice 4.",
+      "checkedOn": "2026-12-05"
+    }
+  ],
+  "photos": [
+    "tanzania-trip-cost-1",
+    "tanzania-trip-cost-2",
+    "tanzania-trip-cost-3",
+    "tanzania-trip-cost-4"
   ]
- },
- "duration": "10 days, nine nights",
- "base": "Arusha, Tarangire, the Serengeti, Ngorongoro, Stone Town, Nungwi and Kendwa",
- "season": "February 2027",
- "sections": [
-  {
-   "title": "The nine-night totals",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "| Level | Per person (USD) | For two (USD) | For two with London flights, from (USD) |\n|---|---:|---:|---:|\n| Budget | 2,540 | 5,070 | 6,690 |\n| Mid-range | 3,900 | 7,800 | 9,420 |\n| Comfort | 7,160 | 14,320 | 15,940 |",
-    "The model is two adults sharing one room for nine nights in February 2027, between the short rains and the long rains. The safari packages, the Zanzibar flight, Ahadi Lodge and the Kendwa resort are priced at their rates for February 2027. Kahawa House and Tembo House are priced from the 2026 rate table of a safari agent, African Spice Safaris, and Arusha Coffee Lodge from its own 2026 rates, for the same months. Prices are in US dollars, as lodges and operators quote them; at the Bank of Tanzania's mean rate of TZS 2,681 per USD on 1 December 2026, USD 3,900 is about TZS 10,460,000.",
-    "Night 1 is in Arusha and nights 2 to 5 belong to a five-day safari package. At the budget and mid-range levels you fly to Zanzibar on the evening of day 6, sleep in Stone Town and spend nights 7 to 9 in Nungwi. The comfort package's last day is a full day in the crater, so that plan spends night 6 in Arusha, flies to Zanzibar on the morning of day 7 and drives to Kendwa. The route follows our [ten-day itinerary](tanzania/tanzania-10-days), which costs more because it books its own camps, Kati Kati in the Serengeti among them, and a private vehicle by the day, where this guide buys the safari from one operator as a package.",
-    "| For two (USD) | Budget | Mid-range | Comfort |\n|---|---:|---:|---:|\n| Rooms · Arusha and Zanzibar, with taxes | 650 | 1,080 | 5,710 |\n| Safari package · five days, four nights, park fees, meals, vehicle and guide | 2,160 | 4,360 | 5,670 |\n| Food · meals outside the room rates and the package | 330 | 360 | 280 |\n| Getting around · airport transfers, flight to Zanzibar, island cars | 930 | 750 | 760 |\n| Sights · the guided Stone Town walk | 130 | 130 | 190 |\n| SIM · a 10-day eSIM each | 80 | 80 | 80 |\n| Visas and inbound insurance | 190 | 190 | 190 |\n| Safari tips | 150 | 150 | 150 |\n| 10% buffer | 460 | 710 | 1,300 |\n| Total | 5,070 | 7,800 | 14,320 |",
-    "Figures are rounded to USD 10 after the arithmetic, so the lines can add up to USD 10 more than the total. The international flight is the only cost left out. A London–Kilimanjaro economy return for February 2027 departures costs from about GBP 625 per person, about USD 810 each at the Bank of England’s rate, and the last column of the first table adds USD 1,620 for two. That is the lowest February fare listed; typical returns on the route run from GBP 732 to 1,076, about USD 950 to 1,400 each. Since the route ends on Zanzibar, the ticket to book is an open-jaw one, into Kilimanjaro and home from Zanzibar, and it is quoted when you book. With a plain Kilimanjaro return instead, the second half of the Arusha–Zanzibar return fare, already in the totals, flies you back to Arusha, and a private car from there to Kilimanjaro airport adds USD 120 for two."
-   ]
-  },
-  {
-   "title": "How the nine nights run",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "The route crosses two very different Tanzanias. The safari starts in Tarangire, baobab country known for its elephants, climbs over the crater highlands to the plains of the central Serengeti and comes back by the Ngorongoro Crater. On Zanzibar, Stone Town is a World Heritage old town shaped by centuries of seaborne trade between Asia and Africa. Nungwi, at the island's northern tip, is a large fishing village and Zanzibar's dhow-building capital, with beach bars along the sand and a sea that goes out less far at low tide than on the east coast. Kendwa, a little to the south, is a smaller fishing settlement on the same coast.",
-    "From about December to March the herds are on the southern short-grass plains around Ndutu, with calving peaking in February. All three packages sleep in the central Serengeti, where the Seronera River and the kopjes around it hold wildlife all year, so the game drives there do not depend on the herds. A night at Ndutu, which lies in the Ngorongoro Conservation Area and pays its fee, puts you among the herds, and our [Serengeti guide](tanzania/serengeti) names the camps and prices a stay. Ramadan begins around 8 February 2027, depending on the moon sighting; on Zanzibar, avoid eating or drinking in public outside hotels and restaurants during the month, and our [festivals guide](tanzania/festivals-and-events-tanzania) has the dates.",
-    "Direct flights from Arusha to Zanzibar leave at 10:00, 13:00, 15:00, 17:00 and 18:30 on the airline's schedule for 15 July 2026 to 28 February 2027, taking about 1 hour 15 minutes (the 18:30 is timed at 1 hour 45 minutes and lands at 20:15). The budget and mid-range plans book the 18:30 on day 6, and the comfort plan the 10:00 on day 7."
-   ],
-   "bullets": [
-    "Day 1: land at Kilimanjaro, about 56 km from Arusha, and sleep in Arusha.",
-    "Days 2 to 6: the safari package, with a night near Tarangire or Lake Manyara, two nights in the central Serengeti and a night near the crater. Budget and mid-range: back to Arusha on day 6 for the 18:30 flight and a night in Stone Town. Comfort: a full day in the crater and a second night in Arusha.",
-    "Day 7: budget and mid-range walk Stone Town in the morning and drive to Nungwi; comfort flies at 10:00 and drives to Kendwa.",
-    "Days 8 and 9: beach days; the comfort plan goes into Stone Town for its guided walk on day 8.",
-    "Day 10: the car back to Zanzibar airport, about 63 km from Nungwi or 61 km from Kendwa, and the flight home."
-   ]
-  },
-  {
-   "title": "Budget: a camping safari and simple rooms",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "The safari is Avocet Tanzania Safaris' five-day budget tour, a private departure run for your party alone, at USD 1,080 per person for two or more sharing, the same in every month of 2026 and 2027. The first safari night is at Kizumba Camp, a budget tented camp near Mto wa Mbu, the Serengeti nights are at Seronera Campsite and the last night is at Simba Campsite on the crater rim, with a crater game drive on the last morning and a return to Arusha in the afternoon. The price includes non-resident park fees, camping equipment and a sleeping bag, the driver-guide and pop-up roof 4x4, all taxes, and every meal from lunch on the first day to lunch on the last, with drinks other than spirits; it leaves out airport transfers, bath towels, tips (the operator suggests USD 15 per person per day) and any government increase in park fees. On a camping safari the campsite fee takes the place of the lodge concession fee.",
-    "Rooms come to about USD 650 for two. Ahadi Lodge in Arusha lists USD 130 for a double with breakfast and taxes outside its peak and low seasons, February included, and a half-board supplement of USD 20 per person for dinner. On Shangani Street in Stone Town, Tembo House is USD 130 for a standard double with breakfast on the agent's 2026 table, with a half-board supplement of USD 25 per person. Langi Langi Beach Bungalows on Nungwi beach lists its garden-view rooms from USD 100 a night. Zanzibar adds a 12% hotel levy and an infrastructure tax of USD 1 to 5 per person per night by star rating. None of the island rates used here says it includes them, so the totals add the levy to each rate and the top USD 5 for each island night.",
-    "Food comes to about USD 165 per person: dinner at Ahadi (USD 20) and at Tembo House (USD 25), then on the north coast, from Maisha Nungwi's beach-bar menu, avocado toast and a Zanzibari spiced coffee for USD 11 each morning, dagaa, the tiny Zanzibari fish, with green banana fries and a fresh juice for USD 13 at lunch and a fish curry with a Kilimanjaro beer for USD 16 at dinner.",
-    "A full beach day for two comes to about USD 200: the Langi Langi room from USD 100 with USD 22 of levy and tax, breakfast for USD 22, lunch for USD 26 and dinner for USD 32."
-   ]
-  },
-  {
-   "title": "Mid-range: a private lodge safari and a sea view",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "The safari is Nkollo Tours & Safaris' private five-day tour at USD 2,178 per person for two sharing one room in 2027, the mid-range circuit our [safari guide](tanzania/safari-tanzania) lays out day by day. Nights 2 and 5 are at Farm of Dreams Lodge, a mid-range lodge 1 to 2 hours' drive from Tarangire and from the crater, and the Serengeti nights at Safari Haven Serengeti Camp, a tented camp in the central Serengeti, with the crater game drive on day 4 and a last game drive at Lake Manyara before the drive back to Arusha. The price includes non-resident park fees, all taxes and VAT, the driver-guide and vehicle, every meal from lunch on the first day to lunch on the last, with drinks other than spirits, and a transfer from and back to the airport, used here for the pickup at Kilimanjaro on day 1 and the drop at Arusha Airport on day 6; it leaves out tips and any government increase in park fees.",
-    "Rooms come to about USD 1,080 for two. Kahawa House, a guesthouse on a coffee farm outside Arusha, is USD 310 for a double with breakfast from January to March on the agent's 2026 table, which leaves taxes out, so the total adds Tanzania's 18% VAT, USD 56; dinner there is USD 20 per person. At Tembo House the double with a pool or sea view and a balcony is USD 150 with breakfast, with the same USD 25 half-board supplement, and Langi Langi lists its sea-view suites from USD 150 a night. The levy and the top infrastructure tax are added as at the budget level.",
-    "Food comes to about USD 182 per person: the two dinners in Arusha and Stone Town; on the north coast the same USD 11 breakfast, a fish curry with a juice for USD 16 at lunch, and dinners of grilled octopus with a fresh coconut juice for USD 19 on two nights and the catch of the day with the same juice for USD 18 on the third.",
-    "Day 7 for two shows the island half: breakfast in the Tembo rate, the guided walk at USD 130, the car to Nungwi at USD 45, lunch for USD 32, dinner for USD 38 and the sea-view suite at USD 150 with USD 28 of levy and tax, about USD 420 in all."
-   ]
-  },
-  {
-   "title": "Comfort: luxury camps and a beach resort",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "The safari is Akondo Adventures' private five-day tour at USD 2,835 per person for two sharing a room, the same for 2026 and 2027. The first safari night is at Escarpment Luxury Lodge above Lake Manyara, the Serengeti nights at Signature Serengeti Luxury Tented Safari Camp in the central Serengeti and the last night at Embalakai Ngorongoro Camp, a luxury tented camp less than an hour from the crater; the last day is a full game drive on the crater floor with a picnic lunch, then the drive back to Arusha. The price includes non-resident park fees, all taxes and VAT, the driver-guide and vehicle, every meal up to lunch on the last day, with drinks other than spirits on the first three days, and a transfer from and back to the airport, used here for the pickup at Kilimanjaro on day 1; it leaves out tips and any government increase in park fees.",
-    "Rooms come to about USD 5,710 for two. Arusha Coffee Lodge, on a coffee plantation in Sombetini near Arusha Airport, lists its Plantation Room with breakfast at USD 394 per person sharing from 4 January to 28 February in its 2026 rates, USD 788 a night for two, for night 1 and again for night 6. A Zuri Zanzibar bungalow on Kendwa beach is costed at USD 1,220 a night for two on half board, the agent Go2Africa's lowest rate for 10 January to 31 March 2027 (USD 610 per person sharing), so breakfast and dinner are in the rate. The levy and the top infrastructure tax are added.",
-    "Food comes to about USD 139 per person: the lodge's pre-booked dinner in Arusha at USD 50 on each of the two nights, and three lunches at Kendwa Rocks on the same beach, a beef pilau with a fresh mango juice for TZS 35,000, about USD 13.",
-    "A beach day for two at Zuri with the Stone Town walk comes to about USD 1,590: the bungalow at USD 1,220 with about USD 156 of levy and tax, breakfast and dinner included, the walk with its return transfer from Kendwa at USD 190 and lunch for USD 26."
-   ]
-  },
-  {
-   "title": "Getting around, park fees and the rest",
-   "asOf": "2026-12-05",
-   "paragraphs": [
-    "Flightlink's published return fare from Arusha to Zanzibar is USD 319 per person; the totals budget that fare, USD 638 for two, since one-way fares are quoted only at booking. The mid-range and comfort packages collect you at Kilimanjaro airport on day 1 within their price, although the tour starts the next morning; only the room that night is extra. The camping safari includes no airport transfer, so the budget level pays a private car from Kilimanjaro airport to Arusha at USD 60 per person, USD 120 for two, and on day 6 a private car from Arusha town to Arusha Airport from EUR 54.35, about USD 60. The mid-range tour ends with its own drop at Arusha Airport. The comfort plan flies the morning after its tour ends and pays the lodge's car to Arusha Airport, USD 35 per vehicle. On Zanzibar a fixed-price car costs USD 20 from the airport to Stone Town, USD 45 from Stone Town to Nungwi or Kendwa and USD 45 between the airport and the north coast, per car. Getting around comes to about USD 930 for two at the budget level, USD 750 at mid-range and USD 760 at comfort.",
-    "Park and conservation fees are inside all three packages. For scale, a non-resident adult pays TZS 178,850 (about USD 67) per 24 hours in the Serengeti and TZS 127,750 (about USD 48) in Tarangire, Lake Manyara and Arusha National Park. These are TANAPA's 2026/27 tariff rates, listed in Tanzanian shillings with 18% VAT included. Operators list the Ngorongoro Conservation Area fee at USD 70.80 per adult per 24 hours, also due when a vehicle crosses the area to the Serengeti, and the crater service fee at USD 295 per vehicle per descent, both VAT included, and lodges and camps inside the parks add a concession fee per person per night. Each package price covers park fees for non-residents, every activity on its itinerary, the crater game drive among them, and all accommodation, the campsites on the camping safari included; our [safari guide](tanzania/safari-tanzania) sets out every fee.",
-    "Easy Travel's private half-day walk takes in Christ Church Cathedral on the site of the old slave market, the Old Fort, Forodhani Gardens and Freddie Mercury House, with the entrance fees of its stops included: USD 65 per person for two from a Stone Town hotel, or USD 95 each from a beach hotel with the return drive.",
-    "An Airalo Tanzania eSIM for 10 days costs USD 38 per person. The single-entry tourist visa is USD 50 per adult, USD 100 for two, and the totals use it; US and Irish citizens pay USD 100 each, USD 200 for two, and US citizens take the multiple-entry visa, bought online before flying. The compulsory inbound insurance is USD 44 per adult, bought from the National Insurance Corporation when the mainland is your first point of entry; our [entry guide](tanzania/entry-tanzania) covers both. Safari tips are USD 15 per person per day for the five days at every level, the figure our [money guide](tanzania/money-tanzania) uses and Avocet's guideline; Nkollo and Akondo suggest USD 10, which saves USD 50 for two. The 10% buffer covers drinks, tips on Zanzibar and small purchases."
-   ]
-  }
- ],
- "hotelBases": [
-  {
-   "name": "Arusha",
-   "address": "Arusha, Tanzania",
-   "note": "Night 1 at every level, and night 6 at comfort.",
-   "hotels": [
-    {
-     "name": "Ahadi Lodge",
-     "address": "Moravian Street, Kiranyi, Arusha, Tanzania",
-     "band": "budget",
-     "note": "The budget night before the camping safari, with dinner on half board.",
-     "rate": "USD 130 double with breakfast and taxes, February included; USD 150 in December, July and August; USD 110 March to May."
-    },
-    {
-     "name": "Kahawa House",
-     "address": "Acacia Grove Avenue, Arusha, Tanzania",
-     "band": "mid",
-     "note": "The mid-range night, a guesthouse on a coffee farm outside town.",
-     "rate": "USD 300 double with breakfast 1-15 December 2026; USD 310 from 16 December and January-March, its 2026 rate for those months; taxes extra (African Spice Safaris, agent's rate table)."
-    },
-    {
-     "name": "Arusha Coffee Lodge",
-     "address": "Sombetini, off the Dodoma road, Arusha, Tanzania",
-     "band": "upper",
-     "note": "The comfort nights before and after the safari, near Arusha Airport.",
-     "rate": "USD 394 per person sharing with breakfast, 4 January to 28 February, its 2026 rate for those months."
-    }
-   ]
-  },
-  {
-   "name": "Stone Town",
-   "address": "Shangani, Stone Town, Zanzibar, Tanzania",
-   "note": "Night 6 at budget and mid-range, after the evening flight.",
-   "hotels": [
-    {
-     "name": "Tembo House Hotel",
-     "address": "Shangani Street, Shangani, Stone Town, Zanzibar, Tanzania",
-     "band": "budget",
-     "note": "One hotel for two levels: a standard double at budget and a pool or sea-view double at mid-range, a short walk from the Old Fort.",
-     "rate": "USD 130 standard double, USD 150 pool or sea-view double, with breakfast (2026 rates, African Spice Safaris, agent's rate table); half board USD 25 per person more."
-    }
-   ]
-  },
-  {
-   "name": "Nungwi",
-   "address": "Nungwi, Zanzibar, Tanzania",
-   "note": "Nights 7 to 9 at budget and mid-range.",
-   "hotels": [
-    {
-     "name": "Langi Langi Beach Bungalows",
-     "address": "Nungwi Beach, Nungwi, Zanzibar, Tanzania",
-     "band": "budget",
-     "note": "One hotel for two levels: a garden-view room at budget and a sea-view suite at mid-range, on Nungwi beach.",
-     "rate": "From USD 100 for a garden-view room and from USD 150 for a sea-view suite a night."
-    }
-   ]
-  },
-  {
-   "name": "Kendwa",
-   "address": "Kendwa, Zanzibar, Tanzania",
-   "note": "Nights 7 to 9 at comfort.",
-   "hotels": [
-    {
-     "name": "Zuri Zanzibar",
-     "address": "Kendwa Beach, Zanzibar, Tanzania",
-     "band": "upper",
-     "note": "The comfort beach nights, bungalows in gardens on Kendwa beach.",
-     "rate": "USD 790 per room per night for two, half board, 1-22 December 2026; USD 1,340 23 December 2026-9 January 2027; USD 1,220 10 January-31 March and 1 June-30 November 2027; USD 830 1 April-31 May and 1-22 December 2027 (Go2Africa, agent's lowest per-person-sharing rates doubled)."
-    }
-   ]
-  }
- ],
- "staySection": 4,
- "stayText": "Book the rooms the packages leave to you: the Arusha, Stone Town and beach hotels priced above, in {places}. The safari nights come with the package.",
- "related": [
-  "tanzania-10-days",
-  "safari-tanzania",
-  "tanzania-7-days",
-  "kilimanjaro",
-  "transport-tanzania",
-  "where-to-stay-tanzania"
- ],
- "faqs": [
-  {
-   "q": "How many nights does the budget cover?",
-   "a": "Nine nights, with departure on day 10: one in Arusha, four on the safari, then one in Stone Town and three in Nungwi, or at comfort a second night in Arusha and three in Kendwa."
-  },
-  {
-   "q": "Are park fees inside the totals?",
-   "a": "Yes. All three safari packages list non-resident park fees as included, and none is added on Zanzibar for this route. A government increase in park fees after booking is excluded by all three operators and would be added to your bill."
-  },
-  {
-   "q": "What does the same trip cost over Christmas?",
-   "a": "The safari packages cost the same. At comfort the trip comes to about USD 440 more for two, because the Zuri Zanzibar rate is USD 1,340 a night from 23 December 2026 to 9 January 2027 instead of USD 1,220; at budget, Ahadi Lodge's December rate of USD 150 adds about USD 20."
-  },
-  {
-   "q": "Can we fly from the Serengeti straight to Zanzibar?",
-   "a": "Yes, with a stop in Arusha: the airline's safari schedule for 15 July 2026 to 28 February 2027 has a Serengeti to Zanzibar flight that leaves at 11:30 and lands at 14:15. Operators book the seats, and its agent fare sheet lists USD 395 one way from Seronera before any operator mark-up. The packages priced here end by road in Arusha."
-  },
-  {
-   "q": "Do the budgets work for a group of four?",
-   "a": "Yes. The mid-range circuit falls to USD 1,688 per person for four in two rooms, Akondo lists USD 2,763 per person for four people in two rooms, and Avocet keeps USD 1,080 per person for two or more sharing; the cars on Zanzibar are priced per car, so they cost the same for four."
-  },
-  {
-   "q": "Is the trip cheaper in the long rains?",
-   "a": "Only at comfort. Avocet, Nkollo and Akondo charge one price for the whole of 2027, so the safari costs the same. In April and May the budget trip is about USD 20 cheaper for two, on Ahadi Lodge's March-to-May rate of USD 110, and the mid-range trip about USD 40 cheaper, on Kahawa House's rate of USD 280. The comfort trip falls by about USD 2,090: Arusha Coffee Lodge's green-season rate is USD 247 per person sharing, and the Zuri Zanzibar rate is USD 830 a night from 1 April to 31 May 2027. Both months fall in the long rains, from about mid-March to May, which our [best-time guide](tanzania/best-time-tanzania) describes."
-  },
-  {
-   "q": "Can a solo traveller use these budgets?",
-   "a": "Only at budget: Avocet takes a single traveller on its five-day camping safari at USD 1,209 in 2027, while the Nkollo and Akondo circuits are not sold to solo travellers. Our [safari guide](tanzania/safari-tanzania) names a shared lodge safari that takes single travellers with a room of their own."
-  }
- ],
- "costSummary": {
-  "days": 10,
-  "months": [
-   [
-    2,
-    2
-   ]
-  ],
-  "currency": "USD",
-  "midPerPerson": 3900,
-  "eurRate": 1.0907,
-  "rateSource": [
-   "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-01&endPeriod=2026-12-01&format=csvdata"
-  ],
-  "rateCheckedOn": "2026-12-01"
- },
- "sources": [
-  {
-   "label": "SafariBookings, Avocet Tanzania Safaris 5-Day Tarangire, Serengeti and Ngorongoro Budget Tour: rates and inclusions",
-   "url": "https://www.safaribookings.com/rates/t8222",
-   "supports": "This operator's USD 1,080 per person for two or more sharing in 2026 and 2027; included: non-resident park fees, all activities, all accommodation, camping equipment, sleeping bag, driver-guide, transport, all taxes and VAT, meals and drinks as listed day by day; excluded: round-trip airport transfer, bath towels, tips (guideline USD 15 per person per day), personal items and any government increase of taxes or park fees; USD 1,209 for a solo traveller in 2027.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "SafariBookings, Avocet Tanzania Safaris budget tour: day by day",
-   "url": "https://www.safaribookings.com/day/t8222",
-   "supports": "This operator's nights: Kizumba Camp near Mto wa Mbu, Seronera Campsite for two nights, Simba Campsite near the crater; crater game drive on the last morning; arrival in Arusha in the afternoon for drop-off at your hotel; meals: lunch and dinner on day 1, all meals on days 2 to 4, breakfast and lunch on day 5, all drinks except spirits; airport transfers arranged at extra cost. The tour's overview page (https://www.safaribookings.com/tours/t8222) lists it as a private tour, organized exclusively for the party, open to solo travellers.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "SafariBookings, Akondo Adventures 5-Day Epic Safari in Tarangire, Serengeti & Ngorongoro: rates and inclusions",
-   "url": "https://www.safaribookings.com/rates/t89551",
-   "supports": "This operator's USD 2,835 per person for two sharing a room and USD 2,763 per person for four in two rooms, in 2026 and 2027, not sold to solo travellers; included: non-resident park fees, all activities, accommodation, driver-guide, transport, all taxes and VAT, round-trip airport transfer, meals and drinks as listed day by day; excluded: tips (guideline USD 10 per person per day), personal items and any government increase of taxes or park fees.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "SafariBookings, Akondo Adventures 5-Day Epic Safari: day by day",
-   "url": "https://www.safaribookings.com/day/t89551",
-   "supports": "This operator's nights (Escarpment Luxury Lodge Manyara, Signature Serengeti Luxury Tented Safari Camp for two nights, Embalakai Ngorongoro Camp less than an hour from the crater); day 5 a full-day crater game drive with a picnic lunch, then the drive back to Arusha; all meals on days 1 to 4, breakfast and lunch on day 5; all drinks except spirits on days 1 to 3, non-alcoholic drinks on day 4, drinking water on day 5; on arrival guests are collected from the airport, accommodation before the tour at extra cost, drop-off at the airport at the end. Its getting-there page (https://www.safaribookings.com/gettingthere/t89551) names Kilimanjaro Airport or Arusha Airport and states that a transfer from and back to the airport is included.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Ahadi Lodge, rates",
-   "url": "https://www.ahadilodge.com/rates/",
-   "supports": "This lodge's own bed-and-breakfast rates per room, taxes included: double or twin USD 110 (March to May), USD 130 (rest of the year) and USD 150 (December, July and August); half-board supplement USD 20 per person.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "African Spice Safaris, Kahawa House rates",
-   "url": "https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/",
-   "supports": "This agent's 2026 table for the guesthouse, double with breakfast: USD 310 for 1 January to 31 March, USD 280 for 1 April to 31 May; dinner USD 20 per person; rates exclude taxes.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Tanzania Revenue Authority, Value Added Tax",
-   "url": "https://tra.go.tz/page/value-added-tax-vat",
-   "supports": "Standard VAT rate of 18% on taxable supplies of goods and services in Mainland Tanzania.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Elewana Collection, Arusha Coffee Lodge rates and seasons 2026",
-   "url": "https://elewanacollection.com/arusha-coffee-lodge/rates-and-seasons",
-   "supports": "This lodge's 2026 Plantation Room bed and breakfast per person sharing: USD 394 for 4 January to 28 February, 1 June to 31 October and 20 December to 3 January; USD 247 in the green season, 1 April to 31 May; pre-booked dinner USD 50 per adult; Arusha Airport airstrip transfer USD 35 per vehicle.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "African Spice Safaris, Tembo House Hotel rates",
-   "url": "https://africanspicesafaris.com/tour/tembo-house-hotel-stone-town-zanzibar-tanzania/",
-   "supports": "This hotel's 2026 rates with breakfast: standard double USD 130, pool or sea-view double with balcony USD 150; half-board supplement USD 25 per person.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Langi Langi Beach Bungalows, Nungwi",
-   "url": "https://www.langilangizanzibar.com/",
-   "supports": "This hotel's position on Nungwi beach and its own room rates: standard garden-view rooms from USD 100 per night, sea-view suites from USD 150 per night.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Zuri Zanzibar, rates (Go2Africa)",
-   "url": "https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort",
-   "supports": "This agent's half-board rates per person sharing, lowest room per season: USD 670 for 23 December 2026-9 January 2027, USD 610 for 10 January-31 March 2027, USD 415 for 1 April-31 May 2027. Supports this agent's rates only.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Zanzibar Revenue Authority, Hotel Levy and Infrastructure Tax",
-   "url": "https://www.zanrevenue.org/tax/hotel-levy",
-   "supports": "Hotel levy of 12% of the chargeable value of services at hotels and guesthouses; infrastructure tax of USD 1 to 5 per person per day by hotel star rating (tax page https://www.zanrevenue.org/tax/zrb).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Kendwa Rocks, à la carte menu",
-   "url": "https://www.kendwarocks.com/media/pdfs/a_la_carte_menu_kendwarocks_zanzibar.pdf",
-   "supports": "Kendwa Rocks' own price for a beef pilau: TZS 27,000.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Kendwa Rocks, drinks menu",
-   "url": "https://www.kendwarocks.com/media/pdfs/drinks_menu_kendwarocks_zanzibar.pdf",
-   "supports": "Kendwa Rocks' own price for a fresh mango juice: TZS 8,000.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "UNESCO, decision 24 COM X.C.1, Stone Town of Zanzibar",
-   "url": "https://whc.unesco.org/en/decisions/2501",
-   "supports": "Stone Town's inscription on the World Heritage List for its cultural fusion and centuries of seaborne trade between Asia and Africa.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Frommer's, Unguja coast",
-   "url": "https://www.frommers.com/destinations/unguja-coast/",
-   "supports": "Ras Nungwi on the north-western tip, a large fishing village and the dhow-building capital of Zanzibar, with beach bars, where the ocean does not recede as far during low tide as on the east coast; Kendwa, a little south of Nungwi, a smaller fishing settlement.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "NASA Earth Observatory, Circling the Serengeti",
-   "url": "https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/",
-   "supports": "Wildebeest congregate at Ndutu, at the southern tip of the Serengeti plains, from December to March and give birth there each February; Ndutu lies in the Ngorongoro Conservation Area.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Wikivoyage, Serengeti National Park",
-   "url": "https://en.wikivoyage.org/wiki/Serengeti_National_Park",
-   "supports": "Seronera, in the central Serengeti: the Seronera River and surrounding kopjes support wildlife throughout the year, a useful base even when the main migration is elsewhere.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "UAE Astronomy Centre projection, reported by The National, Ramadan 2027",
-   "url": "https://www.thenationalnews.com/news/uae/2026/10/06/ramadan-2027-uae-dates-eid-al-fitr-holiday/",
-   "supports": "Ramadan 2027 projected to begin on 8 February, subject to the moon sighting.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "UK FCDO, Tanzania safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/tanzania/safety-and-security",
-   "supports": "A high proportion of Muslims on Zanzibar; during Ramadan avoid eating or drinking in public outside hotels or restaurants.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "OpenStreetMap, car route from Zanzibar airport to Kendwa",
-   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-5.75158%2C39.29122",
-   "supports": "Road distance of about 61 km from Zanzibar airport to Kendwa.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "TANAPA, Northern Zone quick reference (October 2024)",
-   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1730810409-QUICKREFERENCEGUIDEFINAL.pdf",
-   "supports": "Tarangire's elephants and ancient baobab trees; the vast plains of the northern parks.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Flightlink, Domestic & Regional Schedules & Fares, 15 July 2026 to 28 February 2027",
-   "url": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
-   "supports": "Direct Arusha to Zanzibar departures at 10:00, 13:00, 15:00, 17:00 and 18:30 (about 1 h 15 min; 18:30 arriving 20:15), the published return fare of USD 319, and one-way fares set in the booking system.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Flightlink, Safari Schedules & Fares, 15 July 2026 to 28 February 2027",
-   "url": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
-   "supports": "Agent net fare of USD 395 one way from Seronera to Zanzibar, and a scheduled Serengeti to Zanzibar flight leaving at 11:30 and arriving at 14:15.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "OpenStreetMap, car route from Kilimanjaro airport to Arusha",
-   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.42808%2C37.07629%3B-3.36968%2C36.68808",
-   "supports": "Road distance of about 56 km from Kilimanjaro International Airport to the centre of Arusha.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap, car route from Zanzibar airport to Nungwi",
-   "url": "https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-6.22412%2C39.22409%3B-5.72723%2C39.29920",
-   "supports": "Road distance of about 63 km from Zanzibar airport to Nungwi.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Jaynevy Tours, airport transfers",
-   "url": "https://www.jaynevytours.com/kilimanjaro-airport-pickup.html",
-   "supports": "This operator's private transfer from Kilimanjaro airport to Arusha at USD 60 per person each way.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Suntransfers, Arusha Airport to Arusha",
-   "url": "https://www.suntransfers.com/arusha-airport-to-arusha",
-   "supports": "This company's private transfer between Arusha Airport and Arusha from EUR 54.35, about 25 minutes.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "GoZanzibar Transfers, routes and prices",
-   "url": "https://gozanzibartransfers.com/routes",
-   "supports": "This company's fixed prices per car: airport to Stone Town USD 20, Stone Town to Nungwi or Kendwa USD 45, airport to or from Nungwi and Kendwa USD 45.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Easy Travel, Stone Town walking tour",
-   "url": "https://www.easytravel.co.tz/tours/stone-town-walking-tour/",
-   "supports": "This operator's private half-day walk: USD 65 per person for two from Stone Town hotels, USD 95 per person for two from beach hotels with return transfers; the Anglican cathedral and former slave market, the Old Fort, Forodhani Gardens, Freddie Mercury House and the House of Wonders area; entrance fees for the attractions on the tour included.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Airalo, Tanzania eSIM",
-   "url": "https://www.airalo.com/tanzania-esim",
-   "supports": "This seller's Tanzania eSIM prices, including USD 38 for 10 days.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tanzania National Parks (TANAPA) · Tariff 2026/27 (entrance fees)",
-   "url": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
-   "supports": "Entrance fees for a non-resident adult per 24 hours, listed in Tanzanian shillings, inclusive of 18% VAT where applicable, entry high season 16 May 2026 to 14 March 2027: Serengeti TZS 178,850; Tarangire, Lake Manyara and Arusha National Park TZS 127,750. About USD 67 and USD 48 at the Bank of Tanzania mean rate of TZS 2,681 per USD on 1 December 2026.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
-   "url": "https://www.jaynevytours.com/tanzania-safari-park-fees.html",
-   "supports": "This operator's listed Ngorongoro Conservation Area fee of USD 70.80 per adult per 24 hours including VAT, charged also when driving through to the Serengeti, and the crater service fee of USD 295 per vehicle per descent including VAT.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "High Commission of Tanzania, Kuala Lumpur, visa information",
-   "url": "https://www.my.tzembassy.go.tz/services/category/visa-information",
-   "supports": "US tourists must apply for the multiple visa even for a single entry; apply online.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Embassy of Tanzania, Washington, visa information",
-   "url": "https://www.us.tzembassy.go.tz/services/category/visa-information",
-   "supports": "Ordinary visa USD 50, except USA USD 100 and Ireland USD 100.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Insurance Corporation of Tanzania, Inbound Travel Insurance",
-   "url": "https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7",
-   "supports": "Inbound travel insurance for foreign visitors at USD 44 per person.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Zanzibar Insurance Corporation, public notice on inbound insurance, 7 October 2026",
-   "url": "https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland",
-   "supports": "One policy covers the mainland and Zanzibar; the insurer is chosen by the first point of entry.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Bank of Tanzania, Exchange Rates",
-   "url": "https://www.bot.go.tz/ExchangeRate/excRates",
-   "supports": "Mean rate of TZS 2,681.0514 per USD on 1 December 2026.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "European Central Bank, euro reference rate for the US dollar",
-   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-01&endPeriod=2026-12-01&format=csvdata",
-   "supports": "USD 1.0907 per euro on 1 December 2026, used to convert the Arusha Airport car's euro price.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara (rates)",
-   "url": "https://www.safaribookings.com/rates/t90563",
-   "supports": "This operator's private-tour price per person: USD 2,178 for two in one room for 1 January-31 December 2027 (same in 2026), USD 1,688 per person for four in two rooms; not available to solo travellers; children of all ages, discount under 16, under-fives free; included non-resident park fees, all activities, accommodation, driver-guide, transport, taxes and VAT, round-trip airport transfer, meals and drinks as listed; excluded extra nights, tips (guideline USD 10 per person per day), personal items and government increases in taxes or park fees. Supports this business's price only.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara, day by day",
-   "url": "https://www.safaribookings.com/day/t90563",
-   "supports": "This operator's day-by-day route: day 1 Arusha to Tarangire, night at Farm of Dreams Lodge (mid-range, 1-2 hours from Tarangire); day 2 to the central Serengeti past the crater viewpoint; days 2-3 nights at Safari Haven Serengeti Camp (mid-range tented camp, central Serengeti); day 4 Ngorongoro Crater game drive, night at Farm of Dreams Lodge (1-2 hours from the crater); day 5 Lake Manyara National Park and back to Arusha. Private tour. Meals: lunch and dinner on day 1, all meals on days 2 to 4, breakfast and lunch on day 5, all drinks except spirits. On arrival guests are collected from the airport, accommodation before the tour at extra cost, drop-off at the airport at the end; its getting-there page (https://www.safaribookings.com/gettingthere/t90563) names Kilimanjaro Airport or Arusha Airport and states that a transfer from and back to the airport is included. Supports this business's itinerary only.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "KAYAK, Flights from London to Kilimanjaro",
-   "url": "https://www.kayak.co.uk/flight-routes/London-LON/Kilimanjaro-JRO",
-   "supports": "Comparison-site route page (not an airline): return deals London–Kilimanjaro for February 2027 departures from GBP 625 (1–15 February, more than one carrier) to GBP 664 (Qatar Airways, from 23 February) and GBP 680 (Kenya Airways, 6–17 and 8–19 February); typical return prices GBP 732–1,076.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Bank of England, Spot exchange rate, US dollars into sterling (XUDLUSS)",
-   "url": "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp?Travel=NIxAZxSUx&FromSeries=1&ToSeries=50&DAT=RNG&FD=20&FM=Nov&FY=2026&TD=4&TM=Dec&TY=2026&FNY=Y&CSVF=TT&html.x=66&html.y=26&SeriesCodes=XUDLUSS&UsingCodes=Y&Filter=N&title=XUDLUSS&VPD=Y",
-   "supports": "USD 1.2978 per pound sterling on 3 December 2026, used to convert the London fare.",
-   "checkedOn": "2026-12-04"
-  },
-  {
-   "label": "Maisha Nungwi, beach-bar menu",
-   "url": "https://www.maishanungwi.com/beach-bar-menu",
-   "supports": "This restaurant's own menu prices in USD (undated): avocado toast 8, Zanzibari spiced coffee or tea 3, aubergine curry 12, fresh juice of the day 3, turmeric and coconut fish curry 13, octopus grilled 15, catch of the day 14, Kilimanjaro beer 3, a glass of South African False Bay white, red or rosé 5. Supports this business's prices only; dagaa 5, green banana fries 5, fresh coconut juice 4.",
-   "checkedOn": "2026-12-05"
-  }
- ],
- "photos": [
-  "tanzania-trip-cost-1",
-  "tanzania-trip-cost-2",
-  "tanzania-trip-cost-3",
-  "tanzania-trip-cost-4"
- ]
 }
