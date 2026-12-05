@@ -1,0 +1,48 @@
+{
+ "title": "Namibia autolla: oppaat Sossusvleihin, Swakopmundiin ja Etoshaan",
+ "description": "Suunnittele autoreitti Windhoekista Sossusvleihin, Swakopmundiin ja Etoshaan. Oppaat maahantuloon, autonvuokraukseen, puistomaksuihin, kuluihin ja turvallisuuteen.",
+ "heading": "Namibia",
+ "intro": "Useimpien ensimmäinen Namibian-matka on automatka. Windhoekista noin 1 750 km:n kierros kulkee lounaaseen Sossusvlein punaisille dyyneille, länteen viileään Atlantin rannikkokaupunkiin Swakopmundiin ja pohjoiseen Etoshan juomapaikoille, enimmäkseen sorateitä. Kymmenen päivää on kierroksen tavallinen vähimmäiskesto. Kahdessa viikossa voit lisätä reittiin Damaralandin kalliokaiverrukset ja aavikkonorsut. Päätä ensin reitti ja auto ja varaa sitten niihin sopivat majapaikat ja puistoleirit.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek ja Keski-Namibia",
+   "intro": "Windhoek on pääkaupunki ja saapumiskaupunki. Noin 40 km itään on Hosea Kutakon kansainvälinen lentoasema (WDH), ja alueella on autovuokraamojen toimipisteitä."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei ja etelä",
+   "intro": "Sossusvlein ja Deadvlein punaiset dyynit ja valkoiset savitasangot Namib-Naukluftin puistossa ja Fish River Canyon kaukana etelässä."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund ja rannikko",
+   "intro": "Swakopmundin Saksan kauden kadut ja aavikkoretket, Walvis Bayn laguuni flamingoineen ja hylkeineen sekä pohjoinen Luurankorannikko."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha ja Damaraland",
+   "intro": "Etoshan suolatasanko ja valaistut juomapaikat, Twyfelfonteinin kalliokaiverrukset ja Damaralandin aavikkoon sopeutuneet norsut."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Matkakohteet",
+   "title": "Mitkä kohteet kannattaa yhdistää?",
+   "description": "Valitse Namibin dyynien, Swakopmundin rannikon ja Etoshan villieläinten välillä sen mukaan, missä voit yöpyä ja millainen ajomatka kuhunkin kohteeseen tarvitaan."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Mitä selvittää ennen varaamista",
+   "description": "Selvitä viisumi, vuokra-auto, raha-asiat, matkakausi ja turvallisuus sorateillä sekä kymmenen päivän hinta kahdelle."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Seuraa reittiä yö yöltä",
+   "description": "Kymmenen päivää klassisella autoreitillä tai neljätoista, jos haluat mukaan Damaralandin ja Etoshan molemmat puolet."
+  }
+ ]
+}

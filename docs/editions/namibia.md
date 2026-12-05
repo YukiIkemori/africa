@@ -17,8 +17,9 @@
 | nl | translated | 20 | ERROR 0, WARNING 19 | 0 / 0 / 19 |
 | da | translated | 20 | ERROR 0, WARNING 19 | 0 / 84 / 10 |
 | no | translated | 20 | ERROR 0, WARNING 15 | 0 / 5 / 10 |
+| fi | translated | 20 | ERROR 0, WARNING 27 | 0 / 0 / 8 |
 
-Next language: `fi`. Remaining after Finnish: `pl pt cs hu ro`.
+Next language: `pl`. Remaining after Polish: `pt cs hu ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -56,6 +57,8 @@ Dutch `country.json` description is 166 characters. `translation_numbers.py` fla
 Danish `country.json` description is 158 characters. `translation_numbers.py` flags the same literal OSRM path. All ten other-language candidates are original English source titles. The 84 register candidates were examined: they are the sentence-initial preposition `I`, the phrase `I alt`, or the Roman numeral in `CITES bilag I`. Cross-language duplicate count for seven languages is 0. The 19 check warnings are the same as Dutch.
 
 Norwegian Bokmål `country.json` description is 161 characters. Both number candidates are literal OSRM coordinates, in `best-time-namibia` `sources[29].supports` and `swakopmund` `sources[45].supports`. The five register candidates are third-person possessives (`deres`), and the ten other-language candidates are nine original English titles and the Norwegian tipping table in `money-namibia`. Cross-language duplicate count is 0. The 15 check warnings comprise seven original titles marked for English words, two other original titles marked for negation, four date query parameters, the name `Commando No 1` marked for negation, and the two restaurant names in the food table.
+
+Finnish `country.json` description is 163 characters. Both number candidates are the same OSRM coordinates as in Norwegian. All eight other-language candidates are original English source titles, and the cross-language duplicate count is 0. The 27 check warnings are the 15 categories and instances recorded for Norwegian, plus 10 repeated years that bind the relevant months explicitly in `damaraland` (3), `festivals-and-events-namibia` (1) and `fish-river-canyon` (6), and two negation or limitation candidates in `fish-river-canyon` where the meanings remain explicit: food requiring no refrigeration (`kylmäsäilytystä tarvitsematonta ruokaa`) and the only lodge on the rim (`Ainoa majatalo`).
 
 ### English points for the pre-publication review
 
