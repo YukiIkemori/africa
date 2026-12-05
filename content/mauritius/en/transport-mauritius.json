@@ -73,7 +73,7 @@
    "title": "Boats to Île aux Cerfs and the islets",
    "paragraphs": [
     "Île aux Cerfs is a private island of white beaches, beach bars and an 18-hole golf course in the lagoon off the east coast, open every day from 09:00 to 18:00. Two kinds of boat cross. From the public jetty at Pointe Maurice, next to the Shangri-La Le Touessrok outside Trou d'Eau Douce, the island's own 24-seat shuttle leaves every 30 minutes from 09:30 to 18:00 for the Masala jetty by the beaches, and a golf shuttle runs every 20 minutes from 06:40. The island sells two day packages, booked in advance, each with the boat, guarded parking, a welcome cocktail, lunch, one drink, a sunbed when one is free and the last boat back at 17:00. The weekday package, Monday to Friday, costs MUR 1,950 an adult and MUR 1,550 a child aged 3–9, with a plated lunch; the weekend family package, on Saturdays and Sundays, costs MUR 1,350 an adult and MUR 950 a child aged 3–9, with a buffet lunch.",
-    "From the village of Trou d'Eau Douce, speedboat operators run the crossing and combine it with the Grand River South East waterfall and a barbecue lunch on an islet. Storm Boats, one of them, meets at Four à Chaud in the village and currently lists EUR 18 for the return crossing to the island, with boats every 30 minutes, EUR 20 with a stop at the waterfall and EUR 40.50 for a full day with the waterfall and lunch, reduced from EUR 20, EUR 22 and EUR 45. Our [Belle Mare guide](mauritius/belle-mare-and-the-east) describes the island and the waterfall.",
+    "From the village of Trou d'Eau Douce, speedboat operators run the crossing and combine it with the Grand River South East waterfall and a barbecue lunch on an islet. Storm Boats, one of them, meets at Four à Chaud in the village and lists EUR 20 for the return crossing to the island, with boats every 30 minutes, EUR 22 with a stop at the waterfall and EUR 45 for a full day with the waterfall and lunch, or EUR 18, EUR 20 and EUR 40.50 with the operator's online discount. Our [Belle Mare guide](mauritius/belle-mare-and-the-east) describes the island and the waterfall.",
     "In the north, catamarans and speedboats go to Îlot Gabriel, with its white sand, and around Coin de Mire, a nature reserve where landing is not allowed. In the south-east, glass-bottom boats and snorkelling trips cross Blue Bay Marine Park; see our [Blue Bay and Mahébourg guide](mauritius/blue-bay-and-mahebourg). Every boat that carries paying passengers has a registration number beginning with PC: choose one whose operator holds a tourism authority licence and carries enough life jackets, and wear the one you are given."
    ],
    "asOf": "2026-12-01"
@@ -218,7 +218,7 @@
   {
    "label": "Storm Boats, Île aux Cerfs speedboat tour",
    "url": "https://take.app/stromboats/p/cm6onh470004gjje5ij7folfw",
-   "supports": "Meeting point Four à Chaud, Trou d'Eau Douce; current prices EUR 18 for the transfer only (from EUR 20), EUR 20 with the GRSE waterfall (from EUR 22) and EUR 40.50 for the full package with lunch (from EUR 45); transfers every 30 minutes.",
+   "supports": "Meeting point Four à Chaud, Trou d'Eau Douce; EUR 20 for the transfer only, EUR 22 with the GRSE waterfall and EUR 45 for the full package with lunch, shown at EUR 18, EUR 20 and EUR 40.50 with the online booking discount (10% on the full package); transfers every 30 minutes.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -296,7 +296,7 @@
   {
    "label": "Mauritius Car Rental, vehicles and rates",
    "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
-   "supports": "Nissan AK13 and Honda Fit from $61; seven days for the price of six; unlimited mileage.",
+   "supports": "Nissan AK13 and Honda Fit from $61; seven days for the price of six.",
    "checkedOn": "2026-12-01"
   },
   {
@@ -308,13 +308,19 @@
   {
    "label": "Expat.com, transportation in Mauritius",
    "url": "https://expat.com/en/guide/africa/mauritius/17735-transportation-in-mauritius.html",
-   "supports": "Conductors collecting cash, stage fares rising about every 1.6 km from Rs 12–17 to Rs 37–47, air-conditioned buses dearer, North and Victoria stations in Port Louis and central stations in large towns (updated 24 February 2026).",
+   "supports": "Conductors collecting cash, fares rising stage by stage with distance, air-conditioned buses dearer, North and Victoria stations in Port Louis and central stations in large towns (updated 24 February 2026).",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "OSRM routing on OpenStreetMap data",
    "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.58463,-20.01302?overview=false",
    "supports": "Road distances from the airport: Grand Baie 72 km and the other bases (11, 47, 47, 48 and 49 km).",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Car Rental, rental services",
+   "url": "https://www.mauritius-car-rental.com/rental-services.html",
+   "supports": "Unlimited mileage; rates based on a 24-hour period; delivery to hotels and the airport.",
    "checkedOn": "2026-12-01"
   }
  ],

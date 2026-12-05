@@ -37,7 +37,7 @@
    "asOf": "2026-12-01",
    "paragraphs": [
     "Flic en Flac Public Beach, at around 8 km one of the longest on the island, runs along the village behind a screen of casuarinas, with a shallow lagoon in front for an easy swim or a snorkel. Because the coast faces west, the evening is the beach's best hour: the sun drops into the sea behind the boats, and the sand empties as people drift back to the village. South of the public beach the sand runs on to Wolmar, the quieter end, where the large resorts sit on their own part of the beach.",
-    "The village behind the beach is one of the few places on the island where restaurants are busy in the evening, and street food stands set up under the trees by the public beach. Pickpocketing and bag theft happen here, more often at night, and the UK FCDO names Flic en Flac among the places where petty crime is common, so take a taxi back from dinner rather than walking empty stretches of beach after dark.",
+    "The village behind the beach is one of the few places on the island where restaurants are busy in the evening, and street food stands set up under the trees by the public beach. Pickpocketing and bag theft happen here, more often at night, and the UK FCDO names Flic en Flac among the places where petty crime is common, so take a taxi back from dinner: Canada advises against walking alone after dark anywhere on the island, and Germany warns against little-frequented stretches of beach.",
     "Divers head beyond the reef to two sites close to the village. At the Cathedral a sheer drop-off meets enormous boulders in a maze of caves and arches, down to nearly 30 m, with a cathedral-like cavern lit by sunlight from the surface. Snake Reef is at its liveliest at the start of summer, in the spawning season, when rays come in to be cleaned by butterflyfish. Sundivers, inside La Pirogue hotel at Wolmar, takes divers from outside the resort and picks them up in Flic en Flac, for single sea dives, five-dive packs and a first try-dive for beginners."
    ]
   },
@@ -146,14 +146,14 @@
   {
    "url": "https://travel.gc.ca/destinations/mauritius",
    "label": "Government of Canada · Mauritius travel advice",
-   "supports": "Petty crime in Flic en Flac, more frequent at night; registered taxis only, most without meters.",
-   "checkedOn": "2026-12-01"
+   "supports": "Petty crime in Flic en Flac, more frequent at night; avoid walking alone after dark; registered taxis only, most without meters.",
+   "checkedOn": "2026-12-05"
   },
   {
    "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
    "label": "Germany's Federal Foreign Office (Auswärtiges Amt) · Mauritius travel and safety advice",
-   "supports": "Pickpocketing in Flic en Flac; strong, changing currents outside the reef and deaths outside marked bathing zones.",
-   "checkedOn": "2026-12-01"
+   "supports": "Pickpocketing in Flic en Flac; avoid little-frequented stretches of beach; strong, changing currents outside the reef and deaths outside marked bathing zones.",
+   "checkedOn": "2026-12-05"
   },
   {
    "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
@@ -386,7 +386,7 @@
   {
    "label": "Mauritius Car Rental · vehicles and rates",
    "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
-   "supports": "Nissan AK13 and Honda Fit, five-door hatchbacks, USD 61.00; 'Book 7 days car rental, pay for only 6'; the same site's home page offers unlimited mileage.",
+   "supports": "Nissan AK13 and Honda Fit, five-door hatchbacks, USD 61.00; 'Book 7 days car rental, pay for only 6'.",
    "checkedOn": "2026-12-02"
   },
   {
@@ -423,6 +423,18 @@
    "label": "UK FCDO · Mauritius safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
    "supports": "Petty crime in Port Louis, Grand Baie and Flic en Flac.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "url": "https://karlosexcursions.com/en/trip/private-morning-dolphin-experience",
+   "label": "Karlos Excursions · Private Morning Dolphin Experience",
+   "supports": "Private 2-hour trip from Le Morne public beach for spinner and bottlenose dolphins with an optional snorkelling stop; MUR 15,000 for 4 people, MUR 1,500 each additional adult, MUR 500 each additional child; prices charged in Mauritian rupees, final price confirmed on enquiry.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "url": "https://www.mauritius-car-rental.com/rental-services.html",
+   "label": "Mauritius Car Rental · rental services",
+   "supports": "Unlimited mileage; rates based on a 24-hour period; delivery to hotels and the airport.",
    "checkedOn": "2026-12-01"
   }
  ],

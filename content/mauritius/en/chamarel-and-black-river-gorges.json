@@ -34,7 +34,7 @@
    "title": "Ebony Forest, the rum distillery and a Creole lunch",
    "paragraphs": [
     "Ebony Forest, a conservation reserve above the village, is the best use of your second hour in Chamarel. A guided walk along a 300-metre raised walkway through old ebony forest leaves every hour from 09:30 to 16:00, and self-guided trails of 2.3 to 6.1 km, graded easy, climb to Sublime Point, which looks out over Le Morne and the ocean, and to Piton Canot. The reserve is an Important Bird Area, one of the few places where six of Mauritius's nine remaining endemic birds live, and a small museum shows what Mauritius looked like before people arrived. A non-resident adult pays MUR 600 and a child aged 5 to 17 pays MUR 370; under-5s are free. No booking is needed; arrive before 14:30 to see it properly, as the reserve closes at 17:00. The Piton Canot path can be slippery when wet.",
-    "La Rhumerie de Chamarel distils agricultural rum from cane grown on its own estate, 300 metres above the coast, and ages it in oak barrels. The guided visit passes the copper stills and the barrel cellars and ends with a tasting of the house rums; it costs MUR 800 per person, runs Monday to Saturday from 09:30 to 16:30 and needs no reservation. It is closed on Sundays. The drink-driving limit in Mauritius is a quarter of England's, so give the tasting to the passenger and the keys to the sober one.",
+    "La Rhumerie de Chamarel distils agricultural rum from cane grown on its own estate, 300 metres above the coast, and ages it in oak barrels. The guided visit passes the copper stills and the barrel cellars and ends with a tasting of the house rums; it costs MUR 800 per adult and MUR 400 for 16- and 17-year-olds, runs Monday to Saturday from 09:30 to 16:30 and needs no reservation. It is closed on Sundays. The drink-driving limit in Mauritius is a quarter of England's, so give the tasting to the passenger and the keys to the sober one.",
     "Chamarel has more tables d'hôte, the fixed-price Creole lunches, than anywhere else on the island, and lunch is the meal to eat out here. Le Chamarel Restaurant, at La Crête, 260 metres above the sea with a view over the south-west coast, serves its La Table Créole set lunch for MUR 2,250 a person, and booking is recommended. At the distillery, L'Alchimiste serves lunch Monday to Saturday from 11:30 to 15:30 with produce from the estate."
    ],
    "asOf": "2026-12-01"
@@ -44,7 +44,7 @@
    "paragraphs": [
     "Above Chamarel the land rises into the Black River Gorges National Park, the first and largest national park in Mauritius, proclaimed in 1994 over 6,574 hectares of the south-west. It holds most of the island's remaining rainforest: rolling ridges, deep river gorges and waterfalls, more than 300 species of flowering plants and nine bird species found only in Mauritius. Fruit bats, macaques, wild boar and deer live here too. Its Macchabée and Bel Ombre forests form a UNESCO biosphere reserve.",
     "The easiest way in is by road. The Plaine Champagne road climbs east from Chamarel to the Gorges Viewpoint, about 7 km away, where the park's deep, forested gorges open out below you. About 4 km further on, follow the signs to the Alexandra Falls viewpoint, which looks over the waterfall and the forest of the park.",
-    "The park has more than 50 km of trails, from easy forest rambles to steep climbs. Black River Peak, the island's highest point at 828 metres, is a 5 to 6 km walk of 1.5 to 2.5 hours, with a challenging last stretch and views over the whole island on a clear day. For a half-day, the 2.8 km path from the Alexandra Falls viewpoint to Cascade 500 Pieds takes 1 to 2 hours and ends with a swim in the cold pool at the top of the fall. Biologists lead birdwatching walks that can be booked.",
+    "The park has more than 50 km of trails, from easy forest rambles to steep climbs. Black River Peak, the island's highest point at 828 metres, is a 5 to 6 km walk of 1.5 to 2.5 hours, with a challenging last stretch and views over the whole island on a clear day. For a half-day, the 2.8 km path from the Alexandra Falls viewpoint to Cascade 500 Pieds takes 1 to 2 hours and ends at the cold pool at the top of the fall. The risk of schistosomiasis is very low, but UK health advice is to avoid wading, swimming or bathing in rivers, streams and freshwater pools, including under waterfalls. Biologists lead birdwatching walks that can be booked.",
     "No entry fee is published for the park, and visits are arranged through the National Parks and Conservation Service; before a long walk, call its Pétrin Visitors' Centre on +230 464 4053 for trail conditions."
    ],
    "asOf": "2026-12-01"
@@ -157,7 +157,7 @@
  ],
  "stayProfile": "nature",
  "staySection": 6,
- "stayText": "Chamarel is a day out from the coast. Compare three hotels in {places}, 11.9 km away; rates are the lowest per room for two for one night in early December 2026, and where a line names no meal plan, the listing states none.",
+ "stayText": "Chamarel is a day out from the coast. Compare three hotels in {places}, 11.9 km away; rates are the lowest per room for two for one night in early December 2026, and where a line names no meal plan, the listing states none; add the tourist fee of EUR 3 per guest aged 12 or over per night.",
  "food": [
   {
    "name": "Venison curry",
@@ -231,8 +231,8 @@
   {
    "url": "https://www.rhumeriedechamarel.com/en/la-visite-guidee/",
    "label": "La Rhumerie de Chamarel · guided tour",
-   "supports": "Copper stills and oak-barrel cellars, tasting of the house rums, MUR 800 price, Monday to Saturday 09:30 to 16:30, no reservation, closed Sundays.",
-   "checkedOn": "2026-12-01"
+   "supports": "Copper stills and oak-barrel cellars, tasting of the house rums, MUR 800 per person, adolescents (16-17) MUR 400, Monday to Saturday 09:30 to 16:30, no reservation, closed Sundays.",
+   "checkedOn": "2026-12-05"
   },
   {
    "url": "https://www.rhumeriedechamarel.com/en",
@@ -413,6 +413,12 @@
    "label": "KAYAK · Happy Days Guest House",
    "supports": "125 La Gaulette Village address, 3.9 km from the centre of Le Morne, complimentary breakfast among the amenities, dinner can be ordered; Deals from, cheapest rate per night for 2 guests, 1 room, nightly with fees ('Total includes estimated local taxes & fees payable on check out'): USD 127 for a deluxe room (the night of 3 December 2026, read 1 December 2026).",
    "checkedOn": "2026-12-01"
+  },
+  {
+   "url": "https://travelhealthpro.org.uk/country/145/mauritius",
+   "label": "TravelHealthPro · Mauritius",
+   "supports": "Very low schistosomiasis risk; avoid wading, swimming or bathing in fresh water such as rivers, streams and pools, including under waterfalls.",
+   "checkedOn": "2026-12-05"
   }
  ],
  "review": {

@@ -73,8 +73,8 @@
   {
    "title": "Getting there by car, bus or Metro",
    "paragraphs": [
-    "Port Louis is 47 km by road from the airport, and the official airport taxi fare to the city is MUR 2,500. From the coast it is about 26 km from Grand Baie, about 20 minutes without traffic, and about 25 km from Flic en Flac. Driving is the easiest way in for a day: park at Le Caudan Waterfront, which has plenty of parking and is a short walk from everything above, or at the Granary beside the Aapravasi Ghat. No parking tariff is published for Le Caudan or the Granary. The roads into the capital are busy at rush hour, so leave the coast early.",
-    "Buses from all over the island come into Port Louis, which has two main bus stations, North and Victoria. You pay the conductor in cash on board, and fares rise by stage, about every 1.6 km, from MUR 12–17 for the first stage to MUR 37–47 for the longest trips. In towns buses run from 05:30 to 20:00. Bus route 198 runs between the airport and Port Louis Victoria Square every 15 minutes, a trip of about 70 minutes.",
+    "Port Louis is 47 km by road from the airport, and the official airport taxi fare to the city is MUR 2,500, 10% more paid by card. From the coast it is about 26 km from Grand Baie, about 20 minutes without traffic, and about 25 km from Flic en Flac. Driving is the easiest way in for a day: park at Le Caudan Waterfront, which has plenty of parking and is a short walk from everything above, or at the Granary beside the Aapravasi Ghat. No parking tariff is published for Le Caudan or the Granary. The roads into the capital are busy at rush hour, so leave the coast early.",
+    "Buses from all over the island come into Port Louis, which has two main bus stations, North and Victoria. You pay the conductor in cash on board, and fares rise with distance, stage by stage, and stay low. In towns buses run from 05:30 to 20:00. Bus route 198 runs between the airport and Port Louis Victoria Square every 15 minutes, a trip of about 70 minutes.",
     "The Metro Express light rail runs from Curepipe through Rose Hill and Beau Bassin to two stations in Port Louis, Victoria and Immigration. Immigration Station is the nearest to the Aapravasi Ghat, a short walk from the Central Market. A trip costs MUR 32–52 with an adult MECard (MUR 150, including MUR 100 of credit) and MUR 35–55 on a single-use ticket; Rose Hill Interchange to Victoria costs MUR 38 with the card and MUR 40 on a single ticket. The Metro serves no beach resort, so it suits a day in the capital only if you sleep inland. Our [transport guide](mauritius/transport-mauritius) compares cars, taxis, buses and the Metro."
    ],
    "asOf": "2026-12-01"
@@ -84,7 +84,7 @@
    "paragraphs": [
     "Most visitors sleep on the coast and drive in for the day: the [Grand Baie guide](mauritius/grand-baie-and-the-north) covers the north coast and the [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) the west, about 26 km and 25 km away.",
     "A night by Le Caudan Waterfront suits an early start at the Aapravasi Ghat or an evening at the restaurants, and our [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the beach bases.",
-    "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and the UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district. Canada draws the wider line: it advises against walking alone after dark anywhere in Mauritius, warns of theft at markets and near street ATMs, and says pickpocketing is more frequent in Port Louis at night; France advises against carrying valuables in town centres in the evening. A night curfew imposed after unrest in October 2026 ended on 19 October; Germany notes that new curfews can be ordered at short notice, and advises staying away from demonstrations and large crowds. Check your own government's advice before you travel."
+    "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and the UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district. Canada draws the wider line: it advises against walking alone after dark anywhere in Mauritius, warns of theft at markets and near street ATMs, and says pickpocketing is more frequent in Port Louis at night; France advises against carrying valuables in town centres in the evening. After unrest in October 2026, with road blockades, arson and looting, a night curfew ended on 19 October; Germany notes that further local unrest is possible and new curfews can be ordered at short notice, and advises staying away from demonstrations and large crowds, and the UK notes that demonstrations may take place. Check your own government's advice before you travel."
    ],
    "asOf": "2026-12-01"
   }
@@ -108,7 +108,7 @@
   },
   {
    "q": "How do I get to Port Louis without a car?",
-   "a": "By bus to the North or Victoria bus station, paying the conductor in cash (MUR 12–17 for the first stage up to MUR 37–47 for the longest trips), or by Metro Express from Curepipe, Rose Hill or Beau Bassin to Victoria or Immigration Station, the nearest to the Aapravasi Ghat, at MUR 32–52 a trip with an adult MECard. The official airport taxi fare to Port Louis is MUR 2,500."
+   "a": "By bus to the North or Victoria bus station, paying the conductor in cash (fares rise with distance and stay low), or by Metro Express from Curepipe, Rose Hill or Beau Bassin to Victoria or Immigration Station, the nearest to the Aapravasi Ghat, at MUR 32–52 a trip with an adult MECard. The official airport taxi fare to Port Louis is MUR 2,500."
   },
   {
    "q": "Is Port Louis safe for visitors?",
@@ -300,13 +300,13 @@
   {
    "label": "Airport Taxi Owners Association · Official airport taxi fare list",
    "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
-   "supports": "Fare from the airport to Port Louis MUR 2,500, effective January 2026.",
-   "checkedOn": "2026-12-01"
+   "supports": "Fare from the airport to Port Louis MUR 2,500, effective January 2026; 10% added for card payments.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Airports of Mauritius · Route 198 timetable",
    "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
-   "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 71 minutes, about 70 minutes, between the airport and Port Louis).",
+   "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 70 minutes between the airport and Port Louis).",
    "checkedOn": "2026-12-05"
   },
   {
@@ -318,20 +318,20 @@
   {
    "label": "Expat.com · Transportation in Mauritius",
    "url": "https://expat.com/en/guide/africa/mauritius/17735-transportation-in-mauritius.html",
-   "supports": "North and Victoria bus stations in Port Louis; cash paid to the conductor; stage fares rising about every 1.6 km, from MUR 12–17 for stage 1 to MUR 37–47 for stages 31–39.",
+   "supports": "North and Victoria bus stations in Port Louis; cash paid to the conductor; fares rising stage by stage with distance.",
    "checkedOn": "2026-12-01"
   },
   {
    "label": "UK FCDO · Mauritius safety and security",
    "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "Petty crime common in tourist areas such as Port Louis, Grand Baie and Flic en Flac; not walking alone at night in poorly lit areas, particularly the backstreets of the business district of Port Louis.",
-   "checkedOn": "2026-12-01"
+   "supports": "Petty crime common in tourist areas such as Port Louis, Grand Baie and Flic en Flac; not walking alone at night in poorly lit areas, particularly the backstreets of the business district of Port Louis; demonstrations, political gatherings and marches may take place (updated 26 November 2026).",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Auswärtiges Amt · Mauritius travel and security advice",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "The night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations and large crowds; pickpocketing especially at the markets of Port Louis.",
-   "checkedOn": "2026-12-01"
+   "supports": "Riots with road blockades, arson and looting in several regions of the main island in October 2026; further local unrest possible; the night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations and large crowds; pickpocketing especially at the markets of Port Louis.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "Government of Canada · Mauritius travel advice",
