@@ -1,0 +1,38 @@
+{
+ "title": "Guide di viaggio in Tanzania: Serengeti, Ngorongoro, Kilimangiaro e Zanzibar | AfricaVela",
+ "description": "Scegliete un safari nel nord, la salita al Kilimangiaro o il centro storico e le spiagge di Zanzibar, con guide su ingresso, tariffe dei parchi, costi e sicurezza.",
+ "heading": "Tanzania",
+ "intro": "La maggior parte dei primi viaggi in Tanzania comincia ad Arusha, a una mattinata d’auto dai parchi del circuito settentrionale: i baobab del Tarangire, il fondo del cratere del Ngorongoro e le pianure del Serengeti. Un breve volo vi porta poi a Zanzibar, dove le porte intagliate di Stone Town e le spiagge delle coste orientale e settentrionale, riparate dalla barriera corallina, invitano a prolungare il safari. Le guide vi aiutano a scegliere in base alle notti a disposizione, alle tariffe dei parchi e alla stagione.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Tanzania settentrionale",
+   "intro": "Partite da Arusha per i parchi del Tarangire, del lago Manyara, del Ngorongoro e del Serengeti, oppure per salire sul Kilimangiaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Dedicate una o due notti a Stone Town, poi scegliete una spiaggia sulla costa settentrionale o orientale in base alle maree e alla stagione."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Scegliete i parchi e le isole",
+   "description": "Trovate il parco, la salita o la spiaggia adatti alle notti che avete a disposizione."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzate il viaggio",
+   "title": "Prima di prenotare",
+   "description": "Visti, tariffe dei parchi, operatori di safari, stagioni, salute, denaro e costi."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Sette o dieci giorni",
+   "description": "Sei notti nel circuito settentrionale, oppure aggiungete Stone Town e una spiaggia di Zanzibar."
+  }
+ ]
+}

@@ -64,6 +64,7 @@ baseline. All delivered guides have status `translated`.
 | nl | 21 + hub | 4,006 | 162 | 0 | 0 | 0/0/0/0 | 0 |
 | fr | 21 + hub | 4,006 | 164 | 0 | 12 | 0/0/0/0 | 0 |
 | de | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
+| it | 21 + hub | 4,006 | 163 | 0 | 145 | 0/0/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -72,6 +73,7 @@ baseline. All delivered guides have status `translated`.
 - **nl (2026-12-05):** Numbers and QA completed with zero errors, warnings or register candidates. The hub and all 21 guides were checked for the hard translation points.
 - **fr (2026-12-05):** Warnings are five repeated years, four numeral matches in XIXe, two numeral matches in VIH, and one match in the official hotel name The Z Hotel.
 - **de (2026-12-05):** The only warning is a check on the official name The Z Hotel in the lodging table. Numbers and QA scans found no pending changes.
+- **it (2026-12-05):** Warnings are 133 standalone IVA numeral matches, three combined IVA and repeated year, three repeated year alone, four XIX, one match in the official name The Z Hotel, and one visa-table exclusion retained as salvo.
 
 #### English source questions for separate review
 
