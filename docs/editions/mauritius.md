@@ -7,6 +7,22 @@
 `site/country-policy.json` (noindex, no sitemap) until the publisher switches it. Merged to `main` through
 [PR #9](https://github.com/YukiIkemori/africa/pull/9). English only for now (Yuki, 2026-12-01).
 
+## Translation (in progress)
+
+- English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
+- Translation branch: `codex/mauritius-translation`. Delivery: one draft PR targeting `main`.
+- This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
+- Completed languages: none yet. Required checks per language: `translation_numbers.py`, `translation_check.py` (zero errors), and `translation_qa.py`. Record the remaining warnings and QA dispositions here before pushing each language.
+- Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
+
+### English source questions
+
+- `transport-mauritius.json#sections[0].paragraphs[2]` says a pre-booked transfer is cheaper than the taxi counter. Its examples to Blue Bay and Mahébourg (EUR 40, about MUR 2,100) and Port Louis (EUR 55, about MUR 2,900) exceed the counter fares in the preceding paragraph (MUR 1,000 and MUR 2,500). `solo-female-travel-mauritius.json` already distinguishes the Blue Bay case.
+- `entry-mauritius.json#sections[2].paragraphs[0]`, `#faqs[3].a` and `first-trip-mauritius.json#sections[4].paragraphs[1]` mention a paper form at the gate alongside showing a QR code. The entry guide's `#sources[4].supports` and `#sources[12].supports` describe the digital form and paper alternative respectively, without confirming how a passenger who uses paper shows a QR code.
+- `entry-mauritius.json#intro` describes a stay in the Democratic Republic of the Congo or South Sudan. `#sections[3].paragraphs[0]` covers travel from either country and transit as well as a stay.
+- `health-and-safety-mauritius.json#faqs[4].a` says “and their neighbours” after naming five South American countries for yellow fever. The list in `#sources[20].supports` and `entry-mauritius.json#sections[3].paragraphs[1]` is specific and does not include every neighbour.
+- `entry-mauritius.json#sections[6].paragraphs[1]` tells readers to carry a passport on flights to Rodrigues. The German advisory summarized in `#sources[12].supports` also accepts a German identity card.
+
 ## English acceptance (2026-12-05, independent acceptor)
 
 Closed by checklist, not by re-scoring (Yuki, 2026-12-05): no new blind scorer. Method: five fact-check packets in
