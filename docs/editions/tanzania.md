@@ -68,6 +68,7 @@ baseline. All delivered guides have status `translated`.
 | da | 21 + hub | 4,006 | 142 | 0 | 6 | 0/113/0/0 | 0 |
 | pt | 21 + hub | 4,006 | 168 | 0 | 147 | 0/0/4/0 | 0 |
 | no | 21 + hub | 4,006 | 148 | 0 | 73 | 0/0/0/0 | 4 |
+| fi | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -89,6 +90,7 @@ baseline. All delivered guides have status `translated`.
   beside the published return fare of USD 319 per person.
 - Romanian, `festivals-and-events-tanzania.json#answer`: kept the general airport-transfer
   wording. The detailed paragraph still specifies round-trip transfers.
+- **fi (2026-12-05):** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
 
 #### English source questions for separate review
 

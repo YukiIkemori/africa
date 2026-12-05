@@ -1,0 +1,493 @@
+{
+ "lang": "fi",
+ "source": "serengeti",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Serengeti",
+ "province": "Pohjois-Tansania",
+ "title": "Serengeti kuukausittain: valitse alue, leiri ja tuloreitti",
+ "description": "Valitse Serengetin alue matkakuukauden mukaan Ndutun poikimisesta Mara-joen ylityksiin. Valitse sitten leiri, lento tai maantie ja sopiva määrä öitä.",
+ "searchIntent": "Serengetin safari: minkä alueen ja leirin varaat eri kuukausina, miten pääset Arushasta, mitä maksat ja mitä kuumailmapallosafari sisältää.",
+ "intro": "Serengetin huomattavin nähtävyys on horisontti. Heinikko ulottuu taivaanrantaan, ja siellä täällä siitä nousee akaasioita ja graniittisia kopjeja, joilla leijonat ja leopardit makaavat näkyvillä. Joinakin kuukausina heinikon poikki kulkee pitkiä gnujonoja. Puisto on niin suuri, että yöpymispaikka ratkaisee, mitä näet, ja matkakuukausi kertoo, mistä kannattaa varata leiri.",
+ "answer": "Varaa kaksi yötä Seronerasta, jos haluat nähdä alueella pysyvästi eläviä suuria kissaeläimiä, tai kolme yötä sieltä, missä laumat liikkuvat matkakuukautesi aikana. Ndutussa ne ovat noin joulukuusta maaliskuuhun, ja poikiminen on vilkkaimmillaan helmikuussa. Kogatenden lähellä Mara-joen ylityksiä näkee noin heinäkuusta lokakuuhun. Varaa leiri ensin, sillä pohjoisen leirit täyttyvät ylityskuukausille usein vuotta tai kauempaakin etukäteen. Serengetin puistomaksu on TZS 178 850 (noin USD 67) aikuiselta 24 tunnilta. Viiden päivän yksityinen maantiesafari Arushasta kahdella Serengetin yöllä maksaa kaikkineen noin USD 5 650 kahdelta. Seroneraan on Arushasta maanteitse noin 306 km eli koko päivä tai tunnin lento Arushan lentoasemalta.",
+ "duration": "2–3 yötä",
+ "base": "Ndutu joulukuusta maaliskuuhun, Seroneran laakso ympäri vuoden, läntinen käytävä kesäkuussa ja heinäkuun alussa sekä pohjoisen Kogatende heinäkuusta lokakuuhun",
+ "season": "Laumat liikkuvat kierrosta, joten paras alue vaihtuu kuukauden mukaan: etelä joulukuusta maaliskuuhun, keskiosa huhti- ja toukokuussa, läntinen käytävä kesäkuussa ja heinäkuun alussa, pohjoinen noin heinäkuusta lokakuuhun ja itä loka- ja marraskuussa.",
+ "stayText": "Valitse leiri yllä olevan alueen ja kuukauden mukaan. Kun leirisi on alueella {places}, päivän eläinajelut ovat lähellä siellä matkasi aikaan liikkuvia laumoja.",
+ "keywords": [
+  "Serengeti",
+  "Serengetin safari",
+  "suuri vaellus",
+  "Seronera",
+  "Ndutu",
+  "Tansanian safari"
+ ],
+ "sections": [
+  {
+   "title": "Millainen Serengeti on",
+   "paragraphs": [
+    "Puisto kattaa noin 15 000 neliökilometriä heinätasankoa, metsämaata ja graniittisia kopjeja. Yli kaksi miljoonaa gnuta, seepraa ja gasellia muodostaa puiston tunnetuksi tehneen vaelluksen. Siellä elää lisäksi norsuja, villikoiria, leopardeja, gepardeja ja pieni suippohuulisarvikuonojen kanta. Unesco on lisännyt puiston maailmanperintökohteisiin.",
+    "Etelä on puutonta, tasaista ja lyhytheinäistä tasankoa taivaanrantaan asti. Keskiosaa kohti Seroneran laakson ympärillä tasankoa rikkovat akaasiat ja graniittipaljastumat eli kopjet. Kullakin kopjella on riittävästi vettä omalle pienelle kasvien ja eläinten elinympäristölleen, ja se toimii luontaisena näköalapaikkana. Läntinen käytävä seuraa Grumetijokea ja sen rantametsää. Pohjoisessa avoimet metsiköt ja kukkulat ulottuvat Mara-joelle ja Kenian rajalle. Tämä on puiston syrjäisin osa, joka jatkuu Kenian Maasai Maraan.",
+    "Keskellä puistoa Seronerassa on sen päämaja ja vilkkain lentokenttä, joten useimmat ensivierailut alkavat sieltä."
+   ]
+  },
+  {
+   "title": "Valitse alue kuukauden mukaan",
+   "paragraphs": [
+    "Laumat kiertävät puiston halki ja Keniaan sateiden ja tuoreen ruohon perässä. Tarkka ajoitus vaihtelee vuosittain sateiden mukaan. Taulukossa on tavallinen kierto. Varaa matkakuukauttasi vastaava alue.",
+    "| Kuukaudet | Missä laumat ovat | Missä yövyt |\n|---|---|---|\n| Noin joulukuusta maaliskuuhun | Ndutun eteläisillä lyhytheinäisillä tasangoilla. Poikiminen vilkkaimmillaan helmikuussa. | Ndutu ja eteläiset tasangot |\n| Huhti- ja toukokuu | Matkalla pohjoiseen Serengetin keskiosan ja Morun kopjien kautta | Seronera. Osa leireistä sulkeutuu huhti- ja toukokuuksi. |\n| Kesäkuu ja heinäkuun alku | Läntinen käytävä ja Grumetijoki | Läntinen käytävä tai Seronera |\n| Noin heinäkuusta lokakuuhun | Pohjois-Serengeti ja Mara-joki. Ylityksiä eniten elo- ja syyskuussa, etelään kulkevia lokakuussa. | Kogatenden lähellä pohjoisessa |\n| Loka- ja marraskuu | Matkalla etelään puiston itäosan ja Namirin tasankojen kautta | Seronera |",
+    "Pitkät sateet noin maaliskuun puolivälistä toukokuuhun ja lyhyet sateet noin lokakuun lopusta joulukuun puoliväliin viherryttävät tasangot. Huhti- ja toukokuu ovat hiljaisimmat, koska useimmat matkailijat välttelevät mutaa. Puiston soratiet voivat rankkasateen jälkeen muuttua vaarallisiksi tai ajokelvottomiksi, joten nelivetoinen auto on tärkeä näinä kuukausina. [Matka-aikaopas](tanzania/best-time-tanzania) kattaa koko maan sään."
+   ]
+  },
+  {
+   "title": "Ndutu ja eteläiset tasangot joulukuusta maaliskuuhun",
+   "paragraphs": [
+    "Joulukuusta alkaen laumat levittäytyvät etelän lyhytheinäiselle arolle Olduvain, Golin kopjien, Naabi Hillin ja Lagarjajärven väliin. Siellä ruoho riittää pian alkavalle poikimiskaudelle. Huippu on helmikuussa, jolloin tasangoilla syntyy noin 500 000 vasaa. Vastasyntyneet houkuttelevat leijonat, gepardit ja hyeenat suojistaan. Tasaisessa avoimessa maastossa saalistus näkyy autoihin hyvin. Helmi- ja maaliskuu ovat parhaita kuukausia katsella, kuinka emot suojelevat poikasiaan.",
+    "Ndutussa kasvaa akaasioita kahden pienen soodajärven, Ndutun (toiselta nimeltään Lagarja) ja Masekin, ympärillä. Flamingot kerääntyvät niille, kun vettä on. Ndutujärven veden määrä vaihtelee kausittain, ja järvi voi kuivua kokonaan. Alue sijaitsee heti puiston ulkopuolella Ngorongoron suojelualueella, joten yö siellä maksaa kyseisen alueen maksun Serengetin maksun sijaan.",
+    "Helmikuussa pääset laumoille myös Seroneran leiristä. Golin kopjeille on Seronerasta puiston teitä noin 60 km eli noin kaksi tuntia suuntaansa. Koko päivän eläinajelu riittää edestakaiseen matkaan, ja TANAPA veloittaa Golin kopjille ajosta TZS 25 550 (noin USD 10) autolta. Ndutussa yöpymällä olet laumojen keskellä aamunkoitteessa ja iltahämärässä. Se on luonteva tukikohta lentäen alkavalle poikimiskauden retkelle."
+   ]
+  },
+  {
+   "title": "Serengetin keskiosa ja Seronera ympäri vuoden",
+   "paragraphs": [
+    "Jos voit varata vain yhden alueen, valitse Seroneran laakso. Puiston tihein tieverkko tekee siitä ensikertalaiselle helpoimman kohteen. Seronerajoella ja kopjilla on eläimiä ympäri vuoden myös, kun päälaumat ovat muualla. Laaksossa vuorottelevat avoin tasanko, rantametsä, kopjet ja vesipaikat. Vietä päivä Great Kopjesin luona, jossa leijonat ja leopardit lepäävät näkyvillä, ja niiden välisillä tasangoilla, joilla gepardit saalistavat.",
+    "Useimmat kopjet näet vain autosta, mutta kahdelle saa nousta. Naabi Hill Gaten lähellä olevalle kopjelle pääset jalan. Seroneran eteläpuolella voit nousta oppaan kanssa Morun kopjeille, joilla työskentelee puiston sarvikuonojen vartijoita, ja katsoa keskiosan tasankoja. Morun kallioiden luolaan on maalattu kilpiä, norsuja ja abstrakteja viivoja maasaikilpien valkoisella, keltaisella, mustalla ja punaisella.",
+    "Laaksossa yöpyessäsi pääset päivässä Morun kopjeille ja Naabin suunnan tasangoille, mutta et Mara-joen ylityksille."
+   ]
+  },
+  {
+   "title": "Läntinen käytävä ja Grumetijoki kesäkuussa ja heinäkuun alussa",
+   "paragraphs": [
+    "Kesäkuuhun mennessä laumat vasoineen, jotka ovat jo riittävän vahvoja pysymään mukana, ovat siirtyneet luoteeseen läntistä käytävää pitkin Grumetijoelle. Kesäkuu ja heinäkuun alku ovat parasta aikaa siellä. Se on myös gnuiden kiima-aikaa, jolloin väliaikaisia reviirejään puolustavat urokset pitävät tasangoilla meteliä. Käytävän toinen vetonaula on Grumetin krokotiilit. Suurimmat ovat Kirawiran seudulla, jossa joki ei kuivu. Rantametsässä on virtahepoja, runsaasti lintuja ja latvustoissa mustavalkoisia gueretsoja. Victorianjärven suunnalla Ndabakan tasankojen puustoisella savannilla on eläimiä joka kaudella.",
+    "Seroneran leiristä käytävä vaatii kokonaisen päivän. Grumetin lentokentälle on Seroneran lentokentältä maanteitse noin 92 km suuntaansa. Ndabaka Gate on käytävän oma läntinen portti. Käytävän leirien alkaen-hinnat ovat selvästi Seroneran edullisimpia leirejä korkeammat. Keskitason budjetilla käy käytävässä päivän eläinajelulla Seronerasta tai lennä sinne yhdeksi tai kahdeksi yöksi."
+   ]
+  },
+  {
+   "title": "Pohjois-Serengeti ja Mara-joki heinäkuusta lokakuuhun",
+   "paragraphs": [
+    "Suuresta vaelluksesta muistetaan erityisesti hetki, jolloin kymmenettuhannet gnut ja seeprat pakkautuvat Mara-joen jyrkille penkoille, epäröivät ja syöksyvät veteen, jossa krokotiilit odottavat. Vain Mara virtaa puistossa ympäri vuoden, minkä vuoksi laumat tulevat sinne kuivina kuukausina. Ylityksiä on eniten elo- ja syyskuussa. Majoitu kaukana pohjoisessa lähelle Kogatendea, niin ylityskohteille on lyhyt ajomatka.",
+    "Huippukuukausien leirit varataan usein täyteen vuotta tai kauempaakin etukäteen. Kogatendeen on Seroneran lentokentältä puiston tietä noin 137 km, eläinten tarkkailuineen lähes koko päivä. Lennä, jos haluat säästää päivän. Ylitysten jälkeen laumat kääntyvät etelään. Loka- ja marraskuussa ne kulkevat yleensä puiston itäosan kautta, jossa gepardit saalistavat Namirin tasangoilla. Joulukuuhun mennessä laumat ovat takaisin eteläisillä tasangoilla. Seroneran ja Maran välissä koillisen kukkuloilla sijaitsevalla Lobolla on oma kenttä Coastal Aviationin reittiverkostossa."
+   ]
+  },
+  {
+   "title": "Leirin valinta",
+   "paragraphs": [
+    "Useimmissa puiston leireissä on täysihoito, ja eläinajelut joko sisältyvät hintaan tai ne varataan ajelupakettina. Osa leireistä on samassa paikassa koko vuoden, osa siirtyy laumojen mukana. Varaa liikkuva leiri matkakuukauden sijainnin perusteella. Esimerkiksi Nasikian liikkuva leiri sijaitsee Ndutun lähellä joulukuusta maaliskuuhun ja Kogatenden lähellä kesäkuusta lokakuuhun.",
+    "Tarkista ennen hintojen vertailua, mitä niihin sisältyy. Edullisimmillaan maksat huoneesta ja aterioista ja puistomaksut sekä eläinajelut erikseen. Korkeammalla tasolla mukaan tulevat talon juomat, leirin omat eläinajelut ja lentokenttäkyydit, joten lentäen saapuessasi et tarvitse erillistä ajoneuvoa. Nasikian ajelupaketti toimii näin. Vuonna 2027 se maksaa USD 575 henkilöltä yöltä täysihoitoineen, yhteisine eläinajeluineen ja lentokenttäkyyteineen. Liikkuva leiri sopii laumojen seuraamiseen, sillä se vaihtaa paikkaa kauden mukaan laumojen lähelle. Seroneran seudulla suuret kissaeläimet pysyvät ympäri vuoden, joten päätä hinnan ja sen sisällön perusteella. Muiden kierroksen osien leireistä ja kraatterin reunasta kerrotaan [majoitusoppaassa](tanzania/where-to-stay-tanzania).",
+    "Puiston halvimmat yöt vietät teltassa TANAPAn yleisellä leirintäalueella Arushasta lähtevällä telttasafarilla. Avocet Tanzania Safarisin viiden päivän telttakierros maksaa vuonna 2027 vähintään kahdelle USD 1 080 henkilöltä, mukaan lukien puistomaksut, leirintävarusteet ja makuupussi. Toinen tapa säästää on varata paikka yhteiseltä majasafarilta. [Safarioppaassa](tanzania/safari-tanzania) verrataan molempia."
+   ]
+  },
+  {
+   "title": "Maanteitse Arushasta Ngorongoron suojelualueen kautta",
+   "paragraphs": [
+    "Arushasta on Seroneraan maanteitse noin 306 km, eli eläinten tarkkailuineen kokonainen päivä ja noin 7 tuntia varsinaista ajoa. Siksi et ehdi käydä Serengetissä kiireettömällä päiväretkellä. Suojelualueen portit avautuvat kello 06:00 ja sulkeutuvat kello 18:00. Lodoaren portille on Arushasta noin 160 km eli noin kaksi tuntia asfalttitietä. Lähde Arushasta noin kello 07:00, jotta ehdit suojelualueen läpi leiriin ja näet eläimiä matkalla. Tie ohittaa Manyarajärven kansallispuiston portin, nousee peltojen halki hautavajoaman jyrkänteeltä Ngorongoron suojelualueelle ja laskee tasangoille Olduvain rotkon ohi. Louis ja Mary Leakey löysivät sieltä Pähkinänsärkijämieheksi kutsutun, noin 1,75 miljoonaa vuotta sitten eläneen yksilön kallon. Puistoon ajat Naabi Hill Gatesta. Muut sisäänkäynnit ovat läntinen Ndabaka Gate ja koillinen Klein’s Gate.",
+    "Suojelualueen maksu on voimassa 24 tuntia kustakin sisäänajosta, joten sekä meno- että paluumatkalla maksat yhden päivän maksun, vaikka et pysähtyisi. Useimmilla reiteillä matka jaetaan yöpymällä kraatterin lähellä ja laskeutumalla kraatteriin, jolloin ajomatka on osa nähtävyyksiä. [Ngorongoron kraatteriopas](tanzania/ngorongoro-crater) kattaa kraatterin reunan ja siihen laskeutumisen. Täysihoitohintaan kuuluvat ateriat leirissä, joten suunnittele lounas Karatun lähellä menomatkalla ja illallinen Arushassa."
+   ]
+  },
+  {
+   "title": "Lento Serengetiin ja jatkolento Sansibarille",
+   "paragraphs": [
+    "Flightlink lentää Arushan lentoasemalta Seroneraan kello 07:00 ja 10:00 sekä iltapäivällä. Lento kestää tunnin. Paluulennot lähtevät kello 08:30 ja 11:30 sekä iltapäivällä. Helmikuuhun 2027 asti yhtiön lennot Kogatendeen, Grumetiin, Ndutuun ja muille kentille kulkevat Seroneran kautta. Maaliskuusta 2027 alkaen Kogatendeen lennetään suoraan kello 07:00, 10:30 ja 14:15, ja lennot saapuvat 1 tunti 5 minuuttia myöhemmin. Muita kenttiä palvellaan pyynnöstä. Matkanjärjestäjät ja leirit varaavat paikat yleensä safarin yhteydessä. Helmikuuhun 2027 asti ilmoitetut hinnat ovat Flightlinkin välittäjähintoja, joiden päälle järjestäjä lisää oman katteensa. Myöhemmät hinnat ovat yhtiön julkaisemia alkaen-hintoja.",
+    "| Yhteen suuntaan, henkilöltä | 28. helmikuuta 2027 asti | Maalis–toukokuu 2027 | Kesäkuu 2027 – helmikuu 2028 |\n|---|---|---|---|\n| Arushasta Seroneraan tai Kogatendeen | USD 120 | alkaen USD 100 | alkaen USD 125 |\n| Seronerasta Arushaan | USD 210 | alkaen USD 165 | alkaen USD 200 |\n| Kogatendesta Arushaan (helmikuuhun 2027 asti myös Ndutusta ja muilta kentiltä) | USD 295 | alkaen USD 225 | alkaen USD 275 |\n| Seronerasta Sansibarille Arushan kautta | USD 395 | alkaen USD 325 | alkaen USD 400 |",
+    "Coastal Aviation lentää Arushasta Serengetiin kello 07:45 ja 10:15, Kilimanjarolta kello 10:50 ja 14:30 sekä Serengetistä takaisin Arushaan kello 10:45 ja edelleen Sansibarille kello 11:00. Sama aikataulu kattaa sen kymmenen Serengetin kenttää, joiden joukossa ovat Seronera, Kogatende, Lobo, Grumeti ja Ndutu. Saapumisaika riippuu kentästäsi. Coastal ilmoittaa hinnan varatessasi. Kenian Maasai Maraan ei pääse lyhyellä lennolla rajan yli. Flightlinkin aikataulussa 2027–28 reitti Kogatendesta Maraan kulkee Arushan ja Nairobi Wilsonin kautta, lähtee kello 08:20, saapuu kello 15:15 ja maksaa alkaen USD 650 yhteen suuntaan.",
+    "Pakkaa pehmeään laukkuun. Flightlink sallii yhden pehmeän laukun, 20 kg käsimatkatavarat mukaan lukien, eikä hyväksy kovakuorisia tai pyörällisiä laukkuja. Coastal sallii yhteensä 15 kg matkustajalta käsimatkatavarat ja kamerat mukaan lukien. Jos käytät molempia lentoyhtiöitä, noudata pienempää rajaa. Voit yhdistää lennon maantiematkaan. Aja sisään kraatterin kautta ja lennä pois Seronerasta Arushaan tai suoraan Sansibarille, niin säästyt toiselta pitkältä ajolta. [Liikkumisoppaassa](tanzania/transport-tanzania) vertaillaan maan lento-, maantie- ja lauttavaihtoehtoja."
+   ]
+  },
+  {
+   "title": "Kuumailmapallolento tasankojen yllä",
+   "paragraphs": [
+    "Serengeti Balloon Safarisin noin tunnin lento yhteisessä kuumailmapallossa maksaa USD 599 henkilöltä. Laskeutumisen jälkeen nostetaan samppanjamalja ja syödään lämmin maastoaamiainen akaasian alla. Puiston pääsymaksut eivät sisälly. Lento lähtee auringonnousun aikaan ja kulkee keskisen Serengetin yllä ympäri vuoden, läntisen käytävän ja pohjoisen yllä kesäkuusta lokakuuhun ja Ndutun yllä 20. joulukuuta–31. maaliskuuta. Varaa lento leirisi alueelta ensimmäiselle aamulle. Ilmasta näet maaston, jossa ajat loppuvierailun, ja jos lento perutaan, sinulle jää vapaa aamu myöhemmin. Keskisessä Serengetissä lennolta palaavat vieraat palaavat kuljettajaoppaansa luo Seronera Visitor Centreen noin kello 09:45."
+   ]
+  },
+  {
+   "title": "Maksut, puiston säännöt ja turvallisuus",
+   "paragraphs": [
+    "Ulkomailla asuva aikuinen maksaa Serengetissä TZS 178 850 (noin USD 67) 24 tunnilta sisäänpääsyhetkestä laskettuna. Hinnat ovat TANAPAn kauden 2026/27 hinnastosta Tansanian šillingeissä ja sisältävät 18 %:n arvonlisäveron. 5–15-vuotias maksaa TZS 51 100 (noin USD 19), ja alle viisivuotiaat pääsevät maksutta. Puistomaksut sisältävä safaripaketti kattaa ne hinnassaan. Omatoimisesti maksa verkossa TANAPAn varausjärjestelmässä, kortilla puiston portilla, mobiilirahalla tai pankkisiirrolla. Ndutusta ja Ngorongoron suojelualueen läpi ajamisesta järjestäjät ilmoittavat kyseisen alueen maksuksi USD 70,80 aikuiselta 24 tunnilta arvonlisäveroineen. Puiston sisäiset majapaikat ja leirit lisäävät majoitusmaksun aikuiselta yöltä. TANAPA ilmoittaa heinä–syyskuulle 2026 hinnaksi TZS 153 300 (noin USD 57) arvonlisäveroineen, ja järjestäjät ilmoittavat muiden kuukausien maksun paketin hinnassa. Ndutussa sen tilalla on suojelualueen maksu USD 59 aikuiselta yöltä arvonlisäveroineen majapaikassa tai pysyvässä telttaleirissä ja USD 70,80 erityisellä leirintäalueella sijaitsevassa liikkuvassa leirissä. Jälkimmäinen on Nasikian liikkuvan leirin ilmoittama summa.",
+    "Noudata kuljettajaoppaan ja puistonvartijoiden ohjeita. Poistu autosta vain, kun he sanovat sen olevan turvallista, ja pidä etäisyyttä eläimiin. Villieläimiä tulee usein leireihin, joten älä kävele pimeän tultua ilman henkilökuntaan kuuluvaa saattajaa. Leirien järjestämillä kävelyillä mukana on aseistettu puistonvartija.",
+    "Malariariski on suuri kaikkialla Tansaniassa alle 1 800 m:n korkeudessa. [Terveys- ja turvallisuusopas](tanzania/health-and-safety-tanzania) kattaa estolääkkeet ja viranomaisohjeet. Mahdollisesti unisairautta levittävät tsetsekärpäset purevat Serengetissä päivällä ohuenkin kankaan läpi, ja karkote tehoaa niihin huonosti. Käytä eläinajeluilla paksumpia pitkiä hihoja ja housuja. Varaa luotettavalta järjestäjältä ja jätä lentoaseman ja kaupungin kaupustelijat väliin."
+   ]
+  },
+  {
+   "title": "Montako yötä?",
+   "paragraphs": [
+    "Ensivierailulle vähimmäisaika on kaksi yötä. Saat kokonaisen päivän eläinajeluihin sekä sitä edeltävän iltapäivän ja seuraavan aamun. Kolmella yöllä voit lisätä kuumailmapallon, toisen alueen tai aikaa odottaa joen ylitystä. Alueelta toiselle ajaminen vie tunteja hiekkateillä, joten pysy yhdellä alueella, ellet seuraa laumoja. [Seitsemän päivän reitin](tanzania/tanzania-7-days) kuuden yön pohjoiskierroksella Serengetille on varattu kaksi yötä Tarangiren ja Ngorongoron kraatterin välissä."
+   ]
+  },
+  {
+   "title": "Serengetin safarin hinta",
+   "paragraphs": [
+    "| Matka kahdelle aikuiselle | Henkilöltä | Kahdelta |\n|---|---|---|\n| Maantiekierros: 5 päivän yksityissafari ja 2 yötä Keski-Serengetissä helmikuussa 2027 | noin USD 2 820 | noin USD 5 650 |\n| Mara-joen ylitykset: lennot ja 3 yötä Kogatenden lähellä elokuussa 2027 | alkaen USD 3 410 | alkaen USD 6 820 |\n| Poikiminen: lennot ja 3 yötä Ndutussa helmikuussa 2027 | alkaen USD 3 470 | alkaen USD 6 940 |",
+    "Maantiekierros on Nkollo Tours & Safarisin yksityinen viiden päivän safari kahdelle vuonna 2027 hintaan USD 2 178 henkilöltä. [Safarioppaassa](tanzania/safari-tanzania) on saman kierroksen päiväohjelma. Hintaan sisältyvät ulkomailla asuvien puistomaksut, majoitus, kuljettajaopas ja auto, eläinajelu kraatterissa, edestakainen lentoasemakyyti sekä luetellut ateriat ja juomat. Hintaan eivät sisälly lisäyöt, juomarahat eivätkä henkilökohtaiset kulut. Serengetissä yövytään Safari Haven Serengeti Campissa, keskitason telttaleirissä puiston keskiosassa. Helmikuussa päivän eläinajelulla ehtii Golin kopjien laumoille, ja yö Ndutussa on taulukossa lentäen alkava vaihtoehto. Lisää matkaa edeltävä yö Arushassa Ahadi Lodgessa (USD 130 kahden hengen huoneelta aamiaisineen ja veroineen sekä illallinen USD 20 henkilöltä, yhteensä USD 170), Serengetin majoitusmaksu kahdelta yöltä noin USD 57 aikuiselta (USD 230), ajoneuvon sisäänajot Tarangireen, Serengetiin ja Manyarajärvelle, noin USD 13 kukin (USD 40), joita Nkollo ei erikseen luettele puistomaksuissaan, sekä juomarahat USD 15 henkilöltä päivässä (USD 150), viisumit USD 50 henkilöltä ja pakollinen maahantulovakuutus USD 44 aikuiselta (USD 188) sekä 10 %:n varaus. Matka maksaa silloin noin USD 5 650 kahdelta eli noin USD 2 820 henkilöltä.",
+    "Molemmat lentäen alkavat matkat ajoittuvat yllä kuvattuun laumojen kiertoon. Ensin yövyt yhden yön samassa Arushan majapaikassa, jossa kahden hengen huone maksaa elokuussa USD 150. Sitten vietät kolme yötä samassa, kauden mukaan siirtyvässä leirissä sen vuoden 2027 listahinnalla ja osallistut leirin yhteisille eläinajeluille. Ndutussa leiri on suojelualueen sisällä. Eläinajelu puiston omille tasangoille Golin kopjien tai Naabi Hillin suuntaan lisää Serengetin TZS 178 850:n (noin USD 67) maksun aikuiselta 24 tunnilta.",
+    "| Erä, kaksi aikuista | Kogatende, elokuu 2027 | Ndutu, helmikuu 2027 |\n|---|---|---|\n| Nasikia Mobile Migration Camp, 3 yötä ajelupaketilla (täysihoito, yhteiset eläinajelut ja lentokenttäkyydit), USD 575 henkilöltä yöltä | USD 3 450 | USD 3 450 |\n| Talon juomat, USD 50 henkilöltä yöltä | USD 300 | USD 300 |\n| Serengetin puistomaksu, kolme 24 tunnin jaksoa, noin USD 67 aikuiselta | noin USD 402 | |\n| Serengetin majoitusmaksu, kolme yötä, noin USD 57 aikuiselta | noin USD 342 | |\n| Suojelualueen maksu, kolme 24 tunnin jaksoa, USD 70,80 aikuiselta | | noin USD 425 |\n| Suojelualueen maksu erityisellä leirintäalueella sijaitsevasta liikkuvasta leiristä, kolme yötä leirin ilmoittamalla hinnalla USD 70,80 aikuiselta | | noin USD 425 |\n| Yksi yö Arushassa ennen lentoa, huone aamiaisineen ja illallisineen | USD 190 | USD 170 |\n| Yksityiskyydit USD 60 henkilöltä suuntaansa: Kilimanjaron lentoasemalta Arushan hotelliin, hotellista Arushan lentoasemalle ja paluulennon jälkeen Arushan lentoasemalta Arushaan ja edelleen Kilimanjaron lentoasemalle | USD 480 | USD 480 |\n| Juomarahat, USD 15 henkilöltä päivässä neljältä päivältä | USD 120 | USD 120 |\n| Viisumit, USD 50 henkilöltä, ja pakollinen maahantulovakuutus, USD 44 aikuiselta | USD 188 | USD 188 |\n| Lisät ja varaus, 10 % | USD 550 | USD 560 |\n| Yhteensä maassa | noin USD 6 020 | noin USD 6 110 |\n| Safarilennot henkilöltä: Kogatendeen USD 125 meno ja USD 275 paluu (kesäkuu 2027 – helmikuu 2028), Ndutuun USD 120 meno ja USD 295 paluu (helmikuuhun 2027 asti) | USD 800 | USD 830 |\n| Yhteensä | alkaen USD 6 820 | alkaen USD 6 940 |",
+    "Elokuun 2027 sarakkeessa käytetään TANAPAn viimeisimpiä julkaistuja hintoja: 14. maaliskuuta 2027 asti voimassa olevaa puistomaksua ja heinä–syyskuulle 2026 julkaistua majoitusmaksua. Kummankin laumamatkan laskelmassa käytetään Flightlinkin alkaen-hintoja, joten summatkin ovat lähtöhintoja. Juomarahat ovat [rahaoppaan](tanzania/money-tanzania) mukaiset USD 15 henkilöltä päivässä, ja 10 %:n varaus kattaa SIM-kortin, pikkuhankinnat ja ajoneuvomaksun Golin kopjeille. Lisää neljäs 24 tunnin maksu, jos paluulentosi lähtee myöhempään kellonaikaan kuin saapumislentosi saapui (noin USD 134 kahdelta Kogatendessa ja USD 142 Ndutussa), USD 100 kahdelta, jos olette Yhdysvaltojen tai Irlannin kansalaisia, joiden viisumi maksaa USD 100 (katso [maahantulo-opas](tanzania/entry-tanzania)), sekä USD 1 198 kahdelta kuumailmapallosta.",
+    "Lontoo–Kilimanjaro-meno-paluu turistiluokassa helmikuun 2027 lähdöillä maksaa alkaen noin GBP 625 henkilöltä eli Englannin keskuspankin kurssilla noin USD 810 henkilöltä. Kahdelta kuluihin tulee USD 1 620 lisää, jolloin maantiekierros maksaa noin USD 7 270 ja poikimismatka vähintään USD 8 560."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mikä on paras kuukausi nähdä vaellus?",
+   "a": "Riippuu siitä, mitä haluat nähdä. Laumat ovat Ndutun eteläisillä lyhytheinäisillä tasangoilla noin joulukuusta maaliskuuhun, ja poikiminen on vilkkaimmillaan helmikuussa. Ne saapuvat Grumetille kesäkuussa ja heinäkuun alussa. Pohjoisessa Mara-joen ylityksiä tapahtuu noin heinäkuusta lokakuuhun, eniten elo- ja syyskuussa. Tarkka ajoitus vaihtelee vuosittain sateiden mukaan."
+  },
+  {
+   "q": "Voinko nähdä laumat Seronerasta käsin?",
+   "a": "Joskus. Laumat kulkevat keskisen Serengetin läpi huhti- ja toukokuussa. Loka- ja marraskuussa ne liikkuvat etelään puiston itäpuolella Namirin tasangoilla. Seroneran luotettava vetonaula ovat alueella pysyvästi elävät suuret kissaeläimet."
+  },
+  {
+   "q": "Kannattaako Arushasta lentää ajamisen sijaan?",
+   "a": "Lyhyellä matkalla kannattaa. Lento korvaa kokonaisen päivän tiellä Seroneraan ja vielä enemmän Kogatendeen tai Grumetiin. Aja toinen suunta, jos haluat nähdä reitillä kraatterin reunan ja Olduvain rotkon."
+  },
+  {
+   "q": "Voivatko lapset tulla Serengetin safarille?",
+   "a": "Voivat. Alle viisivuotiaat pääsevät puistoon maksutta ja 5–15-vuotiaat alennettuun hintaan. Leireillä on omat sääntönsä. Nasikian leirit veloittavat 5–11-vuotiailta puolet aikuisen hinnasta eivätkä anna alle 12-vuotiaan yöpyä teltassa ilman vähintään 12-vuotiasta seuralaista."
+  }
+ ],
+ "food": [
+  {
+   "name": "Wali nyama",
+   "description": "Riisiä ja naudanlihapataa, tavallinen lounas Tansanian kaupungeissa.",
+   "whereToLook": "Lilac Café Karatun päätiellä Exim Bankin vieressä, kraatterille johtavan tien varrella. TZS 12 000.",
+   "mealPlan": "Lounaaksi ajomatkalla Arushasta puistoon."
+  },
+  {
+   "name": "Samosat",
+   "description": "Paistettuja, maustetulla täytteellä täytettyjä taikinakolmioita, jotka kulkevat hyvin mukana safariautossa.",
+   "whereToLook": "Lilac Café, Karatu. TZS 2 000 kappaleelta.",
+   "mealPlan": "Osta lounaspysähdyksellä iltapäivän ajomatkalle tasankojen halki."
+  },
+  {
+   "name": "Mishkaki",
+   "description": "Hiilillä grillattua marinoitua naudanlihaa tai kanaa ohuissa vartaissa.",
+   "whereToLook": "Kaka’s Barbecue Arushan Navrat Streetillä. Naudanliha TZS 10 000 ja kana TZS 12 000.",
+   "mealPlan": "Illalliseksi Arushassa ennen seuraavan päivän ajoa tai lentoa.",
+   "caution": "Maanantaisin suljettu."
+  },
+  {
+   "name": "Nyama choma",
+   "description": "Hiilillä grillattua naudanlihaa, jota tansanialaiset jakavat yhteisen illanvieton aterialla.",
+   "whereToLook": "Kelly’s Lounge, iltagrilli ja baari Arushan Sakina kwa Iddissä. TZS 10 000 puolelta kilolta.",
+   "mealPlan": "Illalliseksi Arushassa iltana, jolloin palaat puistosta."
+  },
+  {
+   "name": "Chipsi mayai",
+   "description": "Munakkaaseen paistettua ranskanperunaa, tuttu tansanialainen katuruoka.",
+   "whereToLook": "Kelly’s Lounge, Sakina kwa Iddi, Arusha. Kolmen munan annos TZS 5 000.",
+   "mealPlan": "Edullinen annos grillilihan lisukkeeksi."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Keski-Serengeti (Seroneran alue)",
+   "note": "Eläimiä ympäri vuoden ja lyhyimmät kyydit Seroneran lentokentältä.",
+   "hotels": [
+    {
+     "note": "Liikkuva leiri Seroneran laakson yllä halvimmalla julkaistulla hinnalla.",
+     "rate": "Kahden hengen huone täysihoidolla USD 260 ajalla 1.–15. joulukuuta 2026, USD 320 ajalla 16. joulukuuta 2026–5. tammikuuta 2027 ja USD 320 tammi–maaliskuussa ja kesä–lokakuussa 2026, vuoden 2026 hinta näille kuukausille. Puistomaksut lisätään (African Spice Safaris)."
+    },
+    {
+     "note": "Keski-Serengetin liikkuva telttaleiri, joka on auki ympäri vuoden paitsi huhtikuussa.",
+     "rate": "Kahden hengen huone täysihoidolla USD 390 ajalla 1.–15. joulukuuta 2026, USD 430 alkaen 16. joulukuuta 2026 ja USD 430 tammi–maaliskuussa 2026. Lisäksi puistomaksut, verot ja USD 71:n erityisleirintämaksu aikuiselta yöltä (African Spice Safaris)."
+    },
+    {
+     "note": "Morun alueen telttaleiri, jonka hintaan kuuluvat eläinajelut ja lentokenttäkyydit.",
+     "rate": "Kahden hengen huone täysihoidolla, juomilla ja eläinajeluilla USD 1 740 ajalla 19. joulukuuta 2026 asti ja 1. tammikuuta–31. maaliskuuta 2027. USD 2 300 ajalla 20.–31. joulukuuta 2026 (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Ndutu, eteläiset tasangot",
+   "note": "Poikimistasangot joulukuusta maaliskuuhun. Ndutu sijaitsee Ngorongoron suojelualueella aivan puiston ulkopuolella.",
+   "hotels": [
+    {
+     "note": "Majapaikka suurten akaasioiden alla Ndutujärvelle päin.",
+     "rate": "Kahden hengen huone täysihoidolla USD 520 joulukuun 15. päivään 2026 asti, USD 700 joulukuun 16. päivästä 2026 alkaen ja USD 700 tammi–maaliskuussa 2026. Lisäksi majoitusmaksu henkilöltä yöltä (African Spice Safaris)."
+    },
+    {
+     "note": "Ndutun telttamajoitus noin 5 km lentokentältä, hinnat poikimiskuukausille.",
+     "rate": "Kahden hengen huone täysihoidolla USD 890 joulukuussa 2026 ja USD 890 tammi–maaliskuussa 2026 (African Spice Safaris)."
+    },
+    {
+     "note": "Masekjärven rannalla sijaitseva telttaleiri on tasokkaampi vaihtoehto, koska täysihoitoon sisältyvät juomat.",
+     "rate": "Kahden hengen huone täysihoidolla ja juomineen USD 920 ajalla 1. joulukuuta–31. maaliskuuta (vuoden 2026 hinnasto). Verot lisätään (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Läntinen käytävä (Grumetijoki)",
+   "note": "Grumetijoen laumat kesäkuussa ja heinäkuun alussa. Yövy keskibudjetilla Seronerassa ja käy täällä päiväseltään.",
+   "hotels": [
+    {
+     "note": "Kolmen teltan leiri kosteikolla noin 10 minuutin ajomatkan päässä Grumetijoelta. Laumat kulkevat ohi kesä- ja heinäkuussa.",
+     "rate": "Kahden hengen huone täysihoidolla USD 1 050 ajalla 1. kesäkuuta–31. lokakuuta 2026. Eläinajelut, juomat, kyydit, puisto- ja leirintämaksut lisäksi (African Spice Safaris)."
+    },
+    {
+     "note": "Kaikki palvelut sisältävä majapaikka Grumetijoella läntisessä käytävässä.",
+     "rate": "Kahden hengen huone USD 5 980 yöltä (USD 2 990 henkilöltä kahden hengen huoneessa) ajalla 16. toukokuuta–31. elokuuta 2027. Kaikki palvelut sisältyvät (Siyabona Africa)."
+    }
+   ]
+  },
+  {
+   "name": "Pohjois-Serengeti Kogatenden lähellä",
+   "note": "Lähimpänä Mara-joen ylityspaikkoja heinäkuusta lokakuuhun.",
+   "hotels": [
+    {
+     "note": "Nasikian liikkuva leiri siirtyy Ndutusta tänne kesäkuusta lokakuuhun, noin 45 minuutin päähän Kogatenden lentokentältä. Laumamatkojen budjeteissa käytetään leirin ajelupakettia.",
+     "rate": "Kahden hengen huone täysihoidolla USD 930 ajalla 1. kesäkuuta–31. lokakuuta 2027. Ajelupaketti kahdelle USD 1 150, yhteiset eläinajelut ja lentokenttäkyydit sisältyvät. Ndutussa USD 930 ajalla 1. tammikuuta–31. maaliskuuta 2027. Suljettu huhti-, touko- ja marraskuussa (leirin omat vuoden 2027 listahinnat)."
+    },
+    {
+     "note": "Pysyvä telttaleiri noin 45 minuutin päässä Kogatenden lentokentältä, auki ympäri vuoden.",
+     "rate": "Kahden hengen huone täysihoidolla USD 1 640 ajalla 1. heinäkuuta–31. lokakuuta 2027 ja USD 800 ajalla 1. tammikuuta–30. kesäkuuta 2027 (leirin omat vuoden 2027 listahinnat)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Frankfurt Zoological Society, Serengetin kansallispuisto",
+   "supports": "Pinta-ala noin 15 000 neliökilometriä, yli kahden miljoonan gnun, seepran ja gasellin vaellus, norsut, villikoirat, leopardit, gepardit ja suippohuulisarvikuonot. Puiston päämaja Seronerassa, sarvikuonovartijat Morun kopjeilla."
+  },
+  {
+   "label": "Unescon maailmanperintökeskus, Serengetin kansallispuisto",
+   "supports": "Maailmanperintökohde, jossa on noin 1,5 miljoonaa hehtaaria savannia. Tasaisia, puuttomia lyhytheinäisiä tasankoja, joiden lomassa on kopjeja, jokia ja metsiä. Vain Mara virtaa ympäri vuoden. Vaeltavat gnut, gasellit ja seeprat sekä uhanalaisia lajeja, kuten suippohuulisarvikuono, norsu, villikoira ja gepardi."
+  },
+  {
+   "label": "National Geographic, matkan suunnittelu Afrikan suuren vaelluksen aikaan",
+   "supports": "Laumat kiertävät sateiden perässä Serengetin ja Kenian Maasai Maran halki. Etelässä syntyy helmikuussa noin 500 000 vasaa. Laumat liikkuvat pohjoiseen huhtikuusta alkaen Morun kopjien ja Seroneran kautta, kesäkuuhun mennessä läntiseen käytävään ja Grumetijoelle, heinäkuun ja elokuun välillä Mara-joen poikki kohti Maasai Maraa ja lokakuuhun mennessä takaisin Tansaniaan. Huippukuukausien majapaikat ja leirit täyttyvät usein vuotta tai kauempaakin etukäteen."
+  },
+  {
+   "label": "National Geographic, ensimmäisen Serengetin kansallispuistovierailun suunnittelu",
+   "supports": "Kopjet ovat vettä kerääviä graniittimuodostelmia ja luontaisia näköalapaikkoja, joista useimmat näkee vain autosta. Naabin kopjelle voi kävellä ja Seroneran eteläpuolen Morun kopjille nousta oppaan kanssa. Naabi Hill Gate on pääsisäänkäynti maitse. Muut portit ovat Ndabaka lännessä ja Klein’s koillisessa. Seronera on vilkkain lentokenttä Kogatenden, Grumetin ja Ndutun joukossa. Huhti- ja toukokuu ovat sateisimmat ja mutaisimmat, ja useimmat vierailijat välttävät niitä. Kogatende on elo- ja syyskuussa vilkkaimpien ylitysten tukikohta. Idän Namirin tasangot loka- ja marraskuussa. Ndutu joulukuusta maaliskuuhun, ja helmi- ja maaliskuu ovat parhaat kuukaudet petojen ja vastasyntyneiden katseluun. Opastetut kävelyt aseistetun TANAPA-vartijan kanssa ja näkymät kuumailmapallosta. Keski-Serengetin Great Kopjes, jossa leijonat ja leopardit lepäävät näkyvillä. Leijonia kopjeilla ja gepardeja tasangoilla."
+  },
+  {
+   "label": "Tansanian kansallispuistot (TANAPA) · Hinnasto 2026/27 (pääsymaksut)",
+   "supports": "TANAPAn julkaistu kauden 2026/27 hinnasto Tansanian šillingeissä, sisältää 18 %:n arvonlisäveron tarvittaessa ja on voimassa 24 tuntia sisäänpääsystä. Serengetin pääsymaksu ulkomailla asuvalta aikuiselta TZS 178 850. Korkean kauden maksu on voimassa 16. toukokuuta 2026–14. maaliskuuta 2027, eikä 15. maaliskuuta 2027 alkaen ole vielä ilmoitettu hintaa. Noin USD 67 Tansanian keskuspankin 1. joulukuuta 2026 keskikurssilla TZS 2 681 per USD. Ulkomailla asuva 5–15-vuotias maksaa TZS 51 100 (noin USD 19). Muut Serengetin maksut samasta hinnastosta: majoitusmaksu ulkomailla asuvalta aikuiselta yöltä TZS 153 300 (noin USD 57), ilmoitettu vain heinä–syyskuulle 2026, sekä ulkomailla asuvien leirintämaksu puiston yleisillä leirintäalueilla. Ajoneuvon sisäänajo Serengetin Golin kopjeille TZS 25 550 (noin USD 10) ajalla 1. heinäkuuta 2026–30. kesäkuuta 2027."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA) · hinnasto ja maksutavat",
+   "supports": "Kaikki maksut sisältävät tarvittaessa 18 %:n arvonlisäveron. Suojelumaksut ovat voimassa 24 tuntia sisäänpääsystä. Alle 5-vuotiaat pääsevät maksutta ja lasten hinnat koskevat 5–15-vuotiaita. Maksa luotto- tai pankkikortilla puistojen porteilla, mobiilirahalla, pankkisiirrolla tai verkossa TANAPAn varausjärjestelmässä hallinnon sähköisen maksupalvelun kautta."
+  },
+  {
+   "label": "Jaynevy Tours, Tansanian safaripuistojen hinnat vuosina 2026 ja 2027",
+   "supports": "Tämän järjestäjän vuoden 2026 Ngorongoron suojelualuemaksu on USD 70,80 aikuiselta 24 tunnilta, mukaan lukien 18 %:n arvonlisävero. Maksu on voimassa 24 tuntia sisäänpääsystä. Serengetiin läpi ajaessa maksu maksetaan kumpaankin suuntaan myös ilman pysähdystä."
+  },
+  {
+   "label": "Serengeti Balloon Safaris, lennon varaaminen",
+   "supports": "USD 599 henkilöltä yhteisessä kuumailmapallossa. Lähtö auringonnousun aikaan, noin tunnin lento, samppanjamalja ja maastoaamiainen. Paluu safarioppaan luo Seronera Visitors Centreen noin kello 09:45. Puiston pääsymaksut eivät sisälly. Lähtöalueet: Keski-Serengeti ympäri vuoden, läntinen käytävä ja Pohjois-Serengeti kesä–lokakuussa, Ndutu 20. joulukuuta–31. maaliskuuta. Valitse ensimmäinen aamu leirisi alueella, jotta näet ilmasta, missä olet, ja voit siirtää lennon toiselle aamulle, jos se peruuntuu."
+  },
+  {
+   "label": "Flightlink, safarilentojen aikataulut ja hinnat",
+   "supports": "Välittäjän yhdensuuntaiset nettohinnat 15. heinäkuuta 2026–28. helmikuuta 2027: Arusha–Seronera USD 120, Seronera–Arusha USD 210, Seronera–Sansibar USD 395, Arusha–Kogatende ja muut Serengetin kentät USD 120, Kogatende tai muut Serengetin kentät – Arusha USD 295. Verkostoon kuuluvat Kogatende, Grumeti, Ndutu ja muut Serengetin kentät. Yksi 20 kg:n pehmeä laukku käsimatkatavaroineen, ei kovakuorisia tai pyörällisiä laukkuja."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO), turvallisuus Tansaniassa",
+   "supports": "Sadekaudet kestävät yleensä maaliskuun lopusta toukokuuhun ja lokakuusta joulukuun puoliväliin. Noudata puiston määräyksiä ja vartijoiden ohjeita, käytä luotettavia järjestäjiä ja vältä kaupustelijoita. Puistotiet voivat rankkasateella muuttua vaarallisiksi tai ajokelvottomiksi, ja niillä voi tarvita nelivetoa."
+  },
+  {
+   "label": "Kanadan hallitus, Tansanian matkustusohje",
+   "supports": "Villieläimiä tulee usein leirien rajojen sisälle. Noudata puiston määräyksiä ja vartijoiden ohjeita."
+  },
+  {
+   "label": "TravelHealthPro, Tansania",
+   "supports": "Suuri malariariski kaikilla alueilla alle 1 800 m:n korkeudessa."
+  },
+  {
+   "label": "African Spice Safaris, Serengeti Osupuko Campin hinnat",
+   "supports": "Leirin hinnat. Liikkuva leiri Rongain kukkuloilla, joilta on näköala Seroneran laaksoon. Kahden hengen huone täysihoidolla USD 320 ajalla 1. tammikuuta–31. maaliskuuta 2026, 1. kesäkuuta–31. lokakuuta 2026 ja 16. joulukuuta 2026–5. tammikuuta 2027 sekä USD 260 ajalla 1. marraskuuta–15. joulukuuta 2026. Puistomaksut eivät sisälly."
+  },
+  {
+   "label": "African Spice Safaris, Kati Kati Tented Campin hinnat",
+   "supports": "Liikkuva leiri Keski-Serengetissä. Kymmenen telttaa ja yksi perheteltta maan tasalla, kuistit ja ämpärisuihkut. Suljettu huhtikuussa. Kahden hengen huone täysihoidolla USD 430 tammi–maaliskuussa ja kesä–lokakuussa 2026 sekä 16. joulukuuta 2026 alkaen. USD 390 ajalla 1. marraskuuta–15. joulukuuta 2026. Hintoihin eivät sisälly verot eivätkä erityisleirintäalueen suojelumaksu USD 71 aikuiselta yöltä arvonlisäveroineen. Eväslounas USD 15 henkilöltä."
+  },
+  {
+   "label": "African Spice Safaris, Dunia Campin hinnat",
+   "supports": "Morun alueen Dunia Campin kahden hengen huonehinnat ovat USD 1 740 ajalla 1. lokakuuta–19. joulukuuta 2026 sekä 1. tammikuuta–31. maaliskuuta 2027, USD 2 300 ajalla 20.–31. joulukuuta 2026 ja USD 1 120 huhti–toukokuussa 2027. Täysihoito, talon juomat, eläinajelut ja lentokenttäkyydit sisältyvät."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Arushasta Seroneran lentokentälle",
+   "supports": "Maanteitse noin 306 km ja ajomatka noin 7 tuntia."
+  },
+  {
+   "label": "Wikivoyage, Serengetin kansallispuisto",
+   "supports": "Reitti Arushasta Manyarajärven portin ohi, hautavajoaman jyrkännettä suojelualueen halki ja Olduvain rotkon ohi Naabi Hill Gaten kautta sisään. Laumat joulukuusta alkaen Olduvain, Golin, Naabin ja Lagarjan välisellä heinäarolla. Seroneran tiheä tieverkko, Seronerajoki ja kopjet, joiden ympärillä on eläimiä ympäri vuoden. Rantametsät, kopjet ja vesipaikat leopardeineen ja gepardeineen. Läntisen Serengetin vaellus ja gnuiden kiima. Grumetin suurimmat krokotiilit ovat Kirawirassa, jossa joki ei kuivu. Virtahepoja, lintuja, mustavalkoisia gueretsoja, Ndabakan tasangot ja Kirawiran lentokenttä läntisessä käytävässä. Lobo Pohjois-Serengetissä."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA), Oldupain rotko ja Laetoli",
+   "supports": "Louis ja Mary Leakeyn kaivaukset Oldupain (Olduvain) rotkossa. Zinjanthropuksen ensimmäinen kallo, Pähkinänsärkijämies, eli noin 1,75 miljoonaa vuotta sitten."
+  },
+  {
+   "label": "Flightlink, lentoaikataulut (15. heinäkuuta 2026–28. helmikuuta 2027)",
+   "supports": "Arushasta Seroneraan suoraan kello 07:00, 10:00 ja 13:00, saapuvat 08:00, 11:00 ja 14:00. Arushasta muille Serengetin kentille Seroneran kautta. Seronerasta Arushaan suoraan kello 08:30, 11:30 ja 14:30. Voimassa 15. heinäkuuta 2026–28. helmikuuta 2027."
+  },
+  {
+   "label": "Nasikia Camps, listahinnat 2027 (PDF)",
+   "supports": "Leiriyhtiön oma hinnasto: Nasikia Mobile Migration Camp Small Marshissa Ndutussa joulukuusta maaliskuuhun, noin 20 minuuttia Ndutun lentokentältä, ja Kogatendessa kesäkuusta lokakuuhun, noin 45 minuuttia lentokentältä. Täysihoito USD 465 henkilöltä kahden hengen huoneessa ja ajelupaketti USD 575, sisältäen yhteiset aikataulutetut eläinajelut ja edestakaiset lentokenttäkyydit, ajalla 1. tammikuuta–31. maaliskuuta, 1. kesäkuuta–31. lokakuuta ja 1.–31. joulukuuta 2027. Suljettu huhti-, touko- ja marraskuussa. Talon juomat USD 50 henkilöltä yöltä. Kaskaz Mara Camp Nyamalumbwassa Pohjois-Serengetissä noin 45 minuutin päässä Kogatendesta: täysihoito USD 820 henkilöltä kahden hengen huoneessa 1. heinäkuuta–31. lokakuuta 2027 ja USD 400 ajalla 1. tammikuuta–30. kesäkuuta sekä 1. marraskuuta–19. joulukuuta. Leirien lisäämät puisto-, suojelualue- ja majoitusmaksut kaudelle 2026/27. Lasten hinnat ja sääntö, jonka mukaan alle 12-vuotias ei yövy teltassa yksin. Leiriyhtiön kauden 2026/27 maksutaulukko: Ngorongoron suojelualueen majoitusmaksu ulkomailla asuvalta aikuiselta USD 70,80 yöltä, sisältäen 18 %:n arvonlisäveron, Ndutun Nasikia Mobile Migration Campissa joulukuusta maaliskuuhun."
+  },
+  {
+   "label": "Siyabona Africa, Grumeti Serengeti River Lodgen hinnat",
+   "supports": "Tämän välittäjän hinta yhdelle majapaikalle, läntisen Serengetin Grumeti Serengeti River Lodgelle, alkaen USD 2 990 henkilöltä kahden hengen huoneessa ajalla 16. toukokuuta–31. elokuuta 2027, kaikki palvelut sisältäen. Oppaassa hinta on USD 5 980 kahden hengen huoneelta (kaksi samassa huoneessa)."
+  },
+  {
+   "label": "OpenStreetMap, reitti Seroneran lentokentältä Kogatenden kentälle",
+   "supports": "Seroneran kiitotieltä Kogatenden kiitotielle on noin 137 km maanteitse."
+  },
+  {
+   "label": "OpenStreetMap, reitti Seroneran lentokentältä Grumetin (Kirawiran) kentälle",
+   "supports": "Maanteitse noin 92 km Seroneran kentältä Grumetin eli Kirawiran kentälle."
+  },
+  {
+   "label": "Wikipedia, Serengetin kansallispuisto",
+   "supports": "Puisto rajoittuu pohjoisessa Keniaan ja jatkuu siellä Maasai Marana. Syrjäisessä ja melko vaikeapääsyisessä Pohjois-Serengetissä vallitsevat avoin metsämaa ja kukkulat Seronerasta Mara-joelle. Grumetijoen rantametsissä on apinoita. Vaellus kulkee läntisen käytävän läpi toukokuusta heinäkuuhun."
+  },
+  {
+   "label": "Wikipedia, Ndutujärvi",
+   "supports": "Ndutujärvi eli Lagarjajärvi on pieni, kausittain vettä sisältävä soodajärvi Etelä-Serengetissä Masekjärven vieressä. Se voi kuivua kokonaan. Ympärillä on lyhytheinäisiä tasankoja ja Ndutun metsää, ja alue on poikimisseutua. Järvellä on flamingoja."
+  },
+  {
+   "label": "Pohjois-Tansanian maantieteellinen hakemisto (ntz.info), Morun kopjet",
+   "supports": "Morun kopjien luolamaalaukset esittävät kilpiä, norsuja ja abstrakteja viivoja maasaikilpien väreissä (valkoinen, keltainen, musta ja punainen). Lainaa Peter Matthiessenin kirjaa The Tree Where Man Was Born."
+  },
+  {
+   "label": "Jaynevy Tours, lentoasemakuljetukset",
+   "supports": "Tämän järjestäjän yksityiskyydit USD 60 henkilöltä suuntaansa Kilimanjaron lentoaseman ja Arushan välillä sekä Arushan lentoaseman ja Arushan hotellien välillä."
+  },
+  {
+   "label": "African Spice Safaris, Ndutu Safari Lodgen hinnat",
+   "supports": "Ndutu Safari Lodge sijaitsee suurten akaasioiden alla Ndutujärven rannalla Ngorongoron suojelualueella. Kahden hengen huone täysihoidolla USD 700 tammi–maaliskuussa ja 16. joulukuuta alkaen sekä USD 520 ajalla 1. huhtikuuta–15. joulukuuta 2026. Majoitusmaksu maksetaan erikseen."
+  },
+  {
+   "label": "African Spice Safaris, Lake Ndutu Luxury Tented Lodgen hinnat",
+   "supports": "Lake Ndutu Luxury Tented Lodge Ndutussa Ngorongoron suojelualueella noin 5 km:n päässä Ndutun lentokentältä. Kahden hengen huone täysihoidolla USD 890 tammi–maaliskuussa ja joulukuussa ja USD 560 huhti–marraskuussa."
+  },
+  {
+   "label": "African Spice Safaris, Lake Masek Tented Campin hinnat",
+   "supports": "Masekjärven rannalla sijaitsevan Lake Masek Tented Campin kahden hengen huone täysihoidolla ja juomineen USD 920 ajalla 1. joulukuuta–31. maaliskuuta ja USD 500 huhti–marraskuussa."
+  },
+  {
+   "label": "Tansanian suurlähetystö Washingtonissa, viisumitiedot",
+   "supports": "Tavallinen viisumi USD 50, paitsi Yhdysvaltojen kansalaisilta USD 100 (monikertaviisumi) ja Irlannin kansalaisilta USD 100."
+  },
+  {
+   "label": "National Insurance Corporation of Tanzania, maahantulovakuutus",
+   "supports": "Pakollinen maahantulovakuutus ulkomaiselta matkailijalta USD 44 henkilöltä."
+  },
+  {
+   "label": "NASA Earth Observatory, Serengetin kierros",
+   "supports": "Laumat Pohjois-Serengetissä kesä- tai heinäkuuhun mennessä. Vain Mara virtaa puistossa ympäri vuoden. Monet käyvät joen ylityksillä heinäkuusta lokakuuhun, ja vaelluksen tarkka ajoitus ja sijainti vaihtelevat vuosittain kuivan kauden ja sateiden mukaan."
+  },
+  {
+   "label": "Kelly’s Lounge, ruokalista",
+   "supports": "Ravintola Arushan Sakina kwa Iddissä. Hinnat: puoli kiloa naudan nyama chomaa TZS 10 000 ja kolmen munan chips mayai TZS 5 000."
+  },
+  {
+   "label": "SafariBookings · Avocet Tanzania Safaris, 5 päivän edullinen Tarangire–Serengeti–Ngorongoro-kierros (hinnat)",
+   "supports": "Järjestäjän telttasafari vuonna 2027 maksaa USD 1 080 henkilöltä vähintään kahdelle majoituksen jakavalle. Mukana ovat ulkomailla asuvien puistomaksut, leirintävarusteet ja makuupussi. Juomarahaohje on USD 15 henkilöltä päivässä, jota käytetään rahaoppaassa."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5 päivää Tarangiressa, Serengetissä (2 yötä), Ngorongorossa ja Manyarajärvellä, hinnat",
+   "supports": "Järjestäjän yksityisen safarin hinta USD 2 178 henkilöltä kahdelle samassa huoneessa ajalla 1. tammikuuta–31. joulukuuta 2027 (sama vuonna 2026). Ei tarjolla yksin matkustaville. Kaikenikäiset lapset voivat osallistua, alle 16-vuotiaat alennuksella ja alle viisivuotiaat maksutta. Hintaan kuuluvat ulkomailla asuvien puistomaksut, majoitus, kuljettajaopas, kuljetus, verot ja arvonlisävero, edestakainen lentoasemakyyti ja luetellut ateriat ja juomat. Mukana eivät ole lisäyöt, juomarahat (ohje USD 10 henkilöltä päivässä), henkilökohtaiset kulut eivätkä valtion korotukset veroihin tai puistomaksuihin."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5 päivää Tarangiressa, Serengetissä (2 yötä), Ngorongorossa ja Manyarajärvellä, päivä päivältä",
+   "supports": "Järjestäjän päiväkohtainen reitti: päivä 1 Arushasta Tarangireen, yö Farm of Dreams Lodgessa (keskitaso, 1–2 tuntia Tarangiresta). Päivänä 2 Keski-Serengetiin kraatterin näköalapaikan ohi. Päivien 2–3 yöt Safari Haven Serengeti Campissa (keskitason telttaleiri Keski-Serengetissä). Päivä 4 eläinajelu Ngorongoron kraatterissa, yö Farm of Dreams Lodgessa (1–2 tuntia kraatterilta). Päivä 5 Manyarajärven kansallispuisto ja paluu Arushaan. Yksityissafari."
+  },
+  {
+   "label": "Ahadi Lodge, hinnat",
+   "supports": "Majapaikan huonehinnat aamiaisineen ja veroineen. Kahden hengen huone parisängyllä tai erillisillä vuoteilla USD 110 maaliskuusta toukokuuhun, USD 130 muuna aikana ja USD 150 joulukuussa, heinäkuussa ja elokuussa. Puolihoitolisä USD 20 henkilöltä."
+  },
+  {
+   "label": "KAYAK, lennot Lontoosta Kilimanjarolle",
+   "supports": "Vertailusivuston reittisivu, ei lentoyhtiö. Viimeaikaisissa Lontoon ja Kilimanjaron menopaluutarjouksissa helmikuun 2027 lähdöille hinnat olivat alkaen GBP 625 (1.–15. helmikuuta, kaksi vaihtoa), GBP 664 (Qatar Airways, 23. helmikuuta alkaen) ja GBP 680 (Kenya Airways, 6.–17. ja 8.–19. helmikuuta). Tavalliset menopaluuhinnat GBP 732–1 076."
+  },
+  {
+   "label": "Englannin keskuspankki, Yhdysvaltain dollarin avistakurssi Englannin puntaan (XUDLUSS)",
+   "supports": "USD 1,2978 puntaa kohti 3. joulukuuta 2026. Kurssia käytettiin Lontoon lennon hinnan muuntamiseen."
+  },
+  {
+   "label": "Lilac Café, Karatu, ruokalista (PDF)",
+   "supports": "Kahvila Karatun päätiellä Exim Bankin vieressä. Auki maanantaista sunnuntaihin kello 08:00–20:00. Huhtikuun 2025 listalla wali nyama TZS 12 000 ja samosa tai chapati TZS 2 000."
+  },
+  {
+   "label": "Kaka's Barbecue, Arusha · Ruokalista",
+   "supports": "Ravintola Navrat Streetillä Arushassa, suljettu maanantaisin. Mishkaki-vartaiden hinnat: naudanliha TZS 10 000 ja kana TZS 12 000."
+  },
+  {
+   "label": "Saksan ulkoministeriö · Tansanian matkustus- ja turvallisuusohjeet",
+   "supports": "Serengetissä ja Tarangiressa unisairauden riskiä aiheuttavat suuret päivällä aktiiviset tsetsekärpäset, joiden kivulias purema läpäisee ohuen kankaan ja joihin karkote tehoaa vain vähän."
+  },
+  {
+   "label": "OpenStreetMap, reitti Seronerasta Golin kopjeille",
+   "supports": "Seronerasta Golin kopjeille maanteitse noin 60 km ja noin kaksi tuntia (reittituloksessa 59,8 km ja 1,8 tuntia)."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA), säännöt ja määräykset",
+   "supports": "Portit ja puomit avautuvat kello 06:00 ja sulkeutuvat kello 18:00, paitsi Seneton laskeutumisportti, joka sulkeutuu kello 16:00."
+  },
+  {
+   "label": "Ngorongoron suojelualueviranomainen (NCAA), saapuminen",
+   "supports": "Arushasta Lodoaren sisäänkäynnille on 160 km päällystettyä tietä. Matka kestää noin kaksi tuntia."
+  },
+  {
+   "label": "Flightlink, lentoaikataulut ja hinnat maaliskuusta 2027 toukokuuhun 2028 (versio 1.1, 30. lokakuuta 2026)",
+   "supports": "Flightlinkin julkaistut yhdensuuntaiset alkaen-hinnat korkealla kaudella (kesäkuusta helmikuuhun) ja hiljaisella kaudella (maaliskuusta toukokuuhun) ajanjaksolla maaliskuu 2027 – toukokuu 2028. Arushasta Seroneraan ja Kogatendeen USD 125 ja USD 100, Seronerasta Arushaan USD 200 ja USD 165, Kogatendesta Arushaan (Fort Ikoman kautta) USD 275 ja USD 225, Seronerasta Sansibarille (Arushan kautta) USD 400 ja USD 325. Suoraan Arushasta Seroneraan kello 07:00, 10:00 ja 14:15. Suoraan Arushasta Kogatendeen kello 07:00, 10:30 ja 14:15, saapuvat 08:05, 11:35 ja 15:20. Suoraan Seronerasta Arushaan kello 08:30, 11:30 ja 15:45. Kogatendesta Maasai Maraan Arushan ja Nairobi Wilsonin kautta kello 08:20, saapuu 15:15, USD 650. Yhtiö lentää pyynnöstä kaikille Maasai Maran ja Serengetin lentokentille."
+  },
+  {
+   "label": "Coastal Aviation, Serengetin reitit",
+   "supports": "Coastalin reittilennot yhdellä Serengetin aikataululla: Arushasta Serengetiin kello 07:45 ja 10:15, Kilimanjarolta Serengetiin kello 10:50 ja 14:30, Serengetistä Arushaan kello 10:45 ja Serengetistä Sansibarille kello 11:00. Serengetin kentät: Kogatende, Lamai, Lobo, Singita Grumeti (Sasakwa), Grumeti, Fort Ikoma, Seronera, Serengeti South, Ndutu ja Mwiba."
+  },
+  {
+   "label": "Coastal Aviation, ehdot",
+   "supports": "Matkatavarat yhteensä 15 kg matkustajalta, mukaan lukien käsimatkatavarat ja kamerat."
+  },
+  {
+   "label": "African Spice Safaris, Asanja Siri Bustani Campin hinnat",
+   "supports": "Leirin kolme telttaa sijaitsevat Grumetin kosteikolla läntisessä käytävässä, noin 10 minuutin ajomatkan päässä Grumetijoelta ja kesä- ja heinäkuun vaellusreitin lähellä. Kahden hengen huone täysihoidolla USD 1 050 ajalla 1. kesäkuuta–31. lokakuuta 2026. Juomat, kyydit, eläinajelut, leirintä- ja puistomaksut eivät sisälly."
+  },
+  {
+   "label": "Tansanian kansallispuistot (TANAPA) · Hinnasto 2026/27 (ajoneuvon pääsymaksu)",
+   "supports": "TANAPAn 2026/27 hinnasto, paikallisesti rekisteröidyt 2 001–3 000 kg:n ajoneuvot. TZS 35 000 sisäänpääsystä Tarangireen, Manyarajärvelle ja Serengetiin (kaikki kaudet 1. heinäkuuta 2026 – 30. kesäkuuta 2027). Noin USD 13 Tansanian keskuspankin keskikurssilla TZS 2 681 yhtä USD:tä kohti."
+  },
+  {
+   "label": "Ngorongoro Crater Tanzania (matkanjärjestäjän sivusto) · Ngorongoron suojelualueen hinnat",
+   "supports": "Sivuston suojelualuehinnat Itä-Afrikan ulkopuolelta tuleville aikuisille ilman arvonlisäveroa. Majoitusmaksu USD 50 yöltä kaikille alueen majoituksissa ja telttaleireissä yöpyville, leirintä USD 30 yöltä yleisellä alueella ja USD 60 erityisleirintäpaikalla (noin USD 59, 35,40 ja 70,80 kun mukana on 18 %:n arvonlisävero). Lähde kattaa vain nämä matkanjärjestäjän ilmoittamat hinnat."
+  }
+ ],
+ "airport": {
+  "name": "Kilimanjaron kansainvälinen lentoasema",
+  "onward": "Safarilennot Serengetin kentille lähtevät Arushan lentoasemalta, joten varaa yö Arushassa ennen lentoa.",
+  "alternative": {
+   "name": "Arushan lentoasema",
+   "note": "Arushan lentoasema palvelee kotimaan lentoja. Kansainväliset lennot saapuvat Kilimanjaron kansainväliselle lentoasemalle."
+  }
+ },
+ "photos": {
+  "serengeti-1": {
+   "alt": "Seeproja laitumella Serengetin avoimella ruohotasangolla norsun ja yksittäisen akaasian kanssa",
+   "caption": "Seeproja ja muita laiduntajia Serengetin avoimella ruohotasangolla laakealatvaisen akaasian alla."
+  },
+  "serengeti-2": {
+   "alt": "Gnut jonossa jyrkällä rannalla ylittämässä Mara-jokea Pohjois-Serengetissä",
+   "caption": "Suuri joukko gnuita Mara-joen jyrkällä rannalla, kun lauma jakautuu ylittääkseen joen Serengetiin."
+  },
+  "serengeti-3": {
+   "alt": "Tummaharjainen urosleijona kävelee kuivassa heinikossa Seroneran laaksossa",
+   "caption": "Urosleijona kävelee kuivassa heinikossa Seroneran laaksossa Keski-Serengetissä."
+  },
+  "serengeti-4": {
+   "alt": "Leijonia lepäämässä lohkareilla ja puussa Seroneran laaksossa",
+   "caption": "Leijonia lepäämässä kivillä ja puussa Seroneran laaksossa, jossa kopjet ja akaasiat antavat varjoa."
+  },
+  "serengeti-5": {
+   "alt": "Kaksi kuumailmapalloa Serengetin tasankojen yllä",
+   "caption": "Ilmapalloja Serengetin tasankojen yllä varhaisella aamulennolla."
+  },
+  "serengeti-6": {
+   "alt": "Tiheä gnulauma levittäytyneenä Serengetin vihreille tasangoille",
+   "caption": "Suuri gnulauma Serengetin tasangoilla suuren vaelluksen aikana."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}
