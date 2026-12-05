@@ -109,7 +109,7 @@
    ],
    "bullets": [
     "**Päivä 1:** Lennä Mombasa Air Safarilla Wilsonilta klo 10:00 ja laskeudu noin tuntia myöhemmin, tai ota AirKenyan klo 07:30:n lento, joka laskeutuu 30–45 minuuttia lähdön jälkeen. Saavu leiriin lounaalle ja lähde iltapäivällä safariajelulle. Maanteitse lähde Nairobista ensimmäisessä päivänvalossa 225 km:n matkalle Sekenaniin. Ajomatka kestää noin 5,5 tuntia Narokin pysähdyksineen.",
-    "**Päivä 2:** Vietä koko päivä ulkona, syö aamiainen ennen klo 06:30 ja nauti pikniklounas tasangolla. Heinäkuusta lokakuuhun suuntaa Mara-joen ylityspaikoille ja odota riittävän kaukana ja hiljaa. Kichechessä päivä kuluu Mara Northin suojelualueella, jonka vierailun suojelualueen maksu jo kattaa. Ajelu kansalliselle suojelualueelle Musiaran suolle lisäisi yhden päivän pääsymaksun.",
+    "**Päivä 2:** Vietä koko päivä ulkona, syö aamiainen ennen klo 06:30 ja nauti pikniklounas tasangolla. Heinäkuusta lokakuuhun suuntaa Mara-joen ylityspaikoille ja odota riittävän kaukana ja hiljaa. Kichechessä päivä kuluu Mara Northin suojelualueella, jonka yksityisen suojelualueen maksu jo kattaa. Ajelu kansalliselle suojelualueelle Musiaran suolle lisäisi yhden päivän pääsymaksun.",
     "**Päivä 3:** Lähde halutessasi kuumailmapallolennolle aamunkoitteessa (lisämaksullinen, kuten kylävierailu) ja syö myöhäinen aamiainen. Käy sitten kylässä tai kävelyllä luonnossa ja lepää keskipäivällä leirissä ennen ilta-ajelua.",
     "**Päivä 4:** Tee vielä lyhyt safariajelu ja syö aamiainen. Suuntaa sitten laskeutumispaikalle Mombasa Air Safarin klo 11:15:n paluulennolle Wilsonille, jonne saavut klo 12:15. Narokin puolella budjetti laskee lähtöaamun neljänneksi maksupäiväksi. Kichechen yksityinen suojelualue veloittaa yökohtaisesti, joten siellä ei tule lisämaksua."
    ]
@@ -286,7 +286,7 @@
   },
   {
    "label": "Masai Mara Travel · Sisäänkäyntiportit",
-   "supports": "Sekenani on Narokin tien pääportti. Talek-joki erottaa idän ja lännen. Musiaran portti on pohjoispäässä Oloololoa vastapäätä joen toisella puolella. Sand-joen portti on Tansanian rajalla, jossa vaeltavat eläimet ylittävät joen."
+   "supports": "Sekenani on Narokin tien pääportti. Talek-joki erottaa idän ja lännen. Musiaran portti on pohjoispäässä Oloololoa vastapäätä joen toisella puolella. Sand-joen portti on Tansanian rajalla vaeltavien laumojen ylityspaikassa."
   },
   {
    "label": "Masai Mara Travel · Laskeutumispaikat",
@@ -310,7 +310,7 @@
   },
   {
    "label": "Mombasa Air Safari · Masai Maran laskeutumispaikat",
-   "supports": "Maran palvellut laskeutumispaikat, muun muassa Keekorok, Olkiombo ja Mara North."
+   "supports": "Yhtiön palvelemat Maran laskeutumispaikat, muun muassa Keekorok, Olkiombo ja Mara North."
   },
   {
    "label": "Wikipedia · Maasai Mara",
@@ -398,7 +398,7 @@
   }
  ],
  "airport": {
-  "name": "Jomo Kenyatta International Airport",
+  "name": "Jomo Kenyattan kansainvälinen lentoasema",
   "onward": "Kulje Nairobin halki Wilson Airportille ja lennä reittilennolla Maran laskeutumispaikalle, tai matkusta maanteitse valoisaan aikaan matkanjärjestäjän kyydissä.",
   "alternative": {
    "name": "Wilson Airport",
