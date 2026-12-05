@@ -148,9 +148,9 @@
   ],
   "hotelBases": [
     {
-      "name": "Shangani and Kelele Square",
+      "name": "Shangani and the old town",
       "address": "Shangani, Stone Town, Zanzibar, Tanzania",
-      "note": "The seafront quarter between the Old Fort and Kelele Square, a short walk from Forodhani and the carved-door lanes.",
+      "note": "The seafront quarter between the Old Fort and Kelele Square and the old-town lanes behind it, a short walk from Forodhani and the carved doors.",
       "hotels": [
         {
           "name": "Tembo House Hotel",
@@ -160,11 +160,11 @@
           "rate": "USD 130 standard double with breakfast; USD 150 double with pool or sea view and balcony; 2026 rates, used for January-March; an agent's rate (African Spice Safaris)."
         },
         {
-          "name": "Beyt Al Salaam",
-          "address": "Kelele Square, Stone Town, Zanzibar, Tanzania",
+          "name": "Zanzibar Palace Hotel",
+          "address": "House 831, Kiponda, Stone Town, Zanzibar, Tanzania",
           "band": "mid",
-          "note": "A hotel on Kelele Square, at the western end of the seafront, a short walk through the lanes to Forodhani.",
-          "rate": "From USD 150 a night per room with breakfast, 1 November-22 December 2026; from USD 188, 23 December 2026-6 January 2027; no February 2027 rate published yet (Siyabona, agent's price page)."
+          "note": "A nine-room boutique hotel in a merchant's house first recorded in 1904, in Kiponda in the old centre, reachable by car.",
+          "rate": "About USD 220 double with breakfast, 16 June 2026-14 March 2027 and 16 June-31 December 2027; about USD 154, 15 March-15 June 2027 (Go2Africa, agent's per-person-sharing rates doubled)."
         },
         {
           "name": "Zanzibar Serena Hotel",
@@ -176,7 +176,7 @@
       ]
     }
   ],
-  "stayText": "Stay on the Shangani seafront, between the fort and Kelele Square, so Forodhani and the lanes are both a short walk away.",
+  "stayText": "Stay on the Shangani seafront or in the old-town lanes behind it, so Forodhani and the carved doors are both a short walk away.",
   "food": [
     {
       "name": "Zanzibar pizza",
@@ -400,10 +400,22 @@
       "checkedOn": "2026-12-04"
     },
     {
-      "label": "Beyt Al Salaam, rates (Siyabona)",
-      "url": "https://www.siyabona.com/pricing-beyt-al-salaam-zanzibar.html",
-      "supports": "This hotel's from-prices with breakfast: from USD 150 per unit for 1 November-22 December 2026 and from USD 188 for 23 December 2026-6 January 2027; no later rows.",
-      "checkedOn": "2026-12-04"
+      "label": "Zanzibar Palace Hotel · official site",
+      "url": "https://www.zanzibarpalacehotel.com/",
+      "supports": "The hotel's nine rooms, each different, in a historical building first recorded in 1904, in Kiponda in the old centre of Stone Town and reachable by car.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Zanzibar Palace Hotel · contact",
+      "url": "https://zanzibarpalacehotel.com/contact/",
+      "supports": "The hotel's address: Kiponda Area, house number 831, Stone Town.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Zanzibar Palace Hotel · rates (Go2Africa)",
+      "url": "https://www.go2africa.com/accommodation/zanzibar-palace-hotel",
+      "supports": "This agent's bed-and-breakfast rates per person sharing: USD 110 for 16 June 2026-14 March 2027 and 16 June-31 December 2027, USD 76.88 for 15 March-15 June 2027. Supports this agent's rates only.",
+      "checkedOn": "2026-12-05"
     },
     {
       "label": "Zanzibar Serena Hotel, rates (Go2Africa)",
@@ -513,7 +525,8 @@
       "Round 8 (after r7 8.4, 4 December 2026): no door fee or hours on a site's own or government page for the cathedral and exhibit, Palace Museum, Hamamni or Jozani (zanzibartourism.go.tz and zanmuseum.go.tz reset by the proxy, the Diaspora Directorate page now returns a server error, UNDP 403; only booking sites and travel blogs give figures), so one plain line per sight in its own paragraph and 'carry small notes' once (S1; FAQ reworded). hotelBases converted to the hotels structure (one Shangani/Kelele base, three hotels) with where-to-stay's names, addresses and rate wording: Tembo 'an agent's rate (African Spice Safaris)', Beyt from USD 188 23 Dec 2026-6 Jan 2027 (Siyabona re-read), Serena dated Go2Africa per-period rates as where-to-stay cites (Go2Africa's period prices load by script; text copied from where-to-stay's source). Food re-priced at places with published prices (no Lukmaan or Forodhani price exists; no 'about USD 10'): two lunches at the Tea House, USD 18 main + USD 6 kahawa = 24 x 2 x 2 = 96 (lunch PDF re-read 4 Dec); two dinners on Tembo House's USD 25 per person half-board supplement (African Spice table re-read) = 100; food 196. Budget: rooms 311.20 + food 196 + cars 40 + walk 130 + spice farm 130 = 807.20; buffer 80.72; total 887.92, shown about USD 890 for two, USD 440 each (was 850). Canada re-read: Zanzibar line 'Stone Town, Nungwi, Paje, Jambiani'; snatching and after-dark advice given as country-wide, plus 'other governments may draw the line differently'. Jaynevy's S5 group price cut (page gives no party size); its own sunset dhow cruise from Stone Town (USD 105 per person 2027, children half) added to S4. Cut 'one of the few women...' and 'a restored merchant's house'; '5,862' as WCS's census estimate; mishkaki mealPlan no longer repeats 'skips the seafood'. Photo swap (slave-market memorial or tortoises) not done: photos.json is shared. Kelele Square 'inland' in where-to-stay filed as a request.",
       "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/zanzibar-excursion-prices.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://www.zanzibardiaspora.go.tz/zanzibar/zanzibar-historical-sites (server error on 5 December); https://zanzibartourism.go.tz/activity/Spice%20Farms%20Tour (no response to scripts (connection reset or timeout), not bypassed). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
       "2026-12-05 round 15 sweep: no TANAPA fee, no TANAPA source and no TZS-per-USD rate in this guide (Jozani Chwaka Bay is a Zanzibar park, not TANAPA's), so no amount changed. The model total stays USD 890 for two, about USD 440 each: it adds no park fee, so there is nothing to recompute (0 x USD 67, 0 x USD 48). Only modifiedAt changed.",
-      "2026-12-05 fix round 2: (1) [bc] fixed: Dar crossing in a new arrival paragraph in transport-tanzania's wording (Azam from Sokoine Drive, USD 35 Economy, times at booking; ZanFast four a day, mid-December 2026 sailings, 1 h 20 / 1 h 30, USD 35 Silver; Malindi terminal; one weather sentence; port touts per Azam's own warning). ZanFast pages are script-rendered to this client today, so its facts follow transport-tanzania's 5 December read. (2) [bc] fixed: budget now arrival car USD 20 + onward car USD 45 to the beaches (GoZanzibar routes page), two Tea House lunches 2 x 2 x 24 = 96, two Forodhani dinners as an about-estimate of TZS 80,000 (about USD 30) for two each from stall prices in a dated March 2026 food guide (travell.cc; the only dated price source; no official list exists) = 60; Tembo half-board dropped. Rooms 311.20 + food 156 + cars 65 + walk 130 + spice 130 = 792.20; buffer 79.22; total 871.42, shown about USD 870 for two (USD 440 each); old 890. Changuu swap still +40. (3) [bc] partly fixed: shared GoZanzibar spice tour (USD 25 pp) and shared Prison Island tour (USD 40 pp, entry fee included) added beside the private ones; the five 'no fee published' sentences replaced by one in the walk section. Open: dated entry figures for the cathedral/slave market, Palace Museum, Changuu and Jozani: no official or operator page gives one (zanzibartourism.go.tz, zanmuseum.go.tz, the Diaspora Directorate page return nothing today; only Holidify/Expedia/blog figures, undated). (4) fixed: arrival/nights/stay section moved to the top (staySection 0, foodSection 5); dress and Ramadan split from Sauti and the weather. (5) fixed: Nakupenda paragraph (GoZanzibar USD 70 pp full day), Tea House rooftop for sunset (Emerson Spice dining page), port-tout line, FAQs on Prison Island cost and the cathedral entrance. Sunset dhow now GoZanzibar's USD 55 (Jaynevy removed: its page answers 406 to scripts). (6) fixed: Lukmaan on New Mkunazini Road behind the cathedral (Migrationology, re-read); Beyt Al Salaam rate says no February 2027 rate is published yet (Siyabona re-read); insurance sentence with the USD 22 EAC/SADC rate (ZIC re-read); sources 41 -> 40 (cut Jaynevy, WMO, Siyabona overview, OSM Serena node and car routes, Wikivoyage, ZCT spice page, Episcopal News Service, National Geographic; Darajani produce line, exhibit sentence, Kidichi/Maruhubi line, 36 km and 8 km figures and the April/May rain-days line removed with them; airport drive now GoZanzibar's 15 minutes)."
+      "2026-12-05 fix round 2: (1) [bc] fixed: Dar crossing in a new arrival paragraph in transport-tanzania's wording (Azam from Sokoine Drive, USD 35 Economy, times at booking; ZanFast four a day, mid-December 2026 sailings, 1 h 20 / 1 h 30, USD 35 Silver; Malindi terminal; one weather sentence; port touts per Azam's own warning). ZanFast pages are script-rendered to this client today, so its facts follow transport-tanzania's 5 December read. (2) [bc] fixed: budget now arrival car USD 20 + onward car USD 45 to the beaches (GoZanzibar routes page), two Tea House lunches 2 x 2 x 24 = 96, two Forodhani dinners as an about-estimate of TZS 80,000 (about USD 30) for two each from stall prices in a dated March 2026 food guide (travell.cc; the only dated price source; no official list exists) = 60; Tembo half-board dropped. Rooms 311.20 + food 156 + cars 65 + walk 130 + spice 130 = 792.20; buffer 79.22; total 871.42, shown about USD 870 for two (USD 440 each); old 890. Changuu swap still +40. (3) [bc] partly fixed: shared GoZanzibar spice tour (USD 25 pp) and shared Prison Island tour (USD 40 pp, entry fee included) added beside the private ones; the five 'no fee published' sentences replaced by one in the walk section. Open: dated entry figures for the cathedral/slave market, Palace Museum, Changuu and Jozani: no official or operator page gives one (zanzibartourism.go.tz, zanmuseum.go.tz, the Diaspora Directorate page return nothing today; only Holidify/Expedia/blog figures, undated). (4) fixed: arrival/nights/stay section moved to the top (staySection 0, foodSection 5); dress and Ramadan split from Sauti and the weather. (5) fixed: Nakupenda paragraph (GoZanzibar USD 70 pp full day), Tea House rooftop for sunset (Emerson Spice dining page), port-tout line, FAQs on Prison Island cost and the cathedral entrance. Sunset dhow now GoZanzibar's USD 55 (Jaynevy removed: its page answers 406 to scripts). (6) fixed: Lukmaan on New Mkunazini Road behind the cathedral (Migrationology, re-read); Beyt Al Salaam rate says no February 2027 rate is published yet (Siyabona re-read); insurance sentence with the USD 22 EAC/SADC rate (ZIC re-read); sources 41 -> 40 (cut Jaynevy, WMO, Siyabona overview, OSM Serena node and car routes, Wikivoyage, ZCT spice page, Episcopal News Service, National Geographic; Darajani produce line, exhibit sentence, Kidichi/Maruhubi line, 36 km and 8 km figures and the April/May rain-days line removed with them; airport drive now GoZanzibar's 15 minutes).",
+      "2026-12-05 consistency sweep: Stone Town hotel box aligned with where-to-stay: Beyt Al Salaam (Siyabona rates stop on 6 January 2027, no February 2027 rate) replaced as the mid-range pick by Zanzibar Palace Hotel, Kiponda (own site re-read today: nine rooms, building first recorded in 1904, old centre reachable by car; Go2Africa USD 110 per person sharing, 16 June 2026-14 March 2027, shown as about USD 220 a double, as where-to-stay). Base renamed 'Shangani and the old town' and stayText reworded because the new hotel is in Kiponda, not on the seafront. Siyabona source replaced by the hotel's site, contact page and Go2Africa entries (checked 5 December). Tembo House stays the budget pick and the cost model; Forodhani dinners stay an estimate (not a contradiction with tanzania-10-days, whose Stone Town night eats at the hotel)."
     ]
   },
   "photos": [
