@@ -3,7 +3,7 @@
 ## Stage
 
 **english-reviewed (2026-12-05).** Accepted by an independent acceptor (section "Stage: english-reviewed" below);
-the merge commit into `main` is recorded there and **translation starts from it** (when Yuki asks). The country stays
+merged into `main` in PR #27, merge commit `5f08656ede664a7dff3e1db3361624ab3a338af6`: **translation starts from this commit** (when Yuki asks). The country stays
 `hidden`; `site/country-policy.json` untouched.
 
 Before that: english-drafted, **all 20 guides at 8.5 or more from a fresh blind scorer** (4 Dec 2026). Ready for the English
@@ -142,6 +142,7 @@ in `supports`).
 - **Publish-stage items:** region map for where-to-stay, stay-boxes, calendar and entry-table rows,
   `site/image-licenses.json` and `site/photo-copy.json` rows, og images.
 
-### Merge
+### Merge (2026-12-05)
 
-Recorded after the merge.
+PR #27 merged into `main` as `5f08656ede664a7dff3e1db3361624ab3a338af6` after one green CI run. The writer's draft
+PR #25 was closed as superseded (all its commits are in #27). **Translations of the 20 guides start from `5f08656`.**
