@@ -1,0 +1,493 @@
+{
+ "lang": "cs",
+ "source": "serengeti",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Serengeti",
+ "province": "Severní Tanzanie",
+ "title": "Serengeti podle měsíců: oblast, tábor a cesta do parku",
+ "description": "Vyberte část Serengeti podle měsíce, od mláďat u Ndutu po přechody řeky Mara. Pak zvolte tábor, cestu autem či let a počet nocí.",
+ "searchIntent": "Safari v Serengeti podle měsíců, výběr oblasti a tábora, doprava z Arushy, poplatky a let balonem.",
+ "intro": "Hlavní podívanou v Serengeti je obzor. Tráva sahá až k nebi, mezi ní akácie a žulové kopje, na nichž se lvi a levharti povalují na otevřených místech. V některých měsících tu táhnou dlouhé zástupy pakoňů. Park je tak velký, že to, co uvidíte, závisí na místě noclehu. Měsíc vaší cesty napoví, v které části rezervovat.",
+ "answer": "Rezervujte dvě noci v Seroneře kvůli stálému výskytu velkých koček nebo tři tam, kde budou stáda v době vaší cesty. U Ndutu jsou zhruba od prosince do března, nejvíc mláďat se rodí v únoru. U Kogatende přecházejí řeku Maru přibližně od července do října. Tábor rezervujte jako první. Na severu bývají tábory v měsících přechodů plné rok či déle dopředu. Vstup do Serengeti stojí 178 850 TZS (asi 67 USD) za dospělého a 24 hodin. Soukromé pětidenní safari autem z Arushy se dvěma nocemi v Serengeti stojí celkem asi 5 650 USD pro dva. Do Seronery z Arushy je to asi 306 km po silnici, na celý den, nebo hodinu letu z letiště Arusha.",
+ "duration": "2–3 noci",
+ "base": "Ndutu od prosince do března, údolí Seronera celoročně, západní koridor v červnu a začátkem července a Kogatende na severu od července do října",
+ "season": "Stáda putují v kruhu a nejlepší oblast se mění podle měsíce. Jih od prosince do března, střed v dubnu a květnu, západní koridor v červnu a začátkem července, sever zhruba od července do října a východ v říjnu a listopadu.",
+ "stayText": "Vyberte tábor podle oblasti a měsíce výše. Tábor v oblasti {places} vám umožní vyrazit na safari blízko místa, kde budou stáda ve vašem termínu.",
+ "keywords": [
+  "Serengeti",
+  "safari v Serengeti",
+  "Velká migrace",
+  "Seronera",
+  "Ndutu",
+  "safari v Tanzanii"
+ ],
+ "sections": [
+  {
+   "title": "Krajina a zvířata Serengeti",
+   "paragraphs": [
+    "Park tvoří asi 15 000 kilometrů čtverečních travnatých plání, lesů a žulových kopje. Více než dva miliony pakoňů, zeber a gazel se účastní migrace, kterou je park proslulý. Žijí tam také sloni, psi hyenoví, levharti, gepardi a malá populace nosorožců dvourohých. UNESCO ho zapsalo na seznam světového dědictví.",
+    "Jih tvoří rovná bezlesá pláň s nízkou trávou až k obzoru. Blíž ke středu kolem údolí Seronera se mezi pláněmi objevují akácie a žulové výchozy zvané kopje. V každém se drží dost vody pro vlastní drobný svět rostlin a zvířat a slouží jako přirozená vyhlídka. Západní koridor sleduje řeku Grumeti a les podél ní. Sever se světlými lesy a kopci sahajícími k řece Mara a keňské hranici je nejodlehlejší částí parku. Krajina pokračuje do keňské Maasai Mara.",
+    "V centrální Seroneře sídlí správa parku a je zde jeho nejrušnější letiště. Většina prvních návštěv proto začíná tady."
+   ]
+  },
+  {
+   "title": "Výběr oblasti podle měsíce",
+   "paragraphs": [
+    "Stáda putují parkem v kruhu a pokračují do Keni za deštěm a čerstvou trávou. Přesné načasování se s dešti rok od roku mění. Tabulka uvádí obvyklý průběh. Rezervujte oblast podle měsíce cesty.",
+    "| Měsíce | Kde jsou stáda | Kde přespat |\n|---|---|---|\n| Asi od prosince do března | Jižní pláně s nízkou trávou kolem Ndutu, nejvíc mláďat se rodí v únoru | Ndutu a jižní pláně |\n| Duben a květen | Táhnou na sever přes centrální Serengeti a Moru Kopjes | Seronera, některé tábory v dubnu a květnu zavírají |\n| Červen a počátek července | Západní koridor a řeka Grumeti | Západní koridor nebo Seronera |\n| Asi od července do října | Severní Serengeti a řeka Mara. Nejvíce přechodů v srpnu a září, návrat na jih v říjnu | U Kogatende na severu |\n| Říjen a listopad | Zamíří na jih přes východ parku a pláně Namiri | Seronera |",
+    "Za dlouhých dešťů asi od poloviny března do května a za krátkých dešťů asi od konce října do poloviny prosince se pláně zazelenají. Duben a květen bývají nejklidnější, protože většina návštěvníků se vyhýbá blátu. V parku jsou hliněné cesty po silných deštích někdy nebezpečné nebo neprůjezdné, proto je v těchto měsících důležitý pohon všech čtyř kol. Počasí po celé zemi popisuje [průvodce nejlepší dobou pro cestu](tanzania/best-time-tanzania)."
+   ]
+  },
+  {
+   "title": "Ndutu a jižní pláně od prosince do března",
+   "paragraphs": [
+    "Od prosince se stáda rozptýlí po stepi s nízkou trávou mezi Olduvai, Gol kopjes, Naabi Hill a jezerem Lagarja. Tráva je tu dost výživná pro období rození mláďat. Nejvíce se jich rodí v únoru, na těchto pláních přijde na svět asi 500 000 telat. Mláďata lákají lvy, gepardy a hyeny z úkrytů a v otevřené rovině můžete hon vidět přímo z vozu. Únor a březen jsou nejlepší měsíce na pozorování samic bránících mláďata.",
+    "Ndutu je akáciový les kolem dvou malých sodných jezer, Ndutu (také Lagarja) a Masek. Když je v nich voda, scházejí se u nich plameňáci. Jezero Ndutu je sezónní a může úplně vyschnout. Oblast leží těsně za hranicí parku v chráněné oblasti Ngorongoro. Za noc tu tedy platíte její poplatek místo poplatku Serengeti.",
+    "V únoru se ke stádům dostanete i z tábora v Seroneře. Gol kopjes jsou asi 60 km od Seronery po parkových cestách, asi dvě hodiny v každém směru. Dojedete tam a zpět v rámci celodenního safari. TANAPA za vjezd vozidla ke Gol kopjes účtuje 25 550 TZS (asi 10 USD). Při noclehu v Ndutu jste mezi stády za úsvitu i za soumraku. Je to přirozená základna, když za mláďaty přiletíte."
+   ]
+  },
+  {
+   "title": "Centrální Serengeti a Seronera po celý rok",
+   "paragraphs": [
+    "Můžete-li rezervovat jen jednu oblast, zvolte údolí Seronera. Má nejhustší síť cest v parku, takže je pro první návštěvu nejsnazší. U řeky Seronera a na okolních kopje zůstávají zvířata po celý rok, i když jsou hlavní stáda jinde. V údolí se střídají otevřené pláně, lesy podél řek, skalní útvary kopje a napajedla. Na Great Kopjes odpočívají lvi a levharti na otevřených místech a na pláních mezi nimi loví gepardi.",
+    "Většinu kopje smíte pozorovat pouze z vozidla. Na dva útvary se smí vystoupat. Pěšky můžete vystoupit na kopje u brány Naabi Hill Gate a s průvodcem na Moru Kopjes jižně od Seronery, kde pracují strážci nosorožců a odkud je vidět na centrální pláně. V jeskyni na skalách Moru jsou štíty, sloni a abstraktní čáry namalované v bílé, žluté, černé a červené barvě masajských štítů.",
+    "Z údolí se za den dostanete k Moru Kopjes a na pláně směrem k Naabi, nikoli k přechodům řeky Mara."
+   ]
+  },
+  {
+   "title": "Západní koridor a řeka Grumeti v červnu a začátkem července",
+   "paragraphs": [
+    "V červnu se stáda s telaty, která už jim stačí, přesunou severozápadně podél západního koridoru k řece Grumeti. Nejlepší je tam být v červnu a začátkem července. Připadá na to také říje pakoňů a na pláních jsou slyšet samci bránící dočasná teritoria. Dalším lákadlem koridoru jsou krokodýli řeky Grumeti. Největší žijí u Kirawiry, kde řeka není nikdy vyschlá. V lesích podél řeky najdete hrochy, spoustu ptáků a v korunách černobílé guerézy. Na pláních Ndabaka směrem k Viktoriinu jezeru se rozkládá zalesněná savana se zvířaty v každém období.",
+    "Z tábora v Seroneře je koridor celodenní výlet. Letiště Grumeti leží asi 92 km po silnici od letiště Seronera v každém směru. Vlastním vstupem do koridoru ze západu je brána Ndabaka Gate. Tábory v koridoru mají vyšší výchozí ceny než levnější tábory v Seroneře. Se středním rozpočtem sem vyrazte na den ze Seronery nebo přileťte na jednu či dvě noci."
+   ]
+  },
+  {
+   "title": "Severní Serengeti a řeka Mara od července do října",
+   "paragraphs": [
+    "Tímto výjevem je Velká migrace proslulá. Desetitisíce pakoňů a zeber se nahrnou na strmé břehy řeky Mara, zaváhají a pak se vrhnou do vody, kde čekají krokodýli. V parku teče po celý rok pouze řeka Mara, a proto k ní stáda přicházejí za sucha. Nejvíce přechodů je v srpnu a září. Ubytujte se u Kogatende na nejzazším severu, abyste měli místa přechodů kousek autem.",
+    "Tábory v hlavních měsících bývají vyprodané rok a víc dopředu. Kogatende leží asi 137 km po parkových cestách od letiště Seronera. S pozorováním zvířat zabere jízda většinu dne, kterou letem ušetříte. Po přechodech stáda míří na jih. V říjnu a listopadu obvykle procházejí východem parku, kde na pláních Namiri loví gepardi. V prosinci se vracejí na jižní pláně. Lobo v severovýchodních kopcích mezi Seronerou a řekou Mara má vlastní letiště v síti Coastal Aviation."
+   ]
+  },
+  {
+   "title": "Výběr tábora",
+   "paragraphs": [
+    "Většina táborů v parku nabízí plnou penzi a safari buď v ceně, nebo v samostatném balíčku. Některé stojí celý rok na stejném místě, jiné se přesouvají za stády. Mobilní tábor tedy vybírejte podle toho, kde stojí ve vašem měsíci, nikoli podle názvu. Mobilní tábor Nasikia například stojí u Ndutu od prosince do března a poblíž Kogatende od června do října.",
+    "Před porovnáním cen si přečtěte, co zahrnují. Nejlevnější ubytování zahrnuje pokoj a jídla, parkové poplatky a safari jsou zvlášť. Vyšší sazby přidávají vybrané nápoje, safari pořádané táborem a letištní transfery, takže při příletu není nutné rezervovat samostatné vozidlo. Tak funguje balíček Nasikia. V roce 2027 stojí 575 USD za osobu a noc s plnou penzí, sdílenými výjezdy a letištními transfery. Mobilní tábor se hodí za stády, protože se v sezóně posouvá do jejich blízkosti. V okolí Seronery, kde velké kočky zůstávají celý rok, vybírejte podle ceny a služeb. Tábory ve zbytku okruhu včetně okraje kráteru uvádí [průvodce ubytováním](tanzania/where-to-stay-tanzania).",
+    "Nejlevnější noc v parku je ve stanu na veřejném tábořišti TANAPA při safari s kempováním z Arushy. Pětidenní okruh s kempováním od Avocet Tanzania Safaris stojí v roce 2027 při cestě ve dvou či více 1 080 USD na osobu včetně parkových poplatků, kempingového vybavení a spacáku. Cenu snižuje i místo ve sdíleném safari s noclehy v lodge. Obě možnosti srovnává [průvodce safari](tanzania/safari-tanzania)."
+   ]
+  },
+  {
+   "title": "Po silnici z Arushy přes chráněnou oblast Ngorongoro",
+   "paragraphs": [
+    "Z Arushy do Seronery je to asi 306 km po silnici, přibližně 7 hodin za volantem a s pozorováním zvířat celý den. Serengeti proto není vhodné na jednodenní výlet. Brány chráněné oblasti mají otevřeno od 06:00 do 18:00. Brána Lodoare je asi 160 km od Arushy, asi dvě hodiny po asfaltu. Vyjeďte z Arushy kolem 07:00, abyste projeli oblastí a dorazili do tábora s časem na pozorování zvířat cestou. Silnice míjí vstup do národního parku Lake Manyara, stoupá po srázu Velké příkopové propadliny přes pole do chráněné oblasti Ngorongoro a klesá na pláně kolem rokle Olduvai. Louis a Mary Leakeyovi tu našli lebku „Louskáčka“, který žil asi před 1,75 milionu let. Do parku vjedete branou Naabi Hill Gate. Další vstupy jsou Ndabaka Gate na západě a Klein's Gate na severovýchodě.",
+    "Poplatek za chráněnou oblast platí 24 hodin od každého vstupu. Jednodenní sazbu tedy zaplatíte cestou tam i zpět, i když není naplánovaná žádná zastávka. Většina itinerářů rozdělí cestu nocí u kráteru a sjezdem do něj, takže se z přejezdu stane návštěva zajímavého místa. Okraj a sjezd popisuje [průvodce kráterem Ngorongoro](tanzania/ngorongoro-crater). Během pobytu v táboře jsou jídla v plné penzi. Vyplatí se ještě naplánovat oběd u Karatu cestou tam a večeři v Arushe."
+   ]
+  },
+  {
+   "title": "Let do parku a odlet na Zanzibar",
+   "paragraphs": [
+    "Flightlink létá z letiště Arusha do Seronery v 07:00, 10:00 a odpoledne, let trvá hodinu. Zpět létá v 08:30, 11:30 a odpoledne. Do února 2027 vedou lety do Kogatende, Grumeti, Ndutu i na další letiště přes Seroneru. Od března 2027 jsou přímé lety do Kogatende v 07:00, 10:30 a 14:15 s příletem o 1 hodinu a 5 minut později. Na další letiště se létá na vyžádání. Místa obvykle rezervují pořadatelé a tábory v rámci safari. Ceny do února 2027 jsou sazby Flightlink pro prodejce, k nimž pořadatel přidává svou přirážku. Pozdější částky jsou zveřejněné výchozí ceny dopravce.",
+    "| Jedním směrem na osobu | Do 28. února 2027 | Březen až květen 2027 | Červen 2027 až únor 2028 |\n|---|---|---|---|\n| Arusha do Seronery nebo Kogatende | 120 USD | od 100 USD | od 125 USD |\n| Seronera do Arushy | 210 USD | od 165 USD | od 200 USD |\n| Kogatende do Arushy (do února 2027 také Ndutu a ostatní letiště) | 295 USD | od 225 USD | od 275 USD |\n| Seronera na Zanzibar přes Arushu | 395 USD | od 325 USD | od 400 USD |",
+    "Coastal Aviation létá z Arushy do Serengeti v 07:45 a 10:15, z Kilimandžára v 10:50 a 14:30, ze Serengeti zpět do Arushy v 10:45 a na Zanzibar v 11:00. Jeden letový řád pokrývá deset letišť v Serengeti, mimo jiné Seroneru, Kogatende, Lobo, Grumeti a Ndutu. Čas přistání proto závisí na vašem letišti. Coastal sdělí cenu při rezervaci. Do keňské Maasai Mara se přes hranici jen tak nepřeletí. Letový řád Flightlink 2027–28 vede z Kogatende na Maru přes Arushu a Nairobi Wilson s odletem v 08:20 a příletem v 15:15, od 650 USD jedním směrem.",
+    "Sbalte se do měkké tašky. Flightlink povoluje jednu měkkou tašku do 20 kg včetně příručního zavazadla. Skořepinové kufry a tašky na kolečkách nejsou povolené. Coastal umožňuje celkem 15 kg na cestujícího včetně příručních zavazadel a fotoaparátů. Při střídání dopravců se držte nižšího limitu. Let se dobře kombinuje se silnicí. Přijeďte přes kráter, ze Seronery pak leťte do Arushy nebo přímo na Zanzibar. Ušetříte druhou dlouhou jízdu. Lety, jízdy a trajekty v zemi srovnává [průvodce dopravou](tanzania/transport-tanzania)."
+   ]
+  },
+  {
+   "title": "Let balonem nad pláněmi",
+   "paragraphs": [
+    "Let sdíleným balonem trvá asi hodinu a u Serengeti Balloon Safaris stojí 599 USD na osobu, s přípitkem šampaňským po přistání a teplou snídaní v buši pod akácií. Parkové vstupné není zahrnuté. Balon vzlétá při východu slunce a létá nad centrálním Serengeti celý rok, nad západním koridorem a severem od června do října a nad Ndutu od 20. prosince do 31. března. Rezervujte let z oblasti svého tábora na první ráno pobytu, z výšky uvidíte krajinu, kterou pak budete projíždět. Pokud let zruší, zbude vám další volné ráno. V centrálním Serengeti vás po letu vrátí k řidiči-průvodci u návštěvnického centra v Seroneře kolem 09:45."
+   ]
+  },
+  {
+   "title": "Poplatky, pravidla parku a bezpečnost",
+   "paragraphs": [
+    "Dospělý bez místního pobytu zaplatí v Serengeti 178 850 TZS (asi 67 USD) za 24 hodin od vstupu. Jde o sazby TANAPA na sezónu 2026/27 v tanzanských šilincích včetně 18 % DPH. Děti od 5 do 15 let platí 51 100 TZS (asi 19 USD) a děti do pěti let mají vstup zdarma. Pokud balíček safari uvádí parkové poplatky v ceně, jsou zahrnuté. Při samostatné cestě zaplatíte online v systému TANAPA, kartou u brány, mobilními penězi nebo bankovním převodem. Pro Ndutu a průjezd chráněnou oblastí Ngorongoro uvádějí pořadatelé poplatek za tuto oblast 70,80 USD za dospělého na 24 hodin, včetně DPH. Lodge a tábory uvnitř parku přidávají koncesní poplatek za dospělého a noc. TANAPA uvádí 153 300 TZS (asi 57 USD) včetně DPH od července do září 2026 a v ostatních měsících částku uvádějí pořadatelé v balíčku. V Ndutu jej nahrazuje poplatek chráněné oblasti. V lodge nebo stálém stanovém táboře je to 59 USD za dospělého a noc včetně DPH. V mobilním táboře na zvláštním tábořišti stojí 70,80 USD, jak uvádí mobilní tábor Nasikia.",
+    "Dbejte pokynů řidiče-průvodce a strážců parku. Z vozidla vystupujte pouze tehdy, když řeknou, že je to bezpečné, a držte odstup od zvířat. Divoká zvířata často vstupují do táborů, a proto po setmění bez doprovodu personálu nechoďte. Výpravy pořádané tábory probíhají s ozbrojeným strážcem parku.",
+    "Ve všech oblastech Tanzanie pod 1 800 m je vysoké riziko malárie. Antimalarika a vládní cestovní doporučení rozebírá [průvodce zdravím a bezpečností](tanzania/health-and-safety-tanzania). Mouchy tse-tse mohou přenášet spavou nemoc a v Serengeti bodají přes den i přes tenkou látku. Repelent je odradí jen trochu, proto si na jízdy vezměte silnější dlouhé rukávy a kalhoty. Safari rezervujte u renomovaného pořadatele, nikoli u naháněče na letišti nebo ve městě."
+   ]
+  },
+  {
+   "title": "Kolik nocí naplánovat",
+   "paragraphs": [
+    "Dvě noci jsou minimum na první návštěvu, abyste měli celý den safari a odpoledne a ráno po jeho stranách. Tři noci vám umožní přidat balon, druhou oblast nebo čas na čekání u řeky. Přejezdy mezi oblastmi zaberou hodiny po nezpevněných cestách. Zůstaňte v jedné oblasti, pokud vaším cílem není následovat stáda. Na šest nocí severního okruhu podle [sedmidenního itineráře](tanzania/tanzania-7-days) připadají dvě noci v Serengeti mezi Tarangire a kráterem Ngorongoro."
+   ]
+  },
+  {
+   "title": "Kolik stojí safari v Serengeti",
+   "paragraphs": [
+    "| Cesta pro dva dospělé | Na osobu | Pro dva |\n|---|---|---|\n| Okruh autem: 5denní soukromá výprava se 2 nocemi v centrálním Serengeti, únor 2027 | asi 2 820 USD | asi 5 650 USD |\n| Přechody řeky Mara: přílet na 3 noci u Kogatende, srpen 2027 | od 3 410 USD | od 6 820 USD |\n| Rození mláďat: přílet na 3 noci u Ndutu, únor 2027 | od 3 470 USD | od 6 940 USD |",
+    "Okruh autem je soukromé pětidenní safari od Nkollo Tours & Safaris za 2 178 USD na osobu při cestě dvou v roce 2027. Okruh po dnech rozepisuje [průvodce safari](tanzania/safari-tanzania). Cena zahrnuje parkové poplatky pro osoby bez místního pobytu, ubytování, řidiče-průvodce a vozidlo, safari v kráteru, letištní transfer tam i zpět a uvedená jídla a nápoje. Nejsou v ní noci navíc, spropitné a osobní výdaje. V Serengeti se spí v Safari Haven Serengeti Camp, stanovém táboře střední třídy v centrální části parku. V únoru se při celodenním safari dostanete ke stádům kolem Gol kopjes. Noc v Ndutu je v tabulce součást varianty s příletem. Připočtěte noc v Arushe před odjezdem (Ahadi Lodge za 130 USD za dvoulůžkový pokoj se snídaní a daněmi plus 20 USD na osobu za večeři, celkem 170 USD), koncesní poplatek v Serengeti za dvě noci kolem 57 USD za dospělého (230 USD) a vjezdy vozidla do Tarangire, Serengeti a Lake Manyara kolem 13 USD za každý (40 USD), které nabídka Nkollo mezi parkovými poplatky neuvádí. S přidáním spropitného 15 USD na osobu a den (150 USD), víz po 50 USD na osobu a povinného vstupního pojištění po 44 USD za dospělého (188 USD) a rezervy 10 % stojí cesta asi 5 650 USD pro dva neboli asi 2 820 USD na osobu.",
+    "Obě varianty s příletem odpovídají výše uvedeným oblastem migrace. Jedna noc v Arushe ve stejné lodge, kde v srpnu stojí dvoulůžkový pokoj 150 USD, a pak tři noci v obou sezónách ve stejném mobilním táboře za jeho zveřejněnou sazbu z roku 2027 se sdílenými výjezdy tábora. V Ndutu stojí tábor v chráněné oblasti. Pokud vyjedete na pláně přímo v parku směrem ke Gol kopjes nebo Naabi Hill, připočtěte vstup do Serengeti 178 850 TZS (asi 67 USD) za dospělého na 24 hodin.",
+    "| Položka pro dva dospělé | Kogatende, srpen 2027 | Ndutu, únor 2027 |\n|---|---|---|\n| Nasikia Mobile Migration Camp, 3 noci s balíčkem safari (plná penze, sdílené výjezdy, letištní transfery), 575 USD na osobu za noc | 3 450 USD | 3 450 USD |\n| Nápoje podniku, 50 USD na osobu a noc | 300 USD | 300 USD |\n| Vstup do Serengeti, tři 24hodinová období po přibližně 67 USD za dospělého | asi 402 USD | |\n| Koncesní poplatek Serengeti, tři noci po přibližně 57 USD za dospělého | asi 342 USD | |\n| Vstup do chráněné oblasti, tři 24hodinová období po 70,80 USD za dospělého | | asi 425 USD |\n| Poplatek chráněné oblasti za mobilní tábor na zvláštním tábořišti, tři noci po 70,80 USD za dospělého podle tábora | | asi 425 USD |\n| Noc v Arushe před letem, pokoj se snídaní a večeře | 190 USD | 170 USD |\n| Soukromé transfery po 60 USD na osobu v každém směru: z letiště Kilimandžáro do hotelu v Arushe, z hotelu na letiště Arusha a po zpátečním letu z letiště Arusha do Arushy a dál na letiště Kilimandžáro | 480 USD | 480 USD |\n| Spropitné 15 USD na osobu a den po čtyři dny | 120 USD | 120 USD |\n| Víza 50 USD na osobu a povinné vstupní pojištění 44 USD za dospělého | 188 USD | 188 USD |\n| Položky navíc a rezerva 10 % | 550 USD | 560 USD |\n| Celkem na místě | asi 6 020 USD | asi 6 110 USD |\n| Lety na safari na osobu: Kogatende 125 USD tam a 275 USD zpět (červen 2027 až únor 2028), Ndutu 120 USD tam a 295 USD zpět (do února 2027) | 800 USD | 830 USD |\n| Celkem | od 6 820 USD | od 6 940 USD |",
+    "Sloupec srpen 2027 používá nejnovější zveřejněné sazby TANAPA, vstupné do parku platné do 14. března 2027 a koncesní poplatek zveřejněný na červenec až září 2026. Oba součty vycházejí ze startovních sazeb Flightlink, a jde tedy o ceny od. Spropitné je 15 USD na osobu a den podle [průvodce penězi](tanzania/money-tanzania). Rezerva 10 % pokrývá SIM kartu, drobné nákupy a vjezd vozidla ke Gol kopjes. Připočítejte čtvrté 24hodinové období poplatků, pokud váš zpáteční let odlétá v pozdější denní hodinu, než váš let tam přiletěl (asi 134 USD pro dva u Kogatende a 142 USD u Ndutu), dále 100 USD navíc za dva, pokud máte občanství USA či Irska a vaše vízum stojí 100 USD (viz [průvodce vstupem](tanzania/entry-tanzania)), a 1 198 USD za dva za let balonem.",
+    "Zpáteční letenka v ekonomické třídě Londýn–Kilimandžáro s odletem v únoru 2027 stojí přibližně od 625 GBP na osobu, po přepočtu kurzem Bank of England asi 810 USD na osobu. Je to 1 620 USD navíc za dva. Silniční okruh tak vyjde asi na 7 270 USD a výlet za mláďaty na 8 560 USD či více."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Kdy je nejlepší měsíc na pozorování migrace?",
+   "a": "Záleží, co chcete vidět. Stáda jsou na jižních pláních s nízkou trávou u Ndutu asi od prosince do března, nejvíc mláďat se rodí v únoru. Ke Grumeti přicházejí v červnu a začátkem července. Na severu přecházejí Maru asi od července do října, nejvíce v srpnu a září. Přesné načasování se s dešti rok od roku mění."
+  },
+  {
+   "q": "Uvidím stáda ze Seronery?",
+   "a": "Někdy. Stáda procházejí centrálním Serengeti v dubnu a květnu a v říjnu a listopadu míří na jih východem parku kolem plání Namiri. Seronera spolehlivě láká na velké kočky, které tu zůstávají celý rok."
+  },
+  {
+   "q": "Vyplatí se z Arushy letět místo jízdy?",
+   "a": "Při krátké cestě ano. Let nahradí celý den po silnici do Seronery a ještě více času do Kogatende nebo Grumeti. Chcete-li cestou navštívit okraj kráteru a rokli Olduvai, jeden směr jeďte autem."
+  },
+  {
+   "q": "Mohou děti na safari v Serengeti?",
+   "a": "Ano. Děti do pěti let mají vstup zdarma a od 5 do 15 let platí sníženou sazbu. Pravidla určují i jednotlivé tábory. Tábory Nasikia účtují dětem od 5 do 11 let polovinu sazby dospělých. Pro děti do 12 let není povoleno spát ve stanu bez doprovodu někoho ve věku 12 let či více."
+  }
+ ],
+ "food": [
+  {
+   "name": "Wali nyama",
+   "description": "Rýže s dušeným hovězím, běžný oběd v tanzanských městech.",
+   "whereToLook": "Lilac Café na hlavní silnici v Karatu u Exim Bank, cestou ke kráteru. Cena 12 000 TZS.",
+   "mealPlan": "Oběd cestou z Arushy."
+  },
+  {
+   "name": "Samosy",
+   "description": "Smažené trojúhelníky z těsta s kořeněnou náplní, svačina vhodná na cestu vozem na safari.",
+   "whereToLook": "Lilac Café, Karatu. Za kus 2 000 TZS.",
+   "mealPlan": "Kupte je při zastávce na oběd na odpolední přejezd plání."
+  },
+  {
+   "name": "Mishkaki",
+   "description": "Marinované hovězí nebo kuřecí na tenkých jehlách z grilu na dřevěné uhlí.",
+   "whereToLook": "Kaka's Barbecue, Navrat Street v Arushe. Hovězí stojí 10 000 TZS, kuřecí 12 000 TZS.",
+   "mealPlan": "Večeře v Arushe večer před odjezdem nebo odletem.",
+   "caution": "V pondělí zavřeno."
+  },
+  {
+   "name": "Nyama choma",
+   "description": "Hovězí grilované na dřevěném uhlí, o které se Tanzanci dělí, když večer vyrazí ven.",
+   "whereToLook": "Kelly's Lounge, večerní gril a bar v Sakina kwa Iddi v Arushe. Půl kila za 10 000 TZS.",
+   "mealPlan": "Večeře v Arushe v den návratu z parku."
+  },
+  {
+   "name": "Chipsi mayai",
+   "description": "Hranolky zapečené v omeletě, klasika tanzanských pouličních stánků.",
+   "whereToLook": "Kelly's Lounge, Sakina kwa Iddi, Arusha. Porce se třemi vejci stojí 5 000 TZS.",
+   "mealPlan": "Levná příloha ke grilovanému masu."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Centrální Serengeti (oblast Seronera)",
+   "note": "Zvířata po celý rok a nejkratší transfer z letiště Seronera.",
+   "hotels": [
+    {
+     "note": "Mobilní tábor s výhledem na údolí Seronera a nejnižší zveřejněnou sazbou.",
+     "rate": "Dvoulůžkový pokoj s plnou penzí stojí 260 USD od 1. do 15. prosince 2026, 320 USD od 16. prosince 2026 do 5. ledna 2027 a 320 USD od ledna do března a od června do října 2026 podle sazby z roku 2026 pro tyto měsíce. Parkové poplatky navíc (African Spice Safaris)."
+    },
+    {
+     "note": "Mobilní stanový tábor v centrálním Serengeti, otevřený celoročně kromě dubna.",
+     "rate": "Stan pro dva s plnou penzí stojí 390 USD od 1. do 15. prosince 2026, 430 USD od 16. prosince 2026 a 430 USD od ledna do března 2026. Parkové poplatky, daně a poplatek za zvláštní tábořiště 71 USD za dospělého a noc navíc (African Spice Safaris)."
+    },
+    {
+     "note": "Stanový tábor v oblasti Moru se safari a letištními transfery v ceně.",
+     "rate": "1 740 USD za dvoulůžkový pokoj s plnou penzí, nápoji a safari do 19. prosince 2026 a od 1. ledna do 31. března 2027. Od 20. do 31. prosince 2026 stojí 2 300 USD (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Ndutu, jižní pláně",
+   "note": "Pláně, kde se od prosince do března rodí mláďata. Ndutu leží v chráněné oblasti Ngorongoro těsně za hranicí parku.",
+   "hotels": [
+    {
+     "note": "Lodge pod obrovskými akáciemi s výhledem na jezero Ndutu.",
+     "rate": "520 USD za dvoulůžkový pokoj s plnou penzí do 15. prosince 2026, 700 USD od 16. prosince 2026 a 700 USD od ledna do března 2026. Koncesní poplatek na osobu a noc navíc (African Spice Safaris)."
+    },
+    {
+     "note": "Stanová lodge u Ndutu asi 5 km od letiště, ceny na měsíce rození mláďat.",
+     "rate": "890 USD za dvoulůžkový pokoj s plnou penzí v prosinci 2026 a 890 USD od ledna do března 2026 (African Spice Safaris)."
+    },
+    {
+     "note": "Stanový tábor přímo na břehu jezera Masek, dražší varianta, protože sazba plné penze zahrnuje také nápoje.",
+     "rate": "920 USD za dvoulůžkový pokoj s plnou penzí a nápoji od 1. prosince do 31. března (tabulka 2026). Daně navíc (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Západní koridor (řeka Grumeti)",
+   "note": "Stáda u řeky Grumeti v červnu a začátkem července. Se středním rozpočtem přenocujte v Seroneře a vyjeďte sem na den.",
+   "hotels": [
+    {
+     "note": "Tábor se třemi stany u mokřadu asi 10 minut jízdy od řeky Grumeti, na trase stád v červnu a červenci.",
+     "rate": "1 050 USD za dvoulůžkový pokoj s plnou penzí od 1. června do 31. října 2026. Safari, nápoje, transfery, vstup do parku a kempování navíc (African Spice Safaris)."
+    },
+    {
+     "note": "Lodge na řece Grumeti v západním koridoru se všemi službami v ceně.",
+     "rate": "5 980 USD za dvoulůžkový pokoj (2 990 USD na osobu ve společném pokoji) na noc, od 16. května do 31. srpna 2027, se všemi službami v ceně (Siyabona Africa)."
+    }
+   ]
+  },
+  {
+   "name": "Severní Serengeti u Kogatende",
+   "note": "Nejblíže k přechodům řeky Mara od července do října.",
+   "hotels": [
+    {
+     "note": "Mobilní tábor Nasikia se sem stěhuje z Ndutu od června do října, asi 45 minut od letiště Kogatende. Rozpočty tras za stády vycházejí z jeho balíčku safari.",
+     "rate": "930 USD za stan pro dva s plnou penzí od 1. června do 31. října 2027. Balíček safari se sdílenými výjezdy a letištními transfery 1 150 USD za dva. V Ndutu 930 USD od 1. ledna do 31. března 2027. Zavřeno v dubnu, květnu a listopadu (vlastní zveřejněné sazby tábora 2027)."
+    },
+    {
+     "note": "Stálý stanový tábor asi 45 minut od letiště Kogatende, otevřený celý rok.",
+     "rate": "Stan pro dva s plnou penzí stojí 1 640 USD od 1. července do 31. října 2027 a 800 USD od 1. ledna do 30. června 2027 (vlastní zveřejněné sazby tábora 2027)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Frankfurt Zoological Society, Serengeti National Park",
+   "supports": "Rozloha asi 15 000 kilometrů čtverečních, migrace přes dva miliony pakoňů, zeber a gazel, sloni, psi hyenoví, levharti, gepardi, nosorožci dvourozí, správa parku v Seroneře a strážci nosorožců v Moru Kopjes."
+  },
+  {
+   "label": "UNESCO World Heritage Centre, Serengeti National Park",
+   "supports": "Světové dědictví s přibližně 1,5 milionu hektarů savany. Ploché bezlesé pláně s nízkou trávou, skalními útvary kopje, řekami a lesy. Pouze řeka Mara teče po celý rok. Migrující pakoně, gazely a zebry, ohrožené druhy včetně nosorožců dvourohých, slonů, psů hyenových a gepardů."
+  },
+  {
+   "label": "National Geographic, How to plan a trip to see Africa's Great Migration",
+   "supports": "Stáda putují za deštěm po okruhu Serengeti a keňskou Maasai Mara. Na jihu se v únoru narodí asi 500 000 telat. Od dubna míří stáda na sever přes Moru Kopjes a Seroneru, k červnu přes západní koridor a řeku Grumeti, mezi červencem a srpnem přes řeku Mara směrem k Maasai Mara. Do října se přechodem vrátí do Tanzanie. Lodge a tábory v hlavních měsících bývají plné rok nebo více předem."
+  },
+  {
+   "label": "National Geographic, How to plan your first visit to Serengeti National Park",
+   "supports": "Kopje jsou útvary ze žulových balvanů zadržujících vodu i přirozené vyhlídky. Většinu smíte pozorovat jen z vozidla. Pěší cesta na kopje u Naabi a výstup s průvodcem na Moru Kopjes jižně od Seronery. Naabi Hill Gate je hlavní pozemní vstup, další brány jsou Ndabaka (západ) a Klein's (severovýchod). Seronera je nejrušnější letiště vedle Kogatende, Grumeti a Ndutu. Duben a květen jsou nejdeštivější a nejblátivější měsíce a většina lidí se jim vyhýbá. Kogatende je základnou k přechodům s vrcholem v srpnu a září, pláně Namiri na východě v říjnu a listopadu, Ndutu od prosince do března. Únor a březen jsou nejlepší na šelmy a čerstvě narozená mláďata. Procházky s ozbrojeným strážcem TANAPA a výhledy z balonu. Great Kopjes v centrálním Serengeti, kde na otevřených místech odpočívají lvi a levharti. Lvi na kopje a gepardi na pláních."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA), sazby 2026/27 (vstupné)",
+   "supports": "Platná data sazebníku TANAPA na sezónu 2026/27 jsou v tanzanských šilincích a zahrnují 18 % DPH, kde se uplatňuje. Vstupné platí 24 hodin od vstupu. V Serengeti dospělý bez místního pobytu zaplatí 178 850 TZS (sazba „entry high“ od 16. května 2026 do 14. března 2027, od 15. března 2027 zatím sazba není uvedená), asi 67 USD při středním kurzu Bank of Tanzania 2 681 TZS za USD k 1. prosinci 2026. Děti bez místního pobytu od 5 do 15 let platí 51 100 TZS (asi 19 USD). Další sazby Serengeti ze stejných dat: koncesní poplatek za dospělého bez místního pobytu na noc 153 300 TZS (asi 57 USD), uveden pouze na červenec až září 2026. Poplatek za veřejná tábořiště v parku pro návštěvníky bez místního pobytu. Vjezd vozidla ke Gol Kopjes v Serengeti 25 550 TZS (asi 10 USD) od 1. července 2026 do 30. června 2027."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA), sazby a způsoby platby",
+   "supports": "Všechny poplatky zahrnují 18 % DPH, kde se uplatňuje. Poplatky za ochranu přírody platí 24 hodin od vstupu, děti do 5 let mají vstup zdarma a dětské sazby platí od 5 do 15 let. Platba kreditní nebo debetní kartou u bran, mobilními penězi, bankovním převodem a online v rezervačním systému TANAPA prostřednictvím vládní platební brány Government Electronic Payment Gateway."
+  },
+  {
+   "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
+   "supports": "Poplatek pořadatele za chráněnou oblast Ngorongoro v roce 2026 činí 70,80 USD za dospělého a 24 hodin včetně 18 % DPH. Počítá se na 24 hodin od vstupu a platí se za každý směr při průjezdu do Serengeti, i když není naplánovaná žádná zastávka."
+  },
+  {
+   "label": "Serengeti Balloon Safaris, Book your adventure",
+   "supports": "599 USD na osobu ve sdíleném balonu. Start při východu slunce, let přibližně hodinu, přípitek šampaňským a snídaně v buši, návrat k průvodci u návštěvnického centra v Seroneře kolem 09:45. Parkové vstupné není v ceně. Oblasti vzletu: centrální Serengeti celý rok, západní koridor a severní Serengeti od června do října, Ndutu od 20. prosince do 31. března. Zvolte první ráno v oblasti tábora, abyste místo viděli ze vzduchu a měli další ráno pro případ zrušení."
+  },
+  {
+   "label": "Flightlink, Safari schedules and fares",
+   "supports": "Čisté jednosměrné sazby pro prodejce od 15. července 2026 do 28. února 2027. Arusha do Seronery 120 USD, Seronera do Arushy 210 USD, Seronera na Zanzibar 395 USD. Arusha do Kogatende a na další letiště v Serengeti 120 USD, Kogatende nebo ostatní letiště v Serengeti do Arushy 295 USD. V síti jsou Kogatende, Grumeti, Ndutu a ostatní letiště v Serengeti. Jedna měkká taška do 20 kg včetně příručního zavazadla, skořepinová zavazadla ani tašky na kolečkách nejsou povolené."
+  },
+  {
+   "label": "UK FCDO, Tanzania safety and security",
+   "supports": "Období dešťů zpravidla od konce března do května a od října do poloviny prosince. Dodržujte pravidla parku a rady strážců, využívejte důvěryhodné pořadatele a vyhýbejte se naháněčům. Parkové cesty mohou být po silném dešti nebezpečné nebo neprůjezdné a můžete potřebovat pohon všech čtyř kol."
+  },
+  {
+   "label": "Government of Canada, Tanzania travel advice",
+   "supports": "Divoká zvířata často vstupují do areálu táborů. Dodržujte pravidla parku a pokyny strážců."
+  },
+  {
+   "label": "TravelHealthPro, Tanzania",
+   "supports": "Vysoké riziko malárie ve všech oblastech pod 1 800 m."
+  },
+  {
+   "label": "African Spice Safaris, sazby Serengeti Osupuko Camp",
+   "supports": "Mobilní tábor na kopcích Rongai s výhledem do údolí Seronera. Dvoulůžkový pokoj s plnou penzí stojí 320 USD od 1. ledna do 31. března 2026, od 1. června do 31. října 2026 a od 16. prosince 2026 do 5. ledna 2027. Od 1. listopadu do 15. prosince 2026 stojí 260 USD. Parkové poplatky nejsou zahrnuté."
+  },
+  {
+   "label": "African Spice Safaris, sazby Kati Kati Tented Camp",
+   "supports": "Mobilní tábor leží v centrálním Serengeti. Deset stanů a jeden rodinný stan na zemi s verandami a sprchami z nádoby na vodu. V dubnu zavřeno. Stan pro dva s plnou penzí stojí 430 USD od ledna do března a od června do října 2026 a od 16. prosince 2026. Cena od 1. listopadu do 15. prosince 2026 je 390 USD. V sazbách nejsou daně ani poplatek za zvláštní tábořiště (za ochranu přírody) 71 USD za dospělého a noc včetně DPH. Piknikový oběd stojí 15 USD na osobu."
+  },
+  {
+   "label": "African Spice Safaris, sazby Dunia Camp",
+   "supports": "Dunia Camp v oblasti Moru. Dvoulůžkový pokoj stojí 1 740 USD od 1. října do 19. prosince 2026. Stejná cena platí od 1. ledna do 31. března 2027. Od 20. do 31. prosince 2026 stojí 2 300 USD a od dubna do května 2027 stojí 1 120 USD. Plná penze s nápoji podniku, safari a letištními transfery."
+  },
+  {
+   "label": "Trasa podle OpenStreetMap, z Arushy na letiště Seronera",
+   "supports": "Asi 306 km po silnici a zhruba 7 hodin jízdy."
+  },
+  {
+   "label": "Wikivoyage, Serengeti National Park",
+   "supports": "Silnice z Arushy kolem brány Lake Manyara přes sráz Velké příkopové propadliny do chráněné oblasti, kolem rokle Olduvai až k bráně Naabi Hill Gate. Od prosince jsou stáda na travnaté stepi mezi Olduvai, Gol, Naabi a Lagarja. Hustá síť cest u Seronery a zvířata po celý rok u řeky Seronera a kopje. Lesy podél řek, skalní útvary a napajedla s levharty a gepardy. Migrace a říje pakoňů v západním Serengeti. Největší krokodýli Grumeti žijí u Kirawiry, kde řeka není nikdy vyschlá. Hroši, ptáci, černobílé guerézy a pláně Ndabaka. Letiště Kirawira v západním koridoru. Lobo na severu Serengeti."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA), Oldupai Gorge and Laetoli",
+   "supports": "Vykopávky Louise a Mary Leakeyových v rokli Oldupai (Olduvai). První lebka zinjantropa zvaného „Louskáček“, který žil asi před 1,75 milionu let."
+  },
+  {
+   "label": "Flightlink, letový řád (15. července 2026 až 28. února 2027)",
+   "supports": "Přímé lety z Arushy do Seronery v 07:00, 10:00 a 13:00 s přílety v 08:00, 11:00 a 14:00. Z Arushy na další letiště v Serengeti přes Seroneru. Ze Seronery do Arushy přímé lety v 08:30, 11:30 a 14:30. Platí od 15. července 2026 do 28. února 2027."
+  },
+  {
+   "label": "Nasikia Camps, zveřejněné sazby 2027 (PDF)",
+   "supports": "Vlastní ceny provozovatele. Nasikia Mobile Migration Camp stojí u Small Marsh v Ndutu (prosinec až březen, z letiště Ndutu asi 20 minut) a u Kogatende (červen až říjen, z letiště asi 45 minut). Plná penze 465 USD na osobu ve sdíleném pokoji a balíček safari 575 USD (plánované sdílené výjezdy a letištní transfer tam i zpět) od 1. ledna do 31. března, od 1. června do 31. října a od 1. do 31. prosince 2027. Zavřeno v dubnu, květnu a listopadu. Nápoje podniku 50 USD na osobu a noc. Kaskaz Mara Camp v Nyamalumbwa na severu Serengeti (asi 45 minut od Kogatende) s plnou penzí stojí 820 USD na osobu ve společném pokoji od 1. července do 31. října 2027 a 400 USD od 1. ledna do 30. června a od 1. listopadu do 19. prosince. Parkové poplatky, poplatky chráněné oblasti a koncese, které tábory připočítávají pro roky 2026/27. Dětské sazby a pravidlo, že dítě do 12 let nesmí zůstat ve stanu samo. Sazebník provozovatele na sezónu 2026/27: koncese chráněné oblasti Ngorongoro za dospělého bez místního pobytu 70,80 USD na noc včetně 18 % DPH v Nasikia Mobile Migration Camp u Ndutu (od prosince do března)."
+  },
+  {
+   "label": "Siyabona Africa, ceny Grumeti Serengeti River Lodge",
+   "supports": "Cena tohoto prodejce za konkrétní lodge: Grumeti Serengeti River Lodge v západním Serengeti od 2 990 USD na osobu ve společném pokoji od 16. května do 31. srpna 2027, se všemi službami v ceně. V průvodci cena 5 980 USD za dvoulůžkový pokoj (dva hosté ve společném pokoji)."
+  },
+  {
+   "label": "Trasa podle OpenStreetMap, z letiště Seronera na letiště Kogatende",
+   "supports": "Po silnici z letiště Seronera na letiště Kogatende asi 137 km."
+  },
+  {
+   "label": "Trasa podle OpenStreetMap, z letiště Seronera na letiště Grumeti (Kirawira)",
+   "supports": "Po silnici z letiště Seronera na letiště Grumeti (Kirawira) asi 92 km."
+  },
+  {
+   "label": "Wikipedia, Serengeti National Park",
+   "supports": "Park na severu hraničí s Keňou, kde na něj navazuje Maasai Mara. Na severu Serengeti převládají světlé lesy a kopce od Seronery k řece Mara, oblast je odlehlá a poměrně těžko přístupná. Opice žijí v lesích podél Grumeti. Migrace prochází západním koridorem od května do července."
+  },
+  {
+   "label": "Wikipedia, Lake Ndutu",
+   "supports": "Jezero Ndutu, zvané také Lagarja, je malé sezónní sodné jezero na jihu Serengeti, které může úplně vyschnout. U jezera Masek, obklopené pláněmi s nízkou trávou a lesy Ndutu, místo rození mláďat. Na jezeře jsou plameňáci."
+  },
+  {
+   "label": "Místopis severní Tanzanie (ntz.info), Moru Kopjes",
+   "supports": "Jeskynní malby štítů, slonů a abstraktních čar v Moru Kopjes v barvách masajských štítů (bílá, žlutá, černá a červená), citace z knihy Petera Matthiessena The Tree Where Man Was Born."
+  },
+  {
+   "label": "Jaynevy Tours, letištní transfery",
+   "supports": "Soukromé transfery pořadatele za 60 USD na osobu v každém směru mezi letištěm Kilimandžáro a Arushou a mezi letištěm Arusha a hotely v Arushe."
+  },
+  {
+   "label": "African Spice Safaris, sazby Ndutu Safari Lodge",
+   "supports": "Ndutu Safari Lodge pod obrovskými akáciemi u jezera Ndutu v chráněné oblasti Ngorongoro. Dvoulůžkový pokoj s plnou penzí stojí 700 USD od ledna do března a od 16. prosince, 520 USD od 1. dubna do 15. prosince 2026. Koncesní poplatek navíc."
+  },
+  {
+   "label": "African Spice Safaris, sazby Lake Ndutu Luxury Tented Lodge",
+   "supports": "Lake Ndutu Luxury Tented Lodge u Ndutu v chráněné oblasti Ngorongoro, asi 5 km od letiště Ndutu. Dvoulůžkový pokoj s plnou penzí stojí 890 USD od ledna do března a v prosinci a 560 USD od dubna do listopadu."
+  },
+  {
+   "label": "African Spice Safaris, sazby Lake Masek Tented Camp",
+   "supports": "Lake Masek Tented Camp na břehu jezera Masek. Dvoulůžkový pokoj s plnou penzí a nápoji stojí 920 USD od 1. prosince do 31. března a 500 USD od dubna do listopadu."
+  },
+  {
+   "label": "Embassy of Tanzania, Washington, Visa information",
+   "supports": "Běžné vízum stojí 50 USD. Tato sazba není pro občany USA, kde vízum stojí 100 USD (více vstupů), ani pro občany Irska, kde stojí 100 USD."
+  },
+  {
+   "label": "National Insurance Corporation of Tanzania, Inbound Travel Insurance",
+   "supports": "Povinné vstupní cestovní pojištění pro zahraniční návštěvníky za 44 USD na osobu."
+  },
+  {
+   "label": "NASA Earth Observatory, Circling the Serengeti",
+   "supports": "Stáda v severním Serengeti do června nebo července. V parku teče po celý rok pouze řeka Mara. Mnoho návštěvníků cestuje od července do října kvůli přechodům řeky. Přesné načasování a místa migrace se rok od roku liší podle období sucha a dešťů."
+  },
+  {
+   "label": "Kelly's Lounge, jídelní lístek",
+   "supports": "Podnik v Sakina kwa Iddi v Arushe. Půl kila hovězího nyama choma stojí 10 000 TZS, chips mayai se třemi vejci 5 000 TZS."
+  },
+  {
+   "label": "SafariBookings · Avocet Tanzania Safaris, 5-Day Tarangire, Serengeti and Ngorongoro Budget Tour (sazby)",
+   "supports": "Safari s kempováním u tohoto pořadatele za 1 080 USD na osobu při společném ubytování dvou či více osob v roce 2027. V ceně jsou parkové poplatky pro hosty bez místního pobytu, vybavení na kempování a spacák. Doporučené spropitné je 15 USD na osobu a den (částka z průvodce penězi)."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara (sazby)",
+   "supports": "Soukromý zájezd pořadatele stojí 2 178 USD na osobu pro dva v pokoji od 1. ledna do 31. prosince 2027 (stejně v roce 2026). Pro jednotlivce není k dispozici. Děti všech věkových kategorií, sleva do 16 let, děti do pěti let zdarma. Cena zahrnuje parkové poplatky pro návštěvníky bez místního pobytu, ubytování, řidiče-průvodce, dopravu, daně a DPH, letištní transfer tam i zpět a uvedená jídla a nápoje. Cena nezahrnuje noci navíc, spropitné (doporučeno 10 USD na osobu a den), osobní výdaje ani státní zvýšení daní či parkových poplatků."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara, po dnech",
+   "supports": "Trasa tohoto pořadatele. 1. den z Arushy do Tarangire, noc ve Farm of Dreams Lodge (střední třída, 1–2 hodiny od Tarangire). 2. den do centrálního Serengeti kolem vyhlídky na kráter. Noci 2. a 3. dne v Safari Haven Serengeti Camp (stanový tábor střední třídy v centrálním Serengeti). 4. den safari v kráteru Ngorongoro, noc ve Farm of Dreams Lodge (1–2 hodiny od kráteru). 5. den národní park Lake Manyara a návrat do Arushy. Soukromý zájezd."
+  },
+  {
+   "label": "Ahadi Lodge, sazby",
+   "supports": "Vlastní sazby lodge za pokoj se snídaní, včetně daní. Pokoj s manželskou postelí nebo dvěma oddělenými lůžky stojí 110 USD od března do května, 130 USD ve zbytku roku a 150 USD v prosinci, červenci a srpnu. Příplatek za polopenzi je 20 USD na osobu."
+  },
+  {
+   "label": "KAYAK, Flights from London to Kilimanjaro",
+   "supports": "Stránka trasy na srovnávači, nikoli u aerolinky. Nedávné nabídky zpátečních letenek Londýn–Kilimandžáro s odletem v únoru 2027 od 625 GBP (1.–15. února, dvě přestoupení), za 664 GBP (Qatar Airways, od 23. února) a 680 GBP (Kenya Airways, 6.–17. a 8.–19. února). Obvyklé zpáteční ceny 732–1 076 GBP."
+  },
+  {
+   "label": "Bank of England, Spot exchange rate, US dollars into sterling (XUDLUSS)",
+   "supports": "Kurz 1,2978 USD za libru šterlinků dne 3. prosince 2026 slouží k přepočtu letenky z Londýna."
+  },
+  {
+   "label": "Lilac Café, Karatu, jídelní lístek (PDF)",
+   "supports": "Kavárna na hlavní silnici vedle Exim Bank v Karatu, otevřeno od pondělí do neděle od 08:00 do 20:00. Podle menu z dubna 2025 stojí wali nyama 12 000 TZS, samosa nebo chapati 2 000 TZS."
+  },
+  {
+   "label": "Kaka's Barbecue, Arusha, jídelní lístek",
+   "supports": "Restaurace v Navrat Street v Arushe má v pondělí zavřeno. Hovězí mishkaki stojí 10 000 TZS, kuřecí 12 000 TZS."
+  },
+  {
+   "label": "Auswärtiges Amt · Tansania: Reise- und Sicherheitshinweise",
+   "supports": "V Serengeti a Tarangire hrozí spavá nemoc od velkých much tse-tse, které jsou aktivní ve dne. Jejich bolestivé bodnutí proniká tenčí látkou a repelent je odrazuje jen mírně."
+  },
+  {
+   "label": "Trasa podle OpenStreetMap, ze Seronery ke Gol kopjes",
+   "supports": "Asi 60 km po silnici ze Seronery ke Gol kopjes, přibližně dvě hodiny (podle plánovače 59,8 km a 1,8 hodiny)."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA), Rules and regulations",
+   "supports": "Brány a závory jsou otevřené od 06:00 do 18:00, kromě sjezdové brány Seneto, která zavírá v 16:00."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA), How to get here",
+   "supports": "Silnice z Arushy ke vstupní bráně Lodoare měří 160 km, celá je asfaltová a cesta trvá asi dvě hodiny."
+  },
+  {
+   "label": "Flightlink, letový řád a tarify, březen 2027 až květen 2028 (verze 1.1, 30. října 2026)",
+   "supports": "Publikované výchozí jednosměrné ceny Flightlink v hlavní sezóně (červen až únor) a mimo ni (březen až květen) pro období od března 2027 do května 2028. Arusha do Seronery a z Arushy do Kogatende 125 USD a 100 USD, Seronera do Arushy 200 USD a 165 USD, Kogatende do Arushy (přes Fort Ikoma) 275 USD a 225 USD, Seronera na Zanzibar (přes Arushu) 400 USD a 325 USD. Přímé lety z Arushy do Seronery v 07:00, 10:00 a 14:15, z Arushy do Kogatende v 07:00, 10:30 a 14:15 s přílety v 08:05, 11:35 a 15:20. Ze Seronery do Arushy přímo v 08:30, 11:30 a 15:45. Z Kogatende do Maasai Mara přes Arushu a Nairobi Wilson v 08:20, přílet v 15:15, za 650 USD. Dopravce létá na vyžádání na všechna letiště v Maasai Mara a Serengeti."
+  },
+  {
+   "label": "Coastal Aviation, Serengeti",
+   "supports": "Pravidelné lety Coastal mají pro Serengeti jeden letový řád. Z Arushy do Serengeti v 07:45 a 10:15, z Kilimandžára do Serengeti v 10:50 a 14:30, ze Serengeti do Arushy v 10:45 a ze Serengeti na Zanzibar v 11:00. Obsluhovaná letiště v Serengeti jsou Kogatende, Lamai, Lobo, Singita Grumeti (Sasakwa), Grumeti, Fort Ikoma, Seronera, Serengeti South, Ndutu a Mwiba."
+  },
+  {
+   "label": "Coastal Aviation, Terms and conditions",
+   "supports": "Limit 15 kg všech zavazadel na cestujícího včetně příručního zavazadla a fotoaparátů."
+  },
+  {
+   "label": "African Spice Safaris, sazby Asanja Siri Bustani Camp",
+   "supports": "Tři stany u mokřadu v Grumeti v západním koridoru, asi 10 minut jízdy od řeky Grumeti. Blízko trasy migrace v červnu a červenci. Stan pro dva s plnou penzí stojí 1 050 USD od 1. června do 31. října 2026. Nápoje, transfery, safari a poplatky za kempování a park nejsou v ceně."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA), sazby 2026/27 (vjezd vozidla)",
+   "supports": "Sazby TANAPA 2026/27 pro místně registrovaná vozidla o hmotnosti 2 001 až 3 000 kg. Vjezd do Tarangire, Lake Manyara a Serengeti za 35 000 TZS (celoročně od 1. července 2026 do 30. června 2027), asi 13 USD při středním kurzu Bank of Tanzania 2 681 TZS za USD."
+  },
+  {
+   "label": "Ngorongoro Crater Tanzania (web pořadatele), sazby chráněné oblasti Ngorongoro",
+   "supports": "Web uvádí poplatky chráněné oblasti pro dospělé mimo východní Afriku, všechny bez DPH. Koncesní poplatek 50 USD za noc se platí za každého hosta lodge či stanového tábora v oblasti. Táboření stojí 30 USD na noc na veřejném tábořišti a 60 USD na zvláštním (přibližně 59, 35,40 a 70,80 USD s 18 % DPH). Dokládá pouze sazby tohoto pořadatele."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Kilimandžáro",
+  "onward": "Lety na safari do Serengeti odlétají z letiště Arusha, počítejte tedy před odletem do parku s nocí ve městě.",
+  "alternative": {
+   "name": "Letiště Arusha",
+   "note": "Letiště Arusha slouží vnitrostátním letům. Mezinárodní lety přistávají na Mezinárodním letišti Kilimandžáro."
+  }
+ },
+ "photos": {
+  "serengeti-1": {
+   "alt": "Zebry pasoucí se na otevřené travnaté pláni se slonem a osamělou akácií v Serengeti",
+   "caption": "Zebry a další pasoucí se zvířata na otevřené pláni Serengeti pod akácií s plochou korunou."
+  },
+  "serengeti-2": {
+   "alt": "Pakoně se řadí na svahu břehu, aby překročili řeku Mara v severním Serengeti",
+   "caption": "Pakoně shromáždění na strmém břehu řeky Mara, kde se stádo rozděluje při přechodu do Serengeti."
+  },
+  "serengeti-3": {
+   "alt": "Lev s tmavou hřívou prochází suchou trávou v údolí Seronera",
+   "caption": "Lev prochází suchou trávou v údolí Seronera v centrálním Serengeti."
+  },
+  "serengeti-4": {
+   "alt": "Lvi odpočívají na balvanech a na stromě v údolí Seronera",
+   "caption": "Lvi odpočívají na skalách a na stromě v údolí Seronera, kde jim kopje a akácie poskytují stín."
+  },
+  "serengeti-5": {
+   "alt": "Dva horkovzdušné balony plují nad pláněmi Serengeti",
+   "caption": "Balony plují při ranním letu nad pláněmi Serengeti."
+  },
+  "serengeti-6": {
+   "alt": "Husté stádo pakoňů rozptýlené po zelených pláních Serengeti",
+   "caption": "Velké stádo pakoňů na pláních Serengeti během migrace."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}

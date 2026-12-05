@@ -1,0 +1,38 @@
+{
+ "title": "Průvodce Tanzanií: Serengeti, Ngorongoro, Kilimandžáro a Zanzibar | AfricaVela",
+ "description": "Vyberte si safari na severu, výstup na Kilimandžáro nebo historické centrum a pláže Zanzibaru. Přečtěte si o vstupu, poplatcích v parcích, nákladech a bezpečnosti.",
+ "heading": "Tanzanie",
+ "intro": "Většina lidí při první cestě do Tanzanie začíná v Arushe. Odtud za jedno dopoledne dojedete k parkům severního okruhu, k baobabům v Tarangire, na dno kráteru Ngorongoro a na pláně Serengeti. Krátký let vás pak dopraví na Zanzibar, kde si po safari můžete cestu prodloužit o návštěvu Stone Townu s vyřezávanými dveřmi a pláží na východním a severním pobřeží, které chrání útesy. Průvodci vám pomohou naplánovat počet nocí, zorientovat se v poplatcích v parcích a vybrat vhodné roční období.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Severní Tanzanie",
+   "intro": "Začněte v Arushe, pokud míříte do parků Tarangire, u jezera Manyara, Ngorongoro a Serengeti nebo chcete vystoupat na Kilimandžáro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Stravte jednu nebo dvě noci ve Stone Townu a pak si podle přílivu a ročního období vyberte pláž na severním nebo východním pobřeží."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Vyberte si parky a ostrovy",
+   "description": "Najděte park, výstup nebo pláž podle toho, kolik nocí máte k dispozici."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Než začnete rezervovat",
+   "description": "Víza, poplatky v parcích, pořadatelé safari, roční období, zdraví, peníze a náklady."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Sedm nebo deset dní",
+   "description": "Stravte šest nocí na severním okruhu, nebo do itineráře přidejte Stone Town a pláž na Zanzibaru."
+  }
+ ]
+}
