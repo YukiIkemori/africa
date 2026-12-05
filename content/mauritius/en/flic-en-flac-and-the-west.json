@@ -6,7 +6,7 @@
  "title": "Flic en Flac and the west: a sunset beach, dolphin boats and salt pans",
  "description": "Choose Flic en Flac village or Wolmar, book a dolphin boat a few days ahead, and see Tamarin's salt pans, La Preneuse and Casela on the west coast of Mauritius.",
  "intro": "Flic en Flac faces west, so the day ends over the Indian Ocean rather than behind a hill. A long public beach runs past the village under casuarinas, and the mountains of the south-west close the view. Further down the coast, dolphin boats go out at dawn, salt is still made in open pans at Tamarin, and lions and giraffes roam Casela's park at Cascavelle.",
- "answer": "Book three to five nights: a boat day, a day for Tamarin and La Preneuse, a day at Casela and a spare day in case the sea is rough. Stay in Flic en Flac village to walk to the beach and the restaurants, or at the Wolmar end for a resort on its own stretch of sand. Book Karlos Excursions' full boat day first, a few days ahead, because its boats take at most 8 people: it costs MUR 6,500 per person from Le Morne public beach, and the skipper can move it to another day, so keep the spare day after it. Book the dawn taxi to Le Morne the evening before. From the airport, the official taxi fare is MUR 3,000 per car.",
+ "answer": "Book three to five nights: a boat day, a day for Tamarin and La Preneuse, a day at Casela and a spare day in case the sea is rough. Stay in Flic en Flac village to walk to the beach and the restaurants, or at the Wolmar end for a resort on its own stretch of sand. Book Karlos Excursions' full boat day first, a few days ahead, because its boats take at most 8 people: it costs MUR 6,500 per person from Le Morne public beach, and the skipper can move it to another day, so keep the spare day after it. A small hire car, from USD 61 a day, covers the 30 km dawn drive to Le Morne and the rest of the coast. From the airport, the official taxi fare is MUR 3,000 per car.",
  "duration": "3-5 nights",
  "base": "Flic en Flac village or the Wolmar end of the beach",
  "season": "June to November is the driest stretch on the west coast; most of its rain falls from December to April.",
@@ -90,10 +90,20 @@
    ]
   },
   {
+   "title": "Four days on the west coast",
+   "asOf": "2026-12-02",
+   "paragraphs": [
+    "Day 1: land, collect the car at the airport and drive the 47 km west, an hour to an hour and a quarter. Spend the afternoon on Flic en Flac's public beach and stay for the sunset, then eat a Mauritian prawn and chicken curry at Sunset Garden on Klondike Road.",
+    "Day 2: the boat day. Leave before 06:00 for Le Morne public beach, 30 km and about 35 minutes south, for Karlos Excursions' dolphins, Crystal Rock and the barbecue on Île aux Bénitiers; you are back in Flic en Flac by the afternoon. If the skipper cancels for the sea, swap this day with Day 3.",
+    "Day 3: the spare day. With the boat behind you, be at the Tamarin salt pans early, while the workers rake the salt, lunch on the smoked marlin salad at Lapas Tamarin, and end the afternoon at La Preneuse, with the Martello Tower and the sunset over Le Morne Brabant.",
+    "Day 4: Casela. Take the Good Morning Safari at 08:00, booked at least 72 hours ahead, which includes entry for the rest of the day, and give the afternoon to the zip lines or the canyon swing, booked ahead too. Fly out on Day 5, or add a fifth night for La Tourelle or the Chamarel uplands."
+   ]
+  },
+  {
    "title": "What it costs",
    "asOf": "2026-12-02",
    "paragraphs": [
-    "Prices per person unless stated. For an all-in total, see [the trip-cost guide](mauritius/mauritius-trip-cost)."
+    "The four days above cost about MUR 40,800 for two, or MUR 20,400 each, before the room: Karlos Excursions' boat day for both (MUR 13,000), the Good Morning Safari with park entry (MUR 7,200), a small hire car for four days with airport delivery and collection and about 250 km of petrol (about MUR 14,400), four dinners at Sunset Garden and the Tamarin lunch (about MUR 4,900), and the tourist fee for four nights (EUR 24, about MUR 1,300). Breakfast comes with the room at Rayan Tourist Villa and Sugar Beach; beach-stand lunches and drinks come on top, a few tens of rupees a snack. The rest of the prices below are per person unless stated, and the [trip-cost guide](mauritius/mauritius-trip-cost) prices a whole ten-day trip."
    ],
    "bullets": [
     "**Dolphin boat day:** MUR 6,500 for Karlos Excursions' full day with the island barbecue and drinks; MUR 3,500 for a child of 3 to 12.",
@@ -390,6 +400,30 @@
    "url": "https://yugo.mu",
    "supports": "Taxi booking through registered taxis, with the fare calculated and shown in advance.",
    "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Mauritius Car Rental · general conditions",
+   "url": "https://www.mauritius-car-rental.com/general-conditions.html",
+   "supports": "Airport delivery and collection EUR 15 each way; minimum driver age 21.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "State Trading Corporation · retail prices",
+   "url": "https://stcmu.com/ppm/retail-prices",
+   "supports": "Mogas (petrol) MUR 77.70 a litre from 29 September 2026.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Revenue Authority · notice to tourists",
+   "url": "https://www.mra.mu/download/NoticeTourists061025.pdf",
+   "supports": "From 1 October 2025 a tourist fee of EUR 3 per night is payable by each tourist aged 12 and over, collected by the accommodation.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Mauritius Revenue Authority · rate of exchange for customs, 30 November to 6 December 2026",
+   "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
+   "supports": "EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163.",
+   "checkedOn": "2026-12-01"
   }
  ],
  "review": {
@@ -422,7 +456,8 @@
    "Blind score 10 8.0 (2026-12-02); fixed: Casela led by the priced Good Morning Safari (MUR 3,600 adult, MUR 3,360 child 4-12, park entry, shared jeep, breakfast; Casela's own page) in body, FAQ and costs, day tickets named once as sold on the booking page and the 'priced by season' repeats cut; BlackRiver Charters placed at Le Morne Anglers' Club in Black River everywhere (its own FAQ: 'All our trips board at Le Morne Anglers' Club in Black River'), La Preneuse dropped as its pier in intro, search intent, S3, S4 and FAQ, and the S5 'boat base' sentence cut; Catamaran Cruises Mauritius 'from EUR 70 as listed' (edition decision, no per-person hedge), same in le-morne; Martello Tower now 'one of five built 1832-1835, three still stand, restored and opened as a museum, national heritage site' (Le Mauricien, martellotowers.co.uk, National Heritage Fund Black River list), not 'the only one intact'; 8 km beach rechecked on the MTPA Flic en Flac page ('At around eight kilometres') and kept, Wolmar described as the stretch 2.5 km south on the same sand; answer ties the dawn hours to booking boat and taxi the evening before; 'teems with life' and 'best waves anywhere' replaced; La Tourelle cut to one sentence; S5 cross-links split into two sentences.",
    "Restructure 2026-12-02 after blind scores 1–11 (7.0, 7.8, 8.2, 7.5, 8.0, 7.6, 8.0, 8.0, 8.2, 8.0, 8.0): the recurring complaints were repeats added by each fix round (airport taxi fare in answer, airport box, FAQ and costs; 47 km and Le Morne, Port Louis and Chamarel distances two to five times; dolphin hours; the Good Morning Safari price in body, FAQ and costs), Casela without a day-ticket price, the answer tying 'book the boat the evening before' to the legal hours, an overloaded Tamarin/La Preneuse/Casela section, restaurant plates (lemon-sauce fish) and unpriced street items in the food box, and 58 sources. Rewritten once: answer gives nights (with what each day is for), base, Karlos booked a few days ahead (at most 8 a boat, its page) with a spare day for the skipper's call, only the dawn taxi the evening before, and two prices (MUR 6,500, MUR 3,000); sections now Flic en Flac beach and town (diving folded in), Tamarin, La Preneuse and Black River (salt pans, Santosha Bay surf, Martello Tower, Le Morne Anglers' Club for BlackRiver Charters and its fishing), Casela (no price in the body), dolphins and boat days, La Tourelle, where to sleep (airport distance, Port Louis and the cyclone season once each) and a topic-only costs list (Casela's safari price and 'day tickets on the booking page' once each); each fare and distance said once in the body; FAQs are new questions (base choice, swimming safety, whale season from the MTPA whale page, whale-swim ban with the 100 m zone from the regulations); the two-day plan, the When to go and Getting here sections, bus stage fares, hire-car and petrol prices (transport guide), Chamarel's MUR 800 and Karlos's private trip were cut. Chamarel is 27.5 km and about 35 minutes, as in the Chamarel guide. Food box: dholl puri and gateaux piments at the beach stands (a few tens of rupees, Lonely Planet France), Mauritian curry and mine frite at Sunset Garden, smoked marlin at Lapas Tamarin ('Marlin Fume' on its menu; smoked blue marlin an island product per Rough Guides); the box follows the costs list. Sources 58 -> 40: dropped UK FCDO (its cyclone line is no longer used), Met Services climate page, OSM beach, Casela and salt-pan nodes and the Nominatim Anglers' Club row, Chamarel FAQ, National Heritage Fund list (Le Mauricien carries the heritage status), Casela special offers, Sundivers' second Snake Reef page, La Pirogue dining (Magenta cut), Expat.com bus fares and MTPA getting-around page (the rural-bus line was cut), Karlos private trip, BlackRiver catamaran page, Mauritius Car Rental (two pages) and STC petrol. No page was re-opened in this round; facts are as read on 2026-12-01. Hotel lines unchanged from .work/hotels.md; Rayan note now 'bed and breakfast' as in where-to-stay; the hotel-base note no longer gives the 2.5 km Wolmar distance (its OSM source was dropped). Photos unchanged.",
    "Tourist fee (2026-12-02, edition decision with where-to-stay-mauritius): stayText now adds the EUR 3 per guest aged 12+ a night to every rate, not only the USD rates, since no rate in the edition (KAYAK or Mr & Mrs Smith) includes it.",
-   "Blind score 12 8.0 (2026-12-02); fixed: new 'Getting around the west coast' section (Mauritius Car Rental hatchbacks, Nissan AK13 and Honda Fit, its rates page and home page for unlimited mileage; OSRM drive times to Casela, Tamarin salt pans, Le Morne Anglers' Club and Le Morne public beach, now said only there; registered taxis with the fare agreed before setting off, MTPA getting-around page and Canada; Yugo shows the fare in advance; inline transport link), foodSection 6 -> 7 so the food box still follows the costs list, hire car (from USD 61 a day) added to costs; no local taxi fare is published (the official list covers airport rides only), so none is given; Casela re-read 2026-12-02: the booking page (booking.caselaparks.com) has a date picker and no ticket price as text, so costs say day-ticket prices show when you choose a date; book-ahead activities named from the FAQ (Thrill Mountain, quad tours, big-cat encounters; arrive 45 minutes before the first activity); La Tourelle: searches found only resellers and Airbnb listings for guided climbs, no operator page with a fee, so no guide is named and the line says the paths cross private land, a guide is advised, keep a morning free; the MTPA hikes page also prints '3.5km 2-3 hours' after the La Tourelle text, but its text says three to four hours, which is kept; Martello Tower hours/fee gap line cut (the National Heritage Fund Black River page lists the tower only); Catamaran Cruises 'from EUR 70' without qualifier; Chamarel about 28 km as its guide; answer 'Book the dawn taxi to Le Morne the evening before'."
+   "Blind score 12 8.0 (2026-12-02); fixed: new 'Getting around the west coast' section (Mauritius Car Rental hatchbacks, Nissan AK13 and Honda Fit, its rates page and home page for unlimited mileage; OSRM drive times to Casela, Tamarin salt pans, Le Morne Anglers' Club and Le Morne public beach, now said only there; registered taxis with the fare agreed before setting off, MTPA getting-around page and Canada; Yugo shows the fare in advance; inline transport link), foodSection 6 -> 7 so the food box still follows the costs list, hire car (from USD 61 a day) added to costs; no local taxi fare is published (the official list covers airport rides only), so none is given; Casela re-read 2026-12-02: the booking page (booking.caselaparks.com) has a date picker and no ticket price as text, so costs say day-ticket prices show when you choose a date; book-ahead activities named from the FAQ (Thrill Mountain, quad tours, big-cat encounters; arrive 45 minutes before the first activity); La Tourelle: searches found only resellers and Airbnb listings for guided climbs, no operator page with a fee, so no guide is named and the line says the paths cross private land, a guide is advised, keep a morning free; the MTPA hikes page also prints '3.5km 2-3 hours' after the La Tourelle text, but its text says three to four hours, which is kept; Martello Tower hours/fee gap line cut (the National Heritage Fund Black River page lists the tower only); Catamaran Cruises 'from EUR 70' without qualifier; Chamarel about 28 km as its guide; answer 'Book the dawn taxi to Le Morne the evening before'.",
+   "2026-12-05 (finishing writer, round A): four-day plan added (boat day 2 with the spare day 3 after it, Tamarin and La Preneuse, Casela day 4); answer swaps the unpriced dawn taxi for the hire car; 'What it costs' opens with a model for two before the room. Model: Karlos 2 x 6,500 = 13,000; Good Morning Safari 2 x 3,600 = 7,200; car 4 x USD 61 = 244 x 47.8163 = 11,667 + EUR 30 x 52.1352 = 1,564 + fuel 250 km x 6 l/100 km = 15 l x 77.70 = 1,166 (OSRM legs airport 47 x 2, Le Morne 30 x 2, Tamarin 12 x 2, Casela 10 x 2 = 198 km, plus local driving) = 14,397 (about 14,400); dinners pp 650+100 (curry and rice) x 2 + 325 (noodles) x 2 = 2,150, Tamarin lunch 310, so 2,460 pp, 4,920 for two (about 4,900); fee EUR 24 = 1,251 (about 1,300). Total 40,768, shown 40,800 (20,384 each, shown 20,400). Day 2 lunch is the Karlos barbecue; breakfast with the room at the budget and upper picks; beach-stand lunches on days 1 and 4 and drinks are named as extra (no priced menu). Casela day ticket price still not in text (booking page shows no price as text)."
   ]
  },
  "photos": [
@@ -464,7 +499,7 @@
    "mealPlan": "Lunch after the salt pans."
   }
  ],
- "foodSection": 7,
+ "foodSection": 8,
  "stayProfile": "beach",
  "hotelBases": [
   {
