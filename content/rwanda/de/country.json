@@ -1,0 +1,48 @@
+{
+ "title": "Ruanda-Reiseführer: Gorillas, Kigali, Nyungwe und Akagera",
+ "description": "Gorillatour im Volcanoes-Nationalpark, 1–2 Nächte in Kigali, Schimpansen in Nyungwe und Savannensafari in Akagera. Infos zu Permits, Einreise, Kosten und Sicherheit.",
+ "heading": "Ruanda",
+ "intro": "Im Mittelpunkt der meisten Ruandareisen steht eine Stunde bei einer Berggorillafamilie an den Hängen der Virunga-Vulkane. Die Genehmigung dafür kostet mehr als bei vielen Reisen der gesamte restliche Urlaub. Die Reise beginnt in Kigali, zwei bis drei Autostunden entfernt. Nehmen Sie sich dort einen Vormittag Zeit für die Gedenkstätte des Völkermords. Wenn Sie den Regenwald von Nyungwe im Südwesten oder die Seen und Ebenen von Akagera im Osten dazunehmen, kann die Gorilla-Genehmigung in der Nebensaison günstiger sein. Wählen Sie zuerst die Tour und stimmen Sie dann Übernachtungen, Fahrer-Guide und Reisezeit darauf ab.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Hauptstadt und Ankunftsort: die Gedenkstätte des Völkermords, Märkte und Kunsthandwerksateliers sowie die erste und letzte Nacht in Flughafennähe."
+  },
+  {
+   "slug": "north",
+   "name": "Volcanoes-Nationalpark und Musanze",
+   "intro": "Wanderungen zu Gorillas und Goldmeerkatzen ab der Parkverwaltung in Kinigi, Dian Fosseys Grab und Lodges zwischen Musanze und dem Waldrand."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Bergregenwald im Südwesten, erreichbar über Huye: Schimpansen aufspüren, über einen Baumwipfelpfad gehen und auf Waldwegen wandern."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Ruandas Savannenpark an der Grenze zu Tansania bietet Seen, Bootsfahrten und Pirschfahrten im eigenen Fahrzeug oder in einem Fahrzeug des Parks."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Welche Orte sich kombinieren lassen",
+   "description": "Wählen Sie zwischen den Gorillas im Norden, dem Wald von Nyungwe und der Savanne von Akagera. Den Auftakt und Abschluss bildet Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Was Sie vor der Buchung klären sollten",
+   "description": "Klären Sie die Gorilla-Genehmigung, die Einreise, Geldfragen, die Reisezeit, einen Fahrer-Guide und die Kosten für zehn Tage zu zweit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Die Route von Nacht zu Nacht",
+   "description": "Fünf Tage für Kigali und die Gorillas oder neun mit Akagera und Nyungwe."
+  }
+ ]
+}
