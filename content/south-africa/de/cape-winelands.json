@@ -8,7 +8,7 @@
  "description": "Wählen Sie Stellenbosch oder Franschhoek als Basis, besuchen Sie Weingüter mit der Franschhoek Wine Tram und lassen Sie das Auto an Verkostungstagen stehen.",
  "searchIntent": "Wählen Sie Stellenbosch oder Franschhoek als Ausgangspunkt in den Weinregionen am Kap. Planen Sie einen Tag mit Weinproben ohne Auto und sehen Sie, was die Verkostungen kosten.",
  "intro": "Eine Stunde landeinwärts von Kapstadt liegen die Weintäler unter kahlen Sandsteinzügen. Am Ende von Eichenalleen stehen weiß getünchte kapholländische Giebel. Stellenbosch ist eine Universitätsstadt mit Cafés unter Eichen und mehr als 200 Weinerzeugern in der Umgebung. Franschhoek ist ein kleineres Dorf am oberen Ende seines eigenen Tals, von der Geschichte der Hugenotten geprägt und für seine Restaurants bekannt. Entscheidend ist, wie Sie nach Beginn der Weinproben von einem Weingut zum nächsten kommen, denn wer fährt, kann nicht trinken.",
- "answer": "Buchen Sie zwei Nächte in Stellenbosch oder Franschhoek oder besuchen Sie eines der Täler im Tagesausflug ab Kapstadt. Buchen Sie zuerst die Franschhoek Wine Tram, denn täglich gibt es nur eine begrenzte Zahl an Fahrkarten. Die Hop-on-Hop-off-Fahrkarte kostet ZAR 370 pro Person. Zusammen mit der Tageseintrittskarte bei Babylonstoren für ZAR 190 und der Wine-Tram-Weinprobe bei Plaisir für ZAR 105 kommen Sie auf ZAR 665 pro Person vor dem Mittagessen. In Stellenbosch bietet der Vine Hopper denselben Service für ZAR 450 pro Tag. Lassen Sie das Auto am Gästehaus stehen. Der gesetzliche Grenzwert liegt bei 0,05 g Alkohol pro 100 ml Blut.",
+ "answer": "Buchen Sie zwei Nächte in Stellenbosch oder Franschhoek oder besuchen Sie eines der Täler im Tagesausflug ab Kapstadt. Buchen Sie zuerst die Franschhoek Wine Tram, denn täglich gibt es nur eine begrenzte Zahl an Fahrkarten. Die Hop-on-Hop-off-Fahrkarte kostet ZAR 370 pro Person. Zusammen mit der Tageseintrittskarte bei Babylonstoren für ZAR 190 und der Wine-Tram-Weinprobe bei Plaisir für ZAR 105 kommen Sie auf ZAR 665 pro Person, ohne Mittagessen. In Stellenbosch bietet der Vine Hopper denselben Service für ZAR 450 pro Tag. Lassen Sie das Auto am Gästehaus stehen. Der gesetzliche Grenzwert liegt bei 0,05 g Alkohol pro 100 ml Blut.",
  "duration": "2 Nächte",
  "base": "Stellenbosch (Dorp Street und die Altstadt) oder das Dorf Franschhoek",
  "season": "Das ganze Jahr über. Die Lese beginnt je nach Rebsorte Anfang bis Mitte Januar, und die Erntefeste dauern bis März. Der Winter ist kühl und nass. Von Mitte Mai bis Mitte September bedient die Wine Tram an Werktagen nur einige Linien. Franschhoek ist von September bis April am schönsten.",
@@ -94,7 +94,7 @@
   },
   {
    "q": "Welche Alkoholgrenze gilt am Steuer in Südafrika?",
-   "a": "Für gewöhnliche Autofahrer gelten 0,05 g Alkohol pro 100 ml Blut oder 0,24 mg pro 1.000 ml Atemluft. Die Regierung will sie auf null senken."
+   "a": "Für gewöhnliche Autofahrer gelten 0,05 g Alkohol pro 100 ml Blut oder 0,24 mg pro 1.000 ml Atemluft. Die Regierung will den Grenzwert auf null senken."
   },
   {
    "q": "Fährt die Wine Tram im Winter?",
