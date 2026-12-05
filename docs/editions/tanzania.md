@@ -69,6 +69,7 @@ baseline. All delivered guides have status `translated`.
 | pt | 21 + hub | 4,006 | 168 | 0 | 147 | 0/0/4/0 | 0 |
 | no | 21 + hub | 4,006 | 148 | 0 | 73 | 0/0/0/0 | 4 |
 | fi | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
+| ro | 21 + hub | 4,006 | 170 | 0 | 44 | 0/13/2/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -91,6 +92,7 @@ baseline. All delivered guides have status `translated`.
 - Romanian, `festivals-and-events-tanzania.json#answer`: kept the general airport-transfer
   wording. The detailed paragraph still specifies round-trip transfers.
 - **fi (2026-12-05):** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
+- **ro (2026-12-05):** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
 
 #### English source questions for separate review
 
