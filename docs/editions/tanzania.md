@@ -105,6 +105,25 @@ No Tanzania page was indexable. The tools test suite ran 344 tests with one skip
 - **cs (2026-12-05).** Four warnings cover the quoted English article title No Revolution Day parade in 2023, two Czech 1990s decade/century matches, and the official name The Z Hotel. The single other-language candidate is a Czech Flightlink source note in solo-female-travel-tanzania sources[20].supports.
 - **hu (2026-12-05).** WARNING 11: 10 repeated years in paired calendar dates and The Z Hotel proper name. QA short, other-language and duplicate 0, register 521 machine suffix matches assessed with formal Ön/third-person instructions. Numbers 0. Confirmed no kétágyas for double room.
 
+#### Final mechanical checkpoint
+
+The draft contains 14 hubs (142–170 characters in their descriptions)
+and 294 guides with all 4,006 English IDs per language. The language-by-language counts at
+initial delivery are above. All 14 language checks returned ERROR 0. Eleven Polish
+warnings remain, all from localized century and decade notation.
+The subsequent Romanian warning count is 42. Its six language
+candidates are valid Romanian and include four lodging notes and two beach passages. Czech has
+four warnings. They come from the English source title “No Revolution Day parade in 2023”,
+an official hotel name and two translated safety prohibitions. Danish register candidates decreased
+to 112. All short candidates remain zero. Norwegian has four verified version identifiers, each
+retained as 1.1.
+
+The four fidelity groups use the same guide sets for each language. Group 1 covers Arusha,
+entry, first trip, seven days and accommodation. Group 2 covers best time, food, money,
+Ngorongoro, Serengeti and transport. Group 3 covers the hub, health, Kilimanjaro, solo travel,
+trip cost and Tarangire/Lake Manyara. Group 4 covers festivals, safari, ten days, Zanzibar beaches
+and Stone Town.
+
 #### Independent translation precheck
 
 These figures describe an independent precheck of the translated overlays. Each group has an
@@ -116,17 +135,17 @@ threshold of five real errors and one booking-critical error per 150 strings.
 | de | 4/4 | 4,006/4,006 | 224 | 77 | 4/4, 4,006, 185 / 81 | 17/150 real, 9 critical (seed 29365, fail); 14/150 real, 11 critical (seed 88647, fail) |
 | fr | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | it | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| es | 4/4 | 4,006/4,006 | 246 | 101 | — | 18/150 real, 12 critical (seed 61943, fail) |
+| es | 4/4 | 4,006/4,006 | 246 | 101 | 1/4, 1,012, 125 / 66 | 18/150 real, 12 critical (seed 61943, fail) |
 | sv | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | nl | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | da | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | no | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | fi | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| pl | 4/4 | 4,006/4,006 | 306 | 114 | — | 28/150 real, 13 critical (seed 71084, fail) |
+| pl | 4/4 | 4,006/4,006 | 306 | 114 | 1/4, 1,012, 107 / 21 | 28/150 real, 13 critical (seed 71084, fail) |
 | pt | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | cs | 2/4 | 2,062/4,006 | 209 | 88 | — | Pending |
 | hu | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| ro | 4/4 | 4,006/4,006 | 423 | 183 | — | 39/150 real, 18 critical (seed 45837, fail) |
+| ro | 4/4 | 4,006/4,006 | 423 | 183 | 1/4, 1,012, 55 / 26 | 39/150 real, 18 critical (seed 45837, fail) |
 
 #### Cross-language corrections
 
@@ -181,10 +200,6 @@ harbour, operator and law names across every guide.
 - Hotel guides vary between “Shanti Town” in `where-to-stay-tanzania.json#sections[1].paragraphs[1]` and
   “Shanty Town” in `kilimanjaro.json#sections[8].paragraphs[0]` and `sources[4].supports`.
   Verify the neighborhood spelling with [Altezza’s hotel page](https://altezzatravel.com/hotels/brubru-lodge).
-- The Tanzania transport guide `transport-tanzania.json#faqs[4].a` says “for both, fly or go by road” about
-  visiting the parks and Zanzibar. Confirm where the road leg ends and the ferry or flight takes over using
-  the same guide's Dar es Salaam–Zanzibar section and the cited [Azam Marine operator](https://azammarine.com/).
-
 - At Randilen, `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
   `where-to-stay-tanzania.json#hotelBases[3].hotels[2].rate` quote USD 55 per adult per night.
   The Nimali Tarangire 2026 rate sheet cited in both guides lists USD 30 per adult per day for
@@ -209,6 +224,13 @@ harbour, operator and law names across every guide.
   [German travel advisory](https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662)
   [Tanzania Revenue Authority](https://www.tra.go.tz/page/returning-resident)
   [ZIC notice](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland)
+- Confirm the starting date for the six-month passport validity period in `entry-tanzania.json#answer`
+  and `sections[3].paragraphs[0]`. For US visitors, compare the multiple-entry requirement in
+  `sections[2].paragraphs[2]` with the “ordinary” US fee in the Washington embassy note
+  `sources[23].supports`. [UK entry guidance](https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements)
+  [Canada travel advice](https://travel.gc.ca/destinations/tanzania)
+  [Directorate of Immigration circular](https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260910_084204_a50ed70947.pdf)
+  [Tanzania Embassy in Washington](https://www.us.tzembassy.go.tz/services/category/visa-information)
 - For health advice, `health-and-safety-tanzania.json#sections[2].bullets[1]` gives the yellow fever
   requirement from age one, while the TravelHealthPro annotation says over one (`sources[10].supports`).
   `sections[5].paragraphs[0]` gives a maximum sleeping-altitude gain of 500 m, while the
