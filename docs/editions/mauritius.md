@@ -12,7 +12,7 @@
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
-- Completed languages: de, fr, it, es, sv, nl, da, no, fi, pt, cs. Check results and dispositions are recorded below.
+- Completed languages: de, fr, it, es, sv, nl, da, no, fi, pl, pt, cs. Check results and dispositions are recorded below.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
 ### Completed language checks
@@ -28,6 +28,7 @@
 | da | 20/20 + country top | 355 | 0 | 26 | 0 / 99 / 2 |
 | no | 20/20 + country top | 0 | 0 | 58 | 0 / 4 / 2 |
 | fi | 20/20 + country top | 0 | 0 | 78 | 0 / 0 / 2 |
+| pl | 20/20 + country top | 0 | 0 | 69 | 0 / 0 / 3 |
 | pt | 20/20 + country top | 0 | 0 | 112 | 0 / 0 / 9 |
 | cs | 20/20 + country top | 0 | 0 | 109 | 0 / 0 / 7 |
 
@@ -49,21 +50,22 @@
 
 **fi.** All 3,745 stable IDs present. Country description 160 characters. Address is informal singular. The numeric warnings include leading zeroes and the 24-hour equivalents of noon and afternoon times. Limitation warnings cover Finnish cues such as “maksuton”, “vain”, “kielletty”, “ei sisälly” and quoted hotel terms. Operator tour names in `flic-en-flac-and-the-west#sources[45].supports` and menu names in `mauritius-trip-cost#sources[18].supports` retain the source wording. Checked the stable IDs for advisory scope, admissions versus passports, one- and two-person prices, undirected airport transfers, return fares, booking order and latest times, nights, hours and weekday/Sunday conditions, entry forms, yellow-fever age/countries/transit, and night, cyclone and swimming precautions. For the guide tariffs in `grand-baie-and-the-north#sources[21].supports`, kept the age boundary attributed to each table and stated the group size separately from the per-person rate. The two other-language candidates are Finnish route summaries with many place names, in `festivals-and-events-mauritius#sources[53].supports` and `mauritius-trip-cost#sources[26].supports`. The yellow-fever certificate starts being valid ten days after the vaccination date in `entry-mauritius#sources[14].supports`.
 
+**pl.** All 3,745 stable IDs present. Country description 162 characters. Direct address uses ty. Retranslated five short candidates in the Chamarel food note, the festival and Le Morne headings, and two Port Louis captions. The 27 numeric warnings include 24-hour clock formats, decimal equivalents for fractional hours, a repeated shared year, local century notation and reusing route number 82 where the English uses a pronoun. The 40 limitation warnings include the equivalents “wstęp wzbroniony”, “bezpłatnie”, “wyłącznie”, “nie obejmuje”, and the operator's “Adults Only” listings. Two English-word warnings preserve official boat tours in `flic-en-flac-and-the-west#sources[45].supports` and menu item names in `mauritius-trip-cost#sources[18].supports`. The three other-language candidates are Polish, with hotel names in `mauritius-trip-cost#sections[1].paragraphs[1]` and strings dominated by place names in `mauritius-trip-cost#sources[26].supports` and `transport-mauritius#sources[31].supports`. Stable-ID checks covered the scope of advisory advice, admissions and passports, individual and two-person pricing, return fares, booking order and limits, nights, local clocks and weekday/Sunday departures, undirected airport transfers (“transfer lotniskowy”), swimming/night/cyclone precautions, the travel form, and yellow-fever age, countries and transit conditions.
+
 **pt.** All 3,745 stable IDs present. Country description 166 characters. European Portuguese uses third-person singular address forms, with “autocarro”, “comboio”, “telemóvel”, “pequeno-almoço”, “aluguer” and “alojamento” checked against Brazilian variants. The guide uses decimal commas and nonbreaking thousands spaces when grouping is needed. The 60 numeric warnings include IV/VI detected within IVA/VIH, leading zeros in 24-hour times, and explicit time and capacity forms. The 51 limitation warnings use wording such as “encerrado ao público”, “proibido”, “exclusiva”, “pouco prático”, “nada incluído” and original “Adults Only” listings. Under `mauritius-trip-cost#sources[18].supports`, quoted Chinese Garden dish names keep the English menu wording. Other-language hits include the original Le Mauricien headlines in `festivals-and-events-mauritius#sources[42,44].label`, official names and translated notes dominated by place names, including `port-louis#sources[7].supports` and `transport-mauritius#sources[31].supports`, and `le-morne#sources[51].supports`. Confirmed advisory scope, admission and passport vocabulary, return fares, occupancy and nights, booking deadlines, undirected airport transfers (“transfer aeroportuário”), per-person and two-person prices, local time and weekday/Sunday conditions, entry form and yellow-fever age/countries/transit, and the night/cyclone/swimming rules by stable ID.
 
 **cs.** All 3,745 stable IDs present. Country description 168 characters and all guide descriptions at most 170 characters. Retranslated eight short candidates. Reader address uses vy. The 16 numeric warnings include local 24-hour clocks, source quantities made explicit, and decade notation. Kept the latest Le Morne departure at 14:30 and the document section number (3.1). The 91 limitation warnings include “výhradně”, “uzavřeno”, “zákaz”, “není zahrnuto”, and original “Adults Only” listings. Rephrased two demonstratives that the register scan had matched in `health-and-safety-mauritius#sections[5].paragraphs[1]` and `money-mauritius#sections[4].paragraphs[4]`. The two English-word warnings are names of tours in `flic-en-flac-and-the-west#sources[45].supports` and dishes in `mauritius-trip-cost#sources[18].supports`. Other-language hits are Czech strings dominated by names, e.g. `le-morne#sources[51].supports`, `mauritius-trip-cost#sources[21].supports`, and the hotel table in `mauritius-trip-cost#sections[1].paragraphs[1]`. Checked source stable IDs for the scope of government advice, admissions and passports, room occupancy and number of nights, booking and timetable limits, one-person prices versus two-person totals, return fares, airport-transfer direction and the safety and entry conditions, including the yellow-fever age, list and transit wording.
 
-### Scratch checkpoint, 2026-12-05 17:12 UTC
+### Scratch checkpoint, 2026-12-05 17:29 UTC
 
-The pending languages have all 23 country-top fields. This snapshot counts saved stable IDs for complete and partially drafted guides in the current Cloud workspace. Apply the complete collection and run all checks before committing a language.
+The two pending languages have all 23 country-top fields. This snapshot counts saved stable IDs for complete and partially drafted guides in the current Cloud workspace.
 
 | Language | Complete guides / 20 | Covered stable IDs / 3,745 |
 | --- | ---: | ---: |
-| pl | 17 | 3,148 |
-| hu | 15 | 2,782 |
-| ro | 11 | 2,025 |
+| hu | 19 | 3,588 |
+| ro | 15 | 2,840 |
 
-Use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. Per-language inspection logs are in the scratch directory. Combined QA on eight completed languages found eight duplicate strings. The matches cover the Kot Nou address, three identical headings and a location phrase in Danish and Swedish, and the same bus caption in Norwegian and Swedish. Local generation and validation passed with 369 pages and zero indexable pages. The unit suite passed with 346 run and one skip.
+Use `python3 .work/translations/mauritius/collect.py <lang>` to count current coverage. Apply the complete collection and run all checks before committing each language. Per-language inspection logs are in the scratch directory. The repository unit suite passed with 346 run and one skip.
 
 ### English source questions
 
@@ -71,7 +73,7 @@ Use `python3 .work/translations/mauritius/collect.py <lang>` to count current st
 - `entry-mauritius.json#sections[2].paragraphs[0]`, `#faqs[3].a` and `first-trip-mauritius.json#sections[4].paragraphs[1]` mention a paper form at the gate alongside showing a QR code. The entry guide's `#sources[4].supports` and `#sources[12].supports` describe the digital form and paper alternative respectively, without confirming how a passenger who uses paper shows a QR code.
 - `entry-mauritius.json#intro` describes a stay in the Democratic Republic of the Congo or South Sudan. `#sections[3].paragraphs[0]` covers travel from either country and transit as well as a stay.
 - `health-and-safety-mauritius.json#faqs[4].a` says “and their neighbours” after naming five South American countries for yellow fever. The list in `#sources[20].supports` and `entry-mauritius.json#sections[3].paragraphs[1]` is specific and does not include every neighbour.
-- `entry-mauritius.json#sections[6].paragraphs[1]` tells readers to carry a passport on flights to Rodrigues. The German advisory summarized in `#sources[12].supports` also accepts a German identity card.
+- `entry-mauritius.json#sections[6].paragraphs[1]` and `transport-mauritius.json#sections[7].paragraphs[1]` tell readers to carry a passport on flights to Rodrigues. The German advisory summarized in `entry-mauritius.json#sources[12].supports` also accepts a German identity card, and the travel-advice summary in `transport-mauritius.json#sources[19].supports` lists a passport or identity card.
 - `transport-mauritius.json#sections[1].bullets[6]` gives about 56 km for Blue Bay to Le Morne. The OSRM notes in `#sources[31].supports` give 56.2 km from Le Morne to Blue Bay and 59.3 km the other way.
 - `first-trip-mauritius.json#sections[4].paragraphs[1]` and `#sources[32].supports` use “more than MUR 500,000” for the customs declaration threshold, while the German advisory summary in `#sources[17].supports` uses “from MUR 500,000”.
 - `solo-female-travel-mauritius.json#sections[9].paragraphs[1]` applies the same 72-hour limit to PEP and emergency contraception and says neither works after that. `#sources[43].supports` gives 72 hours without distinguishing the medications or establishing that broader efficacy claim.
