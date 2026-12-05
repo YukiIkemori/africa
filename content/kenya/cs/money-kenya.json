@@ -8,7 +8,7 @@
  "description": "Šilinky na vlaky, taxíky a kavárny, dolary na parky, ubytování a spropitné. Zjistěte denní náklady, jak fungují karty, bankomaty a M-Pesa a jak platit vstupné.",
  "searchIntent": "Naplánujte si výdaje v Keni: denní rozpočet, keňské šilinky a americké dolary, karty a bankomaty, licencované směnárny, M-Pesa pro návštěvníky, vstupné do parků, spropitné na safari a DPH.",
  "intro": "Na cestě do Keni platíte dvěma měnami. Šilinky slouží na vlak, taxi, kavárnu a tržiště, často přes M-Pesa v telefonu. Parky, ubytovací zařízení a pořadatelé safari uvádějí návštěvníkům ceny v amerických dolarech. Když víte, kterou měnu kde použít, jak s ní platit a kolik jí vzít, rozpočet je přehlednější.",
- "answer": "Počítejte asi s **USD 300 až USD 540** na osobu a den za deset dní se soukromým safari při dvou osobách na pokoji, se všemi výdaji na místě. Místo na sdíleném třídenním skupinovém safari do Mary stojí asi USD 130 na osobu a den před nápoji a spropitným. Ubytování a safari se účtují v amerických dolarech a hradí kartou či převodem. Převodem se vyhnete příplatku 5 až 7 %, který někteří pořadatelé účtují za platbu kartou. Malé dolarové bankovky vozte pouze na spropitné. Karty fungují ve městech a hlavních turistických místech, kde vám bankomaty vydají keňské šilinky (KES) na ostatní výdaje. Podle sazeb okresu Narok pro 2025/26 platí dospělí nerezidenti v Maasai Maře **USD 100** denně od ledna do června (USD 200 od července), a Madaraka Express do Mombasy stojí v Economy **KES 1 500**. První den si zaregistrujte M-Pesa v prodejně Safaricom s originálem pasu.",
+ "answer": "Počítejte asi s **USD 300 až USD 540** na osobu a den za deset dní se soukromým safari při dvou osobách na pokoji, se všemi výdaji na místě. Místo na sdíleném třídenním skupinovém safari do Mary stojí asi USD 130 na osobu a den bez nápojů a spropitného. Ubytování a safari se účtují v amerických dolarech a hradí kartou či převodem. Převodem se vyhnete příplatku 5 až 7 %, který někteří pořadatelé účtují za platbu kartou. Malé dolarové bankovky vozte pouze na spropitné. Karty fungují ve městech a hlavních turistických místech, kde vám bankomaty vydají keňské šilinky (KES) na ostatní výdaje. Podle sazeb okresu Narok pro 2025/26 platí dospělí nerezidenti v Maasai Maře **USD 100** denně od ledna do června (USD 200 od července), a Madaraka Express do Mombasy stojí v Economy **KES 1 500**. První den si zaregistrujte M-Pesa v prodejně Safaricom s originálem pasu.",
  "duration": "Asi USD 300 až USD 540 na osobu a den. Dolary na safari, šilinky na běžné výdaje",
  "base": "Po příjezdu Nairobi: banky, licencované směnárny a prodejny Safaricom",
  "season": "Celý rok. Podle sazeb okresu Narok pro 2025/26 stojí Maasai Mara od ledna do června USD 100 denně",
@@ -23,7 +23,7 @@
   {
    "title": "Za co šilinky a za co dolary?",
    "paragraphs": [
-    "Keňským šilinkem (KES, na mnoha cenících KSh) zaplatíte za vlak, místní dopravu, kavárny, Giraffe Centre a většinu běžných nákupů. Parky, pořadatelé safari a ubytování uvádějí nerezidentům ceny v amerických dolarech. Totéž platí pro malé aerolinky létající na přistávací plochy. V rozpočtu si nechte dva sloupce, protože dolarové ceny se s kurzem šilinku nemění.",
+    "Keňským šilinkem (KES, na mnoha cenících KSh) zaplatíte za vlak, místní dopravu, kavárny, Giraffe Centre a většinu běžných nákupů. Parky, pořadatelé safari a ubytování uvádějí nerezidentům ceny v amerických dolarech. Totéž platí pro malé aerolinky létající na přistávací plochy. V rozpočtu si veďte dva sloupce místo přepočítávání všeho na jednu měnu, protože dolarové ceny se s kurzem šilinku nemění.",
     "Podle kurzu keňské centrální banky stál 12. listopadu 2026 americký dolar KES 129,96, britská libra KES 172,72 a euro KES 144,38. Berte je jako vodítko. Banky, směnárny a bankomaty používají vlastní denní kurz.",
     "Hotovost a obdobné peněžní nástroje v hodnotě přes USD 10 000 se musí deklarovat při příjezdu i odjezdu. Formulář a další celní limity jsou v [průvodci vstupem](kenya/entry-kenya)."
    ]
@@ -34,7 +34,7 @@
     "O denní ceně rozhoduje safari. Na naší desetidenní trase přes Amboseli, jezero Naivasha, Maasai Maru a Diani Beach využíváme soukromé šestidenní safari autem od Masai Mara Travel, pořadatele s licencí TRA, za USD 1 955 na osobu s plnou penzí, vyjížďkami a veškerým vstupným do parků. Při rozpočítání na deset dní je to asi USD 195 z každého dne na všech úrovních. Ty se liší jen dopravou k pobřeží, ubytováním a jídlem.",
     "| Úroveň cesty | Na osobu a den | Deset dní pro dva |\n|---|---:|---:|\n| Úsporná: vlak k pobřeží, hotel na pláži se snídaní | asi USD 300 | USD 6 000 |\n| Střední: náš desetidenní itinerář, lety do Ukundy, polopenze u moře | asi USD 360 | USD 7 230 |\n| Komfortní: apartmá v Karen, hotel s plnou penzí, let balonem | asi USD 540 | USD 10 820 |",
     "Ceny platí pro dva dospělé ve společném pokoji od 2. ledna do 1. března 2027. Za asi USD 300 denně spíte v apartmánovém hotelu ve Westlands v Nairobi, jedete Madaraka Expressem k pobřeží a v Diani máte hotel se snídaní, oběd a večeři jíte ve svahilských kavárnách. Za asi USD 360 letíte do Ukundy, u moře máte polopenzi a jíte jako v našem desetidenním itineráři včetně večeří v Carnivore a v korálové jeskyni Ali Barbour's. Za asi USD 540 přidáte apartmá v Karen, plnou penzi na pláži, let balonem a návštěvu masajské vesnice. Všechny varianty kryjí též dvě eTA, den na lodi v Diani, procházku za guerézami, dvě SIM karty, spropitné na safari a asi 10 % na nápoje a drobnosti. Navíc je jen let z domova, asi USD 710 za zpáteční cestu z Londýna na osobu, a povinné keňské cestovní zdravotní pojištění, které koupíte v žádosti o eTA za cenu sdělenou pojišťovnou. [Průvodce cenou cesty](kenya/kenya-trip-cost) rozepisuje jednotlivé položky.",
-    "Sdílení vozu vyjde mnohem levněji. Wild Springs Adventures prodává jednotlivá místa na třídenním skupinovém safari z Nairobi do Maasai Mary od USD 390 na osobu od ledna do června 2027 v nejlevnějším kempu Mara Budget a od USD 630 od července. V ceně jsou dvě noci, jídla, společné vyjížďky Land Cruiserem a vstupné do rezervace. Je to asi USD 130 denně před nápoji a spropitným oproti asi USD 330 denně za uvedené soukromé safari. [Průvodce safari](kenya/safari-kenya) vysvětluje rozdíly.",
+    "Sdílení vozu vyjde mnohem levněji. Wild Springs Adventures prodává jednotlivá místa na třídenním skupinovém safari z Nairobi do Maasai Mary od USD 390 na osobu od ledna do června 2027 v nejlevnějším kempu Mara Budget a od USD 630 od července. V ceně jsou dvě noci, jídla, společné vyjížďky Land Cruiserem a vstupné do rezervace. Je to asi USD 130 denně bez nápojů a spropitného oproti asi USD 330 denně za uvedené soukromé safari. [Průvodce safari](kenya/safari-kenya) vysvětluje rozdíly.",
     "Vezměte dva druhy hotovosti. Na spropitné mějte čisté a nepoškozené bankovky USD 1, USD 5 a USD 10 vytištěné v roce 2006 nebo později. Mnoho bank a směnáren ve východní Africe starší nebo opotřebené bankovky odmítá. Běžně každý z vás dává řidiči-průvodci USD 10 až 20 denně po šest dní a personálu kempu USD 5 až 15 denně po pět nocí. Šestidenní safari tak vyjde na USD 170 až USD 390 spropitného pro dva. Asi KES 10 000 pro dva pokryje den v Nairobi včetně Giraffe Centre, oběda a večeře v kavárně a taxi, a ještě něco zbude. Safari s plnou penzí kryje jídla, takže kromě dolarů na spropitné nepotřebujete mnoho hotovosti. V Diani asi KES 6 000 pro dva pokryje oběd a večeři ve svahilských kavárnách u plážové silnice jako v úsporné variantě našeho průvodce. Dál si dobíjejte M-Pesa nebo vybírejte šilinky podle potřeby."
    ]
   },
@@ -50,7 +50,7 @@
    "title": "Karty, bankomaty a směna peněz",
    "paragraphs": [
     "Kreditní karty běžně přijímají v Nairobi, Mombase a hlavních turistických místech, ale v odlehlých oblastech ne. Ve městech najdete bankomaty snadno. Většina ubytovacích zařízení přijímá kartu na účet, ale málokde k němu přičtou spropitné, proto jej dávejte v hotovosti. Podle Kenya Railways Madaraka Express nebere karty. Jízdenky plánujte uhradit přes M-Pesa na webu nebo přes *639#. Způsoby platby v parcích a rezervacích jsou níže.",
-    "Pořadatelé safari často účtují za kartu navíc. Masai Mara Travel připočítá 5 až 7 % ke kartě nebo USD 50 za bankovní převod. U šestidenního safari za USD 3 910 pro dva v lednu 2027 nebo únoru 2027 stojí karta asi o USD 200 až USD 270 více, takže převod je levnější. Ubytování a kempy sdělí vlastní podmínky při rezervaci.",
+    "Pořadatelé safari často účtují za kartu navíc. Masai Mara Travel připočítá 5 až 7 % k platbě kartou nebo USD 50 za bankovní převod. U šestidenního safari za USD 3 910 pro dva v lednu 2027 nebo únoru 2027 stojí karta asi o USD 200 až USD 270 více, takže převod je levnější. Ubytování a kempy sdělí vlastní podmínky při rezervaci.",
     "Před odletem se v bance zeptejte na poplatek za zahraniční výběr a denní limit. Vezměte si druhou kartu pro případ blokace. Německé ministerstvo zahraničí uvádí, že bankomaty v Keni vydají evropskými kreditními a debetními kartami nejvýše KES 40 000 na výběr podle banky. Větší částku vyberete postupně. Keňská banka vlastnící bankomat může přidat vlastní poplatek a keňské banky ho pro zahraniční karty nezveřejňují. Jestliže terminál nebo bankomat nabídne platbu ve vaší domácí měně, zvolte šilinky. Nabízený přepočet má vlastní kurz a poplatky a odmítnutí platbu nezastaví. Používejte bankomat uvnitř banky nebo provozovny či na dobře osvětleném veřejném místě a zakryjte klávesnici rukou. Kanada hlásí krátké únosy u hotelů a dopravních uzlů v Nairobi, při nichž jsou oběti nuceny vybírat peníze, někdy dva dny za sebou, a přepadení lidí sledovaných od bankomatu. Ověřte také doporučení své vlády.",
     "Směňujte hotovost v bance, v hotelu nebo ve směnárně s licencí keňské centrální banky. Většina licencovaných směnáren je v obchodních centrech a kancelářích v Nairobi nebo v Mombase."
    ]
@@ -78,7 +78,7 @@
    "title": "Spropitné",
    "paragraphs": [
     "Spropitné na safari je zvykem, nikdy povinností. Počítá se na hosta a den, nikoli jako podíl z účtu. Průvodce obvykle dostává USD 10 až USD 20 za hosta a den, v soukromém autě spíše u horní hranice. Dejte je do ruky či obálky na konci pobytu. Zbytek týmu kempu si dělí USD 5 až USD 15 na hosta a den. Vložte je do společné schránky u recepce, aby se dostalo i na zaměstnance, s nimiž se třeba nepotkáte.",
-    "Řidič za transfer dostává USD 2 až USD 10 za jízdu. V restauracích je běžných asi 10 % účtu, pokud v něm už není obsluha. Berou se dolary i šilinky."
+    "Řidič za transfer dostává USD 2 až USD 10 za jízdu. V restauracích je běžných asi 10 % účtu, pokud už účet nezahrnuje poplatek za obsluhu. Berou se dolary i šilinky."
    ]
   },
   {
@@ -269,7 +269,7 @@
   }
  ],
  "airport": {
-  "name": "Jomo Kenyatta International Airport"
+  "name": "Mezinárodní letiště Jomo Kenyatty"
  },
  "photos": {
   "money-kenya-1": {
@@ -285,7 +285,7 @@
    "caption": "Látky a přehozy shuka na prodej na Maasai Market v Nairobi"
   },
   "money-kenya-4": {
-   "alt": "Cihlová budova Sekenani Gate s tmavým dřevěným rámem, taškovou střechou a nápisem Masai Mara National Reserve pod akáciemi",
+   "alt": "Cihlová budova Sekenani Gate s taškovou střechou na tmavé dřevěné konstrukci a nápisem Masai Mara National Reserve pod akáciemi",
    "caption": "Sekenani Gate, jeden ze vstupů do Masai Mara National Reserve"
   },
   "money-kenya-6": {
