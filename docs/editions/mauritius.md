@@ -2,18 +2,15 @@
 
 ## Stage
 
-**english-reviewed (accepted 2026-12-05).** All 20 guides `review.status: "published"` with `factCheckedOn`,
-`photosApprovedOn` and `offersCheckedOn` 2026-12-05; registry statuses `published`. Mauritius stays `hidden` in
-`site/country-policy.json` (noindex, no sitemap) until the publisher switches it. Merged to `main` through
-[PR #9](https://github.com/YukiIkemori/africa/pull/9). English only for now (Yuki, 2026-12-01).
+**translated (2026-12-05).** All 20 guides and the country top are translated into 14 languages. Each guide overlay has status `translated`. Mauritius remains `hidden` in `site/country-policy.json`.
 
-## Translation (in progress)
+The English edition was accepted on 2026-12-05. Its 20 guides and registry entries retain their existing `published` status, and their `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` dates are 2026-12-05. See the original [PR #9](https://github.com/YukiIkemori/africa/pull/9) and the independent English review below.
+
+## Translation
 
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
-- This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
 - Completed languages: de, fr, it, es, sv, nl, da, no, fi, pl, pt, cs, hu, ro. Check results and dispositions are recorded below.
-- Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
 ### Completed language checks
 
@@ -62,15 +59,15 @@
 
 **ro.** All 3,745 stable IDs present. Country description 170 characters. Uses dumneavoastră and polite forms. The 29 numeric warnings include leading zeros in 24-hour clocks, years repeated to qualify each date, and the source's round-the-clock hotline rendered as “24 de ore din 24”. Kept the document section number (3.1). The 56 limitation warnings include “doar”, “fără”, “închis”, “interzis” and the original “Adults Only” labels, with language-specific wording for uninterrupted and excluded services. The register candidates include third-person present forms “pleacă” for boats and trains, “urcă” for trails and guided trips, “urmează” for the sequence of roads in `mauritius-7-days#sections[1].paragraphs[2]`, “intră” for cost items in `money-mauritius#faqs[8].a`, and “schimbă” for the bank in `money-mauritius#sections[0].paragraphs[1]`. The two English-word warnings are the institution and UNESCO programme names in `chamarel-and-black-river-gorges#sources[17].supports` and official tour names in `flic-en-flac-and-the-west#sources[45].supports`. Other-language candidates include Romanian route summaries dominated by place names in `grand-baie-and-the-north#sources[32].supports` and `solo-female-travel-mauritius#sources[18].supports`, and French menu item names from the operator in `mauritius-trip-cost#sources[46].supports`. Checked advisory scope, admission and passport terms, nights and occupancy, prior booking and latest times, return fares, country-specific number formatting, per-person and two-person prices, direction-neutral transfers, night, swimming and cyclone precautions, the travel form and the yellow-fever age, list and connection wording by stable ID.
 
-### Scratch checkpoint, 2026-12-05 17:35 UTC
+### Combined translation checks
 
-Romanian is the remaining language and has all 23 country-top fields. This snapshot counts saved stable IDs for complete and partially drafted guides in the current Cloud workspace.
+All 14 languages match the 3,745 stable IDs in the English guides and country top. The country descriptions are within the 170-character limit (de 166, fr 164, it 170, es 168, sv 162, nl 161, da 152, no 162, fi 160, pl 162, pt 166, cs 168, hu 154, ro 170). The checks returned 0 errors, 1,073 documented warnings and 0 short QA candidates. The 350 register candidates and 80 other-language candidates are accounted for above.
 
-| Language | Complete guides / 20 | Covered stable IDs / 3,745 |
-| --- | ---: | ---: |
-| ro | 17 | 3,187 |
+The cross-language comparison paired the English and each translation by stable IDs. Checked Port Louis advisory scope, the distinction between venue admissions and passports, return fares, booking order and deadlines, nights and occupancy, per-person prices and two-person totals, local number and currency notation, transfers without a stated direction, night and swimming precautions, cyclone restrictions, and entry conditions. Specifically matched the yellow-fever age and country list and transit wording in `entry-mauritius#sections[3].paragraphs[1]`, the form in `entry-mauritius#sections[2].paragraphs[0]`, weekday and Sunday schedules in `transport-mauritius#sections[4].paragraphs[2]`, and MUR 516,600 and MUR 77,500 per person in `mauritius-trip-cost#answer`.
 
-Use `python3 .work/translations/mauritius/collect.py <lang>` to count current coverage. Apply the complete collection and run all checks before committing each language. Per-language inspection logs are in the scratch directory. The repository unit suite passed with 346 run and one skip.
+Combined QA found 13 identical strings across languages. Five matches are the shared Kot Nou address in Italian, Dutch, Norwegian, Polish and Romanian. Four Swedish/Danish matches are a Port Louis food location, one list of bases and two itinerary headings. One Norwegian/Swedish match is the caption of the bus on St Jean Road. The three Portuguese matches with French or Italian are place-name lists with the same valid conjunction. The retained strings are correct in each language.
+
+Local generation and validation passed with 489 pages and zero indexable pages. The repository unit suite ran 346 tests with no failures and one skipped test. The original English content and country policy match the starting commit.
 
 ### English source questions
 
@@ -91,10 +88,8 @@ Use `python3 .work/translations/mauritius/collect.py <lang>` to count current co
 - `blue-bay-and-mahebourg.json#sections[6].paragraphs[2]` describes room rates as coming from the lodging sites. The USD 127 reference in `#sources[22].supports` is a KAYAK quote with no stated meal plan, while Chantauvent’s own pricing in `#sources[43].supports` specifies breakfast and gives rates in rupees.
 - `belle-mare-and-the-east.json#sections[3].paragraphs[0]` sends kayakers upriver, while `#sources[11].supports` describes paddling downriver. `#food[4].description` names the weekday package for a shellfish allergy while the grill menu also includes shellfish and the recorded source does not address cross-contact.
 
-
 - `grand-baie-and-the-north.json#sections[3].paragraphs[3]` and `#sources[29].supports` place age 12 in both the adult and child price bands at Domaine de Labourdonnais. `food-mauritius.json#sections[3].paragraphs[4]` lists the five-rum tasting at the age-12-and-over price, while the Grand Baie source note states that minors are not served rum. Confirm the tariff boundary and distinguish the ticket tariff from tasting eligibility.
 - `flic-en-flac-and-the-west.json#sources[26].supports` lists a May–October tour window of 09:30–12:30. The visitor guidance in `#sections[3].paragraphs[0]` gives noon as the limit on watching, and `#sections[3].paragraphs[3]` recommends the first departure. The source summary does not establish whether the half hour after noon is for the return journey.
-
 
 - `grand-baie-and-the-north.json#sections[2].paragraphs[0]` places Coin de Mire about 4 km offshore, while `mauritius-10-days.json#sources[44].supports` gives about five miles (8 km) off the north coast. The two statements do not specify a common measuring point.
 - The English and French tariff tables summarized in `grand-baie-and-the-north.json#sources[21].supports` differ on whether a 12-year-old is entitled to a free authorised guide. The translation keeps the two variants attributed to their respective tables.
