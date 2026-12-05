@@ -10,7 +10,7 @@
 ## Translation (in progress)
 
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
-- Translation branch: `codex/mauritius-translation`. Delivery: one draft PR targeting `main`.
+- Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
 - Completed languages: none yet. Required checks per language: `translation_numbers.py`, `translation_check.py` (zero errors), and `translation_qa.py`. Record the remaining warnings and QA dispositions here before pushing each language.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
