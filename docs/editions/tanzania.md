@@ -8,7 +8,7 @@ acceptance PR; all its commits are included). All 21 guides `review.status: publ
 dates 2026-12-05 (approved by Yuki on the decision card, 5 December). The country stays `hidden`. Translations start
 from the merged commit.
 
-### Translation in progress (2026-12-05)
+### Translations applied, independent precheck in progress (2026-12-05)
 
 - The branch `codex/tanzania-translation` starts at fetched `origin/main`
   `7c0be59fa4e8fa9315591c13b1e266b985d3b853` (merge of English acceptance PR #31).
@@ -55,7 +55,9 @@ article checks cover the indicated guide count. Full-language checks and indepen
 #### Completed language deliveries
 
 The original stable IDs, complete guide sets and hub descriptions were checked against the English
-baseline. All delivered guides have status `translated`.
+baseline. All 14 languages are on the draft branch: 294 guides have status `translated`, plus 14
+country hubs. The isolated build generated and validated 524 pages with no errors or warnings.
+No Tanzania page was indexable. The tools test suite passed 344 tests with one skip.
 
 | Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number candidates |
 |---|---|---:|---:|---:|---:|---|---:|
@@ -72,7 +74,7 @@ baseline. All delivered guides have status `translated`.
 | ro | 21 + hub | 4,006 | 170 | 0 | 44 | 0/13/2/0 | 0 |
 | pl | 21 + hub | 4,006 | 147 | 0 | 11 | 0/0/0/0 | 0 |
 | cs | 21 + hub | 4,006 | 163 | 0 | 4 | 0/0/1/0 | 0 |
-| hu | 21 + hub | 4,006 | 152 | 0 | 11 | 0/524/0/0 | 0 |
+| hu | 21 + hub | 4,006 | 152 | 0 | 11 | 0/521/0/0 | 0 |
 
 - **sv (2026-12-05).** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -89,7 +91,7 @@ baseline. All delivered guides have status `translated`.
 - **ro (2026-12-05).** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
 - **pl (2026-12-05).** Two Ngorongoro warnings are Polish 1990s decade formatting, two in the ten-day itinerary and seven in Stone Town are nineteenth-century and decade notation. The source years and decades are retained. Cross-language review clarified one-way versus return fares in transport and each-way airport fares in the festival answer.
 - **cs (2026-12-05).** Four warnings cover the quoted English article title No Revolution Day parade in 2023, two Czech 1990s decade/century matches, and the official name The Z Hotel. The single other-language candidate is a Czech Flightlink source note in solo-female-travel-tanzania sources[20].supports.
-- **hu (2026-12-05).** WARNING 11: 10 repeated years in paired calendar dates and The Z Hotel proper name. QA short, other-language and duplicate 0, register 524 machine suffix matches assessed with formal Ön/third-person instructions. Numbers 0. Confirmed no kétágyas for double room.
+- **hu (2026-12-05).** WARNING 11: 10 repeated years in paired calendar dates and The Z Hotel proper name. QA short, other-language and duplicate 0, register 521 machine suffix matches assessed with formal Ön/third-person instructions. Numbers 0. Confirmed no kétágyas for double room.
 
 #### Independent translation precheck
 
@@ -99,7 +101,7 @@ threshold of five real errors and one booking-critical error per 150 strings.
 
 | Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Residual sample |
 |---|---:|---:|---:|---:|---|
-| de | 4/4 | 4,006/4,006 | 224 | 77 | Pending |
+| de | 4/4 | 4,006/4,006 | 224 | 77 | 17/150 real, 9 critical (seed 29365, fail) |
 | fr | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | it | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | es | 2/4 | 1,925/4,006 | 105 | 35 | Pending |
@@ -139,6 +141,12 @@ threshold of five real errors and one booking-critical error per 150 strings.
   `money-tanzania.json#sources[35].supports` specify the price per direction.
 
 #### English source questions for separate review
+
+- Hotel guides vary between “Shanti Town” in `where-to-stay-tanzania.json#sections[1].paragraphs[1]` and
+  “Shanty Town” in the Kilimanjaro guide. Verify the neighborhood spelling with the [Brubru Lodge](https://brubrulodge.com/).
+- The Tanzania transport guide `transport-tanzania.json#faqs[4].a` says “for both, fly or go by road” about
+  visiting the parks and Zanzibar. Confirm where the road leg ends and the ferry or flight takes over using
+  the same guide's Dar es Salaam–Zanzibar section and the cited [Azam Marine operator](https://azammarine.com/).
 
 - At Randilen, `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
   `where-to-stay-tanzania.json#hotelBases[3].hotels[2].rate` quote USD 55 per adult per night.
