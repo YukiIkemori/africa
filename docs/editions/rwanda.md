@@ -2,7 +2,11 @@
 
 ## Stage
 
-**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`: **translation starts from this commit** (when Yuki asks). The country stays `hidden`. Precheck record below ("English precheck").
+**translated（2026-12-05）**。英語の全19ガイドと `country.json` を14言語に翻訳済み。ブランチ `codex/rwanda-translation`、翻訳最終コミット `6c6ae8d`、[ドラフト PR #26](https://github.com/YukiIkemori/africa/pull/26)。英語の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。ルワンダは `hidden`、`liveLanguages` は `en`。
+
+### 英語版の履歴
+
+**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. PR #24 later superseded #22 as the translation base. The country stays `hidden`. Precheck record below ("English precheck").
 Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
 acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
 Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
@@ -211,7 +215,7 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 - **pt: translated**。欧州ポルトガル語。全19ガイドと `country.json`、計3,042安定ID。コミット `9bf8b00`。
 - **cs: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `ae39804`。
 - **hu: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `bdf8b86`。
-- **ro: translated**。全19ガイドと `country.json`、計3,042安定ID。次は全言語横断の確認。
+- **ro: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `6c6ae8d`。
 
 | 言語 | ステータス | ERROR | WARNING | short | register 候補 | 他言語候補 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -260,7 +264,16 @@ ro の WARNING は時刻書式と年またぎ料金の開始年の明示3件、�
 
 ドイツ外務省の引用ページ名「Ruanda: Reise- und Sicherheitshinweise」は原言語に統一した。pt `0930f9e`、cs `db006fb`、hu `fb0dd06` と ro の翻訳コミットに反映。上記の検査件数は修正後の値。
 
-英語原文の疑義（翻訳のみ、原文は未変更）:
+### 14言語の完了時確認
+
+- 266ガイドの `review.status` は `translated`。14件の `country.json` を含む全42,588安定IDが入力済み。トップ説明は各150～170文字で、すべてキガリの1～2泊を保持。
+- 渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、到着期限、空港送迎、夜間運転・園内徒歩・コンゴ民主共和国国境側・マラリア、ハンガリー語の客室種別を、検索で抽出した原文279安定IDと照合した。通貨と数値は言語別検査で照合し、座標・URLの表記差は上記のとおり扱った。
+- 全14言語の `translation_check.py` は ERROR 0、WARNING 計191、`translation_qa.py` は short 0。残存 WARNING と敬称・他言語候補は上表に記録。言語間で同一と検出された5件は地名・泊数の並びや共通語によるもの。
+- 翻訳最終コミットでサイト生成・検証に成功。435ページ、インデックス対象0ページ。ユニットテスト344件を実行し、1件スキップ。翻訳の precheck と review-translation は別セッションに引き継ぐ。
+
+### 英語原文の疑義
+
+英語原文の記述を保持して翻訳した。
 
 - 入国ガイドでは旅券の残存期間を出国後6か月とし、引用先の英国の記載は到着後6か月。黄熱の乗継時の扱いは既存の英語版ログに根拠の不足が記録されている。
 - 交通ガイドの空港から虐殺記念館までは本文13 km、出典欄14 km。
