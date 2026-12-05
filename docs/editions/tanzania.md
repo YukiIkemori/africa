@@ -21,24 +21,24 @@ from the merged commit.
   A language is complete after all 22 files are present and its structural check, local number
   check and QA are recorded below. Keep guide overlays at `translated`.
 
-Local checkpoint (2026-12-05 15:15 UTC). The table covers 50 checked guide overlays in the translation workspace.
+Local checkpoint (2026-12-05 15:37 UTC). The table covers 83 checked guide overlays in the translation workspace.
 All 14 hubs have all 17 slots and descriptions of at most 170 characters. The repository's automated
 article checks cover the indicated guide count. Full-language checks and independent precheck are pending.
 
 | Language | Guides applied | ERROR | WARNING | QA short / register candidates / other-language |
 |---|---:|---:|---:|---|
-| de | 7/21 | 0 | 0 | 0/0/0 |
-| fr | 7/21 | 0 | 2 | 0/0/0 |
-| it | 7/21 | 0 | 29 | 0/0/0 |
-| es | 8/21 | 0 | 25 | 0/14/0 |
-| sv | 7/21 | 0 | 0 | 0/0/0 |
-| nl | 8/21 | 0 | 0 | 0/0/0 |
-| da | 6/21 | 0 | 1 | 0/26/0 |
+| de | 12/21 | 0 | 0 | 0/0/0 |
+| fr | 12/21 | 0 | 6 | 0/0/0 |
+| it | 11/21 | 0 | 54 | 0/0/0 |
+| es | 13/21 | 0 | 52 | 0/26/0 |
+| sv | 12/21 | 0 | 0 | 0/0/0 |
+| nl | 12/21 | 0 | 0 | 0/0/0 |
+| da | 11/21 | 0 | 1 | 0/53/0 |
 | no, fi, pl, pt, cs, hu, ro | 0/21 each | — | — | Hub translated, guide checks pending |
 
 - Warnings reviewed at this checkpoint: numeral detection of `IV` inside `IVA` in Italian and
-  Spanish, and the equivalent nineteenth-century wording for “mid-1800s” in French and Spanish
-  Stone Town. The exclusion of park entry from the balloon fare is present in the Danish safari
+  Spanish, century wording and repeated years on date-range endpoints in French, Italian and
+  Spanish. The exclusion of park entry from the balloon fare is present in the Danish safari
   guide (`safari-tanzania.json#sections[0].paragraphs[1]`), although the sentence matcher flags it.
   The Spanish and Danish register candidates were checked against the prescribed register. QA found
   zero cross-language duplicates in the available overlays.
