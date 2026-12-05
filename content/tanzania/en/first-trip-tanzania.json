@@ -94,8 +94,8 @@
         "The flights: the international ticket and the hop to Zanzibar together, so the island flight follows your last safari night.",
         "The e-visa, at least ten working days before you fly: USD 50 for most nationalities (USD 100 for US and Irish citizens; US citizens take the multiple-entry visa online before flying). A single-entry visa is also sold on arrival at the main ports of entry, but the multiple-entry visa is not. Your passport must be valid for six months beyond your departure from Tanzania, with one blank page. A rejected application is not refunded, so choose the type that matches the trip; the [entry guide](tanzania/entry-tanzania) has the rules by passport.",
         "The inbound insurance, USD 44 per adult and USD 22 per child, which every foreign visitor must hold: buy one policy before you fly from the insurer of your first port of entry, NIC for the mainland or ZIC for Zanzibar, and it covers both for up to 92 days. Qualifying travellers from East African Community (EAC) and Southern African Development Community (SADC) states are exempt on the mainland and pay USD 22 on Zanzibar.",
-        "The health visit: a yellow fever certificate is needed from travellers aged one or older who arrive from a country with yellow fever risk, such as Kenya, Uganda or Rwanda, or after more than 12 hours in transit at an airport there. Malaria risk is high everywhere below 1,800 m, Zanzibar included, so ask a doctor about tablets.",
-        "The safety advice: none of these trips goes near the far south-east, where the UK advises against all but essential travel within 20 km of the border with Mozambique's Cabo Delgado province and other governments, France among them, draw wider lines around Mtwara region. Read your own government's advice before booking; the [health and safety guide](tanzania/health-and-safety-tanzania) sets the advisories side by side."
+        "The health visit: a yellow fever certificate is needed from travellers aged one or older who arrive from a country with yellow fever risk, such as Kenya or Uganda, or after more than 12 hours in transit at an airport there. Malaria risk is high everywhere below 1,800 m, Zanzibar included, so ask a doctor about tablets.",
+        "The safety advice: none of these trips goes near the far south-east, where the UK advises against all but essential travel within 20 km of the border with Mozambique's Cabo Delgado province and other governments, France among them, draw wider lines around Mtwara region. Canada asks for a high degree of caution everywhere and France for extra care in Kagera, Kigoma, Lindi and Ruvuma. Read your own government's advice before booking; the [health and safety guide](tanzania/health-and-safety-tanzania) sets the advisories side by side."
       ],
       "paragraphs": [
         "Book in this order, because each step fixes the dates or the paperwork for the next."
@@ -106,7 +106,7 @@
       "asOf": "2026-12-05",
       "bullets": [
         "Money: park fees are listed in shillings, and the visa and most safari and lodge prices are in US dollars. For daily spending, town ATMs pay out shillings, at about TZS 2,681 per USD, and US dollars are widely accepted in tourist areas.",
-        "Tips: safari operators' guidelines are USD 10 to 15 per person per day, and for a seven-day Kilimanjaro climb budget about USD 300 per climber for the whole crew; the [money guide](tanzania/money-tanzania) explains how to hand them over.",
+        "Tips: plan USD 15 per person per day for the driver-guide (operators' guidelines run from USD 10 to 25), and for a seven-day Kilimanjaro climb budget about USD 300 per climber for the whole crew; the [money guide](tanzania/money-tanzania) explains how to hand them over.",
         "Cash: declare foreign currency worth more than USD 10,000 when you arrive and when you leave.",
         "Plastic bags are banned, and air passengers are asked to hand them over on arrival; zip-lock bags for liquids in hand luggage are exempt."
       ],
@@ -451,6 +451,12 @@
       "label": "GoZanzibar Transfers · Airport transfers",
       "url": "https://gozanzibartransfers.com/",
       "supports": "This company's own fixed prices per car from Zanzibar airport: Stone Town USD 20, 15-20 min; Nungwi USD 45, 60-75 min; Kendwa and Paje USD 45; cash on arrival accepted.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "WHO · Countries with risk of yellow fever transmission and countries requiring yellow fever vaccination (ITH Annex 1, revised 3 January 2023)",
+      "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+      "supports": "Kenya and Uganda are listed as countries with risk of yellow fever transmission and Rwanda is not; Tanzania requires a certificate from travellers aged one year or older arriving from risk countries or after more than 12 hours in transit at an airport of a risk country.",
       "checkedOn": "2026-12-05"
     }
   ],

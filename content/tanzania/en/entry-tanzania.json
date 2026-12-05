@@ -6,7 +6,7 @@
  "title": "Tanzania entry: e-visa, mandatory insurance and yellow fever",
  "description": "Which visa you need for Tanzania, what it costs, the compulsory USD 44 inbound insurance for the mainland and Zanzibar, and when a yellow fever certificate is asked for.",
  "intro": "Getting into Tanzania is settled at home, before the flight: a visa for most nationalities, the government's compulsory inbound insurance, a health form and, on some routes, a yellow fever certificate. Which ones you need, and from whom, depends on your passport and on where you land first.",
- "answer": "Most visitors need a visa: apply for the e-visa on immigration.go.tz as soon as your flights are booked, and at least ten working days before you fly. The ordinary visa is USD 50 for most nationalities, for one entry and up to 90 days; US citizens need the USD 100 multiple-entry visa, sold only online. Your passport must be valid for six months beyond your departure from Tanzania, with one blank page. Before you fly, buy the compulsory inbound insurance, USD 44 per adult, from the insurer of your first port of entry (NIC for the mainland, ZIC for Zanzibar), which makes USD 94 per adult with the visa (USD 144 for US and Irish citizens), and fill in the health form at afyamsafiri.moh.go.tz. Carry a yellow fever certificate if you arrive from a risk country such as Kenya, Uganda or Rwanda, or after more than 12 hours in transit at an airport there.",
+ "answer": "Most visitors need a visa: apply for the e-visa on immigration.go.tz as soon as your flights are booked, and at least ten working days before you fly. The ordinary visa is USD 50 for most nationalities, for one entry and up to 90 days; US citizens need the USD 100 multiple-entry visa; apply for it online. Your passport must be valid for six months beyond your departure from Tanzania, with one blank page. Before you fly, buy the compulsory inbound insurance, USD 44 per adult, from the insurer of your first port of entry (NIC for the mainland, ZIC for Zanzibar), which makes USD 94 per adult with the visa (USD 144 for US and Irish citizens), and fill in the health form at afyamsafiri.moh.go.tz. Carry a yellow fever certificate if you arrive from a risk country such as Kenya or Uganda, or after more than 12 hours in transit at an airport there.",
  "duration": "Before booking, before flying and at arrival",
  "base": "Your first Tanzanian port of entry",
  "season": "Applies throughout the year.",
@@ -51,7 +51,7 @@
    "paragraphs": [
     "Apply on the Immigration Department's site, immigration.go.tz, and through no other link. The online form asks you to upload a scan of your passport and, for a tourist visa, your flight itinerary, ticket or tour package receipt; a child under 18 travelling alone or with one parent also needs a notarised letter of consent signed by both parents or legal guardians. Every traveller needs an application of their own, children included, and the fee table has no lower rate for a child. If the trip takes in both the mainland and Zanzibar, enter the one you reach first: the same visa covers both.",
     "An email gives you an application number for tracking it online; you then pay by Visa or Mastercard and submit, and the approval arrives by email. Applications are processed within ten days, so ten working days before the flight is the margin to keep. A rejected application is not refunded, so choose the visa type that matches the trip.",
-    "The ordinary tourist visa costs USD 50 and allows one entry and a stay of up to 90 days. Irish citizens pay USD 100 for it and Pakistani citizens USD 200. The USD 100 multiple-entry visa is compulsory for US citizens travelling for tourism, even for a single trip, and is not sold on arrival; it can be valid for up to 12 months, but the holder must leave the country at least every three months. For everyone else it requires evidence that you have to travel to Tanzania frequently, such as company documents, so tourists should plan on the single-entry visa.",
+    "The ordinary tourist visa costs USD 50 and allows one entry and a stay of up to 90 days. Irish citizens pay USD 100 for it and Pakistani citizens USD 200. The USD 100 multiple-entry visa is compulsory for US citizens travelling for tourism, even for a single trip; apply for it online before you fly. It can be valid for up to 12 months, but the holder must leave the country at least every three months. For everyone else it requires evidence that you have to travel to Tanzania frequently, such as company documents, so tourists should plan on the single-entry visa.",
     "A single-entry tourist visa is also sold on arrival, for USD 50 (USD 100 for Irish citizens), children included. Kilimanjaro, Dar es Salaam and Zanzibar international airports and the ports of Dar es Salaam, Zanzibar and Kigoma are the entry points named for it. Namanga, the road border between Nairobi and Arusha, is an official entry point staffed 24 hours a day, but no published list names a land border for the visa on arrival, so cross by road with an approved e-visa. On arrival, issue is not guaranteed and queues are normal. Pay by card, or in cash with US dollar notes issued after 2006 in the exact amount, because no change is given."
    ],
    "asOf": "2026-12-05"
@@ -78,7 +78,7 @@
   {
    "title": "Yellow fever certificate and the health form",
    "paragraphs": [
-    "Tanzania asks for a yellow fever certificate from travellers aged one year or older who arrive from a country with a risk of yellow fever transmission, such as Kenya, Uganda or Rwanda, or who spent more than 12 hours in transit at an airport there. The certificate becomes valid 10 days after vaccination and then stays valid for life, so have the vaccine at least 10 days before you arrive from one of those countries.",
+    "Tanzania asks for a yellow fever certificate from travellers aged one year or older who arrive from a country with a risk of yellow fever transmission, such as Kenya or Uganda, or who spent more than 12 hours in transit at an airport there. The certificate becomes valid 10 days after vaccination and then stays valid for life, so have the vaccine at least 10 days before you arrive from one of those countries.",
     "France's travel advice notes that officers often ask every arrival for proof, so carry the certificate if you have one. Whether the vaccine is advised for your own trip is a separate medical question, answered in our [health and safety guide](tanzania/health-and-safety-tanzania).",
     "Every traveller also fills in the Ministry of Health's Travellers Health Surveillance Form, at afyamsafiri.moh.go.tz, before departure or on arrival."
    ],
@@ -106,7 +106,7 @@
  "faqs": [
   {
    "q": "Can I get a visa on arrival in Tanzania?",
-   "a": "Most nationalities can, for USD 50 (USD 100 for Irish citizens), at the three international airports and the three ports named in the visa section; US citizens must apply online, and anyone arriving by road should hold an approved e-visa."
+   "a": "Most nationalities can, for USD 50 (USD 100 for Irish citizens), at the three international airports and the three ports named in the visa section; US citizens, who need the USD 100 multiple-entry visa, should apply online, and anyone arriving by road should hold an approved e-visa."
   },
   {
    "q": "Can I visit Kenya's Masai Mara and come back on one Tanzanian visa?",
@@ -296,6 +296,12 @@
    "url": "https://www.who.int/news-room/questions-and-answers/item/yellow-fever",
    "supports": "The vaccination certificate for yellow fever is valid from 10 days after administration of the vaccine.",
    "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "WHO · Countries with risk of yellow fever transmission and countries requiring yellow fever vaccination (ITH Annex 1, revised 3 January 2023)",
+   "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+   "supports": "Kenya and Uganda are listed as countries with risk of yellow fever transmission and Rwanda is not; Tanzania requires a certificate from travellers aged one year or older arriving from risk countries or after more than 12 hours in transit at an airport of a risk country.",
+   "checkedOn": "2026-12-05"
   }
  ],
  "review": {

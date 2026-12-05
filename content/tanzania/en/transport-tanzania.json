@@ -34,7 +34,7 @@
       "paragraphs": [
         "Zanzibar is a short flight from the northern circuit and a shorter one, or a ferry, from Dar es Salaam. The table sets the choices side by side; fares are per adult, and each row says whether its fare is one way or return.",
         "| Route | How | Time | Fare per adult |\n|---|---|---|---|\n| Arusha to Zanzibar | Flightlink, direct | 1 h 15 min | USD 319 return |\n| Kilimanjaro to Zanzibar | Flightlink, direct | 1 h | USD 292 return |\n| Dar es Salaam to Zanzibar | Flightlink, direct | 20 min | USD 60 return |\n| Dar es Salaam to Zanzibar | Azam fast ferry | Given at booking | USD 35 one way, Economy |\n| Dar es Salaam to Zanzibar | ZanFast fast ferry | 1 h 20 min to 1 h 30 min | USD 35 one way, Silver |",
-        "For two travelling one way in February 2027, the flight from Arusha and the car on to Nungwi or Kendwa come to about USD 683: Flightlink publishes no one-way fare before March 2027, so the one-way hop costs the USD 319 return fare, USD 638 for two seats, plus USD 45 for the car. From March 2027 one-way seats start at USD 175 in March to May and USD 215 in the other months, which brings the same trip to about USD 395 or USD 475."
+        "For two travelling one way in February 2027, the flight from Arusha and the car on to Nungwi or Kendwa come to about USD 683: Flightlink prints no one-way fare before March 2027 and prices one-way seats in its booking system, so budget up to the USD 319 return fare, USD 638 for two seats, plus USD 45 for the car. From March 2027 one-way seats start at USD 175 in March to May and USD 215 in the other months, which brings the same trip to about USD 395 or USD 475."
       ]
     },
     {
@@ -82,7 +82,7 @@
       "paragraphs": [
         "Moshi, the base for a [Kilimanjaro](tanzania/kilimanjaro) climb, is about 80 km by road from Arusha; go between the two in a car your hotel or operator arranges, or on Riverside's shuttle, which leaves Arusha's Kabila Junction at 14:00 and reaches the YMCA in Moshi at 16:30, and leaves Moshi at 06:00 to reach Arusha at 07:30, priced when you book. Arusha to Dar es Salaam is about 628 km, a full day on the road. Long-distance coaches cover it, Shabiby Line among them, which sells its Dar es Salaam to Arusha seats online; these intercity coaches are usually safer than the town minibuses. The direct flight from Dar es Salaam to Arusha takes 1 hour 15 minutes, and the flights the other way stop on Zanzibar.",
         "Air Tanzania, the national airline, also serves Zanzibar, Arusha and Kilimanjaro. For the south and the smaller islands, Coastal Aviation flies to the Selous, Ruaha, Mafia Island and Pemba and quotes those fares when you book. ZanFast's ferries also go on from Zanzibar to Pemba, from USD 50 one way for a non-resident.",
-        "The electric SGR train runs inland from Dar es Salaam to Morogoro, a regular and reliable service with tickets sold on Tanzania Railways' SGR ticketing site. It reaches neither the northern parks nor Zanzibar."
+        "The electric SGR train runs inland from Dar es Salaam through Morogoro to Dodoma, with tickets sold on Tanzania Railways' SGR ticketing site. It reaches neither the northern parks nor Zanzibar."
       ]
     },
     {
@@ -110,7 +110,7 @@
     },
     {
       "q": "How long is the flight from Arusha to Zanzibar?",
-      "a": "About 1 hour 15 minutes on Flightlink's direct ATR 72 flights. Until 28 February 2027 Flightlink publishes only the return fare, USD 319 per person, so a one-way hop costs that too; from March 2027 one-way seats start at USD 175 in March to May and USD 215 in the other months."
+      "a": "About 1 hour 15 minutes on Flightlink's direct ATR 72 flights. Until 28 February 2027 Flightlink prints only the return fare, USD 319 per person, and prices one-way seats in its booking system, so budget up to the return fare for a one-way hop; from March 2027 one-way seats start at USD 175 in March to May and USD 215 in the other months."
     },
     {
       "q": "How much is the Dar es Salaam to Zanzibar ferry?",
@@ -122,7 +122,7 @@
     },
     {
       "q": "Can I take the train to the Serengeti or Zanzibar?",
-      "a": "No. The SGR train runs inland from Dar es Salaam to Morogoro and reaches neither the northern parks nor Zanzibar; for both, fly or go by road."
+      "a": "No. The SGR train runs inland from Dar es Salaam through Morogoro to Dodoma and reaches neither the northern parks nor Zanzibar; for both, fly or go by road."
     },
     {
       "q": "How long does it take to get from Arusha to the Serengeti?",
@@ -404,6 +404,12 @@
       "label": "Tanzania National Parks (TANAPA), Lake Manyara National Park brochure (2025)",
       "url": "https://www.tanzaniaparks.go.tz/uploads/MANYARA_NP_3444aad025.pdf",
       "supports": "Getting there: by road from Arusha to Mto wa Mbu village, 115 km, 2 hours' drive along the Makuyuni-Ngorongoro-Serengeti road; by air through Lake Manyara Airport on the rim of the rift valley wall.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Daily News (Tanzania) · TRC releases new SGR timetable for Dar-Dodoma route",
+      "url": "https://dailynews.co.tz/trc-releases-new-sgr-timetable-for-dar-dodoma-route/",
+      "supports": "SGR passenger trains run from Dar es Salaam through Morogoro to Dodoma.",
       "checkedOn": "2026-12-05"
     }
   ],

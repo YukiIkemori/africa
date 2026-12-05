@@ -52,7 +52,7 @@
    "asOf": "2026-12-01",
    "bullets": [
     "Flying in directly from Europe or another country without yellow fever risk: Tanzania's rule asks for no certificate, but officers often ask every arrival for proof, so carry one if you have it.",
-    "Arriving from a risk country such as Kenya, Uganda or Rwanda, or after more than 12 hours in transit at an airport there, aged one or older: you need the certificate. It becomes valid 10 days after vaccination and then stays valid for life, so have the vaccine at least 10 days before that leg.",
+    "Arriving from a risk country such as Kenya or Uganda, or after more than 12 hours in transit at an airport there, aged one or older: you need the certificate. It becomes valid 10 days after vaccination and then stays valid for life, so have the vaccine at least 10 days before that leg.",
     "Aged 60 or over on that route: the vaccine should not be given for travel to Tanzania at that age. If your clinic advises against it, carry its medical letter of exemption instead, which border officials should take into account, and take extra care to avoid mosquito bites."
    ]
   },
@@ -142,7 +142,7 @@
   },
   {
    "q": "Do I need a yellow fever certificate for Tanzania?",
-   "a": "Only on some routes: if you arrive from a country with yellow fever risk, such as Kenya, Uganda or Rwanda, or after more than 12 hours in transit at an airport there. Flying in directly from Europe, officers often ask every arrival for proof anyway, so carry a certificate if you have one."
+   "a": "Only on some routes: if you arrive from a country with yellow fever risk, such as Kenya or Uganda, or after more than 12 hours in transit at an airport there. Flying in directly from Europe, officers often ask every arrival for proof anyway, so carry a certificate if you have one."
   },
   {
    "q": "Does the compulsory USD 44 inbound insurance cover medical costs?",
@@ -363,6 +363,12 @@
    "label": "OpenStreetMap · Kilwa Masoko (node 1136001371)",
    "url": "https://www.openstreetmap.org/node/1136001371",
    "supports": "Kilwa Masoko, Lindi region, at 8.93° S, south of Kisiju.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "WHO · Countries with risk of yellow fever transmission and countries requiring yellow fever vaccination (ITH Annex 1, revised 3 January 2023)",
+   "url": "https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf",
+   "supports": "Kenya and Uganda are listed as countries with risk of yellow fever transmission and Rwanda is not; Tanzania requires a certificate from travellers aged one year or older arriving from risk countries or after more than 12 hours in transit at an airport of a risk country.",
    "checkedOn": "2026-12-05"
   }
  ],
