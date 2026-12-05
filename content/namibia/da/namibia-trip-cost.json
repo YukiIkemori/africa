@@ -44,7 +44,7 @@
     "| Pr. person (NAD) | Budget | Mellemniveau | Komfort |\n|---|---:|---:|---:|\n| Windhoek · 1 frokost, 2 middage | 504 | 1.188 | 1.892 |\n| Sesriem · 2 frokoster, 1 madpakke | 730 | 730 | 865 |\n| Swakopmund · 1 frokost, 2 middage | 583 | 1.216 | 1.387 |\n| Etosha og vejen nordpå · 4 frokoster, 3 middage | 1.915 | 1.950 | 2.100 |\n| **Ti dage, pr. person** | **3.732** | **5.084** | **6.244** |",
     "**Windhoek.** På Joe’s Beerhouse, 160 Nelson Mandela Avenue, koster Kapana & Pap og Classic Burger 135 NAD, Game Loin Steak 289 NAD og en stor Hansa-fadøl 33 NAD. På alle niveauer spiser du frokost der på dag 1: burger eller kapana med en Hansa (168 NAD) eller vildtfilet på komfortniveau (322 NAD). Til de to middage går du på budgetniveau tilbage til Joe’s for kapana og en Hansa (168 NAD), på mellemniveau får du oryxfilet hos Leo’s at the Castle på Hotel Heinitzburg (510 NAD), og på komfortniveau tilføjer du Leo’s springbukcarpaccio (275 NAD), i alt 785 NAD pr. person.",
     "**Sesriem.** I 2027 tager Sossusvlei Lodge for frokost 290 NAD og for en madpakke 150 NAD. Spis frokost på lodgen på dag 2 og 3 og tag en madpakke med nordpå på dag 4. På komfortniveau betaler du NWR’s priser på Sossus Dune Lodge, 300 NAD for frokost og 265 NAD for en madpakke.",
-    "**Swakopmund.** Spis middag på Kücki’s Pub, 22 Tobias Hainyeko Street, på dag 4 og på The Tug ved molen på dag 5. På budgetniveau får du Kücki’s burger (163 NAD), derefter kulmule ved molen (235 NAD) med en Windhoek Lager (30 NAD). På mellemniveau får du Kücki’s atlanterhavstunge (322 NAD), derpå seks østers fra Walvis Bay (270 NAD) og kabeljou fra Skeletkysten (395 NAD) på The Tug med en 500 ml Hansa-fadøl (40 NAD). På komfortniveau får du Kücki’s oksefilet (387 NAD) med snegle i hvidløg (121 NAD), derpå østers og kingklip (375 NAD) med Hansa. Frokosten efter Living Desert-turen på dag 5 er på Café Anton på Hotel Schweizerhaus, 1 Bismarck Street: kulmule (155 NAD) på budget- og mellemniveau, schnitzel (160 NAD) på komfortniveau, med en cappuccino (34 NAD) på de to øvre niveauer.",
+    "**Swakopmund.** Spis middag på Kücki’s Pub, 22 Tobias Hainyeko Street, på dag 4 og på The Tug ved pieren på dag 5. På budgetniveau får du Kücki’s burger (163 NAD), derefter kulmule på The Tug (235 NAD) med en Windhoek Lager (30 NAD). På mellemniveau får du Kücki’s atlanterhavstunge (322 NAD), derpå seks østers fra Walvis Bay (270 NAD) og kabeljou fra Skeletkysten (395 NAD) på The Tug med en 500 ml Hansa-fadøl (40 NAD). På komfortniveau får du Kücki’s oksefilet (387 NAD) med snegle i hvidløg (121 NAD), derpå østers og kingklip (375 NAD) med Hansa. Frokosten efter Living Desert-turen på dag 5 er på Café Anton på Hotel Schweizerhaus, 1 Bismarck Street: kulmule (155 NAD) på budget- og mellemniveau, schnitzel (160 NAD) på komfortniveau, med en cappuccino (34 NAD) på de to øvre niveauer.",
     "**Etosha og vejen nordpå.** På dag 6 kører du de 515 km til Okaukuejo, så frokosten er to halve Brötchen med æggesalat fra Café Anton, der åbner kl. 07:30 (35 NAD stykket). NWR-lejrene tager 300 NAD for frokost, 350 NAD for den faste middagsmenu, 400 NAD for braai og 265 NAD for en madpakke. Alle tager madpakker på dag 8 og 9. På dag 7 tager du på budgetniveau en madpakke, mens de andre niveauer spiser i lejrens restaurant. På budget- og mellemniveau spiser du den faste middagsmenu alle tre aftener i Etosha, på komfortniveau braai."
    ]
   },
@@ -195,7 +195,7 @@
   },
   {
    "label": "The Tug · Restaurant",
-   "supports": "A. Schad Promenade, Molen Road, ved molen i Swakopmund. Fiskerestaurant."
+   "supports": "A. Schad Promenade, Molen Road, ved pieren i Swakopmund. Fiskerestaurant."
   },
   {
    "label": "The Tug · Menu (19. november 2026)",
@@ -343,8 +343,8 @@
    "caption": "En plads på Sossus Oasis Camp i Sesriem: camping er den billigste måde at overnatte nær klitterne"
   },
   "namibia-trip-cost-4": {
-   "alt": "Et restaurantbord dækket med glas ved et vindue, med solnedgang over havet og molen i Swakopmund",
-   "caption": "Middag ved havet på molen i Swakopmund"
+   "alt": "Et restaurantbord dækket med glas ved et vindue, med solnedgang over havet og pieren i Swakopmund",
+   "caption": "Middag ved havet på pieren i Swakopmund"
   },
   "namibia-trip-cost-5": {
    "alt": "Kameltornsakacier og træskilte på sandet for enden af vejen i Sossusvlei",
