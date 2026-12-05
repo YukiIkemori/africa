@@ -5,7 +5,7 @@
  "name": "Cuándo viajar a Tanzania",
  "province": "Tanzania",
  "title": "Cuándo viajar a Tanzania: estaciones secas, lluvias y manadas del Serengueti",
- "description": "Elige el mes para ver los cruces del río Mara o los partos en Ndutu, subir al Kilimanjaro o ir a Zanzíbar. Descubre qué cambian las lluvias en el terreno y los precios.",
+ "description": "Elige el mes para ver los cruces del Mara o los partos en Ndutu, subir al Kilimanjaro o ir a Zanzíbar. Compara el terreno y los precios con las lluvias largas y cortas.",
  "searchIntent": "Elige el mejor mes para un safari en Tanzania, la migración y los partos en el Serengueti, una ascensión al Kilimanjaro o una estancia en Zanzíbar, y descubre qué cambian las lluvias largas y las cortas.",
  "intro": "En Tanzania, el año gira en torno a las lluvias. Dos estaciones húmedas y dos más secas determinan dónde pastan las manadas del Serengueti, cuándo están firmes los senderos del Kilimanjaro y cuándo hace sol en las playas de Zanzíbar. El mejor mes depende de si vas por las manadas, la cumbre o la playa. Esta guía abarca los parques del norte, el Kilimanjaro y Zanzíbar, e indica los meses para los parques del sur y el oeste.",
  "answer": "Elige según lo que quieras hacer: de julio a octubre para los cruces del río Mara, con el punto álgido en agosto y septiembre; febrero para los partos en Ndutu; de finales de junio a octubre o de finales de diciembre a febrero para el Kilimanjaro; y de junio a octubre o de enero a febrero para Zanzíbar. Para ver las manadas, pasa una noche en Arusha y tres en un campamento cerca de Kogatende o en Ndutu. Reserva primero ese campamento. Una habitación doble en el norte del Serengueti cuesta unos USD 1.640 por noche de julio a octubre y USD 800 de enero a junio. La tasa del Serengueti es de TZS 178.850 (unos USD 67) por adulto cada 24 horas.",
@@ -66,7 +66,7 @@
    "paragraphs": [
     "Los parques del sur siguen la misma estación seca que los del norte. En el Parque Nacional de Nyerere, segregado de la antigua Reserva de Caza de Selous, empieza en junio y dura hasta alrededor de noviembre. Los meandros abandonados del río Rufiji, bordeados de palmeras y llenos de hipopótamos y cocodrilos, atraen a la fauna, que puedes observar tanto desde un barco como desde un vehículo. De diciembre a febrero el parque está verde y muchas zonas siguen siendo de fácil acceso. En Ruaha, la estación seca va de junio a octubre. En algunos puntos el Gran Río Ruaha queda reducido a un hilo de agua y los elefantes excavan en sus lechos arenosos en busca de agua. La temporada húmeda va de noviembre a mayo. La entrada por adulto cada 24 horas cuesta TZS 178.850 (unos USD 67) en Nyerere hasta el 14 de marzo de 2027 y TZS 76.650 (unos USD 29) en Ruaha hasta el 30 de junio de 2027. Muchos alojamientos de los circuitos sur y oeste cierran durante las lluvias largas.",
     "En el extremo oeste solo se puede llegar a Katavi en los meses secos, de julio a octubre, cuando miles de hipopótamos se apiñan en las últimas charcas. Junto al lago Tanganica, los chimpancés de Gombe y de los montes Mahale son más fáciles de rastrear en la estación seca, de junio a septiembre, cuando bajan por las laderas escarpadas. A Gombe se llega en barco desde Kigoma. A Mahale se llega en un vuelo regular o chárter, de unas tres horas desde Arusha con una parada para repostar y un traslado posterior en barco de 1,5 a 2 horas desde la pista de aterrizaje hasta los alojamientos, o en barco desde Kigoma. Francia desaconseja viajar a la región de Kigoma salvo que sea esencial.",
-    "La isla de Mafia, conocida por los tiburones ballena que la visitan de octubre a marzo, está al sur de Kisiju. Alemania desaconseja los viajes no esenciales a las islas y la costa de esa zona, así que esta guía no te propone ir allí. La [guía de salud y seguridad](tanzania/health-and-safety-tanzania) indica qué zonas delimita cada gobierno."
+    "La isla de Mafia, conocida por los tiburones ballena que la visitan de octubre a marzo, está al sur de Kisiju. Alemania desaconseja los viajes no esenciales a las islas y la costa de esa zona, así que esta guía no te propone ir allí. La [guía de salud y seguridad](tanzania/health-and-safety-tanzania) explica qué recomienda cada gobierno."
    ]
   },
   {
@@ -128,7 +128,7 @@
   },
   {
    "label": "National Geographic · How to plan your first visit to Serengeti National Park",
-   "supports": "El parque se llena de julio a septiembre, cuando el tiempo es seco y la fauna se queda cerca del agua restante. La temporada verde, más tranquila de noviembre a marzo, es excelente para avistar aves. Abril y mayo son los meses más lluviosos y embarrados, que la mayoría de los visitantes evita. Kogatende, en el norte, sirve de base para los cruces, a una distancia que se puede recorrer en vehículo desde las orillas del Mara, con la máxima actividad en agosto y septiembre. Las manadas van al sector este y a las llanuras de Namiri en octubre y noviembre, buena época para ver guepardos. Kogatende figura entre las pistas de aterrizaje del parque."
+   "supports": "El parque se llena de julio a septiembre, cuando el tiempo es seco y la fauna se queda cerca del agua restante. La temporada verde, más tranquila de noviembre a marzo, es excelente para avistar aves. Abril y mayo son los meses más lluviosos y embarrados, que la mayoría de los visitantes evita. Kogatende, en el norte, sirve de base para los cruces, desde donde se llega en vehículo a las orillas del Mara, con la máxima actividad en agosto y septiembre. Las manadas van al sector este y a las llanuras de Namiri en octubre y noviembre, buena época para ver guepardos. Kogatende figura entre las pistas de aterrizaje del parque."
   },
   {
    "label": "National Geographic · How wildebeest reshape the Serengeti during Africa's Great Migration",
@@ -220,7 +220,7 @@
   },
   {
    "label": "Flightlink · Horarios y tarifas, de marzo de 2027 a mayo de 2028 (versión 1.1, 30 de octubre de 2026, PDF)",
-   "supports": "Tarifas desde los importes indicados por trayecto de esta aerolínea, con temporada alta de junio a febrero y baja de marzo a mayo. De Arusha a Kogatende, USD 125 o USD 100, vuelo directo a las 07:00 con llegada a las 08:05 (también a las 10:30 y a las 14:15). De Kogatende a Arusha vía Fort Ikoma, USD 275 o USD 225. La fuente solo avala las tarifas y horarios de esta aerolínea."
+   "supports": "Tarifas mínimas por trayecto de esta aerolínea, con temporada alta de junio a febrero y baja de marzo a mayo. De Arusha a Kogatende, USD 125 o USD 100, vuelo directo a las 07:00 con llegada a las 08:05 (también a las 10:30 y a las 14:15). De Kogatende a Arusha vía Fort Ikoma, USD 275 o USD 225. La fuente solo avala las tarifas y horarios de esta aerolínea."
   },
   {
    "label": "Taasa Migration Camp · Tarifas oficiales de 2027/2028 (PDF)",

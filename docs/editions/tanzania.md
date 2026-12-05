@@ -57,7 +57,7 @@ article checks cover the indicated guide count. Full-language checks and indepen
 The original stable IDs, complete guide sets and hub descriptions were checked against the English
 baseline. All 14 languages are on the draft branch: 294 guides have status `translated`, plus 14
 country hubs. The isolated build generated and validated 524 pages with no errors or warnings.
-No Tanzania page was indexable. The tools test suite passed 344 tests with one skip.
+No Tanzania page was indexable. The tools test suite ran 344 tests with one skip and no failures.
 
 | Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number candidates |
 |---|---|---:|---:|---:|---:|---|---:|
@@ -99,24 +99,32 @@ These figures describe an independent precheck of the translated overlays. Each 
 independent editor who did not translate its strings. Sample counts use the residual review
 threshold of five real errors and one booking-critical error per 150 strings.
 
-| Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Residual sample |
-|---|---:|---:|---:|---:|---|
-| de | 4/4 | 4,006/4,006 | 224 | 77 | 17/150 real, 9 critical (seed 29365, fail) |
-| fr | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| it | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| es | 2/4 | 1,925/4,006 | 105 | 35 | Pending |
-| sv | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| nl | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| da | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| no | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| fi | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| pl | 3/4 | 2,975/4,006 | 206 | 60 | Pending |
-| pt | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| cs | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| hu | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| ro | 2/4 | 2,062/4,006 | 184 | 74 | Pending |
+| Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Second pass (groups, IDs, fixes / critical) | Residual sample |
+|---|---:|---:|---:|---:|---|---|
+| de | 4/4 | 4,006/4,006 | 224 | 77 | 1/4, 1,012, 49 / 21 | 17/150 real, 9 critical (seed 29365, fail) |
+| fr | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| it | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| es | 4/4 | 4,006/4,006 | 246 | 101 | — | Pending |
+| sv | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| nl | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| da | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| no | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| fi | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| pl | 4/4 | 4,006/4,006 | 306 | 114 | — | Pending |
+| pt | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| cs | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| hu | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| ro | 3/4 | 2,975/4,006 | 310 | 126 | — | Pending |
 
 #### Cross-language corrections
+
+- Across the safari, trip-cost, and solo-travel guides, corrected the advertised price wording,
+  accommodation-sharing eligibility, and rooms booked for a single traveller's private use.
+  In the Serengeti guide, made both departures from the Serengeti explicit in the Coastal timetable
+  for the 10:45 to Arusha and 11:00 to Zanzibar, following the timetable source.
+- The QA duplicate scan flags shared official airport names and a place-name list that is naturally
+  identical in Italian and Portuguese. These matches were checked against the relevant English
+  slots and do not indicate duplicated translated prose.
 
 - Norwegian Bokmål, `tanzania-7-days.json#sections[7].paragraphs[1]`: restored the upper bound
   in “by about 18:00” while retaining the 21:00 or later departure.
@@ -143,7 +151,8 @@ threshold of five real errors and one booking-critical error per 150 strings.
 #### English source questions for separate review
 
 - Hotel guides vary between “Shanti Town” in `where-to-stay-tanzania.json#sections[1].paragraphs[1]` and
-  “Shanty Town” in the Kilimanjaro guide. Verify the neighborhood spelling with the [Brubru Lodge](https://brubrulodge.com/).
+  “Shanty Town” in `kilimanjaro.json#sections[8].paragraphs[0]` and `sources[4].supports`.
+  Verify the neighborhood spelling with [Altezza’s hotel page](https://altezzatravel.com/hotels/brubru-lodge).
 - The Tanzania transport guide `transport-tanzania.json#faqs[4].a` says “for both, fly or go by road” about
   visiting the parks and Zanzibar. Confirm where the road leg ends and the ferry or flight takes over using
   the same guide's Dar es Salaam–Zanzibar section and the cited [Azam Marine operator](https://azammarine.com/).
