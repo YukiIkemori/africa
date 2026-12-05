@@ -81,6 +81,11 @@ baseline. All delivered guides have status `translated`.
 - **pt (2026-12-05):** 147 warnings cover Roman numerals detected in IVA and VIH, the Roman form XIX, repeated years on localized date ranges, the official name The Z Hotel, and the festival venue still unannounced. Four language candidates are correctly written in European Portuguese (tariff tables in Kilimanjaro and transport, money sources[9].supports, and ten-day itinerary sources[32].supports).
 - **no (2026-12-05):** Seventy warnings are repeated source years on localized date ranges, two are the Norwegian century expression 1800-tallet, and one is the official name The Z Hotel. The four number candidates are verified Flightlink version 1.1 identifiers, which retain the decimal point in transport sources[38].label, best-time sources[25].label, safari sources[13].label and Serengeti sources[46].label.
 
+#### Cross-language corrections
+
+- Norwegian Bokmål, `tanzania-7-days.json#sections[7].paragraphs[1]`: restored the upper bound
+  in “by about 18:00” while retaining the 21:00 or later departure.
+
 #### English source questions for separate review
 
 - Randilen: `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
@@ -208,6 +213,38 @@ baseline. All delivered guides have status `translated`.
   then the flight and vehicle. Confirm the intended order. The one-way flight in
   `sections[6].paragraphs[1]` is budgeted at the published return fare in `sections[12].paragraphs[5]`.
   [Flightlink schedules and fares](https://www.flightlink.co.tz/documents/regional-domestic-schedules)
+
+- Ngorongoro child rates: `ngorongoro-crater.json#sections[2].paragraphs[0]` gives ages 5–15.
+  NCAA's entry permit categories (`sources[2].supports`) summarize a 5–16 group, and the commercial
+  source (`sources[34].supports`) says below 16 for the area and from 16 for Olduvai's adult rate.
+  Confirm treatment at age 16. The same guide's three-hour drive from the top of Lerai in
+  `sections[2].paragraphs[3]` and OSM (`sources[36].supports`) are preserved alongside the
+  operator's four to five hours (`sources[9].supports`).
+  [NCAA fees](https://www.ngorongorocrater.org/fees.html)
+  [Operator's two-day itinerary](https://www.jaynevytours.com/2-day-tarangire-ngorongoro-safari-from-arusha.html)
+- Tarangire and Lake Manyara: `sections[6].paragraphs[0]` says “both rates” after listing three
+  accommodations. Confirm the two accommodations meant by that sentence. The TANAPA brochure
+  (`sources[0].supports`) gives both more than 550 and more than 500 bird species. The agent's
+  Farm House summary (`sources[24].supports`) gives 4 km to the gate while the lodge cited in
+  `ngorongoro-crater.json#sources[17].supports` gives 5 km.
+  [TANAPA brochure](https://www.tanzaniaparks.go.tz/uploads/publications/en-1632297156-TA.pdf)
+  [Agent's Farm House page](https://africanspicesafaris.com/tour/ngorongoro-farm-house-karatu-tanzania/)
+- Itinerary meals and availability: the 7-day itinerary (`sections[3].paragraphs[0]`,
+  `sections[9].paragraphs[5]`, `sources[16–17].supports`) and the 10-day itinerary
+  (`sections[12].paragraphs[5]`, `sources[26–28].supports`) describe some lunches in full-board
+  terms or list picnic and arrival lunches as extras. Confirm which meal is included at each
+  stay. For Zuri, the agent's rate starts January 10, while direct reservations resume January
+  15 (`tanzania-10-days.json#hotelBases[5].note`, `sources[62–63].supports`).
+  [Baobab rate sheet](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+  [Go2Africa Zuri listing](https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort)
+  [Beachcomber Zuri page](https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar)
+- Zanzibar events: `festivals-and-events-tanzania.json#sections[5].paragraphs[1]` places Mwaka
+  Kogwa around the third week of July; the tourism board summary (`sources[35].supports`)
+  says late July. Sauti za Busara's three price phases in `sections[4].paragraphs[2]` appear
+  alongside a four-phase source table (`sources[23].supports`). Confirm the available phases for
+  the 2027 event, since the notes on early-bird sellouts describe 2026.
+  [Zanzibar tourism events](https://zanzibartourism.go.tz/show-events)
+  [Sauti za Busara ticket policy](https://busaramusic.org/new-ticket-policy/)
 
 ### English acceptance (2026-12-05)
 
