@@ -5,7 +5,7 @@
  "name": "Cucina ruandese",
  "province": "Ruanda",
  "title": "Cucina ruandese: spiedini, isombe, buffet a pranzo e bevande",
- "description": "Leggete il menu ruandese: spiedini, isombe e ibitoki al buffet, latte fermentato, birra Primus e caffè di cooperative ruandesi, molte guidate da donne.",
+ "description": "Leggete il menu ruandese: spiedini, isombe e ibitoki al buffet, latte fermentato, birra Primus e caffè di cooperative ruandesi, diverse delle quali guidate da donne.",
  "searchIntent": "Scoprite quali piatti e bevande ruandesi ordinare, quanto costano il buffet a pranzo e gli spiedini a Kigali, dove bere latte fermentato e caffè, come pagare e lasciare la mancia.",
  "intro": "La cucina ruandese è contadina: manioca, platani, fagioli e zucca degli appezzamenti sui pendii cuociono lentamente. A Kigali la incontrerete in due forme. A pranzo il buffet presenta una decina di piatti, dall’isombe verde scuro alla purea di banane verdi e allo stufato di manzo. Riempite il piatto a prezzo fisso. La sera il profumo della brace vi guida alle brochettes, spiedini di capra o manzo da mangiare con patatine fritte e una Primus fredda. Fra l’uno e l’altro ci sono i bar del latte, dove gli abitanti bevono latte fermentato a caraffe, e i caffè che servono arabica ruandese.",
  "answer": "Provate una volta il buffet a pranzo per assaggiare isombe, purea di banane verdi (ibitoki) e stufati, e una sera ordinate gli spiedini. Bevete ikivuguto in un bar del latte e caffè ruandese a Kigali. Vicino al Parco nazionale dei Vulcani assaggiate le patatine di Kinigi e la birra di banana. Il buffet senza limiti di Afrika Bite a Kimihurura costa circa RWF 6.000–7.000 (circa USD 4–5) a persona. Due spiedini di capra, manzo o pollo con patatine fritte e insalata costano RWF 12.000 (circa USD 8) da SipStack, un caffè-ristorante di Kimironko. Il laboratorio di Question Coffee a Kigali, dal seme alla tazza, costa USD 70 per i visitatori stranieri. Pagate in franchi ruandesi (RWF) e bevete acqua in bottiglia.",
@@ -128,7 +128,7 @@
   {
    "name": "Ikivuguto",
    "description": "Il latte fermentato tradizionale del Ruanda, ottenuto lasciando inacidire naturalmente il latte crudo. Denso, acidulo e abbastanza nutriente da sostituire il pranzo.",
-   "whereToLook": "Bar del latte (amata meza): i milk zones di Inyange in tutta Kigali e un bar indipendente di fronte al mercato di Kimironko.",
+   "whereToLook": "Bar del latte (amata meza): le milk zones di Inyange in tutta Kigali e un bar indipendente di fronte al mercato di Kimironko.",
    "mealPlan": "Per una pausa a metà mattina o all’ora di pranzo."
   },
   {
