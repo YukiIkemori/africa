@@ -1,483 +1,507 @@
 {
-  "slug": "windhoek",
-  "kind": "destination",
-  "region": "central",
-  "name": "Windhoek",
-  "title": "Windhoek: first and last nights, a day in the capital and the airport run",
-  "description": "One or two nights in Namibia's capital: Christuskirche, the Independence Memorial Museum, Heroes' Acre, kapana in Katutura, the airport car and where to sleep.",
-  "intro": "Windhoek is where almost every Namibian road trip begins and ends. International flights land at Hosea Kutako, about 45 km east of the city, and the car-hire depots, tour operators and shuttle services are in town. Most visitors use it as a bed between the plane and the gravel, but one weekday is enough to see how the country tells its own story: a Lutheran church and a fort from the German colonial years, a modern independence museum beside them, the monument of Heroes' Acre on a hillside outside town, and the markets of Katutura, where beef sizzles over open fires at lunchtime.",
-  "answer": "Give Windhoek **one night** when you land and **one night** before the flight home, or two at the start for a full day in town. Sleep in central Windhoek or Klein Windhoek, near the museums and the B6 to the airport; Hotel Heinitzburg, the castle on the hill above the centre, charges **NAD 5,616** a night for two with breakfast in 2027. Book the hire car first, with its handover at Hosea Kutako airport (WDH): the first day is only the 45 km drive into town, **about 40 minutes on the B6**, in daylight. Namibia2Go, which hands its cars over at the airport, rents a Toyota Hilux 4x4 for **NAD 3,400 a day** from July to October 2027 (NAD 2,550 until June), zero-excess cover included. The Independence Memorial Museum is free. From July to October 2027, two people spending two nights at Heinitzburg, for the arrival and a city day, with the car, diesel, a SIM and every meal, pay about **NAD 24,000** all-in. Spend the city day on a weekday, when the museums are open, and leave for Sossusvlei or Etosha the next morning.",
-  "duration": "1 to 2 nights",
-  "base": "Central Windhoek and Klein Windhoek, a short drive from the museums and the B6 to the airport",
-  "season": "All year: Windhoek is dry and sunny from May to September, with cold nights in June and July; most of its rain falls from January to March.",
-  "searchIntent": "Plan a first or last night in Windhoek: airport transfer from Hosea Kutako, what to see in a day, safety in the city, kapana in Katutura and where to stay.",
-  "keywords": [
-    "Windhoek",
-    "things to do in Windhoek",
-    "Hosea Kutako airport transfer",
-    "Independence Memorial Museum",
-    "Christuskirche Windhoek",
-    "Katutura kapana"
-  ],
-  "province": "Khomas",
-  "airport": {
-    "iata": "WDH",
-    "name": "Hosea Kutako International Airport",
-    "address": "Hosea Kutako International Airport, Windhoek, Namibia",
-    "mode": "gateway",
-    "onward": "About 45 km, about 40 minutes on the B6: collect the hire car at the airport on arrival; without a car, your hotel arranges the transfer when you book."
+ "slug": "windhoek",
+ "kind": "destination",
+ "region": "central",
+ "name": "Windhoek",
+ "title": "Windhoek: first and last nights, a day in the capital and the airport run",
+ "description": "One or two nights in Namibia's capital: Christuskirche, the Independence Memorial Museum, Heroes' Acre, kapana in Katutura, the airport car and where to sleep.",
+ "intro": "Windhoek is where almost every Namibian road trip begins and ends. International flights land at Hosea Kutako, about 45 km east of the city, and the car-hire depots, tour operators and shuttle services are in town. Most visitors use it as a bed between the plane and the gravel, but one weekday is enough to see how the country tells its own story: a Lutheran church and a fort from the German colonial years, a modern independence museum beside them, the monument of Heroes' Acre on a hillside outside town, and the markets of Katutura, where beef sizzles over open fires at lunchtime.",
+ "answer": "Give Windhoek **one night** when you land and **one night** before the flight home, or two at the start for a full day in town. Sleep in central Windhoek or Klein Windhoek, near the museums and the B6 to the airport; Hotel Heinitzburg, the castle on the hill above the centre, charges **NAD 5,616** a night for two with breakfast in 2027. Book the hire car first, with its handover at Hosea Kutako airport (WDH): the first day is only the 45 km drive into town, **about 40 minutes on the B6**, in daylight. Namibia2Go, which hands its cars over at the airport, rents a Toyota Hilux 4x4 for **NAD 3,400 a day** from July to October 2027 (NAD 2,550 until June), zero-excess cover included. The Independence Memorial Museum is free. From July to October 2027, two people spending two nights at Heinitzburg, for the arrival and a city day, with the car, diesel, a SIM and every meal, pay about **NAD 24,000** all-in. Spend the city day on a weekday, when the museums are open, and leave for Sossusvlei or Etosha the next morning.",
+ "duration": "1 to 2 nights",
+ "base": "Central Windhoek and Klein Windhoek, a short drive from the museums and the B6 to the airport",
+ "season": "All year: Windhoek is dry and sunny from May to September, with cold nights in June and July; the wet season runs from November to April, and the World Meteorological Organization's averages put most of Windhoek's rain in January to March.",
+ "searchIntent": "Plan a first or last night in Windhoek: airport transfer from Hosea Kutako, what to see in a day, safety in the city, kapana in Katutura and where to stay.",
+ "keywords": [
+  "Windhoek",
+  "things to do in Windhoek",
+  "Hosea Kutako airport transfer",
+  "Independence Memorial Museum",
+  "Christuskirche Windhoek",
+  "Katutura kapana"
+ ],
+ "province": "Khomas",
+ "airport": {
+  "iata": "WDH",
+  "name": "Hosea Kutako International Airport",
+  "address": "Hosea Kutako International Airport, Windhoek, Namibia",
+  "mode": "gateway",
+  "onward": "About 45 km, about 40 minutes on the B6: collect the hire car at the airport on arrival if you land in daylight; after dark, or without a car, your hotel arranges the transfer when you book."
+ },
+ "sections": [
+  {
+   "title": "Robert Mugabe Avenue: Christuskirche, the museum and the Tintenpalast",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "The sights of old Windhoek stand along one street, Robert Mugabe Avenue, on the rise east of the shopping streets, so one walk covers them.",
+    "**Christuskirche**, the city's landmark, is Windhoek's oldest Evangelical Lutheran church. Gottlieb Redecker designed it in a neo-Romanesque style with art nouveau touches, and it was consecrated on 16 October 1910; it stands in front of the Government Buildings and has been a national monument since 1974. Its entrance rests on six pillars of Carrara marble, and the stained-glass windows of the choir survived a fire on the train from Walvis Bay. No visiting hours are published, so count on seeing it from outside.",
+    "A few steps away rises the **Independence Memorial Museum**, opened on 20 March 2014 and given over to the anti-colonial and independence struggle. Its floors tell the story in order: Namibia under colonial rule on the first, the resistance movement on the next, and the road to independence at the top. A glass lift runs up the outside of the building, and the ride is worth it for the view over the city and the church below. A statue of Sam Nujoma, the founding president, stands outside. Entry is free, and the museum opens Monday to Friday from 09:00 to 17:00 and on Saturday from 10:00 to 17:00.",
+    "Behind the museum stands the **Alte Feste**, the white fort of the German colonial troops, begun in 1890 and finished in 1893. It housed the National Museum from 1962 and has been closed for renovation since 2014, so it is seen from outside. Further along, the **Tintenpalast**, also by Redecker and opened in 1913, is the seat of Namibia's Parliament. The Parliament Gardens in front of it, laid out from 1931, are palms and lawns where you can sit between the museums.",
+    "At the corner of Robert Mugabe Avenue and John Meinert Street, the **National Art Gallery** shows Namibian art. It is free and opens Monday 14:00 to 17:00, Tuesday to Friday 08:00 to 17:00 and Saturday 09:00 to 14:00."
+   ]
   },
-  "sections": [
-    {
-      "title": "Robert Mugabe Avenue: Christuskirche, the museum and the Tintenpalast",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "The sights of old Windhoek stand along one street, Robert Mugabe Avenue, on the rise east of the shopping streets, so one walk covers them.",
-        "**Christuskirche**, the city's landmark, is Windhoek's oldest Evangelical Lutheran church. Gottlieb Redecker designed it in a neo-Romanesque style with art nouveau touches, and it was consecrated on 16 October 1910; it stands in front of the Government Buildings and has been a national monument since 1974. Its entrance rests on six pillars of Carrara marble, and the stained-glass windows of the choir survived a fire on the train from Walvis Bay. No visiting hours are published, so count on seeing it from outside.",
-        "A few steps away rises the **Independence Memorial Museum**, opened on 20 March 2014 and given over to the anti-colonial and independence struggle. Its floors tell the story in order: Namibia under colonial rule on the first, the resistance movement on the next, and the road to independence at the top. A glass lift runs up the outside of the building, and the ride is worth it for the view over the city and the church below. A statue of Sam Nujoma, the founding president, stands outside. Entry is free, and the museum opens Monday to Friday from 09:00 to 17:00 and on Saturday from 10:00 to 17:00.",
-        "Behind the museum stands the **Alte Feste**, the white fort of the German colonial troops, begun in 1890 and finished in 1893. It housed the National Museum from 1962 and has been closed for renovation since 2014, so it is seen from outside. Further along, the **Tintenpalast**, also by Redecker and opened in 1913, is the seat of Namibia's Parliament. The Parliament Gardens in front of it, laid out from 1931, are palms and lawns where you can sit between the museums.",
-        "At the corner of Robert Mugabe Avenue and John Meinert Street, the **National Art Gallery** shows Namibian art. It is free and opens Monday 14:00 to 17:00, Tuesday to Friday 08:00 to 17:00 and Saturday 09:00 to 14:00."
-      ]
-    },
-    {
-      "title": "Meteorites, crafts, Heroes' Acre and Daan Viljoen",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Down on Independence Avenue, the **Post Street Mall** has the city's most photographed street furniture: a row of **Gibeon meteorites**, iron-nickel masses from a shower that fell near the village of Gibeon in the south, mounted head-high on pedestals in 1995. The **National Earth Science Museum**, at 6 Aviation Road opposite the Mercure hotel, puts them in context with more meteorites, minerals from Namibia's mines, fossils of the Ediacaran animals, some of the oldest complex life on Earth, Mesosaurus and Otavipithecus, an ape found in the north. It is free and opens Monday to Friday 08:00 to 13:00 and 14:00 to 17:00; book a guided tour in advance.",
-        "For crafts, go to the **Old Brewery** at the corner of Sam Nujoma Avenue and Tal Street. The Felsenkeller brewery building, opened in 1902, now holds bars, the Warehouse Theatre and an arts and crafts centre where Namibian makers sell baskets, textiles and carvings.",
-        "**Heroes' Acre**, Namibia's national memorial, lies about 12 km south of the centre, about 20 minutes by car on the B1 towards Rehoboth, set between two hills on the slope of the southern one. Sam Nujoma inaugurated it on 26 August 2002, and a team of North Korean experts designed it with the City of Windhoek. Its main features are the eternal flame, which burns day and night, the eight-metre statue of the Unknown Soldier, a long curved relief that tells the story of the liberation struggle, and a pavilion; there is a restaurant on site. No opening hours or entry fee are published.",
-        "With a car and a spare morning, **Daan Viljoen Game Park**, 24 km west of Windhoek in the Khomas Hochland hills, has springbok, kudu, oryx, eland, blue wildebeest and Hartmann's zebra among acacia scrub, about 200 bird species, and walking trails of 3 and 9 km. Visitors aged 16 or over pay a park fee of NAD 200 if they come from outside the Southern African Development Community (SADC) and NAD 130 if they are SADC nationals; ages 9 to 15 pay NAD 150 and NAD 80, and a car NAD 60. The park is made for day visits, with a rest camp of bungalows, campsites and picnic sites: allow half a day, and go early in the morning, when the game is about and the hills are still cool."
-      ]
-    },
-    {
-      "title": "Katutura and a plate of kapana",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Katutura, north-west of the centre, is Windhoek's largest suburb, where Namibians from ten ethnic groups live side by side, and its markets are the best place in the city to eat what Namibians eat. Since a foot-and-mouth outbreak was announced on 23 September 2026, the City of Windhoek has suspended meat permits and the slaughter of cloven-hoofed animals at informal markets, and the meat markets of Single Quarters were reported empty in late October. Two places serve a Namibian lunch whatever the markets are doing: **Xwama Cultural Village**, at the corner of Omongo Street and Independence Avenue in Wanaheda, a thatched, stone-walled restaurant serving traditional dishes, from Oshiwambo chicken with wild spinach to spicy mopane worms; and **Joe's Beerhouse** on Nelson Mandela Avenue, a sprawling beer garden and restaurant opened in 1991 and crammed with objects collected around the country, from kudu horns to old petrol pumps, which serves Kapana & Pap at NAD 135.",
-        "When the stalls are trading again (your hotel will know), the place Windhoek goes for **kapana** is the **Oshetu Community Market** in the old Single Quarters, on the corner of Shanghai Street and Vicky Ipinge Street: beef cut into small pieces and grilled over an open fire, sold piece by piece as it cooks, dipped in salt and chilli and eaten with a salsa of onion and tomato and with vetkoek, a fried bread. The queues form at lunchtime; ask for a cup of oshikundu, a mildly fermented millet drink, to go with it. France reports knife attacks aimed especially at tourists in the western and northern districts of the capital, and Katutura lies north-west of the centre: go at midday, by car."
-      ]
-    },
-    {
-      "title": "Hosea Kutako airport: arriving and leaving",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Hosea Kutako International Airport (WDH) is about 45 km east of Windhoek. Collect the hire car at the airport on arrival and return it there before the flight home; the first day is only the 45 km drive into Windhoek, about 40 minutes on the B6. Namibia2Go hands its cars over at its airport depot; with other firms, book the airport handover when you reserve the car. Germany reports isolated cases of travellers followed from the airport to their lodging after collecting a hire car, made to stop by a distraction such as a claimed technical fault, and robbed: if someone signals a problem with your car, drive on to a fuel station or a police post before you stop.",
-        "For the flight home, drive out after breakfast and allow the 40 minutes on the B6 plus your airline's check-in time. Namibia2Go takes no security deposit and puts no hold on your credit card, since its zero-excess cover takes in collision, theft, tyres and glass (not water damage from driving through a river); other firms generally hold the excess on your credit card from the moment you collect the car.",
-        "Without a hire car at the airport, hotels arrange transfers at a price they quote when you book. Asco Car Hire, which hands over its cars at its Windhoek depot, meets its renters' flights with a free shuttle every day from 07:30 to 15:30, to the depot or a hotel in town, if you send the flight details at least 7 days ahead; the driver waits up to 90 minutes after landing, and cars go back to the depot by 15:00 for the last shuttle to the airport. Gondwana's Go2 Tourism Shuttle leaves the Windhoek Fuel Centre for Sesriem, Swakopmund and Etosha at NAD 850 per person one way. The shuttle runs daily, seats are booked in advance, and departure times come with the booking."
-      ]
-    },
-    {
-      "title": "Before the drive: SIM, cash and fuel",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Use the city day to get ready for the road. Buy an MTC SIM or eSIM at an MTC shop and register it with your passport; a 10 GB data bundle costs NAD 159 and lasts 30 days. Draw cash from an ATM inside a bank, a shopping centre or a supermarket, because service stations do not accept credit cards for fuel, and buy drinking water and snacks for the first long drive. Fill the tank in town the afternoon before you leave. Outside towns, do not drive after dark: wildlife and livestock wander onto the unlit roads. Canada's travel advice says so, and Namibia2Go's own terms tell renters to avoid travelling after sunset. The [self-drive guide](namibia/self-drive-namibia) covers the first day on gravel."
-      ]
-    },
-    {
-      "title": "Where to sleep, and staying safe in the city",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "The three hotels below sit on the edges of the centre, one in each price band. **Hotel Uhland**, the budget choice, on Dr Kenneth David Kaunda Street (the former Uhland Street) about a 15-minute walk from the centre, is simple and well kept, with double rooms from NAD 1,460 for two with breakfast at its December 2026 rate. **Hotel Heinitzburg**, the mid-range choice, is a small castle on a hill above the centre, built in 1914 by the architect Wilhelm Sander, with turrets and stained glass, 16 rooms and its restaurant, Leo's at the Castle; a twin room costs NAD 5,616 for two with breakfast in 2027. **The Weinberg**, the upper choice, on Jan Jonker Road in Klein Windhoek, is a larger, modern hotel with a Sky Lounge looking over the valley and a concierge who books city tours, at NAD 6,220 for two with breakfast at Gondwana's December 2026 rate. It is also a few hundred metres from Sam Nujoma Drive, the B6 to the airport, so it gives the quickest start before an early flight.",
-        "The UK government says muggers often target tourists in Windhoek, at any time of day and even in busy parts of the centre, and that theft from vehicles, particularly at service stations, is common; Germany adds that robberies are most frequent on Sundays and public holidays, when fewer people are about. Do not walk after dark: for an evening out, take a taxi registered with the Namibia Bus and Taxi Association (NABTA), booked through your hotel or restaurant, and never hail one in the street. Read your own government's advice before you go; the [health and safety guide](namibia/health-and-safety-namibia) has the rest."
-      ]
-    },
-    {
-      "title": "Arrival night and a day in Windhoek, in order",
-      "asOf": "2026-12-01",
-      "paragraphs": [
-        "Plan the city day for a weekday: both museums are open Monday to Friday, and the National Art Gallery opens only in the afternoon on Mondays. The car collected at the airport takes you to Katutura and Heroes' Acre by day, and dinner is downstairs at Leo's, so the car stays parked in the evening. If the city day would fall on a Sunday, add a night, because the museums and the gallery are closed. Landing on a Sunday changes little, since the drive in and dinner at the hotel are the whole day, and the SIM waits for the city day.",
-        "For two people from July to October 2027, the arrival night and the city day come to about **NAD 24,000** all-in, about NAD 12,000 each: two nights at Hotel Heinitzburg with breakfast, the first two days of the hire car and its diesel, a SIM, two dinners at Leo's at the Castle and a kapana lunch at Joe's Beerhouse, plus 10% for water, snacks and the unexpected. At Hotel Uhland the two nights cost NAD 2,920 instead of NAD 11,232, and the total falls to about NAD 14,900 for two, plus the taxis to and from dinner, which the hotel books.",
-        "| Arrival night and city day, two people | NAD |\n|---|---:|\n| Hotel Heinitzburg, 2 nights in a twin room with breakfast (2027) | 11,232 |\n| Hire car, days 1 and 2: Namibia2Go Toyota Hilux 4x4, zero excess, July to October 2027 | 6,800 |\n| Diesel, about 90 km: the airport run and the city day | about 200 |\n| MTC 10 GB data bundle | 159 |\n| Dinner at Leo's at the Castle, night 1: two oryx loins (1,020), a bottle of Waterford Sauvignon Blanc (580), 10% tip | about 1,760 |\n| Lunch at Joe's Beerhouse: two Kapana & Pap (270), two 330 ml Windhoek Lagers (70), 10% tip | about 375 |\n| Dinner at Leo's at the Castle, night 2: Namibian beef fillet (635), whole baby kabeljou (555), 10% tip | about 1,310 |\n| Museums and the National Art Gallery | free |\n| Buffer, 10%: water, snacks and the unexpected | about 2,180 |\n| **Total for two** | **about 24,000** |\n| **Per person** | **about 12,000** |"
-      ],
-      "bullets": [
-        "**Day 1, afternoon**: land, collect the car at the airport and drive the 45 km into town; check in, and dinner downstairs at Leo's at the Castle.",
-        "**Day 2, 08:00**: the National Earth Science Museum on Aviation Road and the Gibeon meteorites in Post Street Mall, then an MTC shop for the SIM.",
-        "**10:30**: Christuskirche and the Tintenpalast, then the Independence Memorial Museum, with the glass lift to the top.",
-        "**12:30**: kapana at the Oshetu Community Market if the stalls are trading, lunch at Xwama, or Kapana & Pap at Joe's Beerhouse.",
-        "**14:30**: Heroes' Acre, 20 minutes south by car, or the National Art Gallery and the crafts at the Old Brewery; back at the hotel by late afternoon.",
-        "**19:00**: dinner at Leo's again, and an early night before the drive to Sossusvlei or Etosha."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "How far is Hosea Kutako airport from Windhoek?",
-      "a": "About 45 km east of the city, about 40 minutes on the B6. Collect the hire car at the airport; without a car, your hotel arranges the transfer, and Asco Car Hire's free shuttle takes its renters to its depot or their hotel between 07:30 and 15:30."
-    },
-    {
-      "q": "What is there to do near Windhoek?",
-      "a": "Daan Viljoen Game Park, 24 km west, has springbok, kudu, oryx and zebra and walking trails of 3 and 9 km; the park fee is NAD 200 per adult from outside the Southern African Development Community (NAD 130 for its nationals) plus NAD 60 per car. Heroes' Acre is about 12 km south of the centre."
-    },
-    {
-      "q": "Is the Independence Memorial Museum free?",
-      "a": "Yes, entry is free. It opens Monday to Friday from 09:00 to 17:00 and on Saturday from 10:00 to 17:00."
-    },
-    {
-      "q": "Can I start driving to Sossusvlei or Etosha on the day I land?",
-      "a": "Avoid it. Sesriem is about 340 km away, much of it on gravel, too far for an afternoon after a night flight. Drive only the 45 km into Windhoek on the first day and leave in the morning."
-    },
-    {
-      "q": "Where can I eat Namibian food in Windhoek?",
-      "a": "Kapana at the Oshetu Community Market in Single Quarters, Katutura, when the stalls are trading; northern Namibian dishes such as mopane worms at Xwama Cultural Village in Wanaheda; and game at Joe's Beerhouse on Nelson Mandela Avenue or Leo's at the Castle."
-    }
-  ],
-  "food": [
-    {
-      "name": "Kapana",
-      "description": "Beef cut into small pieces and grilled over an open fire, sold piece by piece as it cooks, dipped in salt and chilli and eaten with onion and tomato salsa. It is Windhoek's street food.",
-      "whereToLook": "The Oshetu Community Market in Single Quarters, Katutura, on the corner of Shanghai Street and Vicky Ipinge Street, when the stalls are trading after the 2026 foot-and-mouth restrictions; otherwise Kapana & Pap at Joe's Beerhouse, NAD 135.",
-      "mealPlan": "Lunch on your day in the city."
-    },
-    {
-      "name": "Vetkoek",
-      "description": "Deep-fried bread dough, crisp outside and soft inside, sold by women beside the kapana grills; it turns a handful of meat into a meal.",
-      "whereToLook": "The Oshetu Community Market in Single Quarters, Katutura, beside the kapana grills.",
-      "mealPlan": "With the kapana at lunch."
-    },
-    {
-      "name": "Mopane worms",
-      "description": "The caterpillars of the mopane emperor moth, dried and then fried with onion, tomato and chilli until crisp; a traditional dish of northern Namibia with a smoky, savoury taste.",
-      "whereToLook": "Xwama Cultural Village, corner of Omongo Street and Independence Avenue, Wanaheda, which lists spicy mopane worms on its menu.",
-      "mealPlan": "Lunch at Xwama instead of the market."
-    },
-    {
-      "name": "Oshiwambo chicken with wild spinach",
-      "description": "Free-range chicken cooked slowly the way the Owambo people of the north make it, served with wild spinach and porridge.",
-      "whereToLook": "Xwama Cultural Village in Wanaheda, Katutura.",
-      "mealPlan": "Share it with the mopane worms at the same lunch."
-    },
-    {
-      "name": "Springbok",
-      "description": "The meat of the springbok, the small fawn-and-white antelope of the dry plains: lean and dark red, with a mild game taste, best served pink.",
-      "whereToLook": "Joe's Beerhouse, 160 Nelson Mandela Avenue, open daily from 12:00 to 21:00: springbok medallions on spätzle with a chilli-chocolate sauce, NAD 265.",
-      "mealPlan": "Dinner on your last night in Windhoek, at the end of the trip."
-    }
-  ],
-  "foodSection": 2,
-  "hotelBases": [
-    {
-      "name": "Central Windhoek and Klein Windhoek",
-      "address": "Windhoek, Namibia",
-      "note": "Hotels on the edges of the centre, a short drive from the museums and the restaurants.",
-      "hotels": [
-        {
-          "name": "Hotel Uhland",
-          "address": "147 Dr Kenneth David Kaunda Street, Windhoek, Namibia",
-          "band": "budget",
-          "note": "A simple, well-kept hotel about a 15-minute walk from the centre, good for a first or last night with the hire car.",
-          "rate": "From NAD 1,460 per room for two a night, with breakfast (rate published in December 2026)."
-        },
-        {
-          "name": "Hotel Heinitzburg",
-          "address": "22 Heinitzburg Street, Windhoek, Namibia",
-          "band": "mid",
-          "note": "A 1914 castle on the hill above the centre with 16 rooms, a fine restaurant and private airport transfers.",
-          "rate": "From NAD 5,616 per room for two a night, with breakfast, in 2027 (NAD 5,250 in 2026)."
-        },
-        {
-          "name": "The Weinberg",
-          "address": "13 Jan Jonker Road, Windhoek, Namibia",
-          "band": "upper",
-          "note": "A larger modern hotel in Klein Windhoek with a Sky Lounge over the valley, airport transfers on request and a concierge for city tours.",
-          "rate": "NAD 6,220 per room for two a night, with breakfast (Courtyard Fountain Level double or twin; rate published in December 2026)."
-        }
-      ]
-    }
-  ],
-  "staySection": 5,
-  "stayProfile": "city",
-  "stayText": "Book the first and last nights close to the centre: {places}.",
-  "related": [
-    "transport-namibia",
-    "self-drive-namibia",
-    "sossusvlei",
-    "where-to-stay-namibia",
-    "health-and-safety-namibia"
-  ],
-  "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-04",
-  "coordinates": [
-    17.08372,
-    -22.56913
-  ],
-  "photos": [
-    "windhoek-1",
-    "windhoek-2",
-    "windhoek-3",
-    "windhoek-4",
-    "windhoek-5"
-  ],
-  "sources": [
-    {
-      "label": "City of Windhoek · Christuskirche",
-      "url": "https://www.windhoekcc.org.na/christus-kirche/",
-      "supports": "Oldest Evangelical Lutheran church in Windhoek, designed by Gottlieb Redecker, consecrated 16 October 1910, neo-Romanesque with art nouveau influences, in front of the Government Buildings on Robert Mugabe Avenue, national monument 29 November 1974.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · Independence Memorial Museum",
-      "url": "https://www.windhoekcc.org.na/independence-memorial-museum/",
-      "supports": "Opened 20 March 2014, dedicated to the anti-colonial and independence struggle; first floor colonial rule, next floor resistance, top floor road to independence; glass elevator up the outside with views over Windhoek; statue of Sam Nujoma outside; Mon-Fri 09h00-17h00, Sat 10h00-17h00, Sun closed; free.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "City of Windhoek · Alte Feste",
-      "url": "https://www.windhoekcc.org.na/alte-feste/",
-      "supports": "Fort of the Schutztruppe, cornerstone 1890, completed 1893; National Museum from 1962; closed for renovations since 2014.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · Tintenpalast",
-      "url": "https://www.windhoekcc.org.na/tintenpalast-in-robert-mugabe-avenue/",
-      "supports": "Built 1912 and opened 1913 to designs by Gottlieb Redecker; seat of the Namibian Parliament on Robert Mugabe Avenue; gardens laid out from 1931.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · National Art Gallery",
-      "url": "https://www.windhoekcc.org.na/national-art-gallery/",
-      "supports": "Corner of Robert Mugabe Avenue and John Meinert Street; Monday 14:00-17:00, Tuesday-Friday 08:00-17:00, Saturday 09:00-14:00, Sunday closed; free.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · Heroes' Acre",
-      "url": "https://www.windhoekcc.org.na/heroes-acre/",
-      "supports": "Inaugurated by Sam Nujoma on 26 August 2002; designed by North Korean experts with the City of Windhoek; between two hills, on the slope of the southern hill; eternal flame, eight-metre Unknown Soldier, curved relief, pavilion, restaurant; national monument 2002.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · National Earth Science Museum",
-      "url": "https://www.windhoekcc.org.na/national-earth-science-museum/",
-      "supports": "6 Aviation Road, in the Ministry of Mines and Energy building opposite the Mercure hotel; minerals, Gibeon meteorites, Ediacaran fossils, Mesosaurus, Otavipithecus; Monday-Friday 08:00-13:00 and 14:00-17:00; free; tours on request, booked in advance.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "New Era · Kapana in Katutura",
-      "url": "https://neweralive.na/?p=181003",
-      "supports": "Single Quarters, the Wanaheda bus stop and the Okuryongava open market are kapana spots in Katutura, Single Quarters the most visited; beef grilled with salt and chilli, eaten with pap; oshikundu; busiest Friday to Sunday.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Xwama Cultural Village · About us",
-      "url": "https://www.xwama.com/about-us.php",
-      "supports": "Traditional restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura; thatched roof and stone exterior; Katutura is Windhoek's largest suburban settlement, bringing together Namibians from 10 ethnic groups.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Xwama Cultural Village · Menu",
-      "url": "https://www.xwama.com/our-menu.php",
-      "supports": "Oshiwambo chicken, spicy mopane worms and wild spinach on the menu.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Joe's Beerhouse · Menu",
-      "url": "https://joesbeerhouse.com/lekker-menu/",
-      "supports": "160 Nelson Mandela Avenue; Kapana & Pap NAD 135; Springbok Medallions on spätzle with chilli-chocolate sauce NAD 265; Pork Knuckle (Eisbein) NAD 309; Windhoek Lager 330 ml NAD 35.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia Airports Company · Hosea Kutako International Airport",
-      "url": "https://www.airports.com.na/airports/overview/29/",
-      "supports": "The airport is some 45 km east of Windhoek; transport to and from the airport by airport shuttles; car rental at the airport.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Hotel Uhland",
-      "url": "https://www.hoteluhland.com/",
-      "supports": "147 Dr Kenneth David Kaunda Street (former Uhland Street); standard double room from NAD 1,460 for two guests including breakfast buffet; about 15 minutes' walk to the centre. Airport transfers on request.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Hotel Heinitzburg · Rates",
-      "url": "https://heinitzburg.com/en/booking/rates",
-      "supports": "Rates from, per room per night with breakfast, VAT and tourism levy: Twin Standard Deluxe NAD 5,616.00 (1 January-31 December 2027) and NAD 5,249.74 (2026).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Hotel Heinitzburg · History",
-      "url": "https://heinitzburg.com/en/about/history",
-      "supports": "Built in 1914 by the architect Wilhelm Sander; turrets and stained glass; 16 rooms; restaurant Leo's at the Castle; private airport transfers from Hosea Kutako.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Gondwana Collection · The Weinberg",
-      "url": "https://gondwana-collection.com/accommodation/the-weinberg",
-      "supports": "13 Jan Jonker Road, Windhoek; Courtyard Fountain Level double/twin NAD 3,110 per person sharing B&B; Sky Lounge; transfers to and from Hosea Kutako and Eros airports; Go2 Tourism Shuttle from the Windhoek Fuel Centre to Sesriem, Swakopmund and Etosha NAD 850 per person (transfer list valid 1 November 2026-31 October 2027).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "UK FCDO (Foreign, Commonwealth & Development Office) · Namibia: safety and security",
-      "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security",
-      "supports": "Muggers often target tourists in Windhoek, at any time of day and in busy city-centre locations; theft from vehicles, particularly at service stations, is common; do not hail taxis from the street, particularly in Windhoek.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
-      "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
-      "supports": "Robberies in Windhoek mostly on Sundays and public holidays, when fewer people are about; isolated cases of travellers followed from the airport after collecting a hire car, stopped by a distraction such as a claimed technical fault, and robbed.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "France Diplomatie · Namibie: sécurité",
-      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
-      "supports": "Knife attacks aimed especially at tourists reported in the western and northern districts of the capital; on the road, stop only at fuel stations or police posts.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Government of Canada · Travel advice for Namibia",
-      "url": "https://travel.gc.ca/destinations/namibia",
-      "supports": "Do not walk alone after dark; use only taxis registered with NABTA, chosen through a reputable hotel or restaurant; avoid night-time driving outside urban centres.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "New Era · A trip down meteorite lane",
-      "url": "https://neweralive.na/posts/a-trip-down-meteorite-lane",
-      "supports": "Gibeon meteorites, found near Gibeon in the Hardap Region, iron-nickel alloy, some mounted head-high on pedestals in Post Street Mall in 1995; 30 declared national monuments in 1950.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "City of Windhoek · Old Brewery, Sam Nujoma Avenue and Tal Street",
-      "url": "https://www.windhoekcc.org.na/old-brewery-on-the-corner-of-sam-nujoma-and-tal-streets/",
-      "supports": "Felsenkeller brewery building dedicated 12 May 1902; now houses bars, the Warehouse Theatre, the Wika museum and an arts and crafts centre.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Ministry of Environment, Forestry and Tourism · Daan Viljoen Game Park",
-      "url": "https://www.meft.gov.na/national-parks/daan-viljoen-game-park/215/",
-      "supports": "24 km west of Windhoek in the Khomas Hochland; springbok, kudu, eland, oryx, blue wildebeest, Hartmann's zebra; about 200 bird species; hiking trails of 3 and 9 km. Ideal for day visits; rest camp with bungalows, campsites and picnic sites. No park opening hours on the page.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Government Gazette 8877 · Park entry fees from 1 April 2026",
-      "url": "https://www.lac.org.na/laws/2026/8877.pdf",
-      "supports": "Daan Viljoen and similar parks: aged 16 and above, nationals of other foreign countries NAD 200, SADC nationals NAD 130; aged above 8 and below 16 NAD 150 and NAD 80; vehicles of 10 seats or less NAD 60.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Gondwana Collection · Have you been to Single Quarters in Katutura?",
-      "url": "https://gondwana-collection.com/blog/have-you-been-to-single-quarters-in-katutura-namibia",
-      "supports": "Kapana at the Oshetu Community Market: beef cut into small pieces, grilled on an open fire and sold as it cooks; salsa; vetkoek; corner of Shanghai and Vicky Ipinge Street, Single Quarters, Katutura.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "The Namibian · Windhoek suspends meat permits over FMD outbreak (25 September 2026)",
-      "url": "https://www.namibian.com.na/windhoek-suspends-meat-permits-over-fmd-outbreak/",
-      "supports": "The City of Windhoek suspended the issuing of meat permits and the slaughter of cloven-hoofed animals at abattoirs, informal markets and social events.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "New Era via allAfrica · FMD restrictions leave Windhoek's kapana vendors struggling (27 October 2026)",
-      "url": "https://allafrica.com/stories/202610270579.html",
-      "supports": "Foot-and-mouth outbreak announced 23 September 2026; meat markets in Single Quarters reported empty in late October; some trading restrictions relaxed.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Joe's Beerhouse · Home",
-      "url": "https://joesbeerhouse.com/",
-      "supports": "Open Monday to Sunday 12:00-21:00 (home page: 'Monday - Sunday | 12pm - 9pm').",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Boutique Hotel Heinitzburg · Leo's at the Castle menu",
-      "url": "https://heinitzburg.com/en/menus/leos-at-the-castle-menu",
-      "supports": "Oryx loin with herb Knöpfle and Kalahari truffle NAD 510 (menu read December 2026).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Asco Car Hire · Services",
-      "url": "https://www.ascocarhire.com/services.html",
-      "supports": "Free airport shuttle, 7 days a week, every day between 07:30 and 15:30, to the depot or accommodation in the city; flight details at least 7 days before travel; driver waits up to 90 minutes after landing; cars back at the depot by 15:00 for the last shuttle to the airport (FAQ, ascocarhire.com/faq.html).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Travel News Namibia · Christuskirche in all its glory",
-      "url": "https://www.travelnewsnamibia.com/christuskirche-in-all-its-glory/",
-      "supports": "Main entrance on six pillars of Carrara marble; the choir's stained-glass windows saved from a fire on the transfer from Walvis Bay; seats 400.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "OSRM · Windhoek centre to Heroes' Acre",
-      "url": "https://router.project-osrm.org/route/v1/driving/17.08367,-22.56757;17.07796,-22.66275?overview=false&steps=true",
-      "supports": "About 12 km, about 18 minutes, via the B1 (Auas Road) south.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "MTC · Prepaid data bundles, SIM registration and eSIM",
-      "url": "https://www.mtc.com.na/prepaid/databundle/1767",
-      "supports": "10 GB NAD 159, valid 30 days; prepaid SIMs registered with a passport (mtc.com.na/sim-registration); eSIMs sold in MTC shops (mtc.com.na/esim).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Boutique Hotel Heinitzburg · Wine menu",
-      "url": "https://heinitzburg.com/en/menus/the-wine-menu",
-      "supports": "Waterford Sauvignon Blanc 2024, NAD 580 a bottle.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Boutique Hotel Heinitzburg · Services",
-      "url": "https://heinitzburg.com/en/services",
-      "supports": "Private airport transfers from Hosea Kutako, pre-booked; no price published.",
-      "checkedOn": "2026-12-01"
-    },
-    {
-      "label": "Joe's Beerhouse · Our story",
-      "url": "https://joesbeerhouse.com/our-story/",
-      "supports": "Opened October 1991 as a beer garden, moved to 160 Nelson Mandela Avenue; decorated with collected objects: kudu horns, petrol pumps, lanterns, milk pails.",
-      "checkedOn": "2026-12-02"
-    },
-    {
-      "label": "Namibia2Go · Car rental at Hosea Kutako airport",
-      "url": "https://namibia2go.com/",
-      "supports": "Modern facility at Hosea Kutako International Airport for vehicle collection after arrival; handover and briefing at the airport.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "The Namibian · This December, start your holiday budget with fuel",
-      "url": "https://www.namibian.com.na/this-december-start-your-holiday-budget-with-fuel",
-      "supports": "Diesel NAD 30.86 a litre at Walvis Bay in November 2026 (basis of about NAD 31 a litre in the budget).",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "OSRM · The Weinberg to Hosea Kutako airport",
-      "url": "https://router.project-osrm.org/route/v1/driving/17.1088,-22.5760;17.4709,-22.4799?overview=false&steps=true",
-      "supports": "From Jan Jonker Road onto Sam Nujoma Drive (B6) within about 300 m; about 42 km to the airport.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia2Go · 4x4 Toyota Hilux Standard Double Cab",
-      "url": "https://namibia2go.com/4x4-standard-double-cab",
-      "supports": "NAD 2,550 a day low season 1 Nov 2026-30 Jun 2027, NAD 3,400 a day high season 1 Jul-30 Oct 2027 (NAD 2,295 / 3,060 for 15+ days); zero excess cover, no deposit, unlimited kilometres; airport depot transfers included.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Gondwana Collection · General terms and conditions: Namibia2Go",
-      "url": "https://gondwana-collection.com/general-terms-and-conditions#tc-namibia2go",
-      "supports": "Every Namibia2Go rental includes zero-excess premium insurance covering collision, theft, tyre and glass damage, and no security deposit and no credit card pre-authorisation; water damage is not covered by any waiver; 'Avoid travelling after sunset, as animals cross the road.' General car-hire notes: excesses are generally authorised on the renter's credit card at the time of rental.",
-      "checkedOn": "2026-12-04"
-    },
-    {
-      "label": "Namibia Tourism Board · Currencies",
-      "url": "https://visitnamibia.com.na/currencies/",
-      "supports": "Namibian dollar fixed to and equal to the rand; both usable in Namibia but the Namibian dollar is not legal tender in South Africa; ATMs widely available; four main banks with foreign exchange; traveller's cheques no longer widely accepted; Amex, Diners, Mastercard and Visa accepted; service stations do not accept credit for petrol; local currency limited to NAD 50,000; banking hours Monday-Friday 09:00-15:30, Saturday 09:00-11:00; VAT reclaim at Hosea Kutako, Eros and Walvis Bay airports, arrive early.",
-      "checkedOn": "2026-12-04"
-    }
-  ],
-  "review": {
-    "status": "drafted",
-    "notes": [
-      "Writer draft 2026-12-01 (writer B); fix rounds 1 to 4 applied.",
-      "Independence Memorial Museum hours from the City of Windhoek page (Mon-Fri 09:00-17:00, Sat 10:00-17:00, Sun closed); the Museums Association of Namibia lists Mon-Fri 09:00-16:30 and weekends closed, so the day plan uses a weekday.",
-      "Heroes' Acre: no opening hours or admission charge on the City page; distance about 12 km (OSRM). It is an optional afternoon, so no fee is counted in the budget.",
-      "Airport: the edition decision v2 (shared-facts.md) applies: car collected at WDH on arrival, hire days counted from day 1. Basis: no hotel or transfer company publishes a WDH-Windhoek fare (Heinitzburg, Uhland, The Weinberg: on request), so the no-car transfer is 'quoted when you book' once only.",
-      "Christuskirche: no visiting hours found; interior details from Travel News Namibia. Old Brewery crafts centre: no opening hours on an official page. Guided Katutura tour: no operator's own priced page opened (katutours.com did not load), so none is named. Daan Viljoen: MEFT page gives no opening hours.",
-      "Hotel rates: Uhland's homepage rate has no season or year; The Weinberg's Gondwana rate (NAD 3,110 per person sharing) has no season and is given per room (x2); Heinitzburg 2027 NAD 5,616 (2026 NAD 5,249.74).",
-      "Mopane worm and Oshiwambo chicken descriptions rest on general knowledge; Xwama's menu lists the dishes without descriptions or prices. Vetkoek at Oshetu from the Gondwana blog; sellers depend on the market trading.",
-      "France's 'western and northern districts' do not name Katutura; the text states the advisory and that Katutura lies north-west of the centre, without claiming France names it.",
-      "Round 4 (2026-12-04): car at WDH on arrival (v2 wording); 'quotes its price' cut to one no-car sentence; budget one tier (Heinitzburg + Leo's, no taxis): 11,232 + car 2 x 2,270 = 4,540 + diesel about 90 km x 7.3 l/100 km x NAD 31 = 204 + SIM 159 + Leo's 1,600 x 1.1 = 1,760 + Joe's 340 x 1.1 = 374 + Leo's 1,190 x 1.1 = 1,309 = 19,578; buffer 1,958; total 21,536, written about 21,500 (10,800 each). Leo's dishes and prices re-read on its menu page (beef fillet NAD 635, whole baby kabeljou NAD 555). Where-to-sleep rewritten with bands, rates and the early-flight base; France at Katutura, Germany airport-follow at the airport, Germany Sundays at the day plan, UK and the NABTA taxi rule once in where-to-sleep; Parliament Gardens repeat and olive trivia cut; SIM moved to the city morning; Sunday arrival line; Go2 shared wording; Asco 7-day flight-details rule. The Brief taxi-fare and Chameleon sources dropped (no longer used).",
-      "Round 5 (2026-12-04): restored the Independence Memorial Museum paragraph (round 4 had overwritten it with a copy of the Alte Feste paragraph; the duplicate with the olive trivia is gone), City page re-read, the fourth-floor restaurant dropped (not on that page). Car now Namibia2Go (airport handover on its own page; zero excess included), July-October 2027 NAD 3,400 a day; Namib Trails rate source dropped. Diesel stays about NAD 200: about 90 km x 7.3 l/100 km (Namib Trails' figure for the same Hilux Double Cab; Namibia2Go publishes none) x about NAD 31 (Walvis Bay NAD 30.86 in November 2026; inland a little more). Budget: 11,232 + 6,800 + 204 + 159 + 1,760 + 374 + 1,309 = 21,838; buffer 2,184; total 24,022, written about 24,000 (12,000 each). Uhland line: 21,838 - 11,232 + 2,920 = 13,526; buffer 1,353; 14,879, about 14,900; evening taxis not counted (no published fare). Daylight/dark repeats cut to the answer and section 4 (plus the advisory 'do not walk after dark'); 'fill the tank' once (section 4); Germany Sunday warning moved beside the UK warning.",
-      "Round 6 (2026-12-04, from the r6 score): answer names the base (central Windhoek or Klein Windhoek) and gives Heinitzburg NAD 5,616 in place of the off-plan Daan Viljoen price, with 'from July to October 2027' beside the NAD 24,000. Airport: the Namib Trails/Asco excess-on-return sentence replaced by Namibia2Go's own terms (no security deposit, no card pre-authorisation, zero-excess cover for collision, theft, tyres and glass, water damage excluded; Gondwana T&C), other firms generally hold the excess on the card (same page). Night driving now rests on the governments (UK, Canada re-read) and Namibia2Go's 'Avoid travelling after sunset'; Namib Trails T&C source dropped. Katutura leads with the FMD state (The Namibian 25 Sep, allAfrica 27 Oct re-read) and Xwama/Joe's as the sure lunch; Oshetu 'when trading'. Daan Viljoen: SADC NAD 130 (16+) and NAD 80 (9-15) from Gazette 8877 (lac.org.na PDF, re-read). Uhland and Weinberg rates dated 'December 2026' (neither page states a season; Weinberg's 01 Nov 2026-31 Oct 2027 date is its transfer list). Items 3 (Uhland budget taxis) and 4 (1+1 plan) not done: no published taxi fare.",
-      "Coordinator 2026-12-04 after r7 (8.6): fuel-cash line aligned with money-namibia (NTB: service stations do not accept credit cards for fuel).",
-      "Coordinator 2026-12-04: Joe's contact page returns 404 at handover; the hours source now points to its home page, which shows the same hours.",
-      "Coordinator 2026-12-04 (final check): fuel line worded as NTB ('do not accept credit for petrol', source added); night-driving claim attributed to Canada's advice, the source that states it."
-    ]
+  {
+   "title": "Meteorites, crafts, Heroes' Acre and Daan Viljoen",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Down on Independence Avenue, the **Post Street Mall** has the city's most photographed street furniture: a row of **Gibeon meteorites**, iron-nickel masses from a shower that fell near the village of Gibeon in the south, mounted head-high on pedestals in 1995. The **National Earth Science Museum**, at 6 Aviation Road opposite the Mercure hotel, puts them in context with more meteorites, minerals from Namibia's mines, fossils of the Ediacaran animals, some of the oldest complex life on Earth, Mesosaurus and Otavipithecus, an ape found in the north. It is free and opens Monday to Friday 08:00 to 13:00 and 14:00 to 17:00; book a guided tour in advance.",
+    "For crafts, go to the **Old Brewery** at the corner of Sam Nujoma Avenue and Tal Street. The Felsenkeller brewery building, opened in 1902, now holds bars, the Warehouse Theatre and an arts and crafts centre where Namibian makers sell baskets, textiles and carvings.",
+    "**Heroes' Acre**, Namibia's national memorial, lies about 12 km south of the centre, about 20 minutes by car on the B1 towards Rehoboth, set between two hills on the slope of the southern one. Sam Nujoma inaugurated it on 26 August 2002, and a team of North Korean experts designed it with the City of Windhoek. Its main features are the eternal flame, which burns day and night, the eight-metre statue of the Unknown Soldier, a long curved relief that tells the story of the liberation struggle, and a pavilion; there is a restaurant on site. No opening hours are published; the latest published entry fee, in the National Heritage Council's table, is NAD 70 for international visitors aged 18 and over, or NAD 80 with a guide.",
+    "With a car and a spare morning, **Daan Viljoen Game Park**, 24 km west of Windhoek in the Khomas Hochland hills, has springbok, kudu, oryx, eland, blue wildebeest and Hartmann's zebra among acacia scrub, about 200 bird species, and walking trails of 3 and 9 km. Visitors aged 16 or over pay a park fee of NAD 200 if they come from outside the Southern African Development Community (SADC) and NAD 130 if they are SADC nationals; ages 9 to 15 pay NAD 150 and NAD 80, and a car NAD 60. The park is made for day visits, with a rest camp of bungalows, campsites and picnic sites: allow half a day, and go early in the morning, when the game is about and the hills are still cool."
+   ]
+  },
+  {
+   "title": "Katutura and a plate of kapana",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Katutura, north-west of the centre, is Windhoek's largest suburb, where Namibians from ten ethnic groups live side by side, and its markets are the best place in the city to eat what Namibians eat. Since a foot-and-mouth outbreak was announced on 23 September 2026, the City of Windhoek has suspended meat permits and the slaughter of cloven-hoofed animals at informal markets, and the meat markets of Single Quarters were reported empty in late October. Two places serve a Namibian lunch whatever the markets are doing: **Xwama Cultural Village**, at the corner of Omongo Street and Independence Avenue in Wanaheda, a thatched, stone-walled restaurant serving traditional dishes, from Oshiwambo chicken with wild spinach to spicy mopane worms; and **Joe's Beerhouse** on Nelson Mandela Avenue, a sprawling beer garden and restaurant opened in 1991 and crammed with objects collected around the country, from kudu horns to old petrol pumps, which serves Kapana & Pap at NAD 135.",
+    "When the stalls are trading again (your hotel will know), the place Windhoek goes for **kapana** is the **Oshetu Community Market** in the old Single Quarters, on the corner of Shanghai Street and Vicky Ipinge Street: beef cut into small pieces and grilled over an open fire, sold piece by piece as it cooks, dipped in salt and chilli and eaten with a salsa of onion and tomato and with vetkoek, a fried bread. The queues form at lunchtime; ask for a cup of oshikundu, a mildly fermented millet drink, to go with it. France reports knife attacks aimed especially at tourists in the western and northern districts of the capital, and Katutura lies north-west of the centre; France also advises never going into the townships without trusted people who know them. Go at midday, with a guide or a local driver booked through your hotel."
+   ]
+  },
+  {
+   "title": "Hosea Kutako airport: arriving and leaving",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Hosea Kutako International Airport (WDH) is about 45 km east of Windhoek. Collect the hire car at the airport on arrival and return it there before the flight home; the first day is only the 45 km drive into Windhoek, about 40 minutes on the B6. If your flight lands too late to make that drive in daylight, take the hotel's transfer instead and collect the car the next morning. Namibia2Go hands its cars over at its airport depot; with other firms, book the airport handover when you reserve the car. Germany reports isolated cases of travellers followed from the airport to their lodging after collecting a hire car, made to stop by a distraction such as a claimed technical fault, and robbed: if someone signals a problem with your car, drive on to a fuel station or a police post before you stop.",
+    "For the flight home, drive out after breakfast and allow the 40 minutes on the B6 plus your airline's check-in time. Namibia2Go takes no security deposit and puts no hold on your credit card, since its zero-excess cover takes in collision, theft, tyres and glass (not damage from driving through water); other firms generally hold the excess on your credit card from the moment you collect the car.",
+    "Without a hire car at the airport, hotels arrange transfers at a price they quote when you book. Asco Car Hire, which hands over its cars at its Windhoek depot, meets its renters' flights with a free shuttle every day from 07:30 to 15:30, to the depot or a hotel in town, if you send the flight details at least 7 days ahead; the driver waits up to 90 minutes after landing, and cars go back to the depot by 15:00 for the last shuttle to the airport. Gondwana's Go2 Tourism Shuttle leaves the Windhoek Fuel Centre for Sesriem, Swakopmund and Etosha at NAD 850 per person one way. The shuttle runs daily, seats are booked in advance, and departure times come with the booking."
+   ]
+  },
+  {
+   "title": "Before the drive: SIM, cash and fuel",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Use the city day to get ready for the road. Buy an MTC SIM or eSIM at an MTC shop and register it with your passport; a 10 GB data bundle costs NAD 159 and lasts 30 days. Draw cash from an ATM inside a bank, a shopping centre or a supermarket, because service stations do not accept credit cards for fuel, and buy drinking water and snacks for the first long drive. Fill the tank in town the afternoon before you leave. Do not drive after dark: the UK, Canada and Germany advise against it outside towns, where wildlife and livestock wander onto the unlit roads, and France against driving at night at all; Namibia2Go's own terms tell renters to avoid travelling after sunset. The [self-drive guide](namibia/self-drive-namibia) covers the first day on gravel."
+   ]
+  },
+  {
+   "title": "Where to sleep, and staying safe in the city",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "The three hotels below sit on the edges of the centre, one in each price band. **Hotel Uhland**, the budget choice, on Dr Kenneth David Kaunda Street (the former Uhland Street) about a 15-minute walk from the centre, is simple and well kept, with double rooms from NAD 1,460 for two with breakfast, a rate it publishes without a season. **Hotel Heinitzburg**, the mid-range choice, is a small castle on a hill above the centre, built in 1914 by the architect Wilhelm Sander, with turrets and stained glass, 16 rooms and its restaurant, Leo's at the Castle; a twin room costs NAD 5,616 for two with breakfast in 2027. **The Weinberg**, the upper choice, on Jan Jonker Road in Klein Windhoek, is a larger, modern hotel with a Sky Lounge looking over the valley and a concierge who books city tours, at NAD 6,220 for two with breakfast, a rate Gondwana publishes without a season. It is also a few hundred metres from Sam Nujoma Drive, the B6 to the airport, so it gives the quickest start before an early flight.",
+    "The UK government says muggers often target tourists in Windhoek, at any time of day and even in busy parts of the centre, and that theft from vehicles, particularly at service stations, is common; Germany adds that robberies are most frequent on Sundays and public holidays, when fewer people are about. Do not walk after dark: for an evening out, Canada advises a taxi registered with the Namibia Bus and Taxi Association (NABTA) and chosen by your hotel or restaurant, and the UK says never to hail one in the street. Read your own government's advice before you go; the [health and safety guide](namibia/health-and-safety-namibia) has the rest."
+   ]
+  },
+  {
+   "title": "Arrival night and a day in Windhoek, in order",
+   "asOf": "2026-12-01",
+   "paragraphs": [
+    "Plan the city day for a weekday: both museums are open Monday to Friday, and the National Art Gallery opens only in the afternoon on Mondays. The car collected at the airport takes you to Heroes' Acre by day, a guide or a local driver booked through your hotel takes you to Katutura, and dinner is downstairs at Leo's, so the car stays parked in the evening. If the city day would fall on a Sunday, add a night, because the museums and the gallery are closed. Landing on a Sunday changes little, since the drive in and dinner at the hotel are the whole day, and the SIM waits for the city day.",
+    "For two people from July to October 2027, the arrival night and the city day come to about **NAD 24,000** all-in, about NAD 12,000 each: two nights at Hotel Heinitzburg with breakfast, the first two days of the hire car and its diesel, a SIM, two dinners at Leo's at the Castle and a kapana lunch at Joe's Beerhouse, plus 10% for water, snacks and the unexpected. At Hotel Uhland, whose published rate gives no season, the two nights cost from NAD 2,920 instead of NAD 11,232, and the total falls to about NAD 14,900 for two, plus the taxis to and from dinner, which the hotel books.",
+    "| Arrival night and city day, two people | NAD |\n|---|---:|\n| Hotel Heinitzburg, 2 nights in a twin room with breakfast (2027) | 11,232 |\n| Hire car, days 1 and 2: Namibia2Go Toyota Hilux 4x4, zero excess, July to October 2027 | 6,800 |\n| Diesel, about 90 km: the airport run and the city day | about 200 |\n| MTC 10 GB data bundle | 159 |\n| Dinner at Leo's at the Castle, night 1: two oryx loins (1,020), a bottle of Waterford Sauvignon Blanc (580), 10% tip | about 1,760 |\n| Lunch at Joe's Beerhouse: two Kapana & Pap (270), two 330 ml Windhoek Lagers (70), 10% tip | about 375 |\n| Dinner at Leo's at the Castle, night 2: Namibian beef fillet (635), whole baby kabeljou (555), 10% tip | about 1,310 |\n| Museums and the National Art Gallery | free |\n| Buffer, 10%: water, snacks, Heroes' Acre (NAD 140 for two at the latest published fee) and the unexpected | about 2,180 |\n| **Total for two** | **about 24,000** |\n| **Per person** | **about 12,000** |"
+   ],
+   "bullets": [
+    "**Day 1, afternoon**: land, collect the car at the airport and drive the 45 km into town; check in, and dinner downstairs at Leo's at the Castle.",
+    "**Day 2, 08:00**: the National Earth Science Museum on Aviation Road and the Gibeon meteorites in Post Street Mall, then an MTC shop for the SIM.",
+    "**10:30**: Christuskirche and the Tintenpalast, then the Independence Memorial Museum, with the glass lift to the top.",
+    "**12:30**: with your guide, kapana at the Oshetu Community Market if the stalls are trading or lunch at Xwama; or Kapana & Pap at Joe's Beerhouse.",
+    "**14:30**: Heroes' Acre, 20 minutes south by car, or the National Art Gallery and the crafts at the Old Brewery; back at the hotel by late afternoon.",
+    "**19:00**: dinner at Leo's again, and an early night before the drive to Sossusvlei or Etosha."
+   ]
   }
+ ],
+ "faqs": [
+  {
+   "q": "How far is Hosea Kutako airport from Windhoek?",
+   "a": "About 45 km east of the city, about 40 minutes on the B6. Collect the hire car at the airport if you land in daylight; after dark, or without a car, your hotel arranges the transfer, and Asco Car Hire's free shuttle takes its renters to its depot or their hotel between 07:30 and 15:30."
+  },
+  {
+   "q": "What is there to do near Windhoek?",
+   "a": "Daan Viljoen Game Park, 24 km west, has springbok, kudu, oryx and zebra and walking trails of 3 and 9 km; the park fee is NAD 200 per adult from outside the Southern African Development Community (NAD 130 for its nationals) plus NAD 60 per car. Heroes' Acre is about 12 km south of the centre."
+  },
+  {
+   "q": "Is the Independence Memorial Museum free?",
+   "a": "Yes, entry is free. It opens Monday to Friday from 09:00 to 17:00 and on Saturday from 10:00 to 17:00."
+  },
+  {
+   "q": "Can I start driving to Sossusvlei or Etosha on the day I land?",
+   "a": "No. Germany's travel advice says not to drive far in a hire car straight after landing, and Sesriem is about 340 km away, much of it on gravel. Drive only the 45 km into Windhoek on the first day, in daylight, and leave the next morning."
+  },
+  {
+   "q": "Where can I eat Namibian food in Windhoek?",
+   "a": "Kapana at the Oshetu Community Market in Single Quarters, Katutura, when the stalls are trading; northern Namibian dishes such as mopane worms at Xwama Cultural Village in Wanaheda; and game at Joe's Beerhouse on Nelson Mandela Avenue or Leo's at the Castle."
+  }
+ ],
+ "food": [
+  {
+   "name": "Kapana",
+   "description": "Beef cut into small pieces and grilled over an open fire, sold piece by piece as it cooks, dipped in salt and chilli and eaten with onion and tomato salsa. It is Windhoek's street food.",
+   "whereToLook": "The Oshetu Community Market in Single Quarters, Katutura, on the corner of Shanghai Street and Vicky Ipinge Street, when the stalls are trading after the 2026 foot-and-mouth restrictions; otherwise Kapana & Pap at Joe's Beerhouse, NAD 135.",
+   "mealPlan": "Lunch on your day in the city."
+  },
+  {
+   "name": "Vetkoek",
+   "description": "Deep-fried bread dough, crisp outside and soft inside, sold by women beside the kapana grills; it turns a handful of meat into a meal.",
+   "whereToLook": "The Oshetu Community Market in Single Quarters, Katutura, beside the kapana grills.",
+   "mealPlan": "With the kapana at lunch."
+  },
+  {
+   "name": "Mopane worms",
+   "description": "The caterpillars of the mopane emperor moth, dried and then fried with onion, tomato and chilli until crisp; a traditional dish of northern Namibia with a smoky, savoury taste.",
+   "whereToLook": "Xwama Cultural Village, corner of Omongo Street and Independence Avenue, Wanaheda, which lists spicy mopane worms on its menu.",
+   "mealPlan": "Lunch at Xwama instead of the market."
+  },
+  {
+   "name": "Oshiwambo chicken with wild spinach",
+   "description": "Free-range chicken cooked slowly the way the Owambo people of the north make it, served with wild spinach and porridge.",
+   "whereToLook": "Xwama Cultural Village in Wanaheda, Katutura.",
+   "mealPlan": "Share it with the mopane worms at the same lunch."
+  },
+  {
+   "name": "Springbok",
+   "description": "The meat of the springbok, the small fawn-and-white antelope of the dry plains: lean and dark red, with a mild game taste, best served pink.",
+   "whereToLook": "Joe's Beerhouse, 160 Nelson Mandela Avenue, open daily from 12:00 to 21:00: springbok medallions on spätzle with a chilli-chocolate sauce, NAD 265.",
+   "mealPlan": "Dinner on your last night in Windhoek, at the end of the trip."
+  }
+ ],
+ "foodSection": 2,
+ "hotelBases": [
+  {
+   "name": "Central Windhoek and Klein Windhoek",
+   "address": "Windhoek, Namibia",
+   "note": "Hotels on the edges of the centre, a short drive from the museums and the restaurants.",
+   "hotels": [
+    {
+     "name": "Hotel Uhland",
+     "address": "147 Dr Kenneth David Kaunda Street, Windhoek, Namibia",
+     "band": "budget",
+     "note": "A simple, well-kept hotel about a 15-minute walk from the centre, good for a first or last night with the hire car.",
+     "rate": "From NAD 1,460 per room for two a night, with breakfast (published without a season)."
+    },
+    {
+     "name": "Hotel Heinitzburg",
+     "address": "22 Heinitzburg Street, Windhoek, Namibia",
+     "band": "mid",
+     "note": "A 1914 castle on the hill above the centre with 16 rooms, a fine restaurant and private airport transfers.",
+     "rate": "From NAD 5,616 per room for two a night, with breakfast, in 2027 (NAD 5,250 in 2026)."
+    },
+    {
+     "name": "The Weinberg",
+     "address": "13 Jan Jonker Road, Windhoek, Namibia",
+     "band": "upper",
+     "note": "A larger modern hotel in Klein Windhoek with a Sky Lounge over the valley, airport transfers on request and a concierge for city tours.",
+     "rate": "NAD 6,220 per room for two a night, with breakfast (Courtyard Fountain Level double or twin; published without a season)."
+    }
+   ]
+  }
+ ],
+ "staySection": 5,
+ "stayProfile": "city",
+ "stayText": "Book the first and last nights close to the centre: {places}.",
+ "related": [
+  "transport-namibia",
+  "self-drive-namibia",
+  "sossusvlei",
+  "where-to-stay-namibia",
+  "health-and-safety-namibia"
+ ],
+ "publishedAt": "2026-12-01",
+ "modifiedAt": "2026-12-04",
+ "coordinates": [
+  17.08372,
+  -22.56913
+ ],
+ "photos": [
+  "windhoek-2",
+  "windhoek-1",
+  "windhoek-3",
+  "windhoek-4",
+  "windhoek-5"
+ ],
+ "sources": [
+  {
+   "label": "City of Windhoek · Christuskirche",
+   "url": "https://www.windhoekcc.org.na/christus-kirche/",
+   "supports": "Oldest Evangelical Lutheran church in Windhoek, designed by Gottlieb Redecker, consecrated 16 October 1910, neo-Romanesque with art nouveau influences, in front of the Government Buildings on Robert Mugabe Avenue, national monument 29 November 1974.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · Independence Memorial Museum",
+   "url": "https://www.windhoekcc.org.na/independence-memorial-museum/",
+   "supports": "Opened 20 March 2014, dedicated to the anti-colonial and independence struggle; first floor colonial rule, next floor resistance, top floor road to independence; glass elevator up the outside with views over Windhoek; statue of Sam Nujoma outside; Mon-Fri 09h00-17h00, Sat 10h00-17h00, Sun closed; free.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "City of Windhoek · Alte Feste",
+   "url": "https://www.windhoekcc.org.na/alte-feste/",
+   "supports": "Fort of the Schutztruppe, cornerstone 1890, completed 1893; National Museum from 1962; closed for renovations since 2014.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · Tintenpalast",
+   "url": "https://www.windhoekcc.org.na/tintenpalast-in-robert-mugabe-avenue/",
+   "supports": "Built 1912 and opened 1913 to designs by Gottlieb Redecker; seat of the Namibian Parliament on Robert Mugabe Avenue; gardens laid out from 1931.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · National Art Gallery",
+   "url": "https://www.windhoekcc.org.na/national-art-gallery/",
+   "supports": "Corner of Robert Mugabe Avenue and John Meinert Street; Monday 14:00-17:00, Tuesday-Friday 08:00-17:00, Saturday 09:00-14:00, Sunday closed; free.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · Heroes' Acre",
+   "url": "https://www.windhoekcc.org.na/heroes-acre/",
+   "supports": "Inaugurated by Sam Nujoma on 26 August 2002; designed by North Korean experts with the City of Windhoek; between two hills, on the slope of the southern hill; eternal flame, eight-metre Unknown Soldier, curved relief, pavilion, restaurant; national monument 2002.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · National Earth Science Museum",
+   "url": "https://www.windhoekcc.org.na/national-earth-science-museum/",
+   "supports": "6 Aviation Road, in the Ministry of Mines and Energy building opposite the Mercure hotel; minerals, Gibeon meteorites, Ediacaran fossils, Mesosaurus, Otavipithecus; Monday-Friday 08:00-13:00 and 14:00-17:00; free; tours on request, booked in advance.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "New Era · Kapana in Katutura",
+   "url": "https://neweralive.na/?p=181003",
+   "supports": "Single Quarters, the Wanaheda bus stop and the Okuryongava open market are kapana spots in Katutura, Single Quarters the most visited; beef grilled with salt and chilli, eaten with pap; oshikundu; busiest Friday to Sunday.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Xwama Cultural Village · About us",
+   "url": "https://www.xwama.com/about-us.php",
+   "supports": "Traditional restaurant at the corner of Omongo Street and Independence Avenue in Wanaheda, Katutura; thatched roof and stone exterior; Katutura is Windhoek's largest suburban settlement, bringing together Namibians from 10 ethnic groups.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Xwama Cultural Village · Menu",
+   "url": "https://www.xwama.com/our-menu.php",
+   "supports": "Oshiwambo chicken, spicy mopane worms and wild spinach on the menu.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Joe's Beerhouse · Menu",
+   "url": "https://joesbeerhouse.com/lekker-menu/",
+   "supports": "160 Nelson Mandela Avenue; Kapana & Pap NAD 135; Springbok Medallions on spätzle with chilli-chocolate sauce NAD 265; Pork Knuckle (Eisbein) NAD 309; Windhoek Lager 330 ml NAD 35.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Namibia Airports Company · Hosea Kutako International Airport",
+   "url": "https://www.airports.com.na/airports/overview/29/",
+   "supports": "The airport is some 45 km east of Windhoek; transport to and from the airport by airport shuttles; car rental at the airport.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Hotel Uhland",
+   "url": "https://www.hoteluhland.com/",
+   "supports": "147 Dr Kenneth David Kaunda Street (former Uhland Street); standard double room from NAD 1,460 for two guests including breakfast buffet; about 15 minutes' walk to the centre. Airport transfers on request.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Hotel Heinitzburg · Rates",
+   "url": "https://heinitzburg.com/en/booking/rates",
+   "supports": "Rates from, per room per night with breakfast, VAT and tourism levy: Twin Standard Deluxe NAD 5,616.00 (1 January-31 December 2027) and NAD 5,249.74 (2026).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Hotel Heinitzburg · History",
+   "url": "https://heinitzburg.com/en/about/history",
+   "supports": "Built in 1914 by the architect Wilhelm Sander; turrets, battlements and stained-glass windows; restaurant Leo's at the Castle.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Gondwana Collection · The Weinberg",
+   "url": "https://gondwana-collection.com/accommodation/the-weinberg",
+   "supports": "13 Jan Jonker Road, Windhoek; Courtyard Fountain Level double/twin NAD 3,110 per person sharing B&B; Sky Lounge; transfers to and from Hosea Kutako and Eros airports; Go2 Tourism Shuttle from the Windhoek Fuel Centre to Sesriem, Swakopmund and Etosha NAD 850 per person (transfer list valid 1 November 2026-31 October 2027).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "UK FCDO (Foreign, Commonwealth & Development Office) · Namibia: safety and security",
+   "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security",
+   "supports": "Muggers often target tourists in Windhoek, at any time of day and in busy city-centre locations; theft from vehicles, particularly at service stations, is common; do not hail taxis from the street, particularly in Windhoek; do not enter townships at night unless with someone with local knowledge; avoid driving at night outside towns.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
+   "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
+   "supports": "Robberies in Windhoek mostly on Sundays and public holidays, when fewer people are about; isolated cases of travellers followed from the airport after collecting a hire car, stopped by a distraction such as a claimed technical fault, and robbed; avoid overland driving after dark and long drives in a hire car straight after landing.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "France Diplomatie · Namibie: sécurité",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
+   "supports": "Knife attacks aimed especially at tourists reported in the western and northern districts of the capital; never go into the townships without trusted people who know them; on the road, stop only at fuel stations or police posts; driving at night strongly advised against.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Government of Canada · Travel advice for Namibia",
+   "url": "https://travel.gc.ca/destinations/namibia",
+   "supports": "Do not walk alone after dark; use only taxis registered with NABTA, chosen through a reputable hotel or restaurant; avoid night-time driving outside urban centres.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "New Era · A trip down meteorite lane",
+   "url": "https://neweralive.na/posts/a-trip-down-meteorite-lane",
+   "supports": "Gibeon meteorites, found near Gibeon in the Hardap Region, iron-nickel alloy, some mounted head-high on pedestals in Post Street Mall in 1995; 30 declared national monuments in 1950.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "City of Windhoek · Old Brewery, Sam Nujoma Avenue and Tal Street",
+   "url": "https://www.windhoekcc.org.na/old-brewery-on-the-corner-of-sam-nujoma-and-tal-streets/",
+   "supports": "Felsenkeller brewery building dedicated 12 May 1902; now houses bars, the Warehouse Theatre, the Wika museum and an arts and crafts centre.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · Daan Viljoen Game Park",
+   "url": "https://www.meft.gov.na/national-parks/daan-viljoen-game-park/215/",
+   "supports": "24 km west of Windhoek in the Khomas Hochland; springbok, kudu, eland, oryx, blue wildebeest, Hartmann's zebra; about 200 bird species; hiking trails of 3 and 9 km. Ideal for day visits; rest camp with bungalows, campsites and picnic sites. No park opening hours on the page.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Government Gazette 8877 · Park entry fees from 1 April 2026",
+   "url": "https://www.lac.org.na/laws/2026/8877.pdf",
+   "supports": "Daan Viljoen and similar parks: aged 16 and above, nationals of other foreign countries NAD 200, SADC nationals NAD 130; aged above 8 and below 16 NAD 150 and NAD 80; vehicles of 10 seats or less NAD 60.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Gondwana Collection · Have you been to Single Quarters in Katutura?",
+   "url": "https://gondwana-collection.com/blog/have-you-been-to-single-quarters-in-katutura-namibia",
+   "supports": "Kapana at the Oshetu Community Market: beef cut into small pieces, grilled on an open fire and sold as it cooks; salsa; vetkoek; corner of Shanghai and Vicky Ipinge Street, Single Quarters, Katutura.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "The Namibian · Windhoek suspends meat permits over FMD outbreak (25 September 2026)",
+   "url": "https://www.namibian.com.na/windhoek-suspends-meat-permits-over-fmd-outbreak/",
+   "supports": "The City of Windhoek suspended the issuing of meat permits and the slaughter of cloven-hoofed animals at abattoirs, informal markets and social events.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "New Era via allAfrica · FMD restrictions leave Windhoek's kapana vendors struggling (27 October 2026)",
+   "url": "https://allafrica.com/stories/202610270579.html",
+   "supports": "Foot-and-mouth outbreak announced 23 September 2026; meat markets in Single Quarters reported empty in late October; some trading restrictions relaxed.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Joe's Beerhouse · Home",
+   "url": "https://joesbeerhouse.com/",
+   "supports": "Open Monday to Sunday 12:00-21:00 (home page: 'Monday - Sunday | 12pm - 9pm').",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Boutique Hotel Heinitzburg · Leo's at the Castle menu",
+   "url": "https://heinitzburg.com/en/menus/leos-at-the-castle-menu",
+   "supports": "Oryx loin with herb Knöpfle and Kalahari truffle NAD 510 (menu read December 2026).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Asco Car Hire · Services",
+   "url": "https://www.ascocarhire.com/services.html",
+   "supports": "Free airport shuttle, 7 days a week, every day between 07:30 and 15:30, to the depot or accommodation in the city; flight details at least 7 days before travel; driver waits up to 90 minutes after landing; cars back at the depot by 15:00 for the last shuttle to the airport (FAQ, ascocarhire.com/faq.html).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Travel News Namibia · Christuskirche in all its glory",
+   "url": "https://www.travelnewsnamibia.com/christuskirche-in-all-its-glory/",
+   "supports": "Main entrance on six pillars of Carrara marble; the choir's stained-glass windows saved from a fire on the transfer from Walvis Bay; seats 400.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "OSRM · Windhoek centre to Heroes' Acre",
+   "url": "https://router.project-osrm.org/route/v1/driving/17.08367,-22.56757;17.07796,-22.66275?overview=false&steps=true",
+   "supports": "About 12 km, about 18 minutes, via the B1 (Auas Road) south.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "MTC · Prepaid data bundles, SIM registration and eSIM",
+   "url": "https://www.mtc.com.na/prepaid/databundle/1767",
+   "supports": "10 GB NAD 159, valid 30 days; prepaid SIMs registered with a passport (mtc.com.na/sim-registration); eSIMs sold in MTC shops (mtc.com.na/esim).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Boutique Hotel Heinitzburg · Wine menu",
+   "url": "https://heinitzburg.com/en/menus/the-wine-menu",
+   "supports": "Waterford Sauvignon Blanc 2024, NAD 580 a bottle.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Boutique Hotel Heinitzburg · Services",
+   "url": "https://heinitzburg.com/en/services",
+   "supports": "Private airport transfers from Hosea Kutako, pre-booked; no price published.",
+   "checkedOn": "2026-12-01"
+  },
+  {
+   "label": "Joe's Beerhouse · Our story",
+   "url": "https://joesbeerhouse.com/our-story/",
+   "supports": "Opened October 1991 as a beer garden, moved to 160 Nelson Mandela Avenue; decorated with collected objects: kudu horns, petrol pumps, lanterns, milk pails.",
+   "checkedOn": "2026-12-02"
+  },
+  {
+   "label": "Namibia2Go · Car rental at Hosea Kutako airport",
+   "url": "https://namibia2go.com/",
+   "supports": "Modern facility at Hosea Kutako International Airport for vehicle collection after arrival; handover and briefing at the airport.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "The Namibian · This December, start your holiday budget with fuel",
+   "url": "https://www.namibian.com.na/this-december-start-your-holiday-budget-with-fuel",
+   "supports": "Diesel NAD 30.86 a litre at Walvis Bay in November 2026 (basis of about NAD 31 a litre in the budget).",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "OSRM · The Weinberg to Hosea Kutako airport",
+   "url": "https://router.project-osrm.org/route/v1/driving/17.1088,-22.5760;17.4709,-22.4799?overview=false&steps=true",
+   "supports": "From Jan Jonker Road onto Sam Nujoma Drive (B6) within about 300 m; about 42 km to the airport.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Namibia2Go · 4x4 Toyota Hilux Standard Double Cab",
+   "url": "https://namibia2go.com/4x4-standard-double-cab",
+   "supports": "NAD 2,550 a day low season 1 Nov 2026-30 Jun 2027, NAD 3,400 a day high season 1 Jul-30 Oct 2027 (NAD 2,295 / 3,060 for 15+ days); zero excess cover, no deposit, unlimited kilometres; airport depot transfers included.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Gondwana Collection · General terms and conditions: Namibia2Go",
+   "url": "https://gondwana-collection.com/general-terms-and-conditions#tc-namibia2go",
+   "supports": "Every Namibia2Go rental includes zero-excess premium insurance covering collision, theft, tyre and glass damage, and no security deposit and no credit card pre-authorisation; damage from driving through any water is not covered by any waiver; 'Avoid travelling after sunset, as animals cross the road.' General car-hire notes: excesses are generally authorised on the renter's credit card at the time of rental.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Namibia Tourism Board · Currencies",
+   "url": "https://visitnamibia.com.na/currencies/",
+   "supports": "Namibian dollar fixed to and equal to the rand; both usable in Namibia but the Namibian dollar is not legal tender in South Africa; ATMs widely available; four main banks with foreign exchange; traveller's cheques no longer widely accepted; Amex, Diners, Mastercard and Visa accepted; service stations do not accept credit for petrol; local currency limited to NAD 50,000; banking hours Monday-Friday 09:00-15:30, Saturday 09:00-11:00; VAT reclaim at Hosea Kutako, Eros and Walvis Bay airports, arrive early.",
+   "checkedOn": "2026-12-04"
+  },
+  {
+   "label": "Government Gazette 8206, General Notice 559 of 2023 (National Heritage Council fees)",
+   "url": "https://www.lac.org.na/laws/2023/8206.pdf",
+   "supports": "Fees for protected places from 1 April 2024 to 30 April 2025: Heroes' Acre, international visitors aged 18 and above NAD 70 self-guided, NAD 80 guided tour.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "World Meteorological Organization · World Weather Information Service, Windhoek",
+   "url": "https://worldweather.wmo.int/en/json/1830_en.json",
+   "supports": "Mean monthly rainfall in Windhoek: January 85.6 mm, February 91.4 mm, March 69.6 mm, April 35.1 mm, May to September 0.1-5.9 mm, November 29.3 mm, December 30.7 mm.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Gondwana Collection · Gondwana launches its Go2 transfers through Namibia",
+   "url": "https://gondwana-collection.com/news/gondwana-launches-its-go2-transfers-through-namibia",
+   "supports": "Go2 (renamed Go2 Tourism Shuttle in November 2024) is a daily hop-on hop-off service; transfers leave Windhoek in the morning for Swakopmund, Etosha and Sossusvlei, with return trips in the afternoon.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "Boutique Hotel Heinitzburg · Rooms",
+   "url": "https://heinitzburg.com/en/rooms",
+   "supports": "16 rooms, renovated in 2024: 4 Standard Twin Deluxe, 8 Comfort Twin Deluxe and 4 Superior Double.",
+   "checkedOn": "2026-12-05"
+  }
+ ],
+ "review": {
+  "status": "drafted",
+  "notes": [
+   "Writer draft 2026-12-01 (writer B); fix rounds 1 to 4 applied.",
+   "Independence Memorial Museum hours from the City of Windhoek page (Mon-Fri 09:00-17:00, Sat 10:00-17:00, Sun closed); the Museums Association of Namibia lists Mon-Fri 09:00-16:30 and weekends closed, so the day plan uses a weekday.",
+   "Heroes' Acre: no opening hours or admission charge on the City page; distance about 12 km (OSRM). It is an optional afternoon, so no fee is counted in the budget.",
+   "Airport: the edition decision v2 (shared-facts.md) applies: car collected at WDH on arrival, hire days counted from day 1. Basis: no hotel or transfer company publishes a WDH-Windhoek fare (Heinitzburg, Uhland, The Weinberg: on request), so the no-car transfer is 'quoted when you book' once only.",
+   "Christuskirche: no visiting hours found; interior details from Travel News Namibia. Old Brewery crafts centre: no opening hours on an official page. Guided Katutura tour: no operator's own priced page opened (katutours.com did not load), so none is named. Daan Viljoen: MEFT page gives no opening hours.",
+   "Hotel rates: Uhland's homepage rate has no season or year; The Weinberg's Gondwana rate (NAD 3,110 per person sharing) has no season and is given per room (x2); Heinitzburg 2027 NAD 5,616 (2026 NAD 5,249.74).",
+   "Mopane worm and Oshiwambo chicken descriptions rest on general knowledge; Xwama's menu lists the dishes without descriptions or prices. Vetkoek at Oshetu from the Gondwana blog; sellers depend on the market trading.",
+   "France's 'western and northern districts' do not name Katutura; the text states the advisory and that Katutura lies north-west of the centre, without claiming France names it.",
+   "Round 4 (2026-12-04): car at WDH on arrival (v2 wording); 'quotes its price' cut to one no-car sentence; budget one tier (Heinitzburg + Leo's, no taxis): 11,232 + car 2 x 2,270 = 4,540 + diesel about 90 km x 7.3 l/100 km x NAD 31 = 204 + SIM 159 + Leo's 1,600 x 1.1 = 1,760 + Joe's 340 x 1.1 = 374 + Leo's 1,190 x 1.1 = 1,309 = 19,578; buffer 1,958; total 21,536, written about 21,500 (10,800 each). Leo's dishes and prices re-read on its menu page (beef fillet NAD 635, whole baby kabeljou NAD 555). Where-to-sleep rewritten with bands, rates and the early-flight base; France at Katutura, Germany airport-follow at the airport, Germany Sundays at the day plan, UK and the NABTA taxi rule once in where-to-sleep; Parliament Gardens repeat and olive trivia cut; SIM moved to the city morning; Sunday arrival line; Go2 shared wording; Asco 7-day flight-details rule. The Brief taxi-fare and Chameleon sources dropped (no longer used).",
+   "Round 5 (2026-12-04): restored the Independence Memorial Museum paragraph (round 4 had overwritten it with a copy of the Alte Feste paragraph; the duplicate with the olive trivia is gone), City page re-read, the fourth-floor restaurant dropped (not on that page). Car now Namibia2Go (airport handover on its own page; zero excess included), July-October 2027 NAD 3,400 a day; Namib Trails rate source dropped. Diesel stays about NAD 200: about 90 km x 7.3 l/100 km (Namib Trails' figure for the same Hilux Double Cab; Namibia2Go publishes none) x about NAD 31 (Walvis Bay NAD 30.86 in November 2026; inland a little more). Budget: 11,232 + 6,800 + 204 + 159 + 1,760 + 374 + 1,309 = 21,838; buffer 2,184; total 24,022, written about 24,000 (12,000 each). Uhland line: 21,838 - 11,232 + 2,920 = 13,526; buffer 1,353; 14,879, about 14,900; evening taxis not counted (no published fare). Daylight/dark repeats cut to the answer and section 4 (plus the advisory 'do not walk after dark'); 'fill the tank' once (section 4); Germany Sunday warning moved beside the UK warning.",
+   "Round 6 (2026-12-04, from the r6 score): answer names the base (central Windhoek or Klein Windhoek) and gives Heinitzburg NAD 5,616 in place of the off-plan Daan Viljoen price, with 'from July to October 2027' beside the NAD 24,000. Airport: the Namib Trails/Asco excess-on-return sentence replaced by Namibia2Go's own terms (no security deposit, no card pre-authorisation, zero-excess cover for collision, theft, tyres and glass, water damage excluded; Gondwana T&C), other firms generally hold the excess on the card (same page). Night driving now rests on the governments (UK, Canada re-read) and Namibia2Go's 'Avoid travelling after sunset'; Namib Trails T&C source dropped. Katutura leads with the FMD state (The Namibian 25 Sep, allAfrica 27 Oct re-read) and Xwama/Joe's as the sure lunch; Oshetu 'when trading'. Daan Viljoen: SADC NAD 130 (16+) and NAD 80 (9-15) from Gazette 8877 (lac.org.na PDF, re-read). Uhland and Weinberg rates dated 'December 2026' (neither page states a season; Weinberg's 01 Nov 2026-31 Oct 2027 date is its transfer list). Items 3 (Uhland budget taxis) and 4 (1+1 plan) not done: no published taxi fare.",
+   "Coordinator 2026-12-04 after r7 (8.6): fuel-cash line aligned with money-namibia (NTB: service stations do not accept credit cards for fuel).",
+   "Coordinator 2026-12-04: Joe's contact page returns 404 at handover; the hours source now points to its home page, which shows the same hours.",
+   "Coordinator 2026-12-04 (final check): fuel line worded as NTB ('do not accept credit for petrol', source added); night-driving claim attributed to Canada's advice, the source that states it."
+  ]
+ }
 }
