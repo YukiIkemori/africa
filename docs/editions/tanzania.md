@@ -72,6 +72,7 @@ baseline. All delivered guides have status `translated`.
 | ro | 21 + hub | 4,006 | 170 | 0 | 44 | 0/13/2/0 | 0 |
 | pl | 21 + hub | 4,006 | 147 | 0 | 11 | 0/0/0/0 | 0 |
 | cs | 21 + hub | 4,006 | 163 | 0 | 4 | 0/0/1/0 | 0 |
+| hu | 21 + hub | 4,006 | 152 | 0 | 11 | 0/524/0/0 | 0 |
 
 - **sv (2026-12-05).** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -88,6 +89,7 @@ baseline. All delivered guides have status `translated`.
 - **ro (2026-12-05).** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
 - **pl (2026-12-05).** Two Ngorongoro warnings are Polish 1990s decade formatting, two in the ten-day itinerary and seven in Stone Town are nineteenth-century and decade notation. The source years and decades are retained. Cross-language review clarified one-way versus return fares in transport and each-way airport fares in the festival answer.
 - **cs (2026-12-05).** Four warnings cover the quoted English article title No Revolution Day parade in 2023, two Czech 1990s decade/century matches, and the official name The Z Hotel. The single other-language candidate is a Czech Flightlink source note in solo-female-travel-tanzania sources[20].supports.
+- **hu (2026-12-05).** WARNING 11: 10 repeated years in paired calendar dates and The Z Hotel proper name. QA short, other-language and duplicate 0, register 524 machine suffix matches assessed with formal Ön/third-person instructions. Numbers 0. Confirmed no kétágyas for double room.
 
 #### Independent translation precheck
 
@@ -97,20 +99,20 @@ threshold of five real errors and one booking-critical error per 150 strings.
 
 | Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Residual sample |
 |---|---:|---:|---:|---:|---|
-| de | 3/4 | 2,975/4,006 | 171 | 65 | Pending |
+| de | 4/4 | 4,006/4,006 | 224 | 77 | Pending |
 | fr | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | it | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| es | 1/4 | 913/4,006 | 48 | 23 | Pending |
+| es | 2/4 | 1,925/4,006 | 105 | 35 | Pending |
 | sv | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | nl | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | da | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | no | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | fi | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| pl | 2/4 | 2,062/4,006 | 117 | 23 | Pending |
+| pl | 3/4 | 2,975/4,006 | 206 | 60 | Pending |
 | pt | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | cs | 0/4 | 0/4,006 | 0 | 0 | Pending |
 | hu | 0/4 | 0/4,006 | 0 | 0 | Pending |
-| ro | 1/4 | 1,012/4,006 | 114 | 38 | Pending |
+| ro | 2/4 | 2,062/4,006 | 184 | 74 | Pending |
 
 #### Cross-language corrections
 
