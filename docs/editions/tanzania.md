@@ -91,6 +91,15 @@ baseline. All delivered guides have status `translated`.
   beside the published return fare of USD 319 per person.
 - Romanian, `festivals-and-events-tanzania.json#answer`: kept the general airport-transfer
   wording. The detailed paragraph still specifies round-trip transfers.
+- German, `first-trip-tanzania.json#sections[6].bullets[6]` and
+  `health-and-safety-tanzania.json#sections[0].paragraphs[3]`: made the scope of government
+  travel advisory areas explicit. In Stone Town `sections[10].paragraphs[0]`, kept the
+  description of the festival without adding a city-wide venue.
+- Spanish and Italian, `health-and-safety-tanzania.json#sections[0].paragraphs[3]`:
+  preserved the FCDO advice's scope for British travellers.
+- Swedish, `first-trip-tanzania.json#sections[6].bullets[6]`: restored the far south-east.
+  Portuguese, `zanzibar-beaches.json#sections[8].paragraphs[0]`: kept the specific wording
+  of burglaries in accommodation.
 - **fi (2026-12-05):** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
 - **ro (2026-12-05):** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
 
@@ -253,6 +262,11 @@ baseline. All delivered guides have status `translated`.
   the 2027 event, since the notes on early-bird sellouts describe 2026.
   [Zanzibar tourism events](https://zanzibartourism.go.tz/show-events)
   [Sauti za Busara ticket policy](https://busaramusic.org/new-ticket-policy/)
+
+- Serengeti Ndutu model: `serengeti.json#sections[12].paragraphs[1]` refers to “a night at
+  Ndutu” in the fly-in option. The preceding table and `sections[12].paragraphs[2]` both
+  budget three nights there. Confirm whether the phrase refers to the location generally or
+  should state the three-night stay.
 
 ### English acceptance (2026-12-05)
 
