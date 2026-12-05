@@ -8,7 +8,7 @@
  "description": "Válasszon parkot, tábort és engedéllyel rendelkező szervezőt. Nézze meg, mennyibe kerül két főnek a Mara és Amboseli repülővel vagy közúton, minden kiadással.",
  "searchIntent": "Tervezzen kenyai szafarit: park vagy magánrezervátum, a szervező engedélyének ellenőrzése, közös vagy privát jármű, repülős vagy közúti út, valamint a csomagok tartalma és tényleges árai.",
  "intro": "Négy döntés mozgatja leginkább egy kenyai szafari árát: hová megy, hol alszik, megosztja-e a járművet, és repül vagy autózik. A Maasai Mara a klasszikus füves szavannai szafari, oroszlánokkal és gepárdokkal a nyílt síkságon, általában júliustól októberig pedig gnúcsordákkal a Mara folyónál. Amboseliben mintegy 1500 elefánt látható a Kilimandzsáró előtt. Ol Pejeta és Samburu orrszarvúkkal és az északi száraz vidék állataival egészíti ki a képet. Előbb a helyet válassza ki, aztán a tábort és a szervezőt, végül a közlekedés módját.",
- "answer": "Első szafarira szánjon **három éjszakát a Maasai Marában**, sátortáborban a Talek kapu mellett vagy magánrezervátumban, például Mara Northban. Az elefántokért tegyen hozzá **két éjszakát Amboseliben**, a parkok körüli éjszakákat Nairobiban töltve. Először a marai tábort foglalja le, júliustól októberig legalább három hónappal előre. Ezután foglalja a repülőjegyet vagy közútra a Tourism Regulatory Authority engedélyével rendelkező szervezőt. Narok megye 2025/26-os díjtáblája alapján a Mara rezervátum belépője felnőttenként napi **USD 100** januártól júniusig és USD 200 júliustól decemberig. Az útmutatóban kalkulált közös közúti túra, két marai éjszaka az Enchoro Wildlife Campben a rezervátum belépőivel, 2027 januárjában és februárjában két utas esetén fejenként **USD 515**.",
+ "answer": "Első szafarira szánjon **három éjszakát a Maasai Marában**, sátortáborban a Talek kapu mellett vagy magánrezervátumban, például Mara Northban. Az elefántokért tegyen hozzá **két éjszakát Amboseliben**, a parkok körüli éjszakákat Nairobiban töltve. Először a marai tábort foglalja le, júliustól októberig legalább három hónappal előre. Ezután foglalja le a repülőjegyet, vagy közúti utazáshoz egy, a Tourism Regulatory Authority engedélyével rendelkező szervezőt. Narok megye 2025/26-os díjtáblája alapján a Mara rezervátum belépője felnőttenként napi **USD 100** januártól júniusig és USD 200 júliustól decemberig. Az útmutatóban kalkulált közös közúti túra, két marai éjszaka az Enchoro Wildlife Campben a rezervátum belépőivel, 2027 januárjában és februárjában két utas esetén fejenként **USD 515**.",
  "duration": "Három éjszaka a Marában, öt éjszaka a Marára és Amboselire",
  "base": "Tábor mindkét parkban vagy azok mellett, nairobi éjszakákkal a parkok előtt, között és után",
  "season": "Júliustól októberig a Marában főszezon van, ekkor a legdrágább. Januártól júniusig olcsóbb, áprilisban és májusban esnek a hosszú esők.",
@@ -71,7 +71,7 @@
   {
    "title": "A Mara rezervátum vagy magánrezervátum",
    "paragraphs": [
-    "A rezervátum közterület napi belépővel, ahol minden engedéllyel rendelkező szervező közlekedhet. A körülötte lévő magánrezervátumok maszáj földtulajdonosoktól bérelt területek. A táborok éjszakánként magánrezervátumi díjat szednek a közrezervátum belépője helyett. A naboishói Hemingways Ol Seki 2026-ban USD 130-at kér felnőttenként és USD 65-öt gyermekenként, a Mara North-i Kicheche 2027-ben USD 150-et és USD 75-öt.",
+    "A rezervátum állami terület napi belépővel, ahol minden engedéllyel rendelkező szervező közlekedhet. A körülötte lévő magánrezervátumok maszáj földtulajdonosoktól bérelt területek. A táborok éjszakánként magánrezervátumi díjat szednek a közrezervátum belépője helyett. A naboishói Hemingways Ol Seki 2026-ban USD 130-at kér felnőttenként és USD 65-öt gyermekenként, a Mara North-i Kicheche 2027-ben USD 150-et és USD 75-öt.",
     "A magasabb ár több teret ad. A Mara North megfigyelésenként legfeljebb öt járművet enged, a többieket 100 méter távolságban várakozásra kéri, járművenként 10 percet ad és 40 km/h sebességhatárt szab.",
     "Gyakori választás két éjszaka magánrezervátumban és egy teljes nap a közrezervátumban a folyó miatt. A magánrezervátumi tábor ugyanis az Ön által választott napon behajthat a közrezervátumba. Arra a napra a közrezervátum belépője hozzáadódik."
    ]
@@ -127,7 +127,7 @@
   },
   {
    "q": "Mennyibe kerül egy hét szafari?",
-   "a": "Három marai, két amboseli és három nairobi éjszaka 2027 januárjában vagy februárjában közös szobában két fő esetén körülbelül USD 3050 fejenként, ha a Marába repül, vagy mintegy USD 1770 fejenként közös közúti túrákkal és két marai éjszakával. A belépők, étkezések, borravalók és 10% tartalék benne vannak. A nemzetközi repülőjegy külön fizetendő."
+   "a": "Három marai, két amboseli és három nairobi éjszaka 2027 januárjában vagy februárjában egy szobában osztozó két fő esetén körülbelül USD 3050 fejenként, ha a Marába repül, vagy mintegy USD 1770 fejenként közös közúti túrákkal és két marai éjszakával. A belépők, étkezések, borravalók és 10% tartalék benne vannak. A nemzetközi repülőjegy külön fizetendő."
   },
   {
    "q": "Megéri a közös szafari?",
@@ -323,7 +323,7 @@
   },
   {
    "label": "France Diplomatie · Kenya, sécurité",
-   "supports": "Kijárási tilalom 18:00 és 06:00 között Turkana, West Pokot, Elgeyo-Marakwet, Baringo, Laikipia és Samburu megyék egyes részein, ahol korlátozni kell az utazást. Isiolo megye távoli részei ellenjavalltak, kivéve kényszerítő okból. A településeken kívüli éjszakai vezetést nagyon határozottan ellenzik."
+   "supports": "Kijárási tilalom 18:00 és 06:00 között Turkana, West Pokot, Elgeyo-Marakwet, Baringo, Laikipia és Samburu megyék egyes részein, ahol korlátozni kell az utazást. Isiolo megye távoli részeire kényszerítő ok nélkül nem javasolt az utazás. A településeken kívüli éjszakai vezetést nagyon határozottan ellenzik."
   },
   {
    "label": "Saruni Basecamp · Basecamp Maasai Mara",
