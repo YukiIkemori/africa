@@ -14,8 +14,9 @@
 | it | translated | 20 | ERROR 0, WARNING 29 | 0 / 0 / 27 |
 | es | translated | 20 | ERROR 0, WARNING 31 | 0 / 0 / 7 |
 | sv | translated | 20 | ERROR 0, WARNING 18 | 0 / 0 / 11 |
+| nl | translated | 20 | ERROR 0, WARNING 19 | 0 / 0 / 19 |
 
-Next language: `nl`. Remaining after Dutch: `da no fi pl pt cs hu ro`.
+Next language: `da`. Remaining after Danish: `no fi pl pt cs hu ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -47,6 +48,8 @@ Spanish `country.json` description is 164 characters. `translation_numbers.py` f
 Spanish check warnings: 11 original English source titles, four literal date query parameters and the proper restaurant names in the food table, as in Italian. Ten uses of `IVA` are read as Roman `IV` in the same three guides as Italian. Two uses of `VIH` in `health-and-safety-namibia` have the same detection as French. The remaining three are the repeated year in the Camp Kipwe date ranges in `damaraland` `sources[10].supports` and `where-to-stay-namibia` `sources[16].supports`, and the two uses of 4 in `sossusvlei` `sources[3].supports` for the hike range and the separate 4-day price.
 
 Swedish `country.json` description is 160 characters. The sole number-format flag is the same literal OSRM path. The 11 other-language candidates are ten retained English titles and the Swedish land-border table in `entry-namibia`, flagged as Finnish. The five-language duplicate count is 0. The 18 check warnings are 12 original source titles, four literal date query parameters, the proper restaurant names in the food table, and `where-to-stay-namibia` `sources[16].supports`, which repeats 2027 across the Camp Kipwe date ranges.
+
+Dutch `country.json` description is 166 characters. `translation_numbers.py` flags the same literal OSRM path and the contract clause number `6.7` in `first-trip-namibia` `sources[1].supports`. Both retain their literal syntax. The 19 other-language candidates are original English source titles and Dutch strings falsely detected as another language, including the `entry-namibia` land-border table and weather, route and price wording. The six-language duplicate count is 0. The 19 check warnings are the same 18 as German plus `where-to-stay-namibia` `sources[16].supports`, which repeats 2027 across the Camp Kipwe date ranges.
 
 ### English points for the pre-publication review
 

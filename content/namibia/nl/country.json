@@ -1,0 +1,48 @@
+{
+ "title": "Namibië met de auto: gidsen voor Sossusvlei, Swakopmund en Etosha",
+ "description": "Plan een autorondreis van Windhoek naar de duinen van Sossusvlei, Swakopmund en Etosha. Met gidsen over inreis, autohuur, parkentree, kosten, seizoenen en veiligheid.",
+ "heading": "Namibië",
+ "intro": "De meeste eerste reizen door Namibië zijn rondreizen met de auto. Vanuit Windhoek loopt een lus van ongeveer 1.750 km zuidwestwaarts naar de rode duinen van Sossusvlei, westwaarts naar het koele Swakopmund aan de Atlantische Oceaan en noordwaarts naar de drinkplaatsen van Etosha, grotendeels over grind. Tien dagen is voor deze rondreis doorgaans het minimum. Met twee weken kun je de rotsgravures en woestijnolifanten van Damaraland toevoegen. Bepaal eerst je route en kies je auto, en boek daarna de lodges en parkkampen die bij de route passen.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek en het midden",
+   "intro": "Windhoek, de hoofdstad en plek van aankomst, met de internationale luchthaven Hosea Kutako (WDH) ongeveer 40 km naar het oosten en de autoverhuurlocaties."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei en het zuiden",
+   "intro": "De rode duinen en witte kleivlaktes van Sossusvlei en Deadvlei in het Namib-Naukluftpark en de Fish River Canyon in het uiterste zuiden."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund en de kust",
+   "intro": "De straten uit de Duitse koloniale tijd en de woestijnactiviteiten van Swakopmund, de lagune van Walvisbaai met flamingo’s en zeeberen en de Skelettenkust in het noorden."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha en Damaraland",
+   "intro": "De zoutpan en de verlichte drinkplaatsen van Etosha, de rotsgravures van Twyfelfontein en de woestijnolifanten van Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Welke plaatsen kun je combineren?",
+   "description": "Kies uit de duinen van de Namib, de kust bij Swakopmund en de wilde dieren van Etosha, met de verblijfplaats en de rit die elke bestemming vraagt."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Wat je vóór het boeken uitzoekt",
+   "description": "Regel je visum en huurauto, zoek uit hoe je betaalt en in welk seizoen je wilt gaan, en lees over veilig rijden op grind en de kosten van tien dagen voor twee personen."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Routes",
+   "title": "Volg de route van nacht tot nacht",
+   "description": "Tien dagen op de klassieke autorondreis, of veertien met Damaraland en beide kanten van Etosha."
+  }
+ ]
+}
