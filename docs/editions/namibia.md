@@ -21,8 +21,9 @@
 | pl | translated | 20 | ERROR 0, WARNING 25 | 0 / 6 / 7 |
 | pt | translated | 20 | ERROR 0, WARNING 25 | 0 / 0 / 11 |
 | cs | translated | 20 | ERROR 0, WARNING 49 | 0 / 0 / 9 |
+| hu | translated | 20 | ERROR 0, WARNING 26 | 0 / 511 / 8 |
 
-Next language: `hu`. Remaining after Hungarian: `ro`.
+Next language: `ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -68,6 +69,8 @@ Polish `country.json` description is 158 characters. The two number candidates a
 European Portuguese `country.json` description is 149 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of 11 other-language candidates, eight are original English source titles and three are Portuguese text in `money-namibia`. The cross-language duplicate count is 0. The 25 check warnings include the 15 recorded for Norwegian, four repeated 2027 anchors in `damaraland` and `festivals-and-events-namibia`, four possible Roman numeral readings of `IVA` in `damaraland` and `fish-river-canyon`, the use of the Roman ordinal for the early 1900s (`século XX`), and one limitation in `fish-river-canyon` preserved as `inacessível a partir de Hobas`.
 
 Czech `country.json` description is 151 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of nine other-language candidates, eight are original English source titles and one is a Czech note about the Swakopmund menu. The cross-language duplicate count is 0. The 49 check warnings comprise 29 limitations or negations (including two original titles, the name `Commando No 1`, and intact Czech restrictions that the checker misses), 12 number warnings (four date query parameters, four repeated year anchors and four decade or century expressions), and eight English-word warnings for original titles or the restaurant names.
+
+Hungarian `country.json` description is 145 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. The 511 register candidates were checked: most contain `NAD` or `majd`, and the others are names, nouns, adjectives or third-person verbs that happen to end in a flagged pattern. All eight other-language candidates are original English source titles. The cross-language duplicate count is 0. The 26 check warnings comprise the 15 recorded for Norwegian, eight repeated 2027 anchors, two numeric month forms (May in `money-namibia` and October in `swakopmund`), and one preserved restriction, `Az egyetlen szállás`, in `fish-river-canyon`.
 
 ### English points for the pre-publication review
 
