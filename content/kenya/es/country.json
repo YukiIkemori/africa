@@ -1,0 +1,53 @@
+{
+ "title": "Guías de Kenia: Masái Mara, Amboseli, Nairobi y la costa",
+ "description": "Prepara un safari en Masái Mara, Amboseli o Laikipia y añade Diani o Watamu en la costa. Infórmate sobre la eTA, las entradas, los gastos y las temporadas.",
+ "heading": "Kenia",
+ "intro": "Un primer viaje a Kenia suele empezar en Nairobi y seguir hacia los pastizales de Masái Mara, donde el día arranca con un safari antes del amanecer. Amboseli ofrece elefantes al pie del Kilimanjaro, mientras que Laikipia y Samburu te llevan a un norte más seco. Con un vuelo corto hacia el este pasas de la sabana al océano Índico, en Diani o Watamu. Elige primero los parques y ajusta después la temporada, los vuelos y las noches a ese plan.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "La capital y puerta de entrada al país tiene un parque nacional en las afueras, el orfanato de elefantes y el Giraffe Centre. Del aeropuerto Wilson salen los vuelos para los safaris."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Masái Mara y el valle del Rift",
+   "intro": "Las llanuras abiertas y las reservas privadas de Masái Mara, el lago de agua dulce de Naivasha y las rutas a pie por la garganta de Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Pantanos, llanuras polvorientas y grandes manadas de elefantes al pie del Kilimanjaro, cerca de la frontera con Tanzania."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta y Samburu",
+   "intro": "Reservas privadas en la meseta de Laikipia, al pie del monte Kenia, y reservas del árido norte a orillas del río Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "La costa",
+   "intro": "Playas de arena blanca, arrecifes de coral y cocina suajili en Diani, al sur de Mombasa, y en Watamu, al sur de Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Qué parques y playas combinar",
+   "description": "Elige entre el Mara, Amboseli, Laikipia y Samburu y decide si quieres pasar unas noches en la costa al final del viaje."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Qué debes saber antes de reservar",
+   "description": "Infórmate sobre la eTA, las entradas a los parques, las lluvias, cómo moverte y cuánto cuesta un viaje para dos con safari y playa."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Sigue la ruta noche a noche",
+   "description": "Siete días de safari desde Nairobi o diez días con tres noches en la playa de Diani."
+  }
+ ]
+}

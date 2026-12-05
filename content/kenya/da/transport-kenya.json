@@ -1,0 +1,348 @@
+{
+ "lang": "da",
+ "source": "transport-kenya",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Transport i Kenya",
+ "province": "Nairobi",
+ "title": "Transport i Kenya: safarifly, SGR-toget og transport ad landevejen",
+ "description": "Flyv fra Wilson til Mara og kysten, tag Madaraka Express til Mombasa fra KES 1.500, og find de bilture og taxaer, det er værd at bestille.",
+ "searchIntent": "Vælg mellem safarifly fra Wilson Airport, fly til Diani og Malindi, Madaraka Express-toget fra Nairobi til Mombasa, kørsel ad landevejen, matatu-minibusser og taxaer i Kenya. Se rejsetider, priser og bagageregler.",
+ "intro": "Kenya er større, og turene ad landevejen tager længere tid, end kortet antyder. Med et morgenfly står du på en landingsbane i Mara efter cirka en time. Turen til samme reservat ad landevejen tager det meste af en dag, og toget mod kysten bruger omkring seks timer på at krydse Tsavos sletter. Vælg transport til hver etape, og bestil først den billet, der betyder mest: flyet med det lille propelfly i højsæsonen og toget, så snart datoerne ligger fast.",
+ "answer": "Flyv til parkerne, tag toget til kysten, og brug landevejen til kørsel i dagslys med en chaufførguide med tilladelse. Safariflyene afgår fra Wilson Airport, ikke fra Jomo Kenyatta International Airport (JKIA), hvor langdistanceflyene lander. Der er omkring 17 km mellem de to, så sæt tid af til køreturen, myldretiden og indtjekning 60 minutter inden afgang. Mombasa Air Safari flyver fra Wilson til Mara på cirka en time for **USD 200 plus et tillæg på USD 20** for en enkeltbillet, med 15 kg pr. passager i bløde tasker. Madaraka Express fra Nairobi til Mombasa koster **KES 1.500** på Economy for en enkeltbillet. Bestil op til 60 dage i forvejen, og betal med M-Pesa.",
+ "duration": "Fly fra 35 minutter til 2 timer og 15 minutter, tog fra 5 timer og 18 minutter til 6 timer og 10 minutter, kørsel til Mara cirka 5,5 til 6 timer",
+ "base": "Nairobi: Wilson Airport til parkerne, Nairobi Terminus til kysten",
+ "season": "Hele året. Den lange regntid fra marts til maj (mest regn i april, dog i maj ved kysten) og den korte regntid fra oktober kan gøre veje i parker og mindre veje ufremkommelige. Flytiderne nedenfor gælder til og med 31. december 2026.",
+ "keywords": [
+  "transport i Kenya",
+  "Madaraka Express Nairobi Mombasa",
+  "safarifly Wilson Airport",
+  "fly fra Nairobi til Diani",
+  "transport fra Nairobi til Maasai Mara",
+  "Mombasa til Diani via Dongo Kundu-omfartsvejen"
+ ],
+ "sections": [
+  {
+   "title": "Hvilken transport passer til hvilken strækning?",
+   "paragraphs": [
+    "De fleste rejser består af tre etaper: fra Nairobi til parkerne, safariture i parkerne med en chaufførguide og tog eller fly til kysten. Tabellen viser mulighederne på de strækninger, der bliver spurgt mest til.",
+    "| Rute og transport | Rejsetid | Pris for en enkeltbillet | Hvem passer det til? |\n|---|---|---|---|\n| Fra Wilson til Mara med rutefly | 30 til 45 minutter til den første landingsbane med AirKenya; cirka 1 time med Mombasa Air Safari og Safarilink | USD 200 plus et tillæg på USD 20 med Mombasa Air Safari; USD 260 før afgifter med Safarilink | Dig, der har få dage til rådighed |\n| Fra Nairobi til Mara ad landevejen med chaufførguide | Cirka 225 km til Sekenani Gate; cirka 5,5 til 6 timer med stop | Masai Mara Travel opgiver USD 250 til 275 pr. dag pr. 4x4 Land Cruiser eller USD 80 pr. person pr. dag, når to deler en safariminibus | Dig, der vil se Rift Valley undervejs |\n| Fra Nairobi til Amboseli | 35 minutter med fly; 1 time og 27 minutter med tog til Emali, derfra cirka 90 km med lodgens bil (regn med cirka 2 timer og 30 minutter); cirka 215 km ad landevejen, fire timer eller mere | USD 190 plus USD 20 med fly; KES 390 på Economy til Emali | Toget giver en billig start med udsigt; flyet giver mest tid i parken |\n| Fra Nairobi til Nanyuki, til Ol Pejeta | 1 til 1,5 timer med fly afhængigt af stop; cirka 195 km ad landevejen til Nanyuki, regn med cirka 3 timer, og cirka 220 km til Ol Pejeta, 4 til 4,5 timer; fredagstog fra Nairobi Central fra 09:00 til 16:49 | USD 205 før afgifter med Safarilink; KES 400 på Economy eller KES 1.000 på First Class med tog | Ophold i Laikipia; toget passer til en weekend |\n| Fra Nairobi til Samburu | Cirka 1 til 1,5 timer med fly afhængigt af stop; cirka 298 km ad landevejen via Nanyuki og Isiolo, regn med 5 til 6 timer | USD 289 før afgifter med Safarilink (USD 473 tur-retur) | De nordlige reservater; landevejen passer til en rejse, der også omfatter Laikipia |\n| Fra Nairobi til Naivashasøen | Cirka 87 km ad landevejen; regn med cirka 2 timer og 30 minutter fra det centrale Nairobi | Bil via din lodge eller rejsearrangør | En første eller sidste overnatning nær Nairobi |\n| Fra Naivashasøen til Mara | Cirka 211 km ad landevejen til Sekenani Gate; regn med cirka 5 timer med stop | Bil med din rejsearrangør | Safari ad landevejen med både søen og reservatet |\n| Fra Nairobi til Mombasa med Madaraka Express | 5 timer og 30 minutter til 6 timer | KES 1.500 på Economy, KES 4.500 på First Class, KES 12.000 på Premium | Dig, der har en dag til rejsen |\n| Fra Mombasa til Nairobi med Madaraka Express | 5 timer og 18 minutter til 6 timer og 10 minutter | KES 1.500 på Economy, KES 4.500 på First Class, KES 12.000 på Premium | Det samme, mod nord |\n| Fra JKIA til Mombasa med Jambojet eller Kenya Airways | Cirka 1 time og 10 minutter, flere fly om dagen | Typisk USD 62 til 95 på prissammenligningssiden KAYAK | Rene kystrejser med fly ind og ud af JKIA |\n| Fra Mombasa Terminus til Diani med bil | Cirka 40 til 43 km via Dongo Kundu-omfartsvejen; regn med cirka 1 time og 30 minutter | Fra USD 50 pr. bil (Airports Taxi Transfers) | Togrejsende på vej sydpå |\n| Fra Wilson til Diani (Ukunda) med Safarilink | 1 time og 10 minutter til 1 time og 15 minutter; dagligt 09:45 og 14:00 samt 15:45 fire dage om ugen i højsæsonerne | USD 215 før afgifter (USD 350 tur-retur) | Strandophold med få ekstra dage |\n| Fra Wilson til Malindi, til Watamu, med Safarilink | 1 time og 15 minutter, dagligt | USD 215 før afgifter (USD 350 tur-retur) | Ophold i Watamu |\n| Fra Mara til kysten uden om Nairobi | 2 timer og 15 minutter med Mombasa Air Safari, dagligt; 1 time og 50 minutter med Safarilink i højsæsonen | USD 420 plus et tillæg på USD 35 (Mombasa Air Safari); USD 435 før afgifter (Safarilink) | Safari efterfulgt af strand |",
+    "Som tommelfingerregel kan du flyve, når strækningen ellers koster en feriedag, tage toget, når turen kan være en del af ferien, og gemme landevejen til de korte etaper og landskaber, du har lyst til at se."
+   ]
+  },
+  {
+   "title": "Safarifly fra Wilson Airport",
+   "paragraphs": [
+    "Wilson Airport er Nairobis anden lufthavn, en flyveplads med små propelfly indrettet til flyvninger til parkerne og kysten. Den ligger for sig selv, adskilt fra Jomo Kenyatta International Airport (JKIA), hvor langdistanceflyene lander. Der er rundt regnet 17 km ad landevejen mellem dem, cirka 27 minutter i let trafik. Airports Taxi Transfers tilbyder en privat bil mellem dem for cirka USD 25 pr. køretøj. Der er særdeles tæt trafik på Mombasa Road i myldretiden, og en sikkerhedskontrol af køretøjer uden for JKIA tager også tid. Skal du videre samme dag, skal du lægge køreturen, trafikken og de 60 minutter til indtjekning i Wilson til den tid, det tager at komme gennem ankomstområdet.",
+    "Selve flyveturen er en del af safarien. Det typiske fly er et enmotoret turbopropfly som Cessna Grand Caravan, der har plads til op til 13 bag store vinduer, ikke har kabinepersonale og er bygget til at lande på korte baner ude i naturen. Et fly til Mara sætter gæster af og samler andre op på flere landingsbaner, op til fire på én tur, så du lander måske som andet eller tredje stop. Hvis transport mellem lejren og landingsbanen er med i lejrens pris, møder dens chaufførguide dig ved flyet.",
+    "Tre flyselskaber flyver fra Wilson til parkerne ifølge deres fartplaner for 2026, der gælder til og med 31. december 2026. AirKenya har egen terminal i Wilson og når den første landingsbane i Mara hurtigst. Mombasa Air Safari har den laveste offentliggjorte pris til Mara. Safarilink flyver til flest steder, blandt andet Samburu og kysten.",
+    "| Flyselskab | Rute | Afgange og flyvetid | Enkeltbillet | Bagage |\n|---|---|---|---|---|\n| AirKenya | Wilson–Maasai Mara | 07:30, 10:30, 14:15; første landingsbane efter 30 til 45 minutter; retur 08:05, 11:15, 15:10 | Pris ved bestilling | 15 kg i bløde tasker inklusive håndbagage |\n| AirKenya | Wilson–Amboseli | 07:30, landing 08:05 | Pris ved bestilling | 15 kg i bløde tasker |\n| AirKenya | Wilson–Nanyuki, Lewa Downs, Loisaba, Meru, Samburu | 09:45, oplyst landing 10:45 på hver bane | Pris ved bestilling | 15 kg i bløde tasker |\n| Mombasa Air Safari | Wilson–Maasai Mara | 10:00 og 14:15, cirka 1 time; retur 11:15 og 15:30 | USD 200 plus USD 20 i tillæg (tur-retur USD 370 plus 40) | 15 kg i bløde tasker inklusive håndbagage og kameraer |\n| Mombasa Air Safari | Wilson–Amboseli | 07:30, landing 08:05 | USD 190 plus USD 20 (tur-retur USD 340 plus 40) | 15 kg i bløde tasker |\n| Safarilink | Wilson–Maasai Mara | 07:15, 10:00, 14:15, cirka 1 time | USD 260 før afgifter (tur-retur USD 425) | 15 kg i bløde tasker inklusive håndbagage |\n| Safarilink | Wilson–Amboseli | 07:15 samt 14:00 i højsæsonerne | USD 205 før afgifter | 15 kg i bløde tasker |\n| Safarilink | Wilson–Samburu | 08:00 og 10:20 samt 13:30 i højsæsonerne; cirka 1 til 1,5 timer med stop | USD 289 før afgifter (tur-retur USD 473) | 15 kg i bløde tasker |",
+    "AirKenya flyver til ni landingsbaner i Mara, blandt andet Olkiombo, Musiara, Keekorok, Mara North og Mara Serena. Flyene tilbage til Wilson lander kl. 09:35, 13:00 og 16:30. De oplyste tider gælder første landingsbane, så senere stop på en rute med flere landinger nås senere. AirKenya skal have mindst to passagerer pr. landingsbane for at gennemføre en afgang. Safarilink kræver to og dog fire på fly til Amboseli og mod nord samt på afgangene kl. 07:15 og 14:15 til Mara. Safarilink lægger afgifter til ved bestilling, sælger billetter uden refusion og tager tre fjerdedele af voksenprisen for børn fra 2 til 11 år. Selskabet flyver også til Nanyuki for USD 205 samt til Lewa Downs, Loisaba, Naivasha og Tsavo West.",
+    "Pak i en blød taske. Alle tre selskaber tillader **15 kg** pr. passager på safariruterne i bløde tasker inklusive håndbagage og kameraer. Safarilink hæver grænsen til 20 kg på kystruterne. Som rettesnor må en taske højst måle cirka 60 gange 45 gange 30 cm. Overvægt kommer kun med, hvis der er plads i flyet. AirKenya tager USD 5 pr. kilo, Safarilink sælger ekstra vægt på forhånd i portioner på 10, 20 eller 30 kg, og begge sælger et helt fragtsæde til op til 75 kg ekstra. Lad den hårde kuffert stå på hotellet i Nairobi. AirKenya opbevarer også bagage gratis for passagerer med returbillet."
+   ]
+  },
+  {
+   "title": "Fly til kysten: Diani, Malindi og Mombasa",
+   "paragraphs": [
+    "Safarilink flyver hver dag fra Wilson til landingsbanen i Ukunda, også kaldet Diani Beach Airport. På fartplanen for 2026, der gælder til og med 31. december 2026, lander afgangene fra Wilson kl. 09:45 og 14:00 dagligt kl. 10:55 og 15:15. Flyene tilbage afgår dagligt fra Ukunda kl. 11:25 (landing i Wilson kl. 12:35) og 15:45 (landing kl. 17:00). I højsæsonerne (1. januar til 31. marts, 16. juni til 31. oktober og fra 16. december) kommer der et fly tilbage kl. 14:00 (landing kl. 15:10) samt en afgang fra Wilson kl. 15:45 og et fly tilbage kl. 17:30 om mandagen, torsdagen, fredagen og søndagen. Prisen er USD 215 for en enkeltbillet eller USD 350 tur-retur før afgifter, ens hele året. Bagagegrænsen ved kysten er 20 kg. Landingsbanen ligger lige inde i landet fra Diani Beach, cirka 3 km ad vej fra strandhotellerne.",
+    "Skal du til Watamu, flyver Safarilink dagligt til Malindi med afgang fra Wilson kl. 14:00 og landing kl. 15:15. Flyet tilbage afgår fra Malindi kl. 18:00 og lander i Wilson kl. 19:15. Imellem de to ture flyver flyet kort videre til Lamu og tilbage. En enkeltbillet koster USD 215 før afgifter. Selskabet flyver også til Mombasa fra Wilson kl. 06:45 og 14:00 til samme pris.",
+    "Rejser du ind og ud af JKIA, kan du komme til kysten uden at skifte til Wilson. Jambojet og Kenya Airways flyver flere gange om dagen fra JKIA til Mombasa på cirka 1 time og 10 minutter. Enkeltbilletter koster typisk USD 62 til 95 på prissammenligningssiden KAYAK. Jambojet og Skyward flyver fra JKIA til Malindi, Skyward hver dag kl. 09:45. Selskaberne lægger deres egne tider og priser på deres bookingsider, så tjek begge dele, når du bestiller.",
+    "Mombasa Air Safari forbinder parkerne med kysten uden at flyve tilbage til Nairobi. Et dagligt fly afgår fra Mara kl. 11:30 og når kysten (Mombasa, Diani eller Malindi) kl. 13:45, for USD 420 plus et tillæg på USD 35 for en enkeltbillet. Fra Amboseli til kysten koster det USD 295 plus USD 20 med afgang kl. 12:45. Der flyves til Malindi, når mindst fire passagerer bestiller. I højsæsonen flyver Safarilink fra Mara til Diani eller Mombasa kl. 11:00 med landing kl. 12:50 til USD 435 før afgifter. Mombasa Air Safari flyver også den korte strækning fra Mombasa til Ukunda med afgang kl. 07:30 og landing kl. 07:45 for USD 35 plus USD 5 for en enkeltbillet."
+   ]
+  },
+  {
+   "title": "Med Madaraka Express til Mombasa",
+   "paragraphs": [
+    "Madaraka Express er Kenya Railways' normalsporede tog mellem Nairobi Terminus og Mombasa Terminus. På dagafgangene er togturen en del af ferien. Banen går gennem Tsavo National Park omkring Mtito Andei og Voi. På Inter-County fra Nairobi kl. 08:00 kører du den strækning mellem 10:50 og 12:02 i fuldt dagslys. Du ser åbent kratland udenfor og, hvis du er heldig, vilde dyr fra vinduet, så bliv på din plads ved ruden. Express kl. 15:00 når Voi sent på dagen kl. 18:48, og Night Train kl. 22:00 krydser Tsavo i mørke.",
+    "Alle tre klasser er med på samme tog. Economy har godt ventilerede vogne med nummererede pladser, og forplejningspersonale kommer igennem vognene med mad og drikke til salg. First Class har bredere sæder, mere benplads, en roligere vogn og fri adgang til spisevognen, hvor du betaler for det, du spiser. Premium er en stille salonvogn med brede, tykt polstrede sæder, der kan lænes tilbage, wi-fi og et måltid med i prisen. Du får morgenmad på Inter-County og et fuldt måltid på eftermiddags- og nattoget.",
+    "| Tog | Afgang Nairobi | Ankomst Mombasa | Afgang Mombasa | Ankomst Nairobi | Stop |\n|---|---|---|---|---|---|\n| Inter-County | 08:00 | 14:00 | 08:00 | 14:10 | Athi River, Emali, Kibwezi, Mtito Andei, Voi, Miasenyi, Mariakani |\n| Express | 15:00 | 20:30 | 15:00 | 20:18 | Kun Voi |\n| Night Train | 22:00 | 03:55 | 22:00 | 03:55 | Kun Voi |",
+    "Fra Nairobi tager Inter-County 6 timer, Express 5 timer og 30 minutter og Night Train 5 timer og 55 minutter. Mod Nairobi går Express hurtigere med 5 timer og 18 minutter, Night Train tager igen 5 timer og 55 minutter, og Inter-County kl. 08:00 tager 6 timer og 10 minutter. Fra Nairobi når Inter-County Emali kl. 09:27 og Voi kl. 12:02. Fra Mombasa når det Voi kl. 09:49. Night Train ankommer til Mombasa Terminus ved Miritini kl. 03:55, cirka 11 km fra øen. Bestil en bil hos dit hotel til at hente dig. Skal du videre til Diani eller Watamu, så vent med at køre, til det er lyst, da Frankrig fraråder meget kraftigt at køre om natten uden for byerne.",
+    "Priser for enkeltbilletter fra Nairobi:",
+    "| Til | Economy | First Class | Premium |\n|---|---|---|---|\n| Mombasa | KES 1.500 (tur-retur KES 3.000) | KES 4.500 (tur-retur KES 9.000) | KES 12.000 (tur-retur KES 20.000) |\n| Voi, det sædvanlige stop til Tsavo | KES 1.050 | KES 3.200 | KES 8.540 |\n| Mtito Andei | KES 740 | KES 2.240 | KES 5.980 |\n| Emali, stoppet til Amboseli | KES 390 | KES 1.190 | KES 3.180 |",
+    "Børn fra 3 til 11 år betaler halv pris, fra 12 år betaler du fuld pris, og børn under 3 rejser gratis uden eget sæde. Jernbaneselskabet udgiver en komplet prisoversigt mellem alle stationspar. Kæledyr er ikke tilladt."
+   ]
+  },
+  {
+   "title": "Togbilletter, Emali til Amboseli og banen til Nanyuki",
+   "paragraphs": [
+    "Billetterne sælges på Kenya Railways' bookingside, ved at taste *639# på en Safaricom-forbindelse eller ved skranken på alle Madaraka Express-stationer op til 60 dage før afgang. Online og via USSD betaler du med M-Pesa. Kenya Railways skriver i sine ofte stillede spørgsmål, at kort ikke accepteres, mens bookingsiden nævner en betalingsterminal ved stationsskrankerne. Regn derfor ikke med at kunne bruge kort. Har du ikke et Safaricom-simkort, der er registreret til M-Pesa, kan du følge [guiden til penge og betaling](kenya/money-kenya) og få det på plads. Hver billet udstedes til én navngiven passager og kan ikke overdrages. Medbring det originale pas, du bestilte med, for ved ombordstigning skal du vise originalen og billetten.",
+    "Vær på stationen 60 minutter før afgang. Du skal først igennem sikkerhedskontrollen, og adgangen til perronen lukker 10 minutter før toget afgår. Hver passager må medbringe op til 30 kg bagage på højst 1 gange 1 gange 1 meter med navneskilt. Ved afbestilling mister du 30 % af prisen, og en datoændring koster 10 %. Begge dele skal ske mindst 48 timer før afgang. På Economy og First Class sker det ved en stationsskranke med det originale id, på Premium online. En billet kan kun ombookes én gang, og en ombooket billet kan ikke afbestilles. Hold dine værdier på dig i toget og på perronen, og tag dem med, når du forlader dit sæde.",
+    "Nairobi Terminus ligger i Syokimau i byens sydlige udkant, under 10 km ad vej fra terminalerne i Jomo Kenyatta International Airport og cirka 16 km fra centrum. Mombasa Terminus ligger ved Miritini på fastlandet, cirka 11 km fra Mombasaøen. Et forbindelsestog kører fra Nairobi Central Station kl. 06:40, 12:50 og 20:10, og et pendlertog fra Mombasa Railway Station kl. 06:25, 12:35 og 19:20. På det sidste stykke med bagagen er det nemmere med en taxa bestilt af hotellet eller via en app.",
+    "Inter-County er også toget til Amboseli. Det standser i Emali kl. 09:27, halvanden time efter afgang fra Nairobi. På tilbagevejen standser Inter-County fra Mombasa i Emali kl. 12:36 og når Nairobi kl. 14:10. Ol Tukai Lodge inde i parken sælger en togpakke for 2026 med transport begge veje mellem Emali station og lodgen, cirka 90 km (regn med cirka 2 timer og 30 minutter), helpension og én safaritur om dagen ved mindst to nætter. Prisen regner med fire gæster, så spørg lodgen om en pris for to, hvis du rejser med en ledsager. Entré til parken kommer oveni. Afhentning på stationen er med i pakken. Gæster på andre lodges i Amboseli bestiller bil via deres lodge eller rejsearrangør på samme strækning. [Guiden til Amboseli](kenya/amboseli) sammenligner prisen for denne rute med flyveturen.",
+    "På den gamle metersporede bane kører Kenya Railways Nanyuki Safari Train fra Nairobi Central Station, ikke fra Madaraka Express' endestation i Syokimau. Toget kører fredag kl. 09:00 og når Nanyuki kl. 16:49. Tilbage afgår det søndag kl. 09:00 og når Nairobi kl. 16:46. Banen til Nanyuki stod færdig i 1931 og stiger gennem Thika, Murang'a, Karatina og Naro Moru til byen, som er udgangspunktet for Ol Pejeta Conservancy. Reservatets indgang ligger cirka 23 km videre ad vej. På Kenya Railways' køreplan og prisliste fra marts 2025 koster Nairobi til Nanyuki KES 400 på Economy og KES 1.000 på First Class. Børn betaler halv pris eller rejser gratis efter samme regler som på Madaraka Express. [Guiden til Laikipia](kenya/laikipia-and-ol-pejeta) gennemgår reservatet og weekendens togafgange."
+   ]
+  },
+  {
+   "title": "Kørsel ad landevejen, 4x4 og kør selv",
+   "paragraphs": [
+    "Kørsel ad landevejen passer til korte ture mellem ankomststed og lejr. Vejen til Mara er den lange tur, cirka 143 km til Narok og cirka 225 km til Sekenani Gate, med asfalt hele vejen gennem Rift Valley. Masai Mara Travel regner med cirka 5,5 til 6 timer til portene på Narok-siden med en tank- og toiletpause i Narok. Amboseli ligger cirka 215 km fra Nairobi, fire timer eller mere på overvejende asfalteret vej. Nanyuki ligger cirka 195 km væk, cirka 2 timer og 30 minutter i fri trafik, så regn med cirka 3 timer. Indgangen til Ol Pejeta ligger cirka 23 km forbi byen, og reservatet anslår hele turen til cirka 220 km og 4 til 4,5 timer. Naivashasøen er den korte tur, cirka 87 km fra Nairobi i bunden af Rift Valley, omkring 2 timer og 30 minutter med privat bil, når trafikken i Nairobi er medregnet. Busser og matatu-minibusser kører til Naivasha by, men lodgerne ved søen ligger 9 til 22 km videre langs bredden. En bil bestilt gennem din lodge eller rejsearrangør er derfor det nemme valg. Fra Naivasha er der cirka 211 km til Sekenani Gate, lidt over 3 timer i fri trafik og cirka 5 timer med stop. Det er derfor, safarier ad landevejen kombinerer søen med reservatet. Mod Samburu fortsætter vejen cirka 118 km forbi Nanyuki til Archers Post, cirka 298 km fra Nairobi via Isiolo. Det tager omkring 4 timer i fri trafik og 5 til 6 timer i praksis, altså det meste af en dag. Med fly tager det cirka 1 til 1,5 timer med stop.",
+    "På disse vejstrækninger gælder rejserådene fra det britiske Foreign, Commonwealth & Development Office, Global Affairs Canada og Frankrig. Canada beretter om væbnede angreb på besøgende, der kører mellem Nairobi og parkerne og reservaterne Amboseli, Masai Mara, Nakuru og Tsavo samt mellem Nairobi og området ved Mount Kenya og Aberdare, som vejen til Nanyuki går gennem. Storbritannien beder besøgende i vildtreservater om at bruge velrenommerede rejsearrangører, aldrig gadesælgere, og om at ankomme i dagslys. På de nordlige veje melder Frankrig om udgangsforbud fra 18:00 til 06:00 i dele af Laikipia og Samburu amter og råder til at begrænse rejser der. Canada siger, at visse områder i Isiolo amt, som vejen til Samburu krydser, er usikre. Bliv i turistområderne, og rejs ikke efter mørkets frembrud. Langdistancebusser og minibusser (matatus) er involveret i alvorlige ulykker, og kapringer og røverier af minibusser sker hyppigt. Frankrig fraråder meget kraftigt at køre om natten uden for byerne, og Canada råder til at undgå kørsel efter mørkets frembrud uden for byområder. Bestil derfor kørsel gennem en rejsearrangør med tilladelse, der kører i dagslys. Kenya holder valg den 10. august 2027 i vandringssæsonen. Frankrig råder til at holde sig væk fra forsamlinger og begrænse færdsel i berørte områder, så sæt en ekstra dag af omkring en køretur via Nairobi på det tidspunkt. Andre myndigheder bruger deres egne afgrænsninger, så læs også dine egne myndigheders rejseråd.",
+    "En bil med chaufførguide er normalt med i en safaripakke. Bestiller du kun transport, opgiver Masai Mara Travel USD 250 til 275 pr. køretøj pr. dag for en 4x4 Land Cruiser med hævetag, afhængigt af sæsonen, og USD 80 pr. person pr. dag for en safariminibus, når to deler den. Begge kan have op til syv passagerer. Derfor falder prisen pr. person, når gruppen vokser.",
+    "Du kan selv køre, men det er krævende, så de fleste besøgende bestiller en chaufførguide. Et britisk kørekort med foto gælder i tre måneder, hvorefter du også skal have et internationalt kørekort efter 1968-konventionen. Et canadisk kørekort gælder i 90 dage fra indrejse, på engelsk eller med en autoriseret oversættelse. Et internationalt kørekort accepteres sammen med det. Hovedvejene er som regel i god stand, mindre veje er dårligt vedligeholdt, og en firehjulstrækker kan være nødvendig uden for hovedvejene og i regntiden.",
+    "Tag Mombasa Road eller Nairobi Expressway fra JKIA til byen frem for den gamle Airport South Road eller Jogoo Road. Airports Taxi Transfers opgiver en privat sedan fra JKIA til det centrale Nairobi, cirka 16 km, fra USD 20 én vej til op til tre personer, inklusive afgifter og vejafgifter. Kommer du sent, er det nemmest at få hotellet til at bestille en bil."
+   ]
+  },
+  {
+   "title": "Matatus, taxaer og taxa-apps i Nairobi",
+   "paragraphs": [
+    "Matatus er private minibusser, der kører de fleste kenyanere på arbejde og mellem byerne. De er malet i stærke farver, ofte med musik og en konduktør, der råber stoppene fra døren. De kører faste ruter uden køreplan og afgår, når de er fulde. Boda-boda-motorcykeltaxaer og trehjulede tuk-tukker supplerer på korte ture. Alle tre hører til gadebilledet frem for at være transport for besøgende. Frankrig fraråder meget kraftigt boda-bodaer, Canada fraråder motorcykeltaxaer og tuk-tukker, fordi de ofte er med i ulykker, og afsnittet om vejene ovenfor beskriver advarslerne om matatus.",
+    "Bolt kører i Nairobi, og hoteller og restauranter bestiller taxaer, de kender. Pendlertog forbinder Nairobi Central Station med Syokimau til Madaraka Express. Tjek, at nummerpladen på en bil bestilt i en app svarer til den i appen, før du stiger ind, og stop ikke taxaer på gaden. Korte kidnapninger i Nairobi har nogle gange involveret chauffører fra taxaer eller kørselstjenester."
+   ]
+  },
+  {
+   "title": "Fra Mombasa til Diani og Watamu",
+   "paragraphs": [
+    "Diani ligger syd for Mombasaøen, på den anden side af Likoni-kanalen. Den gamle vej mod syd krydser kanalen med færgen, og Canada fraråder Likoni-færgen på grund af småkriminalitet, trængsel og mangelfuldt sikkerhedsudstyr. Vejen uden om vandet er Dongo Kundu-omfartsvejen, en vej syd om havnen, som åbnede for trafik i august 2024. Den går fra Miritini ved SGR-endestationen og på vej til Moi International Airport over Mwache- og Mteza-broerne (Mwache-spændet er 660 meter) til Kibundani på sydkysten. Kørsel fra toget eller lufthavnen skal derfor aldrig i kø til færgen. Fra Mombasa Terminus til Diani er der cirka 40 til 43 km ad vej.",
+    "Hoteller arrangerer kørsel fra endestationen, lufthavnen og landingsbanen i Ukunda via omfartsvejen. Airports Taxi Transfers opgiver en privat bil fra Mombasa Terminus til Diani fra USD 50 én vej. Regn med omkring 1 time og 30 minutter. Inter-County kl. 08:00 fra Nairobi kommer kl. 14:00, så du kan køre i dagslys. Til turen tilbage med tog kan du med Express kl. 15:00 køre fra Diani i dagslys, mens toget kl. 08:00 betyder afgang omkring 05:30, før daggry. Safarilinks fly til Ukunda er stadig den hurtigste løsning fra dør til dør fra Nairobi.",
+    "Watamu ligger cirka 123 km ad vej fra Mombasa Terminus, stationen hvor togrejsende ankommer, og cirka 107 km fra Mombasaøen. Malindi Airport, der har daglige fly fra både Wilson og JKIA, er den nærmeste lufthavn, cirka 21 km væk. Hotellerne i Watamu arrangerer kørsel. Et af dem tager USD 40 pr. bil til op til tre personer for én vej fra Malindi og USD 190 fra Moi International Airport. Fra Mombasa Terminus opgiver Airports Taxi Transfers en privat bil til Watamu fra USD 98 én vej. Regn med cirka 2 timer og 30 minutter. [Guiden til Diani Beach](kenya/diani-beach) og [guiden til Watamu](kenya/watamu) beskriver strandene og det, du kan bestille."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Hvor meget bagage må jeg tage med på safariflyet til Mara?",
+   "a": "15 kg pr. passager hos AirKenya, Mombasa Air Safari og Safarilink i bløde tasker inklusive håndbagage og kameraer. Safarilink tillader 20 kg på kystruterne. Overvægt kommer kun med, hvis flyet har plads."
+  },
+  {
+   "q": "Hvad koster et fly fra Nairobi til Maasai Mara?",
+   "a": "Mombasa Air Safari tager USD 200 plus et brændstoftillæg på USD 20 én vej fra Wilson eller USD 370 plus USD 40 tur-retur. Flyveturen tager cirka en time. Safarilink tager USD 260 én vej før afgifter. AirKenya når den første landingsbane i Mara på 30 til 45 minutter."
+  },
+  {
+   "q": "Hvordan kommer jeg til Samburu?",
+   "a": "Flyv fra Wilson på cirka 1 til 1,5 timer afhængigt af stop. AirKenya afgår dagligt kl. 09:45 til landingsbanerne Samburu Buffalo og Kalama, og Safarilink tager USD 289 én vej før afgifter. Ad landevejen er der cirka 298 km til Archers Post fra Nairobi via Nanyuki og Isiolo."
+  },
+  {
+   "q": "Hvor lang tid tager toget fra Nairobi til Mombasa?",
+   "a": "Fra Nairobi tager Inter-County 6 timer, Express 5 timer og 30 minutter og Night Train 5 timer og 55 minutter. Mod Nairobi tager Express 5 timer og 18 minutter og Inter-County 6 timer og 10 minutter."
+  },
+  {
+   "q": "Hvad koster Madaraka Express?",
+   "a": "Fra Nairobi til Mombasa koster en enkeltbillet KES 1.500 på Economy, KES 4.500 på First Class og KES 12.000 på Premium. Børn fra 3 til 11 år betaler halv pris."
+  },
+  {
+   "q": "Kan jeg betale togbilletten med kort?",
+   "a": "Ikke online. Online og via *639# betaler du med M-Pesa. Kenya Railways siger i sine ofte stillede spørgsmål, at kort ikke accepteres, så et Safaricom-simkort med M-Pesa er den sikre måde at betale på."
+  },
+  {
+   "q": "Hvor ligger togstationen i Nairobi?",
+   "a": "Nairobi Terminus ligger i Syokimau i byens sydlige udkant og mindre end 10 km ad vej fra terminalerne i Jomo Kenyatta International Airport."
+  },
+  {
+   "q": "Hvordan kommer jeg fra Nairobi til Diani?",
+   "a": "Flyv med Safarilink fra Wilson til Ukunda dagligt kl. 09:45 og 14:00. Turen tager 1 time og 10 til 15 minutter, med flere afgange i højsæsonerne, for USD 215 én vej før afgifter. Du kan også tage Madaraka Express til Mombasa og køre cirka 40 til 43 km via Dongo Kundu-omfartsvejen."
+  },
+  {
+   "q": "Kører der tog til Nanyuki, når jeg skal til Ol Pejeta?",
+   "a": "Ja, i weekenden ifølge Kenya Railways' køreplan fra marts 2025. Nanyuki Safari Train afgår fra Nairobi Central Station (ikke Syokimau) fredag kl. 09:00 og når Nanyuki kl. 16:49. Det kører tilbage søndag kl. 09:00. Billetten koster KES 400 på Economy og KES 1.000 på First Class."
+  },
+  {
+   "q": "Hvor langt ligger Wilson Airport fra Jomo Kenyatta?",
+   "a": "Cirka 17 km ad vej, omkring 27 minutter i let trafik. En privat bil koster cirka USD 25 pr. køretøj. Sæt ekstra tid af til Mombasa Road i myldretiden."
+  },
+  {
+   "q": "Kan jeg tage toget til Amboseli?",
+   "a": "Ja. Inter-County kl. 08:00 når Emali kl. 09:27 og koster KES 390 på Economy. Med Ol Tukai Lodges togpakke hentes gæster på stationen til den cirka 90 km lange køretur til parken. Prisen regner med fire gæster, så spørg lodgen om en pris for to, hvis du rejser med en ledsager. Toget tilbage standser i Emali kl. 12:36."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Kenya Railways · Madaraka Express Passenger Service train schedule and fares (PDF)",
+   "supports": "Køreplan for Inter-County, Express og Night Train i begge retninger med stop og tider undervejs (Emali 09:27, Mtito Andei 10:50, Voi 12:02, Voi 18:48 med Express og Emali 12:36 med Inter-County fra Mombasa). Enkeltpriser efter klasse mellem stationer, herunder Emali. Tur-retur på Premium KES 20.000."
+  },
+  {
+   "label": "Kenya Railways · Madaraka Express FAQ",
+   "supports": "Bestilling online, via *639# og på stationerne op til 60 dage før afgang. Betalingskort accepteres ikke. Ankom 60 minutter før afgang, portene lukker 10 minutter før. 30 kg bagage på højst 1 m gange 1 m gange 1 m. Afbestilling koster 30 %, ændring koster 10 %, 48 timer før afgang. Billetter kan ikke overdrages, og originalt id skal vises."
+  },
+  {
+   "label": "Kenya Railways · Ofte stillede spørgsmål på Madaraka Express' bookingside",
+   "supports": "Nairobi Terminus ligger i Syokimau og Mombasa Terminus i Miritini. Tider for forbindelsestog og pendlertog, børnepriser og forbud mod kæledyr. Sæder, måltider, underholdning og wi-fi på Premium Class."
+  },
+  {
+   "label": "Kenya Railways · Nairobi Commuter Rail",
+   "supports": "Syokimau er et stop på pendlertoget."
+  },
+  {
+   "label": "AirKenya · Flight schedule 2026 (PDF)",
+   "supports": "Wilson til Amboseli, Maasai Mara og afgangen mod nord kl. 09:45 (Nanyuki, Lewa Downs, Loisaba, Meru, Samburu Buffalo og Kalama, hver med ankomst kl. 10:45 på planen, men tiderne varierer med ruten). Tider for fly tilbage, mindste passagertal og indtjekning 60 minutter før afgang. Gælder til og med 31. december 2026."
+  },
+  {
+   "label": "AirKenya · Baggage policy",
+   "supports": "Højst 15 kg i bløde tasker på alle afgange, håndbagage tæller med i de 15 kg. Vejledende taskemål og USD 5 pr. kilo overvægt. Et fragtsæde til op til 75 kg overvægt kan bestilles på forhånd. Gratis bagageopbevaring for passagerer med returbillet."
+  },
+  {
+   "label": "AirKenya · Frequently asked questions",
+   "supports": "De ni landingsbaner i Maasai Mara, selskabet betjener, og terminalen i Wilson Airport."
+  },
+  {
+   "label": "Safarilink · Flights to Diani Beach",
+   "supports": "Daglig afgang Wilson–Ukunda. Landingsbanen i Ukunda ligger fem minutter fra Diani Beach med taxa. Flytabellen (09:45–10:55, 14:00–15:15, retur 11:10–12:50 og 15:30–16:45) står ved siden af en priskalender fra 2018 og afviger fra fartplanen i PDF fra 2026, som guiden følger."
+  },
+  {
+   "label": "Bolt · Bolt in Nairobi",
+   "supports": "Bolt tilbyder kørsel via app i Nairobi."
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office · Kenya safety and security",
+   "supports": "Velrenommerede rejsearrangører og ankomst til vildtreservater i dagslys. Ulykker, kapringer og røverier med minibusser og busser. Kørsel i dagslys, falske kontrolposter og ulovlige bøder på stedet. Gyldighed af britisk kørekort. Mombasa Road eller Expressway fra JKIA, myldretid og sikkerhedskontrol. Tasketyveri på stationer."
+  },
+  {
+   "label": "Government of Canada · Kenya travel advice",
+   "supports": "Angreb på vejene mellem Nairobi og Amboseli, Masai Mara, Nakuru og Tsavo og mellem Nairobi og området omkring Mount Kenya og Aberdare. Dele af Isiolo er usikre (bliv i turistområderne, rejs ikke efter mørkets frembrud). Busser og matatus er usikre. Undgå motorcykeltaxaer (boda-boda) og tuk-tukker, som ofte er involveret i ulykker. Råd om taxaer og kørsel via app samt korte kidnapninger. Undgå Likoni-færgen. Vejforhold og firehjulstræk i regntiden. Canadisk kørekort gælder i 90 dage fra indrejse, på engelsk eller med autoriseret oversættelse. Internationalt kørekort accepteres sammen med det."
+  },
+  {
+   "label": "The Standard · Relief for motorists as Dongo Kundu bypass opens",
+   "supports": "Omfartsvejen løber mellem Miritini og Kibundani på sydkysten over Mwache- og Mteza-broerne. Den er et alternativ til Likoni-færgen og en kortere vej til SGR-stationen og Moi International Airport."
+  },
+  {
+   "label": "Bidragydere til OpenStreetMap · Køreafstande (OSRM)",
+   "supports": "Køreafstande: cirka 143 km fra Nairobi til Narok, 227 km (cirka 225) til Sekenani Gate, 215 km til Amboseli, 87 km til Naivasha, 211 km fra Naivasha til Sekenani Gate, 298 km fra Nairobi til Archers Post (118 km efter Nanyuki), 195 km til Nanyuki, 5,6 til 9 km fra Jomo Kenyatta-terminalerne til Nairobi Terminus, omkring 16 km fra endestationen til bymidten, 11 km fra Miritini til Mombasaøen, 40 til 43 km fra Mombasa Terminus til vejkrydset ved Diani og Southern Palms via Dongo Kundu-omfartsvejen (genberegnet 2. december 2026), 107 km fra Mombasaøen og 123 km fra Mombasa Terminus til Watamu, 90 km fra Emali station til Ol Tukai Lodge, 21 km fra Malindi Airport til Watamu og 23 km fra Nanyuki til Ol Pejeta-porten. Køretider ved fri trafik: cirka 2 timer og 30 minutter fra Nairobi til Nanyuki, cirka 4 timer til Archers Post, lidt over 3 timer fra Naivasha til Sekenani Gate, cirka 2 timer og 10 minutter fra Emali til Ol Tukai og cirka 2 timer fra Mombasa Terminus til Watamu."
+  },
+  {
+   "label": "Mombasa Air Safari · Flight schedule and fares",
+   "supports": "Priser og brændstoftillæg i 2026: Wilson–Mara USD 200 + 20 én vej og USD 370 + 40 tur-retur, Wilson–Amboseli USD 190 + 20 og USD 340 + 40, Mara–kysten USD 420 + 35, Amboseli–kysten USD 295 + 20, Mombasa–Ukunda USD 35 + 5. Daglige afgangstider og mindst fire passagerer til Malindi."
+  },
+  {
+   "label": "Kenya Railways · Types of coaches",
+   "supports": "Hvad Premium Class, First Class og Economy tilbyder. Tur-retur koster henholdsvis KES 20.000, 9.000 og 3.000."
+  },
+  {
+   "label": "Kenya Railways · Madaraka Express onboard dining",
+   "supports": "Morgenmad til Premium på Inter-County og et fuldt måltid på eftermiddags- og nattog. Adgang til spisevognen for First Class. På Economy sælger forplejningspersonalet måltider i vognene."
+  },
+  {
+   "label": "Kenya Railways · Unique experience aboard Madaraka Express",
+   "supports": "Ruten går gennem Tsavo National Park med udsigt til natur og vilde dyr undervejs."
+  },
+  {
+   "label": "Kenya Railways · Nairobi to Nanyuki Service",
+   "supports": "Den metersporede sidebane fra Nairobi Central Railway Station til Nanyuki stod færdig i 1931. Stationer langs banen omfatter Thika, Murang'a, Karatina og Naro Moru."
+  },
+  {
+   "label": "Kenya Railways · Nanyuki Safari Train schedule and fares (PDF)",
+   "supports": "Afgang fra Nairobi fredag kl. 09:00, ankomst i Nanyuki kl. 16:49. Retur søndag kl. 09:00, ankomst i Nairobi kl. 16:46. Nairobi–Nanyuki koster KES 400 på Economy og KES 1.000 på First Class. Børnepriser."
+  },
+  {
+   "label": "Airports Taxi Transfers · Wilson Airport to Jomo Kenyatta Airport",
+   "supports": "17,4 km og cirka 27 minutter mellem de to lufthavne. Privat kørsel fra cirka USD 25 (USD 24,52) pr. køretøj."
+  },
+  {
+   "label": "Airports Taxi Transfers · Jomo Kenyatta Airport to Nairobi",
+   "supports": "16,5 km. Sedan til op til tre passagerer fra cirka USD 20 (USD 20,08) én vej, inklusive afgifter og vejafgifter."
+  },
+  {
+   "label": "Airports Taxi Transfers · Moi Airport to Diani Beach",
+   "supports": "45,4 km. Privat kørsel fra cirka USD 50 (USD 49,66) én vej."
+  },
+  {
+   "label": "Masai Mara Travel · Masai Mara safari cost",
+   "supports": "Transportpriser for safari ad landevejen: Land Cruiser koster USD 250 til 275 pr. køretøj pr. dag efter sæson, safariminibus koster USD 80 pr. person pr. dag, når to deler. Begge køretøjstyper har plads til op til 7 personer."
+  },
+  {
+   "label": "Masai Mara Travel · Getting there",
+   "supports": "Asfalteret vej til Sekenani Gate. Cirka 5,5 timer til indgangene på Narok-siden (Sekenani, Talek og Oloolaimutia) og op til 6 timer med korte stop. Tank- og toiletpause i Narok."
+  },
+  {
+   "label": "The Star · Dongo Kundu bypass finally opens",
+   "supports": "Omfartsvejen åbnede for offentlig trafik i august 2024. Mwache-broens spænd er 660 meter."
+  },
+  {
+   "label": "Kenya Meteorological Department · Technical statement, March to May 2026 outlook",
+   "supports": "Marts til maj som Kenyas lange regntid og vigtigste regnsæson, med mest regn i april i de fleste regioner og i maj ved kysten."
+  },
+  {
+   "label": "Ol Tukai Lodge · 2026 SGR package (PDF)",
+   "supports": "Lodgens pakke for 2026 med transport begge veje mellem Emali station og Ol Tukai, helpension og én safaritur om dagen, mindst to nætter. Pakken regner med 4 gæster. Entré til parken er ikke med."
+  },
+  {
+   "label": "Wikipedia · Moi International Airport",
+   "supports": "Jambojet og Kenya Airways flyver mellem Mombasa og Nairobi Jomo Kenyatta."
+  },
+  {
+   "label": "Wikipedia · Malindi Airport",
+   "supports": "Jambojet flyver mellem Malindi og Nairobi Jomo Kenyatta."
+  },
+  {
+   "label": "Safarilink · Timetable and fares 2026 (PDF)",
+   "supports": "Gælder til og med 31. december 2026. Wilson–Mara kl. 07:15, 10:00 og 14:15 (cirka 1 time), USD 260 én vej og 425 tur-retur. Wilson–Amboseli kl. 07:15 og kl. 14:00 i højsæsonerne, USD 205. Wilson–Nanyuki USD 205. Wilson–Samburu kl. 08:00 og 10:20 (13:30 i højsæsonerne), USD 289 én vej og 473 tur-retur, tiderne varierer 40 minutter eller mere med ruten. Wilson–Diani 09:45–10:55 og 14:00–15:15 dagligt, samt 15:45–17:00 mandag, torsdag, fredag og søndag i højsæsonerne. Diani–Wilson 11:25–12:35 og 15:45–17:00 dagligt, samt 14:00–15:10 og 17:30–18:40 (mandag, torsdag, fredag og søndag) i højsæsonerne. Højsæsonerne er 1. januar til 31. marts, 16. juni til 31. oktober og 16. til 31. december 2026. USD 215 eller 350. Wilson–Malindi 14:00–15:15 og Malindi–Wilson 18:00–19:15 dagligt via Wilson–Malindi–Lamu–Malindi–Wilson, USD 215 eller 350. Wilson–Mombasa kl. 06:45 og 14:00, USD 215 eller 350. Mara–Diani/Mombasa 11:00–12:50 i højsæsonerne, USD 435. Priserne er uden afgifter. Børn fra 2 til 11 år betaler 75 %. Bløde tasker på 15 kg, dog 20 kg på kystruterne, 60 × 45 × 30 cm. Køb overvægt på forhånd i portioner på 10, 20 eller 30 kg eller et fragtsæde til voksenpris for 75 kg ekstra. Højst fire landinger pr. fly i Mara. Mindst to passagerer, dog fire på flyene til Amboseli, mod nord og på flere afgange til Mara. Billetter kan hverken refunderes eller overdrages. Indtjekning i Wilson 60 minutter før afgang."
+  },
+  {
+   "label": "Safarilink · Baggage allowance",
+   "supports": "15 kg pr. person inklusive håndbagage i bløde tasker, 20 kg til Diani, Malindi, Mombasa, Lamu, Kisumu, Zanzibar og Entebbe. Kaptajnen beslutter, om overvægt kan komme med. Ekstra bagage kan købes på forhånd i portioner."
+  },
+  {
+   "label": "Mombasa Air Safari · Terms and conditions",
+   "supports": "Samlet bagagegrænse på 15 kg pr. passager inklusive håndbagage og kameraer. Kaptajnen beslutter, om overvægt kan komme med."
+  },
+  {
+   "label": "Mombasa Air Safari · Packing guide",
+   "supports": "Bløde rejsetasker eller rygsække er obligatoriske på flyvninger med små fly. Højst 15 kg inklusive håndbagage."
+  },
+  {
+   "label": "Mombasa Air Safari · Our fleet",
+   "supports": "Cessna 208B Grand Caravan: korte starter og landinger på baner ude i naturen, op til 13 passagerer, store vinduer og intet kabinepersonale."
+  },
+  {
+   "label": "Skyward Airlines · Flights to Malindi",
+   "supports": "Daglige afgange fra Nairobi (JKIA) til Malindi kl. 09:45."
+  },
+  {
+   "label": "Hemingways Watamu · 2026 rack rates (PDF)",
+   "supports": "Hotellets lufthavnstransport én vej: Malindi Airport USD 40 pr. køretøj (1 til 3 personer), Moi International Airport USD 190 pr. køretøj."
+  },
+  {
+   "label": "KAYAK · Flights from Nairobi Jomo Kenyatta to Mombasa",
+   "supports": "Ruteside på en prissammenligningsside: direkte fly med blandt andre Jambojet og Kenya Airways, gennemsnitlig varighed 1 time og 09 minutter, typisk USD 62 til 95 for en enkeltbillet."
+  },
+  {
+   "label": "Airports Taxi Transfers · Mombasa SGR Terminus to Diani Beach",
+   "supports": "Privat sedan fra Mombasa SGR Terminus (Miritini) til Diani Beach fra USD 50 én vej."
+  },
+  {
+   "label": "Ol Pejeta Conservancy · FAQs",
+   "supports": "Ol Pejeta ligger cirka 220 km fra Nairobi, cirka 4 til 4,5 timer via Nyeri og Nanyuki. Nanyuki er den nærmeste by."
+  },
+  {
+   "label": "Airports Taxi Transfers · Mombasa SGR Terminus to Watamu",
+   "supports": "Privat sedan fra Mombasa SGR Terminus til Watamu fra USD 97,50 én vej."
+  },
+  {
+   "label": "France Diplomatie · Kenya, conseils aux voyageurs (sécurité)",
+   "supports": "Kørsel om natten uden for byerne frarådes meget kraftigt (« très fortement déconseillé de conduire de nuit en dehors des agglomérations »). Boda-boda-motorcykeltaxaer frarådes meget kraftigt. Udgangsforbud fra 18:00 til 06:00 i dele af Turkana, West Pokot, Elgeyo-Marakwet, Baringo, Laikipia og Samburu amter. Rejser der bør begrænses."
+  },
+  {
+   "label": "France Diplomatie · Kenya, dernières minutes",
+   "supports": "Valget er fastsat til den 10. august 2027. I den aktive periode op til valget kan politisk mobilisering føre til blokader, forstyrrelser og undertiden dødelig vold. Undgå offentlige forsamlinger, og begræns færdslen i de berørte områder."
+  }
+ ],
+ "airport": {
+  "name": "Jomo Kenyatta International Airport"
+ },
+ "photos": {
+  "transport-kenya-1": {
+   "alt": "En cremefarvet og orange Madaraka Express-vogn ved en perron",
+   "caption": "Et passagertog fra Madaraka Express ved en perron på den normalsporede bane mellem Nairobi og Mombasa"
+  },
+  "transport-kenya-2": {
+   "alt": "Nairobi Terminus' buede facade i glas og stål under en blå himmel",
+   "caption": "Nairobi Terminus, stationen for Madaraka Express i Syokimau"
+  },
+  "transport-kenya-4": {
+   "alt": "En farverigt malet matatu-minibus krydser et travlt vejkryds i Nairobi",
+   "caption": "En udsmykket matatu-minibus i et travlt kryds i Nairobi"
+  },
+  "transport-kenya-5": {
+   "alt": "Fortøjede færger på vandet ved Likoni med palmer langs bredden bagved",
+   "caption": "Likoni-færgerne i kanalen mellem Mombasaøen og sydkysten"
+  },
+  "transport-kenya-6": {
+   "alt": "Jordpersonale i synlighedsveste på forpladsen under kontroltårnene i Wilson Airport i Nairobi med en parkeret helikopter bagved",
+   "caption": "Kontroltårnene og forpladsen i Wilson Airport, Nairobis udgangspunkt for safarifly"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-02",
+  "translator": "ChatGPT (Codex)"
+ }
+}
