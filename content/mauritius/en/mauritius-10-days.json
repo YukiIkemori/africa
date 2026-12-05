@@ -1,672 +1,679 @@
 {
- "slug": "mauritius-10-days",
- "name": "Mauritius in 10 days",
- "kind": "itineraries",
- "region": "",
- "title": "Mauritius in 10 days: Blue Bay, Le Morne and Grand Baie",
- "description": "Nine nights in three bases: the lagoon by the airport, the peninsula under Le Morne Brabant and the north coast, with Chamarel and Port Louis as day trips.",
- "intro": "Mauritius is small enough to loop, but the coasts differ, so this plan changes hotel twice: from the quiet south-east lagoon by the airport to the south-west peninsula, then to the north. The two moves are about 60 km and 70 km by road, a morning each with a stop on the way, and every day trip returns to the same bed. The one fixed decision is the start date, because 1 November to 15 May is cyclone season.",
- "answer": "Book nine nights: three at Blue Bay, three at Le Morne and three at Grand Baie, and fly out on day 10. Book the two small guest houses at Blue Bay and Le Morne and the hire car first. The two drives between bases add up to about 130 km, with 11 km from the airport at the start and 72 km back to it at the end. Two prices to plan around: the Chamarel Geopark charges MUR 800 for a non-resident adult, and the tourist fee is EUR 3 per person per night from age 12, collected by the hotel. At mid-range, at early-December 2026 room rates, ten days cost about MUR 153,500 for two, before flights.",
- "duration": "10 days / 9 nights",
- "base": "Blue Bay (3 nights), Le Morne (3 nights), Grand Baie (3 nights)",
- "season": "1 November to 15 May is cyclone season; June to November is the driest stretch on the west coast.",
- "province": "Grand Port, Black River and Rivière du Rempart",
- "searchIntent": "Mauritius in 10 days: a nine-night loop through Blue Bay, Le Morne and Grand Baie, with Chamarel and Port Louis as day trips.",
- "keywords": [
-  "Mauritius in 10 days",
-  "Mauritius 10 day itinerary",
-  "Blue Bay Le Morne Grand Baie"
- ],
- "airport": {
-  "iata": "MRU",
-  "name": "Sir Seewoosagur Ramgoolam International Airport",
-  "address": "Sir Seewoosagur Ramgoolam International Airport, Plaine Magnien, Mauritius",
-  "onward": "Blue Bay is 11 km from the terminal by road, about 20 minutes."
- },
- "sections": [
-  {
-   "title": "Day 1 · Airport to Blue Bay",
-   "paragraphs": [
-    "Sir Seewoosagur Ramgoolam International Airport (MRU) is in the south-east, so the loop starts at the nearest lagoon: Blue Bay is 11 km from the terminal, about 20 minutes by road. Pick up a hire car at the airport (Mauritius Car Rental's drivers must be 21 or over and have held a licence for at least two years, and its insurance excess is EUR 675 on the smaller cars), or take a licensed airport taxi, which costs MUR 1,000 per taxi to Blue Bay on the official fare list, 10% more paid by card; the [transport guide](mauritius/transport-mauritius) compares car, taxi and bus. Traffic keeps left, some roads are narrow with no pavement, and a car is expected to carry yellow chalk or a yellow marker to mark its position after an accident or breakdown. In the cyclone season take the car and the rooms on terms you can change: during a cyclone car insurance often stops applying.",
-    "Chantauvent Guest House, on the Coastal Road at Pointe d'Esny, with a private beach, an outdoor pool, a restaurant and a bar, is the address for three nights. It was from USD 127 for two in a double room on an early-December night, with no meals included. Add the tourist fee of EUR 3 per guest aged 12 or over per night to the USD rates in this plan; the hotel collects it, EUR 27 per person over nine nights. For the first evening, Blue Bamboo on the Route Côtière at Pointe d'Esny keeps dinner close to the room after the flight: an Asian shrimp salad costs MUR 380 and a pasta MUR 390."
-   ],
-   "asOf": "2026-12-01"
+  "slug": "mauritius-10-days",
+  "name": "Mauritius in 10 days",
+  "kind": "itineraries",
+  "region": "",
+  "title": "Mauritius in 10 days: Blue Bay, Le Morne and Grand Baie",
+  "description": "Nine nights in three bases: the lagoon by the airport, the peninsula under Le Morne Brabant and the north coast, with Chamarel and Port Louis as day trips.",
+  "intro": "Mauritius is small enough to loop, but the coasts differ, so this plan changes hotel twice: from the quiet south-east lagoon by the airport to the south-west peninsula, then to the north. The two moves are about 60 km and 70 km by road, a morning each with a stop on the way, and every day trip returns to the same bed. The one fixed decision is the start date, because 1 November to 15 May is cyclone season.",
+  "answer": "Book nine nights: three at Blue Bay, three at Le Morne and three at Grand Baie, and fly out on day 10. Book the two small guest houses at Blue Bay and Le Morne and the hire car first. The two drives between bases add up to about 130 km, with 11 km from the airport at the start and 72 km back to it at the end. Two prices to plan around: the Chamarel Geopark charges MUR 800 for a non-resident adult, and the tourist fee is EUR 3 per person per night from age 12, collected by the hotel. At mid-range, at early-December 2026 room rates, ten days cost about MUR 155,000 for two, before flights.",
+  "duration": "10 days / 9 nights",
+  "base": "Blue Bay (3 nights), Le Morne (3 nights), Grand Baie (3 nights)",
+  "season": "1 November to 15 May is cyclone season; June to November is the driest stretch on the west coast.",
+  "province": "Grand Port, Black River and Rivière du Rempart",
+  "searchIntent": "Mauritius in 10 days: a nine-night loop through Blue Bay, Le Morne and Grand Baie, with Chamarel and Port Louis as day trips.",
+  "keywords": [
+    "Mauritius in 10 days",
+    "Mauritius 10 day itinerary",
+    "Blue Bay Le Morne Grand Baie"
+  ],
+  "airport": {
+    "iata": "MRU",
+    "name": "Sir Seewoosagur Ramgoolam International Airport",
+    "address": "Sir Seewoosagur Ramgoolam International Airport, Plaine Magnien, Mauritius",
+    "onward": "Blue Bay is 11 km from the terminal by road, about 20 minutes."
   },
-  {
-   "title": "Day 2 · Blue Bay lagoon and Mahébourg",
-   "paragraphs": [
-    "Blue Bay Marine Park covers 353 hectares of lagoon between Pointe Corps de Garde and Pointe Vacoas, and its coral garden, about 4 hectares of patch reef, holds some 38 species of coral and 72 of fish. Spend the morning in the shallows, swimming inside the areas reserved for it, and take Totof Tours' one-hour glass-bottom boat over the coral garden from the public beach (EUR 18 per adult), with a snorkelling stop.",
-    "At noon, drive a few kilometres to Mahébourg, the old port town on the same bay, for a grilled chicken meal at Grillade Charbon Local on Royal Road (MUR 210), and walk its waterfront with the bay's small islets in view. The National History Museum in Château Gheude is closed for renovation from 15 December 2025, so drive on north to the Frederik Hendrik Museum at Old Grand Port. The stone buildings standing there are French, raised after 1753 on the ruins of the Dutch Fort Frederik Hendrik: a lodge with graffiti of 18th- and 19th-century ships on its walls, a prison, a bakery and a blacksmith's workshop, with the excavated Dutch fort about 50 cm underground. The museum's main hall covers 400 years on the site, with musket and cannon balls, clay pipes, coins and pottery, bones of dugong and tortoise, 17th-century maps and a model of a Dutch East Indiaman. Entry is free, and it opens Monday, Tuesday, Thursday, Friday and Saturday from 09:00 to 16:00, Wednesday from 11:00 to 16:00 and Sunday from 09:00 to 12:00, and closes on public holidays, so on a Sunday, when it closes at noon, see the museum in the morning and keep the lagoon for the afternoon.",
-    "In the evening, La Vallée de Ferney's Nature Lodge serves dinner on its terrace over the valley, by booking from 19:00: the Discovery set menu (local snacks including gâteaux piment, a palm-heart salad, one main from four, among them a dry venison curry with sultanas and cashew nuts and a seafood stew with okra, and cassava pudding) costs MUR 1,450 a person. The venison curry contains cashew nuts, and several of the curries and rougailles named in this plan are cooked with prawns, so tell the kitchen about an allergy when you book or order."
-   ],
-   "asOf": "2026-12-01"
+  "sections": [
+    {
+      "title": "Day 1 · Airport to Blue Bay",
+      "paragraphs": [
+        "Sir Seewoosagur Ramgoolam International Airport (MRU) is in the south-east, so the loop starts at the nearest lagoon: Blue Bay is 11 km from the terminal, about 20 minutes by road. Pick up a hire car at the airport (Mauritius Car Rental's drivers must be 21 or over and have held a licence for at least two years, and its insurance excess is EUR 675 on the smaller cars), or take a licensed airport taxi, which costs MUR 1,000 per taxi to Blue Bay on the official fare list, 10% more paid by card; the [transport guide](mauritius/transport-mauritius) compares car, taxi and bus. Traffic keeps left, some roads are narrow with no pavement, and a car is expected to carry yellow chalk or a yellow marker to mark its position after an accident or breakdown. In the cyclone season take the car and the rooms on terms you can change: during a cyclone car insurance often stops applying.",
+        "Chantauvent Guest House, on the Coastal Road at Pointe d'Esny, with a private beach, an outdoor pool, a restaurant and a bar, is the address for three nights. It was from USD 127 for two in a double room on an early-December night, with its continental breakfast buffet included. Add the tourist fee of EUR 3 per guest aged 12 or over per night to the USD rates in this plan; the hotel collects it, EUR 27 per person over nine nights. For the first evening, Blue Bamboo on the Route Côtière at Pointe d'Esny keeps dinner close to the room after the flight: an Asian shrimp salad costs MUR 380 and a pasta MUR 390."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Day 2 · Blue Bay lagoon and Mahébourg",
+      "paragraphs": [
+        "Blue Bay Marine Park covers 353 hectares of lagoon between Pointe Corps de Garde and Pointe Vacoas, and its coral garden, about 4 hectares of patch reef, holds some 38 species of coral and 72 of fish. Spend the morning in the shallows, swimming inside the areas reserved for it, and take Totof Tours' one-hour glass-bottom boat over the coral garden from the public beach (EUR 18 per adult), with a snorkelling stop.",
+        "At noon, drive a few kilometres to Mahébourg, the old port town on the same bay, for a grilled chicken meal at Grillade Charbon Local on Royal Road (MUR 210), and walk its waterfront with the bay's small islets in view. The National History Museum in Château Gheude is closed for renovation from 15 December 2025, so drive on north to the Frederik Hendrik Museum at Old Grand Port. The stone buildings standing there are French, raised after 1753 on the ruins of the Dutch Fort Frederik Hendrik: a lodge with graffiti of 18th- and 19th-century ships on its walls, a prison, a bakery and a blacksmith's workshop, with the excavated Dutch fort about 50 cm underground. The museum's main hall covers 400 years on the site, with musket and cannon balls, clay pipes, coins and pottery, bones of dugong and tortoise, 17th-century maps and a model of a Dutch East Indiaman. Entry is free, and it opens Monday, Tuesday, Thursday, Friday and Saturday from 09:00 to 16:00, Wednesday from 11:00 to 16:00 and Sunday from 09:00 to 12:00, and closes on public holidays, so on a Sunday, when it closes at noon, see the museum in the morning and keep the lagoon for the afternoon.",
+        "In the evening, La Vallée de Ferney's Nature Lodge serves dinner on its terrace over the valley, by booking from 19:00: the Discovery set menu (local snacks including gâteaux piment, a palm-heart salad, one main from four, among them a dry venison curry with sultanas and cashew nuts and a seafood stew with okra, and cassava pudding) costs MUR 1,450 a person. The venison curry contains cashew nuts, and several of the curries and rougailles named in this plan are cooked with prawns, so tell the kitchen about an allergy when you book or order."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 3 · Île aux Aigrettes and a slow day",
+      "paragraphs": [
+        "Île aux Aigrettes is a 27-hectare island of coral limestone about 850 m off the coast in Mahébourg Bay. It was declared a nature reserve in 1965, and restoration work by the Mauritian Wildlife Foundation since 1985 has brought back much of its native forest. Today it holds about a fifth of the world's pink pigeons, along with free-ranging giant tortoises. The boat leaves from the old Sands jetty at Pointe Jérôme and crosses in about 10 minutes, and a Foundation ranger leads a walk of 1.5 to 2 hours through the ebony forest, looking for the pink pigeon, the Mauritius fody and the Mauritius olive white-eye. Visits are guided tours only, booked ahead with the Foundation on +230 631 2396, which quotes the fee and the boat times when you book. Take the first morning it offers, Day 2 or Day 3, so that a visit stopped by wind or rain can move to the other; the lagoon and the museum fit either day.",
+        "Keep the rest of Day 3 for the beach and lagoon at Blue Bay, which suits the drive west tomorrow. Dinner comes to the room: Ynot Food Garden, on L'Escalier Road in Plaine Magnien, is open daily from 11:00 to 21:00 and delivers to Pointe d'Esny for MUR 150 an order. Its fish vindaye, fish in a mustard, turmeric and vinegar sauce, costs MUR 400, with steamed rice at MUR 140."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 4 · Blue Bay to Le Morne by Grand Bassin",
+      "paragraphs": [
+        "Drive inland to Grand Bassin, about 31 km from Blue Bay. Also called Ganga Talao, it is a crater lake high in the mountains of Savanne and one of the most important Hindu sites in Mauritius: a 33-metre statue of Shiva stands at the gateway, shrines where people pray and make offerings line the shore, and monkeys play along the path round the water. It is a place of worship first, so walk the shoreline quietly and cover shoulders and knees. From the lake, Le Morne is about 29 km down through the hills to the south-west coast, so with an hour at the lake the move fills the morning.",
+        "Happy Days Guest House, at 125 La Gaulette Village on the coast road north of the Le Morne peninsula, is the address for the next three nights. It was from USD 127 for two in a deluxe room on an early-December night, with breakfast included. La Gaulette sits under Le Morne Brabant, the flat-topped peak that closes the island's south-west corner. Le Morne Beach, the public beach at the foot of the mountain, is a long stretch of white sand under coconut palms with the cliffs behind it, and the lagoon in front is shallow and calm inside the reef; wear water shoes against coral, and stay on for the sunset. Dinner is at Enso in La Gaulette, where a fish curry with rice and cucumber salad costs MUR 750; the [Le Morne guide](mauritius/le-morne) covers the lagoon and the mountain in detail."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 5 · Chamarel and Black River Gorges",
+      "paragraphs": [
+        "Chamarel is about 12 km from Le Morne, up a winding road into the hills. The Chamarel 7 Coloured Earth Geopark is open October to May from 08:30 to 17:30, with the last ticket sold at 17:00, and June to September from 08:30 to 17:00, including Sundays and public holidays. A non-resident adult pays MUR 800 and a child from 5 to 11 pays MUR 400; children under 5 enter free. Payment is by MUR cash, card or a local mobile app, and the geopark takes no foreign cash. The same ticket covers the viewpoints over the Chamarel Waterfall, the highest in Mauritius at nearly 100 m, fed by three streams. Allow 45 minutes to 2 hours: the dunes of red, brown, violet, green, blue, purple and yellow earth come from iron and aluminium oxides left by erosion of the volcanic island, and drones are not allowed. Lunch at L'Alchimiste, the restaurant of the Rhumerie de Chamarel, where a chicken and shrimp curry with lentils and rice costs MUR 850.",
+        "Ebony Forest, on the ridge above the village, has hikes of 2.3 km to 6.1 km, graded easy, and charges MUR 600 for a non-resident adult. From the village the Plaine Champagne road climbs east into Black River Gorges National Park, 6,574 ha of forest and the island's first national park (proclaimed in 1994), with more than 50 km of trails up to Black River Peak at 828 m. The signposted Alexandra Falls viewpoint, 11 km from Chamarel by that road, looks over the waterfall and the park. Mountain roads are prone to landslides in heavy rain, and in cyclone weather this day is the first to drop."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 6 · Le Morne Brabant, or a dolphin day",
+      "paragraphs": [
+        "Start early on Le Morne Brabant, while the air is cool. UNESCO inscribed the Le Morne Cultural Landscape in 2008: the mountain served as a fortress for people who had escaped slavery, and it became a symbol of their fight for freedom. Access is free, and the trail is open every day, public holidays included, from 07:00 to 16:00, with the last start at 14:30. The open part, 2.53 km of grade 1 path, climbs to the second viewpoint at 260 m with the lagoon below, and the walk ends there: the section above it to the metal cross at 492 m has been closed for rockfall risk since the Le Morne Heritage Trust Fund's notice of 6 October 2026, even to walkers with a guide. It is about 5 km there and back, which leaves the afternoon for the Slave Route Monument at the foot of the mountain and to Le Morne Beach until sunset. The [Le Morne guide](mauritius/le-morne) has the trailhead and the registered guides.",
+        "For a day on the water instead of the hike, Karlos Excursions takes the whole day from Le Morne: dolphin watching, Crystal Rock, snorkelling and a beach barbecue with drinks on Île aux Bénitiers, at MUR 6,500 per person, which is not in the budget below. Paid dolphin trips may run only from 06:00 to noon, and swims with dolphins only from 06:00 to 09:00, on a boat carrying the Tourism Authority label."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 7 · Le Morne to Grand Baie",
+      "paragraphs": [
+        "Drive about 70 km north up the west side of the island, past Port Louis, to Grand Baie. Leave after the morning rush hour around the capital and arrive for a late lunch: Pomme d'Amour on Royal Road serves a fish curry with eggplant for MUR 345. Veranda Grand Baie, a four-star hotel on Royal Road, is the address for the last three nights. It was from USD 141 for two in a king room on an early-December night, with no meals included; the hotel also sells all-inclusive stays.",
+        "Grand Baie sits around a horseshoe-shaped, sheltered bay where fishing boats and catamarans ride at anchor. It is the liveliest town on the island: some 50 cafés and restaurants line the bay and the coast road north to Pereybère, 2.8 km away, beach clubs and bars put on live bands and sega through the week, and the shopping runs from boutiques and malls to the Grand Bazar market. Dinner on the first evening is back at Pomme d'Amour, an octopus salad (MUR 235) and a prawn rougaille (MUR 375). The UK FCDO warns of petty crime in Port Louis and Grand Baie, and Canada's travel advice says it is more frequent there at night and advises against walking alone after dark, so leave nothing in the car and take a taxi back from a late evening. The [health and safety guide](mauritius/health-and-safety-mauritius) has the rest, and the [Grand Baie and the north guide](mauritius/grand-baie-and-the-north) covers the town."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Day 8 · The northern islets and Cap Malheureux",
+      "paragraphs": [
+        "Belle Mare Tours runs a full-day catamaran from Sunset Boulevard in Grand Baie, starting at 09:00 for about eight hours on the water, at EUR 65 per person. Lunch is served on board (salads, garlic bread, grilled chicken, fish or sausage, flambéed banana and fruit salad), with water, soft drinks, beer, wine and local rum, and snorkelling is included; book at least two days ahead. The captain may change the route for weather and sea conditions. Catamaran Cruises Mauritius sails a similar shared day from the public beach in Grand Baie, from 08:30 to 16:00, from EUR 86. The day pairs snorkelling in the lagoon at Flat Island, the largest of the northern islets at 253 ha and a quarantine station in the 19th century, with time on Îlot Gabriel, a small island of dunes with a white sandbar, and the cliffs of Coin de Mire (Gunner's Quoin), shaped like a whale; all are nature reserves. Back ashore in the late afternoon, drive on to Cap Malheureux, where the red-roofed church of Notre Dame Auxiliatrice stands on the shore with Coin de Mire behind it. Dinner in Grand Baie is at Le Capitaine on Royal Road, where the chicken and prawn curry costs MUR 800.",
+        "For a day on the east coast instead, Belle Mare is about 36 km from Grand Baie; the [Belle Mare and the east guide](mauritius/belle-mare-and-the-east) covers the beaches and Île aux Cerfs."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Day 9 · Port Louis and the Aapravasi Ghat",
+      "paragraphs": [
+        "Port Louis is about 26 km south of Grand Baie. Set off once the morning rush hour into the capital has passed; the day belongs to the Aapravasi Ghat, the immigration depot built in 1849 that received indentured labourers until the system ended in 1910; the first arrived in Mauritius in 1834. It was inscribed on the World Heritage List on 16 July 2006. More than 462,000 labourers passed through, nearly all of them from India, and about 70% of Mauritians today descend from them. The visit starts at the Beekrumsing Ramlallah Interpretation Centre, then the site itself, and takes about an hour. Entry is free; the site opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00, and closes on Sundays and public holidays, so if Day 9 falls on a Sunday, swap it with Day 8. Park at Le Caudan Waterfront, a short walk away.",
+        "From the Ghat, walk to the Central Market, also called Bazaar Port Louis, open Monday to Saturday from 05:00 (05:30 in winter) to 18:00 and on Sundays until noon, with fruit and vegetable stalls, kiosks selling samosas, dholl puri and glasses of alouda, and crafts on the first floor. Chinatown begins next to the market around Royal Road; it is one of the oldest Chinatowns in Africa, and its family shops, biscuit shops and dim sum sit among murals such as the panda on Emmanuel Anquetil Street. Lunch at Lai Min on Royal Road, where a calamari chop suey with rice costs MUR 310, then end the day at Le Caudan Waterfront on the harbour, a short walk from the market, where a walkway under colourful umbrellas leads past cafés, the Caudan Arts Centre and L'Allée des Artistes, where local artists show their work. The [Port Louis guide](mauritius/port-louis) has the day in order."
+      ],
+      "asOf": "2026-12-01"
+    },
+    {
+      "title": "Day 10 · Pamplemousses and the airport",
+      "paragraphs": [
+        "Leave Grand Baie after breakfast for the Sir Seewoosagur Ramgoolam Botanic Garden at Pamplemousses, 14 km south on the way to the airport, open every day from 08:30 to 17:30 (MUR 300 for a non-resident visitor aged 5 or over). It began in 1736 as the vegetable garden of Governor Mahé de Labourdonnais's Mon Plaisir estate and its long walks are known for two things: the giant Amazon water lilies that fill the rectangular pond, and some 80 kinds of palm, among them the talipot, which flowers once and dies. Allow about two hours.",
+        "Lunch nearby at Le Fangourin, the restaurant of L'Aventure du Sucre in Beau Plan, 1.7 km from the garden, open Monday to Saturday with the last order for main courses at 15:45; its chicken and prawn curry costs MUR 1,000. On a Sunday, and from 24 to 26 December and 31 December to 2 January, when L'Aventure du Sucre is closed, eat before leaving Grand Baie. From Pamplemousses the airport is another 58 km, on the road past Port Louis, and the whole run from the north takes 1 to 1½ hours. Leave Beau Plan by about 14:00, and the day suits a flight that takes off at 18:30 or later, with three hours in hand at the airport. For a flight between about 15:00 and 18:30, see the garden at its 08:30 opening, skip the lunch and be back on the road by about 10:30; for an earlier flight, drive straight to the airport."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "What the ten days cost for two",
+      "asOf": "2026-12-05",
+      "paragraphs": [
+        "At mid-range, ten days cost about MUR 155,000 for two adults sharing, about MUR 77,500 each or about EUR 2,970 for the couple, at the lowest one-night room rates for early-December 2026 stays; rates rise through December. That covers the nine nights above, the tourist fee, every meal and drink, the hire car and its fuel, the glass-bottom boat, the Chamarel sights, the islet catamaran, the Pamplemousses garden, a tourist SIM each and 10% for tips and extras. It works out at about MUR 15,500 a day for two, of which about MUR 9,600 is everything besides the room and the tourist fee, the 10% included. Our [trip-cost guide](mauritius/mauritius-trip-cost) shows every line, with a budget and an upper version.",
+        "| For two (MUR) | Mid-range |\n|---|---:|\n| Rooms · nine nights | 56,700 |\n| Tourist fee · EUR 54 | 2,800 |\n| Food and drinks · ten days | 34,500 |\n| Hire car, airport delivery, fuel | 31,200 |\n| Glass-bottom boat, Chamarel, Ebony Forest, catamaran, Pamplemousses | 12,100 |\n| Two tourist SIMs | 3,600 |\n| 10% for tips and extras | 14,100 |\n| **Total** | **155,000** |",
+        "Rooms are the rates above, converted at about MUR 47.8 to the US dollar. Food and drinks come to about MUR 1,730 per person a day, priced from the menus of the places named in the days above. For two, that is about MUR 8,000 over the Blue Bay days, where Chantauvent includes breakfast, lunch from the grill in Mahébourg costs MUR 210 each and the Ferney set dinner MUR 1,450 each. It is about MUR 7,900 around Le Morne and Chamarel, where Happy Days includes breakfast and a fish curry dinner costs MUR 750 at Enso and MUR 850 at Wapalapam Island Eatery in La Gaulette. It is about MUR 10,400 for Grand Baie, Port Louis and the last lunch: Veranda Grand Baie's rate is room only, so breakfast is an omelette with cheese, tomato and onion and a coffee with milk at Sunset Restaurant on La Salette Road (MUR 470 each), two dishes at Pomme d'Amour cost MUR 610 to MUR 730, and the day on the catamaran includes lunch. Drinks, a coffee or fresh juice, a soft drink and a beer a day each, add about MUR 8,300 for two.",
+        "The car is Mauritius Car Rental's Hyundai i20 at USD 65 a day, plus EUR 30 for airport delivery and collection. The firm gives one day free in every seven, so the ten days are charged as nine. Fuel is counted for about 350 km at about 6 litres per 100 km, at MUR 77.70 a litre.",
+        "Each of you pays the glass-bottom boat (EUR 18), the Chamarel Geopark (MUR 800), Ebony Forest (MUR 600), the catamaran (EUR 65, lunch included) and the Pamplemousses garden (MUR 300), and each takes an Emtel Tourist SIM (EUR 35). The Île aux Aigrettes walk is the one visit of the plan outside the total, because its fee is quoted at booking.",
+        "A London return flight with Air Mauritius costs from about GBP 700-750 per person in economy for stays of one to two weeks departing between December 2026 and March 2027, about MUR 43,600-46,700, which brings the trip to about MUR 121,100-124,200 per person."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is this nine nights or ten?",
+      "a": "Nine nights: three at Blue Bay, three at Le Morne and three at Grand Baie. Day 10 is the flight home."
+    },
+    {
+      "q": "How much does the loop cost?",
+      "a": "About MUR 155,000 for two at mid-range in early December 2026, or about EUR 2,970, including rooms, every meal, the car, the boat trips, sights, SIMs and 10% for tips. A London return flight adds about GBP 700-750 per person, for a total of about MUR 121,100-124,200 each."
+    },
+    {
+      "q": "Do I need a hire car?",
+      "a": "A car makes the two moves between bases and the Chamarel day simple, and traffic keeps left. Without one, book a taxi for each move and for the Chamarel day, and read the transport guide for the options."
+    },
+    {
+      "q": "Can families use these hotels?",
+      "a": "Yes at Grand Baie, where Veranda Grand Baie has a kids club; the two guest houses are small and simple. For small children, Belle Mare on the east coast is the easiest base, and the [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the family stays."
+    },
+    {
+      "q": "Which flight home fits Day 10?",
+      "a": "With the garden and lunch at Pamplemousses, a flight that takes off at 18:30 or later. With the garden only, a flight from about 15:00. For a morning flight, drive straight from Grand Baie, 72 km and 1 to 1½ hours by road, or run the loop the other way round."
+    },
+    {
+      "q": "Can I run the loop the other way round?",
+      "a": "Yes: land and go straight north to Grand Baie (72 km, 1 to 1½ hours by road), then Le Morne, then Blue Bay, 11 km from the airport, which keeps the shortest drive for departure day."
+    }
+  ],
+  "related": [
+    "mauritius-trip-cost",
+    "transport-mauritius",
+    "where-to-stay-mauritius",
+    "blue-bay-and-mahebourg",
+    "le-morne"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-05",
+  "hotelBases": [
+    {
+      "name": "Chantauvent Guest House",
+      "address": "Coastal Road, Pointe d'Esny, Blue Bay, Mauritius",
+      "nights": 3,
+      "hotel": true,
+      "note": "Nights 1-3. A guest house with a private beach, an outdoor pool, a restaurant and a bar, from USD 127 for two in a double room on an early-December night, with breakfast included."
+    },
+    {
+      "name": "Happy Days Guest House",
+      "address": "125 La Gaulette Village, Le Morne, Mauritius",
+      "nights": 3,
+      "hotel": true,
+      "note": "Nights 4-6. A guest house in La Gaulette, on the coast road north of the Le Morne peninsula, from USD 127 for two in a deluxe room on an early-December night, with breakfast included."
+    },
+    {
+      "name": "Veranda Grand Baie",
+      "address": "Royal Road, Grand Baie, Mauritius",
+      "nights": 3,
+      "hotel": true,
+      "note": "Nights 7-9. A four-star hotel on Royal Road, from USD 141 for two in a king room on an early-December night, with no meals included; the hotel also sells all-inclusive stays."
+    }
+  ],
+  "staySection": 0,
+  "stayProfile": "route",
+  "stayText": "Three bookings in route order. Rates are the lowest for two for one night in early December 2026; add the tourist fee of EUR 3 per guest aged 12 or over per night.",
+  "food": [
+    {
+      "name": "Fish vindaye",
+      "description": "Fish cooked in a mustard, turmeric and vinegar sauce, a Mauritian dish served with rice.",
+      "whereToLook": "Ynot Food Garden on L'Escalier Road, Plaine Magnien, open daily from 11:00 to 21:00, which delivers to Pointe d'Esny: MUR 400, with steamed rice at MUR 140.",
+      "mealPlan": "Dinner at Blue Bay on Day 3."
+    },
+    {
+      "name": "Chicken and shrimp curry",
+      "description": "Mauritian curry, cooked with chicken and shrimp and served with lentils and rice.",
+      "whereToLook": "L'Alchimiste, the restaurant of the Rhumerie de Chamarel, MUR 850.",
+      "mealPlan": "Lunch on the Chamarel day, Day 5."
+    },
+    {
+      "name": "Calamari chop suey",
+      "description": "A Sino-Mauritian stir-fry of squid and vegetables; Chinese cooking is the most present in the island's restaurants.",
+      "whereToLook": "Lai Min on Royal Road, Port Louis, MUR 270, with white rice at MUR 40.",
+      "mealPlan": "Lunch on the Port Louis day, Day 9."
+    },
+    {
+      "name": "Rougaille",
+      "description": "The Creole tomato, onion and thyme sauce, cooked with fish, prawns or sausages and served with rice, lentils and pickles.",
+      "whereToLook": "Pomme d'Amour on Royal Road, Grand Baie, where a prawn rougaille costs MUR 375 and an octopus rougaille MUR 335.",
+      "mealPlan": "Dinner in Grand Baie on Day 7, after an octopus salad (MUR 235)."
+    },
+    {
+      "name": "Dholl puri",
+      "description": "A thin flatbread stuffed with ground split peas, eaten in pairs with curry and chutney; a pair of dholl puri with a glass of alouda is a favourite island snack.",
+      "whereToLook": "The street-food kiosks of the Central Market in Port Louis, which also sell samosas and alouda.",
+      "mealPlan": "A snack on the Port Louis day, Day 9."
+    }
+  ],
+  "foodSection": 9,
+  "coordinates": [
+    57.71815,
+    -20.44324
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "M2 fix 2026-12-01: description cut to 155 characters; Astroea's 'adults only' claim removed (it appears only in KAYAK's URL, not in any page text; where-to-stay does not claim it), stayText and the families FAQ now name only the Riu; Veranda Grand Baie's KAYAK rate is marked 'No inclusions' and is now called room only; rate dates added to the hotel notes; added the official airport taxi fare to Blue Bay (MUR 1,000), L'Alchimiste lunch, the Rhumerie visit and Ebony Forest on day 5 (priced in mauritius-trip-cost), and a link to the trip-cost guide with its mid-range total.",
+      "Hotel rates are KAYAK 'deals from' nightly rates with fees (no stay dates in page text); KAYAK's December averages are higher (Astroea USD 262, Riu USD 545).",
+      "Distances and drive times are OSRM car routing on OpenStreetMap data, not a road authority. 'Flat-topped' for Le Morne Brabant is unsourced descriptive wording.",
+      "Hotel lines copied from .work/hotels.md (1 December 2026). The Blue Bay stay is now Blue Beryl Guest House (hotels.md mid band; room only), replacing Astroea (now budget, board not stated), so the itinerary matches the trip-cost mid-range. Blue Beryl 'about 270 m from Blue Bay beach' = KAYAK listing 'Blue Bay Beach 298 yd'.",
+      "Budget section copies mauritius-trip-cost's mid-range lines (rooms 86,100; fee 2,800; food 24,700; car 34,300; sights with catamaran 11,800; SIMs 3,600; 10% 16,300; total 179,600; EUR 3,445 for two at 52.1352). Catamaran 'as from EUR 86' does not say per person; read as per person on a shared basis. Le Morne section 2 closure: communiqué of 6 October 2026 and Cabinet highlights of 2 October 2026 (reader copy says 'since October 2026'). Drive times rounded per the edition (airport-Blue Bay 11 km about 20 minutes; Le Morne-Chamarel about 12 km about 20 minutes; Blue Bay-Le Morne about an hour and a quarter).",
+      "Blind score 7.0 (2026-12-01); fixed: own itemised mid-range budget section with the London flight line and the total in the answer; book-first line; Aapravasi Ghat hours with a Sunday swap; Gorges Viewpoint and Alexandra Falls on Day 5; Day 6 is the Le Morne Brabant hike (UNESCO, 07:00-16:00, last start 14:30, ends at 260 m) with the dolphin boat as the morning alternative; Day 9 is the EUR 86 catamaran from Grand Baie public beach (08:30-16:00); food box rebuilt with named places and prices; hotels from hotels.md; cyclone season 1 November to 15 May; airport 72 km; Day 10 duplicate cut; cautions cut (stonefish, demonstrations, carry little, operator permit); petty-crime line facts first, linking health-and-safety.",
+      "Round 3 (2026-12-01, hotels.md frozen): itinerary re-based on the mid band (Chantauvent Guest House, Happy Days Guest House, Veranda Grand Baie), rate lines copied word for word, tourist fee stated once (Day 1); budget section now 155,200 for two (77,600 each, EUR 2,977), copying trip-cost mid. Le Morne to Grand Baie written 'about 70 km' (OSRM 72.5 km from the Le Morne point; Happy Days is further north). The Riu is no longer named in this guide.",
+      "Pereybère 2.8 km from Grand Baie: grand-baie-and-the-north's OSRM figure. 'About twice Port Louis's December rain' = WMO normals Plaisance 172.0 mm vs Port Louis 85.0 mm (sources kept). Frederik Hendrik hours re-read from the Museums Council page on 1 December 2026; Totof EUR 18 re-read. Karlos MUR 6,500 re-read ('Rs 6,500 per person').",
+      "Blind score 2 8.0 (2026-12-01); fixed: no hotel name in the answer (round 3); bands now match where-to-stay (Chantauvent, Happy Days, Veranda Grand Baie, round 3); km sum corrected (about 130 km between bases, 11 km in, 72 km out); Day 2 filled (Totof glass-bottom boat EUR 18, Frederik Hendrik Museum free with hours); Day 3 Foundation phone line and the rainfall sentence trimmed; Day 6 dolphin day priced (Karlos MUR 6,500) with the rules in one sentence; Day 7 Grand Baie evening and Pereybère; Day 9 catamaran 'about EUR 86 each, assuming the listed price is per person' and the lunch explained; food box rebuilt from the budget's own meals; car days explained with the 7-for-6 offer (nine paid), budget now MUR 151,800 for two.",
+      "Round 3 sources: Port Louis day facts copied from port-louis's sources (MTPA market, Chinatown, Le Caudan and Port Louis pages; City Council market hours; Rough Guides for the Victorian gates and the 19th-century founding of Chinatown). Grand Baie to Port Louis 'about 26 km, about 20 minutes without traffic' as in port-louis. Families FAQ follows where-to-stay's families paragraph; its sources are the KAYAK Veranda Belle Mare and Mr & Mrs Smith LUX* Belle Mare pages (no tourism-authority page states which coast suits families; the MTPA Belle Mare page carries only a 'Family' menu tag). Budget section copies trip-cost mid (food 33,800; see the catamaran note for the final figures). Le Morne Plage's menu does not say whether non-guests are served (as in le-morne). The route map is unchanged: it draws the Port Louis day trip and no boat leg, so the day swap does not move it.",
+      "Blind score 3 8.0 (2026-12-01); fixed: catamaran moved to Day 8 (Belle Mare Tours, EUR 65 per person with lunch on board; Catamaran Cruises from EUR 86 as a second option) and Port Louis to Day 9 with the Sunday swap reworded; Port Louis day filled (Central Market, Chinatown, Lai Min lunch, Le Caudan); Frederik Hendrik Museum contents; Île aux Aigrettes in blue-bay's wording (Pointe Jérôme jetty, about 10 minutes, 1.5-2 hour ranger walk, fee given at booking) and left out of the total; meals from Ynot Food Garden and Le Morne Plage as in trip-cost; budget 151,500 for two (75,750 each, about EUR 2,910); drive ranges (each move about an hour and a quarter, airport from Grand Baie one to one and a half hours); ministry-permits clause cut; families FAQ points to Belle Mare as where-to-stay does; food box adds fish vindaye and Le Morne Plage's chicken curry.",
+      "Catamaran (coordinator's edition choice, page re-read 1 December 2026): Belle Mare Tours, 'From €65 per person', 09:00, about 8 h from Sunset Boulevard, lunch and drinks on board; Catamaran Cruises kept as a second option with the grand-baie wording. Budget copies trip-cost mid: sights 9,600, 10% 13,800, total 151,500 for two (75,750 each, EUR 2,906), flight 119,400-122,500 per person.",
+      "Round 4: budget copies trip-cost mid (tripcost_calc4.py): food 32,600 (meals 11,610 + drinks 4,141 per person, x2, + Ynot delivery 7 x 150), sights 9,600, 10% 13,600, total 150,100 (exact 150,067), 75,050 each, EUR 2,879 for two; flight 118,650-121,750 per person (text 118,700-121,800). Wapalapam prices copied from le-morne's digimenu row (that page answered 403 on re-open, not retried); hours from wapalapam.com, re-opened. Pamplemousses garden facts and fee copied from grand-baie-and-the-north's SSRBG rows; it is listed as an extra, so totals match trip-cost. 'About 70%' of Mauritians descending from indentured labourers is the Aapravasi factsheet's figure (kept). Families FAQ unchanged in substance (where-to-stay), hedge cut.",
+      "Blind score 4 8.2 (2026-12-01); fixed: Day 6 retitled, the Karlos dolphin day replaces the hike as a whole day; research phrases cut (alternative catamaran operator, 'No fee is published'); extras listed once in the budget (Totof EUR 18, Île aux Aigrettes fee at booking, dolphin day MUR 6,500, Pamplemousses MUR 300); Ynot's MUR 150 delivery counted; Le Morne lunch and dinners at Wapalapam Island Eatery (open to 22:00) with menu prices; budget paragraph split into food, car and sights; car sentence simplified; food box five distinct dishes with dholl puri; hotel notes and Day 4 and Day 7 hotel lines as sentences ('centre of Le Morne' dropped); Day 10 morning at the Pamplemousses garden. Total 150,100 for two (75,050 each, about EUR 2,880), identical with trip-cost mid.",
+      "Round 5: budget copies trip-cost mid (tripcost_calc5.py): food 34,700, sights 12,100 (Totof and Pamplemousses now in), 10% 14,100, total 155,100 (exact 155,113), about 77,600 each, EUR 2,975 for two; flight GBP 708 for 10-24 December 2026 = 44,102, with flight 121,659 per person. Grand Bassin facts from the MTPA Ganga Talao page (via chamarel-and-black-river-gorges); Blue Bay-Grand Bassin 30.7 km (OSRM model 33 min) and Grand Bassin-Le Morne 29.4 km (model 37 min), written about half an hour and about 40 minutes; Pamplemousses to the airport written 'about an hour and a quarter' (Grand Baie-airport one to one and a half hours, garden 14 km along). Dress line: Government of Canada's conservative-dress advice (as in festivals). Le Morne Beach description from le-morne and the MTPA Le Morne Beach page. Enso and Wapalapam prices copied from le-morne's rows (digimenu 403 on 2 December 2026, not retried). Day 3 rain line made year-round (no figure).",
+      "Blind score 5 8.0 (2026-12-02); fixed: all-in (glass-bottom boat and Pamplemousses in the total, 'Four things in the plan are extra' removed; Île aux Aigrettes and the dolphin day each said once as outside the budget); meals local and in route order (Grillade Charbon Local and Ferney Nature Lodge on Day 2, Blue Bamboo on Day 3, Enso and Wapalapam at Le Morne, Le Capitaine and Pomme d'Amour at Grand Baie, Le Fangourin near Pamplemousses for the Day 10 lunch); breakfast basis stated once; month named (early December 2026) with the December flight fare; car periods explained; Day 4 by Grand Bassin with drive times; Le Morne Beach and lagoon described once on Day 4 and the repeated afternoon line on Day 6 cut; Chantauvent's restaurant as in where-to-stay and blue-bay; Day 3 rain line year-round; cyclone line at the boat day. Total 155,100 for two, identical with trip-cost mid.",
+      "2026-12-02 (blue-bay-and-mahebourg blind score 10): Ferney Discovery menu description re-read from its PDF and aligned with blue-bay-and-mahebourg and mauritius-trip-cost (set menu: snacks including gâteaux piment, palm-heart salad, one main of four including the venison curry and the seafood stew with okra, cassava pudding); price MUR 1,450 unchanged and matching the PDF; the PDF source's supports line still names only the venison curry.",
+      "2026-12-05 (finishing writer, round A): budget aligned with mauritius-trip-cost round A (mid MUR 153,500 for two, 76,700 each, EUR 2,944 shown 2,940; with flight 120,900 pp); Grand Baie breakfasts outside the total with one plain sentence (proxy MUR 245 from Mahébourg removed: rules, price locally); ledger prose cut (four-decimal rates, rental periods); car age and excess at Day 1; Chamarel Waterfall at Day 5 (Geopark waterfall page, as chamarel guide); coral garden at Day 2 (govmu Explore Mauritius, as blue-bay guide); crime line attributed to the UK FCDO and Flic en Flac dropped (not on this route); cyclone repeat at Day 8 cut; FAQ ties cyclone to flexible bookings.",
+      "2026-12-05 round B: cyclone booking advice moved to the Day 1 car paragraph (FAQ shortened); Day 2 Wednesday/Sunday museum note (hours already in text); Day 6 walk duration (le-morne: 1.5-2 h there and back) and afternoon at the monument and beach; budget dish prices shown singly as in the food box.",
+      "2026-12-05 fix round f1 (blind score r0 7.5). Done: drive times are now either the Airport Taxi Owners Association's own estimates (airport to Blue Bay about 20 minutes, airport to the north 1 h to 1 h 30; PDF re-read today) or the distance with what it means for the day (Blue Bay-Grand Bassin-Le Morne, Le Morne-Chamarel, Le Morne-Grand Baie, Grand Baie-Port Louis, Belle Mare); Day 10 states which flight times fit (leave Beau Plan by about 14:00 for a flight at 18:30 or later; garden only for a flight from about 15:00; 58 km = 72.0 less 14.0, as mauritius-7-days) and the FAQ uses the same 1 to 1½ hours; cyclone advice only at Day 1 and the Day 5 line (FAQ replaced by the flight-time question; season dates only in the intro and the season field); doubled 'start early' and the second 'swim inside the marked' cut; food paragraph rewritten as a per-day figure and three per-base subtotals for two (Blue Bay 9,460 = meals 7,540 + breakfasts 1,470 + Ynot delivery 450; Le Morne and Chamarel 7,860; Grand Baie, Port Louis and Day 10 lunch 7,590; drinks 8,282; sum 33,192, shown 9,500 / 7,900 / 7,600 / 8,300 against 33,200); dinners in the days now local dishes (Ynot's fish vindaye on Day 3, Pomme d'Amour rougaille on Day 7, Le Capitaine curry on Day 8) and the food box's meal plans match the days; second catamaran operator (Catamaran Cruises Mauritius, EUR 86, public beach, 08:30-16:00, home page and FAQ read today); one allergen sentence at the Ferney dinner; Canada sentence follows the page's wording (petty crime more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; avoid walking alone after dark; re-read today); Grand Baie described from the two MTPA pages (re-read today); 'the ten days are charged as nine'; research sentence 'no café in the town publishes its prices' and the source notes ('Used for the rate only', 'the edition's shared 72 km') removed; sources cut from 98 to 70, the ten OSRM legs merged into one entry. Not done, and why: (1) Île aux Aigrettes fee: mauritian-wildlife.org returned nothing again today (tried once, not worked around) and no official page gives a current fee, so the walk stays outside the total with one plain sentence; a weather line was added as planning advice only (no official cancellation rule found). (2) Grand Baie breakfasts stay outside the total: shared fact of the edition (trip-cost round A; no priced breakfast menu in Grand Baie; Veranda Grand Baie's own page read today shows no breakfast price), and the shared total MUR 153,500 was not changed. (3) Blue Bamboo's shrimp salad, pasta and pizza remain in the shared food line (trip-cost mid-range Blue Bay meals), so the meal is kept as the arrival-night dinner on Day 1 and the pizza lunch is no longer itemised in the text. (4) Sources: 70, not about 40; every remaining entry carries a claim in the text, the food box or the budget (13 are the menus the meals are priced from). The drinks subtotal's menu sources (Le Morne Plage, New Ravinale, Botteghita) are listed in mauritius-trip-cost, not here. (5) Hotel rates are the edition's shared KAYAK lines, labelled as early-December 2026 one-night rates; not changed. Small cuts that followed dropped sources: the south-east rain sentence (WMO normals), stonefish and the drowning clause (German advice), the Rhumerie visit price (not in the mid-range budget), the Gorges Viewpoint, Enso's closing time, the market's Victorian gates and Chinatown's founding date (Rough Guides), the garden's 33 ha and tortoises. The answer's 'about 130 km' stands for the route as written (60.1 km by Grand Bassin plus about 70 km).",
+      "2026-12-05 consistency sweep: item 5: Chantauvent's own Confort-rooms page (re-read today: 'Breakfast included') makes the USD 127 rate breakfast included, as in blue-bay, trip-cost and where-to-stay (Day 1 and the hotel box); the Mugg & Bean Blue Bay breakfasts and their source are gone. Grand Baie breakfasts now inside the total at Sunset Restaurant, MUR 470 a person (omelette Rs 310 + coffee with milk Rs 160, menu PDF re-read today). Totals are mauritius-trip-cost's mid-range: food 33,192 -> 34,542 (34,500; 1,727 pp a day); 10% 14,089 (14,100); total 153,494 -> 154,979, shown 153,500 -> 155,000; pp 77,490 (77,500); EUR 2,973 (2,970); per day 15,498 (15,500); besides the room and the tourist fee 9,550, shown 9,600 (was 8,800, from the older model), in trip-cost's sentence; with London flights 121,100-124,200 pp. Base food lines for two: Blue Bay 9,500 - 1,470 = about 8,000; Grand Baie and Port Louis 7,600 + 2,820 = about 10,400. Items 6 and 9 checked: no weather-refund claim for Catamaran Cruises; car conditions as the firm's page (21+, licence two years, excess EUR 675, EUR 15 each way at the airport)."
+    ]
   },
-  {
-   "title": "Day 3 · Île aux Aigrettes and a slow day",
-   "paragraphs": [
-    "Île aux Aigrettes is a 27-hectare island of coral limestone about 850 m off the coast in Mahébourg Bay. It was declared a nature reserve in 1965, and restoration work by the Mauritian Wildlife Foundation since 1985 has brought back much of its native forest. Today it holds about a fifth of the world's pink pigeons, along with free-ranging giant tortoises. The boat leaves from the old Sands jetty at Pointe Jérôme and crosses in about 10 minutes, and a Foundation ranger leads a walk of 1.5 to 2 hours through the ebony forest, looking for the pink pigeon, the Mauritius fody and the Mauritius olive white-eye. Visits are guided tours only, booked ahead with the Foundation on +230 631 2396, which quotes the fee and the boat times when you book. Take the first morning it offers, Day 2 or Day 3, so that a visit stopped by wind or rain can move to the other; the lagoon and the museum fit either day.",
-    "Keep the rest of Day 3 for the beach and lagoon at Blue Bay, which suits the drive west tomorrow. Dinner comes to the room: Ynot Food Garden, on L'Escalier Road in Plaine Magnien, is open daily from 11:00 to 21:00 and delivers to Pointe d'Esny for MUR 150 an order. Its fish vindaye, fish in a mustard, turmeric and vinegar sauce, costs MUR 400, with steamed rice at MUR 140."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Day 4 · Blue Bay to Le Morne by Grand Bassin",
-   "paragraphs": [
-    "Drive inland to Grand Bassin, about 31 km from Blue Bay. Also called Ganga Talao, it is a crater lake high in the mountains of Savanne and one of the most important Hindu sites in Mauritius: a 33-metre statue of Shiva stands at the gateway, shrines where people pray and make offerings line the shore, and monkeys play along the path round the water. It is a place of worship first, so walk the shoreline quietly and cover shoulders and knees. From the lake, Le Morne is about 29 km down through the hills to the south-west coast, so with an hour at the lake the move fills the morning.",
-    "Happy Days Guest House, at 125 La Gaulette Village on the coast road north of the Le Morne peninsula, is the address for the next three nights. It was from USD 127 for two in a deluxe room on an early-December night, with breakfast included. La Gaulette sits under Le Morne Brabant, the flat-topped peak that closes the island's south-west corner. Le Morne Beach, the public beach at the foot of the mountain, is a long stretch of white sand under coconut palms with the cliffs behind it, and the lagoon in front is shallow and calm inside the reef; wear water shoes against coral, and stay on for the sunset. Dinner is at Enso in La Gaulette, where a fish curry with rice and cucumber salad costs MUR 750; the [Le Morne guide](mauritius/le-morne) covers the lagoon and the mountain in detail."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Day 5 · Chamarel and Black River Gorges",
-   "paragraphs": [
-    "Chamarel is about 12 km from Le Morne, up a winding road into the hills. The Chamarel 7 Coloured Earth Geopark is open October to May from 08:30 to 17:30, with the last ticket sold at 17:00, and June to September from 08:30 to 17:00, including Sundays and public holidays. A non-resident adult pays MUR 800 and a child from 5 to 11 pays MUR 400; children under 5 enter free. Payment is by MUR cash, card or a local mobile app, and the geopark takes no foreign cash. The same ticket covers the viewpoints over the Chamarel Waterfall, the highest in Mauritius at nearly 100 m, fed by three streams. Allow 45 minutes to 2 hours: the dunes of red, brown, violet, green, blue, purple and yellow earth come from iron and aluminium oxides left by erosion of the volcanic island, and drones are not allowed. Lunch at L'Alchimiste, the restaurant of the Rhumerie de Chamarel, where a chicken and shrimp curry with lentils and rice costs MUR 850.",
-    "Ebony Forest, on the ridge above the village, has hikes of 2.3 km to 6.1 km, graded easy, and charges MUR 600 for a non-resident adult. From the village the Plaine Champagne road climbs east into Black River Gorges National Park, 6,574 ha of forest and the island's first national park (proclaimed in 1994), with more than 50 km of trails up to Black River Peak at 828 m. The signposted Alexandra Falls viewpoint, 11 km from Chamarel by that road, looks over the waterfall and the park. Mountain roads are prone to landslides in heavy rain, and in cyclone weather this day is the first to drop."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Day 6 · Le Morne Brabant, or a dolphin day",
-   "paragraphs": [
-    "Start early on Le Morne Brabant, while the air is cool. UNESCO inscribed the Le Morne Cultural Landscape in 2008: the mountain served as a fortress for people who had escaped slavery, and it became a symbol of their fight for freedom. Access is free, and the trail is open every day, public holidays included, from 07:00 to 16:00, with the last start at 14:30. The open part, 2.53 km of grade 1 path, climbs to the second viewpoint at 260 m with the lagoon below, and the walk ends there: the section above it to the metal cross at 492 m has been closed for rockfall risk since the Le Morne Heritage Trust Fund's notice of 6 October 2026, even to walkers with a guide. It is about 5 km there and back, which leaves the afternoon for the Slave Route Monument at the foot of the mountain and to Le Morne Beach until sunset. The [Le Morne guide](mauritius/le-morne) has the trailhead and the registered guides.",
-    "For a day on the water instead of the hike, Karlos Excursions takes the whole day from Le Morne: dolphin watching, Crystal Rock, snorkelling and a beach barbecue with drinks on Île aux Bénitiers, at MUR 6,500 per person, which is not in the budget below. Paid dolphin trips may run only from 06:00 to noon, and swims with dolphins only from 06:00 to 09:00, on a boat carrying the Tourism Authority label."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Day 7 · Le Morne to Grand Baie",
-   "paragraphs": [
-    "Drive about 70 km north up the west side of the island, past Port Louis, to Grand Baie. Leave after the morning rush hour around the capital and arrive for a late lunch: Pomme d'Amour on Royal Road serves a fish curry with eggplant for MUR 345. Veranda Grand Baie, a four-star hotel on Royal Road, is the address for the last three nights. It was from USD 141 for two in a king room on an early-December night, with no meals included; the hotel also sells all-inclusive stays.",
-    "Grand Baie sits around a horseshoe-shaped, sheltered bay where fishing boats and catamarans ride at anchor. It is the liveliest town on the island: some 50 cafés and restaurants line the bay and the coast road north to Pereybère, 2.8 km away, beach clubs and bars put on live bands and sega through the week, and the shopping runs from boutiques and malls to the Grand Bazar market. Dinner on the first evening is back at Pomme d'Amour, an octopus salad (MUR 235) and a prawn rougaille (MUR 375). The UK FCDO warns of petty crime in Port Louis and Grand Baie, and Canada's travel advice says it is more frequent there at night and advises against walking alone after dark, so leave nothing in the car and take a taxi back from a late evening. The [health and safety guide](mauritius/health-and-safety-mauritius) has the rest, and the [Grand Baie and the north guide](mauritius/grand-baie-and-the-north) covers the town."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Day 8 · The northern islets and Cap Malheureux",
-   "paragraphs": [
-    "Belle Mare Tours runs a full-day catamaran from Sunset Boulevard in Grand Baie, starting at 09:00 for about eight hours on the water, at EUR 65 per person. Lunch is served on board (salads, garlic bread, grilled chicken, fish or sausage, flambéed banana and fruit salad), with water, soft drinks, beer, wine and local rum, and snorkelling is included; book at least two days ahead. The captain may change the route for weather and sea conditions. Catamaran Cruises Mauritius sails a similar shared day from the public beach in Grand Baie, from 08:30 to 16:00, from EUR 86. The day pairs snorkelling in the lagoon at Flat Island, the largest of the northern islets at 253 ha and a quarantine station in the 19th century, with time on Îlot Gabriel, a small island of dunes with a white sandbar, and the cliffs of Coin de Mire (Gunner's Quoin), shaped like a whale; all are nature reserves. Back ashore in the late afternoon, drive on to Cap Malheureux, where the red-roofed church of Notre Dame Auxiliatrice stands on the shore with Coin de Mire behind it. Dinner in Grand Baie is at Le Capitaine on Royal Road, where the chicken and prawn curry costs MUR 800.",
-    "For a day on the east coast instead, Belle Mare is about 36 km from Grand Baie; the [Belle Mare and the east guide](mauritius/belle-mare-and-the-east) covers the beaches and Île aux Cerfs."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Day 9 · Port Louis and the Aapravasi Ghat",
-   "paragraphs": [
-    "Port Louis is about 26 km south of Grand Baie. Set off once the morning rush hour into the capital has passed; the day belongs to the Aapravasi Ghat, the immigration depot built in 1849 that received indentured labourers until the system ended in 1910; the first arrived in Mauritius in 1834. It was inscribed on the World Heritage List on 16 July 2006. More than 462,000 labourers passed through, nearly all of them from India, and about 70% of Mauritians today descend from them. The visit starts at the Beekrumsing Ramlallah Interpretation Centre, then the site itself, and takes about an hour. Entry is free; the site opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00, and closes on Sundays and public holidays, so if Day 9 falls on a Sunday, swap it with Day 8. Park at Le Caudan Waterfront, a short walk away.",
-    "From the Ghat, walk to the Central Market, also called Bazaar Port Louis, open Monday to Saturday from 05:00 (05:30 in winter) to 18:00 and on Sundays until noon, with fruit and vegetable stalls, kiosks selling samosas, dholl puri and glasses of alouda, and crafts on the first floor. Chinatown begins next to the market around Royal Road; it is one of the oldest Chinatowns in Africa, and its family shops, biscuit shops and dim sum sit among murals such as the panda on Emmanuel Anquetil Street. Lunch at Lai Min on Royal Road, where a calamari chop suey with rice costs MUR 310, then end the day at Le Caudan Waterfront on the harbour, a short walk from the market, where a walkway under colourful umbrellas leads past cafés, the Caudan Arts Centre and L'Allée des Artistes, where local artists show their work. The [Port Louis guide](mauritius/port-louis) has the day in order."
-   ],
-   "asOf": "2026-12-01"
-  },
-  {
-   "title": "Day 10 · Pamplemousses and the airport",
-   "paragraphs": [
-    "Leave Grand Baie after breakfast for the Sir Seewoosagur Ramgoolam Botanic Garden at Pamplemousses, 14 km south on the way to the airport, open every day from 08:30 to 17:30 (MUR 300 for a non-resident visitor aged 5 or over). It began in 1736 as the vegetable garden of Governor Mahé de Labourdonnais's Mon Plaisir estate and its long walks are known for two things: the giant Amazon water lilies that fill the rectangular pond, and some 80 kinds of palm, among them the talipot, which flowers once and dies. Allow about two hours.",
-    "Lunch nearby at Le Fangourin, the restaurant of L'Aventure du Sucre in Beau Plan, 1.7 km from the garden, open Monday to Saturday with the last order for main courses at 15:45; its chicken and prawn curry costs MUR 1,000. On a Sunday, and from 24 to 26 December and 31 December to 2 January, when L'Aventure du Sucre is closed, eat before leaving Grand Baie. From Pamplemousses the airport is another 58 km, on the road past Port Louis, and the whole run from the north takes 1 to 1½ hours. Leave Beau Plan by about 14:00, and the day suits a flight that takes off at 18:30 or later, with three hours in hand at the airport. For a flight between about 15:00 and 18:30, see the garden at its 08:30 opening, skip the lunch and be back on the road by about 10:30; for an earlier flight, drive straight to the airport."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "What the ten days cost for two",
-   "asOf": "2026-12-01",
-   "paragraphs": [
-    "At mid-range, ten days cost about MUR 153,500 for two adults sharing, about MUR 76,700 each or about EUR 2,940 for the couple, at the lowest one-night room rates for early-December 2026 stays; rates rise through December. That covers the nine nights above, the tourist fee, every meal and drink except breakfast on the three Grand Baie mornings, the hire car and its fuel, the glass-bottom boat, the Chamarel sights, the islet catamaran, the Pamplemousses garden, a tourist SIM each and 10% for tips and extras. It works out at about MUR 15,300 a day for two, of which about MUR 8,800 is everything besides the room. Our [trip-cost guide](mauritius/mauritius-trip-cost) shows every line, with a budget and an upper version.",
-    "| For two (MUR) | Mid-range |\n|---|---:|\n| Rooms · nine nights | 56,700 |\n| Tourist fee · EUR 54 | 2,800 |\n| Food and drinks · ten days | 33,200 |\n| Hire car, airport delivery, fuel | 31,200 |\n| Glass-bottom boat, Chamarel, Ebony Forest, catamaran, Pamplemousses | 12,100 |\n| Two tourist SIMs | 3,600 |\n| 10% for tips and extras | 14,000 |\n| **Total** | **153,500** |",
-    "Rooms are the rates above, converted at about MUR 47.8 to the US dollar. Food and drinks come to about MUR 1,660 per person a day, priced from the menus of the places named in the days above. For two, that is about MUR 9,500 over the Blue Bay days, where lunch from the grill in Mahébourg costs MUR 210 each, the Ferney set dinner MUR 1,450 each, and breakfast is an omelette and toast with coffee at Mugg & Bean in the Bo'Valon Mall near Mahébourg (MUR 245). It is about MUR 7,900 around Le Morne and Chamarel, where Happy Days includes breakfast and a fish curry dinner costs MUR 750 at Enso and MUR 850 at Wapalapam Island Eatery in La Gaulette. It is about MUR 7,600 for Grand Baie, Port Louis and the last lunch, where two dishes at Pomme d'Amour cost MUR 610 to MUR 730 and the day on the catamaran includes lunch. Drinks, a coffee or fresh juice, a soft drink and a beer a day each, add about MUR 8,300 for two. Veranda Grand Baie's rate is room only, so breakfast on the three Grand Baie mornings is extra.",
-    "The car is Mauritius Car Rental's Hyundai i20 at USD 65 a day, plus EUR 30 for airport delivery and collection. The firm gives one day free in every seven, so the ten days are charged as nine. Fuel is counted for about 350 km at about 6 litres per 100 km, at MUR 77.70 a litre.",
-    "Each of you pays the glass-bottom boat (EUR 18), the Chamarel Geopark (MUR 800), Ebony Forest (MUR 600), the catamaran (EUR 65, lunch included) and the Pamplemousses garden (MUR 300), and each takes an Emtel Tourist SIM (EUR 35). The Île aux Aigrettes walk is the one visit of the plan outside the total, because its fee is quoted at booking.",
-    "A London return flight with Air Mauritius costs from about GBP 700-750 per person in economy for stays of one to two weeks departing between December 2026 and March 2027, about MUR 43,600-46,700, which brings the trip to about MUR 120,400-123,500 per person."
-   ]
-  }
- ],
- "faqs": [
-  {
-   "q": "Is this nine nights or ten?",
-   "a": "Nine nights: three at Blue Bay, three at Le Morne and three at Grand Baie. Day 10 is the flight home."
-  },
-  {
-   "q": "How much does the loop cost?",
-   "a": "About MUR 153,500 for two at mid-range in early December 2026, or about EUR 2,940, including rooms, meals except three Grand Baie breakfasts, the car, the boat trips, sights, SIMs and 10% for tips. A London return flight adds about GBP 700-750 per person, for a total of about MUR 120,400-123,500 each."
-  },
-  {
-   "q": "Do I need a hire car?",
-   "a": "A car makes the two moves between bases and the Chamarel day simple, and traffic keeps left. Without one, book a taxi for each move and for the Chamarel day, and read the transport guide for the options."
-  },
-  {
-   "q": "Can families use these hotels?",
-   "a": "Yes at Grand Baie, where Veranda Grand Baie has a kids club; the two guest houses are small and simple. For small children, Belle Mare on the east coast is the easiest base, and the [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the family stays."
-  },
-  {
-   "q": "Which flight home fits Day 10?",
-   "a": "With the garden and lunch at Pamplemousses, a flight that takes off at 18:30 or later. With the garden only, a flight from about 15:00. For a morning flight, drive straight from Grand Baie, 72 km and 1 to 1½ hours by road, or run the loop the other way round."
-  },
-  {
-   "q": "Can I run the loop the other way round?",
-   "a": "Yes: land and go straight north to Grand Baie (72 km, 1 to 1½ hours by road), then Le Morne, then Blue Bay, 11 km from the airport, which keeps the shortest drive for departure day."
-  }
- ],
- "related": [
-  "mauritius-trip-cost",
-  "transport-mauritius",
-  "where-to-stay-mauritius",
-  "blue-bay-and-mahebourg",
-  "le-morne"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-05",
- "hotelBases": [
-  {
-   "name": "Chantauvent Guest House",
-   "address": "Coastal Road, Pointe d'Esny, Blue Bay, Mauritius",
-   "nights": 3,
-   "hotel": true,
-   "note": "Nights 1-3. A guest house with a private beach, an outdoor pool, a restaurant and a bar, from USD 127 for two in a double room on an early-December night, with no meals included."
-  },
-  {
-   "name": "Happy Days Guest House",
-   "address": "125 La Gaulette Village, Le Morne, Mauritius",
-   "nights": 3,
-   "hotel": true,
-   "note": "Nights 4-6. A guest house in La Gaulette, on the coast road north of the Le Morne peninsula, from USD 127 for two in a deluxe room on an early-December night, with breakfast included."
-  },
-  {
-   "name": "Veranda Grand Baie",
-   "address": "Royal Road, Grand Baie, Mauritius",
-   "nights": 3,
-   "hotel": true,
-   "note": "Nights 7-9. A four-star hotel on Royal Road, from USD 141 for two in a king room on an early-December night, with no meals included; the hotel also sells all-inclusive stays."
-  }
- ],
- "staySection": 0,
- "stayProfile": "route",
- "stayText": "Three bookings in route order. Rates are the lowest for two for one night in early December 2026; add the tourist fee of EUR 3 per guest aged 12 or over per night.",
- "food": [
-  {
-   "name": "Fish vindaye",
-   "description": "Fish cooked in a mustard, turmeric and vinegar sauce, a Mauritian dish served with rice.",
-   "whereToLook": "Ynot Food Garden on L'Escalier Road, Plaine Magnien, open daily from 11:00 to 21:00, which delivers to Pointe d'Esny: MUR 400, with steamed rice at MUR 140.",
-   "mealPlan": "Dinner at Blue Bay on Day 3."
-  },
-  {
-   "name": "Chicken and shrimp curry",
-   "description": "Mauritian curry, cooked with chicken and shrimp and served with lentils and rice.",
-   "whereToLook": "L'Alchimiste, the restaurant of the Rhumerie de Chamarel, MUR 850.",
-   "mealPlan": "Lunch on the Chamarel day, Day 5."
-  },
-  {
-   "name": "Calamari chop suey",
-   "description": "A Sino-Mauritian stir-fry of squid and vegetables; Chinese cooking is the most present in the island's restaurants.",
-   "whereToLook": "Lai Min on Royal Road, Port Louis, MUR 270, with white rice at MUR 40.",
-   "mealPlan": "Lunch on the Port Louis day, Day 9."
-  },
-  {
-   "name": "Rougaille",
-   "description": "The Creole tomato, onion and thyme sauce, cooked with fish, prawns or sausages and served with rice, lentils and pickles.",
-   "whereToLook": "Pomme d'Amour on Royal Road, Grand Baie, where a prawn rougaille costs MUR 375 and an octopus rougaille MUR 335.",
-   "mealPlan": "Dinner in Grand Baie on Day 7, after an octopus salad (MUR 235)."
-  },
-  {
-   "name": "Dholl puri",
-   "description": "A thin flatbread stuffed with ground split peas, eaten in pairs with curry and chutney; a pair of dholl puri with a glass of alouda is a favourite island snack.",
-   "whereToLook": "The street-food kiosks of the Central Market in Port Louis, which also sell samosas and alouda.",
-   "mealPlan": "A snack on the Port Louis day, Day 9."
-  }
- ],
- "foodSection": 9,
- "coordinates": [
-  57.71815,
-  -20.44324
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "M2 fix 2026-12-01: description cut to 155 characters; Astroea's 'adults only' claim removed (it appears only in KAYAK's URL, not in any page text; where-to-stay does not claim it), stayText and the families FAQ now name only the Riu; Veranda Grand Baie's KAYAK rate is marked 'No inclusions' and is now called room only; rate dates added to the hotel notes; added the official airport taxi fare to Blue Bay (MUR 1,000), L'Alchimiste lunch, the Rhumerie visit and Ebony Forest on day 5 (priced in mauritius-trip-cost), and a link to the trip-cost guide with its mid-range total.",
-   "Hotel rates are KAYAK 'deals from' nightly rates with fees (no stay dates in page text); KAYAK's December averages are higher (Astroea USD 262, Riu USD 545).",
-   "Distances and drive times are OSRM car routing on OpenStreetMap data, not a road authority. 'Flat-topped' for Le Morne Brabant is unsourced descriptive wording.",
-   "Hotel lines copied from .work/hotels.md (1 December 2026). The Blue Bay stay is now Blue Beryl Guest House (hotels.md mid band; room only), replacing Astroea (now budget, board not stated), so the itinerary matches the trip-cost mid-range. Blue Beryl 'about 270 m from Blue Bay beach' = KAYAK listing 'Blue Bay Beach 298 yd'.",
-   "Budget section copies mauritius-trip-cost's mid-range lines (rooms 86,100; fee 2,800; food 24,700; car 34,300; sights with catamaran 11,800; SIMs 3,600; 10% 16,300; total 179,600; EUR 3,445 for two at 52.1352). Catamaran 'as from EUR 86' does not say per person; read as per person on a shared basis. Le Morne section 2 closure: communiqué of 6 October 2026 and Cabinet highlights of 2 October 2026 (reader copy says 'since October 2026'). Drive times rounded per the edition (airport-Blue Bay 11 km about 20 minutes; Le Morne-Chamarel about 12 km about 20 minutes; Blue Bay-Le Morne about an hour and a quarter).",
-   "Blind score 7.0 (2026-12-01); fixed: own itemised mid-range budget section with the London flight line and the total in the answer; book-first line; Aapravasi Ghat hours with a Sunday swap; Gorges Viewpoint and Alexandra Falls on Day 5; Day 6 is the Le Morne Brabant hike (UNESCO, 07:00-16:00, last start 14:30, ends at 260 m) with the dolphin boat as the morning alternative; Day 9 is the EUR 86 catamaran from Grand Baie public beach (08:30-16:00); food box rebuilt with named places and prices; hotels from hotels.md; cyclone season 1 November to 15 May; airport 72 km; Day 10 duplicate cut; cautions cut (stonefish, demonstrations, carry little, operator permit); petty-crime line facts first, linking health-and-safety.",
-   "Round 3 (2026-12-01, hotels.md frozen): itinerary re-based on the mid band (Chantauvent Guest House, Happy Days Guest House, Veranda Grand Baie), rate lines copied word for word, tourist fee stated once (Day 1); budget section now 155,200 for two (77,600 each, EUR 2,977), copying trip-cost mid. Le Morne to Grand Baie written 'about 70 km' (OSRM 72.5 km from the Le Morne point; Happy Days is further north). The Riu is no longer named in this guide.",
-   "Pereybère 2.8 km from Grand Baie: grand-baie-and-the-north's OSRM figure. 'About twice Port Louis's December rain' = WMO normals Plaisance 172.0 mm vs Port Louis 85.0 mm (sources kept). Frederik Hendrik hours re-read from the Museums Council page on 1 December 2026; Totof EUR 18 re-read. Karlos MUR 6,500 re-read ('Rs 6,500 per person').",
-   "Blind score 2 8.0 (2026-12-01); fixed: no hotel name in the answer (round 3); bands now match where-to-stay (Chantauvent, Happy Days, Veranda Grand Baie, round 3); km sum corrected (about 130 km between bases, 11 km in, 72 km out); Day 2 filled (Totof glass-bottom boat EUR 18, Frederik Hendrik Museum free with hours); Day 3 Foundation phone line and the rainfall sentence trimmed; Day 6 dolphin day priced (Karlos MUR 6,500) with the rules in one sentence; Day 7 Grand Baie evening and Pereybère; Day 9 catamaran 'about EUR 86 each, assuming the listed price is per person' and the lunch explained; food box rebuilt from the budget's own meals; car days explained with the 7-for-6 offer (nine paid), budget now MUR 151,800 for two.",
-   "Round 3 sources: Port Louis day facts copied from port-louis's sources (MTPA market, Chinatown, Le Caudan and Port Louis pages; City Council market hours; Rough Guides for the Victorian gates and the 19th-century founding of Chinatown). Grand Baie to Port Louis 'about 26 km, about 20 minutes without traffic' as in port-louis. Families FAQ follows where-to-stay's families paragraph; its sources are the KAYAK Veranda Belle Mare and Mr & Mrs Smith LUX* Belle Mare pages (no tourism-authority page states which coast suits families; the MTPA Belle Mare page carries only a 'Family' menu tag). Budget section copies trip-cost mid (food 33,800; see the catamaran note for the final figures). Le Morne Plage's menu does not say whether non-guests are served (as in le-morne). The route map is unchanged: it draws the Port Louis day trip and no boat leg, so the day swap does not move it.",
-   "Blind score 3 8.0 (2026-12-01); fixed: catamaran moved to Day 8 (Belle Mare Tours, EUR 65 per person with lunch on board; Catamaran Cruises from EUR 86 as a second option) and Port Louis to Day 9 with the Sunday swap reworded; Port Louis day filled (Central Market, Chinatown, Lai Min lunch, Le Caudan); Frederik Hendrik Museum contents; Île aux Aigrettes in blue-bay's wording (Pointe Jérôme jetty, about 10 minutes, 1.5-2 hour ranger walk, fee given at booking) and left out of the total; meals from Ynot Food Garden and Le Morne Plage as in trip-cost; budget 151,500 for two (75,750 each, about EUR 2,910); drive ranges (each move about an hour and a quarter, airport from Grand Baie one to one and a half hours); ministry-permits clause cut; families FAQ points to Belle Mare as where-to-stay does; food box adds fish vindaye and Le Morne Plage's chicken curry.",
-   "Catamaran (coordinator's edition choice, page re-read 1 December 2026): Belle Mare Tours, 'From €65 per person', 09:00, about 8 h from Sunset Boulevard, lunch and drinks on board; Catamaran Cruises kept as a second option with the grand-baie wording. Budget copies trip-cost mid: sights 9,600, 10% 13,800, total 151,500 for two (75,750 each, EUR 2,906), flight 119,400-122,500 per person.",
-   "Round 4: budget copies trip-cost mid (tripcost_calc4.py): food 32,600 (meals 11,610 + drinks 4,141 per person, x2, + Ynot delivery 7 x 150), sights 9,600, 10% 13,600, total 150,100 (exact 150,067), 75,050 each, EUR 2,879 for two; flight 118,650-121,750 per person (text 118,700-121,800). Wapalapam prices copied from le-morne's digimenu row (that page answered 403 on re-open, not retried); hours from wapalapam.com, re-opened. Pamplemousses garden facts and fee copied from grand-baie-and-the-north's SSRBG rows; it is listed as an extra, so totals match trip-cost. 'About 70%' of Mauritians descending from indentured labourers is the Aapravasi factsheet's figure (kept). Families FAQ unchanged in substance (where-to-stay), hedge cut.",
-   "Blind score 4 8.2 (2026-12-01); fixed: Day 6 retitled, the Karlos dolphin day replaces the hike as a whole day; research phrases cut (alternative catamaran operator, 'No fee is published'); extras listed once in the budget (Totof EUR 18, Île aux Aigrettes fee at booking, dolphin day MUR 6,500, Pamplemousses MUR 300); Ynot's MUR 150 delivery counted; Le Morne lunch and dinners at Wapalapam Island Eatery (open to 22:00) with menu prices; budget paragraph split into food, car and sights; car sentence simplified; food box five distinct dishes with dholl puri; hotel notes and Day 4 and Day 7 hotel lines as sentences ('centre of Le Morne' dropped); Day 10 morning at the Pamplemousses garden. Total 150,100 for two (75,050 each, about EUR 2,880), identical with trip-cost mid.",
-   "Round 5: budget copies trip-cost mid (tripcost_calc5.py): food 34,700, sights 12,100 (Totof and Pamplemousses now in), 10% 14,100, total 155,100 (exact 155,113), about 77,600 each, EUR 2,975 for two; flight GBP 708 for 10-24 December 2026 = 44,102, with flight 121,659 per person. Grand Bassin facts from the MTPA Ganga Talao page (via chamarel-and-black-river-gorges); Blue Bay-Grand Bassin 30.7 km (OSRM model 33 min) and Grand Bassin-Le Morne 29.4 km (model 37 min), written about half an hour and about 40 minutes; Pamplemousses to the airport written 'about an hour and a quarter' (Grand Baie-airport one to one and a half hours, garden 14 km along). Dress line: Government of Canada's conservative-dress advice (as in festivals). Le Morne Beach description from le-morne and the MTPA Le Morne Beach page. Enso and Wapalapam prices copied from le-morne's rows (digimenu 403 on 2 December 2026, not retried). Day 3 rain line made year-round (no figure).",
-   "Blind score 5 8.0 (2026-12-02); fixed: all-in (glass-bottom boat and Pamplemousses in the total, 'Four things in the plan are extra' removed; Île aux Aigrettes and the dolphin day each said once as outside the budget); meals local and in route order (Grillade Charbon Local and Ferney Nature Lodge on Day 2, Blue Bamboo on Day 3, Enso and Wapalapam at Le Morne, Le Capitaine and Pomme d'Amour at Grand Baie, Le Fangourin near Pamplemousses for the Day 10 lunch); breakfast basis stated once; month named (early December 2026) with the December flight fare; car periods explained; Day 4 by Grand Bassin with drive times; Le Morne Beach and lagoon described once on Day 4 and the repeated afternoon line on Day 6 cut; Chantauvent's restaurant as in where-to-stay and blue-bay; Day 3 rain line year-round; cyclone line at the boat day. Total 155,100 for two, identical with trip-cost mid.",
-   "2026-12-02 (blue-bay-and-mahebourg blind score 10): Ferney Discovery menu description re-read from its PDF and aligned with blue-bay-and-mahebourg and mauritius-trip-cost (set menu: snacks including gâteaux piment, palm-heart salad, one main of four including the venison curry and the seafood stew with okra, cassava pudding); price MUR 1,450 unchanged and matching the PDF; the PDF source's supports line still names only the venison curry.",
-   "2026-12-05 (finishing writer, round A): budget aligned with mauritius-trip-cost round A (mid MUR 153,500 for two, 76,700 each, EUR 2,944 shown 2,940; with flight 120,900 pp); Grand Baie breakfasts outside the total with one plain sentence (proxy MUR 245 from Mahébourg removed: rules, price locally); ledger prose cut (four-decimal rates, rental periods); car age and excess at Day 1; Chamarel Waterfall at Day 5 (Geopark waterfall page, as chamarel guide); coral garden at Day 2 (govmu Explore Mauritius, as blue-bay guide); crime line attributed to the UK FCDO and Flic en Flac dropped (not on this route); cyclone repeat at Day 8 cut; FAQ ties cyclone to flexible bookings.",
-   "2026-12-05 round B: cyclone booking advice moved to the Day 1 car paragraph (FAQ shortened); Day 2 Wednesday/Sunday museum note (hours already in text); Day 6 walk duration (le-morne: 1.5-2 h there and back) and afternoon at the monument and beach; budget dish prices shown singly as in the food box.",
-   "2026-12-05 fix round f1 (blind score r0 7.5). Done: drive times are now either the Airport Taxi Owners Association's own estimates (airport to Blue Bay about 20 minutes, airport to the north 1 h to 1 h 30; PDF re-read today) or the distance with what it means for the day (Blue Bay-Grand Bassin-Le Morne, Le Morne-Chamarel, Le Morne-Grand Baie, Grand Baie-Port Louis, Belle Mare); Day 10 states which flight times fit (leave Beau Plan by about 14:00 for a flight at 18:30 or later; garden only for a flight from about 15:00; 58 km = 72.0 less 14.0, as mauritius-7-days) and the FAQ uses the same 1 to 1½ hours; cyclone advice only at Day 1 and the Day 5 line (FAQ replaced by the flight-time question; season dates only in the intro and the season field); doubled 'start early' and the second 'swim inside the marked' cut; food paragraph rewritten as a per-day figure and three per-base subtotals for two (Blue Bay 9,460 = meals 7,540 + breakfasts 1,470 + Ynot delivery 450; Le Morne and Chamarel 7,860; Grand Baie, Port Louis and Day 10 lunch 7,590; drinks 8,282; sum 33,192, shown 9,500 / 7,900 / 7,600 / 8,300 against 33,200); dinners in the days now local dishes (Ynot's fish vindaye on Day 3, Pomme d'Amour rougaille on Day 7, Le Capitaine curry on Day 8) and the food box's meal plans match the days; second catamaran operator (Catamaran Cruises Mauritius, EUR 86, public beach, 08:30-16:00, home page and FAQ read today); one allergen sentence at the Ferney dinner; Canada sentence follows the page's wording (petty crime more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; avoid walking alone after dark; re-read today); Grand Baie described from the two MTPA pages (re-read today); 'the ten days are charged as nine'; research sentence 'no café in the town publishes its prices' and the source notes ('Used for the rate only', 'the edition's shared 72 km') removed; sources cut from 98 to 70, the ten OSRM legs merged into one entry. Not done, and why: (1) Île aux Aigrettes fee: mauritian-wildlife.org returned nothing again today (tried once, not worked around) and no official page gives a current fee, so the walk stays outside the total with one plain sentence; a weather line was added as planning advice only (no official cancellation rule found). (2) Grand Baie breakfasts stay outside the total: shared fact of the edition (trip-cost round A; no priced breakfast menu in Grand Baie; Veranda Grand Baie's own page read today shows no breakfast price), and the shared total MUR 153,500 was not changed. (3) Blue Bamboo's shrimp salad, pasta and pizza remain in the shared food line (trip-cost mid-range Blue Bay meals), so the meal is kept as the arrival-night dinner on Day 1 and the pizza lunch is no longer itemised in the text. (4) Sources: 70, not about 40; every remaining entry carries a claim in the text, the food box or the budget (13 are the menus the meals are priced from). The drinks subtotal's menu sources (Le Morne Plage, New Ravinale, Botteghita) are listed in mauritius-trip-cost, not here. (5) Hotel rates are the edition's shared KAYAK lines, labelled as early-December 2026 one-night rates; not changed. Small cuts that followed dropped sources: the south-east rain sentence (WMO normals), stonefish and the drowning clause (German advice), the Rhumerie visit price (not in the mid-range budget), the Gorges Viewpoint, Enso's closing time, the market's Victorian gates and Chinatown's founding date (Rough Guides), the garden's 33 ha and tortoises. The answer's 'about 130 km' stands for the route as written (60.1 km by Grand Bassin plus about 70 km)."
+  "sources": [
+    {
+      "label": "UK FCDO · Mauritius safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
+      "supports": "Left-hand traffic; the expectation that cars carry yellow chalk or a yellow marker; narrow roads without pavements; the cyclone season, the ban on leaving accommodation during a cyclone and invalid car insurance; landslide-prone areas; petty crime in Port Louis, Grand Baie and Flic en Flac.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Canada · Mauritius travel advice",
+      "url": "https://travel.gc.ca/destinations/mauritius",
+      "supports": "Risk level 'Take normal security precautions'; petty crime such as pickpocketing and bag snatching occurs sometimes across the country, more frequently in Port Louis, Flic en Flac and Grand-Baie, especially at night; avoid walking alone after dark; respect the areas reserved for swimming; wear swimming shoes against reefs, rocks, corals or sea species.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Revenue Authority · Notice to tourists",
+      "url": "https://www.mra.mu/download/NoticeTourists061025.pdf",
+      "supports": "From 1 October 2025 a tourist fee of EUR 3 per night is payable by each tourist aged 12 and over staying in tourist accommodation, collected by the accommodation manager.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Chamarel 7 Coloured Earth Geopark · FAQ",
+      "url": "https://www.chamarel7colouredearth.com/faq",
+      "supports": "Non-resident adult MUR 800; payment in MUR cash, cards or local mobile apps only.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Tourism Authority (Dolphin and Whale Watching) Regulations 2012 · Government Gazette copy",
+      "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
+      "supports": "Paid dolphin and whale watching needs a Tourism Authority licence and a displayed label; watching only from 06:00 to noon and swimming with dolphins only from 06:00 to 09:00; dolphin zones of 50 m and 50 to 150 m; no more than 3 swimmers in the sea at once; no kite surfing, jet skiing, paragliding, diving or windsurfing within 500 m of a dolphin or whale.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ministry of Blue Economy · Marine Conservation Division",
+      "url": "https://blueconomy.govmu.org/Pages/Departments/Albion%20Fisheries%20Research%20Centre%20(AFRC)/Marine%20Conservation%20Division/Marine-Conservation-Division.aspx",
+      "supports": "Blue Bay Marine Park: 353 hectares from Pointe Corps de Garde to Pointe Vacoas, Ramsar listing on 31 January 2008, management by zoning and permits, and the Blue Bay Marine Park Centre with its exhibition.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Parks and Conservation Service · Islet and Offshore Unit",
+      "url": "https://npcs.govmu.org/Documents/NPCS%20Units/Islet%20and%20Offshore%20Unit.pdf",
+      "supports": "Île aux Aigrettes: nature reserve since 1965, restoration by the Mauritian Wildlife Foundation from 1985, 20% of the world's pink pigeons, free-ranging giant tortoises, the last ebony-rich forest; Flat Island, Gabriel Island and Gunner's Quoin as northern nature reserves; Flat Island 253 ha, the largest northern islet, a 19th-century quarantine station and a popular day-trip destination; Gunner's Quoin shaped like a whale.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Protected Endemic Sanctuaries · Île aux Aigrettes",
+      "url": "http://pes.govmu.org/pes-sites/ile-aux-aigrettes/",
+      "supports": "Île aux Aigrettes lies about 850 m off the south-east coast in Mahébourg Bay, is made of coralline limestone and was declared a nature reserve in 1965; for visits contact the Mauritian Wildlife Foundation on (230) 631 2396.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Protected Endemic Sanctuaries · Visiting PES sites",
+      "url": "http://pes.govmu.org/pes-sites/visiting-pes-sites/",
+      "supports": "Black River Gorges National Park: proclaimed in 1994 as the first national park, 6,574 ha in the south-west, and visits arranged through the National Parks and Conservation Service; visits to Île aux Aigrettes arranged through the Mauritian Wildlife Foundation.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Museums Council · National History Museum, Mahébourg",
+      "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1875",
+      "supports": "The museum is temporarily closed for renovation works from 15 December 2025; Château Gheude, built around 1772, in a park of about 12 acres by the River La Chaux.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Government of Mauritius · Explore Mauritius",
+      "url": "https://govmu.org/EN/Pages/exploremauritius.aspx",
+      "supports": "Dholl puri and roti as favourite Mauritian delicacies, rougaille served with achards, dhal and rice, biryani prepared by the Muslim community, and the advice to try a pair of dholl puri with a large glass of alouda or tamarind juice; Blue Bay Marine Park's coral garden: about 38 coral species, 72 fish species, about 4 hectares of patch reef.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Factsheet",
+      "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Factsheet-Aapravasi-Ghat-World-Heritage-Site.pdf",
+      "supports": "Inscribed on the World Heritage List on 16 July 2006; more than 462,000 indentured labourers, mainly from India; the visit combines the Beekrumsing Ramlallah Interpretation Centre and the site and lasts 1 hour; guided visits need group bookings.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Brief history",
+      "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Brief-History-of-the-Aapravasi-Ghat-World-Heritage-Site.pdf",
+      "supports": "The depot was constructed in 1849 in Trou Fanfaron; the first indentured labourers arrived from India on 2 November 1834; the depot received, registered and allocated labourers until 1910.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Veranda Resorts · Veranda Grand Baie",
+      "url": "https://www.veranda-resorts.com/en/mauritius-hotel-veranda-grand-baie",
+      "supports": "The hotel's own page describes Veranda Grand Baie as a 4-star hotel that is also an all-inclusive hotel.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "KAYAK · Veranda Grand Baie",
+      "url": "https://www.kayak.com/Grand-Baie-Hotels-Veranda-Grand-Baie-Hotel-Spa.118953.ksp",
+      "supports": "Royal Road address; kids club; king room from USD 141 nightly with fees, marked 'No inclusions'.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airport Taxi Owners Association · official airport taxi fare list",
+      "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
+      "supports": "Official airport taxi fares from the airport effective January 2026: Blue Bay MUR 1,000; Le Morne and Grand Baie MUR 3,500; night time (23:00-05:00) 10-20% extra charge may be applied; 10% added for card payments. Estimated travel time: airport to Blue Bay about 20 minutes, to the west 1 h to 1 h 15, to the north 1 h to 1 h 30.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "La Rhumerie de Chamarel · L'Alchimiste menu",
+      "url": "https://www.rhumeriedechamarel.com/en/menu/",
+      "supports": "Chicken and shrimp curry with lentils and rice MUR 850.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ebony Forest · Take a hike",
+      "url": "https://ebonyforest.ngo/visit-ebony/take-a-hike/",
+      "supports": "Hikes of 1 to 4 hours over 2.3 km to 6.1 km, graded easy; closes at 17:00; non-resident adult Rs 600.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Ordermanzer · Pomme D'amour Restaurant, Grand Baie (menu)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/53/pomme-damour-restaurant/",
+      "supports": "Royal Road, Grand Baie; Curry de poisson à l'aubergine confite MUR 345; Salade Ourites MUR 235; Rougaille de crevettes MUR 375; Rougailles Ourites MUR 335; Poulet et crevettes au lait de coco MUR 395.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Le Capitaine, Grand Baie · menu and prices",
+      "url": "https://www.lecapitaine.restaurant/menu",
+      "supports": "B13 Royal Road, Grand Baie; Terre & Mer Épicés (chicken and prawn curry) MUR 800.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Car Rental · Vehicles and rates",
+      "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
+      "supports": "Hyundai i20 from $ 65; 'Book 7 days car rental, pay for only 6!'.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Car Rental · General conditions",
+      "url": "https://www.mauritius-car-rental.com/general-conditions.html",
+      "supports": "Minimum driver age 21 (maximum 75), licence held for at least 2 years; insurance excess EUR 675 (categories A, B, C, G) and EUR 1,080 (D, E, F); airport delivery and collection EUR 15 each way.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "State Trading Corporation · Retail prices",
+      "url": "https://stcmu.com/ppm/retail-prices",
+      "supports": "Mogas (petrol) MUR 77.70 a litre from 29 September 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Emtel · Prepaid and Tourist SIM",
+      "url": "https://www.emtel.com/prepaid",
+      "supports": "Tourist SIM EUR 35 incl. VAT with unlimited 5G mobile data, unlimited local SMS and MUR 200 airtime, valid 30 days, sold at the Emtel counter at the airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Air Mauritius · flights from London to Mauritius",
+      "url": "https://www.airmauritius.com/flights/en-gb/flights-from-london-to-mauritius-mu",
+      "supports": "Economy return fares London-Mauritius shown for recent trips: GBP 709 (5-20 December 2026), GBP 748 (16-23 January 2027), GBP 708 (6-20 March 2027); a long stay from 28 December 2026 to 19 March 2027 from GBP 1,020.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Revenue Authority · Rate of exchange for customs, 30 November to 6 December 2026",
+      "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
+      "supports": "EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163 and GBP 1 = MUR 62.2915 for customs purposes in that week.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Belle Mare Tours · Catamaran Cruise 3 Northern Island Adventure",
+      "url": "https://bellemaretours.com/activities/catamaran-cruise-3-northern-island-adventure",
+      "supports": "Activity provider: Belle Mare Tours; 'From €65 per person'; full day from Grand Baie, meeting point Grand Baie, Sunset Boulevard; start 09:00, about 8 h; Île Plate snorkelling, Île aux Gabriel, Coin de Mire; includes lunch with salads, garlic butter bread, grilled chicken/fish/sausage, water, Coke, beer, wine, local rum, flaming banana, fruit salads, snorkelling; infants aged 1 to 4 free; book at least 2 days in advance; free cancellation up to 24 hours; hotel pickup at additional cost.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Your visit",
+      "url": "https://aapravasi.govmu.org/aapravasi/?page_id=816",
+      "supports": "Entrance free of charge; Monday to Friday 09:00-16:00, Saturday 09:00-12:00; closed on Sundays and public holidays.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Black River Gorges National Park",
+      "url": "https://mauritiusnow.com/blog/things-to-do/black-river-gorges-national-park/",
+      "supports": "More than 50 km of trails from easy forest rambles to challenging trails; Black River Peak at 828 m; Alexandra Falls reached by following the signs to the viewpoint, with views of the waterfall and the park.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "UNESCO World Heritage Committee · Decision 32 COM 8B.18",
+      "url": "https://whc.unesco.org/en/decisions/1479",
+      "supports": "Inscription of the Le Morne Cultural Landscape in 2008; the mountain used as a fortress to shelter escaped slaves; Le Morne a symbol of slaves' fight for freedom, their suffering and their sacrifice.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Le Morne Heritage Trust Fund · general practical information for visitors",
+      "url": "https://lemorneheritage.govmu.org/lmh/wp-content/uploads/2024/06/General-practical-information.pdf",
+      "supports": "Mountain trail open 7.00-16.00, Monday to Sunday including public holidays; latest time for hiking 14.30; Section 1 2.53 km, grade 1, ending at 260 m; Section 2 from Viewpoint 2 to the metal cross.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Air Mauritius · Sweet and spicy: a culinary tour of Mauritius",
+      "url": "https://my.airmauritius.com/en/blog/food-culture/sweet-and-spicy-a-culinary-tour-of-mauritius",
+      "supports": "Biryani; vindaye with fish, mustard and vinegar; rougaille with fish, sausages or eggs.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Meteorological Services · summer 2026-27 outlook",
+      "url": "http://metservice.intnet.mu/news-details-5.php",
+      "supports": "Official cyclone season 1 November to 15 May, when the risk of tropical cyclone formation is highest; storms may form outside it.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "KAYAK · Chantauvent Guest House, Blue Bay",
+      "url": "https://www.kayak.com/Blue-bay-Hotels-Chantauvent-Guesthouse.501979.ksp",
+      "supports": "Route Cotier Coastal Road, Pointe d'Esny, 0.3 miles from the centre of Blue Bay; deals from USD 127 nightly with fees; private beach.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "KAYAK · Happy Days Guest House, Le Morne",
+      "url": "https://www.kayak.com/Le-Morne-Hotels-Happy-Days-Guest-House.2249708.ksp",
+      "supports": "125 La Gaulette Village address; deluxe room from USD 127 nightly with fees; amenity 'Complimentary breakfast'.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ordermanzer · Lai Min Restaurant, Port Louis (menu)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/252/lai-min-restaurant/",
+      "supports": "Royal Road, Port Louis; calamari chop suey MUR 270; white rice MUR 40.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://www.totof-mauritius.com/",
+      "label": "Totof Tours · boat tours and snorkelling, Blue Bay",
+      "supports": "Base on the public beach of Blue Bay facing the marine park; 1-hour and 2-hour glass-bottom snorkelling trips several times a day; prices per adult: 1 hour EUR 18, 2 hours EUR 39, half day EUR 50; group discounts.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1824",
+      "label": "Mauritius Museums Council · Frederik Hendrik Museum, visiting hours",
+      "supports": "Frederik Hendrik Museum, Royal Road, Old Grand Port: Monday, Tuesday, Thursday, Friday and Saturday 09:00-16:00; Wednesday 11:00-16:00; Sunday 09:00-12:00; closed on public holidays; entrance free.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1822",
+      "label": "Mauritius Museums Council · Frederik Hendrik Museum",
+      "supports": "Vieux Grand Port Historic Site: French lodge (with graffiti of 18th/19th-century ships), prison, bakery, bancassal and blacksmith's workshop built after 1753 on the ruins of the Dutch Fort Frederik Hendrik, whose remains lie about 50 cm underground; main hall on 400 years of the site: musket and cannon balls, clay pipes, coins, pottery, bones of dugong and tortoise, 17th-century maps, a model of a Dutch East Indiaman.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://karlosexcursions.com/en/trip/full-day-dolphins-folkloric-barbecue",
+      "label": "Karlos Excursions · Dolphins, Crystal Rock and Mauritian culture (full day)",
+      "supports": "MUR 6,500 per person (adult or child 13+) for the full day: dolphin watching, Crystal Rock, snorkelling and a beach barbecue on Île aux Bénitiers.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Grand Baie",
+      "url": "https://mauritiusnow.com/blog/things-to-do/grand-baie/",
+      "supports": "Grand Baie, also known as Grand Bay, in a horseshoe-shaped sheltered bay around an emerald lagoon; around 50 cafés and restaurants line the bay and the coastal road to Pereybère; beach clubs, bars, nightclubs mainly on Friday and Saturday nights, jam sessions, live bands and sega performances through the week.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "url": "https://www.ordermanzer.mu/en/restaurant/524/ynot-food-garden/",
+      "label": "Ordermanzer · Ynot Food Garden, Plaine Magnien (menu)",
+      "supports": "L'Escalier Road, Plaine Magnien; open daily 11:00-21:00; delivery to Blue Bay and Pointe d'Esny, fee MUR 150; Vindaye Poisson MUR 400; Steamed Rice MUR 140.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://defimedia.info/ile-aux-aigrettes-green-haven-unique-mauritius",
+      "label": "Le Défi Media · Ile aux Aigrettes: a green haven unique to Mauritius (1 November 2016)",
+      "supports": "Guided tours led by the Mauritian Wildlife Foundation's ecotour rangers; boats leave from the old Sands Jetty at Pointe Jérôme; about 10 minutes by boat; a 1.5 to 2 hour walking trail from the jetty; bois boeuf, ebony and a nursery for rare plants such as yellowwood; book in advance on 631 2396.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · North",
+      "url": "https://mauritiusnow.com/mauritius-map/north-mauritius/",
+      "supports": "Grand Baie the centre of the action, with beach clubs, bars and over 50 restaurants; boutiques, malls and markets, including the Grand Bazar in Grand Baie; boat and catamaran trips to Îlot Gabriel and Coin de Mire; the red-roofed church of Notre-Dame Auxiliatrice at Cap Malheureux.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · The northern islands",
+      "url": "https://mauritiusnow.com/blog/things-to-do/mauritius-northern-islands/",
+      "supports": "Coin de Mire about five miles (8 km) off the north coast, no landing; Îlot Gabriel with its white sandbar; Île Plate five minutes from Gabriel, a former quarantine station with overgrown structures, a white lighthouse and a cemetery; Round Island and Serpent Island closed to visitors; five northern islands.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Port Louis market",
+      "url": "https://mauritiusnow.com/blog/things-to-do/port-louis-market/",
+      "supports": "Central Market, also called Bazaar Port Louis; fruit and vegetable stalls; street-food kiosks with samosas and dholl puri, sweet pastries and alouda; clothes and bags outside, crafts on the first floor; a short walk from Le Caudan Waterfront and next to Chinatown.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "City Council of Port Louis · Markets and fairs",
+      "url": "https://mccpl.mu/?p=257",
+      "supports": "Central Market working hours: Mondays to Saturdays 05:00 to 18:00 (summer) and 05:30 to 18:00 (winter); Sundays and public holidays 05:00 or 05:30 to 12:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Chinatown in Port Louis",
+      "url": "https://mauritiusnow.com/blog/things-to-do/chinatown-in-port-louis/",
+      "supports": "Chinatown around Royal Road, one of the oldest Chinatowns in Africa, near the waterfront and the Central Market; family shops and restaurants, biscuit shops, Chinese cakes and dim sum; the panda mural on Emmanuel Anquetil Street and manga art on Venpin Street; the annual Chinatown Food and Culture Festival.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Le Caudan Waterfront",
+      "url": "https://mauritiusnow.com/blog/things-to-do/le-caudan-waterfront/",
+      "supports": "Harbourside shopping, dining and culture; the walkway under colourful umbrellas; food court, cafés and restaurants; Caudan Arts Centre; L'Allée des Artistes; cinema; the Blue Penny Museum; remains of the Indian Ocean's first meteorological and astronomical observatory.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Port Louis",
+      "url": "https://mauritiusnow.com/mauritius-map/port-louis-in-mauritius/",
+      "supports": "Plenty of parking at Le Caudan Waterfront; Chinatown dim sum stuffed with meat, fish or vegetables.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://digimenu.dhdsystems.com/qr/wapalapam-le-mornes/TWpNPS0yMTE0NjY3MS1mMmQ5LTRkZjEtODM4Yy00NjJhMDdiZDE5ZGU=",
+      "label": "Wapalapam Le Morne menu",
+      "supports": "Fish curry with coconut and tamarind gravy, cucumber salad and steamed rice MUR 850.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Visitors' information",
+      "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1581",
+      "supports": "Open Monday to Sunday including public holidays, 08:30 to 17:30; non-Mauritian citizens of the age of 5 and above, not holders of a residence permit, MUR 300; under 5 free; closures for VIP visits announced in the press.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sir Seewoosagur Ramgoolam Botanic Garden · About and history",
+      "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1241",
+      "supports": "Labourdonnais appointed governor in 1735 and buying the Mon Plaisir estate a year later for a vegetable garden; Pierre Poivre appointed intendant in 1767.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Ponds and the Grand Bassin",
+      "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1873",
+      "supports": "Rectangular pond with Victoria amazonica, huge floating leaves with a raised edge; flowers open late in the afternoon, creamy white and fragrant the first evening, pink the next day; lotus ponds.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Palms",
+      "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1946",
+      "supports": "No fewer than eighty palm species; the talipot palm with the largest inflorescence in the plant kingdom, which dies after setting seed.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Ordermanzer · Blue Bamboo, Pointe d'Esny (menu)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/25/blue-bamboo/",
+      "supports": "Route Côtière, Pointe d'Esny; Asian flavoured shrimp salad MUR 380; pasta Carbonara MUR 390.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://digimenu.dhdsystems.com/qr/enso/TXpJPS1lNjI4NDIyMC1mMjA0LTRiZmUtYmI3Zi0zNmQxZjM4MTFmOTM=",
+      "label": "Enso menu",
+      "supports": "Fish curry served with steamed rice and cucumber salad MUR 750.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://lemorneheritage.govmu.org/lmh/wp-content/uploads/2026/10/COMMUNIQUE-Temporary-Closure-of-Section-2-of-Le-Morne-Brabant-Mountain.docx",
+      "label": "Le Morne Heritage Trust Fund · communiqué, temporary closure of section 2 (6 October 2026)",
+      "checkedOn": "2026-12-05",
+      "supports": "Section 2 of the Le Morne Brabant trail temporarily closed until further notice for security reasons, no access with or without a guide; access to the mountain free of charge."
+    },
+    {
+      "url": "https://ferney.mu/dining-ferney/",
+      "label": "La Vallée de Ferney · Dining",
+      "checkedOn": "2026-12-01",
+      "supports": "Lunch at the Lodge 12:00-15:00 and dinner 19:00-21:00 on the terrace overlooking the valley, from MUR 1,300 per person, by booking; Classic Menu MUR 1,300 and Discovery Menu MUR 1,450 (menus linked from the page)."
+    },
+    {
+      "url": "https://ferney.mu/wp-content/uploads/2026/09/Website-Menu-1.pdf",
+      "label": "La Vallée de Ferney · Découverte des Saveurs (Discovery) menu",
+      "checkedOn": "2026-12-01",
+      "supports": "Dry venison curry with sultanas and cashew nuts (venison subject to seasonal availability), served with fragrant white rice, bread, butter, homemade pickles and chilli paste; MUR 1,450 per person."
+    },
+    {
+      "label": "Ordermanzer · Grillade Charbon Local, Mahébourg (menu)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/582/grillade-charbon-local/",
+      "supports": "Royal Road, Mahébourg; Grillade Poulet Meal MUR 210.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "L'Aventure du Sucre · Le Fangourin menu",
+      "url": "https://aventuredusucre.com/wp-content/uploads/2026/10/le-fangourin-menu_without-bleeds.pdf",
+      "supports": "Risotto au curcuma pays MUR 500; Curry de volaille et de crevettes MUR 1,000; Camarons poêlés, sauce rouge MUR 1,500; closing at 16:30, last order 15:45 for main courses; government taxes included.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "url": "https://mauritiusnow.com/blog/things-to-do/le-morne-beach/",
+      "label": "Mauritius Tourism Promotion Authority · Le Morne Beach",
+      "supports": "Le Morne Beach at the foot of Le Morne Brabant; white sand, clear water and coconut trees; sunsets; strong trade winds especially April to November and kite and surf schools.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "url": "https://mauritiusnow.com/blog/things-to-do/ganga-talao/",
+      "label": "Mauritius Tourism Promotion Authority · Ganga Talao",
+      "supports": "Sacred crater lake also called Grand Bassin, high in the mountains of Savanne, 33-metre Shiva statue, shrines and monkeys, peace and quiet, Maha Shivaratree pilgrimage on foot.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Chamarel 7 Coloured Earth · Chamarel Waterfall",
+      "url": "https://www.chamarel7colouredearth.com/experiences/chamarel-waterfall/",
+      "supports": "Highest waterfall in Mauritius, nearly 100 metres, fed by three streams, viewpoints on the walk from the gate.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "L'Aventure du Sucre · Practical information",
+      "url": "https://aventuredusucre.com/practical-information/",
+      "supports": "Open Monday to Saturday, public holidays included, 10:00 to 16:00; closed 24 to 26 December and 31 December to 2 January; at Beau Plan, neighbouring the Pamplemousses Botanical Garden.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OSRM road routing on OpenStreetMap data",
+      "url": "https://router.project-osrm.org/route/v1/driving/57.58463,-20.01302;57.5028,-20.16245?overview=false",
+      "supports": "Road distances, each leg routed separately: airport to Blue Bay 10.8 km; Blue Bay to Grand Bassin 30.7 km and Grand Bassin to Le Morne 29.4 km; Le Morne to Chamarel 11.9 km; Chamarel to Alexandra Falls 11.1 km; Le Morne to Grand Baie 72.5 km; from Grand Baie to Pereybère 2.8 km, the Pamplemousses garden 14.0 km, Port Louis 25.6 km, Belle Mare 35.9 km and the airport 72.0 km; from the Pamplemousses garden to L'Aventure du Sucre 1.7 km.",
+      "checkedOn": "2026-12-02"
+    },
+    {
+      "label": "Catamaran Cruises Mauritius · Cruises",
+      "url": "https://catamaran-cruises.com/",
+      "supports": "Full day cruise on shared basis to the Northern Islands from Grand Baie, to Îlot Gabriel, a combination of 3 islands, as from EUR 86.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Catamaran Cruises Mauritius · FAQ",
+      "url": "https://catamaran-cruises.com/faq/",
+      "supports": "Cruises from the north coast embark at Grand Bay public beach; the full-day cruise to Îlot Gabriel departs at 08:30 and returns at 16:00; routes are sometimes changed in poor weather to stay in shallow, calm water.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Chantauvent Guest House · Confort rooms",
+      "url": "https://www.chantauvent.com/en/rooms-confort/",
+      "supports": "The hotel's own room page: 'As from Rs 2400 / night | Breakfast included'.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Sunset Restaurant, Grand Baie · all-day menu",
+      "url": "https://sunsetcafe-restaurant.com/brand_assets/menus/menu-all-day-october-2025.pdf",
+      "supports": "La Salette Road, Grand Baie (all-day menu dated October 2025, linked from the restaurant's own site): breakfast Omelette Mauricienne (eggs, cheese, tomatoes, onions) Rs 310; coffee with milk Rs 160.",
+      "checkedOn": "2026-12-05"
+    }
+  ],
+  "photos": [
+    "mauritius-10-days-1",
+    "mauritius-10-days-2",
+    "mauritius-10-days-3",
+    "mauritius-10-days-4"
   ]
- },
- "sources": [
-  {
-   "label": "UK FCDO · Mauritius safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "Left-hand traffic; the expectation that cars carry yellow chalk or a yellow marker; narrow roads without pavements; the cyclone season, the ban on leaving accommodation during a cyclone and invalid car insurance; landslide-prone areas; petty crime in Port Louis, Grand Baie and Flic en Flac.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada · Mauritius travel advice",
-   "url": "https://travel.gc.ca/destinations/mauritius",
-   "supports": "Risk level 'Take normal security precautions'; petty crime such as pickpocketing and bag snatching occurs sometimes across the country, more frequently in Port Louis, Flic en Flac and Grand-Baie, especially at night; avoid walking alone after dark; respect the areas reserved for swimming; wear swimming shoes against reefs, rocks, corals or sea species.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Revenue Authority · Notice to tourists",
-   "url": "https://www.mra.mu/download/NoticeTourists061025.pdf",
-   "supports": "From 1 October 2025 a tourist fee of EUR 3 per night is payable by each tourist aged 12 and over staying in tourist accommodation, collected by the accommodation manager.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Chamarel 7 Coloured Earth Geopark · FAQ",
-   "url": "https://www.chamarel7colouredearth.com/faq",
-   "supports": "Non-resident adult MUR 800; payment in MUR cash, cards or local mobile apps only.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Tourism Authority (Dolphin and Whale Watching) Regulations 2012 · Government Gazette copy",
-   "url": "https://faolex.fao.org/docs/pdf/mat116851.pdf",
-   "supports": "Paid dolphin and whale watching needs a Tourism Authority licence and a displayed label; watching only from 06:00 to noon and swimming with dolphins only from 06:00 to 09:00; dolphin zones of 50 m and 50 to 150 m; no more than 3 swimmers in the sea at once; no kite surfing, jet skiing, paragliding, diving or windsurfing within 500 m of a dolphin or whale.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ministry of Blue Economy · Marine Conservation Division",
-   "url": "https://blueconomy.govmu.org/Pages/Departments/Albion%20Fisheries%20Research%20Centre%20(AFRC)/Marine%20Conservation%20Division/Marine-Conservation-Division.aspx",
-   "supports": "Blue Bay Marine Park: 353 hectares from Pointe Corps de Garde to Pointe Vacoas, Ramsar listing on 31 January 2008, management by zoning and permits, and the Blue Bay Marine Park Centre with its exhibition.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Parks and Conservation Service · Islet and Offshore Unit",
-   "url": "https://npcs.govmu.org/Documents/NPCS%20Units/Islet%20and%20Offshore%20Unit.pdf",
-   "supports": "Île aux Aigrettes: nature reserve since 1965, restoration by the Mauritian Wildlife Foundation from 1985, 20% of the world's pink pigeons, free-ranging giant tortoises, the last ebony-rich forest; Flat Island, Gabriel Island and Gunner's Quoin as northern nature reserves; Flat Island 253 ha, the largest northern islet, a 19th-century quarantine station and a popular day-trip destination; Gunner's Quoin shaped like a whale.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Protected Endemic Sanctuaries · Île aux Aigrettes",
-   "url": "http://pes.govmu.org/pes-sites/ile-aux-aigrettes/",
-   "supports": "Île aux Aigrettes lies about 850 m off the south-east coast in Mahébourg Bay, is made of coralline limestone and was declared a nature reserve in 1965; for visits contact the Mauritian Wildlife Foundation on (230) 631 2396.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Protected Endemic Sanctuaries · Visiting PES sites",
-   "url": "http://pes.govmu.org/pes-sites/visiting-pes-sites/",
-   "supports": "Black River Gorges National Park: proclaimed in 1994 as the first national park, 6,574 ha in the south-west, and visits arranged through the National Parks and Conservation Service; visits to Île aux Aigrettes arranged through the Mauritian Wildlife Foundation.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Museums Council · National History Museum, Mahébourg",
-   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1875",
-   "supports": "The museum is temporarily closed for renovation works from 15 December 2025; Château Gheude, built around 1772, in a park of about 12 acres by the River La Chaux.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Mauritius · Explore Mauritius",
-   "url": "https://govmu.org/EN/Pages/exploremauritius.aspx",
-   "supports": "Dholl puri and roti as favourite Mauritian delicacies, rougaille served with achards, dhal and rice, biryani prepared by the Muslim community, and the advice to try a pair of dholl puri with a large glass of alouda or tamarind juice; Blue Bay Marine Park's coral garden: about 38 coral species, 72 fish species, about 4 hectares of patch reef.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Factsheet",
-   "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Factsheet-Aapravasi-Ghat-World-Heritage-Site.pdf",
-   "supports": "Inscribed on the World Heritage List on 16 July 2006; more than 462,000 indentured labourers, mainly from India; the visit combines the Beekrumsing Ramlallah Interpretation Centre and the site and lasts 1 hour; guided visits need group bookings.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Brief history",
-   "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Brief-History-of-the-Aapravasi-Ghat-World-Heritage-Site.pdf",
-   "supports": "The depot was constructed in 1849 in Trou Fanfaron; the first indentured labourers arrived from India on 2 November 1834; the depot received, registered and allocated labourers until 1910.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Veranda Resorts · Veranda Grand Baie",
-   "url": "https://www.veranda-resorts.com/en/mauritius-hotel-veranda-grand-baie",
-   "supports": "The hotel's own page describes Veranda Grand Baie as a 4-star hotel that is also an all-inclusive hotel.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "KAYAK · Veranda Grand Baie",
-   "url": "https://www.kayak.com/Grand-Baie-Hotels-Veranda-Grand-Baie-Hotel-Spa.118953.ksp",
-   "supports": "Royal Road address; kids club; king room from USD 141 nightly with fees, marked 'No inclusions'.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airport Taxi Owners Association · official airport taxi fare list",
-   "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
-   "supports": "Official airport taxi fares from the airport effective January 2026: Blue Bay MUR 1,000; Le Morne and Grand Baie MUR 3,500; night time (23:00-05:00) 10-20% extra charge may be applied; 10% added for card payments. Estimated travel time: airport to Blue Bay about 20 minutes, to the west 1 h to 1 h 15, to the north 1 h to 1 h 30.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "La Rhumerie de Chamarel · L'Alchimiste menu",
-   "url": "https://www.rhumeriedechamarel.com/en/menu/",
-   "supports": "Chicken and shrimp curry with lentils and rice MUR 850.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ebony Forest · Take a hike",
-   "url": "https://ebonyforest.ngo/visit-ebony/take-a-hike/",
-   "supports": "Hikes of 1 to 4 hours over 2.3 km to 6.1 km, graded easy; closes at 17:00; non-resident adult Rs 600.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Ordermanzer · Pomme D'amour Restaurant, Grand Baie (menu)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/53/pomme-damour-restaurant/",
-   "supports": "Royal Road, Grand Baie; Curry de poisson à l'aubergine confite MUR 345; Salade Ourites MUR 235; Rougaille de crevettes MUR 375; Rougailles Ourites MUR 335; Poulet et crevettes au lait de coco MUR 395.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Le Capitaine, Grand Baie · menu and prices",
-   "url": "https://www.lecapitaine.restaurant/menu",
-   "supports": "B13 Royal Road, Grand Baie; Terre & Mer Épicés (chicken and prawn curry) MUR 800.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Car Rental · Vehicles and rates",
-   "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
-   "supports": "Hyundai i20 from $ 65; 'Book 7 days car rental, pay for only 6!'.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Car Rental · General conditions",
-   "url": "https://www.mauritius-car-rental.com/general-conditions.html",
-   "supports": "Minimum driver age 21 (maximum 75), licence held for at least 2 years; insurance excess EUR 675 (categories A, B, C, G) and EUR 1,080 (D, E, F); airport delivery and collection EUR 15 each way.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "State Trading Corporation · Retail prices",
-   "url": "https://stcmu.com/ppm/retail-prices",
-   "supports": "Mogas (petrol) MUR 77.70 a litre from 29 September 2026.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Emtel · Prepaid and Tourist SIM",
-   "url": "https://www.emtel.com/prepaid",
-   "supports": "Tourist SIM EUR 35 incl. VAT with unlimited 5G mobile data, unlimited local SMS and MUR 200 airtime, valid 30 days, sold at the Emtel counter at the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Air Mauritius · flights from London to Mauritius",
-   "url": "https://www.airmauritius.com/flights/en-gb/flights-from-london-to-mauritius-mu",
-   "supports": "Economy return fares London-Mauritius shown for recent trips: GBP 709 (5-20 December 2026), GBP 748 (16-23 January 2027), GBP 708 (6-20 March 2027); a long stay from 28 December 2026 to 19 March 2027 from GBP 1,020.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Revenue Authority · Rate of exchange for customs, 30 November to 6 December 2026",
-   "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
-   "supports": "EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163 and GBP 1 = MUR 62.2915 for customs purposes in that week.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Belle Mare Tours · Catamaran Cruise 3 Northern Island Adventure",
-   "url": "https://bellemaretours.com/activities/catamaran-cruise-3-northern-island-adventure",
-   "supports": "Activity provider: Belle Mare Tours; 'From €65 per person'; full day from Grand Baie, meeting point Grand Baie, Sunset Boulevard; start 09:00, about 8 h; Île Plate snorkelling, Île aux Gabriel, Coin de Mire; includes lunch with salads, garlic butter bread, grilled chicken/fish/sausage, water, Coke, beer, wine, local rum, flaming banana, fruit salads, snorkelling; infants aged 1 to 4 free; book at least 2 days in advance; free cancellation up to 24 hours; hotel pickup at additional cost.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Your visit",
-   "url": "https://aapravasi.govmu.org/aapravasi/?page_id=816",
-   "supports": "Entrance free of charge; Monday to Friday 09:00-16:00, Saturday 09:00-12:00; closed on Sundays and public holidays.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Black River Gorges National Park",
-   "url": "https://mauritiusnow.com/blog/things-to-do/black-river-gorges-national-park/",
-   "supports": "More than 50 km of trails from easy forest rambles to challenging trails; Black River Peak at 828 m; Alexandra Falls reached by following the signs to the viewpoint, with views of the waterfall and the park.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "UNESCO World Heritage Committee · Decision 32 COM 8B.18",
-   "url": "https://whc.unesco.org/en/decisions/1479",
-   "supports": "Inscription of the Le Morne Cultural Landscape in 2008; the mountain used as a fortress to shelter escaped slaves; Le Morne a symbol of slaves' fight for freedom, their suffering and their sacrifice.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Le Morne Heritage Trust Fund · general practical information for visitors",
-   "url": "https://lemorneheritage.govmu.org/lmh/wp-content/uploads/2024/06/General-practical-information.pdf",
-   "supports": "Mountain trail open 7.00-16.00, Monday to Sunday including public holidays; latest time for hiking 14.30; Section 1 2.53 km, grade 1, ending at 260 m; Section 2 from Viewpoint 2 to the metal cross.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Air Mauritius · Sweet and spicy: a culinary tour of Mauritius",
-   "url": "https://my.airmauritius.com/en/blog/food-culture/sweet-and-spicy-a-culinary-tour-of-mauritius",
-   "supports": "Biryani; vindaye with fish, mustard and vinegar; rougaille with fish, sausages or eggs.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Meteorological Services · summer 2026-27 outlook",
-   "url": "http://metservice.intnet.mu/news-details-5.php",
-   "supports": "Official cyclone season 1 November to 15 May, when the risk of tropical cyclone formation is highest; storms may form outside it.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "KAYAK · Chantauvent Guest House, Blue Bay",
-   "url": "https://www.kayak.com/Blue-bay-Hotels-Chantauvent-Guesthouse.501979.ksp",
-   "supports": "Route Cotier Coastal Road, Pointe d'Esny, 0.3 miles from the centre of Blue Bay; deals from USD 127 nightly with fees; private beach.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "KAYAK · Happy Days Guest House, Le Morne",
-   "url": "https://www.kayak.com/Le-Morne-Hotels-Happy-Days-Guest-House.2249708.ksp",
-   "supports": "125 La Gaulette Village address; deluxe room from USD 127 nightly with fees; amenity 'Complimentary breakfast'.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ordermanzer · Lai Min Restaurant, Port Louis (menu)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/252/lai-min-restaurant/",
-   "supports": "Royal Road, Port Louis; calamari chop suey MUR 270; white rice MUR 40.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://www.totof-mauritius.com/",
-   "label": "Totof Tours · boat tours and snorkelling, Blue Bay",
-   "supports": "Base on the public beach of Blue Bay facing the marine park; 1-hour and 2-hour glass-bottom snorkelling trips several times a day; prices per adult: 1 hour EUR 18, 2 hours EUR 39, half day EUR 50; group discounts.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1824",
-   "label": "Mauritius Museums Council · Frederik Hendrik Museum, visiting hours",
-   "supports": "Frederik Hendrik Museum, Royal Road, Old Grand Port: Monday, Tuesday, Thursday, Friday and Saturday 09:00-16:00; Wednesday 11:00-16:00; Sunday 09:00-12:00; closed on public holidays; entrance free.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1822",
-   "label": "Mauritius Museums Council · Frederik Hendrik Museum",
-   "supports": "Vieux Grand Port Historic Site: French lodge (with graffiti of 18th/19th-century ships), prison, bakery, bancassal and blacksmith's workshop built after 1753 on the ruins of the Dutch Fort Frederik Hendrik, whose remains lie about 50 cm underground; main hall on 400 years of the site: musket and cannon balls, clay pipes, coins, pottery, bones of dugong and tortoise, 17th-century maps, a model of a Dutch East Indiaman.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://karlosexcursions.com/en/trip/full-day-dolphins-folkloric-barbecue",
-   "label": "Karlos Excursions · Dolphins, Crystal Rock and Mauritian culture (full day)",
-   "supports": "MUR 6,500 per person (adult or child 13+) for the full day: dolphin watching, Crystal Rock, snorkelling and a beach barbecue on Île aux Bénitiers.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Grand Baie",
-   "url": "https://mauritiusnow.com/blog/things-to-do/grand-baie/",
-   "supports": "Grand Baie, also known as Grand Bay, in a horseshoe-shaped sheltered bay around an emerald lagoon; around 50 cafés and restaurants line the bay and the coastal road to Pereybère; beach clubs, bars, nightclubs mainly on Friday and Saturday nights, jam sessions, live bands and sega performances through the week.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "url": "https://www.ordermanzer.mu/en/restaurant/524/ynot-food-garden/",
-   "label": "Ordermanzer · Ynot Food Garden, Plaine Magnien (menu)",
-   "supports": "L'Escalier Road, Plaine Magnien; open daily 11:00-21:00; delivery to Blue Bay and Pointe d'Esny, fee MUR 150; Vindaye Poisson MUR 400; Steamed Rice MUR 140.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://defimedia.info/ile-aux-aigrettes-green-haven-unique-mauritius",
-   "label": "Le Défi Media · Ile aux Aigrettes: a green haven unique to Mauritius (1 November 2016)",
-   "supports": "Guided tours led by the Mauritian Wildlife Foundation's ecotour rangers; boats leave from the old Sands Jetty at Pointe Jérôme; about 10 minutes by boat; a 1.5 to 2 hour walking trail from the jetty; bois boeuf, ebony and a nursery for rare plants such as yellowwood; book in advance on 631 2396.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · North",
-   "url": "https://mauritiusnow.com/mauritius-map/north-mauritius/",
-   "supports": "Grand Baie the centre of the action, with beach clubs, bars and over 50 restaurants; boutiques, malls and markets, including the Grand Bazar in Grand Baie; boat and catamaran trips to Îlot Gabriel and Coin de Mire; the red-roofed church of Notre-Dame Auxiliatrice at Cap Malheureux.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · The northern islands",
-   "url": "https://mauritiusnow.com/blog/things-to-do/mauritius-northern-islands/",
-   "supports": "Coin de Mire about five miles (8 km) off the north coast, no landing; Îlot Gabriel with its white sandbar; Île Plate five minutes from Gabriel, a former quarantine station with overgrown structures, a white lighthouse and a cemetery; Round Island and Serpent Island closed to visitors; five northern islands.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Port Louis market",
-   "url": "https://mauritiusnow.com/blog/things-to-do/port-louis-market/",
-   "supports": "Central Market, also called Bazaar Port Louis; fruit and vegetable stalls; street-food kiosks with samosas and dholl puri, sweet pastries and alouda; clothes and bags outside, crafts on the first floor; a short walk from Le Caudan Waterfront and next to Chinatown.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "City Council of Port Louis · Markets and fairs",
-   "url": "https://mccpl.mu/?p=257",
-   "supports": "Central Market working hours: Mondays to Saturdays 05:00 to 18:00 (summer) and 05:30 to 18:00 (winter); Sundays and public holidays 05:00 or 05:30 to 12:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Chinatown in Port Louis",
-   "url": "https://mauritiusnow.com/blog/things-to-do/chinatown-in-port-louis/",
-   "supports": "Chinatown around Royal Road, one of the oldest Chinatowns in Africa, near the waterfront and the Central Market; family shops and restaurants, biscuit shops, Chinese cakes and dim sum; the panda mural on Emmanuel Anquetil Street and manga art on Venpin Street; the annual Chinatown Food and Culture Festival.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Le Caudan Waterfront",
-   "url": "https://mauritiusnow.com/blog/things-to-do/le-caudan-waterfront/",
-   "supports": "Harbourside shopping, dining and culture; the walkway under colourful umbrellas; food court, cafés and restaurants; Caudan Arts Centre; L'Allée des Artistes; cinema; the Blue Penny Museum; remains of the Indian Ocean's first meteorological and astronomical observatory.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Port Louis",
-   "url": "https://mauritiusnow.com/mauritius-map/port-louis-in-mauritius/",
-   "supports": "Plenty of parking at Le Caudan Waterfront; Chinatown dim sum stuffed with meat, fish or vegetables.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ordermanzer · Mugg and Bean, Bo'Valon Mall, Beau Vallon (menu)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/473/mugg-and-beanbovalon-mall/",
-   "supports": "Bo'Valon Mall, Beau Vallon; Omelette & Toast MUR 245.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://digimenu.dhdsystems.com/qr/wapalapam-le-mornes/TWpNPS0yMTE0NjY3MS1mMmQ5LTRkZjEtODM4Yy00NjJhMDdiZDE5ZGU=",
-   "label": "Wapalapam Le Morne menu",
-   "supports": "Fish curry with coconut and tamarind gravy, cucumber salad and steamed rice MUR 850.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Visitors' information",
-   "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1581",
-   "supports": "Open Monday to Sunday including public holidays, 08:30 to 17:30; non-Mauritian citizens of the age of 5 and above, not holders of a residence permit, MUR 300; under 5 free; closures for VIP visits announced in the press.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sir Seewoosagur Ramgoolam Botanic Garden · About and history",
-   "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1241",
-   "supports": "Labourdonnais appointed governor in 1735 and buying the Mon Plaisir estate a year later for a vegetable garden; Pierre Poivre appointed intendant in 1767.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Ponds and the Grand Bassin",
-   "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1873",
-   "supports": "Rectangular pond with Victoria amazonica, huge floating leaves with a raised edge; flowers open late in the afternoon, creamy white and fragrant the first evening, pink the next day; lotus ponds.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Sir Seewoosagur Ramgoolam Botanic Garden · Palms",
-   "url": "https://ssrbg.govmu.org/ssrbg/?page_id=1946",
-   "supports": "No fewer than eighty palm species; the talipot palm with the largest inflorescence in the plant kingdom, which dies after setting seed.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Ordermanzer · Blue Bamboo, Pointe d'Esny (menu)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/25/blue-bamboo/",
-   "supports": "Route Côtière, Pointe d'Esny; Asian flavoured shrimp salad MUR 380; pasta Carbonara MUR 390.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://digimenu.dhdsystems.com/qr/enso/TXpJPS1lNjI4NDIyMC1mMjA0LTRiZmUtYmI3Zi0zNmQxZjM4MTFmOTM=",
-   "label": "Enso menu",
-   "supports": "Fish curry served with steamed rice and cucumber salad MUR 750.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://lemorneheritage.govmu.org/lmh/wp-content/uploads/2026/10/COMMUNIQUE-Temporary-Closure-of-Section-2-of-Le-Morne-Brabant-Mountain.docx",
-   "label": "Le Morne Heritage Trust Fund · communiqué, temporary closure of section 2 (6 October 2026)",
-   "checkedOn": "2026-12-05",
-   "supports": "Section 2 of the Le Morne Brabant trail temporarily closed until further notice for security reasons, no access with or without a guide; access to the mountain free of charge."
-  },
-  {
-   "url": "https://ferney.mu/dining-ferney/",
-   "label": "La Vallée de Ferney · Dining",
-   "checkedOn": "2026-12-01",
-   "supports": "Lunch at the Lodge 12:00-15:00 and dinner 19:00-21:00 on the terrace overlooking the valley, from MUR 1,300 per person, by booking; Classic Menu MUR 1,300 and Discovery Menu MUR 1,450 (menus linked from the page)."
-  },
-  {
-   "url": "https://ferney.mu/wp-content/uploads/2026/09/Website-Menu-1.pdf",
-   "label": "La Vallée de Ferney · Découverte des Saveurs (Discovery) menu",
-   "checkedOn": "2026-12-01",
-   "supports": "Dry venison curry with sultanas and cashew nuts (venison subject to seasonal availability), served with fragrant white rice, bread, butter, homemade pickles and chilli paste; MUR 1,450 per person."
-  },
-  {
-   "label": "Ordermanzer · Grillade Charbon Local, Mahébourg (menu)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/582/grillade-charbon-local/",
-   "supports": "Royal Road, Mahébourg; Grillade Poulet Meal MUR 210.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "L'Aventure du Sucre · Le Fangourin menu",
-   "url": "https://aventuredusucre.com/wp-content/uploads/2026/10/le-fangourin-menu_without-bleeds.pdf",
-   "supports": "Risotto au curcuma pays MUR 500; Curry de volaille et de crevettes MUR 1,000; Camarons poêlés, sauce rouge MUR 1,500; closing at 16:30, last order 15:45 for main courses; government taxes included.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "url": "https://mauritiusnow.com/blog/things-to-do/le-morne-beach/",
-   "label": "Mauritius Tourism Promotion Authority · Le Morne Beach",
-   "supports": "Le Morne Beach at the foot of Le Morne Brabant; white sand, clear water and coconut trees; sunsets; strong trade winds especially April to November and kite and surf schools.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "url": "https://mauritiusnow.com/blog/things-to-do/ganga-talao/",
-   "label": "Mauritius Tourism Promotion Authority · Ganga Talao",
-   "supports": "Sacred crater lake also called Grand Bassin, high in the mountains of Savanne, 33-metre Shiva statue, shrines and monkeys, peace and quiet, Maha Shivaratree pilgrimage on foot.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Chamarel 7 Coloured Earth · Chamarel Waterfall",
-   "url": "https://www.chamarel7colouredearth.com/experiences/chamarel-waterfall/",
-   "supports": "Highest waterfall in Mauritius, nearly 100 metres, fed by three streams, viewpoints on the walk from the gate.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "L'Aventure du Sucre · Practical information",
-   "url": "https://aventuredusucre.com/practical-information/",
-   "supports": "Open Monday to Saturday, public holidays included, 10:00 to 16:00; closed 24 to 26 December and 31 December to 2 January; at Beau Plan, neighbouring the Pamplemousses Botanical Garden.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "OSRM road routing on OpenStreetMap data",
-   "url": "https://router.project-osrm.org/route/v1/driving/57.58463,-20.01302;57.5028,-20.16245?overview=false",
-   "supports": "Road distances, each leg routed separately: airport to Blue Bay 10.8 km; Blue Bay to Grand Bassin 30.7 km and Grand Bassin to Le Morne 29.4 km; Le Morne to Chamarel 11.9 km; Chamarel to Alexandra Falls 11.1 km; Le Morne to Grand Baie 72.5 km; from Grand Baie to Pereybère 2.8 km, the Pamplemousses garden 14.0 km, Port Louis 25.6 km, Belle Mare 35.9 km and the airport 72.0 km; from the Pamplemousses garden to L'Aventure du Sucre 1.7 km.",
-   "checkedOn": "2026-12-02"
-  },
-  {
-   "label": "Catamaran Cruises Mauritius · Cruises",
-   "url": "https://catamaran-cruises.com/",
-   "supports": "Full day cruise on shared basis to the Northern Islands from Grand Baie, to Îlot Gabriel, a combination of 3 islands, as from EUR 86.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Catamaran Cruises Mauritius · FAQ",
-   "url": "https://catamaran-cruises.com/faq/",
-   "supports": "Cruises from the north coast embark at Grand Bay public beach; the full-day cruise to Îlot Gabriel departs at 08:30 and returns at 16:00; routes are sometimes changed in poor weather to stay in shallow, calm water.",
-   "checkedOn": "2026-12-05"
-  }
- ],
- "photos": [
-  "mauritius-10-days-1",
-  "mauritius-10-days-2",
-  "mauritius-10-days-3",
-  "mauritius-10-days-4"
- ]
 }
