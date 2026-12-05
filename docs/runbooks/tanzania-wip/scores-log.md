@@ -22,6 +22,8 @@ are in STATUS.md. Each score from this session is appended here in full.
 | where-to-stay-tanzania | r5 | 7.9 | where-to-stay-kenya |
 | zanzibar-beaches | r8 | 8.4 | diani-beach |
 | tanzania-trip-cost | r4 | 8.3 | kenya-trip-cost |
+| serengeti | r9 | 8.0 | maasai-mara |
+| tanzania-10-days | r3 | 7.8 | kenya-10-days |
 
 ## food-tanzania r6 (8.4)
 
@@ -494,3 +496,70 @@ Invented-looking numbers: every north-coast meal at budget and mid-range ("Maish
 6. Section 1: add one priced line for the February reader: swapping the Serengeti nights for Ndutu adds the NCA fee (operators list USD 70.80 per adult per 24 hours) per night, with where-to-stay's Ndutu rates linked; rewrite the opener as "From about December to March the herds ...".
 7. Answer box: "a night in Stone Town and three in Nungwi" for "Stone Town 1 and Nungwi 3". Section 0: "the totals use USD 1,250 each for an open-jaw ticket in February" without "midpoint ... stand-in".
 8. Section 5: price the hotel-to-Arusha-Airport car as serengeti and solo do (Jaynevy USD 60 per person each way) or say once it is a per-car "from" rate; swap one Stone Town photo for Nungwi beach or the crater.
+
+## serengeti r9 (8.0)
+
+SCORE: 8.0
+(About 8.6 on the page as written; capped at 8.0 because the headline road-circuit price now quotes a tour that cannot be booked, see edit 1.)
+
+**1. Booking help.** Strong month-to-area table and three worked budgets whose arithmetic checks (road 3,810+350+150+188 = 4,498 +10% = about 4,950; Kogatende 5,809 + 580 = 6,390; Ndutu 5,738 + 570 = 6,310; flights 2 x (120+210) = 660). Fees match decisions 1, 5 and 8 ("USD 82.60 per 24 hours ... less from 15 March to 15 May"; NCA "operators list ... USD 70.80"). Concession lines match Nasikia's own fee table (Serengeti USD 70.80 high season; NCA concession USD 70.80) and safari-tanzania. Booking-critical problem: on 4 Dec the KLA listing behind "USD 1,905 per person in 2027" (answer box, first table, cost prose) reads "This tour is unavailable for new bookings" and "This tour does not have rates available at the moment" (safaribookings.com/rates/t113438 and /tours/t113438). Gaps: no gate hours or driving cut-off on a "full day with game viewing ... about 7 hours of driving"; no day-by-day for the recommended 2-3 nights (the Mara model has one); the Ndutu budget leaves out the Serengeti fee a drive to the Gol kopjes or Naabi adds, although the guide places the herds "between Olduvai, the Gol kopjes, Naabi Hill and Lake Lagarja". The answer box packs four totals ("about USD 6,310 (Ndutu) to USD 6,390 (Kogatende) ... at least USD 6,970 to USD 7,050") but never gives the way in (306 km by road or a flight from Arusha Airport).
+
+**2. Voice.** Mostly calm and editorial ("the horizon is the main sight"). No research narrative, no "checked on", no "confirm/ask". But the fly-in pricing is hedged heavily: "at least" 11 times and "mark-up" 6 times ("before the operator's mark-up", "but not the operator's mark-up"); "its 2026 rate for the same months" 7 times (round 12 says once). The fee-period note ("holds only if the flight out leaves earlier in the day than the flight in arrived; otherwise add a fourth (USD 165.20 for two ...)") reads like a manual; cents in reader copy.
+
+**3. Content value.** Good: kopjes, Moru rock paintings, Grumeti crocodiles at Kirawira, colobus, the rut, 500,000 calves, Olduvai's "Nutcracker Man". Thinner than the Mara model where it matters most: the north is "open woodland and hills" plus logistics (no Lobo, Lamai or Wogakuria kopjes, nothing on what a crossing day looks like on the ground); Seronera lacks the hippo pool and the visitor centre's trail; no sizes or numbers for the resident cats. "Fees, park rules and staying safe" has no actual park rules (gate hours, off-road ban, no night drives). Food box: four distinct dishes, two places, two items each, on the route; acceptable, not padded.
+
+**4. Consistency.** Matches safari-tanzania (USD 4,950, KLA inclusions, concession USD 70.80 July-September), tanzania-7-days (Serengeti 2 nights between Tarangire and the crater), where-to-stay (Osupuko, Kati Kati, Dunia, Nasikia, Kaskaz rates and wording), transport (306 km; Seronera 07:00/10:00/13:00, back 08:30/11:30/14:30), round-12 crossing and calving wording. Minor: `base` says "the western corridor in June" while `season`, the table and the section say "June and early July". The road-distance source is the bare OSRM router, not an OpenStreetMap directions link (decision 6).
+
+**5. Advisories.** Proportionate: wildlife-in-camp, wardens, touts and malaria once each, with a link to health-and-safety. Nothing routed into an advised-against area.
+
+**Spot checks.** Balloon USD 599 shared, park fees excluded: matches. Flightlink safari sheet (valid 15 Jul 2026-28 Feb 2027, net one way): ARK-Seronera 120, Seronera-ARK 210, Seronera-ZNZ 395, one soft bag of 20 kg including hand luggage, no hard-shell: all match. Nasikia 2027 rack PDF: game package USD 575 pp sharing (Jan-Mar, Jun-Oct, Dec), house drinks USD 50, child 5-11 at 50%, no child under 12 alone in a tent: match. The same sheet lists Kogatende-Arusha and "Rest of Serengeti"-Arusha at USD 295, so the "Seronera fares" floor understates the herd trips by USD 170 for two (allowed by round 12's three-fare rule; coordinator's call). Nasikia also offers "4 for 3" at the Mobile Migration Camp for 1 Jan-31 Mar, 1 Sep-31 Oct and 1-19 Dec 2027 (useful for the Ndutu trip).
+
+**Edits to reach 9, in order of effect**
+1. Replace the KLA package edition-wide (coordinator; safari-tanzania, trip-cost and this guide): pick a currently bookable private 5-day circuit with a dated 2027 price and its includes/excludes, recompute the road total, and update `answer`, the first cost table and the cost prose.
+2. `answer`: cut to nights, base, book-first, the Serengeti fee and one total per trip type; add the way in ("about 306 km by road from Arusha, a full day; or fly from Arusha Airport to the Seronera airstrip"). Move the on-the-ground vs with-flights pairs to the cost section.
+3. Add a "Three nights, day by day" section (fly in, full day, balloon/second area, fly out) tied to the budgets, as in maasai-mara.
+4. "Fees, park rules and staying safe": add the real rules from TANAPA (gate hours / no driving after the cut-off, no off-road driving, no night game drives in the Serengeti) and state once how that shapes the road day.
+5. Northern and central sections: describe the ground (Lobo kopjes, the Lamai wedge across the Mara, a crossing morning; Retima hippo pool, the Seronera visitor centre walk), with non-business sources.
+6. Ndutu budget: one clause that a game drive onto the park's plains (Gol kopjes, Naabi) adds the Serengeti fee, USD 82.60 per adult per 24 hours; mention Nasikia's 4-for-3 offer in the calving months.
+7. Cut the hedges: say "floor before the operator's mark-up" once in the flight line, drop "at least" from the per-person cells (round to USD 10), keep "its 2026 rate for the same months" once in prose; round the fourth-day fee note to "about USD 170 / 140 for two".
+8. Small fixes: `base` "June and early July"; replace the OSRM source with an OpenStreetMap directions link for Arusha-Seronera.
+
+## tanzania-10-days r3 (7.8)
+
+SCORE: 7.8
+
+**1. Booking help.** The answer box is strong: nights per stop, "Book Kati Kati Tented Camp first", the Serengeti fee (USD 82.60) and "up to USD 319 per person" for the flight. The cost model reconciles line by line (rooms 6,083, fees 1,168, concession 330, buffer 1,091, total 12,000), and the NCA count of three is correct. The Flightlink 18:30 ARK-ZNZ landing at 20:15 and the USD 319 return fare match the fare sheet, and the TANAPA 70/50 + 18% VAT and concession 60 (Jul-Sep)/50 match the tariff PDF. Problems:
+- WRONG RATE (caps the score at 8.0): Zuri is priced at "USD 1,160 a night ... its 2026 rate for 10 January-31 March", and S1 says 2026 rates are used only "where a stay has published no 2027 rates". Zuri publishes a 2027 rack rate: USD 1,220 for 10 Jan-31 Mar 2027 (where-to-stay-tanzania, tanzania-trip-cost). The cited PDF URL (Rack_rates2026_-1.pdf) returns 404 today.
+- The vehicle's park entries are left out of the total: "Vehicles also pay their own park entry, so ask for it as a separate line on the bill" and "The buffer covers ... the vehicle's park entry". Round 13 says to price them and never push them into the buffer. tanzania-7-days prices them (TANAPA item 34, TZS 35,000; crew fee TZS 3,500), and ngorongoro-crater prices the NCA vehicle and guide entry.
+- Day 5 lunch is not priced, although 7-days prices "Kati Kati's picnic lunch on day 5 (USD 15 per person)".
+- "For a trip starting by 10 December 2026 ... about USD 10,410" goes stale within a week of publication.
+- The international flight line "uses USD 1,250 for the open-jaw ticket" has no basis. The source gives London-JRO monthly averages, not a February fare or an open-jaw fare.
+
+**2. Voice.** Mostly a calm editor's voice with few hedges. The remaining slips:
+- "ask for it as a separate line on the bill" tells the reader to demand something (rule 14). "Be at the Lodoare gate when it opens at 06:00, because the crater permit covers a single entry of half a day" gives a muddled reason.
+- GoZanzibar is named in the prose twice (round 5 allows once).
+- Five stays (Kahawa, Baobab, Kati Kati, Farm House, Tembo) are priced from African Spice Safaris, an agent's tables, and the text never says they are agent rates (round 13). 61 sources against a ceiling of about 40 (the Kenya model has 48).
+
+**3. Content value.** Very good, at the level of the Kenya model: Tarangire ("2,850 square kilometres ... baobabs, trees that can live for 3,000 years"), the crater ("610 metres ... Lake Magadi, where flamingos feed"), Olduvai and Laetoli, the cathedral's whipping post, Kendwa's all-tide beach and the Mnarani pond are all described. Weaker spots:
+- Day 9 Mnemba says nothing about what you see in the water; day 10 is logistics only.
+- Food box: four dishes, two of them at Lukmaan (allowed). Mishkaki is placed in Arusha against a plan that budgets the guesthouse dinner. Forodhani, a stop on the walk, offers no dish.
+- Kendwa.com and Nungwi.com are portal pages used for public facts (tides, the turtle-pond fee), and "Amaan Bungalows has its rates on its own booking page" has no source at all.
+
+**4. Consistency.**
+- Zuri USD 1,160 here against USD 1,220 in where-to-stay and trip-cost. The Kati Kati box note says "its 2026 rate for January-March", but where-to-stay gives USD 430 "from 16 December and from January to March".
+- Vehicle and crew entries: priced in 7-days and ngorongoro-crater, buffered here.
+- These all match the edition: road figures (56, 120, 258, 149, 160 km/2 h, 8, 55, 61 km), Joagro at USD 300 for a 5-day hire (round 13), tips at USD 15 per person per day, visa and insurance, balloon USD 599, Spanish Dancer USD 110, Easy Travel USD 65, and the Ramadan, rain-season and calving wording.
+- "February is Zanzibar's driest month" (S1 and the season field) is more than the cited WMO table shows. The table has February with the fewest rain days (4), but less rainfall in July, August and September (3.94/4.43/3.88 against 4.75).
+
+**5. Advisories.** Canada's increased-caution area (Stone Town, Nungwi, Paje, Jambiani) appears once, on day 7, and is correctly scoped (checked on travel.gc.ca). The camp-at-night caution appears once, in the FAQ. Nothing is routed into an advised-against area. Fine.
+
+**Edits to reach 9, in order of effect**
+1. Rooms: reprice Zuri at USD 1,220 (2027 rack rate, 10 Jan-31 Mar 2027) in `hotelBases[5].note`, the S12 rooms paragraph and the table. Replace the source with the 2027 PDF that where-to-stay cites. Recompute: rooms 6,080 -> about 6,280, buffer about 1,110, total about USD 12,220 (USD 6,110 each), with London about 7,360 / 14,720. Update the answer box and the FAQ to match. In S1, name Zuri as the one stay on a 2027 rate.
+2. Price the vehicle's entries as tanzania-7-days does: TANAPA item 34 for Tarangire x1 and Serengeti x2, the crew fee for the driver-guide, and the NCA vehicle and guide entry x3 as in ngorongoro-crater. Add them as their own line or put them in the fee line. Cut "ask for it as a separate line on the bill" and remove "the vehicle's park entry" from the buffer sentence.
+3. Add the day-5 lunch (Kati Kati picnic, USD 15 per person, as 7-days) to the meals line and the meals subtotal.
+4. Replace "Zanzibar's driest month" (S1 and `season`) with "the month with the fewest rain days (four on average, against 17 in April)".
+5. Cut the "trip starting by 10 December 2026 ... USD 10,410" sentence, or replace it with one line for a season that is still bookable.
+6. Say once in S12 that the Kahawa, Baobab, Kati Kati, Farm House and Tembo rates are an agent's (African Spice Safaris) published rates, because these stays publish none of their own (round 13). Fix the Kati Kati note to "USD 430 from 16 December 2026 and January-March".
+7. Either source Amaan Bungalows with a rate or cut the sentence. Name GoZanzibar once only. Rewrite the day-6 opening reason: go down early, when the crater is quiet; the permit is one half-day entry.
+8. Base the open-jaw USD 1,250 on something, such as the Cheapflights February or annual figure, or cut it to the range alone. Trim the sources towards about 40 (merge the 9 OSM links, drop Wikivoyage, Wikipedia and Migrationology where an official page carries the fact).
+9. Give day 9 two sentences on what the Mnemba reef shows (from the operator page), and add a Forodhani dish (for example Zanzibar pizza or urojo) with where to find it, in place of the Arusha mishkaki that conflicts with the plan.
