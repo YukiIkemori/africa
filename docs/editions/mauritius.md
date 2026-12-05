@@ -2,15 +2,32 @@
 
 ## Stage
 
-**english-drafted (handed over for acceptance, 2026-12-05).** Branch `claude/mauritius-english`, draft
-[PR #9](https://github.com/YukiIkemori/africa/pull/9). Content head commit `d3ae253` (the docs commit that adds
-this log sits on top of it). 20 of 20 planned guides exist, each with `review.status: "drafted"`, no
-`factCheckedOn`, at least 4 photos, and `article_check` showing only the release-only `factCheckedOn` error.
-Mauritius stays `hidden` in `site/country-policy.json`. No translation (Yuki, 2026-12-01: English only). Nothing
-from Stage B was started.
+**english-reviewed (accepted 2026-12-05).** All 20 guides `review.status: "published"` with `factCheckedOn`,
+`photosApprovedOn` and `offersCheckedOn` 2026-12-05; registry statuses `published`. Mauritius stays `hidden` in
+`site/country-policy.json` (noindex, no sitemap) until the publisher switches it. Merged to `main` through
+[PR #9](https://github.com/YukiIkemori/africa/pull/9). English only for now (Yuki, 2026-12-01).
 
-The 2026-12-02 pause note (`docs/runbooks/mauritius-english-resume.md`) is superseded by this log and by
-`docs/runbooks/mauritius-handoff-english.md`, which has the per-guide scores, fixes and open items.
+## English acceptance (2026-12-05, independent acceptor)
+
+Closed by checklist, not by re-scoring (Yuki, 2026-12-05): no new blind scorer. Method: five fact-check packets in
+parallel (4 guides each; entry, health and safety, solo female, money, transport, first trip and Port Louis at the
+highest effort) against the official pages; a cross-guide sweep of every shared fact and number; every photo opened
+and all 108 Commons records re-read (licence, author, SHA1). Mechanical gate: `edition_lint` 0 errors,
+`article_check` clean, build and `validate.py` OK, unit tests OK. `origin/main` merged (official-sources: Mauritius
+and Namibia rows both kept).
+
+Fixes (12): Ferney 5 km trail 1-1.5 h (blue-bay); route 215 every 30 minutes on weekdays only, no Sunday times
+(transport, port-louis); a pre-booked transfer is dearer than the counter to Blue Bay (solo-female); Black River
+Gorges "2% of the island" removed (7-days; 6,574 ha is about 3.5%); Blue Bay meals RO / BB / RO (where-to-stay);
+festival table in date order; trip-cost `costSummary.midPerPerson` 76,700 -> 77,500 with "about MUR 77,500 each" in
+the answer (validate's cost-summary check would have blocked publishing); rum distillery MUR 800 per adult in the
+food sample day; Wapalapam in Le Morne (10-days); yellow-fever age wording aligned (entry); banknote photo
+`money-mauritius-5` removed from money (the photo licence does not cover the note design; 5 photos remain).
+
+Left as is (minor, from the photo check): saturated heroes of 10-days and le-morne; weak catamaran photo
+trip-cost-4; best-time-7 caption "at Le Morne" (Commons says Rivière Noire District); two Jummah Mosque photos in
+port-louis; caption full stops differ by guide. Not re-read today: mauritiushelicopter.mu rates PDF (bot check, not
+worked around; le-morne's EUR 1,500 line rests on the 2026-12-02 read).
 
 ## Finish pass (2026-12-05, after the handover)
 
@@ -82,11 +99,11 @@ MUR 400. Cyclone season 1 November to 15 May (MMS). Dolphin watching only 06:00 
 06:00 to 09:00. Airport road distances: Blue Bay 11 km, Flic en Flac 47 km, Port Louis 47 km, Belle Mare 48 km,
 Le Morne 49 km, Grand Baie 72 km. Le Morne Brabant section 2 closed by the Trust's notice of 6 October 2026.
 
-Budget model (trip-cost round A, 2026-12-05): ten days for two at mid-range MUR 153,500 (76,700 each), about
-MUR 15,300 a day, MUR 8,800 of it besides the room; budget 102,100, upper 326,000. Breakfasts priced locally:
+Budget model (trip-cost after sweep 3, 2026-12-05): ten days for two at mid-range MUR 155,000 (77,500 each), about
+MUR 15,500 a day, MUR 9,600 of it besides the room and tourist fee; budget 102,100, upper 277,400. Breakfasts priced locally:
 Mugg & Bean near Mahébourg MUR 245 for Blue Bay, Wapalapam MUR 390 at Le Morne; the three mid-range Grand Baie
-breakfasts are outside the total (one plain sentence; no priced breakfast menu in Grand Baie). Seven days for two
-at mid-range MUR 129,000. first-trip and money quote the per-day figures.
+breakfasts are inside the total at Sunset Restaurant, MUR 470 a person. Seven days for two
+at mid-range MUR 132,100. first-trip and money quote the per-day figures.
 
 ## Open items for the acceptor
 
