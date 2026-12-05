@@ -5,9 +5,9 @@
  "name": "Nairobi",
  "province": "Nairobi",
  "title": "Nairobi på to netter: neshorn, foreldreløse elefanter og sjiraffer",
- "description": "To netter i Nairobi: safari med neshorn ved daggry, Sheldrick-elefantsenteret, Giraffe Centre, sentrum og Karura, hvor du kan bo og transport ved flyplassen.",
+ "description": "To netter i Nairobi: safari med neshorn ved daggry, Sheldrick-elefantsenteret, Giraffe Centre, sentrum og Karura, hvor du kan bo og transport fra flyplassen.",
  "searchIntent": "Hvor mange netter du trenger i Nairobi, hvilke severdigheter du skal bestille (Nairobi nasjonalpark, Sheldrick-elefantsenteret, Giraffe Centre), hva du kan se i byen på dagtid, hvor du skal sove og hvor lang tid turen fra flyplassene tar.",
- "intro": "Et neshorn kan beite på slettene i Nairobi nasjonalpark med byens høyhus i horisonten bak seg. Noen kilometer unna kommer foreldreløse elefanter løpende for å få melk midt på dagen, og rothschildsjiraffer lener seg ned for å bli matet. De fleste besøkende bruker Nairobi som flyplass på vei til Maasai Mara, men disse opplevelsene på en halv dag hver gjør det verdt å bli i to netter fremfor bare å bytte fly.",
+ "intro": "Et neshorn kan beite på slettene i Nairobi nasjonalpark med byens høyhus i horisonten bak seg. Noen kilometer unna kommer foreldreløse elefanter løpende for å få melk midt på dagen, og rothschildsjiraffer lener seg ned for å bli matet. De fleste besøkende bruker Nairobi som flyplass på vei til Maasai Mara, men disse opplevelsene på en halv dag hver gjør det verdt å bli i to netter fremfor bare å reise rett gjennom.",
  "answer": "Sett av **to netter i Nairobi før safarien**, eller én før og én etter med et kveldsfly hjem. Da kan du på én hel dag få med deg nasjonalparken ved daggry, elefantsenteret kl. 11:00 og sjiraffene om ettermiddagen. Bo i **Karen** for elefantene, sjiraffene og hagene, eller i **Westlands** for restaurantene og Expressway. Bestill Sheldrick-elefantsenteret først. De tar bare imot bestillinger på e-post, opptil tre måneder på forhånd. Nairobi nasjonalpark koster **USD 80 per voksen som ikke er bosatt i landet**, og Giraffe Centre **KES 1 500**.",
  "duration": "2 netter (1 hvis du har dårlig tid)",
  "base": "Karen eller Westlands",
@@ -67,9 +67,9 @@
   {
    "title": "Hvor du kan bo: Karen, Westlands eller Kilimani",
    "paragraphs": [
-    "Karen er en grønn forstad med lave bygninger, gamle kaffegårdstomter og hager ved foten av Ngong-åsene. Giraffe Centre, Karen Blixen Museum og porten til elefantsenteret ligger alle en kort kjøretur unna, og du tar bil ut til middag. Westlands er restaurant- og kjøpesenterstrøket, med en avkjøring fra Expressway som gjør det enkelt å bo der første eller siste natt. Kilimani er et boligområde nærmere Wilson lufthavn og National Museum. De gamle storslåtte hotellene ligger i sentrum, men det er et strøk for dagtid. Tabellen viser kjøreavstanden fra hver base.",
-    "| Base | Passer for | Nær | Kjøreavstander |\n| --- | --- | --- | --- |\n| Westlands | En første natt med middag ute | Restauranter som Amaica på Peponi Road og avkjøringen til Westlands fra Expressway | Rundt 18 km til JKIA og 7 km til Wilson |\n| Karen | Sjiraffer, elefanter og hager i roligere tempo | Giraffe Centre, Karen Blixen Museum og Mbagathi Gate til elefantsenteret | Rundt 29 km til JKIA og 16 km til Wilson. Fra kjøpesenteret i Karen er det rundt 4 km til museet og 9 km til Giraffe Centre med bil |\n| Kilimani og sentrum | Korte opphold med bil | Hoteller på Rose Avenue i Kilimani og Kenyatta Avenue i sentrum | Rundt 19 km (Kilimani) eller 16 km (sentrum) til JKIA, og 6 km eller 5 km til Wilson |\n| Wilson lufthavn | Et fly til Mara ved daggry | Aero Club of East Africa på flyplassen | Rundt 17 km til JKIA og 5 km til parkens Main Gate |",
-    "Skal du fly til Mara ved daggry, har Aero Club of East Africa (Wilson lufthavn, Langata Road) et Crew Room til USD 185 per natt for to med frokost, ifølge 2026-prisen til den kenyanske turoperatøren African Spice Safaris. Da er terminalene bare noen minutter unna. Avstandene i tabellen er korte, men i rushtiden er det trafikken på Mombasa Road, ikke kilometerne, som avgjør kjøretiden.",
+    "Karen er en grønn forstad med lave bygninger, gamle kaffegårdstomter og hager ved foten av Ngong-åsene. Giraffe Centre, Karen Blixen Museum og porten til elefantsenteret ligger alle en kort kjøretur unna, og du tar bil ut til middag. Westlands er restaurant- og kjøpesenterstrøket, med en avkjøring fra Expressway som gjør det enkelt å bo der første eller siste natt. Kilimani er et boligområde nærmere Wilson Airport og National Museum. De gamle storslåtte hotellene ligger i sentrum, men det er et strøk for dagtid. Tabellen viser kjøreavstanden fra hver base.",
+    "| Base | Passer for | Nær | Kjøreavstander |\n| --- | --- | --- | --- |\n| Westlands | En første natt med middag ute | Restauranter som Amaica på Peponi Road og avkjøringen til Westlands fra Expressway | Rundt 18 km til JKIA og 7 km til Wilson |\n| Karen | Sjiraffer, elefanter og hager i roligere tempo | Giraffe Centre, Karen Blixen Museum og Mbagathi Gate til elefantsenteret | Rundt 29 km til JKIA og 16 km til Wilson. Fra kjøpesenteret i Karen er det rundt 4 km til museet og 9 km til Giraffe Centre med bil |\n| Kilimani og sentrum | Korte opphold med bil | Hoteller på Rose Avenue i Kilimani og Kenyatta Avenue i sentrum | Rundt 19 km (Kilimani) eller 16 km (sentrum) til JKIA, og 6 km eller 5 km til Wilson |\n| Wilson Airport | Et fly til Mara ved daggry | Aero Club of East Africa på flyplassen | Rundt 17 km til JKIA og 5 km til parkens Main Gate |",
+    "Skal du fly til Mara ved daggry, har Aero Club of East Africa (Wilson Airport, Langata Road) et Crew Room til USD 185 per natt for to med frokost, ifølge 2026-prisen til den kenyanske turoperatøren African Spice Safaris. Da er terminalene bare noen minutter unna. Avstandene i tabellen er korte, men i rushtiden er det trafikken på Mombasa Road, ikke kilometerne, som avgjør kjøretiden.",
     "Britiske og canadiske myndigheter trekker fram det sentrale forretningsstrøket, Eastleigh, Mathare og Kibera på grunn av kriminalitet. Canada nevner også Pangani og fraråder unødvendige reiser til Kibera. Frankrike fraråder Eastleigh, Pangani, Kibera og Mathare, og Tyskland fraråder Eastleigh, Pangani og slumområdene. Frankrike fraråder også å ferdes til fots i byen, særlig fra solnedgang, og omtaler Uhuru Park som farlig. Tyskland råder deg til å unngå sentrum om natten og under demonstrasjoner også det sentrale forretningsstrøket og gatene Moi, Kenyatta, Haile Selassie og Harambee Avenue. Tyskland melder også om motorsyklister som snapper vesker fra fotgjengere i dagslys, særlig i Westlands, Riverside, Gigiri og Runda. Ta bil eller taxi både i sentrum og i Westlands. Gå aldri til fots etter mørkets frembrudd, og ta en forhåndsbestilt bil eller en Bolt om natten. Før valget 10. august 2027 oppfordrer Frankrike til å holde seg unna offentlige samlinger og begrense ferdselen der de finner sted. Sjekk reiserådene fra ditt eget lands myndigheter før du bestiller.",
     "For rom utenfor Nairobi, blant annet i Mara og ved kysten, se [overnattingsguiden](kenya/where-to-stay-kenya)."
    ]
@@ -77,7 +77,7 @@
   {
    "title": "Fra JKIA og Wilson til hotellet ditt",
    "paragraphs": [
-    "Jomo Kenyatta internasjonale lufthavn (JKIA) ligger rundt 16 km fra sentrum, og Wilson lufthavn, basen for safariflyene, rundt 5 km. Mellom JKIA og byen kan du bruke Mombasa Road eller Nairobi Expressway, en opphøyd bomvei med kryss ved JKIA, SGR-stasjonen, Capital Centre, Haile Selassie, Museum Hill, The Mall og Westlands. Den offisielle kunngjøringen fra desember 2023 setter grunntaksten for en sedan fra påkjøringen ved JKIA til Westlands til KES 410 før merverdiavgift. Taksten kan justeres etter inflasjon og valutakurs. Ved bommen kan du betale kontant, med mobilbetaling eller med Expressways eget forhåndsbetalte kort. Transportprisene nedenfor inkluderer bomavgiften. Risikoen for bilkapring er større på den gamle flyplassveien (Airport South Road) og på Jogoo Road.",
+    "Jomo Kenyatta International Airport (JKIA) ligger rundt 16 km fra sentrum, og Wilson Airport, basen for safariflyene, rundt 5 km. Mellom JKIA og byen kan du bruke Mombasa Road eller Nairobi Expressway, en opphøyd bomvei med kryss ved JKIA, SGR-stasjonen, Capital Centre, Haile Selassie, Museum Hill, The Mall og Westlands. Den offisielle kunngjøringen fra desember 2023 setter grunntaksten for en sedan fra påkjøringen ved JKIA til Westlands til KES 410 før merverdiavgift. Taksten kan justeres etter inflasjon og valutakurs. Ved bommen kan du betale kontant, med mobilbetaling eller med Expressways eget forhåndsbetalte kort. Transportprisene nedenfor inkluderer bomavgiften. Risikoen for bilkapring er større på den gamle flyplassveien (Airport South Road) og på Jogoo Road.",
     "Airports Taxi Transfers, et bestillingsnettsted for transport, anslår rundt 29 minutter fra JKIA til Westlands og rundt 42 minutter til Karen uten kø. En sedan med tre seter koster med bomavgift fra USD 20 til sentrum, rundt USD 27 til Westlands og rundt USD 35 til Karen. Mombasa Road har svært mye trafikk i rushtiden, innsjekking kan ta flere timer, og en sikkerhetskontroll av kjøretøy utenfor flyplassen tar ekstra tid. Dra derfor tidlig til flyet hjem. Hemingways Nairobi oppgir egen transport fra JKIA til USD 100 inklusive Expressway-avgiften, og fra Wilson til USD 60, per kjøretøy med opptil tre personer.",
     "Ordne den første turen før du lander: en bil fra hotellet eller et transportselskap, eller en tur bestilt gjennom Bolt-appen, som fungerer i Nairobi. Bruk bare anerkjente taxiselskaper eller apper. Sjekk at registreringsnummeret stemmer med appen, stig aldri inn i en bil som allerede har en passasjer, og ikke prai taxi på gata. Før du flyr, trenger du en godkjent eTA. Siden 5. oktober 2026 må de fleste besøkende også ha den kenyanske statens reisehelseforsikring, som kjøpes sammen med eTA-en. Reglene står i [innreiseguiden](kenya/entry-kenya).",
     "Madaraka Express til Mombasa går fra Nairobi Terminus i Syokimau, like ved Mombasa Road og JKIA, ikke fra den gamle Nairobi Central Station. Togene går kl. 08:00, 15:00 og 22:00. Kenya Railways ber deg komme 60 minutter før avgang, og inngangen til perrongen stenger 10 minutter før. Et forbindelsestog går til Nairobi Terminus fra Nairobi Central Station kl. 06:40, 12:50 og 20:10. Med bagasje og i lys av det franske rådet mot å gå til fots i byen, er en bil som hotellet bestiller enklere. Langs veien ligger stasjonen rundt 18 km fra Westlands og 27 km fra kjøpesenteret i Karen. [Transportguiden](kenya/transport-kenya) dekker prisene og safariflyene fra Wilson."
@@ -185,7 +185,7 @@
   },
   {
    "name": "Kilimani og sentrum",
-   "note": "Nær Wilson lufthavn og museene. Sentrum er et strøk for dagtid, så ta bil eller taxi. Ta alltid bil eller taxi etter mørkets frembrudd.",
+   "note": "Nær Wilson Airport og museene. Sentrum er et strøk for dagtid, så ta bil eller taxi. Ta alltid bil eller taxi etter mørkets frembrudd.",
    "hotels": [
     {
      "note": "Et 3-stjerners hotell i Kilimani, rundt 3 km fra det sentrale forretningsstrøket.",
@@ -305,7 +305,7 @@
   },
   {
    "label": "OpenStreetMap · Nominatim",
-   "supports": "Gateplasseringene til Hemingways Nairobi (Mbagathi Ridge, Karen), The Monarch (Rose Avenue), Fairmont The Norfolk (Harry Thuku Road), Carnivore (Lang’ata) og Nairobi Terminus. Kjøreavstander ifølge OSRM for disse kartpunktene: Nairobi Gallery til KICC rundt 1 km, Wilson lufthavn til Safari Walk ved parkens Main Gate rundt 5 km, Nairobi Terminus til Westlands rundt 18 km og til kjøpesenteret i Karen rundt 27 km, og tabellens avstander til JKIA og Wilson."
+   "supports": "Gateplasseringene til Hemingways Nairobi (Mbagathi Ridge, Karen), The Monarch (Rose Avenue), Fairmont The Norfolk (Harry Thuku Road), Carnivore (Lang’ata) og Nairobi Terminus. Kjøreavstander ifølge OSRM for disse kartpunktene: Nairobi Gallery til KICC rundt 1 km, Wilson Airport til Safari Walk ved parkens Main Gate rundt 5 km, Nairobi Terminus til Westlands rundt 18 km og til kjøpesenteret i Karen rundt 27 km, og tabellens avstander til JKIA og Wilson."
   },
   {
    "label": "Airports Taxi Transfers · Jomo Kenyatta Airport to Westlands",
@@ -381,7 +381,7 @@
   },
   {
    "label": "Hemingways Collection · Hemingways Nairobi",
-   "supports": "Et boutiquehotell med 45 suiter i Karen, 40 minutter fra JKIA og 30 minutter fra Wilson lufthavn."
+   "supports": "Et boutiquehotell med 45 suiter i Karen, 40 minutter fra JKIA og 30 minutter fra Wilson Airport."
   },
   {
    "label": "African Spice Safaris · Aero Club of East Africa",
@@ -393,7 +393,7 @@
   }
  ],
  "airport": {
-  "name": "Jomo Kenyatta internasjonale lufthavn",
+  "name": "Jomo Kenyatta International Airport",
   "onward": "En privatbil tar rundt 29 minutter til Westlands og rundt 42 minutter til Karen uten kø. En sedan med tre seter og bomavgifter inkludert koster ifølge et bestillingsnettsted fra USD 20 til sentrum, rundt USD 27 til Westlands og rundt USD 35 til Karen. Be sjåføren ta Mombasa Road eller Nairobi Expressway og bestill bilen før du lander."
  },
  "photos": {
