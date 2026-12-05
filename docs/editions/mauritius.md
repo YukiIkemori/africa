@@ -15,6 +15,22 @@
 - Completed languages: none yet. Required checks per language: `translation_numbers.py`, `translation_check.py` (zero errors), and `translation_qa.py`. Record the remaining warnings and QA dispositions here before pushing each language.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
+### Scratch checkpoint, 2026-12-05 UTC
+
+Counts below are from a partial check of complete guides in an isolated copy. Each active language also has its complete 23-field country top. These are progress counts for resuming on this Cloud workspace.
+
+| Language | Complete guides / 20 | Number patches | ERROR | WARNING | QA short / register / other language |
+| --- | ---: | ---: | ---: | ---: | --- |
+| de | 8 | 0 | 1 | 27 | 0 / 5 / 1 |
+| fr | 8 | 0 | 0 | 32 | 0 / 1 / 1 |
+| it | 8 | 0 | 2 | 52 | 0 / 1 / 4 |
+| es | 8 | 0 | 3 | 32 | 0 / 12 / 0 |
+| sv | 8 | 0 | 0 | 28 | 0 / 1 / 0 |
+| nl | 9 | 0 | 2 | 41 | 0 / 1 / 6 |
+| da | 7 | 151 | 0 | 4 | 0 / 43 / 0 |
+
+The remaining languages are no, fi, pl, pt, cs, hu and ro. The partial check logs are `.work/translations/mauritius/checkpoint/<lang>-check.log`. In the current workspace use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. The draft PR contains the edition log at this checkpoint.
+
 ### English source questions
 
 - `transport-mauritius.json#sections[0].paragraphs[2]` says a pre-booked transfer is cheaper than the taxi counter. Its examples to Blue Bay and Mahébourg (EUR 40, about MUR 2,100) and Port Louis (EUR 55, about MUR 2,900) exceed the counter fares in the preceding paragraph (MUR 1,000 and MUR 2,500). `solo-female-travel-mauritius.json` already distinguishes the Blue Bay case.
@@ -22,6 +38,12 @@
 - `entry-mauritius.json#intro` describes a stay in the Democratic Republic of the Congo or South Sudan. `#sections[3].paragraphs[0]` covers travel from either country and transit as well as a stay.
 - `health-and-safety-mauritius.json#faqs[4].a` says “and their neighbours” after naming five South American countries for yellow fever. The list in `#sources[20].supports` and `entry-mauritius.json#sections[3].paragraphs[1]` is specific and does not include every neighbour.
 - `entry-mauritius.json#sections[6].paragraphs[1]` tells readers to carry a passport on flights to Rodrigues. The German advisory summarized in `#sources[12].supports` also accepts a German identity card.
+- `transport-mauritius.json#sections[1].bullets[6]` gives about 56 km for Blue Bay to Le Morne. The OSRM notes in `#sources[31].supports` give 56.2 km from Le Morne to Blue Bay and 59.3 km the other way.
+- `first-trip-mauritius.json#sections[4].paragraphs[1]` and `#sources[32].supports` use “more than MUR 500,000” for the customs declaration threshold, while the German advisory summary in `#sources[17].supports` uses “from MUR 500,000”.
+- `solo-female-travel-mauritius.json#sections[9].paragraphs[1]` applies the same 72-hour limit to PEP and emergency contraception and says neither works after that. `#sources[43].supports` gives 72 hours without distinguishing the medications or establishing that broader efficacy claim.
+- `mauritius-trip-cost.json#sections[1].paragraphs[1]` lists lunch and dinner under meals added for Veranda and LUX*, whereas `#sections[2].paragraphs[1]` includes the Grand Baie café breakfasts in the model. The transfer source summary in `#sources[49].supports` specifies journeys from the airport or between hotels, while `#sections[3].paragraphs[2]` budgets a journey to the airport.
+- `mauritius-7-days.json#sections[6].paragraphs[1]` appears to reverse the Port Louis condition: `#sections[3].paragraphs[2]` advises visiting on the way to the airport if the visit moves to day 7. `#sources[46].supports` retains the source’s 2% figure for Black River Gorges as an attribution; the English acceptance above removed the figure from the guide copy.
+- `best-time-mauritius.json#sources[3].supports` and `#sources[12].supports` express numbers of rainy days by month. The date checker interprets “10 to 13 September” and “17 to 18 July” as calendar dates. This is a checker false positive on the Italian scratch translation, which retains the counts, months and rain threshold. No dates have been introduced into the copy.
 
 ## English acceptance (2026-12-05, independent acceptor)
 
