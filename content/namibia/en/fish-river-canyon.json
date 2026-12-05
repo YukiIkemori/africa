@@ -146,7 +146,7 @@
   "namibia-trip-cost"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "photos": [
   "fish-river-canyon-1",
   "fish-river-canyon-2",
@@ -513,7 +513,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (writer C).",
    "The medical certificate, the minimum age of 13, the 80 km shortcut length, the landmarks and the 48°C/30°C figures come from the ministry's undated hiking fact sheet hosted by the Namibian Embassy in France (it still gives older season dates, 15 April-15 September, and groups of 3 to 40, which the text does not use). Season (1 May-15 September) and group size (3-30) follow NWR's current pages and 2026-2027 rack rates.",
@@ -537,7 +537,11 @@
    "Fix round (2026-12-04): airport.onward now opens with the EDITION DECISION v2 handover (hire car collected at Hosea Kutako on arrival, returned there before the flight home); the distance is recomputed from the airport: OSRM airport terminal-Hobas 678 km, about 7.5 hours (B6, B1, C12, C37), written 'about 680 km' and 'about seven and a half hours' (source added; 39 sources). Windhoek-Hobas 'about 640 km' elsewhere in the guide is unchanged.",
    "Fix round r6 (2026-12-04, scorer 8.0): gate rule quoted in full from NWR park regulations Part F (c) (no leaving a rest camp before sunrise or reaching it after sunset; no crossing the park boundary between sunset and sunrise); NWR's Hobas page states no early or late access. Answer, sections[1], Hobas note, intro, best-time line, food meal plan and nights 1-2 now keep Hobas guests to the late afternoon and the early light just after sunrise; sun times from USNO (re-read). Sunset over the canyon offered at Fish River Lodge (home page: views from sunrise to sunset, sundowner drive); its NAD 8,184 is the 'Dinner, Bed & Breakfast' rate per chalet (offers page), so the per-person figure was dropped. Food: braai/pot bread replaced by Amarula cheesecake at Canyon Roadhouse (current Gondwana page: 'Roadhouse specialties like Amarula Cheesecake'); sosatie and vetkoek dated to the 2013 blog; no current menus are online for the C37 lodges (Keetmanshoop menus searched, none found). Health rules attributed to the ministry fact sheet (no current NWR conditions or indemnity page found; MEFT park page: 'fitness test essential'). 'With fewer than three' cut to one sentence (no dated 2027 club or guided departure with a price found: ComeHike, TourRadar, web search); Rim to River detail moved to FAQ 2. Water levels: 2026 closure until 17 July (NWR notice). Gondwana rates re-read 4 Dec, unchanged, labelled 'rate shown in December 2026'. /Ai-/Ais-Sesriem 602 km, 7.6 h OSRM. OSM source note: 12.3 km vs the guide's 'about 10 km'. Budgets unchanged: 11,550 -> 11,600; 13,156 -> 13,200; hike 5,170 / 2,250. 42 sources (over 40): each new entry is the page that shows its fact (Fish River Lodge home and offers pages split from the rooms entry, NWR 2026 reopening notice, Amarula); the 2013 Canyon Lodge braai-bread blog was removed.",
    "Coordinator 2026-12-04 after r7 (8.6): park-fee scope 'from outside the Southern African Development Community (SADC)', as the rest of the edition.",
-   "Coordinator 2026-12-04 (final check): bracket punctuation."
-  ]
+   "Coordinator 2026-12-04 (final check): bracket punctuation.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 23 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); photos kept. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

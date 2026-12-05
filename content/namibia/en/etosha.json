@@ -34,7 +34,7 @@
   "where-to-stay-namibia"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "photos": [
   "etosha-1",
   "etosha-2",
@@ -464,7 +464,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Park fee: Government Gazette 8877 (GN 115, in force 1 April 2026) and MEFT's letter of 15 January 2026 published by NWR set fees 'per person for permission to enter'; no NWR or MEFT page says per day or per entry, so the guide uses the gazette wording and the budget counts the fee once, on entry.",
    "Gate times: NWR's 2026 table (image-only PDF, read visually). The 2027 table is not yet published; the guide quotes early December and early July 2026 only.",
@@ -480,7 +480,11 @@
    "Namib Trails does not publish its season dates; the budget uses its higher NAD 2,270 rate. Namutoni-Windhoek about 545 km via Tsumeb (OSRM), as instructed for consistency with first-trip and namibia-10-days.",
    "Fix round 2: park speed limit 60 km/h from The Brief (June 2023) reporting MEFT (edition fact in shared-facts.md); Gondwana tips no longer cited for the limit. Bush-chalet rows for Okaukuejo (NAD 2,210/2,680) and Namutoni (NAD 2,160/2,680) from the NWR 2026-2027 rack rates, as in namibia-10-days.",
    "Coordinator 2026-12-04: park-fee scope written as 'from outside the Southern African Development Community (SADC)' (MEFT table: SADC nationals pay NAD 180), as namibia-14-days.",
-   "Coordinator 2026-12-04 (final check): bracket punctuation."
-  ]
+   "Coordinator 2026-12-04 (final check): bracket punctuation.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets plus a second, deeper check, cross-guide sweep, every photo opened): 42 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); photos kept. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

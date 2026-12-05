@@ -37,7 +37,7 @@
   "money-namibia"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-05",
  "photos": [
   "food-namibia-1",
   "food-namibia-2",
@@ -418,7 +418,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Kapana at Oshetu Community Market rests on a Gondwana Collection blog and Travel News Namibia (no official market page); no per-piece kapana price is published.",
    "The Tug menu PDF (created 19 November 2026) is image-only and was read visually; prices carry no currency symbol on the menu and are shown as NAD.",
@@ -434,7 +434,11 @@
    "Stocking up (round 3): butchery price survey, Brakwater and the 'not published' line cut; one plain sentence on buying meat, wood and charcoal in town. Biltong facts from The Namibian (23 October 2020) and Gondwana; 'game biltong is leaner and darker' follows from venison vs fatty beef in The Namibian. Droëwors and chilli bites from Gondwana's snacks blog.",
    "Meal-cost table (round 3): 10% tip as in swakopmund.json: Café Anton 208 -> about 230; Joe's 470 -> about 520; The Tug 1,110 -> about 1,220; NWR braai prepaid, no tip.",
    "NWR braai: NWR's letter of 23 September 2026 gives the rate for prepaid meals with bookings and says non-prepaid guests use the set menus; it does not list what the braai includes ('grilled meat with the sides' is generic).",
-   "Photo food-namibia-8 caption reworded (no 'most often'). No licensed kapana-on-the-grill photo on Commons, so no kapana hero."
-  ]
+   "Photo food-namibia-8 caption reworded (no 'most often'). No licensed kapana-on-the-grill photo on Commons, so no kapana hero.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 23 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 1 recaption. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

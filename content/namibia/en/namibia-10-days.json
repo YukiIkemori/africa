@@ -61,7 +61,7 @@
   "swakopmund"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "airport": {
   "iata": "WDH",
   "name": "Hosea Kutako International Airport",
@@ -541,7 +541,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Airport transfers (edition decision, fix round 1): no published WDH-Windhoek transfer fare was found on a page that opens (Heinitzburg and The Weinberg arrange transfers 'on request'; Namibia2Go excludes 'Airport to Windhoek Transfers'), so the car is collected and returned at the airport: ten hire days, day 1 to day 10, as in namibia-trip-cost. Namib Trails' 'Airport Pickup' does not say whether it is a vehicle handover at the airport, hence 'confirm when you book'; Asco's free shuttle is the one optional alternative.",
    "Park fee: the fee is charged on each entry (the etosha guide: lodge guests outside the park pay it again each time they enter). All three Etosha nights here are inside the park (Okaukuejo, Namutoni), so it is paid once at Andersson Gate; Namib-Naukluft is entered once, on day 3.",
@@ -557,7 +557,11 @@
    "Fix round 4 (2026-12-04, r3 8.7): flight line in the past tense as namibia-trip-cost (EUR 1,693, 28 June-28 July 2027; SAA source stays checkedOn 2026-12-01); Namib Trails season sentence replaced by the plan's assumption (July-October at the high-season rate); shuttle 'about NAD 260 ... bought at the 2x4 parking', Namibian.org attribution in sources only; Day 2 roads D1206 and D854 and Day 6 roads B2, C33, M63, C38 from OSRM route steps (re-run 2026-12-04); park fee keeps the resume-session ruling 'each time you enter'; 'now' cut from the elephant line. Not done: a Day 9 stop (Lake Otjikoto's NAD 250 fee would change the total; no other stop sourced quickly) and an official source for the 3,000 elephants and the 60 km/h limit (NWR Okaukuejo and MEFT Etosha pages re-read, neither states them). Big Daddy wording left for the fixer settling the height.",
    "Coordinator 2026-12-04 after r4 (8.8): Goas worded as etosha-namibia ('one of the waterholes where leopard are sometimes seen').",
    "Coordinator 2026-12-04: park-fee scope written as 'from outside the Southern African Development Community (SADC)' (MEFT table: SADC nationals pay NAD 180), as namibia-14-days.",
-   "Coordinator 2026-12-04 (final check): duplicate 'bought at the 2x4 parking' cut."
-  ]
+   "Coordinator 2026-12-04 (final check): duplicate 'bought at the 2x4 parking' cut.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 40 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 1 photo replaced, 1 recaption. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

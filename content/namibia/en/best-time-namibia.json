@@ -148,7 +148,7 @@
   "namibia-14-days"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-05",
  "sources": [
   {
    "label": "World Meteorological Organization · Windhoek climate",
@@ -338,7 +338,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (writer C). Region map: built by the coordinator (no areamaps file written here).",
    "Etosha 'best May to October' is the Namibia Tourism Board's northern-region page; 'highest concentration at waterholes in spring' is from its Etosha page (a park-management note); 'spring means September and October' is the writer's gloss.",
@@ -352,8 +352,12 @@
    "Regions: Damaraland season from damaraland.json; Cape Cross breeding from swakopmund (MEFT); Lüderitz Crayfish Festival timing from festivals-and-events-namibia; Zambezi/Kavango malaria from TravelHealthPro as cited in health-and-safety-namibia, floods from the German advice, 1,200 km and flights from transport-namibia; berg winds from NASA Earth Observatory (no Namibia Meteorological Service page found). 'About May to August' for the berg-wind days is the writer's reading of NASA's 'this time of year' (July).",
    "Roads: no Roads Authority road-condition page exists (ra.org.na has none; a 2026 media release returned 404), so the text keeps 'ask your next lodge about the road'.",
    "Fix round 3 (writer C, 2026-12-02): high-season difference priced at namibia-10-days' bush chalets: Okaukuejo 2 nights (2,680-2,210) x 2 x 2 = 1,880; Namutoni 1 night (2,680-2,160) x 2 = 1,040; NWR 2,920; Sossusvlei Lodge 2 nights (3,905-2,905) x 2 x 2 = 4,000; total 6,920. Same figure in the answer, rates paragraph and FAQ.",
-   "Round 3: 'no pre-bookings for activities in the rainy season' is NWR's rack-rate PDF wording (now in that source's supports). The unsourced Sesriem temperature sentence was cut. Month by month is now a table; Sesriem sunrise in late June (07:40) and early December (06:00) from USNO, as in sossusvlei. Lambs and foals appear only in the Etosha section; 40°C only in the Sossusvlei section; 'book the camps and car first' only in the answer and the busy-months section. Answer lead time changed from 'months ahead' (unsourced) to 'as soon as your dates are fixed and before the flights' (festivals wording)."
-  ]
+   "Round 3: 'no pre-bookings for activities in the rainy season' is NWR's rack-rate PDF wording (now in that source's supports). The unsourced Sesriem temperature sentence was cut. Month by month is now a table; Sesriem sunrise in late June (07:40) and early December (06:00) from USNO, as in sossusvlei. Lambs and foals appear only in the Etosha section; 40°C only in the Sossusvlei section; 'book the camps and car first' only in the answer and the busy-months section. Answer lead time changed from 'months ahead' (unsourced) to 'as soon as your dates are fixed and before the flights' (festivals wording).",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 21 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 1 photo replaced. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  },
  "photos": [
   "best-time-namibia-1",

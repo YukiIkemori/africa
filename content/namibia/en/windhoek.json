@@ -195,7 +195,7 @@
   "health-and-safety-namibia"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "coordinates": [
   17.08372,
   -22.56913
@@ -486,7 +486,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (writer B); fix rounds 1 to 4 applied.",
    "Independence Memorial Museum hours from the City of Windhoek page (Mon-Fri 09:00-17:00, Sat 10:00-17:00, Sun closed); the Museums Association of Namibia lists Mon-Fri 09:00-16:30 and weekends closed, so the day plan uses a weekday.",
@@ -501,7 +501,11 @@
    "Round 6 (2026-12-04, from the r6 score): answer names the base (central Windhoek or Klein Windhoek) and gives Heinitzburg NAD 5,616 in place of the off-plan Daan Viljoen price, with 'from July to October 2027' beside the NAD 24,000. Airport: the Namib Trails/Asco excess-on-return sentence replaced by Namibia2Go's own terms (no security deposit, no card pre-authorisation, zero-excess cover for collision, theft, tyres and glass, water damage excluded; Gondwana T&C), other firms generally hold the excess on the card (same page). Night driving now rests on the governments (UK, Canada re-read) and Namibia2Go's 'Avoid travelling after sunset'; Namib Trails T&C source dropped. Katutura leads with the FMD state (The Namibian 25 Sep, allAfrica 27 Oct re-read) and Xwama/Joe's as the sure lunch; Oshetu 'when trading'. Daan Viljoen: SADC NAD 130 (16+) and NAD 80 (9-15) from Gazette 8877 (lac.org.na PDF, re-read). Uhland and Weinberg rates dated 'December 2026' (neither page states a season; Weinberg's 01 Nov 2026-31 Oct 2027 date is its transfer list). Items 3 (Uhland budget taxis) and 4 (1+1 plan) not done: no published taxi fare.",
    "Coordinator 2026-12-04 after r7 (8.6): fuel-cash line aligned with money-namibia (NTB: service stations do not accept credit cards for fuel).",
    "Coordinator 2026-12-04: Joe's contact page returns 404 at handover; the hours source now points to its home page, which shows the same hours.",
-   "Coordinator 2026-12-04 (final check): fuel line worded as NTB ('do not accept credit for petrol', source added); night-driving claim attributed to Canada's advice, the source that states it."
-  ]
+   "Coordinator 2026-12-04 (final check): fuel line worded as NTB ('do not accept credit for petrol', source added); night-driving claim attributed to Canada's advice, the source that states it.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets plus a second, deeper check, cross-guide sweep, every photo opened): 28 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); hero reordered. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

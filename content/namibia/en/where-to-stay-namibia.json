@@ -375,7 +375,7 @@
   "namibia-trip-cost"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "coordinates": [
   17.08372,
   -22.56913
@@ -737,7 +737,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (writer B); fix rounds 1 and 2 applied.",
    "Region map (rules 7a, country-wide stay guide) not made: it needs a spec in docs/research/area-maps/regions-namibia.json, outside this writer's files. Open item for the coordinator.",
@@ -753,8 +753,12 @@
    "Desert Quiver Camp's low season (January-June and December 2027) from its rates page as registered. Etosha gate times from NWR's 2026 opening and closing times PDF (weekly changes on Mondays).",
    "Round 2: no airport-transfer fare is published on a hotel's or operator's own page (Heinitzburg, Uhland, Weinberg list transfers without prices), so the guide says the hotel quotes it at booking. Namutoni-Windhoek 545 km via Tsumeb copied from self-drive-namibia's table. Dolomite rate and the Galton Gate sentence copied from etosha.json. Sesriem Campsite '44 sites' and the fuel station copied from sossusvlei.json and self-drive-namibia. Park-fee-per-entry sentence follows sossusvlei/etosha wording.",
    "Sweep (4 Dec): Swakopmund Guesthouse distance follows its own site ('within walking distance').",
-   "Fix round 4 Dec (scorer 8.2): Sesriem table cell = Desert Quiver Camp 2 x NAD 1,590 = NAD 3,180 room only, January-June 2027 (desertquivercamp.com/rates re-read; 2026 low season NAD 1,490 pp), Sossus Dune Lodge stays under 'Book first' (the earlier sweep note calling 3,180 the Onkoshi rate was wrong). One-night-for-two tables: Sossusvlei (SDL 2 x 4,030 = 8,060 + 620 + 1,500 = 10,180; Sossusvlei Lodge 2 x 2,905 = 5,810 + 620 + about 520 = about 6,950; Desert Quiver DBB 2 x 2,250 = 4,500 + 620 + about 520 = about 5,640; Namib Desert Lodge 2 x 2,542 = 5,084 + 2 x 3,320 = 6,640 excursion with park fees = 11,724), figures as in sossusvlei.json's two-night table; Etosha (Okaukuejo 2 x 1,900 = 3,800 + 620 = 4,420; Etosha Safari Camp 2 x 1,980 = 3,960 + 620 = 4,580, as in etosha.json). Windhoek arrival on EDITION DECISION v2 wording (namibia2go.com re-read); Asco line and source dropped; book-first = hire car and NWR beds; airport.onward aligned. Fish River moved to a closing 'Beyond the loop' section (Hobas, Canyon Village, Canyon Lodge, /Ai-/Ais as in fish-river-canyon.json, pages re-read); no edition guide names beds in Lüderitz or the Zambezi Region, so the intro states the scope and the closing line gives only the OSRM distance (as in first-trip). Sesriem/C19 lodges described from their own pages; NWR children rule per rack-rate principles (under 6 free, accommodation only; 6-12 half on accommodation and activities). Region map still open (validate rejects area maps for unpublished guides). Sources now exceed 40 because each fact points to the page that shows it."
-  ]
+   "Fix round 4 Dec (scorer 8.2): Sesriem table cell = Desert Quiver Camp 2 x NAD 1,590 = NAD 3,180 room only, January-June 2027 (desertquivercamp.com/rates re-read; 2026 low season NAD 1,490 pp), Sossus Dune Lodge stays under 'Book first' (the earlier sweep note calling 3,180 the Onkoshi rate was wrong). One-night-for-two tables: Sossusvlei (SDL 2 x 4,030 = 8,060 + 620 + 1,500 = 10,180; Sossusvlei Lodge 2 x 2,905 = 5,810 + 620 + about 520 = about 6,950; Desert Quiver DBB 2 x 2,250 = 4,500 + 620 + about 520 = about 5,640; Namib Desert Lodge 2 x 2,542 = 5,084 + 2 x 3,320 = 6,640 excursion with park fees = 11,724), figures as in sossusvlei.json's two-night table; Etosha (Okaukuejo 2 x 1,900 = 3,800 + 620 = 4,420; Etosha Safari Camp 2 x 1,980 = 3,960 + 620 = 4,580, as in etosha.json). Windhoek arrival on EDITION DECISION v2 wording (namibia2go.com re-read); Asco line and source dropped; book-first = hire car and NWR beds; airport.onward aligned. Fish River moved to a closing 'Beyond the loop' section (Hobas, Canyon Village, Canyon Lodge, /Ai-/Ais as in fish-river-canyon.json, pages re-read); no edition guide names beds in Lüderitz or the Zambezi Region, so the intro states the scope and the closing line gives only the OSRM distance (as in first-trip). Sesriem/C19 lodges described from their own pages; NWR children rule per rack-rate principles (under 6 free, accommodation only; 6-12 half on accommodation and activities). Region map still open (validate rejects area maps for unpublished guides). Sources now exceed 40 because each fact points to the page that shows it.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 37 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); hero replaced. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  },
  "photos": [
   "where-to-stay-namibia-5",

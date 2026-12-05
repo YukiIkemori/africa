@@ -61,7 +61,7 @@
   "swakopmund"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "airport": {
   "iata": "WDH",
   "name": "Hosea Kutako International Airport",
@@ -660,7 +660,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Airport (EDITION DECISION v2): reader copy states the plan only; basis (no published WDH-Windhoek fare; Namib Trails' 'Airport Pickup') stays here. Fourteen hire days, day 1 to day 14, still Namib Trails' 7-14-day band.",
    "Park fee: charged on each entry (the etosha guide: lodge guests outside the park pay it again each time they enter); all four Etosha nights here are inside the park, so it is paid once at Andersson Gate.",
@@ -676,7 +676,11 @@
    "Sources: 57, above the 40 guideline, kept on purpose: each page shows facts used in reader copy (rates, menus, hours, distances, fees on separate pages of one site), and the coordinator asked that every fact point to the page that shows it; none supports nothing in the text, so none was dropped.",
    "Fix round 3 (2026-12-04): new 'What to book, and in what order' section from facts already in the guide (foodSection 13 -> 14); day 14 excess per Namib Trails T&C cl. 6.5 (excess paid on return only for damage, refunded where the repair costs less; the scorer cited cl. 7) and rates page ('payable immediately upon return'); zero excess NAD 450 a day mentioned on day 1, not in the total; day 3 dawn plan with USNO sunrise (early July 07:40, late October 06:10) and Sossusvlei Lodge's picnic breakfast basket (restaurant page, order before 18:00); Big Daddy in namibia-10-days' words, sourced to Gondwana's blog (Namibian.org's shuttle article, re-read, does not name it, so that claim left its supports); malaria moved to day 7; answer box says SADC; table shuttle row no longer 'reported'; kapana: Joe's only (market/FMD clause and allAfrica source dropped); Heinitzburg hotelBases nights 1 (two one-night stays; the generator's data-stay-nights takes one integer, and the routemap keeps [1, 1]). Total unchanged at NAD 156,200.",
    "Coordinator 2026-12-04 after r4 (8.7): shuttle line in the sossusvlei/10-days wording; 'easiest climb' cut (unsourced, as sossusvlei); answer scoped to Sossusvlei and Etosha; Turnstone concession fee 'which Turnstone adds to the bill' (its rates page).",
-   "Coordinator 2026-12-04 (final check): duplicate 'bought at the 2x4 parking' cut."
-  ]
+   "Coordinator 2026-12-04 (final check): duplicate 'bought at the 2x4 parking' cut.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 21 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); hero and 1 photo replaced, 2 recaptions. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

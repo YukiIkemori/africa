@@ -160,7 +160,7 @@
     "windhoek"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-04",
+  "modifiedAt": "2026-12-05",
   "photos": [
     "health-and-safety-namibia-1",
     "health-and-safety-namibia-2",
@@ -324,7 +324,7 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
       "Writer G, 2026-12-01. Advisories re-read: UK FCDO (still current 1 Dec 2026, updated 10 Dec 2025), Canada (last updated 15 Oct 2026), Germany (Stand 01.12.2026, unchanged since 17.09.2026), France (updated 15 Sep 2026; zones section 11 Mar 2026). No area advised against by any of them.",
       "US travel.state.gov returned a Cloudflare block (403-type page); no US level is stated. NHS fitfortravel (fitfortravel.nhs.uk) failed TLS (expired certificate): not cited; malaria wording rests on TravelHealthPro with CDC and Germany.",
@@ -341,7 +341,11 @@
       "Fix round 4 (writer G, 2026-12-02): park speed 60 km/h from The Brief (June 2023) reporting MEFT, not the regulations; Gondwana Etosha tips dropped. MRA emergency number from the 'Emergency call' button on Westair's aeromedical page. Mediclinic Otjiwarongo from its own page; distances OSRM. No official page gives 211111 in a mobile dialling form, so none is added. Windhoek tap water: City of Windhoek media statement reported by The Namibian (25 May 2026). France does not name the districts for knife attacks, so the clause is cut. Kudu/warthog and dust from oncoming cars: no cited official source names them (UK says 'wildlife and livestock'), so not added. Swakopmund beach geography from the swakopmund guide.",
       "Round 5 (2026-12-02): yellow fever line aligned with entry-namibia (TravelHealthPro); advisory wording 'advises against travel' with Canada's nationwide high degree of caution in the answer and FAQ 1.",
       "Coordinator 2026-12-04: yellow-fever line adds the passport rule (as entry-namibia, ministry fact sheet).",
-      "Coordinator 2026-12-04 after last score (8.8): 'No government' scoped to the four governments read (US page blocked); airport line in the EDITION DECISION v2 wording."
-    ]
+      "Coordinator 2026-12-04 after last score (8.8): 'No government' scoped to the four governments read (US page blocked); airport line in the EDITION DECISION v2 wording.",
+      "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets plus a second, deeper check, cross-guide sweep, every photo opened): 56 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 2 recaptions. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+    ],
+    "factCheckedOn": "2026-12-05",
+    "photosApprovedOn": "2026-12-05",
+    "offersCheckedOn": "2026-12-05"
   }
 }

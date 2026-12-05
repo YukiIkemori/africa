@@ -148,7 +148,7 @@
   "namibia-trip-cost"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "photos": [
   "sossusvlei-1",
   "sossusvlei-2",
@@ -497,7 +497,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-01 (writer C).",
    "Self-drive ban: from the MEFT public notice of 14 April 2026 (a scanned PDF hosted on Dropbox and linked from ATTA; not found on meft.gov.na). NWR's rack rates for 2026-2027 still list 'Shuttle (2x4 to Deadvlei) NAD 180' under Sesriem Campsite; the text gives it for NWR campsite guests only, since the notice lets lodge guides carry their own guests.",
@@ -518,7 +518,11 @@
    "Food box (round 3): every dish tied to a named place on the route - bobotie and gemsbok-cucumber cheesecake at Namib Desert Lodge (Gondwana food blog, 2013; dated, menus may have changed), NWR braai NAD 400 (meal rates), Sossusvlei Lodge picnic breakfast and NAD 150 lunch pack (lodge pages), apple cake at Moose McGregor's Desert Bakery, Solitaire (Getaway 2013, as food-namibia). Potjiekos, gemsbok steak and biltong dropped: no menu or shop on the route names them.",
    "Fix round 4 (2026-12-04, blind 8.3): retitled to 'the dune morning' and rebuilt section 2 as a timed gate-opener morning (USNO sunrise 06:00 / 07:41 + 45 and 60 km at 60 km/h; arithmetic, not a timetable); Dune 45 no longer promised at sunrise. Section 3 'only two kinds' rewritten: MEFT concession + registered lodge guides, NWR's own shuttle stated separately (rack rates 2026-2027). Sossusvlei Lodge excursion now says what it is and that the park fee is included (activities page). Answer gives the booking channel (NWR: booking system unavailable, email reservations@nwr.com.na on its resort pages) and the all-in range. Camper budget: 2,680 (4 x 670) + 1,400 dinners + 1,060 lunch packs + 620 entry + 360 NWR shuttle (4 x 180 replaced by 2 x 180) + 350 diesel = 6,470, +10% = 7,117, about 7,100 (was 7,300 with the concession shuttle). Food: picnic and the 2013 Gondwana blog dishes (bobotie and gemsbok-cucumber cheesecake at Namib Desert Lodge) replaced by current menus: Joe's Beerhouse bobotie NAD 195, NWR braai NAD 400 (meal-rate letter 23 Sep 2026, scanned, read as image), Sossusvlei Lodge buffet (restaurant page); apple cake kept as food-namibia. Picnic breakfast and NWR breakfast pack NAD 165 moved into the morning plan. Climb times and 2x4 parking facilities: one gap sentence (no official page; Gondwana blog gives none). Gondwana C19 rates show no season on the lodge pages (booking engine is script-only): 'as quoted in December 2026', B&B with dinner extra.",
    "Fix round 5 (2026-12-04, blind 8.6): Elim Dune sunset only for guests inside the gate (NWR Sesriem Campsite 'Sunset Drive to Elim Dune'; NWR Sossus Dune Lodge page 'stay until after sunset'); guests outside the park come down before sunset and are through the gate before it closes (park regulations), with Sossusvlei Lodge's sundowner drive on its reserve for the sunset; Day 1 offers the one-entry option (canyon on the way out). Camper budget now includes 4 NWR breakfast packs at NAD 165 (meal-rate letter 23 Sep 2026, re-read): 2,680 + 1,400 + 660 + 1,060 + 620 + 360 + 350 = 7,130, +10% = 7,843, about 7,800 (answer, s7, FAQ). Dune heights: NWR park page re-read, 'up to 325 m when measured from the base' (no dune named); Big Daddy now 'one of the highest dunes around the pans' as in namibia-10-days, Gondwana's 'estimated up to 380 m' dropped from the text. Shuttle operator: MEFT notice of 14 April 2026 re-read (scanned PDF): 'Grow Namibia trading as About Adelt Sossusvlei Management', unchanged; Namibian.org names the concession holder 'About Africa Co.' and quotes the notice's name.",
-   "Coordinator 2026-12-04 (final check): bracket punctuation."
-  ]
+   "Coordinator 2026-12-04 (final check): bracket punctuation.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets plus a second, deeper check, cross-guide sweep, every photo opened): 64 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); photos kept. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

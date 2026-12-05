@@ -27,7 +27,7 @@
   "where-to-stay-namibia"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-04",
+ "modifiedAt": "2026-12-05",
  "airport": {
   "iata": "WDH",
   "name": "Hosea Kutako International Airport",
@@ -474,7 +474,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Exact arithmetic is in .work/namibia/namibia-trip-cost/ledger.txt (script .work/namibia/gen-a/ledger.py). Rooms NAD 31,040 / 51,356 / 72,845.56 (shown 72,846); food NAD 7,464 / 10,168 / 12,488; getting around 22,440 / 27,700 / 32,200; subtotal 69,922 / 98,202 / 129,072; 10% rounded to whole NAD; totals 76,914 / 108,022 / 141,979, rounded to 76,900 / 108,000 / 142,000; per person half of that.",
    "Airport transfers (edition decision, fix round 1): no published WDH-Windhoek transfer fare was found on a page that opens (Heinitzburg, Uhland and The Weinberg: 'on request'; Namibia2Go excludes 'Airport to Windhoek Transfers'); the model collects and returns the car at the airport, ten hire days (day 1 to day 10, counted per calendar day as the cautious case). Namibia2Go's home page names Hosea Kutako as a handover point; Namib Trails' 'Airport Pickup' does not say whether it is a vehicle handover or a shuttle, hence 'confirm when you book'.",
@@ -488,7 +488,11 @@
    "The January-June figure: rooms 44,436 (Heinitzburg 11,232, Sossusvlei Lodge 11,620, Delight 8,424, Okaukuejo 8,840, Namutoni 4,320), car 20,700; total (98,202 - 6,920 - 2,000) x 1.1 = 98,210.",
    "Sweep (4 Dec): airport sentence to EDITION DECISION v2 reader wording.",
    "Coordinator 2026-12-04 after last score (8.7): packed-lunch days corrected to day 4, 6, 8 and 9 (table and namibia-10-days have lodge lunches on days 2 and 3); Condor direct flight added from its newsroom (as first-trip), no fare.",
-   "Coordinator 2026-12-04 (final check): Condor clause no longer claims no fare was published (its newsroom says tickets are on sale)."
-  ]
+   "Coordinator 2026-12-04 (final check): Condor clause no longer claims no fare was published (its newsroom says tickets are on sale).",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 17 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 2 photos replaced. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

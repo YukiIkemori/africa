@@ -132,7 +132,7 @@
   "first-trip-namibia"
  ],
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-01",
+ "modifiedAt": "2026-12-05",
  "photos": [
   "festivals-and-events-namibia-1",
   "festivals-and-events-namibia-2",
@@ -400,7 +400,7 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer E, 2026-12-01. 2027 holiday dates are computed from the Public Holidays Act list on the Namibian embassy in Finland's page (2026 table) with the Act's Sunday rule; Easter 2027 = 28 March. No 2027 gazette notice was found; Office Holidays (secondary) agrees.",
    "Namibian school calendar 2027: moe.gov.na unreachable (503/connection failures); no official 2027 calendar found, so the guide gives South Africa's (gazetted) calendar only. Fix round 1 cut the unsourced 'self-drivers come over the border' line; 'Namibian and South African families travel' at Easter and Christmas follows best-time-namibia.",
@@ -415,7 +415,11 @@
    "Fix round 2: Zeraua (White Flag) Day in Omaruru was not added: the reports found are from 2007, 2013 and 2018 (all early October), with no recent edition or published usual timing. No 2024-2026 Küska edition was reported, so Küska is cut to one line. The Gaob row was removed from the glance table. The intro's 'band from Germany' for WIKA is from New Era (2024). 'Saturday is the main day' for Oktoberfest was dropped (no source). The Heroes' Acre distance (about 12 km) matches windhoek.",
    "Fix round 3: 'expected' 2027 windows are worked out from each stated pattern (weekend nearest 12 June = 11-13 June; weekend nearest 23 August = 20-22 August, Monday 23 August; last Friday/Saturday of October = 29-30 October; Show Tuesday-Saturday spanning the turn of the month = 28 September-2 October; Crayfish the week around Saturday 1 May) and labelled expected, not announced. Namibia's 2027 school terms: gap sentence (moe.gov.na unreachable). Coast rush: NWR rack rates (Jakkalsputz, Mile 72, Torra Bay open December-January only) and best-time-namibia's wording. Sources trimmed from 44 to 40 (dropped duplicates: WE 66th edition, Namibian 14 regions, Namibian /Ae//Gams 17th edition, New Era Küska 2019). Küska removed from description and keywords (latest anchor 2023).",
    "Fix round 4: answer rebuilt around Friday 2 to Sunday 4 April (free parade from the roadside: namibian.org 'crowd at the side of the road' on Independence Avenue, organiser's 'Umzug & WIKA Bierfestival ... Kasse am Einlass N$ 80', read as entry to the SKW beer festival). Prinzenball dropped as the lead price. March advice now only in the answer and the 'last ten days of March' paragraph. Safety sentence moved into the WIKA section with the NABTA taxi line (as windhoek; no dated fare published). Kolmanskop: Gondwana 2025 (ghost town, sand-filled houses); 12.4 km by road from central Lüderitz (OSRM); no operator page opened (only namibweb.com, a travel agent, lists Ghost Town Tours times, not used), so no times or fee. Küska and Gaob cut to clauses; the Küska glance row and the second Gibeon source removed. Olufuko added in one clause: NAMPA reports the 2026 opening on 28 August in Outapi (article body behind the teaser; the initiation framing from the photo caption 'initiates'). Herero wording: NAMPA names the Maharero Traditional Authority, and other Ovaherero authorities exist, so the text says 'the Ovaherero traditional authorities' rather than one body.",
-   "Festival-stays box: calendar.json/stay-boxes.json have no Namibia event rows (not touched by the writer); the coordinator may add WIKA 1-11 April 2027 (Windhoek) as a confirmed row."
-  ]
+   "Festival-stays box: calendar.json/stay-boxes.json have no Namibia event rows (not touched by the writer); the coordinator may add WIKA 1-11 April 2027 (Windhoek) as a confirmed row.",
+   "English acceptance 2026-12-05 (independent acceptor; audit with 40-claim recheck seed 51205, fact check in packets, cross-guide sweep, every photo opened): 12 string fixes against official pages (park fee per entry/per day left open per the gazette, rain months, malaria per UK and Germany, night driving, Deadvlei shuttle NAD 180/260); 2 photos replaced. No offers (Stay22 only). Bot-protected hosts not read by the review client (lac.org.na 406, thebrief.com.na 403, flynam.com 403, westair.com.na 403) keep their earlier readings, attributed."
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }
