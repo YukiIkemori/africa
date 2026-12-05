@@ -50,7 +50,7 @@
    "title": "Hrob Dian Fosseyové v Karisoke",
    "paragraphs": [
     "Dian Fosseyová založila v roce 1967 výzkumné středisko Karisoke v sedle mezi Karisimbi a Bisoke v nadmořské výšce asi 3 000 metrů a pojmenovala ho podle obou sopek. V prosinci 1985 byla ve středisku zavražděna. Středisko bylo za nepokojů v devadesátých letech minulého století (po roce 1990) opuštěno. Zůstalo jen pohřebiště, které založila pro své gorily. Fosseyová leží vedle oblíbeného Digita a asi 20 dalších goril, které zabili pytláci nebo uhynuly z jiných příčin. Její život zachycuje film Gorily v mlze z roku 1988.",
-    "Trasa začíná asi 30 minutami jízdy od sídla parku na začátek stezky a 10 minutami chůzí k hranici parku. Odtud stoupáte ke hrobům asi hodinu až hodinu a půl jedním z nejkrásnějších lesů parku, kde rostou hagenie a třezalky. Můžete tu vidět prasata pralesní, slony pralesní, primáty a mnoho ptáků. Celá pěší cesta trvá tři až čtyři hodiny a vyžaduje poměrně dobrou kondici i trpělivost.",
+    "Trasa začíná asi 30 minutami jízdy od sídla parku na začátek stezky a 10 minutami chůze k hranici parku. Odtud stoupáte ke hrobům asi hodinu až hodinu a půl jedním z nejkrásnějších lesů parku, kde rostou hagenie a třezalky. Můžete tu vidět prasata pralesní, slony pralesní, primáty a mnoho ptáků. Celá pěší cesta trvá tři až čtyři hodiny a vyžaduje poměrně dobrou kondici i trpělivost.",
     "Povolení stojí zahraniční dospělé **75 USD**, minimální věk je 15 let a začíná se v 07.00 v Kinigi. Túra se hodí den po návštěvě goril, kdy už znáte rodiny a hroby mají konkrétní význam."
    ]
   },
@@ -137,24 +137,24 @@
    "name": "Isombe",
    "description": "Listy manioku utlučené na tmavozelenou pastu se dusí s cibulí, špenátem nebo paprikami. Často se nakonec přidá arašídová pasta a trochu palmového oleje. Patří k nejběžnějším jídlům ve Rwandě.",
    "whereToLook": "Na jídelních lístcích v Musanze, například v La Palme Hotel u hlavní silnice s místní a mezinárodní kuchyní, a také v mnoha lodgích kolem Kinigi.",
-   "mealPlan": "K obědu s rýží, fazolemi nebo plantainem.",
+   "mealPlan": "K obědu s rýží, fazolemi nebo plantánem.",
    "caution": "Obvykle obsahuje arašídy."
   },
   {
    "name": "Igisafuria",
-   "description": "Dušené jídlo z jednoho hrnce pojmenované podle slova pro hrnec v jazyce kinyarwanda. Kuřecí, hovězí nebo kozí maso se pomalu dusí s plantainy, bramborami, cibulí a fazolemi.",
+   "description": "Dušené jídlo z jednoho hrnce pojmenované podle slova pro hrnec v jazyce kinyarwanda. Kuřecí, hovězí nebo kozí maso se pomalu dusí s plantány, bramborami, cibulí a fazolemi.",
    "whereToLook": "Na jídelních lístcích restaurací a lodgí v Musanze a Kinigi.",
    "mealPlan": "Večeře, která zahřeje za studeného večera v horách."
   },
   {
-   "name": "Ibitoki (plantainy vařené v páře)",
-   "description": "Zelené banány na vaření (igitoki, množné číslo ibitoki) se napařují ve vlastních listech a rozmačkají. Jsou škrobové, chutné a mírně nasládlé a podávají se k ragú a fazolím.",
+   "name": "Ibitoki (plantány vařené v páře)",
+   "description": "Zelené banány na vaření (igitoki, množné číslo ibitoki) se napařují ve vlastních listech a rozmačkají. Jsou škrobové, slané a mírně nasládlé a podávají se k ragú a fazolím.",
    "whereToLook": "K večeři v lodgích u Kinigi a v restauracích ve městě Musanze.",
    "mealPlan": "S isombe nebo fazolovým ragú."
   },
   {
    "name": "Ibishyimbo (fazole)",
-   "description": "Fazole v dušeném jídle jsou spolu s maniokem a plantainy základní potravinou Rwandy.",
+   "description": "Fazole v dušeném jídle jsou spolu s maniokem a plantány základní potravinou Rwandy.",
    "whereToLook": "V místních restauracích v Musanze a k obědu v lodgích v okolí Kinigi.",
    "mealPlan": "Vydatný oběd po dopolední túře."
   }
@@ -336,7 +336,7 @@
   },
   {
    "label": "Africa.com (Lonely Planet) · From isombe to urwagwa",
-   "supports": "Základní potraviny jsou maniok, plantainy, banány a fazole. Isombe je dušený pokrm z listů manioku. Rozmačkané zelené banány."
+   "supports": "Základní potraviny jsou maniok, plantány, banány a fazole. Isombe je dušený pokrm z listů manioku. Rozmačkané zelené banány."
   },
   {
    "label": "Trip.com · Amakoro Songa Lodge",
@@ -364,7 +364,7 @@
   }
  ],
  "airport": {
-  "name": "Mezinárodní letiště Kigali",
+  "name": "Mezinárodní letiště v Kigali",
   "onward": "Z letiště je to do Kinigi po silnici asi 117 km. Zajistěte si řidiče nebo odvoz před přistáním a do parku přijeďte den před první výpravou."
  },
  "photos": {
