@@ -210,7 +210,8 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 - **pl: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `1318fa1`。
 - **pt: translated**。欧州ポルトガル語。全19ガイドと `country.json`、計3,042安定ID。コミット `9bf8b00`。
 - **cs: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `ae39804`。
-- **hu: translated**。全19ガイドと `country.json`、計3,042安定ID。次は ro。
+- **hu: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `bdf8b86`。
+- **ro: translated**。全19ガイドと `country.json`、計3,042安定ID。次は全言語横断の確認。
 
 | 言語 | ステータス | ERROR | WARNING | short | register 候補 | 他言語候補 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -227,6 +228,7 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 | pt | translated | 0 | 15 | 0 | 0 | 1 |
 | cs | translated | 0 | 61 | 0 | 0 | 0 |
 | hu | translated | 0 | 17 | 0 | 415 | 0 |
+| ro | translated | 0 | 16 | 0 | 0 | 1 |
 
 de の WARNING は数詞・時刻の表記差5件、引用・固有名・限定語の検出6件。register は Tour du Rwanda 等の固有名、他言語候補は英語の出典ラベル。数字整形候補2件は OSRM の座標・URL 断片だったため、原表記を保持した。注意箇所の対照検索では渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、期限、空港送迎、夜間・国境・マラリアの条件を確認した。トップ説明は165文字でキガリの1～2泊を保持。
 
@@ -253,6 +255,10 @@ pt の WARNING は時刻・日付の書式差と年またぎ料金の開始年�
 cs の WARNING は時刻・数字表記差および年またぎ料金の開始年の明示5件、チェコ語の接頭辞 ne- を用いた否定や限定語、引用・固有名の検出56件。禁止・限定の意味を原文と照合し、入国ガイドのケニアの免除条件を明確化した（`bf2cd12`）。数字整形候補3件は座標・URL 断片だったため原表記を保持した。トップ説明は150文字でキガリの1～2泊を保持。
 
 hu の WARNING は時刻の書式差と年またぎ料金の開始年の明示3件、引用・固有名・片道・否定や限定語の検出14件。register 候補415件は USD、majd、固有名、三人称の動詞等の誤検出。呼びかけは Ön の形で、franciaágyas szoba と別々のベッドを訳し分け、kétágyas は検出なし。数字整形候補3件は座標・URL 断片だったため原表記を保持した。トップ説明は150文字でキガリの1～2泊を保持。
+
+ro の WARNING は時刻書式と年またぎ料金の開始年の明示3件、引用・固有名・片道・否定や限定語の検出13件。他言語候補1件は Chez Lando と Remera を含むルーマニア語の出典説明。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は165文字でキガリの1～2泊を保持。
+
+ドイツ外務省の引用ページ名「Ruanda: Reise- und Sicherheitshinweise」は原言語に統一した。pt `0930f9e`、cs `db006fb`、hu `fb0dd06` と ro の翻訳コミットに反映。上記の検査件数は修正後の値。
 
 英語原文の疑義（翻訳のみ、原文は未変更）:
 
