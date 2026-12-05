@@ -8,6 +8,90 @@ acceptance PR; all its commits are included). All 21 guides `review.status: publ
 dates 2026-12-05 (approved by Yuki on the decision card, 5 December). The country stays `hidden`. Translations start
 from the merged commit.
 
+### Translation in progress (2026-12-05)
+
+- Branch: `codex/tanzania-translation`, based on fetched `origin/main`
+  `7c0be59fa4e8fa9315591c13b1e266b985d3b853` (merge of English acceptance PR #31).
+- Scope: 21 guides and the country hub for each of de, fr, it, es, sv, nl, da, no, fi, pl, pt, cs,
+  hu and ro. Stable-ID extraction yielded 4,006 records per language (22 files). The branch is for
+  one draft pull request targeting `main`.
+- Resume from this branch and the saved language-specific ID maps under
+  `.work/translations/tanzania/`. Inspect the existing maps and overlays before extracting again.
+  A language is complete after all 22 files are present and its structural check, local number
+  check and QA are recorded below. Keep guide overlays at `translated`.
+
+Local checkpoint (2026-12-05 15:03 UTC). The table covers existing overlays in the translation workspace.
+All 14 hubs have all 17 slots and descriptions of at most 170 characters. The repository's automated
+article checks cover the indicated guide count. Full-language checks and independent precheck are pending.
+
+| Language | Guides applied | ERROR | WARNING | QA short / register candidates / other-language |
+|---|---:|---:|---:|---|
+| de | 5/21 | 0 | 0 | 0/0/0 |
+| fr | 5/21 | 0 | 0 | 0/0/0 |
+| it | 4/21 | 0 | 14 | 0/0/0 |
+| es | 5/21 | 0 | 16 | 0/8/0 |
+| sv | 5/21 | 0 | 0 | 0/0/0 |
+| nl | 5/21 | 0 | 0 | 0/0/0 |
+| da | 4/21 | 0 | 1 | 0/16/0 |
+| no, fi, pl, pt, cs, hu, ro | 0/21 each | — | — | Hub translated, guide checks pending |
+
+- The Italian and Spanish warnings are numeral detection of `IV` inside `IVA`. Danish retains the
+  negation in `health-and-safety-tanzania.json#sources[28].supports`, although the sentence matcher flags it.
+
+#### English source questions for separate review
+
+- Randilen: `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
+  `where-to-stay-tanzania.json#hotelBases[3].hotels[2].rate` quote USD 55 per adult per night.
+  The Nimali Tarangire 2026 rate sheet cited in both guides lists USD 30 per adult per day for
+  conservation and USD 25 per adult per bed-night. Confirm how the combined amount is meant to
+  apply when the numbers of days and nights differ.
+  [Nimali Tarangire 2026 rate sheet](https://stwetuproduction.blob.core.windows.net/azure-blob-resources-wetu-production/Resources/55411/1754921366688rack-rates-2026.pdf)
+- Zanzibar infrastructure tax: `money-tanzania.json#sections[6].paragraphs[0]` states the statutory
+  per-day unit. The worked double-room example in the next paragraph labels the amount for two
+  as a nightly amount. Confirm the intended day count in the worked example.
+  [Zanzibar Revenue Authority](https://www.zanrevenue.org/tax/zrb)
+- Yellow fever: the guidance in `entry-tanzania.json#sections[5].paragraphs[0]` follows the WHO annex.
+  The France Diplomatie annotation (`sources[6].supports`) in the same guide still includes Rwanda as a risk country.
+  Confirm the attribution and risk-country list at the next English source review.
+  [WHO ITH Annex 1](https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf)
+  [France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-sante)
+- Entry thresholds: `entry-tanzania.json#faqs[3].a` exempts airport connections of up to 12 hours,
+  while the German advisory is summarized as under 12 hours (`sources[4].supports`).
+  `sections[6].paragraphs[0]` gives the USD 2,000 personal baggage exemption and the declaration rule,
+  while the source summary (`sources[18].supports`) adds more than 24 hours outside the partner states.
+  `sections[4].paragraphs[0]` describes the mainland insurance exemption for EAC and SADC travelers,
+  while the ZIC notice uses an undefined eligibility qualifier (`sources[13].supports`).
+  [German travel advisory](https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662)
+  [Tanzania Revenue Authority](https://www.tra.go.tz/page/returning-resident)
+  [ZIC notice](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland)
+- Health wording: `health-and-safety-tanzania.json#sections[2].bullets[1]` gives the yellow fever
+  requirement from age one, while the TravelHealthPro annotation says over one (`sources[10].supports`).
+  `sections[5].paragraphs[0]` gives a maximum sleeping-altitude gain of 500 m, while the
+  TravelHealthPro annotation says under 500 m (`sources[21].supports`). The four-to-six-week clinic
+  visit in `sections[3].paragraphs[0]` and the FCDO advice to check vaccines at least eight weeks
+  ahead (`sources[3].supports`) are preserved as distinct recommendations.
+  [TravelHealthPro Tanzania](https://travelhealthpro.org.uk/country/220/tanzania)
+  [TravelHealthPro altitude illness](https://travelhealthpro.org.uk/factsheets/altitude-illness)
+  [FCDO Tanzania health advice](https://www.gov.uk/foreign-travel-advice/tanzania/health)
+- Transport: the Flightlink price in `transport-tanzania.json#answer` is a budget for a one-way
+  flight based on the published return fare. `sections[1].paragraphs[2]` explains that the actual
+  one-way price is dynamic and the return fare is a ceiling. `faqs[4].a` suggests road or air for
+  both the northern parks and Zanzibar, while `sections[3]` gives the ferry for the sea crossing.
+  The recurring ZanFast schedules in `sections[3].paragraphs[0]` cite a booking sample for
+  December 15–22, 2026 (`sources[40].supports`). Coastal's exact 28-day cutoff merits confirmation
+  in `sections[4].paragraphs[5]` against `sources[4].supports`.
+  [Flightlink schedules](https://www.flightlink.co.tz/documents/regional-domestic-schedules)
+  [ZanFast ticket shop](https://zanfastferries.co.tz/book-ticket)
+  [Coastal booking terms](https://coastal.co.tz/en/terms-and-conditions)
+- TANAPA season boundary: `best-time-tanzania.json#faqs[2].a` says “until 14 March 2027, when they
+  change”. `sections[6].paragraphs[0]` and `sources[8].supports` distinguish the last day of the
+  published rate (March 14) from the following period (from March 15).
+  [TANAPA entrance fees](https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000)
+- Ngorongoro camping: `ngorongoro-crater.json#sections[3].paragraphs[2]` says nobody may camp in
+  the crater, while the NCAA source summary (`sources[32].supports`) says camping is generally
+  barred on the crater floor. Confirm the intended strength of the wording.
+  [NCAA accommodation guidance](https://www.ngorongorocrater.org/accommodations.html)
+
 ### English acceptance (2026-12-05)
 
 - Mechanical gate: edition_lint 0 errors, article_check OK for all 21, 344 unit tests OK, build and validate 0 errors.
