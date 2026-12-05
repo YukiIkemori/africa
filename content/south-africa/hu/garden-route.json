@@ -4,19 +4,19 @@
  "sourceModifiedAt": "2026-12-02",
  "name": "Garden Route",
  "province": "Nyugat-Fokföld",
- "title": "Garden Route autóval: Knysna, Plettenberg-öböl és Tsitsikamma",
- "description": "Az N2-esen a Mossel-öböltől a Storms folyóig, három éj Knysnában: a Heads fokai, Robberg ösvényei, a Bloukrans híd és Tsitsikamma partvidéke.",
- "searchIntent": "Tervezze meg a Garden Route bejárását autóval: hol legyen a szállás, hol álljon meg a Mossel-öböl és a Storms folyó között, és hány éjszakát foglaljon.",
- "intro": "A Mossel-öböltől keletre az N2-es út az Outeniqua-hegység és az Indiai-óceán között vezet lagúnák, erdők és hosszú strandok mellett, mintegy 200 km-en át Tsitsikamma szurdokaiig. A megállók közel vannak egymáshoz, így inkább az a kérdés, hol érdemes megszállni, mint az, hová érdemes elmenni. Knysnából bejárhatja a lagúnát és a Heads fokait, egy hosszú, keletre tartó kirándulásba pedig Robberg, a Bloukrans híd és a Storms folyó torkolata is belefér. Egy negyedik éjszakával két napra oszthatja ezt a kirándulást.",
- "answer": "Töltsön három éjszakát Knysnában, ahonnan a Plettenberg-öböl 32 km-re, a Storms folyó torkolata pedig 94 km-re van. Ha van ideje, töltsön egy további éjszakát Wildernessben vagy a Plettenberg-öbölnél. Először a knysnai szobát foglalja le, mert onnan indul minden kirándulásra. Utána foglalja le online a nyugati fokon zajló Featherbed Eco Experience programot, amely csak legalább tíz vendéggel indul, és ha ugrani szeretne, a Bloukrans híd bungee jumping időpontját is. A Robberg Természetvédelmi Terület belépője felnőttenként ZAR 80, a kapunál kártyával fizethető. Az N2-esen a tsitsikammai fizetőkapunál autónként és irányonként ZAR 73 a díj. Knysna 473 km-re van a Fokvárosi Nemzetközi Repülőtértől, ami körülbelül 5 óra 45 perc vezetés, a George repülőtértől (GRJ) pedig 71 km-re, vagyis körülbelül 1 óra 10 percre.",
+ "title": "Garden Route autóval: Knysna, Plettenberg Bay és Tsitsikamma",
+ "description": "Az N2-esen Mossel Baytől a Storms folyóig, három éj Knysnában: a Heads fokai, Robberg ösvényei, a Bloukrans híd és Tsitsikamma partvidéke.",
+ "searchIntent": "Tervezze meg a Garden Route bejárását autóval: hol legyen a szállás, hol álljon meg Mossel Bay és a Storms folyó között, és hány éjszakát foglaljon.",
+ "intro": "Mossel Baytől keletre az N2-es út az Outeniqua-hegység és az Indiai-óceán között vezet lagúnák, erdők és hosszú strandok mellett, mintegy 200 km-en át Tsitsikamma szurdokaiig. A megállók közel vannak egymáshoz, így inkább az a kérdés, hol érdemes megszállni, mint az, hová érdemes elmenni. Knysnából bejárhatja a lagúnát és a Heads fokait, egy hosszú, keletre tartó kirándulásba pedig Robberg, a Bloukrans híd és a Storms folyó torkolata is belefér. Egy negyedik éjszakával két napra oszthatja ezt a kirándulást.",
+ "answer": "Töltsön három éjszakát Knysnában, ahonnan Plettenberg Bay 32 km-re, a Storms folyó torkolata pedig 94 km-re van. Ha van ideje, töltsön egy további éjszakát Wildernessben vagy Plettenberg Bayben. Először a knysnai szobát foglalja le, mert onnan indul minden kirándulásra. Utána foglalja le online a nyugati fokon zajló Featherbed Eco Experience programot, amely csak legalább tíz vendéggel indul, és ha ugrani szeretne, a Bloukrans híd bungee jumping időpontját is. A Robberg Természetvédelmi Terület belépője felnőttenként ZAR 80, a kapunál kártyával fizethető. Az N2-esen a tsitsikammai fizetőkapunál autónként és irányonként ZAR 73 a díj. Knysna 473 km-re van a Fokvárosi Nemzetközi Repülőtértől, ami körülbelül 5 óra 45 perc vezetés, a George repülőtértől (GRJ) pedig 71 km-re, vagyis körülbelül 1 óra 10 percre.",
  "duration": "3–4 éjszaka",
- "base": "Knysna, második bázisként Wilderness vagy a Plettenberg-öböl",
- "season": "Bármelyik évszakban. A déli simabálnák és a hosszúszárnyú bálnák júniustól novemberig vonulnak erre. Ilyenkor a Plettenberg-öbölből bálnaleső hajók indulnak, és Robbergről, illetve a Mossel-öbölből is láthat bálnákat.",
- "stayText": "Szálljon meg három éjszakára Knysnában, vagy ossza meg a tartózkodást a George repülőtérhez közeli Wildernessszel, illetve a Robberghez közeli Plettenberg-öböllel.",
+ "base": "Knysna, második bázisként Wilderness vagy Plettenberg Bay",
+ "season": "Bármelyik évszakban. A déli simabálnák és a hosszúszárnyú bálnák júniustól novemberig vonulnak erre. Ilyenkor Plettenberg Bayből bálnaleső hajók indulnak, és Robbergről, illetve Mossel Bayből is láthat bálnákat.",
+ "stayText": "Szálljon meg három éjszakára Knysnában, vagy ossza meg a tartózkodást a George repülőtérhez közeli Wildernessszel, illetve a Robberghez közeli Plettenberg Bayjel.",
  "keywords": [
   "Garden Route",
   "Knysna",
-  "Plettenberg-öböl",
+  "Plettenberg Bay",
   "Tsitsikamma",
   "Robberg Természetvédelmi Terület"
  ],
@@ -24,15 +24,15 @@
   {
    "title": "Az autós útvonal megállóról megállóra",
    "paragraphs": [
-    "A legtöbben nyugatról érkeznek az N2-esen. A Fokvárosi Nemzetközi Repülőtértől 373 km-re fekvő Mossel-öböl jó ebédmegálló a városból vagy a [fokföldi borvidékről](south-africa/cape-winelands) érkezve. Knysnától a Plettenberg-öböl 32 km, nagyjából 30 perc, a Storms folyó torkolata pedig 94 km, körülbelül 1 óra 25 perc. A Fokváros és Gqeberha között félúton fekvő George repülőtér (GRJ) Wildernesstől 24 km-re, mintegy 25 percre, Knysnától 71 km-re, mintegy 1 óra 10 percre található.",
-    "| Megálló | Közúton a Fokvárosi Nemzetközi Repülőtértől | Menetidő megállás nélkül | Látnivalók | Mennyi időt szánjon rá |\n|---|---|---|---|---|\n| Mossel-öböl | 373 km | kb. 4 óra 25 perc | Dias Múzeum és a karavella másolata | 2–3 óra |\n| Wilderness | 426 km | kb. 5 óra | Tavak, folyóparti ösvény és strand a George repülőtér közelében | Egy éjszaka vagy ebédmegálló |\n| Knysna | 473 km | kb. 5 óra 45 perc | Lagúna, a Heads fokai, erdő és osztriga | Bázis 3 éjszakára |\n| Plettenberg-öböl | 505 km | kb. 6 óra 15 perc | Strandok, Robberg Természetvédelmi Terület és bálnaleső hajók | Egy délelőtt Robberg rövidebb köreire, a Point Circuittel egy egész nap |\n| A Storms folyó torkolata | 567 km | kb. 7 óra 05 perc | Tsitsikamma partvidéke, útközben a Bloukrans híd | Egy délután a függőhídra, a kajaktúrával egy egész nap |",
-    "Vezessen nappal. Kanada azt tanácsolja, hogy Dél-Afrikában ne vezessen sötétedés után. A Fokvárosból induló hosszú szakaszon korán induljon, hogy még este előtt Knysnába érjen. A Plettenberg-öböltől keletre az N2-es a tsitsikammai fizetőkapunál halad el, ahol autónként és irányonként ZAR 73 a díj. Ha nincs autója, a Greyhound távolsági buszai megállnak a Mossel-öbölnél, George-ban, Wildernessben, Sedgefieldben, Knysnában és a Plettenberg-öbölnél. Fokvárosból a Plettenberg-öbölbe a Greyhounddal körülbelül 7 óra 57 perc az út, nagyjából ZAR 500-ért. A Baz Bus többszöri fel- és leszállást engedő minibusza a szállodánál vagy a hostelnél veszi fel. Fokvárosból 07:00-kor indul és körülbelül 17:00-kor ér Knysnába. Az egyirányú jegy Port Elizabethbe (Gqeberhába) USD 199, akcióban USD 119. A [közlekedési útmutató](south-africa/transport-south-africa) mindkettőt, valamint az autóbérlést és az egyirányú bérlés végén a George-ban történő leadást is ismerteti."
+    "A legtöbben nyugatról érkeznek az N2-esen. A Fokvárosi Nemzetközi Repülőtértől 373 km-re fekvő Mossel Bay jó ebédmegálló a városból vagy a [fokföldi borvidékről](south-africa/cape-winelands) érkezve. Knysnától Plettenberg Bay 32 km, nagyjából 30 perc, a Storms folyó torkolata pedig 94 km, körülbelül 1 óra 25 perc. A Fokváros és Gqeberha között félúton fekvő George repülőtér (GRJ) Wildernesstől 24 km-re, mintegy 25 percre, Knysnától 71 km-re, mintegy 1 óra 10 percre található.",
+    "| Megálló | Közúton a Fokvárosi Nemzetközi Repülőtértől | Menetidő megállás nélkül | Látnivalók | Mennyi időt szánjon rá |\n|---|---|---|---|---|\n| Mossel Bay | 373 km | kb. 4 óra 25 perc | Dias Múzeum és a karavella másolata | 2–3 óra |\n| Wilderness | 426 km | kb. 5 óra | Tavak, folyóparti ösvény és strand a George repülőtér közelében | Egy éjszaka vagy ebédmegálló |\n| Knysna | 473 km | kb. 5 óra 45 perc | Lagúna, a Heads fokai, erdő és osztriga | Bázis 3 éjszakára |\n| Plettenberg Bay | 505 km | kb. 6 óra 15 perc | Strandok, Robberg Természetvédelmi Terület és bálnaleső hajók | Egy délelőtt Robberg rövidebb köreire, a Point Circuittel egy egész nap |\n| A Storms folyó torkolata | 567 km | kb. 7 óra 05 perc | Tsitsikamma partvidéke, útközben a Bloukrans híd | Egy délután a függőhídra, a kajaktúrával egy egész nap |",
+    "Vezessen nappal. Kanada azt tanácsolja, hogy Dél-Afrikában ne vezessen sötétedés után. A Fokvárosból induló hosszú szakaszon korán induljon, hogy még este előtt Knysnába érjen. Plettenberg Baytől keletre az N2-es a tsitsikammai fizetőkapunál halad el, ahol autónként és irányonként ZAR 73 a díj. Ha nincs autója, a Greyhound távolsági buszai megállnak Mossel Bayben, George-ban, Wildernessben, Sedgefieldben, Knysnában és Plettenberg Bayben. Fokvárosból Plettenberg Baybe a Greyhounddal körülbelül 7 óra 57 perc az út, nagyjából ZAR 500-ért. A Baz Bus többszöri fel- és leszállást engedő minibusza a szállodánál vagy a hostelnél veszi fel. Fokvárosból 07:00-kor indul és körülbelül 17:00-kor ér Knysnába. Az egyirányú jegy Port Elizabethbe (Gqeberhába) USD 199, akcióban USD 119. A [közlekedési útmutató](south-africa/transport-south-africa) mindkettőt, valamint az autóbérlést és az egyirányú bérlés végén a George-ban történő leadást is ismerteti."
    ]
   },
   {
-   "title": "Mossel-öböl és Wilderness",
+   "title": "Mossel Bay és Wilderness",
    "paragraphs": [
-    "A Mossel-öbölbeli Bartolomeu Dias Múzeumkomplexum annál a strandnál áll, ahol a portugál tengerészek vízért partra szálltak. A Tengerészeti Múzeum egy 1901-es malomból átalakított épületben működik. Itt látható Dias karavellájának életnagyságú másolata és a nyomában érkező portugál, holland és angol hajósokról szóló kiállítás. Odakint nő a Postafa. Egy portugál kapitány 1500-ban itt hagyott egy levelet egy fa alá tett cipőben, és a posta ma is begyűjti a cipő alakú ládába dobott leveleket. A múzeum területéről júniustól novemberig láthat bálnákat.",
+    "Mossel Bay-i Bartolomeu Dias Múzeumkomplexum annál a strandnál áll, ahol a portugál tengerészek vízért partra szálltak. A Tengerészeti Múzeum egy 1901-es malomból átalakított épületben működik. Itt látható Dias karavellájának életnagyságú másolata és a nyomában érkező portugál, holland és angol hajósokról szóló kiállítás. Odakint nő a Postafa. Egy portugál kapitány 1500-ban itt hagyott egy levelet egy fa alá tett cipőben, és a posta ma is begyűjti a cipő alakú ládába dobott leveleket. A múzeum területéről júniustól novemberig láthat bálnákat.",
     "A múzeumkomplexum felnőttbelépője ZAR 30. Hétfőtől péntekig 09:00 és 16:45 között, szombaton, vasárnap és ünnepnapokon 09:00 és 15:45 között tart nyitva. Karácsony napján és nagypénteken zárva van.",
     "A George repülőtértől 24 km-re fekvő Wilderness a Garden Route Nemzeti Park nyugati végén van. A strand mögött fekszik a Wilderness-tavak négy, náddal szegélyezett tava, sétaösvényekkel és két madárlessel. Ramsari vizes élőhelyként védettek. A legjobb egynapos séta a Half-collared Kingfisher Trail. A park Ebb and Flow táborának recepciójától indul, a Touws folyó erdős partján vezet, kézzel húzható kompon visz át a folyón, és egy vízesésnél ér véget. Összesen körülbelül négy óra. A napi természetvédelmi díjat a recepción kell fizetni. A recepciónál a vadbanán- és fügefákon knysnai turákók gyülekeznek. Ha repülővel érkezik vagy távozik, Wilderness jó választás az első vagy az utolsó éjszakára, illetve csendesebb alternatíva Knysna forgalmasabb vízpartjához képest.",
     "Ha George-ba repül, és van egy szabad fél napja, a Cango-barlangok közúton 92 km-re északra fekszenek a repülőtértől, körülbelül 1 óra 30 percre, Oudtshoorntól további 29 km-re. Dél-Afrika legrégebbi turisztikai látványossága és Afrika legnagyobb látogatható barlangrendszere több mint 20 millió éves mészkőtermekből áll. Függő- és állócseppkövek, valamint cseppkőlefolyások töltik meg, állandó 20 °C-os hőmérsékleten. Az egyórás Heritage túra mintegy 600 m-t jár be a hatalmas Van Zyl-teremtől az African Drum-teremig, 09:00 és 16:00 között óránként indul. A 90 perces Adventure túrán szűk járatokon, például az Ördög kéményén kell átpréselődnie. 09:30 és 15:30 között óránként indul, 8 és 80 év közöttieknek, legalább 1,3 m-es testmagassággal. Oudtshoorn önkormányzatának foglalási oldalán a külföldi felnőtteknek a Heritage túra ZAR 320, az Adventure túra ZAR 420. A csoportlétszám korlátozott, foglaljon előre időpontot. A barlangok karácsony napján zárva vannak."
@@ -49,9 +49,9 @@
    ]
   },
   {
-   "title": "Plettenberg-öböl és Robberg",
+   "title": "Plettenberg Bay és Robberg",
    "paragraphs": [
-    "A Knysnától 32 km-re keletre fekvő Plettenberg-öböl a körút strandvárosa. A Central Beachről indulnak a hajókirándulások, és szezonban vízimentők is vannak. A Robberg Beach több kilométeren át nyúlik a félsziget felé. A Kék Zászlós Lookout Beach jó hely egy hosszú sétához a Keurbooms folyó torkolatáig. A déli simabálnák és a hosszúszárnyú bálnák júniustól novemberig vonulnak erre. Ekkor az Ocean Safaris 1,5–2 órás bálnaleső hajóutakat indít a Central Beachről, és engedélye van arra, hogy 50 m-re megközelítse a bálnákat. Decembertől májusig a tengeri túráin delfineket, fókákat és tengeri madarakat keresnek. Az állami bálnaleső engedéllyel rendelkező Ocean Blue Adventures júniustól novemberig 1,5 órás bálnalesre felnőttenként ZAR 1 250-től, gyermekenként ZAR 700-tól kínál jegyet, decembertől májusig tengeri túrára felnőttenként ZAR 800-tól. A szárazföld belseje felé, a város közelében az N2-es mellett két mentőhelynek van közös kapuja. A Monkeyland erdejében kilenc faj több mint 550 mentett főemlőse jár szabadon. A Birds of Eden 2 hektáros kupolája egy erdős szurdok fölött több mint 220 faj több mint 3500 madarának ad otthont. Az egyik hely belépője ZAR 440 felnőttenként, mindkettőé ZAR 704. A 3–12 éves gyermekek féláron léphetnek be.",
+    "A Knysnától 32 km-re keletre fekvő Plettenberg Bay a körút strandvárosa. A Central Beachről indulnak a hajókirándulások, és szezonban vízimentők is vannak. A Robberg Beach több kilométeren át nyúlik a félsziget felé. A Kék Zászlós Lookout Beach jó hely egy hosszú sétához a Keurbooms folyó torkolatáig. A déli simabálnák és a hosszúszárnyú bálnák júniustól novemberig vonulnak erre. Ekkor az Ocean Safaris 1,5–2 órás bálnaleső hajóutakat indít a Central Beachről, és engedélye van arra, hogy 50 m-re megközelítse a bálnákat. Decembertől májusig a tengeri túráin delfineket, fókákat és tengeri madarakat keresnek. Az állami bálnaleső engedéllyel rendelkező Ocean Blue Adventures júniustól novemberig 1,5 órás bálnalesre felnőttenként ZAR 1 250-től, gyermekenként ZAR 700-tól kínál jegyet, decembertől májusig tengeri túrára felnőttenként ZAR 800-tól. A szárazföld belseje felé, a város közelében az N2-es mellett két mentőhelynek van közös kapuja. A Monkeyland erdejében kilenc faj több mint 550 mentett főemlőse jár szabadon. A Birds of Eden 2 hektáros kupolája egy erdős szurdok fölött több mint 220 faj több mint 3500 madarának ad otthont. Az egyik hely belépője ZAR 440 felnőttenként, mindkettőé ZAR 704. A 3–12 éves gyermekek féláron léphetnek be.",
     "A várostól 8 km-re délre eső Robberg Természetvédelmi Terület egy 120 millió éves, keskeny sziklás félsziget. Barlangjainak kőkorszaki lelőhelyeit a Nelson Bay-barlang látogatóközpontja mutatja be. Három körtúra indul a kaputól: a Gap Circuit (2,1 km, körülbelül 30 perc), a fókakolónia fölött és egy emelkedő dűnén átvezető Witsand Circuit (5,5 km, körülbelül 2 óra), valamint a Point Circuit (9,2 km, körülbelül 4 óra). Ez az utóbbi megerőltető túra a félsziget csúcsáig, ahol szulák és kárókatonák élnek, és kisgyermekeknek nem ajánlott. Viseljen megfelelő cipőt, vigyen vizet, és szélben maradjon távol a sziklafalak szélétől. Tartson jókora távolságot a fókáktól: az itteni dél-afrikai medvefókáknál kimutatták a veszettséget.",
     "A belépő felnőttenként ZAR 80, gyermekenként ZAR 60, kártyával vagy Scan to Pay szolgáltatással fizethető. A kapunál már nem fogadnak el készpénzt. A kapu 07:00-kor nyit, a téli hónapokban 18:00-kor, nyáron 20:00-kor zár. Az utolsó órában már senkit nem engednek be."
    ]
@@ -59,27 +59,27 @@
   {
    "title": "Tsitsikamma: a Bloukrans híd és a Storms folyó torkolata",
    "paragraphs": [
-    "A Plettenberg-öböl után az N2-es Tsitsikamma szurdokain halad át, ahol a folyók mélyen bevágták magukat a fennsíkba a tenger felé haladva. A Bloukrans híd 216 m-rel a Bloukrans folyó fölött vezeti át az utat Kelet-Fokföld határán, közúton 37 km-re keletre a Plettenberg-öböltől. A Face Adrenalin ZAR 1 690-ért szervez bungee jumpingot a hídról, beleértve a SkyWalk sétát az ugróplatformig és a visszahúzást csörlővel. Az ugróknak legalább 14 évesnek és 35–150 kg testsúlyúnak kell lenniük. A SkyWalk önmagában 8 éves kortól látogatható. Naponta 09:00 és 17:00 között működik. Érkezzen egy órával a foglalt időpont előtt. Akkor is érdemes megállni a kilátónál, ha nem ugrik.",
-    "A Plettenberg-öböltől 62 km-re lévő Storms folyó torkolata a Garden Route Nemzeti Park tsitsikammai részének központja, Dél-Afrika legnagyobb tengeri rezervátumának része. A sziklás parton, ahol a folyó a tengerbe ömlik, tábor található. A Mouth Trail pallókon és lépcsőkön követi a partot, majd parti erdőn át, egy barlang mellett vezet a torkolat fölötti függőhídhoz. A teljes ösvény körülbelül 2 km és egy óra, a hídig és vissza nagyjából 40 perc. Külön, 3 km-es parti ösvény visz a táborból egy vízeséshez, amely közvetlenül a tenger fölött sötét édesvízi medencébe zuhan. Innen indul a többnapos Otter Trail és a Dolphin Trail is. A parkban működő Untouched Adventures csoportokat visz kajakkal a függőhíd alatt a szurdokba, majd felfújható matracon a sziklák közötti mély medencékbe. A program körülbelül kétórás, ZAR 995 felnőttenként, és 5 éves kortól elérhető. A SANParks napi természetvédelmi díja külföldi felnőttenként ZAR 422 (2026/27, a Gecko Tours adatai szerint). A kajaktúra árán felül a kapunál fizetendő. A táborban nincs bankautomata, ezért vigyen bankkártyát. Foglaláskor ellenőrizze a SANParksnál a kapu nyitvatartását. Főszezonban a sor egy órát is igénybe vehet a kapunál, ezért érkezzen egy órával a lefoglalt program előtt.",
-    "Nature’s Valley a Plettenberg-öböltől 33 km-re keletre, a Grootrivier-hágó lábánál fekvő kis üdülőfalu óriási kőtiszafák, csendes lagúna és Kék Zászlós strand között. Itt ér véget a Storms folyó torkolatától induló Otter Trail. A SANParks itteni díja ZAR 190 külföldi felnőttenként (2026/27, a Gecko Tours adatai szerint). A tsitsikammai erdőben ösvény vezet a Big Tree-hez, egy körülbelül 36,6 m magas, csaknem 9 m kerületű, becslések szerint több mint 800 éves Outeniqua-kőtiszafához. A sétához külön SANParks-engedély kell, amely csak kártyával fizethető. Storms River falu nagy tölgyekkel, nyírt gyeppel és a déli, illetve keleti oldalán őshonos erdővel a környék kalandprogramjainak bázisa. Innen 22 km-es hegyikerékpáros út vezet a régi Storms River-hágón le az erdőn át a Storms folyó régi hídjához. Knysnából oda-vissza hosszú napot jelent a torkolat felkeresése, ezért induljon korán. Ha rövidítene a napon, szálljon meg egy éjszakára a faluban vagy magában a táborban."
+    "Plettenberg Bay után az N2-es Tsitsikamma szurdokain halad át, ahol a folyók mélyen bevágták magukat a fennsíkba a tenger felé haladva. A Bloukrans híd 216 m-rel a Bloukrans folyó fölött vezeti át az utat Kelet-Fokföld határán, közúton 37 km-re keletre Plettenberg Baytől. A Face Adrenalin ZAR 1 690-ért szervez bungee jumpingot a hídról, beleértve a SkyWalk sétát az ugróplatformig és a visszahúzást csörlővel. Az ugróknak legalább 14 évesnek és 35–150 kg testsúlyúnak kell lenniük. A SkyWalk önmagában 8 éves kortól látogatható. Naponta 09:00 és 17:00 között működik. Érkezzen egy órával a foglalt időpont előtt. Akkor is érdemes megállni a kilátónál, ha nem ugrik.",
+    "Plettenberg Baytől 62 km-re lévő Storms folyó torkolata a Garden Route Nemzeti Park tsitsikammai részének központja, Dél-Afrika legnagyobb tengeri rezervátumának része. A sziklás parton, ahol a folyó a tengerbe ömlik, tábor található. A Mouth Trail pallókon és lépcsőkön követi a partot, majd parti erdőn át, egy barlang mellett vezet a torkolat fölötti függőhídhoz. A teljes ösvény körülbelül 2 km és egy óra, a hídig és vissza nagyjából 40 perc. Külön, 3 km-es parti ösvény visz a táborból egy vízeséshez, amely közvetlenül a tenger fölött sötét édesvízi medencébe zuhan. Innen indul a többnapos Otter Trail és a Dolphin Trail is. A parkban működő Untouched Adventures csoportokat visz kajakkal a függőhíd alatt a szurdokba, majd felfújható matracon a sziklák közötti mély medencékbe. A program körülbelül kétórás, ZAR 995 felnőttenként, és 5 éves kortól elérhető. A SANParks napi természetvédelmi díja külföldi felnőttenként ZAR 422 (2026/27, a Gecko Tours adatai szerint). A kajaktúra árán felül a kapunál fizetendő. A táborban nincs bankautomata, ezért vigyen bankkártyát. Foglaláskor ellenőrizze a SANParksnál a kapu nyitvatartását. Főszezonban a sor egy órát is igénybe vehet a kapunál, ezért érkezzen egy órával a lefoglalt program előtt.",
+    "Nature’s Valley Plettenberg Baytől 33 km-re keletre, a Grootrivier-hágó lábánál fekvő kis üdülőfalu óriási kőtiszafák, csendes lagúna és Kék Zászlós strand között. Itt ér véget a Storms folyó torkolatától induló Otter Trail. A SANParks itteni díja ZAR 190 külföldi felnőttenként (2026/27, a Gecko Tours adatai szerint). A tsitsikammai erdőben ösvény vezet a Big Tree-hez, egy körülbelül 36,6 m magas, csaknem 9 m kerületű, becslések szerint több mint 800 éves Outeniqua-kőtiszafához. A sétához külön SANParks-engedély kell, amely csak kártyával fizethető. Storms River falu nagy tölgyekkel, nyírt gyeppel és a déli, illetve keleti oldalán őshonos erdővel a környék kalandprogramjainak bázisa. Innen 22 km-es hegyikerékpáros út vezet a régi Storms River-hágón le az erdőn át a Storms folyó régi hídjához. Knysnából oda-vissza hosszú napot jelent a torkolat felkeresése, ezért induljon korán. Ha rövidítene a napon, szálljon meg egy éjszakára a faluban vagy magában a táborban."
    ]
   },
   {
    "title": "Éjszakák és szálláshelyek kiválasztása",
    "paragraphs": [
     "Három éjszaka Knysnában a legegyszerűbb terv, ezt követi a [tíznapos dél-afrikai útitervünk](south-africa/south-africa-10-days) is. Az első este érkezzen Fokvárosból vagy a borvidékről, egy napot töltsön a lagúnánál és a Heads fokainál, majd tegyen egy körülbelül 200 km-es, hosszú kirándulást keletre. Délelőtt járja be Robberg Gap vagy Witsand Circuit körét, délután nézze meg a Bloukrans híd kilátóját és a Storms folyó torkolatát. A torkolattól legkésőbb délután közepén induljon el, hogy sötétedés előtt visszaérjen Knysnába. A negyedik reggel induljon a George repülőtérre vagy Fokvárosba.",
-    "Ha van egy negyedik éjszakája, szánjon külön napot a Plettenberg-öbölre: a robbergi négyórás Point Circuitre, hajókirándulásra vagy a Monkeylandre. Hagyja Tsitsikammát másnapra, hogy a kajaktúrára és a vízeséshez vezető ösvényre is legyen idő. Vagy kezdjen Wildernessben, hogy nyugodt első estéje legyen George közelében. Storms River falu azoknak a gyalogtúrázóknak ideális, akik egy teljes napot töltenének Tsitsikamma ösvényein. A 2026. december 9-től 2027. január 13-ig tartó nyári iskolai szünetben Knysna és a Plettenberg-öböl szállásai telnek meg először, így ezekre a napokra foglalja le a szobát és a Featherbed kirándulást, amint megvannak a repülőjegyek. A [szállásútmutató](south-africa/where-to-stay-south-africa) knysnai szállodákat és árakat sorol fel."
+    "Ha van egy negyedik éjszakája, szánjon külön napot Plettenberg Bayre: a robbergi négyórás Point Circuitre, hajókirándulásra vagy a Monkeylandre. Hagyja Tsitsikammát másnapra, hogy a kajaktúrára és a vízeséshez vezető ösvényre is legyen idő. Vagy kezdjen Wildernessben, hogy nyugodt első estéje legyen George közelében. Storms River falu azoknak a gyalogtúrázóknak ideális, akik egy teljes napot töltenének Tsitsikamma ösvényein. A 2026. december 9-től 2027. január 13-ig tartó nyári iskolai szünetben Knysna és Plettenberg Bay szállásai telnek meg először, így ezekre a napokra foglalja le a szobát és a Featherbed kirándulást, amint megvannak a repülőjegyek. A [szállásútmutató](south-africa/where-to-stay-south-africa) knysnai szállodákat és árakat sorol fel."
    ]
   }
  ],
  "faqs": [
   {
    "q": "Hány éjszakára van szükség a Garden Route bejárásához?",
-   "a": "Három éjszaka Knysnában elég a lagúnához és egy hosszú naphoz Robberg rövidebb köreinél és a Storms folyó torkolatánál. Egy negyedik éjszakával Knysnában, Wildernessben vagy a Plettenberg-öbölnél külön nap jut a robbergi Point Circuitre és Tsitsikammára."
+   "a": "Három éjszaka Knysnában elég a lagúnához és egy hosszú naphoz Robberg rövidebb köreinél és a Storms folyó torkolatánál. Egy negyedik éjszakával Knysnában, Wildernessben vagy Plettenberg Bayben külön nap jut a robbergi Point Circuitre és Tsitsikammára."
   },
   {
    "q": "Inkább George-ba repüljek, vagy Fokvárosból menjek autóval?",
-   "a": "Fokvárosból autóval egy teljes nap az út a Mossel-öbölbeli ebédmegállóval. A George repülőtér (GRJ) 71 km-re van Knysnától, mintegy 1 óra 10 percre. Az Airlink, a FlySafair és a Cemair járatai használják. Ha Fokvárosból autóval érkezik, és George-ból repül tovább, megspórolja a hosszú visszautat."
+   "a": "Fokvárosból autóval egy teljes nap az út Mossel Bay-i ebédmegállóval. A George repülőtér (GRJ) 71 km-re van Knysnától, mintegy 1 óra 10 percre. Az Airlink, a FlySafair és a Cemair járatai használják. Ha Fokvárosból autóval érkezik, és George-ból repül tovább, megspórolja a hosszú visszautat."
   },
   {
    "q": "Megnézhetem a Cango-barlangokat a Garden Route-ról?",
@@ -87,7 +87,7 @@
   },
   {
    "q": "Kell útdíjat fizetni a Garden Route-on?",
-   "a": "A legtöbb látogató által használt szakaszon egy fizetőkapu van: a tsitsikammai kapu az N2-esen a Plettenberg-öböltől keletre, autónként és irányonként ZAR 73 díjjal."
+   "a": "A legtöbb látogató által használt szakaszon egy fizetőkapu van: a tsitsikammai kapu az N2-esen Plettenberg Baytől keletre, autónként és irányonként ZAR 73 díjjal."
   },
   {
    "q": "Robberg gyerekekkel is jó választás?",
@@ -128,21 +128,21 @@
   {
    "name": "Báránybredie",
    "description": "Paradicsomos bárányragu, dél-afrikai klasszikus. A The Fat Fish karoo-i bárányból készíti illatos, fűszeres változatát, római köményes-fokhagymás rizzsel és sambal köretekkel.",
-   "whereToLook": "A Plettenberg-öbölbeli The Fat Fish ZAR 265-ért kínálja a karoo-i bárányból készült bredie-t.",
-   "mealPlan": "Ebéd a Plettenberg-öbölnél a robbergi séta után."
+   "whereToLook": "Plettenberg Bay-i The Fat Fish ZAR 265-ért kínálja a karoo-i bárányból készült bredie-t.",
+   "mealPlan": "Ebéd Plettenberg Bayben a robbergi séta után."
   }
  ],
  "hotelBases": [
   {
    "name": "Knysna",
-   "note": "A központi bázis: 32 km-re a Plettenberg-öböltől és 94 km-re a Storms folyó torkolatától, közvetlenül a lagúna és a vízparti éttermek mellett."
+   "note": "A központi bázis: 32 km-re Plettenberg Baytől és 94 km-re a Storms folyó torkolatától, közvetlenül a lagúna és a vízparti éttermek mellett."
   },
   {
    "name": "Wilderness",
    "note": "Csendes, strandos-lagúnás település a George repülőtértől 24 km-re, az első vagy az utolsó éjszakára."
   },
   {
-   "name": "Plettenberg-öböl",
+   "name": "Plettenberg Bay",
    "note": "Strandos város Robberghez, és innen korábban indulhat a Bloukrans hídhoz."
   },
   {
@@ -160,7 +160,7 @@
    "supports": "Az Airlink, a FlySafair és a Cemair használja a George repülőteret."
   },
   {
-   "label": "Bartolomeu Dias Múzeumkomplexum, Mossel-öböl",
+   "label": "Bartolomeu Dias Múzeumkomplexum, Mossel Bay",
    "supports": "Dias karavellájának életnagyságú másolata a Tengerészeti Múzeumban (az épület 1901-ben malomnak épült). A Postafa és az 1500-ban hagyott levél. A küldeményeket a posta gyűjti be. Júniustól novemberig bálnák láthatók a múzeum területéről. Felnőttbelépő R30, nyitvatartás és zárónapok. Kiállítás a portugál, holland és angol hajósokról, a Dias által Aguada de São Brásnak nevezett forrás."
   },
   {
@@ -188,12 +188,12 @@
    "supports": "A Central Beach csónakindító hely, szezonban vízimentőkkel. A Robberg Beach a félsziget és Beacon Island között húzódik. Kék Zászlós Lookout Beach és séták a Keurbooms folyó torkolatáig."
   },
   {
-   "label": "A Plettenberg-öböl tájékoztató oldala",
+   "label": "Plettenberg Bay tájékoztató oldala",
    "supports": "A déli simabálnák télen és tavasszal ellenek az öbölben. Erdők az Outeniqua és Tsitsikamma hegyeinek lábánál. Erdei elefántok."
   },
   {
    "label": "CapeNature, Robberg Természetvédelmi Terület",
-   "supports": "A Plettenberg-öböltől 8 km-re délre, 120 millió éves sziklák, kőkorszaki barlangok és a Nelson Bay-barlang látogatóközpontja. Három körtúra távokkal és menetidőkkel. Fókakolónia, dűne és tengeri madarak. A Point Circuit kisgyermekeknek nem ajánlott. Engedélyek a kapunál és túratanácsok."
+   "supports": "Plettenberg Baytől 8 km-re délre, 120 millió éves sziklák, kőkorszaki barlangok és a Nelson Bay-barlang látogatóközpontja. Három körtúra távokkal és menetidőkkel. Fókakolónia, dűne és tengeri madarak. A Point Circuit kisgyermekeknek nem ajánlott. Engedélyek a kapunál és túratanácsok."
   },
   {
    "label": "CapeNature, Robberg tájékoztató (2026. július 20.)",
