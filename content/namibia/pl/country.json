@@ -1,0 +1,48 @@
+{
+ "title": "Przewodniki po Namibii: samochodem do Sossusvlei, Swakopmundu i Etoszy",
+ "description": "Zaplanuj trasę z Windhuku przez wydmy Sossusvlei i Swakopmund do Etoszy. Sprawdź zasady wjazdu, wynajem auta, opłaty parkowe, koszty, sezony i bezpieczeństwo.",
+ "heading": "Namibia",
+ "intro": "Pierwsza podróż po Namibii najczęściej odbywa się samochodem. Pętla z Windhuku liczy około 1 750 km i prowadzi na południowy zachód do czerwonych wydm Sossusvlei, na zachód do chłodnego nadmorskiego Swakopmundu i na północ do wodopojów Etoszy. Większość trasy to drogi szutrowe. Zwykle potrzeba na nią co najmniej dziesięciu dni, a w dwa tygodnie zobaczysz również ryty skalne i słonie pustynne Damaralandu. Najpierw ustal trasę i wybierz samochód, a następnie dopasuj do nich rezerwacje noclegów i obozów w parkach.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhuk i centrum kraju",
+   "intro": "Windhuk, stolica i miasto przylotu, z międzynarodowym lotniskiem Hosea Kutako (WDH) około 40 km na wschód i punktami wynajmu samochodów."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei i południe",
+   "intro": "Czerwone wydmy i białe gliniaste niecki Sossusvlei i Deadvlei w Parku Narodowym Namib-Naukluft oraz kanion Fish River na dalekim południu."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund i wybrzeże",
+   "intro": "Ulice Swakopmundu z czasów niemieckich i atrakcje na pustyni, laguna Walvis Bay z flamingami i fokami oraz Wybrzeże Szkieletowe na północy."
+  },
+  {
+   "slug": "north",
+   "name": "Etosza i Damaraland",
+   "intro": "Słone dno Etoszy i jej oświetlone wodopoje, ryty skalne w Twyfelfontein i słonie przystosowane do życia na pustyni w Damaralandzie."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Miejsca",
+   "title": "Które miejsca połączyć w jednej podróży",
+   "description": "Wybierz spośród wydm Namibu, wybrzeża koło Swakopmundu i dzikich zwierząt Etoszy. Sprawdź, gdzie się zatrzymać i jak tam dojechać."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Przed podjęciem decyzji o podróży",
+   "description": "Sprawdź, jak załatwić wizę i wynająć samochód, czym płacić, kiedy jechać, jak bezpiecznie poruszać się po szutrze i ile kosztuje dziesięć dni dla dwojga."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy",
+   "title": "Trasa z noclegami po kolei",
+   "description": "Dziesięć dni na klasycznej trasie samochodowej albo czternaście z Damaralandem i obiema stronami Etoszy."
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "lang": "hu",
+ "source": "namibia-trip-cost",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Mennyibe kerül tíz nap Namíbiában?",
+ "province": "Namíbia",
+ "title": "Namíbia útiköltsége: tíz nap bérautóval két főnek, minden kiadással",
+ "description": "Három teljes költségvetés tíz autós napra, közös szobában két főnek: Sossusvlei, Swakopmund, Etosha, szállás, étel, autó, üzemanyag, park, túrák, vízum és repülőjegy.",
+ "searchIntent": "Mennyibe kerül tíz nap Namíbiában két főnek? A Sossusvlei, Swakopmund és Etosha autós út összköltsége takarékos, közép- és kényelmi kategóriában, autóbérléssel, parkdíjakkal és frankfurti repülőjeggyel.",
+ "intro": "Ezek a költségvetések egy meghatározott útra vonatkoznak: tíznapos autós körünk Windhoekből egy éjszakával a fővárosban, kettővel a sossusvlei-i dűnéknél, kettővel Swakopmundban, hárommal Etoshában és egy utolsóval Windhoekben, két egy szobában megszálló főnek a 2027-es száraz évszakban. Mindegyik kategória tartalmazza az összes éjszakát és étkezést, a bérautót üzemanyaggal, a parkdíjakat, a Deadvlei-transzfert, az útiterv ajánlott túráit, a vízumokat, fejenként egy SIM-kártyát és 10% tartalékot italra, borravalóra és kisebb kiadásokra. Csak a namíbiai repülőjegy szerepel külön sorban. Az árak namíbiai dollárban (NAD) vannak, amelynek árfolyama a dél-afrikai randhoz (ZAR) van kötve. A randot azonos értéken elfogadják.",
+ "answer": "**Tíz nap és kilenc éjszaka** alatt két egy szobában megszálló utazó költsége **fejenként körülbelül 38 450 NAD takarékosan, 54 000 NAD középkategóriában vagy 71 000 NAD kényelmi kategóriában**. Egy pár középkategóriában körülbelül **108 000 NAD-ot** költ. Ebben benne vannak a szobák, minden étkezés, a Hosea Kutako repülőtéren átvett és leadott bérautó üzemanyaggal, a parkdíjak (**280 NAD felnőttenként** plusz 60 NAD az autóért, Sossusvleinél és újra Etoshánál), a Deadvlei-transzfer, egy sivatagi túra és egy éjszakai etoshai szafari, a legtöbb nem afrikai útlevéllel fejenként **1 600 NAD-os** vízum, egy-egy SIM-kártya és 10% italra és borravalóra. Egy frankfurti oda-vissza repülőjegy fejenként mintegy 32 000 NAD-dal növeli ezt. Először a bérautót és az etoshai táborokat foglalja le, júliustól októberig több hónappal előre. Az útvonalat a [Namíbia 10 nap alatt](namibia/namibia-10-days) mutatja be.",
+ "duration": "10 nap, kilenc éjszaka",
+ "base": "Windhoek, Sesriem, Swakopmund, Okaukuejo és Namutoni",
+ "season": "2027. július–október, a száraz főszezon. Januártól júniusig olcsóbb",
+ "stayText": "Hasonlítsa össze a költségvetés öt megállójának szobáit: {places}.",
+ "keywords": [
+  "a namíbiai utazás költsége",
+  "namíbiai költségvetés 10 napra",
+  "mennyibe kerül egy önálló autós út Namíbiában"
+ ],
+ "sections": [
+  {
+   "title": "A tíz nap teljes költsége",
+   "paragraphs": [
+    "| Kategória | Fejenként (NAD) | Két főre (NAD) |\n|---|---:|---:|\n| Takarékos | 38 450 | 76 900 |\n| Közép | 54 000 | 108 000 |\n| Kényelmi | 71 000 | 142 000 |",
+    "A számítás két felnőttnek szól közös szobában kilenc éjszakára a [tíznapos útiterv](namibia/namibia-10-days) szerint: Windhoek, Sesriem a Sossusvlei kapujánál, Swakopmund, Okaukuejo és Namutoni Etoshában, majd ismét Windhoek a 10. napi repülés előtt. Az árak a száraz főszezonra, 2027 júliusától októberig érvényesek. Mindegyik kategória azonos programot, utakat és túrákat követ. Csak a szobák, az autó és az éttermek változnak. A két főre számolt összegek 100 NAD-ra vannak kerekítve, a fejenkénti ár pedig a kétfős összeg fele.",
+    "| Két főre (NAD) | Takarékos | Közép | Kényelmi |\n|---|---:|---:|---:|\n| Szobák · kilenc éjszaka | 31 040 | 51 356 | 72 846 |\n| Étkezés · ebédek és vacsorák | 7 464 | 10 168 | 12 488 |\n| Közlekedés · autó, üzemanyag, windhoeki taxik | 22 440 | 27 700 | 32 200 |\n| Parkok, transzfer és túrák | 5 460 | 5 460 | 7 740 |\n| Vízumok és SIM-kártyák | 3 518 | 3 518 | 3 798 |\n| 10% italra, borravalóra és egyéb kiadásra | 6 992 | 9 820 | 12 907 |\n| **Összesen** | **76 914** | **108 022** | **141 979** |",
+    "Naponta körülbelül 3 800 NAD fejenként takarékosan, 5 400 NAD középkategóriában és 7 100 NAD kényelmi kategóriában. Az oldal további részében láthatja, hogyan jönnek ki az összegek."
+   ]
+  },
+  {
+   "title": "Szobák: kategóriánként egy szállás minden megállónál",
+   "paragraphs": [
+    "| Éjszakánként két főre, 2027. július–október (NAD) | Takarékos | Közép | Kényelmi |\n|---|---:|---:|---:|\n| Windhoek, 2 éjszaka · franciaágyas vagy két külön ágyas szoba, reggeli | 1 460-tól | 5 616 | 7 183 |\n| Sesriem, 2 éjszaka · szoba vagy házikó, vacsora és reggeli | 4 770 | 7 810 | 14 000 |\n| Swakopmund, 2 éjszaka · házikó, két külön ágyas szoba vagy lakosztály, reggeli | 2 220 | 4 212 | 5 600 |\n| Okaukuejo, 2 éjszaka · franciaágyas szoba, házikó vagy itató melletti házikó, reggeli | 4 760 | 5 360 | 6 960 |\n| Namutoni, 1 éjszaka · franciaágyas szoba vagy házikó, reggeli | 4 620 | 5 360 | 5 360 |\n| **Kilenc éjszaka két főre** | **31 040** | **51 356** | **72 846** |",
+    "A középkategória szállásai az útiterv hoteljei. A **Hotel Heinitzburg**, 22 Heinitzburg Street, Windhoek, 2027-ben éjszakánként 5 616 NAD-ot kér a Twin Standard Deluxe szobáért két főnek reggelivel. A sesriemi parkkapu melletti **Sossusvlei Lodge** vacsorával és reggelivel fejenként 3 905 NAD-ot kér két fő elhelyezése esetén 2027. július 1. és november 30. között, azaz 7 810 NAD-ot két főre. A **The Delight Swakopmund** két külön ágyas szobája reggelivel fejenként 2 106 NAD két fő elhelyezése esetén. A Gondwana szezon megadása nélkül közli az árat, ezért erősítse meg az Ön dátumaira. Etoshában a Namibia Wildlife Resorts (NWR) fejenként 2 680 NAD-ot kér két fő elhelyezése esetén a reggelis házikóért **Okaukuejóban** és **Namutoniban** 2027 júliusától októberig.",
+    "A takarékos kategóriában a windhoeki **Hotel Uhland**, 147 Dr Kenneth David Kaunda Street, 1 460 NAD-tól ad franciaágyas szobát két főnek reggelivel. Ez a legalacsonyabb közzétett ára, júliustól októberig drágább lehet. A sesriemi kaputól 5 km-re fekvő **Desert Quiver Camp** fejenként 2 385 NAD két fő elhelyezése esetén, vacsorával és reggelivel a Sossusvlei Lodge-ban. A swakopmundi **Alte Brücke**, Strand Street South, 2 220 NAD-ot kér 2027-ben az egy hálószobás házikóért két főnek reggelivel. Az NWR franciaágyas szobái fejenként 2 380 NAD-ba kerülnek Okaukuejóban és 2 310 NAD-ba Namutoniban.",
+    "A kényelmi kategóriában a Heinitzburg Double Superior Deluxe szobája (7 182,78 NAD két főre), két éjszaka az NWR parkon belüli **Sossus Dune Lodge** szállásán, ahonnan a vendégek napkelte előtt elérik a síkságokat (fejenként 7 000 NAD két fő elhelyezése esetén, vacsorával és reggelivel), lakosztály a **Swakopmund Guesthouse-ban**, 35 Hendrik Witbooi Street (2027-ben fejenként 2 800 NAD reggelivel), és itató melletti házikó Okaukuejóban (3 480 NAD fejenként) szerepel. A namutoni házikó közép- és kényelmi kategóriában azonos. A [szállásútmutató](namibia/where-to-stay-namibia) minden megállónál további helyeket ajánl."
+   ]
+  },
+  {
+   "title": "Étkezés: minden ebéd és vacsora az útvonalon",
+   "paragraphs": [
+    "A reggeli mindenhol benne van az árban, Sesriemben a vacsora is. A 10. napon csak a repülés előtti reggeli szerepel. A többi étkezés ára az adott nap útvonalán szereplő helyek étlapjáról származik. A 4. napi északi útra és a 6., 8. és 9. nap hosszú szakaszaira csomagolt ebédet számoltunk. A Joe’s Beerhouse és a The Tug vacsorájához egy-egy sör tartozik, a többi italt a 10% fedezi.",
+    "| Fejenként (NAD) | Takarékos | Közép | Kényelmi |\n|---|---:|---:|---:|\n| Windhoek · 1 ebéd, 2 vacsora | 504 | 1 188 | 1 892 |\n| Sesriem · 2 ebéd, 1 csomagolt ebéd | 730 | 730 | 865 |\n| Swakopmund · 1 ebéd, 2 vacsora | 583 | 1 216 | 1 387 |\n| Etosha és az északi út · 4 ebéd, 3 vacsora | 1 915 | 1 950 | 2 100 |\n| **Tíz nap fejenként** | **3 732** | **5 084** | **6 244** |",
+    "**Windhoek.** A Joe’s Beerhouse-ban, 160 Nelson Mandela Avenue, a Kapana & Pap és a Classic Burger 135 NAD, a vadgerincsteak 289 NAD, a nagy csapolt Hansa 33 NAD. Az 1. napon minden kategória itt ebédel: burger vagy kapana Hansával (168 NAD), a kényelmi kategóriában vadgerincsteak (322 NAD). A két vacsorára takarékos kategóriában a Joe’sba tér vissza kapanára és Hansára (168 NAD). Középkategóriában oryxgerincet eszik a Hotel Heinitzburg Leo’s at the Castle éttermében (510 NAD), kényelmi kategóriában a Leo’s ugróantilop-carpaccióját (275 NAD) is kéri, összesen fejenként 785 NAD-ért.",
+    "**Sesriem.** A Sossusvlei Lodge 2027-es ételárai: ebéd 290 NAD, csomagolt ebéd 150 NAD. A 2. és a 3. napon a szálláson ebédel, a 4. napi északi útra csomagot visz. A kényelmi kategória az NWR Sossus Dune Lodge-beli árait fizeti, 300 NAD-ot ebédre és 265 NAD-ot csomagolt ebédre.",
+    "**Swakopmund.** A 4. napon a Kücki’s Pubban, 22 Tobias Hainyeko Street, az 5. napon a móló melletti The Tugban vacsorázik. A takarékos kategória a Kücki’s burgerét (163 NAD), aztán a mólónál hekket (235 NAD) és Windhoek Lagert (30 NAD) választ. A középkategória a Kücki’s atlanti nyelvhalát (322 NAD), majd hat Walvis Bay-i osztrigát (270 NAD), Csontvázpartról származó kabeljou-t (395 NAD) és 500 ml csapolt Hansát (40 NAD) a The Tugban. A kényelmi kategória marhabélszínt (387 NAD) és fokhagymás csigát (121 NAD) a Kücki’sben, majd osztrigát és kingklipet (375 NAD) Hansával. Az 5. napi Living Desert-túra után a Hotel Schweizerhaus Café Anton kávézójában ebédel, 1 Bismarck Street: hekk (155 NAD) a takarékos és középkategóriában, rántott hús (160 NAD) a kényelmiben, és cappuccino (34 NAD) a két felső kategóriában.",
+    "**Etosha és az északi út.** A 6. napon 515 km-t vezet Okaukuejóig, ezért az ebéd két fél tojássalátás Brötchen a 07.30-kor nyitó Café Antonból (darabonként 35 NAD). Az NWR táboraiban az ebéd 300 NAD, a rögzített vacsoramenü 350 NAD, a braai 400 NAD, a csomagolt ebéd 265 NAD. A 8. és 9. napon minden kategóriában csomagolt ebéd van. A 7. napon a takarékos kategóriában csomagot visz, a többiben a tábor éttermében eszik. A takarékos és középkategória mindhárom etoshai estén rögzített menüt, a kényelmi braait kap."
+   ]
+  },
+  {
+   "title": "Közlekedés: a bérautó és az üzemanyag",
+   "paragraphs": [
+    "Érkezéskor a Hosea Kutako repülőtéren vegye át az autót, és hazarepülés előtt ugyanott adja le. Az első nap csak a 45 km-es, körülbelül 40 perces út Windhoekig a B6-oson, nappali fényben. Ha sötétedés után száll le, vegye igénybe a hotel repülőtéri transzferét, és másnap reggel vegye át az autót Windhoekben. Az Egyesült Királyság, Kanada és Németország nem javasolja a sötétedés utáni vezetést településeken kívül, Franciaország pedig egyáltalán nem javasolja az éjszakai vezetést. A Namibia2Go a repülőtéren adja át az autókat. Más cégnél foglaláskor kérjen reptéri átadást. Az alternatív Asco Car Hire ingyen viszi bérlőit a repülőtér és a windhoeki telephely között.",
+    "Így tíz nap a bérlés, az 1. naptól a 10. napig. A windhoeki Namib Trails 4x4 főszezonban napi 2 270 NAD-ot (szezonon kívül 2 070 NAD-ot) kér egy 7–14 napra bérelt Toyota Hilux Double Cab 4x4-ért, biztosítással és korlátlan futással, 30 000 NAD normál önrésszel. A középkategória ezt a Hiluxot választja (22 700 NAD), a kényelmi hozzáadja a Namib Trails önrész nélküli fedezetét napi 450 NAD-ért (27 200 NAD). A takarékos kategóriában a Namibia2Go Toyota Corolla Cross 2x4 szerepel, amely napi 1 950 NAD 2027. július 1. és október 31. között (1 560 NAD novembertől júniusig), önrész nélküli fedezettel (19 500 NAD). Száraz hónapokban elég a körútra, bár a francia utazási tanács az aszfalt elhagyásakor mindig 4x4-est javasol.",
+    "A körút Windhoekből és vissza közúton körülbelül 1 900 km, a dűnékhez vezető utakkal és a szafarikkal körülbelül 2 100 km, a két repülőtéri szakasszal körülbelül 2 200 km. A Namib Trails szerint a Hilux 100 km-enként 7,3 litert fogyaszt, így nagyjából 160 liter dízel kell. Ez körülbelül 5 000 NAD, literenként körülbelül 31 NAD árral, a Walvis Bayben 2026 novemberében érvényes ár (30,86 NAD) és a szárazföld belsejében felszámított kis felár alapján. A Namibia2Go a Corolla Cross hibridre körülbelül 4,3 litert ad meg 100 km-enként, ami nagyjából 95 liter benzin. Körülbelül 2 700 NAD a literenként megközelítőleg 29 NAD-os áron (Walvis Bayben 28,58 NAD). Előfordulhat, hogy az 1,8-as benzines változatot kapja, amely többet fogyaszt, és nincs közzétett adata. A különbség belefér a 10%-ba.",
+    "A takarékos kategória négy windhoeki taxiutat is számol a két vacsorára a Joe’s Beerhouse-ba és onnan vissza. A hotel által rendelt taxi körülbelül 60 NAD utanként, ha a sajtóban közölt szabályozott, ülésenként 15 NAD-os áron mind a négy helyet kifizeti. Összesen 240 NAD. Közép- és kényelmi kategóriában a hotelben vacsorázik."
+   ]
+  },
+  {
+   "title": "Parkdíjak, Deadvlei-transzfer és túrák",
+   "paragraphs": [
+    "| Két főre (NAD) | Takarékos | Közép | Kényelmi |\n|---|---:|---:|---:|\n| Parkdíjak, Namib-Naukluft és Etosha | 1 240 | 1 240 | 1 240 |\n| Deadvlei-transzfer | kb. 520 | kb. 520 | – |\n| Vezetett autós túra a síksághoz a Sossus Dune Lodge-ból | – | – | 1 500 |\n| Living Desert-túra, Swakopmund | 2 200 | 2 200 | 2 200 |\n| Éjszakai szafari Etoshában | 1 500 | 1 500 | 1 500 |\n| Vezetett reggeli szafari Etoshában | – | – | 1 300 |\n| **Összesen** | **5 460** | **5 460** | **7 740** |",
+    "Mindkét park ugyanazt a díjat kéri belépéskor: fejenként 280 NAD a 16 éves vagy idősebb, a Dél-afrikai Fejlesztési Közösségen (SADC) kívüli látogatóknak és 60 NAD a legfeljebb tíz üléses autóért. Így két felnőtt az autójával 620 NAD-ot fizet Sesriemben, majd ismét Etoshánál. A költségvetés parkonként egy díjat számít, mivel az útvonal mindkettőbe egyszer lép be. A hivatalos közlöny nem közli, hogy több parkban töltött éjszakánál egyszer vagy naponta kell-e fizetni (a Gondwana napidíjat említ). Számoljon további naponta 620 NAD-dal két főre autóval, legfeljebb 1 860 NAD-dal a három etoshai éjszakára, valamint kényelmi kategóriában további 1 240 NAD-dal a Sossusvlei kapuján belüli két éjszakára.",
+    "2026. május 1. óta magánautó nem mehet tovább a Sossusvlei aszfaltút végén lévő 2x4-es parkolónál. A Namibian.org 2026 áprilisában fejenként 260 NAD-os koncessziós Deadvlei-transzferdíjat közölt. Az NWR saját transzferét sesriemi kempingezőinek 180 NAD-ért hirdeti. Kényelmi kategóriában ezt a Sossus Dune Lodge vezetett autós túrája váltja fel a síksághoz (750 NAD fejenként). A Swakopmundból induló Living Desert-túra 2027-ben 1 100 NAD fejenként, az NWR vezetett etoshai szafarijai pedig éjjel 750 NAD-ba és reggel 650 NAD-ba kerülnek fejenként."
+   ]
+  },
+  {
+   "title": "Vízumok, SIM-kártyák és a 10% tartalék",
+   "paragraphs": [
+    "A legtöbb látogatónak vízum kell, amelyet az utazás előtt online, illetve a Hosea Kutako repülőtér pultjánál vehet meg, ha útlevele szerepel az érkezéskori vízumra jogosultak listáján. A legtöbb nem afrikai útlevélnél a díj 1 600 NAD felnőtteknek és 11 éves vagy idősebb gyermekeknek, két főnek 3 200 NAD. A [beutazási útmutató](namibia/entry-namibia) felsorolja a vízummentes útleveleket. 2025 szeptemberében a kormány 2 000 NAD-ot hagyott jóvá a pultnál benyújtott kérelmekre, olyan időponttól, amelyet még közzé kell tenni a hivatalos közlönyben. Ezért online kérje a vízumot.",
+    "Az MTC 10 GB-os, 30 napig érvényes adatcsomagja 159 NAD. A takarékos és a középkategóriában mindketten egyet vesznek (318 NAD), a kényelmi kategóriában fejenként egy 20 GB-os csomagot 299 NAD-ért (598 NAD). A kanadai tájékoztató szerint a lefedettség távoli területeken akadozhat, ezért töltsön le offline térképeket.",
+    "A plusz 10% fedezi az italokat a táborokban és szállásokon, útközben a kávét és harapnivalót és a borravalót. Ez két főre takarékosan mintegy 7 000 NAD, középkategóriában 9 800 NAD, kényelmi kategóriában 12 900 NAD. A [pénzügyi útmutató](namibia/money-namibia) megadja a szokásos borravalókat, például napi 300 NAD-ot a szállás szafarivezetőjének."
+   ]
+  },
+  {
+   "title": "Egy nap középkategóriában: a 7. nap Etoshában",
+   "paragraphs": [
+    "| 7. nap Okaukuejóban, két főre (NAD) | |\n|---|---:|\n| Házikó reggelivel, 2 × 2 680 NAD | 5 360 |\n| Ebéd a tábor éttermében, 2 × 300 NAD | 600 |\n| Rögzített vacsoramenü az NWR-nél, 2 × 350 NAD | 700 |\n| Éjszakai szafari, 2 × 750 NAD | 1 500 |\n| Hilux, egy nap | 2 270 |\n| Dízel körülbelül 120 km szafarihoz | kb. 300 |\n| **A nap két főre** | **kb. 10 700** |",
+    "A parkban töltött nap a drágábbak közé tartozik, mert az éjszakai szafari a szoba árán felüli költség. Az autós napokon kisebbek az egyéb kiadások, de több dízel fogy. A Swakopmund és Okaukuejo közötti 515 km körülbelül 1 200 NAD értékű dízelt igényel."
+   ]
+  },
+  {
+   "title": "A frankfurti repülőjegy és az összegek euróban",
+   "paragraphs": [
+    "A South African Airways oda-vissza turistaosztályú jegyét Frankfurtból Windhoekbe, johannesburgi átszállással, 1 693 EUR-tól (körülbelül 32 000 NAD) hirdették a 2027. június 28. és július 28. közötti útra, a költségvetések szezonjának kezdetén, és 1 795 EUR-tól (körülbelül 34 000 NAD) 2027 májusára. A Discover Airlines Frankfurtból naponta, Münchenből hetente háromszor repül közvetlenül Windhoekbe (2027 áprilisától ötször). Az Edelweiss 2027 márciusának közepétől repül Zürichből, júliustól októberig hetente háromszor. A Condor 2027 júniusának végétől közvetlenül repül Frankfurtból hetente háromszor, oda kedden, csütörtökön és szombaton, vissza másnap. Ezeknek a légitársaságoknak az árait itt nem számoltuk. A júliusi jegyárral a tíz nap fejenként körülbelül 70 450 NAD takarékosan, 86 000 NAD középkategóriában és 103 000 NAD kényelmi kategóriában.",
+    "Az Európai Központi Bank 2026. december 1-jei, eurónként 18,9137 ZAR-os árfolyamán (a namíbiai dollár a randhoz van kötve azonos értéken) a helyi középkategóriás út fejenként 54 000 NAD, azaz körülbelül 2 850 EUR."
+   ]
+  },
+  {
+   "title": "Utazás inkább januártól júniusig",
+   "paragraphs": [
+    "Júliustól októberig tartó időszakon kívül ugyanez az út olcsóbb. Novembertől júniusig az NWR okaukuejói házikója fejenként 2 210 NAD-ra, a namutoni 2 160 NAD-ra csökken, a Sossusvlei Lodge pedig 2 905 NAD-ra januártól júniusig és 2027 decemberében (december 24., 25. és 31. kivételével). Így a középkategóriás szállások ára mintegy 51 400 NAD-ról 44 400 NAD-ra csökken két főre. A Namib Trails napi 2 070 NAD-os szezonon kívüli díja további 2 000 NAD megtakarítást jelent tíz nap bérlésnél. A szezont minden foglalásnál feltüntetik az ajánlatban. A 10%-kal együtt a középkategóriás út két főre körülbelül 98 200 NAD, vagyis fejenként 49 100 NAD.",
+    "A kompromisszum az időjárás. A fő esők decembertől áprilisig hullanak, amikor a murvás utak csúszóssá válhatnak. Mivel mindenütt van víz, Etosha állatai ritkábban járnak az itatókhoz, ahogy az [Etosha-útmutató](namibia/etosha) bemutatja. Májusban és júniusban az alacsonyabb árak már a száraz évszakkal párosulnak."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mennyibe kerül egy nap egy tíznapos namíbiai úton?",
+   "a": "Körülbelül fejenként napi 3 800 NAD takarékosan, 5 400 NAD középkategóriában és 7 100 NAD kényelmi kategóriában, közös szobával. Ebben minden helyi kiadás benne van, a repülőjegy ezen felül fizetendő."
+  },
+  {
+   "q": "Mi a legnagyobb kiadás?",
+   "a": "A szobák, amelyek minden kategóriában majdnem a felét teszik ki, utána a bérautó. A Namib Trails Hiluxa főszezonban napi 2 270 NAD, tíz napra 22 700 NAD, reptéri átvétellel és leadással."
+  },
+  {
+   "q": "Minden nap felszámítják a parkdíjat?",
+   "a": "A hivatalos közlöny a belépési engedélyért számítja fel a díjat, és nem közli, hogy a parkban több éjszakára egyszer vagy naponta kell fizetni. A Gondwana napidíjról ír. A díj 280 NAD a SADC-n kívülről érkező felnőtteknek, plusz 60 NAD az autóért. Ez a költségvetés egyszer számolja Sossusvleinél és egyszer Etoshánál. Ha a kapuknál naponta szedik be, adjon hozzá 620 NAD-ot két fő és egy autó után minden további napra, legfeljebb 1 860 NAD-ot a három etoshai éjszakára."
+  },
+  {
+   "q": "Lehet ennél is olcsóbb a takarékos út?",
+   "a": "Igen, kempingezéssel. Az NWR Sesriem Campsite-ja fejenként 670 NAD, az okaukuejói kemping 560 NAD júliustól októberig. A Namib Trails kempingfelszereléses Hiluxa napi 2 370 NAD egy vagy két főre. Az étkezés költsége attól függ, mit főz."
+  },
+  {
+   "q": "Benne van a repülőjegy az összegben?",
+   "a": "Nincs. A South African Airways Frankfurt–Windhoek oda-vissza jegyét 1 693 EUR-tól, fejenként körülbelül 32 000 NAD-ért hirdették a 2027. június végétől 2027. július végéig tartó időszakra. Ezzel a középkategóriás út fejenként körülbelül 86 000 NAD."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Windhoek",
+   "note": "1. és 9. éjszaka: takarékos kategóriában Hotel Uhland, közép- és kényelmi kategóriában Hotel Heinitzburg."
+  },
+  {
+   "name": "Sesriem",
+   "note": "2–3. éjszaka a Sossusvlei kapujánál: Desert Quiver Camp, Sossusvlei Lodge vagy az NWR parkon belüli Sossus Dune Lodge szállása."
+  },
+  {
+   "name": "Swakopmund",
+   "note": "4–5. éjszaka a strand közelében: Alte Brücke, The Delight vagy lakosztály a Swakopmund Guesthouse-ban."
+  },
+  {
+   "name": "Okaukuejo",
+   "note": "6–7. éjszaka az NWR táborában a megvilágított itatónál: franciaágyas szoba, házikó vagy itató melletti házikó."
+  },
+  {
+   "name": "Namutoni",
+   "note": "8. éjszaka az NWR táborában a régi erődnél, Etosha keleti részén: franciaágyas szoba vagy házikó."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hotel Heinitzburg · Árak",
+   "supports": "Szobánként és éjszakánként reggelivel: Twin Standard Deluxe 5 616,00 NAD és Double Superior Deluxe 7 182,78 NAD (2027. január 1.–december 31.)."
+  },
+  {
+   "label": "Hotel Uhland",
+   "supports": "147 Dr Kenneth David Kaunda Street, Windhoek. Franciaágyas szoba 1 460 NAD-tól két főre, svédasztalos reggelivel."
+  },
+  {
+   "label": "Desert Quiver Camp · Árak",
+   "supports": "2027. főszezon (július 1.–november 30.): fejenként 2 385 NAD két fő elhelyezése esetén, vacsorával, szállással és reggelivel a Sossusvlei Lodge-ban. A Sossusvlei Lodge 2027-es étkezési árai: reggeli 200 NAD, ebéd 290 NAD, vacsora 460 NAD és csomagolt ebéd 150 NAD. A Namib-Naukluft park bejárata 4 km-re van (az árlista láblécében)."
+  },
+  {
+   "label": "Sossusvlei Lodge · Árak",
+   "supports": "2027-es standard szállás vacsorával és reggelivel fejenként két fő elhelyezése esetén: 3 905 NAD július 1.–november 30., valamint december 24., 25. és 31. idején, és 2 905 NAD január 1.–június 30., valamint december 1–30. között, december 24., 25. és 31. kivételével."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Sossus Dune Lodge",
+   "supports": "A Namib-Naukluft parkban. A vendégek napkelte előtt elérhetik Sossusvleit, és napnyugta utánig maradhatnak."
+  },
+  {
+   "label": "Alte Brücke · 2027-es listaárak",
+   "supports": "Erf 447, Strand Street South, Swakopmund. Egy hálószobás luxusházikó 2 220 NAD házikónként éjszakára, két főre reggelivel, 2027. január 3-tól december 18-ig."
+  },
+  {
+   "label": "Gondwana Collection · The Delight Swakopmund",
+   "supports": "A Theo Ben Gurirab Avenue és a Nathaniel Maxuilili Street sarkán. 54 szoba, rövid séta a Mole hullámtörőig és biztonságos parkolás. Két külön ágyas szoba fejenként 2 106 NAD két fő elhelyezése esetén, reggelivel."
+  },
+  {
+   "label": "Swakopmund Guesthouse · 2027-es listaárak",
+   "supports": "Szállás reggelivel fejenként két fő elhelyezése esetén 2027-ben: standard 1 900 NAD, luxus 2 100 NAD, lakosztály 2 800 NAD."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Listaárak 2026. november 1-jétől 2027. október 31-ig",
+   "supports": "Fejenként két fő elhelyezése esetén, reggelivel: Okaukuejo franciaágyas szoba 1 900/2 380 NAD, házikó 2 210/2 680 NAD, itató melletti házikó 2 380/3 480 NAD. Namutoni franciaágyas szoba 1 840/2 310 NAD, házikó 2 160/2 680 NAD (november–június / július–október). Sossus Dune Lodge 4 030/7 000 NAD vacsorával, szállással és reggelivel, vezetett autós túra 750 NAD. Sesriem Campsite fejenként 670 NAD, Okaukuejo kemping fejenként 460/560 NAD. Etoshai vezetett szafarik 650 NAD, éjszakai szafarik fejenként 750 NAD. Az esős évszakban nincs előzetes programfoglalás."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Étkezési díjak 2026–2027",
+   "supports": "Előre fizetett standard étkezés fejenként: reggeli 200 NAD, ebéd 300 NAD, vacsora 350 NAD, braai 400 NAD és csomagolt ebéd 265 NAD."
+  },
+  {
+   "label": "Joe’s Beerhouse · Étlap",
+   "supports": "160 Nelson Mandela Avenue, Windhoek. Kapana & Pap 135 NAD, Classic Burger 135 NAD, Namibian Bobotie 195 NAD, ugróantilop-érmék 265 NAD, vadgerinc 289 NAD és nagy csapolt Hansa 33 NAD."
+  },
+  {
+   "label": "Hotel Heinitzburg · A Leo’s at the Castle étlapja",
+   "supports": "Oryxgerinc 510 NAD, ugróantilop-carpaccio 275 NAD, friss Walvis Bay-i osztriga 225 NAD."
+  },
+  {
+   "label": "Kücki’s Pub · Étlap",
+   "supports": "22 Tobias Hainyeko Street, Swakopmund, 1981 óta nyitva. Atlanti nyelvhal 322 NAD, Kücki’s burger 163 NAD, marhabélszín 387 NAD, fokhagymás csiga 121 NAD, helyben fogott kabeljou."
+  },
+  {
+   "label": "The Tug · Étterem",
+   "supports": "A. Schad Promenade, Molen Road, a móló környéke, Swakopmund. Tengeri ételekre szakosodott étterem."
+  },
+  {
+   "label": "The Tug · Étlap (2026. november 19.)",
+   "supports": "Hat Walvis Bay-i osztriga 270 NAD, csontvázparti kabeljou 395 NAD, hekk 235 NAD és kingklip 375 NAD. Hétfőtől szombatig 17.00–22.00, vasárnap 12.00–22.00."
+  },
+  {
+   "label": "The Tug · Bor- és itallap",
+   "supports": "Windhoek Lager 30 NAD, 500 ml csapolt Hansa 40 NAD."
+  },
+  {
+   "label": "Hotel Schweizerhaus · Café Anton",
+   "supports": "Café Anton a Hotel Schweizerhausban, 1 Bismarck Street, Swakopmund. Naponta 07.30–18.00 között nyitva. Többek között Fekete-erdő torta, florentin és Bienenstich."
+  },
+  {
+   "label": "Hotel Schweizerhaus · A Café Anton étlapjai",
+   "supports": "Fél tojássalátás Brötchen 35 NAD, cappuccino 34 NAD. Ebéd 12.00–14.00 között, hekk 155 NAD, rántott hús 160 NAD."
+  },
+  {
+   "label": "Namib Trails 4x4 · Járművek és díjak",
+   "supports": "Toyota Hilux Double Cab 4x4 kempingfelszerelés nélkül, 7–14 napra: főszezonban napi 2 270 NAD, szezonon kívül 2 070 NAD. Kempingfelszereléses Hilux egy vagy két főnek főszezonban napi 2 370 NAD. Biztosítás és korlátlan futás az árban. „Airport Pickup” minden bérlésnél szerepel. Normál önrész 30 000 NAD, önrész nélküli fedezet napi 450 NAD. Fogyasztás 7,3 l/100 km. A szezonok dátumai nem nyilvánosak (kérjen ajánlatot)."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Toyota Corolla Cross 2x4",
+   "supports": "Szezonon kívül 2026. november 1-jétől 2027. június 30-ig napi 1 560 NAD, főszezonban 2027. július 1. és október 31. között napi 1 950 NAD (1–14 napra). 1,8-as hibrid vagy 1,8-as benzines, a hibrid fogyasztása kb. 4,3 l/100 km. Önrész nélküli biztosítás, korlátlan futás és a reptér és a telephely közötti transzferek az árban. A reptérről Windhoekbe szóló transzferek, az üzemanyag és a más helyszínen történő leadás díja nincs az árban."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Autóbérlési helyszínek",
+   "supports": "Windhoek: az önálló autós utat a Hosea Kutako nemzetközi repülőtéren vagy Windhoekben kezdheti, járműátadással és eligazítással."
+  },
+  {
+   "label": "Asco Car Hire · Szolgáltatások",
+   "supports": "Ingyenes repülőtéri transzfer a hét hét napján a telephelyre vagy a városi szállásra. A járat adatait 7 nappal előre kérik. Az első busz a reptérre 07.30-kor, az utolsó 15.30-kor indul."
+  },
+  {
+   "label": "Namibia Airports Company · Hosea Kutako nemzetközi repülőtér",
+   "supports": "A repülőtér Windhoektől körülbelül 45 km-re keletre található. Repülőtéri transzferek és autóbérlés."
+  },
+  {
+   "label": "The Namibian · Holiday fuel budget (2026. november 26.)",
+   "supports": "Walvis Bay-i kútárak 2026 novemberében: benzin 28,58 NAD, dízel 30,86 NAD literenként."
+  },
+  {
+   "label": "OSRM autós útvonalterv OpenStreetMap-adatok alapján · Windhoekből Sesriembe",
+   "supports": "Közúton körülbelül 340 km. Ugyanez a tervező a Hosea Kutako repülőtértől Windhoekig körülbelül 45 km-t, Sesriemtől Swakopmundig körülbelül 345 km-t, Swakopmundtól Okaukuejóig körülbelül 515 km-t, Okaukuejótól Halalin át Namutoniig körülbelül 155 km-t, Namutonitól Tsumeben át Windhoekig pedig körülbelül 545 km-t ad meg aszfalton."
+  },
+  {
+   "label": "The Brief · Taxi fares to increase from N$13 to N$15 from 18 May (2026. május 7.)",
+   "supports": "Szabályozott taxidíj ülésenként 15 NAD 2026. május 18-tól."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Parkbelépő és természetvédelmi díjak 2026. április 1-jétől",
+   "supports": "Etosha és Namib-Naukluft: 16 éves vagy idősebb külföldieknek a SADC-n kívülről 140 NAD belépő és 140 NAD természetvédelmi díj. 9–15 éveseknek 180 NAD, 8 éves korig ingyenes. Legfeljebb 10 üléses autó 60 NAD."
+  },
+  {
+   "label": "ATTA · Sossusvlei-transzfer és Deadvlei megközelítése (2026. április 14-i minisztériumi közlemény)",
+   "supports": "2026. május 1-jétől kizárólag a koncessziós transzfer (About Adelt Sossusvlei Management) és a szállások vezetői vihetik tovább saját vendégeiket a 2x4-es parkolón túl. Ott tilos önállóan vezetni."
+  },
+  {
+   "label": "Namibian.org · Access to Sossusvlei for self-drivers prohibited",
+   "supports": "A koncessziós transzfer közölt díja fejenként 260 NAD, gyermekeknek félár. A 2x4-es parkolótól körülbelül 5 km, részben mély homokon."
+  },
+  {
+   "label": "Living Desert Tours",
+   "supports": "4–5 óra. Felvétel a swakopmundi szálláson 08.00-kor (legalább két felnőtt). Naponta, január 1. és december 25. kivételével. 2027-ben 13 éves kortól fejenként 1 100 NAD, 12 éves korig 600 NAD. Kaméleonok, kígyók, gyíkok, skorpiók és gekkók. Az út az Atlanti-óceán fölötti dűnén ér véget."
+  },
+  {
+   "label": "Namíbia londoni főbiztossága · Tájékoztató a vízumkövetelményekről (Belügyminisztérium, 2025. május 28.)",
+   "supports": "Üdülési vízum érkezéskor vagy elektronikusan 1 600 NAD a nem afrikai országokból érkező felnőtteknek és 11 éves vagy idősebb gyermekeknek. Brazília vízummentes."
+  },
+  {
+   "label": "New Era · Namibia adds more countries on visa-on-arrival (2025. szeptember 25.)",
+   "supports": "A kormány 2 000 NAD díjat hagyott jóvá az érkezési vízum pultnál benyújtott kérelmeire. Az elektronikus vízum 1 600 NAD marad. A változást a hivatalos közzététel után vezetik be."
+  },
+  {
+   "label": "MTC · Előre fizetett adatcsomagok",
+   "supports": "30 napig érvényes Giga adatcsomagok: 10 GB 159 NAD, 20 GB 299 NAD."
+  },
+  {
+   "label": "South African Airways · Járatok Windhoekbe",
+   "supports": "Frankfurt–Windhoek oda-vissza turistaosztályon, 1 693 EUR-tól 2027. június 28. és július 28. között. Az előző 48 órában lekért árak."
+  },
+  {
+   "label": "South African Airways · Járatok Frankfurtból Windhoekbe",
+   "supports": "Oda-vissza turistaosztályon, 1 795 EUR-tól 2027 májusára. Johannesburgból induló járatokkal szerepel."
+  },
+  {
+   "label": "Európai Központi Bank · ZAR referenciaárfolyam",
+   "supports": "18,9137 ZAR egy EUR-ért 2026. december 1-jén. A namíbiai dollár azonos értéken a randhoz kötött."
+  },
+  {
+   "label": "Namibia Tourism Board · Éghajlat",
+   "supports": "Tél májustól szeptemberig, a fő esőzések decembertől áprilisig. A part hűvös és jórészt száraz, a köd a délelőtt közepén oszlik fel."
+  },
+  {
+   "label": "Condor sajtóoldala · Condor returns to Windhoek (2026. június 24.)",
+   "supports": "Frankfurt–Windhoek közvetlen járat a 2027-es nyári menetrendben június végétől hetente háromszor. Indulás Frankfurtból kedden, csütörtökön és szombaton, vissza Windhoekből másnap (szerdán, pénteken, vasárnap)."
+  },
+  {
+   "label": "Namibian.org (Gondwana Collection) · Namibia raises park fees by 80 to 100 percent",
+   "supports": "A közlés szerint 2026. április 1-jétől az európai látogatók etoshai díja naponta és fejenként 280 namíbiai dollár. Két főnek autóval 620 NAD."
+  },
+  {
+   "label": "Brit külügyminisztérium · Namíbia: biztonság",
+   "supports": "Kerülje az éjszakai vezetést településeken kívül, mert a vad- és haszonállatok komoly veszélyt jelentenek."
+  },
+  {
+   "label": "Kanada kormánya · Namíbiai utazási tanács",
+   "supports": "Kerülje az éjszakai vezetést településeken kívül és a gyaloglást a szabadban sötétedés után. Használjon megbízható hotel vagy étterem által választott regisztrált taxit. Soha ne hagyja személyes holmiját felügyelet nélkül a járműben, még a csomagtartóban sem. Távoli területeken a mobilhálózat akadozhat."
+  },
+  {
+   "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
+   "supports": "Az NWR szállásain nem garantált az üzemanyag-ellátás, tervezzen tankolást Etosha előtt. Az esős évszakban (januártól áprilisig) áradás van az etoshai síkság és az angolai, illetve zambiai határ között. Kerülje a települések közötti vezetést sötétben. Leszállás után közvetlenül ne vezessen nagy távolságot bérautóval. Északi nemzeti parkba lépve érdeklődjön az orvvadászat elleni egységekről és a lezárt utakról. Malária: Etoshában és Kunene nagy részén szeptembertől májusig magas, júniustól augusztusig közepes a szezonális kockázat, 2025-ben és 2026-ban meredeken nőtt az esetszám északon. A déli fél, Windhoekkel, a Namib-sivataggal és a parttal együtt, maláriamentes."
+  },
+  {
+   "label": "France Diplomatie · Namibie: conseils aux voyageurs, sécurité",
+   "supports": "Az utakra tévedő állatok miatt határozottan ellenzi az éjszakai vezetést („Il est fortement déconseillé de conduire la nuit”). Aszfaltról letérve 4x4-es járművet és tompított fényszórót javasol. Murván (C kategóriájú és alacsonyabb besorolású utak) ne lépje túl a 80 km/h-t, amelyet sok kölcsönző előír."
+  },
+  {
+   "label": "Discover Airlines sajtóoldala · Discover Airlines expands Munich-Windhoek service (2026. június 23.)",
+   "supports": "Frankfurtból naponta indul járat Windhoekbe. München–Windhoek 2025 tavasza óta hetente háromszor, 2027 áprilisától egész évben hetente ötször (hétfő, szerda, csütörtök, péntek, vasárnap). Az Edelweiss a nyári hónapokban közvetlenül repül Zürichből."
+  },
+  {
+   "label": "Edelweiss sajtóoldala · 2027-es nyári menetrend (2026. október)",
+   "supports": "A Zürich–Windhoek szezon 2027 márciusának közepén kezdődik. 2027 júliusától októberig hetente három járat."
+  },
+  {
+   "label": "Desert Quiver Camp · Kezdőlap",
+   "supports": "„Mindössze 5 km-re Sossusvlei bejárati kapujától.”"
+  }
+ ],
+ "airport": {
+  "name": "Hosea Kutako nemzetközi repülőtér"
+ },
+ "photos": {
+  "namibia-trip-cost-1": {
+   "alt": "Narancssárga dűnék emelkednek a világos agyagsíkság fölé Sossusvleiben, kék ég alatt",
+   "caption": "A Sossusvlei-síkság körüli dűnék, amelyek a 2x4-es parkolóból koncessziós transzferrel érhetők el"
+  },
+  "namibia-trip-cost-6": {
+   "alt": "Fehér dupla kabinos Toyota Hilux két összecsukott tetősátorral pálmafák alatt Tsumebben",
+   "caption": "Hilux két tetősátorral Tsumebben, egy kempingfelszereléses 4x4 példája"
+  },
+  "namibia-trip-cost-7": {
+   "alt": "Nádfalú árnyékos beálló napenergiás vízmelegítővel egy parkoló autó mellett a sesriemi Sossus Oasis Camp homokos helyén, hegyekkel a horizonton",
+   "caption": "Kempinghely a sesriemi Sossus Oasis Campben. A kempingezés a legolcsóbb szállás a dűnék közelében"
+  },
+  "namibia-trip-cost-4": {
+   "alt": "Poharakkal terített éttermi asztal az ablak mellett, napnyugta a tenger és a swakopmundi móló fölött",
+   "caption": "Tengerparti vacsora a swakopmundi mólónál"
+  },
+  "namibia-trip-cost-5": {
+   "alt": "Teveakáciák és fából készült jelzőtáblák a homokban a sossusvlei-i út végén",
+   "caption": "Árnyékot adó fák az út végén Sossusvleiben"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}

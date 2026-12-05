@@ -1,0 +1,359 @@
+{
+ "lang": "fi",
+ "source": "namibia-trip-cost",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Mitä kymmenen päivää Namibiassa maksaa?",
+ "province": "Namibia",
+ "title": "Namibian matkan kokonaishinta kahdelle: kymmenen päivää vuokra-autolla",
+ "description": "Kolme budjettia kymmenen päivän autoreitille kahdelle samassa huoneessa: Sossusvlei, Swakopmund, Etosha, yöt, ruoka, auto, polttoaine, puistot, retket, viisumit ja lento.",
+ "searchIntent": "Paljonko kymmenen päivää Namibiassa maksaa kahdelta? Sossusvlein, Swakopmundin ja Etoshan autoreitin kokonaiskulut säästö-, keski- ja mukavuustasolla, mukana autonvuokra, puistomaksut ja lento Frankfurtista.",
+ "intro": "Budjetit on laskettu yhdelle tietylle matkalle, kymmenen päivän autoreitille Windhoekista kahdelle samassa huoneessa yöpyvälle vuoden 2027 kuivalla kaudella. Reitillä yövytään kerran pääkaupungissa, kahdesti Sossusvlein dyynien luona, kahdesti Swakopmundissa, kolmesti Etoshassa ja viimeinen yö Windhoekissa. Kaikilla tasoilla lasketaan mukaan jokainen yö ja ateria, vuokra-auto polttoaineineen, puistomaksut, Deadvlein kuljetus, reitin suosittelemat retket, viisumit, SIM-kortti kummallekin ja 10 % juomiin, juomarahoihin ja pieniin lisäkuluihin. Vain lento Namibiaan on omalla rivillään. Hinnat ovat Namibian dollareina (NAD). Niiden kurssi on sidottu Etelä-Afrikan randiin (ZAR), joka käy maksuvälineenä samalla arvolla.",
+ "answer": "**Kymmenen päivää ja yhdeksän yötä** kaksi samassa huoneessa yöpyvää maksaa noin **38 450 NAD henkeä kohti säästötasolla, 54 000 NAD keskitasolla tai 71 000 NAD mukavuustasolla**. Keskihintainen matka kahdelle maksaa noin **108 000 NAD**. Hintaan sisältyvät huoneet, kaikki ateriat, Hosea Kutakon lentoasemalta noudettava ja sinne palautettava vuokra-auto polttoaineineen, puistomaksut (**280 NAD aikuiselta** ja 60 NAD autolta sekä Sossusvleissa että Etoshassa), Deadvlein kuljetus, aavikkoretki, Etoshan yösafari, useimmilla muilla kuin afrikkalaisilla passeilla **1 600 NAD:n** viisumi kummallekin, SIM-kortti kummallekin ja 10 % juomiin ja juomarahoihin. Meno-paluulento Frankfurtista lisää noin 32 000 NAD henkeä kohti. Varaa ensin vuokra-auto ja Etoshan leirit, heinä–lokakuulle kuukausia etukäteen. Katso [Namibia 10 päivässä](namibia/namibia-10-days).",
+ "duration": "10 päivää ja yhdeksän yötä",
+ "base": "Windhoek, Sesriem, Swakopmund, Okaukuejo ja Namutoni",
+ "season": "Heinä–lokakuu 2027, kuiva sesonkikausi. Tammi–kesäkuu on edullisempi",
+ "stayText": "Vertaile budjetin viiden pysähdyksen majoituksia: {places}.",
+ "keywords": [
+  "Namibian matkan hinta",
+  "Namibian 10 päivän budjetti",
+  "paljonko autoreissu Namibiassa maksaa"
+ ],
+ "sections": [
+  {
+   "title": "Kymmenen päivän kokonaishinnat",
+   "paragraphs": [
+    "| Taso | Henkeä kohti (NAD) | Kahdelta (NAD) |\n|---|---:|---:|\n| Säästö | 38 450 | 76 900 |\n| Keskitaso | 54 000 | 108 000 |\n| Mukavuus | 71 000 | 142 000 |",
+    "Laskelmassa kaksi aikuista jakaa huoneen yhdeksän yön ajan [kymmenen päivän reitillä](namibia/namibia-10-days): Windhoek, Sesriem Sossusvlein portilla, Swakopmund, Okaukuejo ja Namutoni Etoshassa ja uudelleen Windhoek ennen lentoa päivänä 10. Hinnat ovat heinä–lokakuulta 2027, kuivalta sesonkikaudelta. Reitti, ajomatkat ja retket ovat kaikilla tasoilla samat. Vain huoneet, auto ja ravintolat vaihtuvat. Kahden hengen summat on pyöristetty lähimpään 100 NAD:iin, ja henkeä kohti laskettu hinta on puolet kahden hengen hinnasta.",
+    "| Kahdelta (NAD) | Säästö | Keskitaso | Mukavuus |\n|---|---:|---:|---:|\n| Majoitus · yhdeksän yötä | 31 040 | 51 356 | 72 846 |\n| Ruoka · lounaat ja illalliset | 7 464 | 10 168 | 12 488 |\n| Liikkuminen · auto, polttoaine ja Windhoekin taksit | 22 440 | 27 700 | 32 200 |\n| Puistot, kuljetus ja retket | 5 460 | 5 460 | 7 740 |\n| Viisumit ja SIM-kortit | 3 518 | 3 518 | 3 798 |\n| 10 % juomiin, juomarahoihin ja lisäkuluihin | 6 992 | 9 820 | 12 907 |\n| **Yhteensä** | **76 914** | **108 022** | **141 979** |",
+    "Päivää kohti se tekee noin 3 800 NAD henkeä kohti säästötasolla, 5 400 NAD keskitasolla ja 7 100 NAD mukavuustasolla. Alla näet, mistä kukin summa muodostuu."
+   ]
+  },
+  {
+   "title": "Majoitus: yksi vaihtoehto per pysähdys kullakin tasolla",
+   "paragraphs": [
+    "| Yöltä kahdelle, heinä–lokakuu 2027 (NAD) | Säästö | Keskitaso | Mukavuus |\n|---|---:|---:|---:|\n| Windhoek, 2 yötä · pari- tai erillisvuoteet, aamiainen | alkaen 1 460 | 5 616 | 7 183 |\n| Sesriem, 2 yötä · huone tai mökki, illallinen ja aamiainen | 4 770 | 7 810 | 14 000 |\n| Swakopmund, 2 yötä · mökki, huone erillisvuotein tai sviitti, aamiainen | 2 220 | 4 212 | 5 600 |\n| Okaukuejo, 2 yötä · parivuoteellinen huone, perusmökki tai mökki juomapaikalla, aamiainen | 4 760 | 5 360 | 6 960 |\n| Namutoni, 1 yö · parivuoteellinen huone tai perusmökki, aamiainen | 4 620 | 5 360 | 5 360 |\n| **Yhdeksän yötä kahdelle** | **31 040** | **51 356** | **72 846** |",
+    "Keskihintaiset vaihtoehdot ovat reitin hotellit. **Hotel Heinitzburg**, 22 Heinitzburg Street, Windhoek, veloittaa Twin Standard Deluxe -huoneesta kahdelle aamiaisineen 5 616 NAD yöltä vuoden 2027 hinnaston mukaan. **Sossusvlei Lodge** Sesriemin puistoportin vieressä veloittaa 1. heinäkuuta – 30. marraskuuta 2027 illallisesta, majoituksesta ja aamiaisesta 3 905 NAD henkeä kohti kahden jakaessa huoneen, eli 7 810 NAD kahdelta. **The Delight Swakopmund** ilmoittaa erillisvuoteellisen huoneen aamiaisineen hinnaksi 2 106 NAD henkeä kohti kahden jakaessa huoneen. Gondwana ei kerro hintakautta, joten varmista hinta omille päivillesi. Etoshassa Namibia Wildlife Resorts (NWR) veloittaa aamiaisellisesta mökistä **Okaukuejossa** ja **Namutonissa** 2 680 NAD henkeä kohti kahden jakaessa mökin heinä–lokakuussa 2027.",
+    "Säästötasolla **Hotel Uhland**, 147 Dr Kenneth David Kaunda Street, Windhoek, ilmoittaa parivuoteellisen huoneen alkaen 1 460 NAD kahdelta aamiaisineen. Tämä on alin julkaistu hinta. Heinä–lokakuu voi olla kalliimpi. **Desert Quiver Camp** 5 km:n päässä Sesriemin portista maksaa 2 385 NAD henkeä kohti kahden jakaessa huoneen. Illallinen ja aamiainen syödään Sossusvlei Lodgessa. **Alte Brücke**, Strand Street South, Swakopmund, veloittaa yhden makuuhuoneen mökistä kahdelle aamiaisineen 2 220 NAD vuonna 2027. NWR:n parivuoteellinen huone maksaa 2 380 NAD henkeä kohti Okaukuejossa ja 2 310 NAD Namutonissa.",
+    "Mukavuustasolla yövyt Heinitzburgin Double Superior Deluxe -huoneessa (7 182,78 NAD kahdelta), kaksi yötä puiston sisällä NWR:n **Sossus Dune Lodgessa**, jonka vieraat pääsevät savitasangoille ennen auringonnousua (7 000 NAD henkeä kohti kahden jakaessa huoneen illallisineen ja aamiaisineen), sviitissä **Swakopmund Guesthousessa**, 35 Hendrik Witbooi Street (2 800 NAD henkeä kohti aamiaisineen vuonna 2027), ja mökissä Okaukuejon juomapaikalla (3 480 NAD henkeä kohti). Namutonin perusmökki on sama keski- ja mukavuustasoilla. [Majoitusoppaassa](namibia/where-to-stay-namibia) on muita vaihtoehtoja jokaiselle pysähdykselle."
+   ]
+  },
+  {
+   "title": "Reitin lounaat ja illalliset",
+   "paragraphs": [
+    "Aamiainen sisältyy majoitukseen kaikkialla, Sesriemissä myös illallinen. Päivänä 10 syöt vain aamiaisen ennen lentoa. Muut ateriat on hinnoiteltu kunkin päivän kohteen ruokalistoilta. Päivänä 4 pohjoiseen ajaessasi ja päivien 6, 8 ja 9 pitkillä ajomatkoilla syöt lounaspaketin. Joe’s Beerhousen ja The Tugin illallisiin on laskettu olut. Muut juomat tulevat 10 %:n varauksesta.",
+    "| Henkeä kohti (NAD) | Säästö | Keskitaso | Mukavuus |\n|---|---:|---:|---:|\n| Windhoek · 1 lounas, 2 illallista | 504 | 1 188 | 1 892 |\n| Sesriem · 2 lounasta, 1 lounaspaketti | 730 | 730 | 865 |\n| Swakopmund · 1 lounas, 2 illallista | 583 | 1 216 | 1 387 |\n| Etosha ja matka pohjoiseen · 4 lounasta, 3 illallista | 1 915 | 1 950 | 2 100 |\n| **Kymmenen päivää henkeä kohti** | **3 732** | **5 084** | **6 244** |",
+    "**Windhoek.** Joe’s Beerhousessa osoitteessa 160 Nelson Mandela Avenue Kapana & Pap ja Classic Burger maksavat 135 NAD, riistan selkäfileepihvi 289 NAD ja iso Hansa-hanaolut 33 NAD. Lounas päivänä 1 on kaikilla tasoilla siellä: hampurilainen tai kapana Hansa-oluen kanssa (168 NAD) tai mukavuustasolla riistan selkäfilee (322 NAD). Kahdelle illalliselle palaat säästötasolla Joe’siin syömään kapanaa ja juomaan Hansan (168 NAD). Keskitasolla syöt oryksin selkäfileetä Hotel Heinitzburgin Leo’s at the Castlessa (510 NAD). Mukavuustasolla tilaat lisäksi Leon hyppyantilooppicarpaccion (275 NAD), jolloin hinta on 785 NAD henkeä kohti.",
+    "**Sesriem.** Sossusvlei Lodgen vuoden 2027 ateriahinnoilla lounas maksaa 290 NAD ja lounaspaketti 150 NAD. Syöt majapaikassa päivinä 2 ja 3 ja otat paketin päivälle 4, kun ajat pohjoiseen. Mukavuustasolla maksat NWR:n hinnat Sossus Dune Lodgessa, 300 NAD lounaasta ja 265 NAD lounaspaketista.",
+    "**Swakopmund.** Illalliset ovat päivänä 4 Kücki’s Pubissa, 22 Tobias Hainyeko Street, ja päivänä 5 laiturin The Tugissa. Säästötasolla valitset Kücki’sin hampurilaisen (163 NAD) ja sitten kummeliturskan (235 NAD) ja Windhoek Lagerin (30 NAD). Keskitasolla syöt Kücki’sin Atlantin merianturaa (322 NAD) ja seuraavana iltana kuusi Walvis Bayn osteria (270 NAD), Luurankorannikon kabeljouta (395 NAD) ja 500 ml Hansa-hanaolutta (40 NAD) The Tugissa. Mukavuustasolla tilaat Kücki’sin naudan sisäfileen (387 NAD) ja valkosipulietanoita (121 NAD), sitten osterit, kingklipiä (375 NAD) ja Hansan. Päivänä 5 Living Desert -retken jälkeen syöt lounaan Hotel Schweizerhausin Café Antonissa, 1 Bismarck Street. Kummeliturska (155 NAD) säästö- ja keskitasolla tai leike (160 NAD) mukavuustasolla, ja cappuccino (34 NAD) kahdella ylemmällä tasolla.",
+    "**Etosha ja matka pohjoiseen.** Päivänä 6 ajat 515 km Okaukuejoon, joten lounaaksi on kaksi puolikasta munasalaattisämpylää Café Antonista, joka avaa klo 07.30 (35 NAD kappale). NWR:n leireissä lounas maksaa 300 NAD, kiinteä illallismenu 350 NAD, braai 400 NAD ja lounaspaketti 265 NAD. Kaikki ottavat lounaspaketit päivinä 8 ja 9. Päivänä 7 säästötasolla syödään lounaspaketti ja muilla tasoilla leirin ravintolassa. Säästö- ja keskitasolla syödään kiinteä menu kaikkina kolmena Etoshan iltana, mukavuustasolla braai."
+   ]
+  },
+  {
+   "title": "Liikkuminen vuokra-autolla ja polttoainekulut",
+   "paragraphs": [
+    "Nouda vuokra-auto saapuessasi Hosea Kutakon lentoasemalta ja palauta se sinne ennen kotilentoa. Ensimmäisenä päivänä ajat vain 45 km Windhoekiin, noin 40 minuuttia B6-tietä pitkin valoisaan aikaan. Jos lentosi laskeutuu pimeän tultua, käytä hotellisi lentoasemakuljetusta ja nouda auto Windhoekista seuraavana aamuna. Britannia, Kanada ja Saksa kehottavat välttämään ajamista taajamien ulkopuolella pimeän tultua. Ranska kehottaa välttämään kaikkea yöajoa. Namibia2Go luovuttaa autonsa lentoasemalla. Sovi muissa vuokraamoissa luovutuksesta lentoasemalla varauksen yhteydessä. Vaihtoehtoinen Asco Car Hire tarjoaa asiakkailleen maksuttoman kuljetuksen lentoaseman ja Windhoekin toimipisteen välillä.",
+    "Vuokra-aikaa kertyy kymmenen päivää päivästä 1 päivään 10. Windhoekissa toimiva Namib Trails 4x4 veloittaa 7–14 päiväksi vuokratusta Toyota Hilux Double Cab 4x4:stä sesonkiaikaan 2 270 NAD päivässä ja hiljaisena kautena 2 070 NAD. Hintaan sisältyvät vakuutus ja rajattomat kilometrit, ja tavallinen omavastuu on 30 000 NAD. Keskitasolla käytät tätä Hiluxia (22 700 NAD). Mukavuustasolla lisäät Namib Trailsin omavastuun poistavan vakuutuksen 450 NAD päivässä (27 200 NAD). Säästötasolla Namibia2Gon Toyota Corolla Cross 2x4 maksaa 1 950 NAD päivässä 1. heinäkuuta – 31. lokakuuta 2027 ja 1 560 NAD marras–kesäkuussa. Omavastuun poisto sisältyy hintaan (19 500 NAD). Auto riittää kierrokseen kuivina kuukausina, vaikka Ranskan matkustusohjeet suosittelevat 4x4-autoa aina asfaltilta poistuttaessa.",
+    "Windhoekista alkava ja sinne palaava kierros on noin 1 900 km, dyyni- ja safariajojen kanssa noin 2 100 km ja kaksi lentoasemaosuutta mukaan lukien noin 2 200 km. Namib Trails ilmoittaa Hiluxin kulutukseksi 7,3 litraa / 100 km, joten dieseliä tarvitaan noin 160 litraa. Hinta on noin 5 000 NAD noin 31 NAD:n litrahinnalla, joka vastaa Walvis Bayn marraskuun 2026 hintaa 30,86 NAD pienellä sisämaan lisällä. Namibia2Go ilmoittaa Corolla Cross -hybridille kulutukseksi noin 4,3 litraa / 100 km, joten bensiiniä kuluu noin 95 litraa. Hinta on noin 2 700 NAD noin 29 NAD:n litrahinnalla (Walvis Bayssa 28,58 NAD). Voit saada myös 1,8-litraisen bensiiniversion, joka kuluttaa enemmän ja jonka kulutusta ei ole julkaistu. Erotus mahtuu 10 %:n varaukseen.",
+    "Säästötasolla lasketaan lisäksi neljä taksimatkaa Windhoekissa Joe’s Beerhouseen ja takaisin kahdelle illalliselle. Hotellin varaama taksi maksaa noin 60 NAD matkalta, kun maksat kaikki neljä paikkaa lehdistön ilmoittamalla säännellyllä 15 NAD:n paikkahinnalla. Yhteensä 240 NAD. Keski- ja mukavuustasolla syöt illallisen hotellilla."
+   ]
+  },
+  {
+   "title": "Puistomaksut, Deadvlein kuljetus ja retket",
+   "paragraphs": [
+    "| Kahdelta (NAD) | Säästö | Keskitaso | Mukavuus |\n|---|---:|---:|---:|\n| Puistomaksut, Namib-Naukluft ja Etosha | 1 240 | 1 240 | 1 240 |\n| Deadvlein kuljetus | noin 520 | noin 520 | – |\n| Sossus Dune Lodgen opastettu ajoretki savitasangolle | – | – | 1 500 |\n| Living Desert -retki, Swakopmund | 2 200 | 2 200 | 2 200 |\n| Etoshan yösafari | 1 500 | 1 500 | 1 500 |\n| Etoshan opastettu aamusafari | – | – | 1 300 |\n| **Yhteensä** | **5 460** | **5 460** | **7 740** |",
+    "Molemmat puistot veloittavat saapuessa saman maksun: 280 NAD jokaiselta 16 vuotta täyttäneeltä eteläisen Afrikan kehitysyhteisön (SADC) ulkopuolelta tulevalta ja 60 NAD enintään kymmenpaikkaiselta autolta. Kaksi aikuista ja heidän autonsa maksavat siis 620 NAD sekä Sesriemissä että Etoshassa. Budjetissa on yksi maksu puistoa kohti, koska reitillä käydään kummassakin kerran. Virallinen säädöstiedote ei kerro, maksetaanko useammasta yöstä puiston sisällä kerran vai päiväkohtaisesti (Gondwana kertoo maksun olevan päiväkohtainen). Varaa siis 620 NAD kahdelle ja autolle jokaiselta lisäpäivältä, enintään 1 860 NAD Etoshan kolmelta yöltä ja mukavuustasolla vielä 1 240 NAD kahdelta yöltä Sossusvlein portin sisäpuolella.",
+    "Yksityisautolla ei ole saanut ajaa Sossusvlein asfalttitien päässä olevaa 2x4-pysäköintialuetta pidemmälle 1. toukokuuta 2026 alkaen. Huhtikuussa 2026 Namibian.org ilmoitti toimiluvallisen Deadvlein kuljetuksen hinnaksi 260 NAD henkeä kohti. NWR ilmoittaa oman kuljetuksensa hinnaksi Sesriemissä leiriytyville 180 NAD. Mukavuustasolla sen korvaa Sossus Dune Lodgen opastettu ajoretki savitasangolle (750 NAD henkeä kohti). Living Desert -retki Swakopmundista maksaa 1 100 NAD henkeä kohti vuonna 2027. NWR:n opastetut ajoretket Etoshassa maksavat 750 NAD henkeä kohti yöllä ja 650 NAD aamulla."
+   ]
+  },
+  {
+   "title": "Viisumit, SIM-kortit ja 10 %:n varaus",
+   "paragraphs": [
+    "Useimmat vierailijat tarvitsevat viisumin. Osta se verkosta ennen matkaa tai Hosea Kutakon lentoaseman tiskiltä, jos passisi on saapuessa viisumiin oikeuttavien passien listalla. Useimmilla muilla kuin afrikkalaisilla passeilla hinta on 1 600 NAD aikuiselta ja 11 vuotta täyttäneeltä lapselta eli 3 200 NAD kahdelta. [Maahantulo-opas](namibia/entry-namibia) luettelee passit, joilla viisumia ei tarvita. Syyskuussa 2025 hallitus hyväksyi tiskihakemuksille maksun 2 000 NAD alkaen päivämäärästä, jota ei ole vielä julkaistu virallisessa säädöstiedotteessa. Hae siis verkossa.",
+    "MTC:n 10 GB:n datapaketti on voimassa 30 päivää ja maksaa 159 NAD. Säästö- ja keskitasolla saat yhden kummallekin (318 NAD), mukavuustasolla 20 GB:n paketin hintaan 299 NAD kummallekin (598 NAD). Kanada varoittaa, että yhteys voi olla epäluotettava syrjäseuduilla, joten lataa kartat offline-käyttöön.",
+    "10 %:n varaus kattaa juomat leireissä ja majapaikoissa, kahvin ja välipalat matkalla sekä juomarahat. Se on kahdelta noin 7 000 NAD säästötasolla, 9 800 NAD keskitasolla ja 12 900 NAD mukavuustasolla. [Rahaoppaassa](namibia/money-namibia) kerrotaan tavallisista juomarahoista, kuten 300 NAD päivässä majapaikan safarioppaalle."
+   ]
+  },
+  {
+   "title": "Yksi päivä keskitasolla, päivä 7 Etoshassa",
+   "paragraphs": [
+    "| Päivä 7 Okaukuejossa, kahdelta (NAD) | |\n|---|---:|\n| Perusmökki aamiaisineen, 2 × 2 680 NAD | 5 360 |\n| Lounas leirin ravintolassa, 2 × 300 NAD | 600 |\n| NWR:n kiinteä illallismenu, 2 × 350 NAD | 700 |\n| Yösafari, 2 × 750 NAD | 1 500 |\n| Hilux, yksi päivä | 2 270 |\n| Diesel noin 120 km:n safariajoon | noin 300 |\n| **Päivä kahdelta** | **noin 10 700** |",
+    "Päivä puistossa on matkan kalliimpia, koska yösafari tulee huoneen hinnan päälle. Ajopäivät ovat muuten edullisempia, mutta dieseliä kuluu enemmän. Swakopmundin ja Okaukuejon välisellä 515 km:n matkalla sitä kuluu noin 1 200 NAD:n edestä."
+   ]
+  },
+  {
+   "title": "Lento Frankfurtista ja kokonaishinnat euroina",
+   "paragraphs": [
+    "South African Airways mainosti meno-paluulippua turistiluokassa Frankfurtista Windhoekiin Johannesburgin kautta alkaen 1 693 EUR (noin 32 000 NAD) matkoille 28. kesäkuuta – 28. heinäkuuta 2027 näiden budjettien kauden alussa ja 1 795 EUR (noin 34 000 NAD) toukokuulle 2027. Discover Airlines lentää suoraan Windhoekiin Frankfurtista päivittäin ja Münchenistä kolmesti viikossa (viidesti huhtikuusta 2027). Edelweiss lentää Zürichistä maaliskuun 2027 puolivälistä alkaen ja heinä–lokakuussa kolmesti viikossa. Condor lentää suoraan Frankfurtista kolmesti viikossa kesäkuun 2027 lopusta alkaen, menolennot tiistaisin, torstaisin ja lauantaisin ja paluulennot seuraavana päivänä. Näiden yhtiöiden hintoja ei ole laskettu mukaan. Heinäkuun hinnalla kymmenen päivää maksaa noin 70 450 NAD henkeä kohti säästötasolla, 86 000 NAD keskitasolla ja 103 000 NAD mukavuustasolla.",
+    "Euroopan keskuspankin 1. joulukuuta 2026 julkaiseman kurssin mukaan euro vastasi 18,9137 ZAR:ia (Namibian dollarin kurssi on sidottu randiin yksi yhteen). Sillä kurssilla keskihintaisen matkan paikan päällä maksettava hinta, 54 000 NAD henkeä kohti, on noin 2 850 EUR."
+   ]
+  },
+  {
+   "title": "Matkalle tammi–kesäkuussa",
+   "paragraphs": [
+    "Sama matka maksaa vähemmän heinä–lokakuun ulkopuolella. NWR:n mökkien hinnat laskevat marras–kesäkuuksi Okaukuejossa 2 210 NAD:iin ja Namutonissa 2 160 NAD:iin henkeä kohti. Sossusvlei Lodgen hinta laskee 2 905 NAD:iin henkeä kohti tammi–kesäkuussa ja joulukuussa 2027 (paitsi 24., 25. ja 31. joulukuuta). Silloin keskihintaisen majoituksen hinta laskee noin 51 400 NAD:sta 44 400 NAD:iin kahdelta. Namib Trailsin hiljaisen kauden hinta 2 070 NAD päivässä säästää kymmenen päivän vuokrauksessa vielä 2 000 NAD. Vuokraamo ilmoittaa hintakauden jokaisen varauksen yhteydessä. Kun 10 %:n varaus lasketaan mukaan, matka maksaa keskitasolla noin 98 200 NAD kahdelta, eli 49 100 NAD henkeä kohti.",
+    "Vastapainona on sää. Suurin osa sateista tulee joulukuusta huhtikuuhun, jolloin soratiet voivat muuttua liukkaiksi. Kun vettä on kaikkialla, Etoshan eläimillä on vähemmän syytä tulla juomapaikoille, kuten [Etoshan oppaassa](namibia/etosha) kerrotaan. Touko- ja kesäkuussa saat edullisempia hintoja kuivalla kaudella."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mitä kymmenen päivää Namibiassa maksaa päivää kohti?",
+   "a": "Noin 3 800 NAD henkeä kohti päivässä säästötasolla, 5 400 NAD keskitasolla ja 7 100 NAD mukavuustasolla, kun kaksi jakaa huoneen. Hinta sisältää kaikki kulut paikan päällä. Lento maksetaan lisäksi."
+  },
+  {
+   "q": "Mikä on suurin kuluerä?",
+   "a": "Huoneet vievät kullakin tasolla lähes puolet budjetista. Seuraavaksi suurin kulu on vuokra-auto: Namib Trailsin Hilux maksaa sesonkiaikaan 2 270 NAD päivässä eli 22 700 NAD kymmeneltä päivältä, kun auto noudetaan lentoasemalta ja palautetaan sinne."
+  },
+  {
+   "q": "Veloitetaanko puistomaksu joka päivä?",
+   "a": "Virallinen säädöstiedote määrittelee sen sisäänpääsymaksuksi eikä kerro, maksetaanko useamman yön oleskelusta kerran vai päivittäin. Gondwana ilmoittaa päiväkohtaisen maksun. Se on 280 NAD SADC:n ulkopuolelta tulevalta aikuiselta ja 60 NAD autolta. Budjetissa maksu on laskettu kerran Sossusvleissa ja kerran Etoshassa. Jos porteilla veloitetaan päiväkohtaisesti, lisää kahdelta ja autolta 620 NAD jokaiselta lisäpäivältä, enintään 1 860 NAD kolmelta Etoshan yöltä."
+  },
+  {
+   "q": "Voiko säästömatkan tehdä vielä edullisemmin?",
+   "a": "Kyllä, leiriytymällä. NWR:n Sesriem Campsite maksaa 670 NAD henkeä kohti ja Okaukuejon leirintäalue 560 NAD heinä–lokakuussa. Namib Trailsin leirivarusteinen Hilux maksaa 2 370 NAD päivässä yhdelle tai kahdelle. Ateriakulut riippuvat siitä, mitä teet ruoaksi."
+  },
+  {
+   "q": "Sisältyykö lento kokonaishintaan?",
+   "a": "Ei. South African Airways mainosti Frankfurt–Windhoek-meno-paluuta alkaen 1 693 EUR (noin 32 000 NAD henkeä kohti) kesäkuun lopusta heinäkuun 2027 loppuun. Lennon kanssa keskihintainen matka maksaa noin 86 000 NAD henkeä kohti."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Windhoek",
+   "note": "Yöt 1 ja 9: säästötasolla Hotel Uhland, keski- ja mukavuustasolla Hotel Heinitzburg."
+  },
+  {
+   "name": "Sesriem",
+   "note": "Yöt 2–3 Sossusvlein portilla: Desert Quiver Camp, Sossusvlei Lodge tai NWR:n Sossus Dune Lodge puiston sisällä."
+  },
+  {
+   "name": "Swakopmund",
+   "note": "Yöt 4–5 lähellä rantaa: Alte Brücke, The Delight tai sviitti Swakopmund Guesthousessa."
+  },
+  {
+   "name": "Okaukuejo",
+   "note": "Yöt 6–7 NWR:n leirissä valaistun juomapaikan vieressä: parivuoteellinen huone, perusmökki tai mökki juomapaikalla."
+  },
+  {
+   "name": "Namutoni",
+   "note": "Yö 8 NWR:n leirissä vanhalla linnoituksella Etoshan itäosassa: parivuoteellinen huone tai perusmökki."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hotel Heinitzburg · Hinnat",
+   "supports": "Huone ja aamiainen yöltä: Twin Standard Deluxe 5 616,00 NAD ja Double Superior Deluxe 7 182,78 NAD (1. tammikuuta – 31. joulukuuta 2027)."
+  },
+  {
+   "label": "Hotel Uhland",
+   "supports": "147 Dr Kenneth David Kaunda Street, Windhoek. Parivuoteellinen huone aamiaisbuffetteineen alkaen 1 460 NAD kahdelta."
+  },
+  {
+   "label": "Desert Quiver Camp · Hinnat",
+   "supports": "Vuoden 2027 sesonkiaika (1. heinäkuuta – 30. marraskuuta): 2 385 NAD henkeä kohti kahden jakaessa huoneen, yöpyminen sekä illallinen ja aamiainen Sossusvlei Lodgessa. Sossusvlei Lodgen ateriat vuonna 2027: aamiainen 200 NAD, lounas 290 NAD, illallinen 460 NAD ja lounaspaketti 150 NAD. Namib-Naukluftin kansallispuiston sisäänkäynniltä 4 km (hintasivun alatunniste)."
+  },
+  {
+   "label": "Sossusvlei Lodge · Hinnat",
+   "supports": "Perusmajoitus illallisen ja aamiaisen kanssa vuonna 2027 kahden jakaessa huoneen: 3 905 NAD henkeä kohti 1. heinäkuuta – 30. marraskuuta ja 24., 25. ja 31. joulukuuta, ja 2 905 NAD 1. tammikuuta – 30. kesäkuuta ja 1.–30. joulukuuta, paitsi 24., 25. ja 31. joulukuuta."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Sossus Dune Lodge",
+   "supports": "Namib-Naukluftin kansallispuiston sisällä. Vieraat pääsevät Sossusvleihin ennen auringonnousua ja voivat viipyä auringonlaskun jälkeenkin."
+  },
+  {
+   "label": "Alte Brücke · Listahinnat 2027",
+   "supports": "Erf 447, Strand Street South, Swakopmund. Yhden makuuhuoneen luksusmökki kahdelle aamiaisineen 2 220 NAD mökiltä yöltä 3. tammikuuta – 18. joulukuuta 2027."
+  },
+  {
+   "label": "Gondwana Collection · The Delight Swakopmund",
+   "supports": "Theo Ben Gurirab Avenuen ja Nathaniel Maxuilili Streetin kulmassa. 54 huonetta, lyhyt kävelymatka Molelle ja turvallinen pysäköinti. Kahden erillisen vuoteen huone aamiaisineen maksaa 2 106 NAD henkeä kohti kahden jakaessa huoneen."
+  },
+  {
+   "label": "Swakopmund Guesthouse · Listahinnat 2027",
+   "supports": "Yöpyminen ja aamiainen henkeä kohti kahden jakaessa huoneen vuonna 2027: perushuone 1 900 NAD, luksushuone 2 100 NAD ja sviitti 2 800 NAD."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Listahinnat 1. marraskuuta 2026 – 31. lokakuuta 2027",
+   "supports": "Henkeä kohti aamiaisineen kahden jakaessa majoituksen: Okaukuejon parivuoteellinen huone 1 900/2 380 NAD, perusmökki 2 210/2 680 NAD ja mökki juomapaikalla 2 380/3 480 NAD. Namutonin parivuoteellinen huone 1 840/2 310 NAD ja perusmökki 2 160/2 680 NAD (marras–kesäkuu / heinä–lokakuu). Sossus Dune Lodge 4 030/7 000 NAD illallisineen ja aamiaisineen sekä opastettu ajoretki 750 NAD. Sesriem Campsite 670 NAD henkeä kohti. Okaukuejon leirintäalue 460/560 NAD henkeä kohti. Etoshan opastetut ajoretket 650 NAD ja yösafarit 750 NAD henkeä kohti. Sadekaudella aktiviteetteja ei voi varata etukäteen."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Aterioiden hinnat 2026–2027",
+   "supports": "Etukäteen maksettavat tavalliset ateriat henkeä kohti: aamiainen 200 NAD, lounas 300 NAD, illallinen 350 NAD, braai 400 NAD ja lounaspaketti 265 NAD."
+  },
+  {
+   "label": "Joe’s Beerhouse · Ruokalista",
+   "supports": "160 Nelson Mandela Avenue, Windhoek. Kapana & Pap 135 NAD, Classic Burger 135 NAD, Namibian Bobotie 195 NAD, hyppyantilooppimitaljongit 265 NAD, riistan selkäfilee 289 NAD ja iso Hansa-hanaolut 33 NAD."
+  },
+  {
+   "label": "Hotel Heinitzburg · Leo’s at the Castlen ruokalista",
+   "supports": "Oryksin selkäfilee 510 NAD, hyppyantilooppicarpaccio 275 NAD, tuoreet Walvis Bayn osterit 225 NAD."
+  },
+  {
+   "label": "Kücki’s Pub · Ruokalista",
+   "supports": "22 Tobias Hainyeko Street, Swakopmund, avoinna vuodesta 1981. Atlantin meriantura 322 NAD, Kücki’sin hampurilainen 163 NAD, naudan sisäfilee 387 NAD, valkosipulietanat 121 NAD ja paikallisesti pyydetty kabeljou."
+  },
+  {
+   "label": "The Tug · Ravintola",
+   "supports": "A. Schad Promenade, Molen Road, Swakopmundin laiturialue. Kalaravintola."
+  },
+  {
+   "label": "The Tug · Ruokalista (19. marraskuuta 2026)",
+   "supports": "Kuusi Walvis Bayn osteria 270 NAD, Luurankorannikon kabeljou 395 NAD, kummeliturska 235 NAD ja kingklip 375 NAD. Maanantaista lauantaihin klo 17.00–22.00, sunnuntaina klo 12.00–22.00."
+  },
+  {
+   "label": "The Tug · Viini- ja juomalista",
+   "supports": "Windhoek Lager 30 NAD, 500 ml Hansa-hanaolutta 40 NAD."
+  },
+  {
+   "label": "Hotel Schweizerhaus · Café Anton",
+   "supports": "Café Anton Hotel Schweizerhausissa, 1 Bismarck Street, Swakopmund. Avoinna päivittäin klo 07.30–18.00. Kakkuja ja leivonnaisia, kuten Schwarzwaldin kakkua, florentiineja ja Bienenstichiä."
+  },
+  {
+   "label": "Hotel Schweizerhaus · Café Antonin ruokalistat",
+   "supports": "Puolikas munasalaattisämpylä 35 NAD, cappuccino 34 NAD. Lounas klo 12.00–14.00, kummeliturska 155 NAD ja leike 160 NAD."
+  },
+  {
+   "label": "Namib Trails 4x4 · Ajoneuvot ja hinnat",
+   "supports": "Toyota Hilux Double Cab 4x4 ilman leirivarusteita, 7–14 päivää: sesonkiaikaan 2 270 NAD päivässä, hiljaisena kautena 2 070 NAD. Leirivarusteinen Hilux yhdelle tai kahdelle maksaa sesonkiaikaan 2 370 NAD päivässä. Vakuutus ja rajattomat kilometrit sisältyvät hintaan. ”Airport Pickup” on ilmoitettu kaikille vuokrauksille. Tavallinen omavastuu 30 000 NAD, omavastuun poisto 450 NAD päivässä. Kulutus 7,3 l / 100 km. Kausien päivämääriä ei ole julkaistu (pyydä tarjous)."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Toyota Corolla Cross 2x4",
+   "supports": "Hiljainen kausi 1. marraskuuta 2026 – 30. kesäkuuta 2027, 1 560 NAD päivässä. Sesonki 1. heinäkuuta – 31. lokakuuta 2027, 1 950 NAD päivässä (1–14 päivää). 1,8-litrainen hybridi tai 1,8-litrainen bensiiniauto. Hybridi kuluttaa noin 4,3 l / 100 km. Omavastuuton vakuutus, rajattomat kilometrit ja kuljetukset lentoaseman toimipisteeseen sisältyvät hintaan. Kuljetus lentoasemalta Windhoekiin, polttoaine ja yhdensuuntaisen vuokrauksen lisämaksut eivät sisälly."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Autonvuokrauksen toimipisteet",
+   "supports": "Windhoek: aloita omatoimiajo Hosea Kutakon kansainväliseltä lentoasemalta tai Windhoekista. Luovutus ja perehdytys kuuluvat palveluun."
+  },
+  {
+   "label": "Asco Car Hire · Palvelut",
+   "supports": "Maksuton lentoasemakuljetus seitsemänä päivänä viikossa toimipisteeseen tai majoituspaikkaasi kaupungissa. Lentotiedot annetaan 7 päivää etukäteen. Ensimmäinen bussi lentoasemalle klo 07.30, viimeinen klo 15.30."
+  },
+  {
+   "label": "Namibia Airports Company · Hosea Kutakon kansainvälinen lentoasema",
+   "supports": "Lentoasema on noin 45 km Windhoekista itään. Lentoasemakuljetuksia ja autonvuokrausta."
+  },
+  {
+   "label": "The Namibian · Holiday fuel budget (26. marraskuuta 2026)",
+   "supports": "Walvis Bayn pumppuhinnat marraskuussa 2026: bensiini 28,58 NAD ja diesel 30,86 NAD litralta."
+  },
+  {
+   "label": "OSRM-autoreititys OpenStreetMap-aineistolla · Windhoekista Sesriemiin",
+   "supports": "Ajomatka noin 340 km. Sama reititin antaa Hosea Kutakon lentoaseman ja Windhoekin välille noin 45 km, Sesriemistä Swakopmundiin noin 345 km, Swakopmundista Okaukuejoon noin 515 km, Okaukuejosta Halalin kautta Namutoniin noin 155 km ja Namutonista Tsumebin kautta Windhoekiin noin 545 km asfalttia."
+  },
+  {
+   "label": "The Brief · Taxi fares to increase from N$13 to N$15 from 18 May (7. toukokuuta 2026)",
+   "supports": "Säännelty taksihinta 15 NAD istumapaikalta 18. toukokuuta 2026 alkaen."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Puistojen pääsy- ja suojelumaksut 1. huhtikuuta 2026 alkaen",
+   "supports": "Etosha ja Namib-Naukluft: SADC:n ulkopuolelta tulevilta 16 vuotta täyttäneiltä ulkomaalaisilta pääsymaksu 140 NAD ja suojelumaksu 140 NAD. 9–15-vuotiaat 180 NAD, enintään 8-vuotiaat maksutta. Auto, jossa on enintään 10 paikkaa, 60 NAD."
+  },
+  {
+   "label": "ATTA · Sossusvlein kuljetukset ja pääsy Deadvleihin (ministeriön tiedote 14. huhtikuuta 2026)",
+   "supports": "Toukokuun 1. päivästä 2026 alkaen vain toimiluvallinen kuljetus (About Adelt Sossusvlei Management) ja majapaikkojen oppaat omine vieraineen saavat ajaa 2x4-pysäköintialuetta pidemmälle. Siitä ei saa ajaa omatoimisesti eteenpäin."
+  },
+  {
+   "label": "Namibian.org · Access to Sossusvlei for self-drivers prohibited",
+   "supports": "Toimiluvallisen kuljetuksen hinnaksi ilmoitettiin 260 NAD henkeä kohti, lapsilta puolet. 2x4-pysäköintialueelta on noin 5 km osittain syvää hiekkaa."
+  },
+  {
+   "label": "Living Desert Tours",
+   "supports": "4–5 tuntia. Nouto Swakopmundin majoituspaikasta klo 08.00 (vähintään kaksi aikuista). Päivittäin paitsi 1. tammikuuta ja 25. joulukuuta. Vuonna 2027 hinta on 1 100 NAD jokaiselta 13 vuotta täyttäneeltä ja 600 NAD enintään 12-vuotiailta. Kameleontteja, käärmeitä, liskoja, skorpioneja ja gekkoja. Retki päättyy dyynille Atlantin ylle."
+  },
+  {
+   "label": "Namibian korkea komissio Lontoossa · Tietolehti viisumivaatimuksista (sisäministeriö 28. toukokuuta 2025)",
+   "supports": "Turistiviisumi saapuessa tai sähköisenä maksaa 1 600 NAD muista kuin Afrikan maista tulevilta aikuisilta ja 11 vuotta täyttäneiltä lapsilta. Brasilia on vapautettu viisumista."
+  },
+  {
+   "label": "New Era · Namibia adds more countries on visa-on-arrival (25. syyskuuta 2025)",
+   "supports": "Hallitus hyväksyi tiskiltä saapumisviisumia hakeville 2 000 NAD:n maksun. Sähköisen viisumin hinta pysyy 1 600 NAD:ssa. Muutos tulee voimaan, kun se julkaistaan virallisessa säädöstiedotteessa."
+  },
+  {
+   "label": "MTC · Prepaid-datapaketit",
+   "supports": "Giga-datapaketit ovat voimassa 30 päivää: 10 GB 159 NAD, 20 GB 299 NAD."
+  },
+  {
+   "label": "South African Airways · Lennot Windhoekiin",
+   "supports": "Frankfurt–Windhoek meno-paluu turistiluokassa alkaen 1 693 EUR, 28. kesäkuuta – 28. heinäkuuta 2027. Hinnat kerätty viimeisten 48 tunnin aikana."
+  },
+  {
+   "label": "South African Airways · Lennot Frankfurtista Windhoekiin",
+   "supports": "Meno-paluu turistiluokassa toukokuulle 2027 alkaen 1 795 EUR. Ilmoitettu Johannesburgista lähtevien lentojen yhteydessä."
+  },
+  {
+   "label": "Euroopan keskuspankki · ZAR-viitekurssi",
+   "supports": "18,9137 ZAR per EUR päivänä 1. joulukuuta 2026. Namibian dollarin kurssi on sidottu randiin yksi yhteen."
+  },
+  {
+   "label": "Namibia Tourism Board · Ilmasto",
+   "supports": "Talvi toukokuusta syyskuuhun. Suurin osa sateista joulukuusta huhtikuuhun. Rannikko on viileä ja enimmäkseen kuiva, ja sumu hälvenee aamupäivän puolivälissä."
+  },
+  {
+   "label": "Condorin lehdistöhuone · Condor returns to Windhoek (24. kesäkuuta 2026)",
+   "supports": "Frankfurt–Windhoek-suorareitti kesän 2027 aikataulussa kolmesti viikossa kesäkuun lopusta alkaen. Lennot Frankfurtista tiistaisin, torstaisin ja lauantaisin, paluut Windhoekista seuraavana päivänä (keskiviikkoisin, perjantaisin ja sunnuntaisin)."
+  },
+  {
+   "label": "Namibian.org (Gondwana Collection) · Namibia raises park fees by 80 to 100 percent",
+   "supports": "Ilmoittaa Etoshan maksuksi eurooppalaisille vierailijoille 1. huhtikuuta 2026 alkaen 280 Namibian dollaria henkeä kohti päivässä. Kahdelta ja autolta 620 NAD."
+  },
+  {
+   "label": "Britannian ulkoministeriö · Namibia: turvallisuus",
+   "supports": "Vältä yöajoa taajamien ulkopuolella, sillä villieläimet ja karja ovat vakava vaara."
+  },
+  {
+   "label": "Kanadan hallitus · Matkustusohjeet Namibiaan",
+   "supports": "Vältä ajamista yöllä taajamien ulkopuolella ja ulkona kävelemistä pimeän tultua. Käytä luotettavan hotellin tai ravintolan valitsemia rekisteröityjä takseja. Älä jätä koskaan henkilökohtaisia tavaroita valvomatta autoon, edes tavaratilaan. Matkapuhelinverkko voi toimia epäluotettavasti syrjäseuduilla."
+  },
+  {
+   "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
+   "supports": "NWR:n majapaikoissa ei ole taattua polttoaineen saantia, joten suunnittele tankkaus ennen Etoshaa. Etoshan suolatasangon sekä Angolan ja Sambian rajojen välillä on sadekaudella tulvia (tammi–huhtikuu). Vältä ajamista pimeällä taajamien välillä. Älä aja pitkiä matkoja vuokra-autolla heti laskeuduttuasi. Kysy pohjoisen kansallispuistoon saapuessasi salametsästyksen vastaisista yksiköistä ja suljetuista teistä. Malarian riski on Etoshassa ja suuressa osassa Kunenea kausittain suuri syyskuusta toukokuuhun ja keskisuuri kesäkuusta elokuuhun. Tapaukset lisääntyivät pohjoisessa jyrkästi vuosina 2025 ja 2026. Eteläpuolisko, Windhoek, Namib ja rannikko mukaan luettuina, on malariavapaa."
+  },
+  {
+   "label": "France Diplomatie · Namibie: conseils aux voyageurs, sécurité",
+   "supports": "Kehottaa painokkaasti välttämään yöajoa (”Il est fortement déconseillé de conduire la nuit”), koska tiellä on eläimiä. Suosittelee lähivaloilla ajettavaa 4x4-autoa aina päällystetyiltä teiltä poistuttaessa. Älä ylitä sorateillä (C-luokan ja sitä alemmat tiet) nopeutta 80 km/h, jonka monet vuokraamot asettavat rajaksi."
+  },
+  {
+   "label": "Discover Airlinesin lehdistöhuone · Discover Airlines expands Munich-Windhoek service (23. kesäkuuta 2026)",
+   "supports": "Lentoja Frankfurtista Windhoekiin päivittäin. München–Windhoek kolmesti viikossa keväästä 2025 ja viidesti viikossa ympäri vuoden huhtikuusta 2027 lähtien (maanantaisin, keskiviikkoisin, torstaisin, perjantaisin ja sunnuntaisin). Edelweiss lentää Zürichistä ilman välilaskua kesäkuukausina."
+  },
+  {
+   "label": "Edelweissin lehdistöhuone · Kesän lentoaikataulu 2027 (lokakuu 2026)",
+   "supports": "Zürich–Windhoek-kausi alkaa maaliskuun puolivälissä 2027. Kolme lentoa viikossa heinä–lokakuussa 2027."
+  },
+  {
+   "label": "Desert Quiver Camp · Etusivu",
+   "supports": "”Vain 5 km Sossusvlein sisäänkäyntiportilta.”"
+  }
+ ],
+ "airport": {
+  "name": "Hosea Kutakon kansainvälinen lentoasema"
+ },
+ "photos": {
+  "namibia-trip-cost-1": {
+   "alt": "Oransseja hiekkadyynejä vaalean savitasangon ja sinisen taivaan välissä Sossusvleissa",
+   "caption": "Sossusvlein savitasankoa ympäröivät dyynit, joille pääsee toimiluvallisella kuljetuksella 2x4-pysäköintialueelta"
+  },
+  "namibia-trip-cost-6": {
+   "alt": "Valkoinen kaksiohjaamoinen Toyota Hilux, jonka katolla on kaksi taitettua telttaa, pysäköitynä palmujen alle Tsumebissa",
+   "caption": "Hilux kahdella kattoteltalla Tsumebissa näyttää, miltä leirivarusteinen 4x4 näyttää"
+  },
+  "namibia-trip-cost-7": {
+   "alt": "Ruokoseinäinen varjokatos, aurinkolämmitin ja pysäköity auto hiekkaisella paikalla Sossus Oasis Campissa Sesriemissä, vuoria horisontissa",
+   "caption": "Paikka Sossus Oasis Campissa Sesriemissä. Leirintä on halvin tapa yöpyä dyynien lähellä"
+  },
+  "namibia-trip-cost-4": {
+   "alt": "Laseilla katettu ravintolapöytä ikkunan vieressä, aurinko laskee meren ja Swakopmundin laiturin ylle",
+   "caption": "Illallinen meren äärellä Swakopmundin laiturilla"
+  },
+  "namibia-trip-cost-5": {
+   "alt": "Kamelipiikkipuita ja puukylttejä hiekalla tien päässä Sossusvleissa",
+   "caption": "Varjoa antavia puita tien päässä Sossusvleissa"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}

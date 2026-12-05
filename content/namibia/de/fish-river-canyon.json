@@ -1,0 +1,403 @@
+{
+ "lang": "de",
+ "source": "fish-river-canyon",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Fish River Canyon",
+ "province": "Karas",
+ "title": "Fish River Canyon: Rand bei Hobas, Fünftagestour und Ai-Ais",
+ "description": "Lohnt sich der Umweg zum Fish River Canyon? Aussichtspunkte bei Hobas, Wandersaison, Genehmigung und Kosten, heiße Quellen von Ai-Ais, Parkgebühren und Unterkünfte.",
+ "searchIntent": "Planen Sie Ihren Besuch im Fish River Canyon in Namibia: Aussichtspunkt bei Hobas, Wandersaison vom 1. Mai bis 15. September und Genehmigung, heiße Quellen von Ai-Ais, Parkgebühren, Entfernungen und Unterkünfte.",
+ "intro": "Der Fish River Canyon ist die eindrucksvollste Landschaft im äußersten Süden Namibias. Über Hunderte von Millionen Jahren hat sich die Schlucht in das Hochland eingeschnitten. Heute zieht der Fluss mehr als 500 m unter der Kante seine Schleifen. Die meisten Besucher schauen früh morgens oder spät nachmittags von den Aussichtspunkten bei Hobas hinunter, wenn das tiefe Sonnenlicht die geschichteten Wände von Grau in Kupfer verwandelt. Anschließend baden sie in den heißen Quellen von Ai-Ais am Südende. Einige wenige durchwandern den ganzen Canyon auf einer der bekanntesten Routen im südlichen Afrika, die nur in den kühleren Monaten offen ist. Bei der Planung entscheidet vor allem die Entfernung: Der Canyon liegt weit südlich der üblichen Runde über Sossusvlei, Swakopmund und Etosha, und Sie brauchen hier eigene Übernachtungen.",
+ "answer": "Planen Sie für den Fish River Canyon **zwei Nächte** ein. Die erste verbringen Sie in der **Hobas Lodge** von NWR im Park, etwa 10 km vom Hauptaussichtspunkt entfernt. So können Sie am späten Nachmittag und noch einmal kurz nach Sonnenaufgang an den Rand fahren. Für die Thermalbecken übernachten Sie in der zweiten Nacht im **/Ai-/Ais Hot Springs Spa** von NWR, etwa 70 km weiter südlich. Buchen Sie beide Unterkünfte zuerst per E-Mail an reservations@nwr.com.na, sobald Ihre Reisedaten feststehen. Hobas hat nur sechs Zimmer, und es sind die einzigen Betten im Park in der Nähe des Canyonrands. Laut Parkordnung müssen Gäste von Hobas von Sonnenuntergang bis Sonnenaufgang im Camp bleiben. Wenn Sie den Sonnenuntergang über dem Canyon sehen möchten, übernachten Sie in der Fish River Lodge am Westrand (ab 8.184 NAD pro Nacht und Chalet mit Abendessen und Frühstück). Der Canyon liegt etwa 640 km von Windhoek und rund 540 km von Sesriem entfernt. Er verlängert die klassische Rundreise dadurch um drei oder vier Tage oder eignet sich als Zwischenstopp bei der Anfahrt aus Südafrika. Von November 2026 bis Juni 2027 kosten zwei Nächte für zwei Erwachsene insgesamt rund **11.600 NAD** (Zimmer 1.890 und 1.360 NAD pro Person bei Doppelbelegung mit Frühstück, Parkgebühr 280 NAD pro erwachsene Person und 60 NAD fürs Auto); von Juli bis Oktober 2027 sind es etwa 13.200 NAD. Die fünftägige Wanderung ist vom 1. Mai bis 15. September möglich. Die Genehmigung kostet **540 NAD pro Person**.",
+ "duration": "2 Nächte (5 bis 6 mit der Wanderung)",
+ "base": "Hobas Lodge (NWR) im Park nahe dem Hauptaussichtspunkt, dann /Ai-/Ais am Südende. Die Gondwana-Lodges an der C37, wenn Hobas ausgebucht ist. Fish River Lodge am Westrand.",
+ "season": "Mai bis September eignen sich zum Wandern und bringen angenehme Tagestemperaturen. Von Oktober bis April ist es am Grund des Canyons gefährlich heiß und der Wanderweg gesperrt.",
+ "stayText": "Übernachten Sie für die Aussichtspunkte nahe dem Canyonrand und für das Ende der Wanderung bei den Quellen: {places}.",
+ "keywords": [
+  "Fish River Canyon",
+  "Fish River Canyon Wanderung",
+  "Hobas",
+  "heiße Quellen von Ai-Ais",
+  "Namibia Süden"
+ ],
+ "sections": [
+  {
+   "title": "Ein Canyon von riesigen Ausmaßen",
+   "paragraphs": [
+    "Der Fischfluss fließt durch den Süden Namibias. An seinem Unterlauf hat er eine rund 160 km lange und bis zu 550 m tiefe Schlucht eingeschnitten. Sie ist die größte Schlucht Afrikas. Weltweit ist nur der Grand Canyon größer. Sie begann sich vor mehr als 600 Millionen Jahren zu bilden. Vom Rand blicken Sie hinunter auf Terrassen aus dunklem Fels, eine breite innere Schlucht und den Fluss selbst. Den größten Teil des Jahres besteht er aus einer Reihe von Wasserbecken und Sandbänken. Nach jeder Regenzeit fließt er wieder.",
+    "Der Canyon liegt im grenzüberschreitenden /Ai-/Ais-Richtersveld-Park, den Namibia und Südafrika auf beiden Seiten des Oranje gemeinsam verwalten. Er ist ein Gebiet mit besonders artenreicher Flora in der Sukkulentenkaroo, mit Köcherbäumen (Aloe dichotoma) an den Felshängen. Die Tierwelt ist an Felswände und trockenen Boden angepasst: Hartmann-Bergzebras, Klippspringer, Kudus, Paviane und Leoparden. Im Park liegt auch die Apollo-11-Höhle, in der mehr als 25.000 Jahre alte Tierbilder gefunden wurden. Für spontane Besuche ist sie nicht geöffnet.",
+    "/Ai-/Ais bedeutet in der Sprache der Nama „brennendes Wasser“ und ist nach den schwefelhaltigen heißen Quellen am Südende des Canyons benannt. Dort betreibt NWR ein Thermalbad. Zwischen dem Rand bei Hobas und den Quellen von /Ai-/Ais liegt die gesamte Wanderstrecke."
+   ]
+  },
+  {
+   "title": "Der Canyonrand bei Hobas: Aussichtspunkte und das beste Licht",
+   "paragraphs": [
+    "In Hobas am oberen Ende des Canyons liegen das Parktor, die Lodge und der Campingplatz von NWR zwischen schattigen Bäumen sowie das Büro des Ministeriums, in dem sich Wandernde melden. Von hier sind es auf Schotter rund 10 km bis zum Rand und zum **Hauptaussichtspunkt**, von dem Sie genau auf eine der großen Flussschleifen hinunterschauen. Kommen Sie früh oder spät. Mittags wirken die Wände im Licht flach, am frühen Morgen und späten Nachmittag heben sich die Gesteinsschichten deutlich voneinander ab.",
+    "Die übrigen Aussichtspunkte liegen am Ostrand. Von jedem Parkplatz sind es nur ein paar Schritte zur ungesicherten Kante. Am **Hiker's Viewpoint**, etwa 2 km nördlich des Hauptaussichtspunkts an der Schotterstraße, führt der Wanderweg in den Canyon hinunter. Dort gibt es Picknicktische und Toiletten. Der Blick auf den Abstieg zeigt, wie anspruchsvoll die Wanderung ist. Unterhalb der Kante zwischen den beiden Aussichtspunkten liegt **Hell's Corner**, eine scharfe Flussbiegung. Sie und der Blick auf die Schwefelquellen sind die beiden beliebtesten Aussichten vom Rand, am schönsten im frühen Morgenlicht oder am späten Nachmittag. Zum Aussichtspunkt oberhalb der **Palm- oder Schwefelquellen** zweigt die beschilderte Strecke nach Süden von der Zufahrtsstraße ab. Für die rund 6 km lange raue Piste brauchen Sie einen 4x4-Geländewagen. Von oben sehen Sie die heißen Quellen bei Kilometer 16 des Wanderwegs und die Flussschleifen drum herum. Für eine längere Wanderung am Rand fahren Sie auf die Westseite. Die Fish River Lodge hat markierte Wege am Rand und bietet Gästen in den kühleren Monaten geführte Tageswanderungen in den Canyon an.",
+    "Die Zeiten gibt die Parkordnung vor. Gäste eines Camps wie Hobas dürfen es vor Sonnenaufgang nicht verlassen und nach Sonnenuntergang nicht zurückkehren. Zwischen Sonnenuntergang und Sonnenaufgang darf niemand die Parkgrenze überqueren. Am Hauptaussichtspunkt geht die Sonne Anfang Dezember gegen 05:45 Uhr auf und gegen 19:30 Uhr unter, Anfang Juli gegen 07:40 Uhr und 18:05 Uhr. Von Hobas kommen Sie also kurz nach Sonnenaufgang im ersten Licht zum Rand und fahren so rechtzeitig los, dass Sie die 10 km vor Sonnenuntergang zurücklegen. Das Licht des späten Nachmittags an den Wänden bekommen Sie mit, den Sonnenuntergang selbst verpassen Sie dort. Um die Sonne über dem Canyon untergehen zu sehen, übernachten Sie in der Fish River Lodge am Westrand. Ihre Chalets blicken direkt auf den Canyon, und die Lodge verspricht die Aussicht von Sonnenaufgang bis Sonnenuntergang direkt von der Unterkunft aus. Zum Tagesausklang gibt es eine Sundowner-Fahrt. Von den Lodges an der C37 bringt Gondwanas geführte Canyonfahrt Gäste vormittags oder nachmittags zu den zwei wichtigsten Aussichtspunkten. Für 1.760 NAD pro Person sind Guide, Erfrischungen und Parkgebühren inbegriffen.",
+    "Die Parkgebühr beträgt 280 NAD pro erwachsene Person aus einem Land außerhalb der Entwicklungsgemeinschaft des südlichen Afrika (SADC), 180 NAD für 9- bis 15-Jährige, für Kinder bis einschließlich 8 Jahre ist der Eintritt frei. Dazu kommen 60 NAD pro Auto. Sie zahlen bei der Einfahrt am Tor. Die Gebührentabelle des Ministeriums sagt nicht, ob Sie bei einem längeren Aufenthalt einmalig oder pro Tag zahlen. Rechnen Sie den Betrag daher für jedes Tor ein, das Sie nutzen: in Hobas für den Rand und erneut in /Ai-/Ais für die Quellen. Erwachsene aus den SADC-Staaten im südlichen Afrika zahlen 180 NAD. Alle Preise sind in Namibia-Dollar (NAD) angegeben. Der südafrikanische Rand wird zum gleichen Kurs angenommen."
+   ]
+  },
+  {
+   "title": "Zu Fuß durch den Canyon: Saison, Genehmigung und die fünf Tage",
+   "paragraphs": [
+    "Der Wanderweg durch den Fish River Canyon führt vom Hiker's Viewpoint bei Hobas am Grund der Schlucht entlang nach /Ai-/Ais. Er ist 90 km lang, mit den Abkürzungen über die Flussschleifen etwa 80 km. Die meisten Gruppen brauchen vier bis fünf Tage. Es gibt keine Infrastruktur. Sie tragen Verpflegung, Kocher, Schlafsack und den gesamten Abfall selbst, schlafen auf dem Sand und trinken nach Aufbereitung Wasser aus den Flussbecken. Feuer sind verboten.",
+    "**Saison und Genehmigung.** Der Weg ist vom **1. Mai bis 15. September** nur für Gruppen von mindestens 3 und höchstens 30 Personen geöffnet. Die Genehmigung kostet **540 NAD pro Person** (NWR-Tarif von November 2026 bis Oktober 2027) zuzüglich Parkgebühr. Buchen Sie per E-Mail an reservations@nwr.com.na, sobald Ihre Reisedaten feststehen. Laut Merkblatt des Ministeriums müssen alle Wandernden mindestens 13 Jahre alt sein und ein von einem Arzt unterzeichnetes Attest über ihre körperliche Eignung mitbringen. Vor dem Start meldet sich die Gruppe im Büro des Ministeriums in Hobas.",
+    "**Mit weniger als drei Personen.** Schließen Sie sich einer Gruppenwanderung eines Wandervereins an, die auch Einzelpersonen buchen können, etwa bei ComeHike aus Südafrika, oder nehmen Sie an der kürzeren geführten Wanderung der Fish River Lodge am Westrand teil (siehe die Fragen unten).",
+    "**Die Route.** Der Abstieg vom Hiker's Viewpoint ist der schwierigste Teil. Er ist steil, an den heikelsten Stellen gibt es Ketten, und er dauert zwischen 45 Minuten und drei Stunden. Wichtige Wegpunkte folgen bei etwa 16 km (die Palm- oder Schwefelquellen, an denen zwischen Palmen bis zu 58 °C heißes Wasser austritt), rund 40 km (der flache Table Mountain, ein beliebter Lagerplatz), etwa 60 km (Four Finger Rock) und rund 62 km (das Grab eines deutschen Soldaten aus den ersten Jahren nach 1900). Die Tour endet in /Ai-/Ais. Notausstiege führen nahe dem Hiker's Viewpoint, bei den Schwefelquellen, am Four Finger Rock und an der Low Water Bridge aus der Schlucht. Das Ministerium patrouilliert dort. Zwischen diesen Punkten kann es lange dauern, bis Hilfe eintrifft.",
+    "**Ein Tag auf dem Wanderweg.** Jeden Tag folgen Sie dem Fluss. Sie gehen über losen Sand, Geröllfelder und Kiesbänke und waten durch den Fluss, wo er noch fließt. Helfen Sie einander bei den Querungen und meiden Sie stehende Becken, die tief sein können. Abkürzungen über die Flussschleifen sparen Strecke. Halten Sie sich dabei an die Steinhaufen, die frühere Wandernde als Markierungen hinterlassen haben. Wenn Sie mehr als 8 km wandern, ohne Wasser zu sehen, haben Sie den Fluss verloren. Kehren Sie dann um. Klippspringer, Bergzebras, Springböcke und Paviane kommen hinunter ans Wasser. Die Becken ziehen Felsenfalken und gefleckte Tauben an. Am Ende des Tages schlagen Sie Ihr Lager auf einer Sandbank auf. Sie brauchen einen Gaskocher, Lebensmittel, die ohne Kühlschrank haltbar sind (Nüsse, Trockenfrüchte, Thunfisch in Dosen), ein Loch als Toilette im weichen Sand und einen warmen Schlafsack, denn von Mai bis September sind die Nächte kalt. Der letzte Tag endet in /Ai-/Ais mit heißen Quellen, kaltem Bier und warmen Duschen.",
+    "**Wasserstand.** Nach einem nassen Sommer kann der Fluss bis in die Wandersaison hinein viel Wasser führen. 2026 blieb der Weg wegen Hochwassers bis zum 17. Juli geschlossen. Halten Sie sich ein oder zwei Tage als Puffer frei und fragen Sie eine Woche vor dem Aufbruch bei NWR nach, ob der Weg offen ist.",
+    "Von /Ai-/Ais fährt ein **Shuttle zurück nach Hobas**. NWR berechnet 500 NAD pro Person. So können Sie das Auto am Ausgangspunkt stehen lassen.",
+    "Für eine Einzelperson kostet die Wanderung im Mai oder Juni 2027 etwa **5.170 NAD**, ohne Proviant für unterwegs. Eingerechnet sind die Genehmigung (540 NAD), die Parkgebühr (280 NAD plus 60 NAD fürs Auto), das Shuttle (500 NAD), ein Einzelzimmer in Hobas in der Nacht davor (2.150 NAD mit Frühstück) und ein Einzelzimmer mit Bergblick in /Ai-/Ais in der Nacht danach (1.640 NAD mit Frühstück). Die Parkgebühr zählt hier einmal. Die Gebührentabelle des Ministeriums gibt nicht an, ob sie bei einem mehrtägigen Aufenthalt einmal oder pro Tag fällig wird. Wenn am Tor eine Tagesgebühr erhoben wird, rechnen Sie für sich und das Auto pro weiterem Tag mit 340 NAD zusätzlich, also etwa 2.000 NAD bei einer fünftägigen Wanderung mit Übernachtung davor und danach. Wenn Sie beide Nächte zelten (480 und 390 NAD), kommen Sie auf etwa 2.250 NAD. Ab Juli kosten die beiden Zimmer 2.340 und 1.910 NAD. Kaufen Sie Proviant, Kochergas und Mittel zur Wasseraufbereitung, bevor Sie nach Süden fahren. Der Laden in Hobas führt nur das Nötigste."
+   ]
+  },
+  {
+   "title": "/Ai-/Ais: heiße Quellen am Ende des Canyons",
+   "paragraphs": [
+    "/Ai-/Ais liegt etwa 70 Straßenkilometer von Hobas entfernt am Fluss am Südende des Canyons, unter kahlen Bergwänden. Das schwefelhaltige Quellwasser speist ein Thermalbecken im Innenbereich mit Spa und ein Außenbecken. Die umliegende Anlage von NWR hat ein Restaurant, einen Laden und eine Tankstelle. Hier endet die Wanderung, und nach einem Morgen am Canyonrand können Sie in den Becken baden.",
+    "NWR bietet hier einige der günstigsten Zimmer am Canyon. Ein Doppelzimmer mit Bergblick kostet mit Frühstück 1.360 NAD pro Person bei Doppelbelegung und ein Zimmer mit Flussblick 1.640 NAD (November 2026 bis Juni 2027, von Juli bis Oktober 2027 dann 1.640 NAD bzw. 2.000 NAD). Ein Stellplatz kostet 390 NAD pro Person. Von der Anlage aus bietet NWR auch Naturfahrten (650 NAD pro Person) und geführte Wanderungen (300 NAD pro Person) an."
+   ]
+  },
+  {
+   "title": "Wie weit der Canyon von der Hauptroute entfernt ist",
+   "paragraphs": [
+    "Der Canyon liegt weit südlich der üblichen Route. Von Windhoek sind es etwa 640 Straßenkilometer und ungefähr sieben Stunden Fahrt, von Sesriem etwa 540 km und sechseinhalb Stunden, jeweils ohne Pausen. Bis Keetmanshoop, der nächstgelegenen Stadt, sind es ungefähr 145 km und bis zum Grenzposten Noordoewer an der Hauptstraße von Kapstadt etwa 165 km. Der letzte Abschnitt nach Hobas und zu den Lodges verläuft über Schotter, darunter auch die C37. Jede der langen Etappen nimmt einen ganzen Tag in Anspruch. Planen Sie die Ankunft spätestens für den mittleren Nachmittag, denn nach Einbruch der Dunkelheit laufen Wild- und Nutztiere auf die unbeleuchteten Straßen.",
+    "**Kraftstoff, Bargeld und Empfang.** In Hobas gibt es keine Tankstelle. Tanken Sie in Keetmanshoop, am Canyon Roadhouse an der C37 oder in /Ai-/Ais. Tankstellen nehmen keine Kreditkarten an. Nehmen Sie für Kraftstoff daher Namibia-Dollar oder Rand mit. In abgelegenen Gebieten wie im äußersten Süden kann der Mobilfunkempfang unzuverlässig sein. Laden Sie Offlinekarten herunter. Die Gondwana-Lodges haben WLAN in ihren öffentlich zugänglichen Bereichen.",
+    "Es gibt drei Möglichkeiten, den Canyon in Ihre Route einzubauen:"
+   ],
+   "bullets": [
+    "**Aus Südafrika.** Fahren Sie von Kapstadt nach Norden, überqueren Sie bei Noordoewer die Grenze und verbringen Sie zwei Nächte am Canyon, bevor Sie nach Sossusvlei weiterfahren. So haben Sie die kürzeste zusätzliche Fahrstrecke. Bei Noordoewer bildet der Oranje die Grenze. Amanzi Trails bietet von seinem dortigen Flusscamp aus zwei- bis fünftägige Kanu- und Raftingtouren auf dem Oranje an. Der [Ratgeber zur Einreise](namibia/entry-namibia) erklärt den Grenzübertritt.",
+    "**Von Windhoek in den Süden.** Fahren Sie an einem langen Tag von Windhoek zum Canyon, bleiben Sie zwei Nächte und fahren Sie dann etwa 540 km nach Sesriem für Sossusvlei. Das sind drei oder vier zusätzliche Tage zur zehntägigen Runde in unserer [Namibia-Route für 10 Tage](namibia/namibia-10-days). Unterbrechen Sie die Fahrt in Keetmanshoop für den Köcherbaumwald und die Doleritblöcke von Giant's Playground auf der Farm Gariganus, 13 km nordöstlich der Stadt an der M29.",
+    "**Die Wanderung.** Planen Sie zusätzlich zu den drei oder vier Nächten im Canyon in Hobas oder /Ai-/Ais eine Nacht vor und eine nach der Wanderung ein. Insgesamt sind das fünf oder sechs Nächte im Süden."
+   ]
+  },
+  {
+   "title": "Wo Sie übernachten: Hobas, die Lodges an der C37 oder /Ai-/Ais",
+   "paragraphs": [
+    "Für die Aussichtspunkte übernachten Sie in Hobas, an der C37 oder am Westrand, für die Quellen und den Abschluss der Wanderung in /Ai-/Ais. Die Gondwana-Lodges liegen im privaten Gondwana Canyon Park östlich des Canyons. Dort haben sie eigene Hügel für den Sonnenuntergang und eine 4x4-Piste, an der Zebras und Gnus leben.",
+    "| Unterkunft | Preis | Lage und Besonderheiten |\n|---|---|---|\n| Hobas Lodge (NWR) | 1.890 NAD pro Person bei Doppelbelegung mit Frühstück (bis Juni 2027), 2.340 NAD von Juli bis Oktober 2027. Stellplatz 480 NAD pro Person | Im Park, etwa 10 km vom Hauptaussichtspunkt |\n| Canyon Village (Gondwana), C37 | 1.995 NAD pro Person bei Doppelbelegung mit Frühstück (laut Gondwanas Website, keine Saison angegeben) | Strohbedeckte Steinchalets, etwa 20 Straßenkilometer vom Hauptaussichtspunkt |\n| Canyon Roadhouse (Gondwana), C37 | 2.650 NAD pro Person bei Doppelbelegung mit Frühstück (laut Gondwanas Website, keine Saison angegeben) | Oldtimer, Restaurant und Tankstelle, 14 km nördlich von Hobas |\n| Canyon Lodge (Gondwana), C37 | 3.274 NAD pro Person bei Doppelbelegung mit Frühstück (laut Gondwanas Website, keine Saison angegeben) | Steinchalets zwischen Granitblöcken, etwa 21 Straßenkilometer vom Hauptaussichtspunkt |\n| Fish River Lodge, Westrand | Ab 8.184 NAD pro Nacht und Chalet mit Abendessen, Übernachtung und Frühstück | Direkt am Rand, nur von Westen erreichbar |\n| /Ai-/Ais Hot Springs Spa (NWR) | 1.360 NAD pro Person bei Doppelbelegung mit Frühstück (bis Juni 2027) | Thermalbecken am Südende des Canyons |",
+    "Die **Hobas Lodge** hat sechs Zimmer mit eigenem Bad und Stellplätze unter schattigen Bäumen, ein Restaurant in einem alten Eisenbahnwagen, einen Pool und einen Laden für das Nötigste. Im **Canyon Village** bilden 42 Chalets ein Hufeisen um junge Köcherbäume. Das **Canyon Roadhouse** hat sein Restaurant und seine Bar mit alten Lastwagen und Chevrolets eingerichtet und verfügt über Campingplatz und Tankstelle. Die **Canyon Lodge**, die ruhigste der drei, wurde um ein hundert Jahre altes Farmhaus gebaut.",
+    "Die **Fish River Lodge** hat 19 Chalets wenige Schritte vom westlichen Canyonrand entfernt. Von Hobas ist sie nicht erreichbar. Nehmen Sie ab Keetmanshoop die B4 für 72 km nach Westen, dann für 85 km die Schotterstraße D463 (bis zu zwei Stunden Fahrt) und schließlich eine 19 km lange Zufahrt, die Sie am besten mit einem 4x4-Geländewagen und hoher Bodenfreiheit fahren. Von November bis April rät die Lodge davon ab, mit einer Limousine anzureisen. Die nächste Stadt ist 150 km entfernt. Tanken Sie also vorher. Der [Unterkunftsführer](namibia/where-to-stay-namibia) behandelt den Rest der Route."
+   ]
+  },
+  {
+   "title": "Hitze, kalte Nächte und die beste Reisezeit",
+   "paragraphs": [
+    "Namibias Süden gehört im Sommer zu den heißesten Landesteilen. Von Oktober bis April kann die Lufttemperatur 40 °C überschreiten. Am Grund des Canyons erreicht sie tagsüber bis zu 48 °C und nachts bis zu 30 °C. Deshalb ist der Wanderweg dann gesperrt. Den Canyonrand können Sie in jedem Monat besuchen, wenn Sie sich an den frühen Morgen und den späten Nachmittag halten. Von Mai bis September sind die Tage angenehm und die Nächte kalt, auf dem Hochplateau manchmal unter dem Gefrierpunkt. Packen Sie daher warme Kleidung in mehreren Schichten für den frühen Morgen am Aussichtspunkt ein. Das Malariarisiko ist hier sehr gering (britische Einstufung, Deutschland führt die südliche Landeshälfte als malariafrei). Vermeiden Sie dennoch Mückenstiche nach Einbruch der Dunkelheit. Der [Ratgeber zur besten Reisezeit](namibia/best-time-namibia) vergleicht die Jahreszeiten im ganzen Land."
+   ]
+  },
+  {
+   "title": "Zwei Nächte am Canyon, Nacht für Nacht",
+   "paragraphs": [
+    "Auf dieser Route übernachten Sie in Hobas für den Canyonrand und in /Ai-/Ais für die Quellen.",
+    "Für zwei Erwachsene kostet die Reise von November 2026 bis Juni 2027 insgesamt etwa **11.600 NAD**. Darin stecken ein Zimmer in der Hobas Lodge (3.780 NAD für zwei mit Frühstück), ein Zimmer mit Bergblick in /Ai-/Ais (2.720 NAD), je zwei Abendessen bei NWR (1.400 NAD zu je 350 NAD) und je zwei Lunchpakete (1.060 NAD zu je 265 NAD), Parkgebühren für zwei Personen und das Auto an beiden Toren in Hobas und /Ai-/Ais (1.240 NAD), etwa 300 NAD Diesel für rund 140 km vor Ort (rund 10 Liter zu etwa 31 NAD pro Liter, dem Preis in Walvis Bay im November 2026) und 10 % für Getränke und Trinkgeld. Von Juli bis Oktober 2027 steigen die Zimmerpreise auf 4.680 NAD bzw. 3.280 NAD und die Gesamtkosten auf etwa **13.200 NAD**."
+   ],
+   "bullets": [
+    "**Nacht 1, Hobas.** Kommen Sie spätestens am mittleren Nachmittag an. Von Keetmanshoop sind es etwa 145 km, und das Canyon Roadhouse an der C37 ist die letzte Tankstelle vor Hobas. Checken Sie ein und fahren Sie dann die 10 km zum Hauptaussichtspunkt, um das Licht des späten Nachmittags zu sehen. Kehren Sie spätestens bei Sonnenuntergang nach Hobas zurück, Anfang Dezember gegen 19:30 Uhr und Anfang Juli gegen 18:05 Uhr.",
+    "**Nacht 2, /Ai-/Ais.** Brechen Sie bei Sonnenaufgang von Hobas auf, um den Hauptaussichtspunkt im ersten Licht zu erreichen. Fahren Sie dann 2 km nach Norden zum Hiker's Viewpoint, an dem der Wanderweg in den Canyon hinunterführt und sich unten im Fluss Hell's Corner abzeichnet. Mit einem 4x4-Geländewagen nehmen Sie die 6 km lange Piste nach Süden zum Aussichtspunkt oberhalb der Schwefelquellen. Fahren Sie am späten Vormittag etwa 80 km an Hobas vorbei nach /Ai-/Ais und verbringen Sie den Nachmittag in den Thermalbecken.",
+    "**Tag 3, Weiterfahrt.** Nach Süden zur Grenze bei Noordoewer, etwa 120 km, und weiter nach Kapstadt. Oder nach Norden nach Sesriem für Sossusvlei, etwa 600 km ab /Ai-/Ais und rund siebeneinhalb Stunden Fahrt, also ein voller Tag. Fahren Sie bei Sonnenaufgang los, so früh, wie es die Parkordnung erlaubt."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Kann ich den Fish River Canyon ohne Genehmigung oder Gruppe durchwandern?",
+   "a": "Allein dürfen Sie nicht auf den Weg. Sie brauchen eine Genehmigung von NWR (540 NAD pro Person) und eine Gruppe von mindestens drei Personen. Die Wanderung ist nur vom 1. Mai bis zum 15. September möglich. Sind Sie weniger, buchen Sie einen Platz in einer Gruppe eines südafrikanischen Wandervereins, etwa ComeHike, oder nehmen Sie an der geführten Rim to River Hike mit zwei Übernachtungen der Fish River Lodge am Westrand teil."
+  },
+  {
+   "q": "Gibt es eine kürzere Wanderung in den Canyon?",
+   "a": "Ja, vom Westrand aus. Die Fish River Lodge bietet in den kühleren Monaten geführte Tageswanderungen in den Canyon und die geführte Rim to River Hike an, etwa 27 km mit zwei Übernachtungen. Die Route führt vom Hochplateau zu den ganzjährig wasserführenden Felsbecken und zurück. Sie schlafen in bereits aufgestellten Zelten in zwei Lagern am Rand. Das Gepäck wird getragen, zum Abendessen gibt es drei Gänge, und zum Waschen stehen Eimerduschen bereit. Kommen Sie am ersten Tag spätestens um 14:00 Uhr in der Lodge an. Am dritten Tag endet die Wanderung zwischen 11:00 und 12:00 Uhr an der Lodge. Die Lodge veröffentlicht dafür keinen Preis. Buchen Sie über ihr Reservierungsbüro (res2@journeysnamibia.com). Auf der Ostseite gehört der steile Abstieg am Hiker's Viewpoint mit Ketten an den heikelsten Stellen zum Beginn der mehrtägigen Route. Dafür brauchen Sie die Genehmigung."
+  },
+  {
+   "q": "Kann ich den Canyon auf einem Tagesausflug besuchen?",
+   "a": "Nur, wenn Sie in der Nähe übernachten. Hobas liegt etwa 10 km vom Hauptaussichtspunkt entfernt, die Lodges an der C37 etwa 20 bis 30 Straßenkilometer. Von Windhoek bis zum Canyon sind es aber rund 640 km. Planen Sie daher mindestens eine, besser zwei Übernachtungen ein."
+  },
+  {
+   "q": "Brauche ich einen 4x4-Geländewagen?",
+   "a": "Für Hobas, den Hauptaussichtspunkt, den Hiker's Viewpoint und die Lodges an der C37 brauchen Sie keinen. Alle liegen an Schotterstraßen. Fahren Sie langsam und nehmen Sie einen Ersatzreifen mit. Die französischen Reisehinweise empfehlen allerdings für alle Fahrten abseits des Asphalts einen 4x4-Geländewagen. Für zwei Strecken brauchen Sie einen: für die 6 km lange Piste zum Aussichtspunkt über den Schwefelquellen und für die letzten 19 km zur Fish River Lodge am Westrand."
+  },
+  {
+   "q": "Kann ich als Tagesgast in /Ai-/Ais baden?",
+   "a": "Planen Sie lieber eine Übernachtung. NWRs Preise für 2026 bis 2027 führen keine Tageskarte für die Becken und das Spa in /Ai-/Ais auf, deren Nutzung zum Aufenthalt gehört. Ein Zimmer mit Bergblick kostet 1.360 NAD pro Person bei Doppelbelegung mit Frühstück, ein Stellplatz 390 NAD pro Person."
+  },
+  {
+   "q": "Was kosten zwei Nächte am Canyon?",
+   "a": "Für zwei Personen etwa 11.600 NAD von November 2026 bis Juni 2027 und rund 13.200 NAD von Juli bis Oktober 2027. Darin sind je eine Nacht in Hobas und in /Ai-/Ais, Abendessen und Lunchpakete von NWR, Parkgebühren, Diesel und 10 % für Getränke und Trinkgeld enthalten."
+  }
+ ],
+ "food": [
+  {
+   "name": "Boerewors und Lammkoteletts vom Braai",
+   "description": "In Namibia brutzelt auf dem Grill über Holzkohle Boerewors, eine spiralig aufgerollte Bauernwurst, dazu Lammkoteletts oder Steak. Als Beilagen gibt es Maisbrei (Pap) und eine Tomaten-Zwiebel-Würzsoße.",
+   "whereToLook": "Beim Braai-Abendessen von NWR in Hobas und /Ai-/Ais (400 NAD pro Person bei Vorauszahlung) oder am eigenen Feuer auf den Braaiplätzen des Campingplatzes in Hobas. Das Fleisch dafür kaufen Sie in Keetmanshoop.",
+   "mealPlan": "Abendessen in Hobas nach dem späten Nachmittag am Canyonrand."
+  },
+  {
+   "name": "Oryx-Sosatie",
+   "description": "Ein Spieß mit magerem, dunklem Oryxfleisch und dazwischen gegrilltem Gemüse. Die Antilopen dazu sehen Sie auf den Schotterstraßen.",
+   "whereToLook": "Canyon Roadhouse an der C37, 14 km nördlich von Hobas. Laut Gondwanas Gastronomieführer von 2013 wurde das Gericht dort serviert.",
+   "mealPlan": "Mittagessen am Anreisetag, an der letzten Tankstelle vor Hobas."
+  },
+  {
+   "name": "Vetkoek mit Curryhackfleisch",
+   "description": "Eine frittierte Kugel aus Brotteig, die aufgeschnitten und mit mild gewürztem Curryhackfleisch gefüllt wird. Ein Gericht von den Farmen im südlichen Afrika.",
+   "whereToLook": "Im Canyon Village an der C37, das laut Gondwanas Gastronomieführer von 2013 dieses traditionelle Mittagessen servierte.",
+   "mealPlan": "Ein leichtes Mittagessen zwischen dem Vormittag am Canyonrand und dem Nachmittag am Pool."
+  },
+  {
+   "name": "Amarula-Käsekuchen",
+   "description": "Cremiger Käsekuchen mit Amarula, dem südafrikanischen Sahnelikör aus den Früchten des Marulabaums. Ein süßer Abschluss nach der langen Fahrt auf Schotter.",
+   "whereToLook": "Im Canyon Roadhouse an der C37 steht er unter den Spezialitäten des Hauses. Dazu gibt es Cappuccino auf der Terrasse.",
+   "mealPlan": "Für eine Nachmittagspause auf dem Weg nach Hobas oder als Dessert, wenn Sie im Roadhouse übernachten."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Hobas und die C37 nahe dem Hauptaussichtspunkt",
+   "note": "Ausgangspunkt für die Aussichtspunkte und die Wanderung. Die Lodge von NWR liegt im Park, die Lodges von Gondwana liegen an der C37 in 20 bis 30 Straßenkilometern Entfernung vom Hauptaussichtspunkt.",
+   "hotels": [
+    {
+     "note": "Sechs Zimmer und Stellplätze von NWR im Park, etwa 10 km vom Hauptaussichtspunkt entfernt. Dies sind die nächstgelegenen Schlafplätze für das Licht am späten Nachmittag und kurz nach Sonnenaufgang. Von Sonnenuntergang bis Sonnenaufgang bleiben Gäste im Camp.",
+     "rate": "1.890 NAD pro Person bei Doppelbelegung mit Frühstück bis Juni 2027. Von Juli bis Oktober 2027 sind es 2.340 NAD. Ein Stellplatz kostet 480 NAD pro Person."
+    },
+    {
+     "note": "Gondwanas 42 strohgedeckte Steinchalets um einen Köcherbaumgarten, etwa 20 km östlich des Hauptaussichtspunkts.",
+     "rate": "1.995 NAD pro Person bei Doppelbelegung mit Frühstück (laut Gondwanas Website, keine Saison angegeben)."
+    },
+    {
+     "note": "Steinchalets zwischen Granitblöcken um ein hundert Jahre altes Farmhaus. Die ruhigste Lodge an der C37, etwa 20 km östlich des Hauptaussichtspunkts.",
+     "rate": "3.274 NAD pro Person bei Doppelbelegung mit Frühstück (laut Gondwanas Website, keine Saison angegeben)."
+    }
+   ]
+  },
+  {
+   "name": "Westrand",
+   "note": "Die einzige Lodge direkt am Canyonrand. Die Zufahrt führt auf Schotter von der B4 ab. Von Hobas aus ist sie nicht erreichbar.",
+   "hotels": [
+    {
+     "note": "19 Chalets wenige Schritte vom Westrand entfernt. Vom Sonnenaufgang bis zum Sonnenuntergang haben Sie Blick auf den Canyon. Es gibt eine Sundowner-Fahrt, Wege am Canyonrand und saisonale geführte Tageswanderungen in die Schlucht. Die letzten 19 km fahren Sie am besten mit einem 4x4-Geländewagen und hoher Bodenfreiheit.",
+     "rate": "Ab 8.184 NAD pro Nacht und Chalet mit Abendessen, Übernachtung und Frühstück."
+    }
+   ]
+  },
+  {
+   "name": "/Ai-/Ais am südlichen Ende",
+   "note": "Die Anlage von NWR mit Thermalbecken liegt am Ende des Wanderwegs, etwa 70 Straßenkilometer von Hobas entfernt.",
+   "hotels": [
+    {
+     "note": "Zimmer und Campingplatz von NWR rund um die Thermalbecken und das Spa, mit Restaurant und Tankstelle.",
+     "rate": "1.360 NAD pro Person bei Doppelbelegung mit Frühstück (Zimmer mit Bergblick) bis Juni 2027, von Juli bis Oktober 2027 dann 1.640 NAD."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · /Ai-/Ais Richtersveld Transfrontier Park",
+   "supports": "Der Fish River Canyon ist stellenweise 550 m tief und etwa 160 km lang. Nur der Grand Canyon ist größer. Die Schlucht gehört zum grenzüberschreitenden Park."
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · /Ai-/Ais Hot Springs Game Park",
+   "supports": "Zweitgrößter Canyon der Welt, über einen Zeitraum von mehr als 600 Millionen Jahren entstanden. /Ai-/Ais bedeutet in der Sprache der Nama „brennendes Wasser“ und bezieht sich auf die schwefelhaltigen Quellen. Apollo-11-Höhle mit mehr als 25.000 Jahre alten Tierbildern, Köcherbäume, Hartmann-Bergzebras, Klippspringer, Kudus und Leoparden. Für den Wanderweg sind eine Buchung und der Nachweis der körperlichen Eignung erforderlich."
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · /Ai-/Ais-Richtersveld Transfrontier Park",
+   "supports": "Gemeinsamer Park Namibias und Südafrikas im artenreichen Gebiet der Sukkulentenkaroo, mit Köcherbäumen und dem Fish River Canyon."
+  },
+  {
+   "label": "Namibia Tourism Board · Fish River Canyon",
+   "supports": "Zweitgrößter Canyon der Welt nach dem Grand Canyon und größter Afrikas. Der Fluss führt weiterhin in jeder Regenzeit Wasser."
+  },
+  {
+   "label": "Namibia Tourism Board · Hiking",
+   "supports": "Die rund 85 km lange Wanderung durch den Fish River Canyon ist nur von Mai bis September erlaubt. Sie dauert vier bis fünf Tage und muss im Voraus gebucht werden."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Hobas Lodge",
+   "supports": "Im grenzüberschreitenden Park nahe dem Aussichtspunkt am Fischfluss, am Beginn der 90 km langen Wanderung. Sechs Zimmer mit eigenem Bad, Stellplätze, Restaurant, Pool und Laden. Buschchalet mit Frühstück 1.890 NAD bzw. 2.340 NAD pro Person bei Doppelbelegung, Stellplatz 480 NAD pro Person, Wanderweg 540 NAD pro Person (mindestens 3, höchstens 30). 650 km von Windhoek entfernt. Keine Torzeiten und kein früher oder später Zugang für Gäste angegeben."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · /Ai-/Ais Hot Springs Spa",
+   "supports": "Schwefelhaltige heiße Quellen, Wellnessbereich, Innen- und Außenbecken, Restaurant, Laden und Tankstelle. Wanderweg durch den Fish River Canyon vom 1. Mai bis 15. September. Preise für Zimmer, Stellplätze und Aktivitäten. Shuttle von /Ai-/Ais nach Hobas für 500 NAD pro Person."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Rack rates, 1. November 2026 bis 31. Oktober 2027",
+   "supports": "Preise für Hobas Lodge und /Ai-/Ais. Wanderweg durch den Fish River Canyon 540 NAD pro Person (mindestens 3, höchstens 30). Die Preise enthalten Mehrwertsteuer und Tourismusabgaben. Eintrittspreise für Tagesgäste stehen für Gross Barmen in der Liste (200 NAD, zusätzlich 100 NAD für das Thermalbecken), für /Ai-/Ais aber nicht."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Fact sheets 2024",
+   "supports": "Stellplätze der Hobas Lodge unter Bäumen am oberen Ende des Canyons und Restaurant in einem historischen Eisenbahnwagen. Einrichtungen von /Ai-/Ais und Wandersaison vom 1. Mai bis 15. September. Die Hobas Lodge verfügt über Braaiplätze und einen Laden mit einem Grundsortiment an Lebensmitteln und Getränken."
+  },
+  {
+   "label": "Ministry of Environment and Tourism · Hiking the Fish River Canyon (Merkblatt)",
+   "supports": "Wanderweg 90 km oder etwa 80 km mit Abkürzungen, vier bis fünf Tage. Im Sommer tagsüber bis zu 48 °C und nachts bis zu 30 °C. Kinder unter 13 Jahren dürfen nicht mit. Von einem Arzt unterschriebenes Attest erforderlich. 10 km von Hobas zum Rand, Abstieg mit Ketten in 45 Minuten bis drei Stunden. Wegpunkte bei rund 16, 40, 60, 62 und 70 km. Bis zu 58 °C heiße Quellen. Aussichtspunkte an Hell's Corner und an den Palm- oder Schwefelquellen. Anmeldung im Büro in Hobas. Am ersten Tag geht es durch losen Sand und Geröllfelder. Folgen Sie den von anderen Wandernden aufgehäuften Steinen. Querungen von fließendem Wasser. Klippspringer, Bergzebras, Springböcke, Paviane, Felsenfalken und gefleckte Tauben. Lebensmittel ohne Kühlung, etwa Nüsse, Trockenfrüchte und Thunfisch in Dosen. Gas- oder Butankocher. Keine Toiletten. In /Ai-/Ais heiße Quellen, kaltes Bier und warme Duschen. Die Aussichtspunkte am Ostrand sind im Licht am frühen Morgen und späten Nachmittag besonders eindrucksvoll."
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · Precautions when hiking (Fish River)",
+   "supports": "Feuer sind verboten. Helfen Sie sich bei Querungen gegenseitig. Queren Sie kein stehendes Wasser, denn es kann tief sein. Nach mehr als 8 km ohne Wasser haben Sie sich verirrt und müssen umkehren. Graben Sie im weichen Sand ein Loch als Toilette. Notausstiege am Hikers' Point, an den Schwefelquellen, an der Low Water Bridge und bei Four Fingers, mit Fahrzeugpatrouillen."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Update on Fish River Canyon hiking season (30. April 2025)",
+   "supports": "Die Saison 2025 wurde wegen des vom Ministerium gemeldeten hohen Wasserstands zunächst verschoben und dann am 1. Mai 2025 eröffnet. NWR riet zu vorheriger Erfahrung mit Wanderungen in Schluchten."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Notice: reopening of the Fish River Canyon Hiking Trail (16. Juli 2026)",
+   "supports": "Der Wanderweg öffnet am Freitag, 17. Juli 2026, wieder. Bei einer Prüfung des Flusses waren Wasserstand und Strömung so weit zurückgegangen, dass der Weg begehbar war. An Flussquerungen ist Vorsicht geboten."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Park regulations (Teil F: Conditions)",
+   "supports": "Teil F (c): Es ist verboten, „ein Camp vor Sonnenaufgang zu verlassen oder es nach Sonnenuntergang zu erreichen oder zwischen Sonnenuntergang und Sonnenaufgang die Parkgrenzen zu überqueren“."
+  },
+  {
+   "label": "Ministry of Environment, Forestry and Tourism · Park entrance and conservation fees ab 1. April 2026",
+   "supports": "Gebührentabelle einschließlich /Ai-/Ais: andere ausländische Staatsangehörige 280 NAD (Erwachsene), 180 NAD (über 8 und unter 16 Jahre). SADC 180 NAD bzw. 100 NAD. Bis einschließlich 8 Jahre frei. Fahrzeuge mit bis zu 10 Sitzplätzen 60 NAD. Die Tabelle sagt nicht, ob die Gebühr pro Einfahrt oder pro Tag fällig wird."
+  },
+  {
+   "label": "Gondwana Collection · Canyon Lodge",
+   "supports": "20 km östlich des Canyons an der C37, der Hauptschotterstraße. Hundert Jahre altes Farmhaus zwischen Granitblöcken. 3.274 NAD pro Person bei Doppelbelegung mit Frühstück. Geführte Canyonfahrt zu den beiden wichtigsten Aussichtspunkten für 1.760 NAD pro Person einschließlich Parkgebühren. Fahrten und Spaziergänge im Gondwana Canyon Park. Am Vormittag oder Nachmittag Canyonfahrt zu den beiden wichtigsten Aussichtspunkten für 1.760 NAD pro Person mit Erfrischungen, Snack und Eintrittsgebühren."
+  },
+  {
+   "label": "Gondwana Collection · Canyon Roadhouse",
+   "supports": "An der C37, mit Oldtimern, Erinnerungsstücken aus der Verkehrsgeschichte, Restaurant, Bar, Campingplatz und Tankstelle. Aussichtspunkte in 17 km Entfernung. Zebras und Gnus auf der 4x4-Route //Garas. 2.650 NAD pro Person bei Doppelbelegung mit Frühstück. Tankstelle vor Ort, WLAN in den öffentlichen Bereichen (FAQ). 14 km nördlich von Hobas, geführte Ausflüge zu den 17 km entfernten Aussichtspunkten am Canyon. Hausspezialitäten wie Amarula-Käsekuchen und Cappuccino auf der Terrasse."
+  },
+  {
+   "label": "Gondwana Collection · Canyon Village",
+   "supports": "42 strohgedeckte Steinchalets um junge Köcherbäume, 16 km von Hobas entfernt. 1.995 NAD pro Person bei Doppelbelegung mit Frühstück."
+  },
+  {
+   "label": "Namibia Tourism Board · Climate",
+   "supports": "Im Sommer (Oktober bis April) kann es im Süden heißer als 40 °C werden. In Winternächten kann die Temperatur unter null fallen."
+  },
+  {
+   "label": "Kanadische Regierung · Namibia travel advice",
+   "supports": "Vermeiden Sie Nachtfahrten außerhalb der Städte. In abgelegenen Gebieten kann der Mobilfunkempfang unzuverlässig sein."
+  },
+  {
+   "label": "TravelHealthPro · Namibia",
+   "supports": "Ganzjährig hohes Malariarisiko in Kavango-Ost, Kavango-West und Sambesi sowie von Dezember bis April in sieben nördlichen Regionen. Im übrigen Namibia ist das Malariarisiko sehr gering. Dazu gehört die Region ǁKaras."
+  },
+  {
+   "label": "OpenStreetMap · Hobas, der Hauptaussichtspunkt und /Ai-/Ais",
+   "supports": "Straßenentfernungen gemäß OSRM-Autorouten auf OSM-Daten: Hobas bis zum Hauptaussichtspunkt 12,3 km (der Reiseführer verwendet „etwa 10 km“, die Zahl aus dem Merkblatt des Ministeriums gemäß der redaktionellen Entscheidung), bis /Ai-/Ais etwa 70 km, bis Keetmanshoop etwa 145 km, bis Noordoewer etwa 165 km. Sesriem bis Hobas etwa 540 km. Hiker's Viewpoint (Knoten 2521530648) mit Picknickplatz und Toiletten (Erhebung 2025), etwa 1,8 Straßenkilometer nördlich des Hauptaussichtspunkts. Palm- oder Schwefelquellen (Knoten 7851218218) rund 7,9 km südlich des Hauptaussichtspunkts, mit einem namenlosen Aussichtspunkt (Knoten 2521567880) darüber, etwa 7 km südlich in Luftlinie, am Ende der als 4wd_only gekennzeichneten Pisten (Wege 28156898 und 378658414, zusammen etwa 7 km). Parkeingang in Hobas (Knoten 4839931084). OSRM-Straßenentfernungen bis zum Hauptaussichtspunkt: Canyon Village 20,1 km, Canyon Lodge 21,4 km, Canyon Roadhouse 28,5 km, Hobas 12,3 km. Parkeingang bis Hauptaussichtspunkt laut OSRM 12,3 km."
+  },
+  {
+   "label": "Fish River Lodge · Rooms and directions",
+   "supports": "19 Chalets, ab 8.184 NAD pro Nacht (9.188 NAD für ein Zimmer) am 1. Dezember 2026. Anfahrtsbeschreibung (fishriverlodge.wa.profitroom.com/hotel/directions): Westrand, von Hobas aus nicht erreichbar. B4 für 72 km westlich von Keetmanshoop, 85 km Schotter auf der D463 (bis zu 2 Stunden), 19 km Zufahrt am besten mit einem 4x4-Geländewagen und hoher Bodenfreiheit. Von November bis April wird von Limousinen abgeraten. Nächste Stadt in 150 km Entfernung."
+  },
+  {
+   "label": "Fish River Lodge · Startseite",
+   "supports": "Nur diese Lodge liegt direkt am Rand des Fish River Canyon, mit Blick auf den Canyon von der Lodge aus, von Sonnenaufgang bis Sonnenuntergang. 19 Chalets wenige Schritte vom Rand entfernt. Sundowner Drive, während die Sonne über dem Canyon untergeht. Canyon Rim Walks auf markierten Wegen sowie in bestimmten Monaten geführte Tageswanderungen vom Rand in die Schlucht."
+  },
+  {
+   "label": "Fish River Lodge · Offers and promotions",
+   "supports": "Übernachtung mit Abendessen und Frühstück ab 8.184 NAD pro Nacht, Vollpension ab 14.180 NAD pro Nacht."
+  },
+  {
+   "label": "Gondwana Collection · Eat your way through Namibia (Gastronomieblog)",
+   "supports": "Blogbeitrag vom 23. November 2013: Vetkoek mit Curryhackfleisch im Canyon Village, Oryx-Sosatie im Canyon Roadhouse."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Standard meal rates for prepaid meals (23. September 2026)",
+   "supports": "Vorausbezahlte Mahlzeiten in den Anlagen von NWR: Braai 400 NAD, Abendessen 350 NAD, Lunchpaket 265 NAD und Frühstückspaket 165 NAD pro Person."
+  },
+  {
+   "label": "US Naval Observatory · Sonnenaufgang und -untergang am Hauptaussichtspunkt des Fish River Canyon (27,59° S, 17,61° O, UTC+2)",
+   "supports": "Sonnenaufgang 05:46 Uhr und Sonnenuntergang 19:31 Uhr am 1. Dezember 2027. Sonnenaufgang 07:41 Uhr und Sonnenuntergang 18:06 Uhr am 1. Juli 2027 (dieselbe Abfrage mit date=2027-07-01)."
+  },
+  {
+   "label": "Namibia Tourism Board · Currencies",
+   "supports": "Tankstellen akzeptieren keine Kreditkarten für Benzin."
+  },
+  {
+   "label": "UK Foreign, Commonwealth & Development Office · Namibia: safety and security",
+   "supports": "Vermeiden Sie Nachtfahrten außerhalb der Städte, weil Wild- und Nutztiere eine ernste Gefahr darstellen."
+  },
+  {
+   "label": "Quivertree Forest Rest Camp · Startseite",
+   "supports": "Auf der Farm Gariganus, 13 km nordöstlich von Keetmanshoop an der M29. Dort liegen der Köcherbaumwald und die Doleritformationen von Giant's Playground."
+  },
+  {
+   "label": "Amanzi Trails · Orange River canoe and rafting trips",
+   "supports": "Kanu- und Raftingtouren von 2 bis 5 Tagen auf dem Oranje. Amanzi River Camp in Noordoewer."
+  },
+  {
+   "label": "OSRM-Autorouten auf Basis von OpenStreetMap · Windhoek, Sesriem und /Ai-/Ais bis Hobas",
+   "supports": "Windhoek–Hobas 639 km, etwa 7 Stunden. Sesriem–Hobas 540 km, etwa 6,5 Stunden. Hobas–/Ai-/Ais 67 km. /Ai-/Ais–Noordoewer 121 km. /Ai-/Ais–Sesriem 602 km, etwa 7,6 Stunden (derselbe Routenplaner). Hauptaussichtspunkt–/Ai-/Ais 80 km (Strecke von 17,61441° O und 27,58914° S bis 17,4867° O und 27,9213° S)."
+  },
+  {
+   "label": "OSRM-Autorouten auf Basis von OpenStreetMap · Internationaler Flughafen Hosea Kutako bis Hobas",
+   "supports": "Vom Internationalen Flughafen Hosea Kutako (Terminal) sind es 678 km und etwa 7,5 Stunden bis Hobas. Die B6 führt nach Windhoek, dann geht es auf der B1 nach Süden und weiter über die C12 und die C37."
+  },
+  {
+   "label": "Gondwana Collection · Canyon Klipspringer Camps and Fish River Canyon Trails discontinued",
+   "supports": "Die Canyon Klipspringer Camps wurden bis auf Weiteres eingestellt. Gondwanas mehrtägige Wanderungen durch den Fish River Canyon, die diese Camps nutzten, wurden abgesagt."
+  },
+  {
+   "label": "ComeHike Hiking Club · Fish River Canyon Trail club trip",
+   "supports": "Gruppenwanderung des Vereins durch den Fish River Canyon, auf der Mitglieder einen Einzelplatz buchen können (Tour im Juni 2026, etwa 3.000 R, ausgebucht). Tour von 4 bis 5 Tagen über etwa 86 bis 90 km mit Selbstversorgung."
+  },
+  {
+   "label": "Fish River Lodge · 2-Night Guided Hike (Rim to River Hike)",
+   "supports": "Ankunft spätestens um 14:00 Uhr. Nachmittagsspaziergang von 2 km nach Camp Eternity. Am zweiten Tag 6 km zu den ganzjährig wasserführenden Felsbecken, 5,9 km bis Mushroom Rock und 3,9 km Aufstieg nach Camp Edge. Am dritten Tag 9,3 km zurück zur Lodge, Ankunft zwischen 11:00 und 12:00 Uhr. Die Zelte sind aufgebaut und das Gepäck wird gebracht. Es gibt Eimerduschen, Toiletten und Drei-Gänge-Abendessen. Reservierung: res2@journeysnamibia.com. Es ist kein Preis veröffentlicht."
+  },
+  {
+   "label": "Rough Guides · The southern Kalahari and the far south",
+   "supports": "Der Hauptaussichtspunkt liegt 10 km westlich des Parkeingangs. Der Hikers' Viewpoint befindet sich ein paar Kilometer nördlich. Die Abzweigung zum Aussichtspunkt über den Schwefelquellen ist von der Hauptzufahrt nach Süden ausgeschildert. Die 6 km lange Strecke ist nur mit einem 4WD-Geländewagen befahrbar."
+  },
+  {
+   "label": "Lonely Planet · Hell's Corner",
+   "supports": "Hell's Corner: scharfe Flussbiegung zwischen dem Hauptaussichtspunkt und dem Hikers' Viewpoint."
+  },
+  {
+   "label": "Gondwana Collection · In Namibia, when are you guaranteed a braai or potjie?",
+   "supports": "Braai ist Afrikaans für Grill über Holzglut oder Holzkohle. Zu einem Braai gehören Boerewors, Lammkoteletts, T-Bone-Steak, Roosterbroodtjies (auf dem Grill gebackenes Brot), Maisbrei und eine Tomaten-Zwiebel-Würzsoße. Potjie wird in einem gusseisernen Dreibeintopf gekocht."
+  },
+  {
+   "label": "Wikipedia · Amarula",
+   "supports": "Südafrikanischer Sahnelikör aus Zucker, Sahne und den Früchten des afrikanischen Marulabaums."
+  },
+  {
+   "label": "The Namibian · This December, start your holiday budget with fuel",
+   "supports": "Tankstellenpreise in Walvis Bay im November 2026: Benzin 28,58 NAD und Diesel 30,86 NAD pro Liter."
+  },
+  {
+   "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
+   "supports": "Malaria: im äußersten Norden und Nordosten ganzjährig hohes Risiko, im übrigen nördlichen Drittel einschließlich Etosha von September bis Mai saisonal hohes und von Juni bis August mittleres Risiko. Die südliche Landeshälfte mit Windhoek, der Namib und der gesamten Küste ist malariafrei."
+  },
+  {
+   "label": "France Diplomatie · Namibie: conseils aux voyageurs, sécurité",
+   "supports": "Rät wegen der Tiere auf der Straße dringend davon ab, nachts zu fahren („Il est fortement déconseillé de conduire la nuit“). Abseits von Asphaltstraßen werden 4x4-Geländewagen und eingeschaltetem Abblendlicht empfohlen. Auf Schotterstraßen (C-Straßen und darunter) dürfen Sie 80 km/h nicht überschreiten. Diese Grenze schreiben auch viele Autovermietungen vor."
+  }
+ ],
+ "airport": {
+  "name": "Internationaler Flughafen Hosea Kutako",
+  "onward": "Holen Sie den Mietwagen bei der Ankunft am Internationalen Flughafen Hosea Kutako ab und geben Sie ihn dort vor dem Heimflug zurück. Wenn Sie zu spät landen, um noch bei Tageslicht nach Windhoek zu fahren, nehmen Sie einen Hoteltransfer und holen den Wagen am nächsten Morgen ab. Hobas liegt etwa 680 Straßenkilometer südlich des Flughafens, etwa siebeneinhalb Stunden Fahrt. Verbringen Sie die erste Nacht daher im 45 km entfernten Windhoek. Alternativ reisen Sie aus Südafrika auf dem Landweg bei Noordoewer ein, etwa 165 km von Hobas entfernt."
+ },
+ "photos": {
+  "fish-river-canyon-1": {
+   "alt": "Der Fischfluss windet sich unter klarem blauem Himmel durch die tiefen Gesteinsschichten des Fish River Canyon",
+   "caption": "Der Fish River Canyon vom Ostrand bei Hobas aus gesehen"
+  },
+  "fish-river-canyon-2": {
+   "alt": "Weiter Blick über die Terrassen und die innere Schlucht des Fish River Canyon mit Bergen am Horizont",
+   "caption": "Blick nach Westen über den Canyon in Richtung Hunsberge"
+  },
+  "fish-river-canyon-3": {
+   "alt": "Eine Kandelaber-Wolfsmilch am steinigen Rand des Fish River Canyon mit der gegenüberliegenden Canyonwand im Hintergrund",
+   "caption": "Wolfsmilchgewächse und kahler Fels am Rand des Canyons"
+  },
+  "fish-river-canyon-4": {
+   "alt": "Der flache Fischfluss fließt bei Ai-Ais zwischen braunen Bergen über ein steiniges Flussbett",
+   "caption": "Der Fischfluss bei /Ai-/Ais, wo der Wanderweg endet"
+  },
+  "fish-river-canyon-5": {
+   "alt": "Die Halle mit dem Thermalbecken des Spa in Ai-Ais und Liegen rund ums Wasser",
+   "caption": "Das überdachte Thermalbecken im /Ai-/Ais Hot Springs Spa"
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}

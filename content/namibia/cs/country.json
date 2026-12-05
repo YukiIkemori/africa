@@ -1,0 +1,48 @@
+{
+ "title": "Průvodce Namibií: autem do Sossusvlei, Swakopmundu a Etoshy",
+ "description": "Naplánujte okruh z Windhoeku přes duny Sossusvlei a Swakopmund do Etoshy. Vstup do země, půjčení auta, poplatky za parky, náklady, sezóny a bezpečnost.",
+ "heading": "Namibie",
+ "intro": "První cesta po Namibii většinou vede autem. Asi 1 750 km dlouhý okruh z Windhoeku míří na jihozápad k červeným dunám Sossusvlei, na západ do chladného Swakopmundu u Atlantiku a na sever k napajedlům Etoshy, většinou po šotolině. Na okruh se obvykle počítá nejméně deset dní. Za dva týdny můžete přidat skalní rytiny a pouštní slony v Damaralandu. Nejdříve si zvolte trasu a auto, potom podle nich zarezervujte ubytování a kempy v parcích.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek a střed země",
+   "intro": "Windhoek, hlavní město a místo příletu, s mezinárodním letištěm Hosea Kutako (WDH) přibližně 40 km na východ a pobočkami autopůjčoven."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei a jih",
+   "intro": "Červené duny a bílé jílové pánve Sossusvlei a Deadvlei v parku Namib-Naukluft a kaňon Fish River na dalekém jihu."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund a pobřeží",
+   "intro": "Ulice Swakopmundu z německé éry a aktivity v poušti, laguna Walvis Bay s plameňáky a lachtany a Pobřeží koster na severu."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha a Damaraland",
+   "intro": "Solná pánev a osvětlená napajedla Etoshy, skalní rytiny Twyfelfonteinu a sloni přizpůsobení životu v poušti v Damaralandu."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Cíle cest",
+   "title": "Která místa spojit",
+   "description": "Vyberte si mezi dunami Namibu, pobřežím u Swakopmundu a zvířaty v Etoshe. Zjistěte, kde se ubytovat a jak se tam dostat."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Než se rozhodnete vyrazit",
+   "description": "Zjistěte, jak vyřídit vízum a půjčit auto, jak platit, kdy vyrazit, jak bezpečně jezdit po šotolině a kolik stojí deset dní pro dva."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Sledujte trasu noc po noci",
+   "description": "Deset dní na klasickém okruhu autem nebo čtrnáct s Damaralandem a oběma stranami Etoshy."
+  }
+ ]
+}
