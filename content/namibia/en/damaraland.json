@@ -120,7 +120,7 @@
   {
    "title": "Seasons and malaria",
    "paragraphs": [
-    "The dry winter months are the comfortable time for the rock walks; the summer from December to April is hot, with thunderstorms that can turn a dry riverbed into a torrent for a few hours. Etosha and Damaraland are in a malaria area: high risk December to April, low May to November; Windhoek, Sossusvlei and the coast are very low risk. Our [health and safety guide](namibia/health-and-safety-namibia) covers tablets and bites."
+    "The dry winter months are the comfortable time for the rock walks; the summer from December to April is hot, with thunderstorms that can turn a dry riverbed into a torrent for a few hours. Etosha and Damaraland are in a malaria area: UK travel-health advice rates the risk high from December to April and low from May to November; Germany rates Etosha and large parts of the Kunene Region high risk from September to May, and the US CDC recommends tablets in Kunene at any time of year, so see a travel clinic whatever your dates. Windhoek, Sossusvlei and the coast are very low risk. Our [health and safety guide](namibia/health-and-safety-namibia) covers tablets and bites."
    ],
    "asOf": "2026-12-01"
   }
@@ -231,7 +231,7 @@
   },
   {
    "q": "Do I need a 4x4 for Damaraland?",
-   "a": "Not in the dry months. Madisa Camp's own access road, the D2612, is passable in a 2x4, though corrugated and bumpy, and the main roads to Twyfelfontein are graded gravel. From October to April, when rain makes gravel slippery and washes out stretches, hire companies such as Namib Trails recommend a 4x4."
+   "a": "Not in the dry months. Madisa Camp's own access road, the D2612, is passable in a 2x4, though corrugated and bumpy, and the main roads to Twyfelfontein are graded gravel. From October to April, when rain makes gravel slippery and washes out stretches, hire companies such as Namib Trails recommend a 4x4; France's travel advice recommends one whenever you leave the tar."
   },
   {
    "q": "Where can I buy fuel?",
@@ -243,7 +243,7 @@
   },
   {
    "q": "Is there malaria in Damaraland?",
-   "a": "Yes: high risk from December to April, low from May to November."
+   "a": "Yes. UK travel-health advice rates the risk high from December to April and low from May to November; Germany rates Etosha and large parts of the Kunene Region high risk from September to May, and the US CDC recommends tablets in Kunene at any time of year, so see a travel clinic whatever your dates."
   }
  ],
  "sources": [
@@ -484,13 +484,25 @@
   {
    "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
    "url": "https://www.auswaertiges-amt.de/de/service/laender/namibia-node/namibiasicherheit-208314",
-   "supports": "On gravel roads take particular care and carry two spare wheels where possible; avoid driving overland in the dark.",
+   "supports": "On gravel roads take particular care and carry two spare wheels where possible; avoid driving overland in the dark. Malaria: Etosha and large parts of Kunene seasonally high risk September to May and medium June to August, western Kunene medium all year; the southern half including Windhoek, the Namib and the coast malaria-free.",
    "checkedOn": "2026-12-05"
   },
   {
    "label": "Namib Trails 4x4 · FAQs",
    "url": "https://namibia4x4.rentals/faqs.html",
    "supports": "Travelling on gravel roads gets challenging in the summer months from October to April; during this time Namib Trails recommends a 4x4; after heavy rain roads may be washed out.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "US Centers for Disease Control and Prevention (CDC) · Namibia: traveler health",
+   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/namibia",
+   "supports": "Antimalarial medicine recommended for the regions of Kavango East and West, Kunene, Ohangwena, Omaheke, Omusati, Oshana, Oshikoto, Otjozondjupa and Zambezi, with no season given; no malaria transmission in Windhoek.",
+   "checkedOn": "2026-12-05"
+  },
+  {
+   "label": "France Diplomatie · Namibie: conseils aux voyageurs, sécurité",
+   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
+   "supports": "Strongly advises against driving at night ('Il est fortement déconseillé de conduire la nuit') because of animals on the road; 4x4 vehicles with dipped headlights recommended whenever you leave tarred roads; on gravel (C roads and below) do not exceed 80 km/h, the limit many hire companies impose.",
    "checkedOn": "2026-12-05"
   }
  ],
