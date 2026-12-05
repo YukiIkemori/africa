@@ -373,8 +373,9 @@
   }
  ],
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
+   "2026-12-05 English acceptance (independent acceptor, did not write or score): mechanical gate clean; 40-claim recheck seed 91205, 2 unit misses fixed; earlier audit checklist 40/43 fixed, the 3 partial items fixed now; shared facts and the TANAPA TZS-first format swept; booking-critical recheck of entry, health-and-safety, transport, kilimanjaro, ngorongoro, serengeti. Not verifiable (blocked, not bypassed): travel.state.gov (US Level 3 kept from the research pack), ZanFast timetable. Open items as in docs/editions/tanzania.md.",
    "Sources: every government and health page above was re-opened on 2026-12-01 (UK FCDO updated 30 Oct 2026; Canada updated 30 Oct 2026; Germany Stand 01.12.2026; France 21 Oct 2026; TravelHealthPro and CDC current pages; CDC malaria and yellow fever lines dated 23 April 2025). Page text saved in .work/health-and-safety-tanzania/.",
    "Conflicts: malaria altitude 1,800 m (TravelHealthPro, CDC) vs 2,500 m (Germany): both stated in the table and malaria section. Yellow fever: official rule vs France's note that proof is often demanded in practice; Canada's wording is wider ('coming from or transited through'). Insurance for children (ZIC USD 22 per child, NIC ages 0-2 free and 3-17 half) is left to the entry guide; only the USD 44 adult price is used.",
    "Editorial, not on an official page: 'in an unfenced camp, ask a staff member to escort you' (the brief's safari rule; Canada says only that animals enter camps and not to walk at night); Mafia Island lies in Germany's south-of-Kisiju zone (the plan's gate result, no German map seen); the Zanzibar-first ZIC, mainland-first NIC rule is copied from FCDO.",
@@ -391,6 +392,9 @@
    "Coordinator pass (5 December 2026): US advisory added plainly (Level 3, 'Reconsider travel', country-wide, section 0 and FAQ 1). travel.state.gov still returns 403 to scripts and was not bypassed; the level and the reasons rest on the research pack's reading of 1 December 2026 (safety.md, quoted). Mafia Island and Kilwa placed inside Germany's south-of-Kisiju zone by OSM node latitudes (Kisiju 7.40 S, Mafia 7.84 S, Kilwa Masoko 8.93 S).",
    "URL check, edition_lint --urls on 5 December 2026: https://tatotz.org/members/ (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tanzania-travel-advisory.html (403 bot protection, not bypassed). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
    "2026-12-05 round 15 sweep: the guide's only TANAPA amount is the Kilimanjaro rescue fee. USD 23.60 (2023/24 PDF, USD 20 + 18% VAT) replaced by the live 2026/27 tariff line, re-read 5 December 2026 with the API's Category filter set to Rescue: Kilimanjaro National Park, Rescue Fee (NR), TZS 51,100, 1 July 2026 to 30 June 2027; 51,100 / 2,681 = 19.06, written 'about USD 19'. The 2023/24 PDF source is replaced by that tariff entry (label and URL name the rescue line, since the entrance-fee URL does not show it). No entrance fee, total or per-person model in this guide, so nothing was recomputed and the fee-basis sentence (worded for a list of fees) is not added; 'including VAT' stays. No exchange rate in reader copy. Kilimanjaro and Arusha (Meru) quote the same fee and must carry the same amount."
-  ]
+  ],
+  "factCheckedOn": "2026-12-05",
+  "photosApprovedOn": "2026-12-05",
+  "offersCheckedOn": "2026-12-05"
  }
 }

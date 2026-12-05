@@ -2,9 +2,35 @@
 
 ## Stage
 
-**english-drafted, finish gate passed (2026-12-05); handed over for acceptance.** The writing stage is closed;
-next is `africavela-precheck-english`, then `africavela-review-english`, by an agent that did not write it.
-Translation is out of scope until Yuki asks. The country stays `hidden`; `site/country-policy.json` was not touched.
+**english-reviewed (2026-12-05).** Independent acceptance (a Claude session that did not write, fix or score the
+edition) on `claude/project-thread-4akoe9`, from the writer's head `ed1f0f3` (draft PR #10, superseded by the
+acceptance PR; all its commits are included). All 21 guides `review.status: published` with fact, photo and offer
+dates 2026-12-05 (approved by Yuki on the decision card, 5 December). The country stays `hidden`. Translations start
+from the merged commit.
+
+### English acceptance (2026-12-05)
+
+- Mechanical gate: edition_lint 0 errors, article_check OK for all 21, 344 unit tests OK, build and validate 0 errors.
+- 40-claim recheck (seed 91205, from `claims.current_claims`; no ledger kept): AGREE 32, GENERAL 6, MISS 2, both
+  unit slips (Zanzibar infrastructure tax per day, not per night; Randilen conservancy fee per day). Passes (limit 2).
+- Earlier audit (`docs/precheck/tanzania/audit.md`) closed by checklist: 40 of 43 items fixed by the writer; the
+  3 partial ones (first-trip advisory scope, "29 February" Baobab date, JRO-Arusha "about an hour") fixed here.
+  No re-scoring (Yuki, 2026-12-05).
+- Booking-critical fixes (36 strings in 15 guides): Rwanda dropped as a yellow fever risk country (WHO ITH Annex 1);
+  US multiple-entry visa no longer "not sold on arrival" (immigration visa guidelines list the US for both); SGR runs
+  Dar es Salaam-Morogoro-Dodoma; Flightlink prices one-way seats in its system before March 2027 ("budget up to the
+  return fare"); infrastructure tax per day in five guides; tips at the USD 15 plan figure (money guide's 10-25 range);
+  TZS beside every TANAPA fee; Kati Kati's USD 71 set against TANAPA's TZS 153,300; 2026 labels on Arusha Coffee Lodge.
+- Not verifiable (blocked, not bypassed): travel.state.gov (US Level 3 kept from the research pack); ZanFast timetable.
+- Left as is (judgement): kilimanjaro park-fee totals add rounded USD parts (776 vs 772 from TZS; written "about");
+  express-kidnapping towns Arusha and Morogoro (from the blocked US page; Canada names Dar es Salaam and Zanzibar);
+  Flightlink 2026/27 fares carry their validity in the `season` field only; Serengeti Balloon Safaris USD 599 is valid
+  to 31 December 2026.
+- The "Edition decisions" fee and totals bullets below are from before the finish pass: the guides now use the TANAPA
+  2026/27 TZS tariff (Serengeti TZS 178,850, about USD 67; Tarangire, Manyara, Arusha TZS 127,750, about USD 48;
+  valid to 14 March 2027) and the "Finish pass" totals.
+
+### Writer's stage (history)
 
 - Branch: `claude/tanzania-english`. Draft PR: YukiIkemori/africa#10 (keep it a draft).
 - Head commit: content final at `8303808`; later commits only touch these handover docs

@@ -322,8 +322,9 @@
     }
   ],
   "review": {
-    "status": "drafted",
+    "status": "published",
     "notes": [
+      "2026-12-05 English acceptance (independent acceptor, did not write or score): mechanical gate clean; 40-claim recheck seed 91205, 2 unit misses fixed; earlier audit checklist 40/43 fixed, the 3 partial items fixed now; shared facts and the TANAPA TZS-first format swept; booking-critical recheck of entry, health-and-safety, transport, kilimanjaro, ngorongoro, serengeti. Not verifiable (blocked, not bypassed): travel.state.gov (US Level 3 kept from the research pack), ZanFast timetable. Open items as in docs/editions/tanzania.md.",
       "Blocked or not opened by script: zanzibartourism.go.tz (connection reset from the proxy; its Culture and Heritage Tour page was read through a page summary tool, so the Forodhani sentence rests on that summary), hyatt.com menu PDFs and karibuzanzibarcuisine.com (403, not used).",
       "Forodhani stall prices are not published anywhere official; none are given. Urojo, octopus and sugarcane juice at Forodhani rest on AFAR and Atlas Obscura (editorial pages, not official); Zanzibar pizza, seafood and spiced tea rest on the Zanzibar Commission for Tourism page.",
       "Emerson Spice prices come from the hotel's own menu PDFs (Tea House lunch in USD, dated August 2026 in the file; Secret Garden in TZS, a summer 2026 residency menu that may be replaced). The Tea House and Secret Garden count as one business for the food box (two items).",
@@ -339,7 +340,10 @@
       "URL check, edition_lint --urls on 5 December 2026: https://mtowambuculturaltourism.org/tour/farm-tour-1-4-hours/ (404 now (page removed after it was read)); https://www.jaynevytours.com/2-day-tarangire-ngorongoro-safari-from-arusha.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://zanzibartourism.go.tz/activity/Culture%20&%20Heritage%20Tour (no response to scripts (connection reset or timeout), not bypassed); https://zanzibartourism.go.tz/activity/Spice%20Farms%20Tour (no response to scripts (connection reset or timeout), not bypassed). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
       "2026-12-05 round 15 sweep: no TANAPA fee, child fee, seasonal fee line or fee-basis sentence appears in this guide and the 2023/24 TANAPA PDF is not among its sources, so no amount or source changed; the exchange rate already reads TZS 2,681 (no 2,680). The two-person meal sums use no park fee and stand: Kaka's 2x16,000=32,000 + Lilac 2x14,000=28,000 = TZS 60,000 (60,000/2,681=USD 22.38, about USD 22); Nungwi 2x17,000 + 2x20,000 = TZS 74,000 (74,000/2,681=USD 27.60, about USD 28). Only modifiedAt changed.",
       "2026-12-05 sweep 3: (item 3) Forodhani and Lukmaan prices now in zanzibar-stone-town's wording and on its source (travell.cc Zanzibar food guide, 26 March 2026, re-read today: seafood grills TZS 15,000-40,000, Zanzibar pizza 5,000-7,000 each, urojo 6,000-10,000 for two, Lukmaan TZS 20,000-35,000 for two, no cards at the stalls): S3 Lukmaan lunch for two about TZS 30,000 (about USD 11); S4 'Stalls post no prices: agree yours at the table before it goes on the fire, and expect about TZS 80,000 (about USD 30) for two ...' replaces 'ask the price of each item'; S6 'Lukmaan, Passing Show and the Forodhani stalls publish no prices' replaced by both figures, Passing Show keeps 'posts no prices'. travell.cc added to sources (checkedOn 2026-12-05)."
-    ]
+    ],
+    "factCheckedOn": "2026-12-05",
+    "photosApprovedOn": "2026-12-05",
+    "offersCheckedOn": "2026-12-05"
   },
   "photos": [
     "food-tanzania-1",
