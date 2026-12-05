@@ -2,16 +2,194 @@
 
 ## Stage
 
-Research and English: assigned to Yuki's second Claude account (Yuki, 2026-12-01). Nothing written yet.
+**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`: **translation starts from this commit** (when Yuki asks). The country stays `hidden`. Precheck record below ("English precheck").
+Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
+acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
+Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
+country stays `hidden`; `site/country-policy.json` was not touched.
 
-## Start here
+- Branch: `claude/lucid-fermat-kh523i` (all of `claude/rwanda-english` plus `main`; this session could not push to
+  `claude/rwanda-english`). Draft PR: YukiIkemori/africa#22 (replaces #11, whose branch this session could not push to). Keep it a draft.
+- Head commit: content and scores final at `12c4c54`; later commits only touch these handover docs (`git log -1 origin/claude/lucid-fermat-kh523i`).
+- Guides: 19 in `content/rwanda/en/`. Every guide has `review.status: drafted` and no `factCheckedOn`,
+  `photosApprovedOn` or `offersCheckedOn`.
+- Photos: 4-6 per guide, 84 entries in `content/rwanda/photos.json`, none reused, every one used.
+- Writer's handoff with per-guide scores by round, fixes and open items: `docs/runbooks/rwanda-handoff-english.md`.
+  Score log: `docs/runbooks/rwanda-english/scores.md`.
 
-- Skill: `.claude/skills/africavela-write-english/SKILL.md`; rules: `docs/english-edition-rules.md`.
-- Research and lineup: `YukiIkemori/others`, `research/africa/rwanda/` and `research/africa/LINEUP.md` (once merged;
-  `sources.md` holds the source register and open questions). Re-open each official page before using a fact.
-- Branch `claude/rwanda-english` from the latest `main`; open a draft PR; update this log at handover.
-  Claude in the AfricaVela project accepts, fixes and merges.
+## Final blind scores (fresh scorer each round; target 8.5; all 19 passed)
+
+| Guide | Final | Guide | Final |
+|---|---:|---|---:|
+| akagera | 8.6 | musanze | 8.5 |
+| best-time-rwanda | 8.7 | nyungwe | 8.6 |
+| entry-rwanda | 8.8 | rwanda-5-days | 8.8 |
+| festivals-and-events-rwanda | 8.6 | rwanda-9-days | 8.6 |
+| first-trip-rwanda | 8.6 | rwanda-trip-cost | 8.8 |
+| food-rwanda | 8.6 | solo-female-travel-rwanda | 8.6 |
+| gorilla-trekking-rwanda | 8.8 | transport-rwanda | 8.6 |
+| health-and-safety-rwanda | 8.7 | volcanoes-national-park | 8.7 |
+| kigali | 8.8 | where-to-stay-rwanda | 8.6 |
+| money-rwanda | 8.7 | | |
+
+Each guide changed after it passed got one more blind score; the table gives that last score.
+
+## Lineup changes
+
+- `lake-kivu` was replaced by `musanze` (UK, Canada and Germany advisories for the DRC border). No other change.
+
+## Edition rules decided during the writing (full list in `docs/runbooks/rwanda-english/shared-facts.md`)
+
+- **Meals outside Kigali (Yuki's rule "Price each item locally").** No Musanze, Nyungwe or Huye restaurant publishes a dated menu. Meals there are left out of the totals, with one plain sentence saying why. Full-board lodge meals stay in the totals, and Kigali meals use Kigali menus (SipStack, Afrika Bite).
+- **Distances.** Kigali–Musanze is about 90 km from Nyabugogo. Musanze–Kinigi is 13 km. Kigali centre–Kinigi is 105 km. KGL to the park HQ is 117 km. Akagera–Kinigi is 216 km.
+- **Red Rocks** is about 9 km by road *south* of Musanze bus park (OSM way 261808347).
+- **Driver-guide.** About USD 350 a day plus about USD 40 a day for the driver's room and meals.
+- **Low-season permit.** USD 1,050 from November to May. It needs two paid nights in Akagera and/or Nyungwe (or one in each, consecutive) and one paid activity there. The application is online through RDB.
+- **Reschedule fee.** 20%: USD 300 on the full permit, USD 210 on the low-season permit.
+- **Hotel Muhabura.** No dated rate; the guides say to ask the hotel for a quote; it is kept out of hotel boxes.
+- **Advisories.** Use the strictest of the UK, Canada, Germany and France. The US page returns 403 and is not cited. No route goes to Lake Kivu, Rusizi or Kamembe.
+- **Plans (round 7, 2-3 Dec).** No pre-dawn chimpanzee trek in any plan (the 05:30 start means the Nyungwe forest road before sunrise; the daytime colobus walk and canopy walkway at USD 40 are used instead). No arrival after dark (arrive by 17:00). Every activity in the totals (Akagera boats USD 35/45, night drive USD 40).
+- **Caves.** About 4 km west of Musanze, about 11 km and a quarter hour from the park office at Kinigi; visits report at 07:00 at the park headquarters (RDB).
+- **Totals.** Trip-cost per person, low season: USD 4,650 / 5,490 / 6,520; nine days mid-range for two: 10,640 (low), 10,960 (15 Dec-Feb), 11,620 (October), 11,960 (June-Sep); five days USD 6,900 for two.
 
 ## Open items
 
-- See the "Open questions" sections in the research files.
+- **No dated price found:**
+  - a budget lodge in Kinigi;
+  - any Musanze, Nyungwe or Huye menu;
+  - the Ritco timetable;
+  - Buhanga Eco-Park's distance;
+  - Heaven's cooking class;
+  - Huye Mountain Coffee's tour;
+  - Red Rocks.
+- **Unsourced or unpublished (added 3 Dec):** a dated mid-range Musanze hotel rate; One&Only Gorilla's Nest rate; Bisate and Magashi conservation levies; the Nyungwe colobus walk start time; Kitabi lodges' park agreement; an evacuation provider with a published price; Kwita Izina access for independent visitors; Hobe and Rwanda Film Festival dates (undated Visit Rwanda page); Kigali ride-hailing.
+- **Unsourced or unpublished:**
+  - which side of the road Rwanda drives on;
+  - how a visitor registers for MTN MoMo;
+  - an ATM or bureau in KGL arrivals;
+  - 2027 Tour du Rwanda stage towns (not yet published).
+- **Uwinka café cash policy** is inferred from the park's cashless price sheet.
+- **RDB pages:** the Fossey tomb page contradicts itself on what remains (the guides follow "All that remains today is the graveyard"); RDB's "90-minute drive" is read as Kigali (Nyabugogo) to Musanze, not to Kinigi.
+- **Yellow-fever transit** (entry) rests on the 2023 WHO country list, which has no transit clause for Rwanda; CDC's page is 403.
+- **Eid 2027** dates in festivals (9 March, 16 May) differ by a day from festivals-and-events-kenya; both are moon-dependent.
+- **Musanze Agri Market hours** in food rest on a tour blog; musanze dropped them.
+- **Region map:** spec fixed in `docs/research/area-maps/regions-rwanda.json`; build when the guides are reviewed (validate rejects maps for unpublished guides).
+- **Akagera Karenge guide fee:** RWF 20,000 and RWF 30,000 conflict between park pages.
+- **Huye Mountain Coffee** `/rates/` page showed injected text; it was ignored and not cited.
+- **Not added:** FESPAD and the Basketball Africa League, because no organiser page with 2027 dates was readable.
+- **Site config, not the guides:** `site/stay-boxes.json` has no Rwanda `events` rows and `calendar.json` has no Rwanda rows. Decide at publish whether the festivals guide gets a festival-dates Stay22 box (Ubumuntu 12–18 July 2027, Peace Marathon 12–13 June 2027, Tour du Rwanda 19–28 February 2027).
+
+## Blocked or unreadable domains (lint `--urls`, 3 Dec 2026; no 404; usually bot protection, not dead pages)
+
+- **Read with `tools/readpage.py` or the PDFs, but refused or failed in lint:**
+  - visitakagera.org and visitnyungwe.org (403);
+  - visitrwanda.com (000/500 on some pages);
+  - kwitaizina.rw (000);
+  - rdb.rw news (000);
+  - millecollines.rw (406);
+  - kariburwanda.com (406);
+  - huyemountaincoffee.com (000);
+  - theculturetrip.com (000);
+  - wisc.pb.unizin.org (403).
+- **Nominatim:** one Nominatim lookup URL in nyungwe returns 403. Replace it with an OSM object link at review.
+- **Not used:** eac.int (403) and CDC Yellow Book (403).
+- **Not cited:** travel.state.gov (403) and Trip.com (robots refuse).
+
+## Claims resting on pages that could not be opened as text
+
+- The Nyungwe and Akagera price PDFs did not parse with readpage in some runs. Their figures were read from the PDFs by the writers and cross-checked by scorers where the text parsed.
+- The Umuganura date rests on Presidential Order 062/01 (Official Gazette p. 28), a scan read from a rendered image.
+- The RURA fuel-cap communiqué is an image PDF and was read the same way.
+- One&Only Gorilla's Nest returned no readable text; it is named without a price.
+- Some sources re-read on 3 Dec before midnight UTC still carry `checkedOn` 2026-12-02; sources read later carry 2026-12-03.
+
+## English precheck (2026-12-03)
+
+Prechecker: Claude, acceptance session (did not write, fix or score the drafts), with one fresh worker per guide.
+Branch `claude/lucid-fermat-kh523i` (draft PR #22); `main` was already contained. Head after the precheck: see
+`git log` (commit "Rwanda precheck: ledger evidence for the trip-cost extras sentence").
+
+- **Claims ledger** `docs/precheck/rwanda/english-claims.json`: 1,618 claims, `claims.py check` 0 problems.
+  ok 1,404, general 180, unverifiable 34 (none above 5.3% of a guide); resolved 161 (fixed and softened sentences).
+  Every ok has a page quote; sentences resting on two pages name the second in `note` ("also: URL — 'quote'");
+  derived totals list their inputs and arithmetic.
+- **Fixes by kind** (about 600 strings in 19 guides, two claims rounds plus two cross-guide sweeps):
+  - *Wrong fact:* Ebola rule now Rwanda Biomedical Centre's (30 days, transit included); visa ("everyone else pays
+    USD 50" wrong: free 30-day visas for AU, Commonwealth and Francophonie citizens, free 90-day visas for some others);
+    Akagera boat times and sunset trip; memorial visit "at least an hour and a half", closures, under-12 rule; Kwita
+    Izina 2026 = 18 babies (not 22; "438 named" dropped); MoMo fees are published (MTN tariff page); La Palme USD 120
+    is the executive suite; King Faisal Hospital address; Mille Collines "premier" (not "first") grand hotel; Nyungwe
+    has no day rate; activity cancellation terms; Akagera Karenge fee (both park figures stated).
+  - *Booking-critical / plan:* rwanda-9-days day 3 was not feasible in daylight (Akagera crossing "at least 5-6 hours",
+    exit by 18:00): now turns at Mihindi, back by 17:00 (also akagera); booking order (Akagera lodge + activity, then the
+    low-season application with the receipt); "what to book, in order" added to 9-days; full low-season condition
+    everywhere, "in either order" removed; Musanze budget now includes the USD 40 driver allowance (USD 4,620 for two,
+    3,630 Nov-May); akagera totals rounded with a 10% line (USD 2,960 / 3,090).
+  - *Condition / label:* driver USD 40 = "allowance and accommodation" (Rwanda Car Rental); USD 350 / 60 labelled
+    Visit Rwanda's 2024 package prices; taxi fares RURA's 2019 tariff; airport taxis "listed" not "licensed" by RAC;
+    WMO tables labelled 1961-1990 averages; reseller rates named.
+  - *Consistency:* Kinigi-Munazi day (7 h 30-8 h 30 driving, about 10 h 30 door to door, arrive about 16:30); Musanze
+    about 1,850 m; twelve gorilla families; Uwinka Guesthouse "USD 115 a night for double occupancy"; road numbers (NR6,
+    NR18...) removed from reader copy; first-trip gets a "Before you fly" section; best-time gets the season totals.
+  - *Voice:* research narrative, unsupported comparatives ("most visitors", "usual", "first", "far less"), "ask for a
+    quote" and "before sunrise" phrasing removed; chimpanzee 05:30 start now cites Germany's day-only driving advice.
+  - *Sources:* Wikivoyage, a tour blog and an unreadable Culture Trip page removed; the 403 Nominatim URL replaced with
+    OSM node links.
+- **Totals re-added** (trip-cost all 12 cells, 9-days four seasons, 5-days USD 6,900, where-to-stay 13 two-night
+  totals): all correct. Open: 9-days' combined "Kigali meals, visas, SIM data and tips" line carries the ruled USD 50
+  for Kigali meals while its named meals come to about USD 26; the four 9-days totals are marked unverifiable.
+- **Self-measured samples** (`docs/precheck/rwanda/precheck-samples.md`): seed 31203 **9 of 40 missed** (patterns:
+  second page not named, derived totals, wording drift) -> second claims round across all 19 guides; seed 41203
+  **3 of 40 missed** (limit 1): permit USD 1,050 derivation not named, Ubumuntu USD 20 option, a Musanze FAQ add-on;
+  each fixed across the edition. No third sample (two rounds is the limit); the review draws its own.
+- **Photos** (review step, done early): 84 opened, 22 flagged, 16 replaced, 1 recaptioned, heroes and order fixed;
+  57 licences spot-checked, all match.
+- **Hard-to-translate sentences rewritten** (check in every language at translation): the low-season permit condition
+  (split, condition kept in full) in gorilla, money, best-time, health, festivals, where-to-stay; the reschedule
+  sentence (20% on every change; RDB approval inside seven days); Ebola entry sentence; "which the daylight advice
+  rules out" (nyungwe, transport); Kigali answer box "there"; the Isange paragraph (solo); the 5-days Umuganda "it"
+  sentence; the trip-cost "costs less between November and May, because..." sentence.
+- **Open for the reviewer / Yuki:** Musanze altitude (RDB 1,700 m vs Visit Rwanda 1,850 m; guides use 1,850);
+  gorilla families (Visit Rwanda 12 vs RDB 10; guides use 12); Karenge guide fee (RWF 20,000 vs 30,000);
+  Ruhondo Beach Resort boat hire (operator page only); Eid 2027 (expected dates only); Hobe and Rwanda Film Festival
+  (undated Visit Rwanda page); Nyandungu hours (2022 RDB notice); yellow-fever transit (no Rwandan page);
+  MoMo registration and an airport ATM (no page); no Kinigi budget lodge or dated Musanze mid-range rate; Bisate and
+  Magashi levies; One&Only rate; timings that rest on sunrise or dusk (no official page) are unverifiable.
+
+## English review (2026-12-03/04) — english-reviewed
+
+Acceptor: Claude (same acceptance session as the precheck; every audit, score and closure check used fresh workers).
+Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
+
+- **Audit:** 40-claim recheck (seed 51203) 35/40; 30 `general` 29/30; 10 shared facts identical; blind scores (seed
+  6613) entry 7.5, first-trip 8.0, food 7.0, health-and-safety 8.0, nyungwe 7.0. No scorer found a wrong fact.
+- **Fixes after the audit:** edit passes to the five contracts; deep check of the booking-critical guides (gorilla,
+  Volcanoes, Musanze; transport, rwanda-9-days, trip-cost; rwanda-5-days, Akagera); audit-pattern pass on the other
+  eleven; alignment. Main changes:
+  - caves and Fossey report at 07:00 at the park headquarters at Kinigi (RDB's cave page: "Park Headquarters in Musanze");
+  - the low-season permit is bought through RDB's discount service with the lodge receipt (no separate "apply" step),
+    one per person per three days / two nights; every reschedule costs 20%, within 7 days only with RDB's approval;
+  - **rwanda-9-days totals corrected** (Kigali meals were USD 50 against named meals of RWF 38,000 = USD 26):
+    low 10,600 / 5,300 (was 10,640 / 5,320), October 11,600 / 5,800, 15 Dec–Feb 10,940 / 5,470, June–Sep
+    11,920 / 5,960, with flights 11,900–12,600; first-trip follows; day 4 is about six and a half hours;
+  - nyungwe all-in USD 2,370 / 2,550 for two, no errands west of Uwinka; entry, food and health voice passes;
+  - one photo near Rubengera (Lake Kivu side) replaced by Huye cathedral.
+- **Closure by checklist:** first-trip, health-and-safety and nyungwe passed; entry (duplicate paragraphs) and food
+  (gap sentence for the Kigali dishes) were closed by the acceptor afterwards. Open, stated as plain gaps or logged:
+  Rusumo not named (no page names it as the Tanzania crossing), akabanga, Primus and milk-bar prices, zipline start,
+  Mayebe distance, chimp health rules, driving side and Kigali ride-hailing (no official page), SIM purchase steps,
+  operator-licence check, evacuation price, MoMo registration, Musanze mid-range and Kinigi budget rates, Bisate and
+  Magashi levies, Uwinka café payment, Kwita Izina access, Hobe and Film Festival dates, Uganda/DRC alternatives.
+- **Region map** built from `docs/research/area-maps/regions-rwanda.json` (first-trip, best-time, where-to-stay;
+  preview checked: Lake Kivu side in no area). Area names need the 14 languages at translation.
+- **Checks:** `claims.py check` 0 problems (1,614 claims: ok 1,396, general 187, unverifiable 31); article_check
+  only the factCheckedOn error; edition_lint 0 errors; unit tests OK; build 150 pages, 0 indexable; validate fails
+  only on the three region maps ("no published guide") until the guides are marked reviewed.
+- **Marked reviewed (Yuki approved, 2026-12-04):** all 19 guides `review.status: "published"`, `factCheckedOn`,
+  `photosApprovedOn`, `offersCheckedOn` 2026-12-04, registry `published`. The country stays `hidden` (noindex, not in
+  the sitemaps); `site/country-policy.json` untouched. `site/official-sources.json` gained the Rwanda advisory links
+  (UK, Germany, France) the build needed. Build 169 pages, 0 indexable; validate OK (63 published articles); CI green.
+- **Merged:** PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. The Codex review of #22 finished after the merge
+  with one finding (P2): health-and-safety's answer box said only the Lake Kivu strip is singled out, leaving out
+  Canada's caution for the Volcanoes National Park border section. Fixed in PR #24; **translation starts from #24's
+  merge commit** on `main`.

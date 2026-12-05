@@ -1,0 +1,121 @@
+{
+  "stops": [
+    {
+      "id": "nairobi",
+      "at": [
+        36.8088297,
+        -1.3222748
+      ],
+      "guide": "nairobi",
+      "name": "Nairobi",
+      "nights": 1,
+      "label": "s"
+    },
+    {
+      "id": "maasai-mara",
+      "at": [
+        35.0250372,
+        -1.4015973
+      ],
+      "guide": "maasai-mara",
+      "name": "Maasai Mara",
+      "nights": 3,
+      "label": "s"
+    },
+    {
+      "id": "naivasha",
+      "at": [
+        36.4206983,
+        -0.7725432
+      ],
+      "guide": "lake-naivasha-and-hells-gate",
+      "name": "Lake Naivasha",
+      "nights": 2,
+      "label": "n"
+    }
+  ],
+  "via": [
+    {
+      "id": "jkia",
+      "at": [
+        36.9288569,
+        -1.3169486
+      ],
+      "name": "Nairobi JKIA",
+      "label": "e"
+    },
+    {
+      "id": "hells-gate",
+      "at": [
+        36.3690317,
+        -0.8525455
+      ],
+      "name": "Hell's Gate",
+      "label": "sw"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "jkia",
+        "nairobi"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "nairobi",
+        "maasai-mara"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "maasai-mara",
+        "nairobi"
+      ],
+      "bend": -1
+    },
+    {
+      "mode": "road",
+      "path": [
+        "nairobi",
+        [
+          36.6393103,
+          -1.1158645
+        ],
+        [
+          36.5856896,
+          -0.9827242
+        ],
+        "naivasha"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "naivasha",
+        [
+          36.55,
+          -0.93
+        ],
+        [
+          36.7,
+          -1.2
+        ],
+        "jkia"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "naivasha",
+        "hells-gate"
+      ],
+      "daytrip": true
+    }
+  ],
+  "legend": "ne",
+  "width": 630
+}
