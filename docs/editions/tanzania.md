@@ -54,6 +54,8 @@ article checks cover the indicated guide count. Full-language checks and indepen
 
 #### Completed language deliveries
 
+Initial checks are recorded below. Independent fixes are tracked separately.
+
 The original stable IDs, complete guide sets and hub descriptions were checked against the English
 baseline. All 14 languages are on the draft branch: 294 guides have status `translated`, plus 14
 country hubs. The isolated build generated and validated 524 pages with no errors or warnings.
@@ -101,20 +103,20 @@ threshold of five real errors and one booking-critical error per 150 strings.
 
 | Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Second pass (groups, IDs, fixes / critical) | Residual sample |
 |---|---:|---:|---:|---:|---|---|
-| de | 4/4 | 4,006/4,006 | 224 | 77 | 1/4, 1,012, 49 / 21 | 17/150 real, 9 critical (seed 29365, fail) |
+| de | 4/4 | 4,006/4,006 | 224 | 77 | 4/4, 4,006, 185 / 81 | 17/150 real, 9 critical (seed 29365, fail) |
 | fr | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | it | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| es | 4/4 | 4,006/4,006 | 246 | 101 | — | Pending |
+| es | 4/4 | 4,006/4,006 | 246 | 101 | — | 18/150 real, 12 critical (seed 61943, fail) |
 | sv | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | nl | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | da | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | no | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | fi | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| pl | 4/4 | 4,006/4,006 | 306 | 114 | — | Pending |
+| pl | 4/4 | 4,006/4,006 | 306 | 114 | — | 28/150 real, 13 critical (seed 71084, fail) |
 | pt | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | cs | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
 | hu | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
-| ro | 3/4 | 2,975/4,006 | 310 | 126 | — | Pending |
+| ro | 4/4 | 4,006/4,006 | 423 | 183 | — | 39/150 real, 18 critical (seed 45837, fail) |
 
 #### Cross-language corrections
 
@@ -149,6 +151,19 @@ threshold of five real errors and one booking-critical error per 150 strings.
   `money-tanzania.json#sources[35].supports` specify the price per direction.
 
 #### English source questions for separate review
+
+
+- The Serengeti NIC note in `serengeti.json#sources[31].supports` uses “USD 44 per person”, while
+  `sections[12].paragraphs[1]` and the money guide `sources[13].supports` give child-specific rules.
+  Verify the summary against the [NIC policy page](https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7).
+- The Tanzania hub's `country.json#intro` can be read as placing the Serengeti within a morning's drive;
+  `health-and-safety-tanzania.json#sections[1].paragraphs[1]` gives about seven hours from Arusha to Seronera.
+  Verify the scope of “a morning's drive” against the health guide’s cited road-distance source.
+- The Ngorongoro model `ngorongoro-crater.json#sections[2].paragraphs[7]` uses “USD 890 with its 1%”
+  beside the rounded USD 900 total. Check the published levy basis in the same guide's `sources[19].supports`.
+- The Fumba transfer descriptions in `zanzibar-beaches.json#sections[7].paragraphs[0]`
+  and `sources[30].supports` differ in the direction they explicitly name.
+  Verify exclusion of both directions with the [Safari Blue FAQ](https://www.safariblue.net/faq).
 
 - Hotel guides vary between “Shanti Town” in `where-to-stay-tanzania.json#sections[1].paragraphs[1]` and
   “Shanty Town” in `kilimanjaro.json#sections[8].paragraphs[0]` and `sources[4].supports`.
