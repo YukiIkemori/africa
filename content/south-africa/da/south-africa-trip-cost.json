@@ -5,10 +5,10 @@
  "name": "Hvad koster ti dage i Sydafrika?",
  "province": "Sydafrika",
  "title": "Rejsebudget for Sydafrika: Ti dage fra Cape Town til Knysna for to",
- "description": "Tre budgetter for ti dages bilferie via Cape Town, Stellenbosch og Knysna for to på delt værelse, med mad, lejebil, benzin, billetter, simkort og fly fra London.",
+ "description": "Tre samlede budgetter for ti dages bilferie via Cape Town, Stellenbosch og Knysna for to i dobbeltværelse: værelse, mad, bil, benzin, billetter, SIM og fly fra London.",
  "searchIntent": "Hvad koster ti dage i Sydafrika for to? Se den samlede pris på tre budgetniveauer for bilferien gennem Cape Town, Stellenbosch og Knysna med fly fra London.",
  "intro": "Budgetterne regner på én bestemt rejse: vores rute på ti dage i lejebil med fire nætter i Cape Town, to i Stellenbosch og tre i Knysna for to personer, der deler værelse. Hvert niveau dækker alle nætter og måltider, bil inklusive brændstof og vejafgifter, rutens seværdigheder og smagninger, et simkort til hver og 10 % til drikkepenge og små ekstraudgifter. Kun flyet til Sydafrika står på en linje for sig.",
- "answer": "Sæt til **ti dage og ni nætter** ca. **21.000 ZAR af pr. person på budget, 29.400 ZAR i mellemklassen eller 49.600 ZAR i den dyre ende**, når to deler værelse. Et par i mellemklassen bruger ca. **58.800 ZAR**. Det dækker værelser, alle måltider og drikkevarer, lejebil med brændstof og vejafgifter, seværdigheder (svævebanen på Table Mountain koster 475 ZAR tur-retur online, entréen til Cape Point 595 ZAR), et simkort til hver og 10 % i drikkepenge. En returbillet fra London først i december koster yderligere ca. 25.300–37.500 ZAR pr. person. Du finder ruten i [Sydafrika på 10 dage](south-africa/south-africa-10-days).",
+ "answer": "Sæt til **ti dage og ni nætter** ca. **21.000 ZAR af pr. person på budget, 29.400 ZAR i mellemklassen eller 49.600 ZAR i den dyre ende**, når to deler værelse. Et par i mellemklassen bruger ca. **58.800 ZAR**. Det dækker værelser, alle måltider og drikkevarer, lejebil med brændstof og vejafgifter, seværdigheder (svævebanen på Taffelbjerget koster 475 ZAR tur-retur online, entréen til Cape Point 595 ZAR), et simkort til hver og 10 % i drikkepenge. En returbillet fra London først i december koster yderligere ca. 25.300–37.500 ZAR pr. person. Du finder ruten i [Sydafrika på 10 dage](south-africa/south-africa-10-days).",
  "duration": "10 dage, ni hotelnætter",
  "base": "Cape Town, Stellenbosch og Knysna",
  "season": "Priser først i december 2026, uden for højsæsonen 10. december–10. januar",
@@ -56,8 +56,8 @@
   {
    "title": "Seværdigheder og smagninger",
    "paragraphs": [
-    "| For to (ZAR) | Budget | Mellemklasse | Øvre prisklasse |\n|---|---:|---:|---:|\n| Svævebanen på Table Mountain, returbilletter online | 950 | 950 | 950 |\n| Entré til Cape Point | 1.190 | 1.190 | 1.190 |\n| Kabelbanen Flying Dutchman, returbilletter | – | 250 | 250 |\n| Boulders (ca. 282 ZAR pr. person, 2026/27) | 564 | 564 | 564 |\n| Kirstenbosch | 540 | 540 | 540 |\n| Smagning på Neethlingshof, én person | 90 | 90 | 130 |\n| Franschhoek Wine Tram | 740 | 740 | 740 |\n| Plaisirs Wine Tram-smagning, for to | 210 | 210 | 210 |\n| Dagsbilletter til Babylonstoren | – | 380 | 380 |\n| Adgangstilladelser til Robberg | 160 | 160 | 160 |\n| Naturbeskyttelsesafgift ved Storms River Mouth | 844 | 844 | 844 |\n| **For to** | **5.288** | **5.918** | **5.958** |",
-    "Alle tre niveauer omfatter svævebanen på Table Mountain med billet købt online, almindelig entré til Cape Point, pingvinerne ved Boulders (ca. 282 ZAR pr. udenlandsk voksen, 2026/27), Kirstenbosch, Franschhoek Wine Tram med Plaisirs Wine Tram-smagning af fire vine til jer begge (105 ZAR pr. person), adgangstilladelsen til Robberg og SANParks' naturbeskyttelsesafgift ved Storms River Mouth. Den er 422 ZAR pr. udenlandsk voksen (2026/27 ifølge Gecko Tours). Smagningen på Neethlingshof på dag 5 regnes kun med for passageren, da chaufføren ikke smager. I mellemklassen kommer kabelbanen Flying Dutchman op til Cape Points gamle fyrtårn og en dagsbillet til Babylonstorens have til 190 ZAR oveni. Haven er et stop på den samme orange linje som Plaisir. Den øvre prisklasse omfatter de samme to plus Neethlingshofs Short Story-smagning til 130 ZAR.",
+    "| For to (ZAR) | Budget | Mellemklasse | Øvre prisklasse |\n|---|---:|---:|---:|\n| Svævebanen på Taffelbjerget, returbilletter online | 950 | 950 | 950 |\n| Entré til Cape Point | 1.190 | 1.190 | 1.190 |\n| Kabelbanen Flying Dutchman, returbilletter | – | 250 | 250 |\n| Boulders (ca. 282 ZAR pr. person, 2026/27) | 564 | 564 | 564 |\n| Kirstenbosch | 540 | 540 | 540 |\n| Smagning på Neethlingshof, én person | 90 | 90 | 130 |\n| Franschhoek Wine Tram | 740 | 740 | 740 |\n| Plaisirs Wine Tram-smagning, for to | 210 | 210 | 210 |\n| Dagsbilletter til Babylonstoren | – | 380 | 380 |\n| Adgangstilladelser til Robberg | 160 | 160 | 160 |\n| Naturbeskyttelsesafgift ved Storms River Mouth | 844 | 844 | 844 |\n| **For to** | **5.288** | **5.918** | **5.958** |",
+    "Alle tre niveauer omfatter svævebanen på Taffelbjerget med billet købt online, almindelig entré til Cape Point, pingvinerne ved Boulders (ca. 282 ZAR pr. udenlandsk voksen, 2026/27), Kirstenbosch, Franschhoek Wine Tram med Plaisirs Wine Tram-smagning af fire vine til jer begge (105 ZAR pr. person), adgangstilladelsen til Robberg og SANParks' naturbeskyttelsesafgift ved Storms River Mouth. Den er 422 ZAR pr. udenlandsk voksen (2026/27 ifølge Gecko Tours). Smagningen på Neethlingshof på dag 5 regnes kun med for passageren, da chaufføren ikke smager. I mellemklassen kommer kabelbanen Flying Dutchman op til Cape Points gamle fyrtårn og en dagsbillet til Babylonstorens have til 190 ZAR oveni. Haven er et stop på den samme orange linje som Plaisir. Den øvre prisklasse omfatter de samme to plus Neethlingshofs Short Story-smagning til 130 ZAR.",
     "Hvis du skifter Kirstenbosch ud med Robben Island på dag 4, koster det 330 ZAR ekstra pr. person. Udenlandske voksne betaler 600 ZAR for færgen og rundvisningen i fængslet. Bådene sejler fra Nelson Mandela Gateway kl. 09.00, 11.00, 13.00 og 15.00, hvis vejret tillader det. Book online på Robben Island Museums hjemmeside, så snart du kender datoerne."
    ]
   },
@@ -79,7 +79,7 @@
    "paragraphs": [
     "Kruger Nationalpark kræver en flyvetur og kommer derfor oven i beløbene her. Airlink flyver fra Cape Town til Skukuza Airport inde i parken. Billetterne fra Cape Town annonceres fra 3.216 ZAR pr. person, her regnet med for hver vej. Naturbeskyttelsesafgiften er ca. 692 ZAR pr. udenlandsk voksen for hver dag i parken. Tre nætter giver fire dage i parken:",
     "| Tre nætter i Kruger for to (ZAR) | Skukuza-lejren | Kruger Shalati Bridge House |\n|---|---:|---:|\n| Airlink Cape Town–Skukuza tur-retur, fra | 12.860 | 12.860 |\n| Naturbeskyttelsesafgift, fire dage | 5.536 | 5.536 |\n| Tre nætter med lokalsamfundstillæg på 1 % | 6.730 | 53.000 |\n| **I alt fra** | **25.130** | **71.400** |",
-    "I Skukuza Rest Camp koster en bungalow til selvforplejning ca. 2.220 ZAR pr. nat pr. enhed ifølge de vejledende priser fra Kruger-formidleren Siyabona Africa. Måltider, guidede ture og bil til parkens veje kommer oveni. Kruger Shalatis Bridge House ved Sabie-floden i Skukuza koster 8.745 ZAR pr. voksen pr. nat ved delt værelse for ophold på mindst tre nætter frem til 15. december 2026. Alle måltider, husets drikkevarer, to safariture om dagen og lufthavnstransfer er med. [Rejseplanen for 14 dage](south-africa/south-africa-14-days) tilføjer fire nætter i Kruger efter Kap-regionen, og [Kruger-guiden](south-africa/kruger-national-park) sammenligner lejre, guidede ture og lodger. Kruger er malariaområde. Britiske NaTHNaC anbefaler tabletter fra september til maj, og amerikanske CDC anbefaler dem året rundt."
+    "I Skukuza Rest Camp koster en bungalow til selvforplejning ca. 2.220 ZAR pr. nat pr. enhed ifølge de vejledende priser fra Kruger-formidleren Siyabona Africa. Måltider, guidede ture og bil til parkens veje kommer oveni. Kruger Shalatis Bridge House ved Sabie-floden i Skukuza koster 8.745 ZAR pr. voksen pr. nat i delt dobbeltværelse for ophold på mindst tre nætter frem til 15. december 2026. Alle måltider, husets drikkevarer, to safariture om dagen og lufthavnstransfer er med. [Rejseplanen for 14 dage](south-africa/south-africa-14-days) tilføjer fire nætter i Kruger efter Kap-regionen, og [Kruger-guiden](south-africa/kruger-national-park) sammenligner lejre, guidede ture og lodger. Kruger er malariaområde. Britiske NaTHNaC anbefaler tabletter fra september til maj, og amerikanske CDC anbefaler dem året rundt."
    ]
   },
   {
@@ -93,7 +93,7 @@
    "title": "Flyet fra London og den samlede pris i euro",
    "paragraphs": [
     "Virgin Atlantics priskalender viser returbilletter på økonomiklasse mellem London Heathrow og Cape Town til 1.117–1.658 GBP for afrejse mellem 2. og 9. december 2026, de datoer værelserne er prissat til. Det er ca. 25.300–37.500 ZAR pr. person ved Den Europæiske Centralbanks kurser 1. december 2026 (18,9137 ZAR og 0,83543 GBP pr. euro). Fra januar til marts falder selskabets laveste månedspriser til 770–812 GBP.",
-    "Med en billet først i december koster de ti dage ca. 46.300–58.500 ZAR pr. person på budget, 54.700–66.900 ZAR i mellemklassen og 74.900–87.100 ZAR i den øvre prisklasse. Rejsen på land i mellemklassen til 29.400 ZAR pr. person svarer til ca. 1.550 EUR eller 1.300 GBP."
+    "Med en billet først i december koster de ti dage ca. 46.300–58.500 ZAR pr. person på budget, 54.700–66.900 ZAR i mellemklassen og 74.900–87.100 ZAR i den øvre prisklasse. Udgifterne i landet i mellemklassen til 29.400 ZAR pr. person svarer til ca. 1.550 EUR eller 1.300 GBP."
    ]
   }
  ],
@@ -120,14 +120,14 @@
   },
   {
    "q": "Hvor meget er det i euro?",
-   "a": "Rejsen på land i mellemklassen til 29.400 ZAR pr. person svarer til ca. 1.550 EUR ved Den Europæiske Centralbanks kurs den 1. december 2026."
+   "a": "Udgifterne i landet i mellemklassen til 29.400 ZAR pr. person svarer til ca. 1.550 EUR ved Den Europæiske Centralbanks kurs den 1. december 2026."
   }
  ],
  "food": [],
  "hotelBases": [
   {
    "name": "Cape Town",
-   "note": "Fire nætter ved foden af Table Mountain i Gardens eller på strandpromenaden i Sea Point i den øvre prisklasse. Det er rutens første stop."
+   "note": "Fire nætter ved foden af Taffelbjerget i Gardens eller på strandpromenaden i Sea Point i den øvre prisklasse. Det er rutens første stop."
   },
   {
    "name": "Stellenbosch",
