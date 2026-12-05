@@ -1,5 +1,34 @@
 # Namibia edition log
 
+## Translation progress
+
+- Branch: `codex/namibia-translation`, based on `origin/main` at `42d62fecba1c40024a2ea14d5f237a3c2c012926` (English acceptance merged in PR #27 at `5f08656`).
+- Translate the 20 reviewed guides and the country hub in this order: `de fr it es sv nl da no fi pl pt cs hu ro`.
+- Next stages are independent translation precheck and review. Completed overlays are stamped `translated`.
+
+| Language | Stage | Guides | `translation_check.py` | `translation_qa.py` short / register / other-language |
+|---|---|---:|---|---:|
+| de | translated | 20 | ERROR 0, WARNING 18 | 0 / 0 / 8 |
+
+Next language: `fr`. Remaining after French: `it es sv nl da no fi pl pt cs hu ro`.
+
+German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
+
+German check warnings:
+
+- Source publications' own English titles triggered 12 detections in `damaraland`, `festivals-and-events-namibia`, `fish-river-canyon` (2), `health-and-safety-namibia`, `money-namibia`, `namibia-trip-cost`, `self-drive-namibia`, `sossusvlei`, `swakopmund`, `transport-namibia` and `windhoek`.
+- Four date-query parameters were counted as extra numbers in `best-time-namibia`, `fish-river-canyon`, `namibia-14-days` and `sossusvlei`. The literal parameter values match their sources.
+- `festivals-and-events-namibia` `sources[14].supports` includes the proper name `Commando No 1`. The food guide's restaurant table (`sections[1].paragraphs[1]`) includes `Leo's at the Castle` and `The Tug`.
+
+### English points for the pre-publication review
+
+- **Visa fees by age:** the opening summary, fee table, African-passport paragraph and FAQs in `entry-namibia` give child fees for ages 6–10 and adult fees from age 11. Yuki flagged that the Ministry of Home Affairs fact sheet v4 gives child fees to ages 6–11 (NAD 800 for eligible non-African passports and NAD 600 for eligible African passports) and adult fees from age 12. Review the matching statements in English and all 14 overlays together. [Ministry visa fact sheet, p. 6](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf#page=6)
+- **Passport validity:** Yuki flagged that Namibia Tourism Board's general entry FAQ measures the six months from entry, while the High Commission in the UK measures from departure in its tourist visa application materials. Check whether the two starting dates apply to different procedures before updating the English and corresponding overlays. `first-trip-namibia` also uses departure in the text while its UK FCDO source summary uses arrival. [Namibia Tourism Board FAQ](https://visitnamibia.com.na/faq/)
+- **Park fee basis:** `where-to-stay-namibia` and `sossusvlei` state that separate visit days from outside the park incur a new fee. Check that distinction against the English acceptance ruling, which leaves the charging basis open and gives the daily cost as a contingency.
+- **Before sunrise at Sossusvlei:** `namibia-10-days` and `where-to-stay-namibia` refer to reaching the pans in the plural. The English acceptance ruling specifies Sossusvlei itself, with the lodge's guided drive. Check the Dune 45 sunrise photo caption in `namibia-10-days` against the Sesriem opening time and drive from the gate.
+- **Swakopmund and Etosha budgets:** the two-night Swakopmund option drops Sandwich Harbour and day 3 dinner, although the following paragraph says each option has the same tours and meals. `etosha` gives a July–October supplement of about NAD 3,150 for two, while the two Okaukuejo nights and one Namutoni night at the listed room rates imply NAD 2,860. The diesel source labels in those two articles say December, while the figures are from November 2026.
+- **Roadside stops and SIM registration:** `solo-female-travel-namibia` includes busy rest areas in its allowed stops, while the English acceptance ruling limits the stops to fuel stations and police posts. Compare the same guide's MTC online-registration wording with the ruling on registering the SIM at a shop.
+
 ## Stage
 
 **english-reviewed (2026-12-05).** Accepted by an independent acceptor (section "Stage: english-reviewed" below);
