@@ -21,13 +21,13 @@ Counts below are from a partial check of complete guides in an isolated copy. Ea
 
 | Language | Complete guides / 20 | Number patches | ERROR | WARNING | QA short / register / other language |
 | --- | ---: | ---: | ---: | ---: | --- |
-| de | 8 | 0 | 1 | 27 | 0 / 5 / 1 |
-| fr | 8 | 0 | 0 | 32 | 0 / 1 / 1 |
-| it | 8 | 0 | 2 | 52 | 0 / 1 / 4 |
-| es | 8 | 0 | 3 | 32 | 0 / 12 / 0 |
-| sv | 8 | 0 | 0 | 28 | 0 / 1 / 0 |
-| nl | 9 | 0 | 2 | 41 | 0 / 1 / 6 |
-| da | 7 | 151 | 0 | 4 | 0 / 43 / 0 |
+| de | 14 | 0 | 3 | 48 | 0 / 8 / 2 |
+| fr | 13 | 0 | 0 | 60 | 0 / 1 / 1 |
+| it | 13 | 0 | 0 | 75 | 0 / 1 / 5 |
+| es | 14 | 0 | 6 | 50 | 0 / 15 / 0 |
+| sv | 13 | 1 | 0 | 33 | 0 / 3 / 0 |
+| nl | 15 | 1 | 4 | 67 | 0 / 2 / 9 |
+| da | 12 | 281 | 0 | 8 | 0 / 67 / 0 |
 
 The remaining languages are no, fi, pl, pt, cs, hu and ro. The partial check logs are `.work/translations/mauritius/checkpoint/<lang>-check.log`. In the current workspace use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. The draft PR contains the edition log at this checkpoint.
 
@@ -43,7 +43,13 @@ The remaining languages are no, fi, pl, pt, cs, hu and ro. The partial check log
 - `solo-female-travel-mauritius.json#sections[9].paragraphs[1]` applies the same 72-hour limit to PEP and emergency contraception and says neither works after that. `#sources[43].supports` gives 72 hours without distinguishing the medications or establishing that broader efficacy claim.
 - `mauritius-trip-cost.json#sections[1].paragraphs[1]` lists lunch and dinner under meals added for Veranda and LUX*, whereas `#sections[2].paragraphs[1]` includes the Grand Baie café breakfasts in the model. The transfer source summary in `#sources[49].supports` specifies journeys from the airport or between hotels, while `#sections[3].paragraphs[2]` budgets a journey to the airport.
 - `mauritius-7-days.json#sections[6].paragraphs[1]` appears to reverse the Port Louis condition: `#sections[3].paragraphs[2]` advises visiting on the way to the airport if the visit moves to day 7. `#sources[46].supports` retains the source’s 2% figure for Black River Gorges as an attribution; the English acceptance above removed the figure from the guide copy.
-- `best-time-mauritius.json#sources[3].supports` and `#sources[12].supports` express numbers of rainy days by month. The date checker interprets “10 to 13 September” and “17 to 18 July” as calendar dates. This is a checker false positive on the Italian scratch translation, which retains the counts, months and rain threshold. No dates have been introduced into the copy.
+- `best-time-mauritius.json#sources[3].supports` and `#sources[12].supports` express numbers of rainy days by month. The date checker interprets “10 to 13 September” and “17 to 18 July” as calendar dates. Source summaries use an explicit monthly rain-day count with compact month periods. This preserves the meaning and passes the checker.
+- `le-morne.json#sources[1].supports` places section 2 next to its length of 760 m and difficulty grade 3 next to the 260 m altitude. The checker originally parsed these as 2,760 m and 3,260 m. The isolated test copy corrects the grouping without changing guide text. A second checker fix distinguishes “B&Bs” in `where-to-stay-mauritius.json#sections[8].paragraphs[0]` and `#sources[37].supports` from the boliviano symbol “Bs”. The 242 translation-tool tests pass with both fixes.
+- `le-morne.json#sources[38].supports` describes EUR 1,500 for a maximum of four passengers and EUR 375 for each additional passenger. The reader guidance in `#sections[4].paragraphs[3]` preserves the four-passenger capacity. The rate PDF access restriction is already recorded below.
+- `port-louis.json#sections[5].paragraphs[3]` gives the 190 shuttle frequency without the weekday condition in `#sources[26].supports` and `transport-mauritius.json#sections[4].paragraphs[2]`.
+- `blue-bay-and-mahebourg.json#sections[6].paragraphs[2]` describes room rates as coming from the lodging sites. The USD 127 reference in `#sources[22].supports` is a KAYAK quote with no stated meal plan, while Chantauvent’s own pricing in `#sources[43].supports` specifies breakfast and gives rates in rupees.
+- `belle-mare-and-the-east.json#sections[3].paragraphs[0]` sends kayakers upriver, while `#sources[11].supports` describes paddling downriver. `#food[4].description` names the weekday package for a shellfish allergy while the grill menu also includes shellfish and the recorded source does not address cross-contact.
+
 
 ## English acceptance (2026-12-05, independent acceptor)
 
