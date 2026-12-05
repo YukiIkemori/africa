@@ -44,3 +44,7 @@ the finish gate: `docs/editions/mauritius.md`.
 | blue-bay-and-mahebourg | 8.5 | 8.5 | - | Île aux Aigrettes fee and boat times not published |
 
 "..." stands for the first writer's earlier rounds, listed in each guide's `review.notes`.
+
+## Finish pass, 2026-12-05
+
+Fix rounds 2-3 and sweeps after the handover are summarised in `docs/editions/mauritius.md` (section "Finish pass"); checklist results in `docs/runbooks/mauritius-english/finish-check-2026-12-05.md`.

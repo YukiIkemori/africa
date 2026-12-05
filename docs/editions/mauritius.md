@@ -12,6 +12,31 @@ from Stage B was started.
 The 2026-12-02 pause note (`docs/runbooks/mauritius-english-resume.md`) is superseded by this log and by
 `docs/runbooks/mauritius-handoff-english.md`, which has the per-guide scores, fixes and open items.
 
+## Finish pass (2026-12-05, after the handover)
+
+Resumed from `claude/mauritius-english-wip` and merged back into `claude/mauritius-english`. Fix round 2 on the 16
+guides below 8.5, a consistency sweep, round-3 scores, then the last fix round on 9 guides (booking-critical
+items only) and sweep 3. Closed by checklist, not by re-scoring (review-english SKILL 2b; Yuki, 2026-12-05).
+
+- Round-3 blind scores (before the last fixes): entry 8.3, festivals 8.2, first-trip 8.2, flic-en-flac 8.3,
+  trip-cost 8.2, money 8.3, port-louis 8.4, solo-female 8.2, transport 8.4; earlier in round 3: food 8.0,
+  belle-mare 8.2, grand-baie 7.9, blue-bay 8.2, chamarel 8.2, health 8.1, where-to-stay 8.2.
+- Checklist: no item MISSED; every undone item is recorded in its guide's review.notes. Results per guide:
+  `docs/runbooks/mauritius-english/finish-check-2026-12-05.md`.
+- Shared facts set in this pass: yellow fever by the Ministry list (Kenya, Tanzania, Rwanda, Uganda, Ethiopia,
+  Zambia among others), no separate transit rule, carry a certificate when connecting in a listed country;
+  All in One Travel Form free, every passenger, from 15 days before arrival to boarding; airport taxi 10-20%
+  extra 23:00-05:00 and 10% by card; Île aux Cerfs packages MUR 1,950 / 1,350, boats from 09:00, last package
+  boat 17:00; Île aux Aigrettes about EUR 24 per adult (booking agent); bus route 5 to Le Morne MUR 44;
+  coast-Port Louis 20-30 minutes, 30-45 at the morning rush.
+- Totals: 7 days MUR 132,100 and 10 days 155,000 for two at the hotels' lowest early-December rates
+  (trip-cost gives the December-average figures); festivals 3-5 March about MUR 30,200 all in;
+  flic-en-flac MUR 95,500; solo-female weeks MUR 44,000 / 72,000.
+- Open, no readable source (not invented): Casela day-ticket price; coast-Port Louis taxi fares; Blue Bay second
+  lagoon operator and dive price; Black River Gorges western entrance and Macchabée trail; Grand Baie local
+  taxi fares and glass-bottom boat; clinic and A&E fees; Christmas rates for the mid-range picks; contactless
+  payments; topless rule; Bras d'Eau size.
+
 ## Finish gate (2026-12-05, on `d3ae253`)
 
 - `article_check` for each of the 20 guides: only `published without review.factCheckedOn`.
