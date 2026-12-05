@@ -12,15 +12,18 @@
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
-- Completed languages: es, nl. Check results and dispositions are recorded below.
+- Completed languages: fr, es, nl. Check results and dispositions are recorded below.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
 ### Completed language checks
 
 | Language | Guides + country top | Number patches | ERROR | WARNING | QA short / register / other language |
 | --- | --- | ---: | ---: | ---: | --- |
+| fr | 20/20 + country top | 0 | 0 | 86 | 0 / 1 / 3 |
 | es | 20/20 + country top | 0 | 0 | 65 | 0 / 15 / 0 |
 | nl | 20/20 + country top | 0 | 0 | 82 | 0 / 2 / 14 |
+
+**fr.** All 3,745 stable IDs present. Country description 164 characters. Resolved the “only three-star” notice in `belle-mare-and-the-east#sources[45].supports` and made “non-drivers” explicit in `chamarel-and-black-river-gorges#food[2].mealPlan`. Remaining warnings reflect the translated cues “réservé aux adultes”, “en supplément”, “limitez-vous”, “gratuité”, “interdiction”, “exemption” and “facultatif”; leading zeros, 24-hour trading and intervals written as 1 h 15 or 1 h 30; and the operator's two quoted English tour names in `flic-en-flac-and-the-west#sources[45].supports`. The register hit in `first-trip-mauritius#intro` is the noun “ton” in “le ton”. The three language candidates are French prose: the Medine rainfall in `flic-en-flac-and-the-west#sources[19].supports`, the dish photo in `food-mauritius#photos.food-mauritius-3.alt`, and the drives in `mauritius-7-days#sources[51].supports`. Matched the stable IDs for government advisory scope, travel form and yellow-fever conditions, per-person and two-person prices, return fares, booking sequence and latest departures, stay lengths, undirected airport transfers, cyclone and swimming precautions, and timetable day restrictions.
 
 **es.** All 3,745 stable IDs present. Country description 168 characters. The numeric warnings are IVA/IV and VIH/VI (Roman-numeral false positives), added zeros in 24-hour times and translating “quarter past” precisely as a 14:15 deadline in `port-louis#sections[4].bullets[4]`. The other warnings include plain-language forms of “excluded”, “unavailable” and “prohibited”, the hotel's original “Adults Only” name, and the two official English tour names in `flic-en-flac-and-the-west#sources[45].supports`. Register candidates are subordinate subjunctives such as “pídele que organice” and the noun “cruce”. Direct address uses tú. Matched the stable IDs for advisory scope, admission and passports, fares and currency, booking/minimum times and nights, transfer direction, permitted watching and swimming, travel form, yellow-fever age/countries/connections and the weekday/Sunday timetables. Examples: `entry-mauritius#sections[2].paragraphs[0]` and `#sections[3].paragraphs[1]`, `festivals-and-events-mauritius#sections[2].paragraphs[1]`, `transport-mauritius#sections[4].paragraphs[2]`, and `mauritius-trip-cost#answer`.
 
