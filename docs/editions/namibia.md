@@ -12,8 +12,9 @@
 | de | translated | 20 | ERROR 0, WARNING 18 | 0 / 0 / 8 |
 | fr | translated | 20 | ERROR 0, WARNING 23 | 0 / 0 / 13 |
 | it | translated | 20 | ERROR 0, WARNING 29 | 0 / 0 / 27 |
+| es | translated | 20 | ERROR 0, WARNING 31 | 0 / 0 / 7 |
 
-Next language: `es`. Remaining after Spanish: `sv nl da no fi pl pt cs hu ro`.
+Next language: `sv`. Remaining after Swedish: `nl da no fi pl pt cs hu ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -39,6 +40,10 @@ Italian check warnings comprise 11 original source titles, four original date qu
 - `solo-female-travel-namibia` `sources[41].supports` repeats 24 in « 24 ore su 24 ».
 - `sossusvlei` `sources[3].supports` retains the source's 4-to-8-day hike and separate 4-day price.
 - `where-to-stay-namibia` `sources[16].supports` repeats 2027 across discontinuous dates.
+
+Spanish `country.json` description is 164 characters. `translation_numbers.py` flags the same literal OSRM path. All seven other-language candidates are retained English source titles. Cross-language duplicate count for the four completed languages is 0.
+
+Spanish check warnings: 11 original English source titles, four literal date query parameters and the proper restaurant names in the food table, as in Italian. Ten uses of `IVA` are read as Roman `IV` in the same three guides as Italian. Two uses of `VIH` in `health-and-safety-namibia` have the same detection as French. The remaining three are the repeated year in the Camp Kipwe date ranges in `damaraland` `sources[10].supports` and `where-to-stay-namibia` `sources[16].supports`, and the two uses of 4 in `sossusvlei` `sources[3].supports` for the hike range and the separate 4-day price.
 
 ### English points for the pre-publication review
 
