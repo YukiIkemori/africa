@@ -12,16 +12,19 @@
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
-- Completed languages: fr, es, nl. Check results and dispositions are recorded below.
+- Completed languages: de, fr, es, nl. Check results and dispositions are recorded below.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
 
 ### Completed language checks
 
 | Language | Guides + country top | Number patches | ERROR | WARNING | QA short / register / other language |
 | --- | --- | ---: | ---: | ---: | --- |
+| de | 20/20 + country top | 0 | 0 | 90 | 0 / 15 / 5 |
 | fr | 20/20 + country top | 0 | 0 | 86 | 0 / 1 / 3 |
 | es | 20/20 + country top | 0 | 0 | 65 | 0 / 15 / 0 |
 | nl | 20/20 + country top | 0 | 0 | 82 | 0 / 2 / 14 |
+
+**de.** All 3,745 stable IDs present. Country description 166 characters. Retranslated the five short candidates. The checker warnings cover 50 alternative limitation expressions (“verboten”, “weder … noch”, “freiwillig” or “statt”, and the official “Adults Only” listing), 39 numeric formatting or word-to-digit differences (“four-star” and “4-Sterne”, or “noon” and “12:00”), and one use of the operator's two quoted English tour names in `flic-en-flac-and-the-west#sources[45].supports`. The 15 register candidates are French proper names with “du”, such as Rivière du Rempart and L’Aventure du Sucre. The five language candidates are venue, menu and stop names and original French newspaper titles, including `festivals-and-events-mauritius#sources[42,44].label`. Matched the stable IDs for the advisories, yellow-fever age/countries/transit, the travel form, admissions and passports, room occupancy and night counts, booking deadlines, 24-hour and weekday/Sunday schedule differences, accident and swimming precautions, undirected transfers, round-trip fares and totals. The budget lines are “Posten” and the Rodrigues round-trip is “Hin- und Rückflug”.
 
 **fr.** All 3,745 stable IDs present. Country description 164 characters. Resolved the “only three-star” notice in `belle-mare-and-the-east#sources[45].supports` and made “non-drivers” explicit in `chamarel-and-black-river-gorges#food[2].mealPlan`. Remaining warnings reflect the translated cues “réservé aux adultes”, “en supplément”, “limitez-vous”, “gratuité”, “interdiction”, “exemption” and “facultatif”; leading zeros, 24-hour trading and intervals written as 1 h 15 or 1 h 30; and the operator's two quoted English tour names in `flic-en-flac-and-the-west#sources[45].supports`. The register hit in `first-trip-mauritius#intro` is the noun “ton” in “le ton”. The three language candidates are French prose: the Medine rainfall in `flic-en-flac-and-the-west#sources[19].supports`, the dish photo in `food-mauritius#photos.food-mauritius-3.alt`, and the drives in `mauritius-7-days#sources[51].supports`. Matched the stable IDs for government advisory scope, travel form and yellow-fever conditions, per-person and two-person prices, return fares, booking sequence and latest departures, stay lengths, undirected airport transfers, cyclone and swimming precautions, and timetable day restrictions.
 
