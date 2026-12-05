@@ -70,6 +70,7 @@ baseline. All delivered guides have status `translated`.
 | no | 21 + hub | 4,006 | 148 | 0 | 73 | 0/0/0/0 | 4 |
 | fi | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
 | ro | 21 + hub | 4,006 | 170 | 0 | 44 | 0/13/2/0 | 0 |
+| pl | 21 + hub | 4,006 | 147 | 0 | 11 | 0/0/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -82,6 +83,9 @@ baseline. All delivered guides have status `translated`.
 - **da (2026-12-05):** Six warnings: three retained limitations (balloon fee exclusion, national-park-only admission, smaller tidal recession), two repeated 2027 years at date-range endpoints, and the official name The Z Hotel. The 113 register candidates are Danish prepositions or I alt, with du used for address.
 - **pt (2026-12-05):** 147 warnings cover Roman numerals detected in IVA and VIH, the Roman form XIX, repeated years on localized date ranges, the official name The Z Hotel, and the festival venue still unannounced. Four language candidates are correctly written in European Portuguese (tariff tables in Kilimanjaro and transport, money sources[9].supports, and ten-day itinerary sources[32].supports).
 - **no (2026-12-05):** Seventy warnings are repeated source years on localized date ranges, two are the Norwegian century expression 1800-tallet, and one is the official name The Z Hotel. The four number candidates are verified Flightlink version 1.1 identifiers, which retain the decimal point in transport sources[38].label, best-time sources[25].label, safari sources[13].label and Serengeti sources[46].label.
+- **fi (2026-12-05):** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
+- **ro (2026-12-05):** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
+- **pl (2026-12-05):** Two Ngorongoro warnings are Polish 1990s decade formatting, two in the ten-day itinerary and seven in Stone Town are nineteenth-century and decade notation. The source years and decades are retained. Cross-language review clarified one-way versus return fares in transport and each-way airport fares in the festival answer.
 
 #### Cross-language corrections
 
@@ -100,8 +104,6 @@ baseline. All delivered guides have status `translated`.
 - Swedish, `first-trip-tanzania.json#sections[6].bullets[6]`: restored the far south-east.
   Portuguese, `zanzibar-beaches.json#sections[8].paragraphs[0]`: kept the specific wording
   of burglaries in accommodation.
-- **fi (2026-12-05):** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
-- **ro (2026-12-05):** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
 
 #### English source questions for separate review
 

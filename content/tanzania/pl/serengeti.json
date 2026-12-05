@@ -1,0 +1,493 @@
+{
+ "lang": "pl",
+ "source": "serengeti",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Serengeti",
+ "province": "Północna Tanzania",
+ "title": "Serengeti miesiąc po miesiącu: rejon, obóz i dojazd",
+ "description": "Wybierz rejon Serengeti na swój miesiąc, od narodzin młodych w Ndutu po przeprawy przez Marę. Znajdź obóz i zaplanuj dojazd lub przelot oraz liczbę noclegów.",
+ "searchIntent": "Safari w Serengeti: wybór rejonu i obozu według miesiąca, dojazd z Aruszy, opłaty i safari balonem.",
+ "intro": "W Serengeti największą atrakcją jest horyzont. Trawa sięga granicy nieba, a wśród niej wyrastają akacje i granitowe ostańce kopje, na których w pełnym widoku leżą lwy i lamparty. W niektórych miesiącach widać też długie kolumny gnu. Park jest tak rozległy, że od miejsca noclegu zależy to, co zobaczysz, a od miesiąca zależy, w której części warto rezerwować.",
+ "answer": "Zarezerwuj dwie noce w Seronerze, żeby zobaczyć osiadłe duże koty, albo trzy w rejonie, w którym w Twoim miesiącu będą stada: w Ndutu mniej więcej od grudnia do marca, z największą liczbą narodzin w lutym, lub koło Kogatende na przeprawy przez Marę mniej więcej od lipca do października. Zacznij od rezerwacji obozu. Obozy na północy w miesiącach przepraw często zapełniają się rok lub wcześniej. Wstęp do Serengeti kosztuje 178 850 TZS (około 67 USD) za dorosłego za 24 godziny. Prywatne pięciodniowe safari samochodem z Aruszy z dwiema nocami w Serengeti kosztuje około 5 650 USD za dwie osoby ze wszystkim w cenie. Z Aruszy do Seronery jest około 306 km drogą, czyli cały dzień jazdy, lub godzina lotu z lotniska Arusza.",
+ "duration": "2–3 noce",
+ "base": "Ndutu od grudnia do marca, dolina Seronery przez cały rok, zachodni korytarz w czerwcu i na początku lipca oraz Kogatende na północy od lipca do października",
+ "season": "Stada krążą po okręgu, więc najlepszy rejon zależy od miesiąca: południe od grudnia do marca, centrum w kwietniu i maju, zachodni korytarz w czerwcu i na początku lipca, północ mniej więcej od lipca do października oraz wschód w październiku i listopadzie.",
+ "stayText": "Wybierz obóz w rejonie przewidzianym na swój miesiąc. Obóz w rejonie {places} pozwoli zaczynać dzienne safari blisko miejsc, w których powinny być wtedy stada.",
+ "keywords": [
+  "Serengeti",
+  "safari w Serengeti",
+  "wielka migracja",
+  "Seronera",
+  "Ndutu",
+  "safari w Tanzanii"
+ ],
+ "sections": [
+  {
+   "title": "Krajobrazy i dzikie zwierzęta Serengeti",
+   "paragraphs": [
+    "Park obejmuje około 15 000 km kwadratowych trawiastych równin, terenów zadrzewionych i granitowych ostańców zwanych kopje. W słynnej migracji uczestniczy ponad dwa miliony gnu, zebr i gazeli. Żyją tu również słonie, likaony, lamparty, gepardy i niewielka populacja nosorożców czarnych. Park jest na Liście Światowego Dziedzictwa UNESCO.",
+    "Na południu płaska, bezdrzewna równina z niską trawą ciągnie się po horyzont. Bliżej centrum, wokół doliny Seronery, krajobraz urozmaicają akacje i granitowe ostańce zwane kopje. Każdy ostaniec zatrzymuje dość wody, by utrzymać własny mały świat roślin i zwierząt, i stanowi naturalny punkt widokowy. Zachodni korytarz biegnie wzdłuż rzeki Grumeti i porastającego jej brzegi lasu galeriowego. Na północ rozciągają się obszary z luźnym drzewostanem i wzgórza sięgające rzeki Mara i granicy z Kenią. To najodleglejszy rejon parku, a po kenijskiej stronie jego przedłużeniem jest Maasai Mara.",
+    "Seronera leży w centrum. Mieści administrację parku i jego najbardziej ruchliwe lądowisko, więc większość pierwszych wizyt zaczyna się tutaj."
+   ]
+  },
+  {
+   "title": "Wybierz rejon według miesiąca",
+   "paragraphs": [
+    "Stada krążą po parku i zapuszczają się do Kenii, podążając za deszczem i świeżą trawą. Dokładny przebieg sezonu zmienia się co roku wraz z opadami. Tabela pokazuje typowy cykl. Zarezerwuj rejon na swój miesiąc.",
+    "| Miesiące | Gdzie są stada | Gdzie spać |\n|---|---|---|\n| Mniej więcej od grudnia do marca | Południowe równiny z niską trawą wokół Ndutu, najwięcej młodych rodzi się w lutym | Ndutu i południowe równiny |\n| Kwiecień i maj | Stada idą na północ przez środkowe Serengeti i ostańce Moru | Seronera. Niektóre obozy zamykają się w kwietniu i maju |\n| Czerwiec i początek lipca | Zachodni korytarz i rzeka Grumeti | Zachodni korytarz lub Seronera |\n| Mniej więcej od lipca do października | Północ Serengeti i rzeka Mara. Najwięcej przepraw przypada na sierpień i wrzesień, a przeprawy na południe na październik | Koło Kogatende na północy |\n| Październik i listopad | Stada idą na południe przez wschodnią część parku i równiny Namiri | Seronera |",
+    "W długiej porze deszczowej, mniej więcej od połowy marca do maja, i w krótkiej, mniej więcej od końca października do połowy grudnia, równiny się zielenią. Najspokojniej jest w kwietniu i maju, kiedy większość odwiedzających unika błota. Drogi w parku są gruntowe i po ulewach mogą być niebezpieczne lub nieprzejezdne, więc w tych miesiącach ważny jest samochód z napędem na cztery koła. Pogodę w całym kraju opisuje [przewodnik po najlepszych terminach](tanzania/best-time-tanzania)."
+   ]
+  },
+  {
+   "title": "Ndutu i południowe równiny od grudnia do marca",
+   "paragraphs": [
+    "Od grudnia stada rozpraszają się po południowym stepie z niską trawą między wąwozem Olduvai, ostańcami Gol, Naabi Hill i jeziorem Lagarja. Trawa jest tam dość bogata, by zapewnić pożywienie w okresie narodzin. Najwięcej młodych rodzi się w lutym, około 500 000 na tych równinach. Noworodki przyciągają lwy, gepardy i hieny. Na płaskim, otwartym terenie ich polowania widać z samochodu. Najlepsze miesiące, by obserwować, jak matki bronią młodych, to luty i marzec.",
+    "W samym Ndutu akacje okalają dwa małe jeziora sodowe, Ndutu (zwane też Lagarja) i Masek. Gdy jest woda, zlatują się flamingi. Jezioro Ndutu jest sezonowe i może wyschnąć całkowicie. Okolica leży tuż poza parkiem, na Obszarze Chronionym Ngorongoro. Jeśli nocujesz tutaj, płacisz opłatę za ten obszar zamiast za Serengeti.",
+    "W lutym ze Seronery nadal możesz dotrzeć do stad. Ostańce Gol leżą około 60 km szutrowymi drogami parku od Seronery, około dwóch godzin jazdy w jedną stronę. Na przejazd tam i z powrotem przeznacz całodniowe safari. TANAPA pobiera 25 550 TZS (około 10 USD) za wjazd pojazdu na teren ostańców Gol. Noc w Ndutu pozwoli Ci być przy stadach o świcie i zmierzchu. To naturalna baza, jeśli lecisz zobaczyć narodziny młodych."
+   ]
+  },
+  {
+   "title": "Środkowe Serengeti i Seronera przez cały rok",
+   "paragraphs": [
+    "Jeśli możesz zarezerwować tylko jeden rejon, wybierz dolinę Seronery. Sieć dróg jest tu najgęstsza w parku, co ułatwia pierwszą wizytę. Rzeka Seronera i sąsiednie ostańce przyciągają zwierzęta przez cały rok, nawet gdy główne stada są gdzie indziej. Dolina jest mozaiką otwartych równin, lasu galeriowego, ostańców i wodopojów. W ciągu dnia możesz objechać wielkie ostańce Great Kopjes, gdzie w pełnym widoku odpoczywają lwy i lamparty, oraz równiny między nimi, gdzie polują gepardy.",
+    "Większość ostańców możesz oglądać tylko z samochodu, ale na dwa wolno wejść. Możesz wejść pieszo na ostaniec koło bramy Naabi Hill, a z przewodnikiem także na ostańce Moru na południe od Seronery, gdzie pracują strażnicy nosorożców. Ze skał widać środkowe równiny. W jaskini na ostańcach Moru namalowano tarcze, słonie i abstrakcyjne linie w bieli, żółci, czerni i czerwieni masajskich tarcz.",
+    "Z doliny dotrzesz w jeden dzień do ostańców Moru i równin w kierunku Naabi, ale nie na przeprawy przez rzekę Mara."
+   ]
+  },
+  {
+   "title": "Zachodni korytarz i rzeka Grumeti w czerwcu i na początku lipca",
+   "paragraphs": [
+    "Do czerwca stada wraz z młodymi, które są już dość silne, by dotrzymać im kroku, przemieszczają się zachodnim korytarzem na północny zachód nad rzekę Grumeti. Najlepszy czas na wizytę to czerwiec i początek lipca. Trwa też ruja gnu. Równiny rozbrzmiewają głosami samców broniących swoich tymczasowych terytoriów. Inną atrakcją są krokodyle w Grumeti. Największe żyją koło Kirawiry, gdzie rzeka nie wysycha. W lesie galeriowym są hipopotamy, mnóstwo ptaków oraz czarno-białe gereziki w koronach drzew. Równiny Ndabaka w kierunku Jeziora Wiktorii to zadrzewiona sawanna z dzikimi zwierzętami o każdej porze roku.",
+    "Z obozu w Seronerze wybierz się do korytarza na cały dzień. Lądowisko Grumeti jest około 92 km drogą w jedną stronę od lądowiska Seronera. Od zachodu do korytarza prowadzi osobna brama Ndabaka. Ceny obozów w korytarzu zaczynają się znacznie powyżej stawek tańszych obozów w Seronerze. Przy średnim budżecie wybierz całodniowe safari z Seronery lub przyleć na jedną czy dwie noce."
+   ]
+  },
+  {
+   "title": "Północne Serengeti i rzeka Mara od lipca do października",
+   "paragraphs": [
+    "Z tego widoku słynie wielka migracja. Dziesiątki tysięcy gnu i zebr zbierają się na stromych brzegach Mary, wahają się i rzucają do wody, w której czekają krokodyle. W parku tylko Mara płynie przez cały rok, dlatego stada przychodzą nad nią w porze suchej. Najwięcej przepraw przypada na sierpień i wrzesień. Zatrzymaj się koło Kogatende na dalekiej północy, by mieć krótki dojazd do miejsc przepraw.",
+    "Obozy na szczyt sezonu często zapełniają się rok lub wcześniej. Kogatende to około 137 km drogami parku od lądowiska Seronera. Z obserwacją zwierząt to niemal cały dzień, który oszczędzisz, jeśli przylecisz. Po przeprawach stada zawracają na południe. W październiku i listopadzie zwykle idą przez wschodnią część parku, gdzie na równinach Namiri polują gepardy, a do grudnia wracają na południowe równiny. Lobo, we wzgórzach na północnym wschodzie między Seronerą a Marą, ma własne lądowisko w sieci Coastal Aviation."
+   ]
+  },
+  {
+   "title": "Wybór obozu",
+   "paragraphs": [
+    "Większość obozów w parku zapewnia pełne wyżywienie, a przejazdy safari są w cenie albo w osobno rezerwowanym pakiecie safari. Niektóre obozy stoją w jednym miejscu przez cały rok, inne przenoszą się za stadami. Obóz mobilny wybieraj więc według jego lokalizacji w Twoim miesiącu. Mobilny obóz Nasikia stoi na przykład koło Ndutu od grudnia do marca i koło Kogatende od czerwca do października.",
+    "Przed porównaniem cen sprawdź, co obejmuje stawka. Najtańsze oferty obejmują pokój i posiłki, a opłaty parkowe i przejazdy safari są osobno. Droższe dodają podstawowe napoje, przejazdy safari organizowane przez obóz i transfery z lądowiska, więc przy przylocie nie potrzebujesz osobnego samochodu. Tak działa pakiet safari Nasikia: w 2027 roku 575 USD od osoby za noc, z pełnym wyżywieniem, wspólnymi przejazdami safari i transferami na lądowisko i z niego. Na wyjazd za stadami nadaje się obóz mobilny, bo stoi w sezonie blisko nich. Wokół Seronery, gdzie duże koty są cały rok, kieruj się ceną i zakresem pakietu. O obozach na dalszych odcinkach trasy, w tym na krawędzi krateru, przeczytasz w [przewodniku po noclegach](tanzania/where-to-stay-tanzania).",
+    "Najtańsze noce w parku spędzisz w namiocie na jednym z publicznych kempingów TANAPA w ramach safari kempingowego z Aruszy. Pięciodniowa trasa kempingowa Avocet Tanzania Safaris kosztuje w 2027 roku 1 080 USD od osoby przy co najmniej dwóch uczestnikach, z opłatami parkowymi, sprzętem kempingowym i śpiworem. Inną metodą obniżenia kosztów jest miejsce na wspólnym safari z noclegami w lodżach. Obie opcje zestawiamy w [przewodniku po safari](tanzania/safari-tanzania)."
+   ]
+  },
+  {
+   "title": "Samochodem z Aruszy przez Obszar Chroniony Ngorongoro",
+   "paragraphs": [
+    "Z Aruszy do Seronery jest około 306 km drogą, czyli cały dzień z obserwacją zwierząt i około 7 godzin samej jazdy. Wygodna jednodniowa wycieczka do Serengeti jest więc nierealna. Bramy Obszaru Chronionego Ngorongoro są otwarte od 06:00 do 18:00. Brama Lodoare leży około 160 km od Aruszy, około dwóch godzin jazdy asfaltem. Wyjedź z Aruszy około 07:00, by przeciąć obszar i dotrzeć do obozu z czasem na obserwację zwierząt po drodze. Trasa mija wjazd do Parku Narodowego Jeziora Manyara, wspina się po zboczu Wielkiego Rowu Wschodniego przez pola uprawne do Obszaru Chronionego Ngorongoro, schodzi na równiny obok wąwozu Olduvai, gdzie Louis i Mary Leakey znaleźli czaszkę „Człowieka Dziadka do Orzechów”, który żył około 1,75 miliona lat temu, i wjeżdża do parku przez bramę Naabi Hill. Pozostałe wjazdy to brama Ndabaka na zachodzie i brama Klein’s na północnym wschodzie.",
+    "Opłata za Obszar Chroniony Ngorongoro jest ważna 24 godziny od każdego wjazdu, więc za przejazd w każdą stronę płacisz osobno, nawet bez postoju. Większość tras dzieli przejazd noclegiem przy kraterze i zjazdem na dno, który sam w sobie jest atrakcją. Krawędź i zjazd opisuje [przewodnik po kraterze Ngorongoro](tanzania/ngorongoro-crater). Pełne wyżywienie obejmuje posiłki w obozie. Do zaplanowania pozostają lunch koło Karatu w drodze do parku i kolacja w Aruszy."
+   ]
+  },
+  {
+   "title": "Przylot do parku i wylot na Zanzibar",
+   "paragraphs": [
+    "Flightlink lata z lotniska Arusza do Seronery o 07:00 i 10:00 oraz po południu. Lot trwa godzinę. Loty powrotne są o 08:30 i 11:30 oraz po południu. Do lutego 2027 roku loty do Kogatende, Grumeti, Ndutu i innych lądowisk prowadzą przez Seronerę. Od marca 2027 roku do Kogatende są bezpośrednie loty o 07:00, 10:30 i 14:15, które lądują po 1 godzinie i 5 minutach. Pozostałe lądowiska są obsługiwane na życzenie. Organizatorzy i obozy zwykle rezerwują miejsca razem z safari. Do lutego 2027 roku obowiązują stawki Flightlink dla pośredników, do których organizator dolicza marżę. Późniejsze opublikowane stawki są cenami wyjściowymi.",
+    "| W jedną stronę, od osoby | Do 28 lutego 2027 | Od marca do maja 2027 | Od czerwca 2027 do lutego 2028 |\n|---|---|---|---|\n| Arusza–Seronera lub Kogatende | 120 USD | od 100 USD | od 125 USD |\n| Seronera–Arusza | 210 USD | od 165 USD | od 200 USD |\n| Kogatende–Arusza (do lutego 2027 również Ndutu i inne lądowiska) | 295 USD | od 225 USD | od 275 USD |\n| Seronera–Zanzibar przez Aruszę | 395 USD | od 325 USD | od 400 USD |",
+    "Coastal Aviation lata z Aruszy do Serengeti o 07:45 i 10:15, z Kilimandżaro o 10:50 i 14:30, a z Serengeti z powrotem do Aruszy o 10:45 i dalej na Zanzibar o 11:00. Jeden rozkład obejmuje dziesięć lądowisk w Serengeti, w tym Seronerę, Kogatende, Lobo, Grumeti i Ndutu. Godzina lądowania zależy od lądowiska, a Coastal podaje cenę przy rezerwacji. Do kenijskiego Maasai Mara nie ma krótkiego bezpośredniego przelotu przez granicę. W rozkładzie Flightlink na lata 2027–28 trasa z Kogatende do Mara prowadzi przez Aruszę i Nairobi Wilson, ze startem o 08:20 i lądowaniem o 15:15, od 650 USD w jedną stronę.",
+    "Pakuj się do miękkiej torby. Flightlink dopuszcza jedną miękką torbę o wadze 20 kg łącznie z bagażem podręcznym, bez sztywnych walizek ani bagażu na kółkach. Coastal przyjmuje łącznie 15 kg na pasażera razem z bagażem podręcznym i aparatami. Jeśli łączysz linie, zastosuj niższy limit. Warto połączyć lot z przejazdem. Dojedź przez okolice krateru i wyleć z Seronery do Aruszy lub prosto na Zanzibar, by uniknąć drugiego długiego przejazdu. Loty, drogi i promy w całym kraju porównuje [przewodnik po transporcie](tanzania/transport-tanzania)."
+   ]
+  },
+  {
+   "title": "Lot balonem nad równinami",
+   "paragraphs": [
+    "Wspólny lot balonem Serengeti Balloon Safaris trwa około godziny i kosztuje 599 USD od osoby, z toastem szampanem po lądowaniu i ciepłym śniadaniem pod akacją. Cena nie obejmuje wstępu do parku. Balon startuje o wschodzie słońca. Nad środkowym Serengeti lata cały rok, nad zachodnim korytarzem i północą od czerwca do października, a nad Ndutu od 20 grudnia do 31 marca. Zarezerwuj lot z rejonu swojego obozu na pierwszy poranek. Z góry zobaczysz teren, po którym będziesz jeździć do końca pobytu, a jeśli lot odwołają, pozostanie kolejny wolny poranek. W środkowym Serengeti goście spotykają się z kierowcą-przewodnikiem w Seronera Visitor Centre około 09:45."
+   ]
+  },
+  {
+   "title": "Opłaty, zasady parku i bezpieczeństwo",
+   "paragraphs": [
+    "Dorosły nierezydent płaci w Serengeti 178 850 TZS (około 67 USD) za 24 godziny od wjazdu. Są to stawki TANAPA na rok 2026/27, podane w szylingach tanzańskich z 18% VAT. Dzieci od 5 do 15 lat płacą 51 100 TZS (około 19 USD), a poniżej piątego roku życia wchodzą bezpłatnie. Jeśli organizator wymienia opłaty parkowe w pakiecie, są pokryte w cenie. Jeśli podróżujesz samodzielnie, zapłacisz przez system rezerwacji TANAPA, kartą przy bramie, płatnością mobilną lub przelewem bankowym. Za Ndutu i przejazd przez Obszar Chroniony Ngorongoro organizatorzy podają 70,80 USD za dorosłego za 24 godziny z VAT. Lodże i obozy w Serengeti doliczają opłatę koncesyjną za dorosłego za noc. TANAPA podaje 153 300 TZS (około 57 USD) z VAT od lipca do września 2026 roku, a organizatorzy podają stawki na pozostałe miesiące w cenie pakietu. W Ndutu tę opłatę zastępuje opłata Obszaru Chronionego: 59 USD za dorosłego za noc z VAT w lodży lub stałym obozie namiotowym oraz 70,80 USD w mobilnym obozie na specjalnym polu kempingowym, według stawki mobilnego obozu Nasikia.",
+    "Stosuj się do poleceń kierowcy-przewodnika i strażników parku. Wysiadaj tylko wtedy, gdy powiedzą, że jest bezpiecznie, i zachowaj odległość od zwierząt. Dzikie zwierzęta często wchodzą do obozów, więc po zmroku nie chodź po obozie bez eskorty pracownika. Na spacery organizowane przez obozy wyruszysz z uzbrojonym strażnikiem parku.",
+    "Ryzyko malarii jest wysokie we wszystkich rejonach Tanzanii poniżej 1 800 m. Tabletki i zalecenia rządowe opisuje [przewodnik po zdrowiu i bezpieczeństwie](tanzania/health-and-safety-tanzania). Muchy tse-tse mogą przenosić śpiączkę afrykańską. W Serengeti gryzą w dzień, nawet przez cienką tkaninę, a repelent słabo je odstrasza. Na safari załóż więc grubsze ubrania z długimi rękawami i długie spodnie. Rezerwuj u zaufanego organizatora i nie kupuj safari od naganiacza na lotnisku ani w mieście."
+   ]
+  },
+  {
+   "title": "Ile nocy zaplanować",
+   "paragraphs": [
+    "Dwie noce to minimum na pierwszą wizytę. Dają cały dzień na safari oraz popołudnie przed nim i poranek po nim. Trzecia noc daje czas na balon, drugi rejon lub cierpliwe oczekiwanie na przeprawę. Przejazdy między rejonami po drogach gruntowych zajmują całe godziny, więc zostań w jednym, chyba że podążasz za stadami. Na trasie po północy z sześcioma noclegami, opisanej w naszym [planie na siedem dni](tanzania/tanzania-7-days), dwie noce w Serengeti przypadają między Tarangire a kraterem Ngorongoro."
+   ]
+  },
+  {
+   "title": "Ile kosztuje safari w Serengeti",
+   "paragraphs": [
+    "| Wyjazd dla dwóch dorosłych | Od osoby | Za dwie osoby |\n|---|---|---|\n| Trasa samochodem: 5 dni prywatnie z 2 nocami w środkowym Serengeti, luty 2027 | około 2 820 USD | około 5 650 USD |\n| Przeprawy przez Marę: przelot na 3 noce koło Kogatende, sierpień 2027 | od 3 410 USD | od 6 820 USD |\n| Narodziny młodych: przelot na 3 noce w Ndutu, luty 2027 | od 3 470 USD | od 6 940 USD |",
+    "Trasa samochodem to pięciodniowe prywatne safari dla dwóch osób z Nkollo Tours & Safaris, za 2 178 USD od osoby w 2027 roku. Dzień po dniu opisuje je nasz [przewodnik po safari](tanzania/safari-tanzania). W cenie są opłaty parkowe dla nierezydentów, noclegi, kierowca-przewodnik z samochodem, safari w kraterze, transfer lotniskowy w obie strony oraz wymienione posiłki i napoje. Cena nie obejmuje dodatkowych noclegów, napiwków ani rzeczy osobistych. W Serengeti nocujesz w Safari Haven Serengeti Camp, obozie namiotowym średniej klasy w środkowej części parku. W lutym podczas całodniowego safari dojedziesz do stad koło ostańców Gol. Pobyt w Ndutu to wariant z przelotem w tabeli. Dolicz noc w Aruszy przed wyjazdem (130 USD za pokój dla dwóch osób ze śniadaniem i podatkami w Ahadi Lodge oraz po 20 USD od osoby za kolację, łącznie 170 USD), opłatę koncesyjną w Serengeti za dwie noce około 57 USD za dorosłego (230 USD), wjazdy pojazdu do Tarangire, Serengeti i Jeziora Manyara po około 13 USD (40 USD), których oferta Nkollo nie wymienia wśród opłat parkowych, napiwki po 15 USD od osoby za dzień (150 USD), wizy po 50 USD od osoby i obowiązkowe ubezpieczenie przy wjeździe po 44 USD za dorosłego (188 USD) oraz 10% zapasu. Całość kosztuje około 5 650 USD dla dwóch osób, czyli około 2 820 USD od osoby.",
+    "Oba warianty z przelotem odpowiadają opisanym wyżej okresom wędrówki. Obejmują noc w tej samej lodży w Aruszy, gdzie pokój dla dwóch osób w sierpniu kosztuje 150 USD, a potem trzy noce w tym samym mobilnym obozie w każdym sezonie, według jego cennika bezpośredniego na 2027 rok, ze wspólnymi przejazdami safari. W Ndutu obóz stoi na Obszarze Chronionym Ngorongoro. Za wyjazd safari na równiny samego parku w kierunku ostańców Gol lub Naabi Hill płacisz dodatkowo za Serengeti 178 850 TZS (około 67 USD) za dorosłego za 24 godziny.",
+    "| Pozycja dla dwóch dorosłych | Kogatende, sierpień 2027 | Ndutu, luty 2027 |\n|---|---|---|\n| Nasikia Mobile Migration Camp, 3 noce z pakietem safari (pełne wyżywienie, wspólne przejazdy safari i transfery z lądowiska i na nie), po 575 USD od osoby za noc | 3 450 USD | 3 450 USD |\n| Podstawowe napoje po 50 USD od osoby za noc | 300 USD | 300 USD |\n| Wstęp do Serengeti, trzy okresy 24-godzinne po około 67 USD za dorosłego | około 402 USD | |\n| Koncesja w Serengeti, trzy noce po około 57 USD za dorosłego | około 342 USD | |\n| Opłata za Obszar Chroniony Ngorongoro, trzy okresy 24-godzinne po 70,80 USD za dorosłego | | około 425 USD |\n| Opłata Obszaru Chronionego za mobilny obóz na specjalnym kempingu, trzy noce po 70,80 USD za dorosłego według cennika obozu | | około 425 USD |\n| Noc w Aruszy przed lotem, pokój ze śniadaniem i kolacją | 190 USD | 170 USD |\n| Prywatne transfery po 60 USD od osoby w jedną stronę: z lotniska Kilimandżaro do hotelu w Aruszy, z hotelu na lotnisko Arusza, a po locie powrotnym z lotniska Arusza do miasta i dalej na lotnisko Kilimandżaro | 480 USD | 480 USD |\n| Napiwki po 15 USD od osoby za dzień przez cztery dni | 120 USD | 120 USD |\n| Wizy po 50 USD od osoby i obowiązkowe ubezpieczenie przy wjeździe po 44 USD za dorosłego | 188 USD | 188 USD |\n| Dodatki i zapas, 10% | 550 USD | 560 USD |\n| Łącznie na miejscu | około 6 020 USD | około 6 110 USD |\n| Loty na safari od osoby: do Kogatende 125 USD i z powrotem 275 USD (od czerwca 2027 do lutego 2028), do Ndutu 120 USD i z powrotem 295 USD (do lutego 2027) | 800 USD | 830 USD |\n| Razem | od 6 820 USD | od 6 940 USD |",
+    "W kolumnie na sierpień 2027 roku użyliśmy najnowszych opublikowanych stawek TANAPA: za wstęp obowiązujących do 14 marca 2027 roku i za koncesję opublikowanych na okres od lipca do września 2026 roku. Obie kwoty łączne wykorzystują ceny wyjściowe Flightlink. Napiwki to 15 USD od osoby dziennie, jak w naszym [przewodniku po pieniądzach](tanzania/money-tanzania). Zapas 10% pokrywa kartę SIM, drobne zakupy i wjazd pojazdu na teren ostańców Gol. Jeśli wylatujesz o późniejszej godzinie niż godzina przylotu, dolicz czwarty okres opłaty 24-godzinnej (około 134 USD za dwie osoby w Kogatende lub 142 USD w Ndutu). Dolicz też 100 USD za dwie osoby, jeśli masz obywatelstwo USA lub Irlandii, gdzie wiza kosztuje 100 USD (zobacz [przewodnik wjazdowy](tanzania/entry-tanzania)), oraz 1 198 USD za dwie osoby na lot balonem.",
+    "Bilet ekonomiczny z Londynu na Kilimandżaro w obie strony z wylotem w lutym 2027 roku kosztuje od około 625 GBP od osoby, czyli około 810 USD według kursu Banku Anglii. Dla dwóch osób to dodatkowo 1 620 USD, więc trasa samochodem kosztuje około 7 270 USD, a wyjazd na okres narodzin młodych 8 560 USD lub więcej."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "W którym miesiącu najlepiej oglądać migrację?",
+   "a": "Zależy od tego, co chcesz zobaczyć. Stada przebywają na południowych równinach z niską trawą wokół Ndutu mniej więcej od grudnia do marca, a najwięcej młodych rodzi się w lutym. Nad Grumeti docierają w czerwcu i na początku lipca. Na północy przeprawy przez Marę trwają mniej więcej od lipca do października, ze szczytem w sierpniu i wrześniu. Dokładny termin zmienia się co roku wraz z opadami."
+  },
+  {
+   "q": "Czy z Seronery mogę zobaczyć stada?",
+   "a": "Czasem. Stada przechodzą przez środkowe Serengeti w kwietniu i maju. W październiku i listopadzie idą na południe przez wschodnią część parku, w rejonie równin Namiri. Stałą atrakcją Seronery są osiadłe duże koty obecne przez cały rok."
+  },
+  {
+   "q": "Czy warto polecieć zamiast jechać samochodem z Aruszy?",
+   "a": "Na krótkim wyjeździe tak. Lot oszczędza cały dzień jazdy do Seronery, a do Kogatende lub Grumeti jeszcze więcej. Przejedź samochodem jeden odcinek, jeśli chcesz zobaczyć krawędź krateru i wąwóz Olduvai po drodze."
+  },
+  {
+   "q": "Czy dzieci mogą jechać na safari do Serengeti?",
+   "a": "Tak. Dzieci poniżej piątego roku życia wchodzą do parku bezpłatnie, a dzieci od 5 do 15 lat płacą niższą stawkę. Obozy ustalają własne zasady. W obozach Nasikia dzieci od 5 do 11 lat płacą połowę stawki dorosłego. Dziecko poniżej 12 lat nie może spać w namiocie bez osoby w wieku co najmniej 12 lat."
+  }
+ ],
+ "food": [
+  {
+   "name": "Wali nyama",
+   "description": "Ryż z gulaszem wołowym, codzienny obiad w tanzańskich miastach.",
+   "whereToLook": "Lilac Café przy głównej drodze w Karatu obok Exim Bank, w drodze do krateru: 12 000 TZS.",
+   "mealPlan": "Obiad w trakcie przejazdu z Aruszy."
+  },
+  {
+   "name": "Samosy",
+   "description": "Smażone trójkątne pierożki z doprawionym nadzieniem, wygodna przekąska w samochodzie safari.",
+   "whereToLook": "Lilac Café w Karatu: 2 000 TZS za sztukę.",
+   "mealPlan": "Kup je podczas postoju na obiad, na popołudniowy przejazd przez równiny."
+  },
+  {
+   "name": "Mishkaki",
+   "description": "Marynowana wołowina lub kurczak na cienkich szpikulcach, pieczone na węglu drzewnym.",
+   "whereToLook": "Kaka’s Barbecue przy Navrat Street w Aruszy: wołowina 10 000 TZS, kurczak 12 000 TZS.",
+   "mealPlan": "Kolacja w Aruszy wieczorem przed wyjazdem samochodem lub lotem.",
+   "caution": "Lokal zamknięty w poniedziałki."
+  },
+  {
+   "name": "Nyama choma",
+   "description": "Wołowina grillowana na węglu drzewnym, którą Tanzańczycy dzielą się na wieczornym wyjściu.",
+   "whereToLook": "Kelly’s Lounge, wieczorny grill i bar w Sakina kwa Iddi w Aruszy: 10 000 TZS za pół kilograma.",
+   "mealPlan": "Kolacja w Aruszy wieczorem po powrocie z parku."
+  },
+  {
+   "name": "Chipsi mayai",
+   "description": "Porcja frytek zapieczona w omlecie, popularne tanzańskie danie uliczne.",
+   "whereToLook": "Kelly’s Lounge, Sakina kwa Iddi, Arusza: 5 000 TZS za porcję z trzema jajkami.",
+   "mealPlan": "Niedrogi dodatek do grillowanego mięsa."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Środkowe Serengeti (rejon Seronery)",
+   "note": "Dzikie zwierzęta przez cały rok i najkrótsze transfery z lądowiska Seronera.",
+   "hotels": [
+    {
+     "note": "Mobilny obóz z widokiem na dolinę Seronery i najniższą opublikowaną stawką.",
+     "rate": "260 USD za pokój dla dwóch osób z pełnym wyżywieniem od 1 do 15 grudnia 2026 roku. 320 USD od 16 grudnia 2026 do 5 stycznia 2027 roku, a w miesiącach od stycznia do marca i od czerwca do października również 320 USD według stawki na te miesiące w 2026 roku. Opłaty parkowe osobno (African Spice Safaris)."
+    },
+    {
+     "note": "Mobilny obóz namiotowy w środkowym Serengeti, otwarty cały rok z wyjątkiem kwietnia.",
+     "rate": "390 USD za pokój dla dwóch osób z pełnym wyżywieniem od 1 do 15 grudnia 2026 roku. Od 16 grudnia 2026 roku 430 USD, a od stycznia do marca 2026 roku również 430 USD. Opłaty parkowe, podatki i specjalna opłata kempingowa w wysokości 71 USD od dorosłego za noc osobno (African Spice Safaris)."
+    },
+    {
+     "note": "Obóz namiotowy w rejonie Moru ma w cenie przejazdy safari i transfery z lądowiska i na nie.",
+     "rate": "1 740 USD za pokój dla dwóch osób z pełnym wyżywieniem, napojami i przejazdami safari do 19 grudnia 2026 roku oraz od 1 stycznia do 31 marca 2027 roku. Od 20 do 31 grudnia 2026 roku 2 300 USD (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Ndutu na południowych równinach",
+   "note": "Równiny narodzin młodych od grudnia do marca. Ndutu leży na Obszarze Chronionym Ngorongoro, tuż poza parkiem.",
+   "hotels": [
+    {
+     "note": "Lodża pod ogromnymi akacjami z widokiem na jezioro Ndutu.",
+     "rate": "520 USD za pokój dla dwóch osób z pełnym wyżywieniem do 15 grudnia 2026 roku. Od 16 grudnia 2026 roku 700 USD, a od stycznia do marca 2026 roku także 700 USD. Opłata koncesyjna od osoby za noc osobno (African Spice Safaris)."
+    },
+    {
+     "note": "Lodża namiotowa w Ndutu, około 5 km od lądowiska, ze stawką na miesiące narodzin młodych.",
+     "rate": "890 USD za pokój dla dwóch osób z pełnym wyżywieniem w grudniu 2026 roku i także 890 USD od stycznia do marca 2026 roku (African Spice Safaris)."
+    },
+    {
+     "note": "Obóz namiotowy nad brzegiem jeziora Masek, wybór z wyższej półki, bo w cenie pełnego wyżywienia są napoje.",
+     "rate": "920 USD za pokój dla dwóch osób z pełnym wyżywieniem i napojami, od 1 grudnia do 31 marca (tabela na 2026 rok). Podatki osobno (African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Zachodni korytarz (rzeka Grumeti)",
+   "note": "Na obserwację stad nad Grumeti w czerwcu i na początku lipca. Przy średnim budżecie nocuj w Seronerze i przyjedź na cały dzień.",
+   "hotels": [
+    {
+     "note": "Obóz z trzema namiotami na mokradłach, około 10 minut jazdy od rzeki Grumeti, na trasie stad w czerwcu i lipcu.",
+     "rate": "1 050 USD za pokój dla dwóch osób z pełnym wyżywieniem, od 1 czerwca do 31 października 2026 roku. Przejazdy safari, napoje, transfery, opłaty parkowe i kempingowe osobno (African Spice Safaris)."
+    },
+    {
+     "note": "Lodża ze wszystkim w cenie nad rzeką Grumeti w zachodnim korytarzu.",
+     "rate": "5 980 USD za pokój dla dwóch osób (2 990 USD od osoby) za noc, od 16 maja do 31 sierpnia 2027 roku, ze wszystkim w cenie (Siyabona Africa)."
+    }
+   ]
+  },
+  {
+   "name": "Północne Serengeti koło Kogatende",
+   "note": "Najbliżej przepraw przez Marę od lipca do października.",
+   "hotels": [
+    {
+     "note": "Mobilny obóz Nasikia, który przenosi się tu z Ndutu od czerwca do października, około 45 minut od lądowiska Kogatende. Kosztorysy wyjazdów do stad uwzględniają jego pakiet safari.",
+     "rate": "930 USD za pokój dla dwóch osób z pełnym wyżywieniem od 1 czerwca do 31 października 2027 roku. Pakiet safari ze wspólnymi przejazdami i transferami na lądowisko i z niego kosztuje 1 150 USD za pokój dla dwóch osób. W Ndutu 930 USD od 1 stycznia do 31 marca 2027 roku. Obóz zamknięty w kwietniu, maju i listopadzie (cennik bezpośredni obozu na 2027 rok)."
+    },
+    {
+     "note": "Stały obóz namiotowy około 45 minut od lądowiska Kogatende, otwarty cały rok.",
+     "rate": "1 640 USD za pokój dla dwóch osób z pełnym wyżywieniem od 1 lipca do 31 października 2027 roku. Od 1 stycznia do 30 czerwca 2027 roku 800 USD za pokój dla dwóch osób (cennik bezpośredni obozu na 2027 rok)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Frankfurt Zoological Society · Park Narodowy Serengeti",
+   "supports": "Około 15 000 km kwadratowych, migracja ponad dwóch milionów gnu, zebr i gazeli, słonie, likaony, lamparty, gepardy i nosorożce czarne. Siedziba parku w Seronerze i strażnicy nosorożców na ostańcach Moru."
+  },
+  {
+   "label": "Centrum Światowego Dziedzictwa UNESCO · Park Narodowy Serengeti",
+   "supports": "Obiekt światowego dziedzictwa obejmuje około 1,5 miliona hektarów sawanny: płaskie, bezdrzewne równiny z niską trawą, ostańcami, rzekami i lasami. Tylko Mara płynie przez cały rok. Występują migrujące gnu, gazele i zebry oraz zagrożone gatunki, m.in. nosorożec czarny, słoń, likaon i gepard."
+  },
+  {
+   "label": "National Geographic · Jak zaplanować podróż na wielką migrację w Afryce",
+   "supports": "Stada krążą za deszczem przez Serengeti i kenijskie Maasai Mara. Na południu w lutym rodzi się około 500 000 młodych. Od kwietnia stada idą na północ przez ostańce Moru i Seronerę, do czerwca docierają do zachodniego korytarza i rzeki Grumeti, a od lipca do sierpnia przechodzą przez Marę w kierunku Maasai Mara. Do października wracają do Tanzanii. W szczycie sezonu lodże i obozy często są pełne rok lub wcześniej."
+  },
+  {
+   "label": "National Geographic · Jak zaplanować pierwszą wizytę w Parku Narodowym Serengeti",
+   "supports": "Kopje to granitowe ostańce zatrzymujące wodę i naturalne punkty widokowe. Większość można oglądać tylko z pojazdów. Na ostaniec przy Naabi można wejść pieszo, a na ostańce Moru na południe od Seronery z przewodnikiem. Brama Naabi Hill jest głównym wjazdem, oprócz bram Ndabaka (zachód) i Klein’s (północny wschód). Seronera jest najbardziej ruchliwym z lądowisk, wśród których są też Kogatende, Grumeti i Ndutu. W kwietniu i maju jest najwięcej deszczu i błota, więc większość odwiedzających omija te miesiące. Kogatende to baza na przeprawy ze szczytem w sierpniu i wrześniu. Wschodnie równiny Namiri w październiku i listopadzie. Ndutu od grudnia do marca, najlepiej w lutym i marcu na obserwację drapieżników i noworodków. Spacery z uzbrojonym strażnikiem TANAPA i widoki z balonu. Wielkie ostańce Great Kopjes w środkowym Serengeti, gdzie lwy i lamparty odpoczywają na otwartym terenie. Lwy na skałach i gepardy na równinach."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA) · Taryfa 2026/27 (opłaty za wstęp)",
+   "supports": "Aktualne stawki TANAPA na rok 2026/27, w szylingach tanzańskich, z 18% VAT tam, gdzie ma zastosowanie, ważne 24 godziny od wjazdu. Wstęp do Serengeti dla dorosłego nierezydenta: 178 850 TZS w sezonie wysokim od 16 maja 2026 do 14 marca 2027 roku (od 15 marca 2027 roku nie ma jeszcze podanej stawki), około 67 USD według średniego kursu Banku Tanzanii z 1 grudnia 2026 roku, 2 681 TZS za USD. Dziecko nierezydenta w wieku od 5 do 15 lat: 51 100 TZS (około 19 USD). Inne pozycje w taryfie dla Serengeti: opłata koncesyjna od dorosłego nierezydenta za noc wynosi 153 300 TZS (około 57 USD), podana tylko na miesiące od lipca do września 2026 roku, oraz opłata kempingowa dla nierezydentów na publicznych kempingach parku. Wjazd pojazdu na teren ostańców Gol w Serengeti od 1 lipca 2026 do 30 czerwca 2027 roku: 25 550 TZS (około 10 USD)."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA) · Taryfa i metody płatności",
+   "supports": "Wszystkie opłaty obejmują 18% VAT tam, gdzie ma zastosowanie. Opłaty za ochronę przyrody obowiązują przez 24 godziny od wjazdu. Dzieci poniżej 5 lat wchodzą bezpłatnie. Stawki dziecięce dotyczą wieku od 5 do 15 lat. Płatność kartą kredytową lub debetową przy bramach, płatnością mobilną, przelewem bankowym i online w systemie rezerwacji TANAPA przez rządową bramkę płatności elektronicznych."
+  },
+  {
+   "label": "Jaynevy Tours · Opłaty parkowe safari w Tanzanii na lata 2026 i 2027",
+   "supports": "Według organizatora opłata za Obszar Chroniony Ngorongoro w 2026 roku wynosi 70,80 USD od dorosłego za 24 godziny, z 18% VAT. Okres 24 godzin biegnie od wjazdu, a jadąc do Serengeti, płacisz w obie strony, nawet bez postoju."
+  },
+  {
+   "label": "Serengeti Balloon Safaris · Rezerwacja lotu",
+   "supports": "599 USD od osoby we wspólnym balonie. Start o wschodzie słońca, lot około godziny, toast szampanem i śniadanie w plenerze. Powrót do przewodnika safari w Seronera Visitors Centre około 09:45. Cena nie obejmuje wstępu do parku. Miejsca startu: środkowe Serengeti cały rok, zachodni korytarz i północne Serengeti od czerwca do października, Ndutu od 20 grudnia do 31 marca. Wybierz pierwszy poranek w rejonie obozu, by zobaczyć okolicę z powietrza i zostawić wolny poranek na wypadek odwołania lotu."
+  },
+  {
+   "label": "Flightlink · Rozkłady i ceny lotów na safari",
+   "supports": "Stawki netto dla agentów w jedną stronę od 15 lipca 2026 do 28 lutego 2027 roku: Arusza–Seronera 120 USD, Seronera–Arusza 210 USD, Seronera–Zanzibar 395 USD, Arusza–Kogatende i pozostałe lądowiska Serengeti 120 USD, Kogatende lub pozostałe lądowiska Serengeti–Arusza 295 USD. Sieć obejmuje Kogatende, Grumeti, Ndutu i inne lądowiska Serengeti. Jedna miękka torba do 20 kg razem z bagażem podręcznym, bez sztywnych walizek i bez bagażu na kółkach."
+  },
+  {
+   "label": "Brytyjskie FCDO · Bezpieczeństwo w Tanzanii",
+   "supports": "Pory deszczowe trwają zwykle od końca marca do maja i od października do połowy grudnia. Przestrzegaj zasad parku i zaleceń strażników, korzystaj z usług sprawdzonych organizatorów i unikaj naganiaczy. Po silnych opadach drogi w parku mogą być niebezpieczne lub nieprzejezdne i może być potrzebny napęd na cztery koła."
+  },
+  {
+   "label": "Rząd Kanady · Zalecenia dla podróżujących do Tanzanii",
+   "supports": "Dzikie zwierzęta często wchodzą na teren obozów. Przestrzegaj zasad parku i zaleceń strażników."
+  },
+  {
+   "label": "TravelHealthPro · Tanzania",
+   "supports": "Wysokie ryzyko malarii na wszystkich obszarach poniżej 1 800 m."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Serengeti Osupuko Camp",
+   "supports": "Mobilny obóz na wzgórzach Rongai z widokiem na dolinę Seronery. Pokój dla dwóch osób z pełnym wyżywieniem kosztuje 320 USD od 1 stycznia do 31 marca 2026 roku, od 1 czerwca do 31 października 2026 roku oraz od 16 grudnia 2026 do 5 stycznia 2027 roku. Od 1 listopada do 15 grudnia 2026 roku kosztuje 260 USD. Opłaty parkowe osobno."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Kati Kati Tented Camp",
+   "supports": "Mobilny obóz w środkowym Serengeti ma dziesięć namiotów i namiot rodzinny na poziomie gruntu z werandami i prysznicami z wiadra. W kwietniu jest zamknięty. Pokój dla dwóch osób z pełnym wyżywieniem kosztuje 430 USD od stycznia do marca i od czerwca do października 2026 roku oraz od 16 grudnia 2026 roku, a od 1 listopada do 15 grudnia 2026 roku 390 USD. Podatki i specjalna opłata kempingowa za ochronę przyrody w wysokości 71 USD za dorosłego za noc z VAT są poza ceną. Lunch piknikowy 15 USD od osoby."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Dunia Camp",
+   "supports": "Dunia Camp w rejonie Moru: pokój dla dwóch osób 1 740 USD od 1 października do 19 grudnia 2026 roku i od 1 stycznia do 31 marca 2027 roku, 2 300 USD od 20 do 31 grudnia 2026 roku i 1 120 USD w kwietniu i maju 2027 roku, z pełnym wyżywieniem, podstawowymi napojami, przejazdami safari i transferami z lądowiska i na nie."
+  },
+  {
+   "label": "OpenStreetMap · Trasa z Aruszy na lądowisko Seronera",
+   "supports": "Około 306 km drogą i około 7 godzin jazdy."
+  },
+  {
+   "label": "Wikivoyage · Park Narodowy Serengeti",
+   "supports": "Droga z Aruszy mija bramę Jeziora Manyara i skarpę Wielkiego Rowu Wschodniego, prowadzi przez Obszar Chroniony, mija wąwóz Olduvai i wjeżdża przez bramę Naabi Hill. Od grudnia stada są na trawiastym stepie między Olduvai, Gol, Naabi i Lagarją. W Seronerze jest gęsta sieć dróg, a rzeka Seronera i ostańce przyciągają zwierzęta przez cały rok. Lasy galeriowe, ostańce i wodopoje z lampartami i gepardami. Migracja przez zachodnie Serengeti i ruja gnu, największe krokodyle Grumeti koło Kirawiry, gdzie rzeka nie wysycha, hipopotamy, ptaki i czarno-białe gereziki oraz równiny Ndabaka. Lądowisko Kirawira w zachodnim korytarzu. Lobo na północy Serengeti."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA) · Wąwóz Oldupai i Laetoli",
+   "supports": "Wykopaliska Louisa i Mary Leakey w wąwozie Oldupai (Olduvai), pierwsza czaszka zinjantropa, „Człowieka Dziadka do Orzechów”, który żył około 1,75 miliona lat temu."
+  },
+  {
+   "label": "Flightlink · Rozkłady lotów od 15 lipca 2026 do 28 lutego 2027 roku",
+   "supports": "Z Aruszy do Seronery bezpośrednio o 07:00, 10:00 i 13:00, lądowanie o 08:00, 11:00 i 14:00. Z Aruszy na inne lądowiska Serengeti przez Seronerę. Z Seronery do Aruszy bezpośrednio o 08:30, 11:30 i 14:30. Rozkład ważny od 15 lipca 2026 do 28 lutego 2027 roku."
+  },
+  {
+   "label": "Nasikia Camps · Cennik bezpośredni na 2027 rok (PDF)",
+   "supports": "Ceny operatora obozów. Nasikia Mobile Migration Camp w Small Marsh, Ndutu (od grudnia do marca, około 20 minut od lądowiska Ndutu) i Kogatende (od czerwca do października, około 45 minut od lądowiska): 465 USD od osoby przy dwóch osobach w pokoju z pełnym wyżywieniem i 575 USD za pakiet safari (wspólne przejazdy safari według harmonogramu i transfery w obie strony na lądowisko i z niego) od 1 stycznia do 31 marca, od 1 czerwca do 31 października i od 1 do 31 grudnia 2027 roku. Obóz zamknięty w kwietniu, maju i listopadzie. Podstawowe napoje 50 USD od osoby za noc. Kaskaz Mara Camp w Nyamalumbwa na północy Serengeti (ok. 45 minut od Kogatende): 820 USD od osoby przy dwóch w pokoju z pełnym wyżywieniem od 1 lipca do 31 października 2027 roku i 400 USD od 1 stycznia do 30 czerwca i od 1 listopada do 19 grudnia. Doliczane przez obozy opłaty parkowe, za Obszar Chroniony i koncesyjne na rok 2026/27. Stawki dziecięce i zasada, że dziecko poniżej 12 lat nie nocuje samo w namiocie. W tabeli opłat na rok 2026/27 operator podaje 70,80 USD za noc z 18% VAT za dorosłego nierezydenta jako koncesję Obszaru Chronionego Ngorongoro dla Nasikia Mobile Migration Camp w Ndutu od grudnia do marca."
+  },
+  {
+   "label": "Siyabona Africa · Cennik Grumeti Serengeti River Lodge",
+   "supports": "Cennik pośrednika dla jednej lodży. Grumeti Serengeti River Lodge w zachodnim Serengeti od 2 990 USD od osoby przy dwóch w pokoju, od 16 maja do 31 sierpnia 2027 roku, ze wszystkim w cenie. W przewodniku podano 5 980 USD za pokój dla dwóch osób."
+  },
+  {
+   "label": "OpenStreetMap · Trasa z lądowiska Seronera na lądowisko Kogatende",
+   "supports": "Około 137 km drogą z lądowiska Seronera na lądowisko Kogatende."
+  },
+  {
+   "label": "OpenStreetMap · Trasa z lądowiska Seronera na lądowisko Grumeti (Kirawira)",
+   "supports": "Około 92 km drogą z lądowiska Seronera na lądowisko Grumeti (Kirawira)."
+  },
+  {
+   "label": "Wikipedia · Park Narodowy Serengeti",
+   "supports": "Park graniczy na północy z Kenią, gdzie łączy się z Maasai Mara. Na północy Serengeti między Seronerą a rzeką Mara dominują tereny z luźnym drzewostanem i wzgórza, oddalone i stosunkowo niedostępne. W lasach galeriowych nad Grumeti żyją małpy. Migracja przez zachodni korytarz przypada od maja do lipca."
+  },
+  {
+   "label": "Wikipedia · Jezioro Ndutu",
+   "supports": "Jezioro Ndutu zwane też Lagarja. Małe, sezonowe jezioro sodowe w południowym Serengeti, które może całkiem wyschnąć, obok jeziora Masek, otoczone niskotrawiastymi równinami i zadrzewieniami Ndutu, gdzie rodzą się młode. Flamingi na jeziorze."
+  },
+  {
+   "label": "Gazeter północnej Tanzanii (ntz.info) · Ostańce Moru",
+   "supports": "Malowidła jaskiniowe na ostańcach Moru ukazują tarcze, słonie i abstrakcyjne linie w kolorach masajskich tarcz (biel, żółć, czerń i czerwień). Cytat z książki Petera Matthiessena The Tree Where Man Was Born."
+  },
+  {
+   "label": "Jaynevy Tours · Transfery lotniskowe",
+   "supports": "Prywatne transfery organizatora po 60 USD od osoby w jedną stronę między lotniskiem Kilimandżaro a Aruszą oraz między lotniskiem Arusza a hotelami w mieście."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Ndutu Safari Lodge",
+   "supports": "Stawki lodży Ndutu Safari Lodge pod wielkimi akacjami nad jeziorem Ndutu na Obszarze Chronionym Ngorongoro. Pokój dla dwóch osób z pełnym wyżywieniem kosztuje 700 USD od stycznia do marca i od 16 grudnia oraz 520 USD od 1 kwietnia do 15 grudnia 2026 roku. Opłata koncesyjna osobno."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Lake Ndutu Luxury Tented Lodge",
+   "supports": "Stawki namiotowej lodży w Ndutu na Obszarze Chronionym Ngorongoro, około 5 km od lądowiska Ndutu. Pokój dla dwóch osób z pełnym wyżywieniem kosztuje 890 USD od stycznia do marca i w grudniu oraz 560 USD od kwietnia do listopada."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Lake Masek Tented Camp",
+   "supports": "Stawki obozu nad jeziorem Masek. Pokój dla dwóch osób z pełnym wyżywieniem i napojami kosztuje 920 USD od 1 grudnia do 31 marca oraz 500 USD od kwietnia do listopada."
+  },
+  {
+   "label": "Ambasada Tanzanii w Waszyngtonie · Informacje wizowe",
+   "supports": "Wiza zwykła kosztuje 50 USD, z wyjątkiem USA (100 USD za wielokrotny wjazd) i Irlandii (100 USD)."
+  },
+  {
+   "label": "National Insurance Corporation of Tanzania · Ubezpieczenie podróżne przy wjeździe",
+   "supports": "Obowiązkowe ubezpieczenie podróżne przy wjeździe dla zagranicznych turystów, 44 USD od osoby."
+  },
+  {
+   "label": "NASA Earth Observatory · Wędrówka wokół Serengeti",
+   "supports": "Stada docierają na północ Serengeti w czerwcu lub lipcu. Tylko Mara płynie przez park przez cały rok. Na przeprawy wielu odwiedzających przyjeżdża od lipca do października. Dokładne terminy i miejsca migracji zmieniają się co roku wraz z porą suchą i opadami."
+  },
+  {
+   "label": "Kelly’s Lounge · Menu",
+   "supports": "Lokalizacja w Sakina kwa Iddi w Aruszy i ceny: nyama choma, pół kilograma wołowiny, 10 000 TZS, a chips mayai z trzema jajkami 5 000 TZS."
+  },
+  {
+   "label": "SafariBookings · Avocet Tanzania Safaris, 5-dniowe budżetowe safari w Tarangire, Serengeti i Ngorongoro (cennik)",
+   "supports": "Safari kempingowe organizatora kosztuje w 2027 roku 1 080 USD od osoby przy co najmniej dwóch osobach razem, z opłatami parkowymi dla nierezydentów, sprzętem kempingowym i śpiworem. Organizator zaleca napiwek 15 USD od osoby za dzień. Tę stawkę przyjęto w naszym przewodniku po pieniądzach."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5 dni w Tarangire, Serengeti (2 noce), Ngorongoro i Manyarze (cennik)",
+   "supports": "Prywatne safari organizatora kosztuje 2 178 USD od osoby przy dwóch osobach w pokoju, od 1 stycznia do 31 grudnia 2027 roku (ta sama stawka w 2026 roku). Oferta nie jest dostępna dla osób podróżujących w pojedynkę. Dzieci w każdym wieku mogą wziąć udział, zniżka poniżej 16 lat, a poniżej piątego roku życia bezpłatnie. W cenie opłaty parkowe dla nierezydentów, noclegi, kierowca-przewodnik, przewóz, podatki i VAT, transfer lotniskowy w obie strony oraz wymienione posiłki i napoje. Poza ceną dodatkowe noclegi, napiwki (zalecane 10 USD od osoby za dzień), rzeczy osobiste i rządowe podwyżki podatków lub opłat parkowych."
+  },
+  {
+   "label": "SafariBookings · Nkollo Tours & Safaris, 5 dni w Tarangire, Serengeti (2 noce), Ngorongoro i Manyarze, dzień po dniu",
+   "supports": "Trasa organizatora dzień po dniu. Dzień 1 z Aruszy do Tarangire, noc w Farm of Dreams Lodge (średnia klasa, 1–2 godziny od Tarangire). Dzień 2 do środkowego Serengeti obok punktu widokowego na krater. Noce w dniach 2–3 w Safari Haven Serengeti Camp (obóz namiotowy średniej klasy w środkowym Serengeti). Dzień 4 safari w kraterze Ngorongoro, noc w Farm of Dreams Lodge (1–2 godziny od krateru). Dzień 5 Park Narodowy Jeziora Manyara i powrót do Aruszy. Wyjazd prywatny."
+  },
+  {
+   "label": "Ahadi Lodge · Cennik",
+   "supports": "Stawki lodży za pokój ze śniadaniem i podatkami. Pokój z łóżkiem podwójnym albo dwoma osobnymi kosztuje 110 USD (od marca do maja), 130 USD (przez resztę roku) albo 150 USD (grudzień, lipiec i sierpień). Dopłata do obiadokolacji 20 USD od osoby."
+  },
+  {
+   "label": "KAYAK · Loty z Londynu na Kilimandżaro",
+   "supports": "Strona trasy w porównywarce, a nie u przewoźnika. Ostatnie oferty w obie strony z Londynu na Kilimandżaro z wylotem w lutym 2027 roku: od 625 GBP (1–15 lutego, dwie przesiadki) przez 664 GBP (Qatar Airways, od 23 lutego) do 680 GBP (Kenya Airways, 6–17 lutego i 8–19 lutego). Typowe ceny w obie strony 732–1 076 GBP."
+  },
+  {
+   "label": "Bank Anglii · Kurs natychmiastowy dolara amerykańskiego do funta szterlinga (XUDLUSS)",
+   "supports": "Kurs z 3 grudnia 2026 roku wynosił 1,2978 USD za funta szterlinga. Zastosowano go do przeliczenia biletu z Londynu."
+  },
+  {
+   "label": "Lilac Café, Karatu · Menu (PDF)",
+   "supports": "Kawiarnia przy głównej drodze obok Exim Bank w Karatu, czynna od poniedziałku do niedzieli w godzinach 08:00–20:00. Ceny z menu z kwietnia 2025 roku: wali nyama 12 000 TZS, samosa lub chapati 2 000 TZS."
+  },
+  {
+   "label": "Kaka’s Barbecue, Arusza · Menu",
+   "supports": "Restauracja przy Navrat Street w Aruszy, zamknięta w poniedziałki. Ceny mishkaki: wołowina 10 000 TZS, kurczak 12 000 TZS."
+  },
+  {
+   "label": "Auswärtiges Amt · Tanzania: zalecenia dla podróżnych i bezpieczeństwo",
+   "supports": "Ryzyko śpiączki afrykańskiej w Serengeti i Tarangire powodowane przez duże muchy tse-tse aktywne w dzień. Ich bolesne ukąszenia przebijają cieńsze tkaniny, a repelent odstrasza je tylko w niewielkim stopniu."
+  },
+  {
+   "label": "OpenStreetMap · Trasa z Seronery do ostańców Gol",
+   "supports": "Około 60 km drogą z Seronery do ostańców Gol i około dwóch godzin jazdy (wynik wyznaczenia trasy 59,8 km, 1,8 godziny)."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA) · Zasady i regulamin",
+   "supports": "Bramy i szlabany otwierają się o 06:00 i zamykają o 18:00, z wyjątkiem bramy zjazdowej Seneto, która zamyka się o 16:00."
+  },
+  {
+   "label": "Ngorongoro Conservation Area Authority (NCAA) · Dojazd",
+   "supports": "Z Aruszy do bramy wjazdowej Lodoare jest 160 km, w całości po asfalcie. Jazda trwa około dwóch godzin."
+  },
+  {
+   "label": "Flightlink · Rozkłady i ceny od marca 2027 do maja 2028 roku (wersja 1.1, 30 października 2026 roku)",
+   "supports": "Opublikowane ceny wyjściowe Flightlink w jedną stronę w sezonie wysokim (od czerwca do lutego) i niskim (od marca do maja), od marca 2027 do maja 2028 roku: Arusza–Seronera i Arusza–Kogatende 125 i 100 USD, Seronera–Arusza 200 i 165 USD, Kogatende–Arusza przez Fort Ikoma 275 i 225 USD, Seronera–Zanzibar przez Aruszę 400 i 325 USD. Godziny lotów: bezpośrednio z Aruszy do Seronery o 07:00, 10:00 i 14:15, bezpośrednio z Aruszy do Kogatende o 07:00, 10:30 i 14:15, z przylotem o 08:05, 11:35 i 15:20, a bezpośrednio z Seronery do Aruszy o 08:30, 11:30 i 15:45. Z Kogatende do Maasai Mara przez Aruszę i Nairobi Wilson o 08:20, z przylotem o 15:15, za 650 USD. Linie latają na życzenie na wszystkie lądowiska w Maasai Mara i Serengeti."
+  },
+  {
+   "label": "Coastal Aviation · Serengeti",
+   "supports": "Jeden rozkład rejsów Coastal do Serengeti. Z Aruszy do Serengeti o 07:45 i 10:15, z Kilimandżaro do Serengeti o 10:50 i 14:30, z Serengeti do Aruszy o 10:45 i z Serengeti na Zanzibar o 11:00. Obsługiwane lądowiska w Serengeti: Kogatende, Lamai, Lobo, Singita Grumeti (Sasakwa), Grumeti, Fort Ikoma, Seronera, Serengeti South, Ndutu i Mwiba."
+  },
+  {
+   "label": "Coastal Aviation · Warunki przewozu",
+   "supports": "Łączny limit bagażu to 15 kg na pasażera, razem z bagażem podręcznym i aparatami."
+  },
+  {
+   "label": "African Spice Safaris · Cennik Asanja Siri Bustani Camp",
+   "supports": "Trzy namioty obozu na mokradłach w Grumeti w zachodnim korytarzu, około 10 minut jazdy od rzeki Grumeti, niedaleko trasy migracji w czerwcu i lipcu. Pokój dla dwóch osób z pełnym wyżywieniem kosztuje 1 050 USD od 1 czerwca do 31 października 2026 roku. Napoje, transfery, przejazdy safari, opłaty kempingowe i parkowe osobno."
+  },
+  {
+   "label": "Tanzania National Parks (TANAPA) · Taryfa 2026/27 (wjazd pojazdem)",
+   "supports": "Taryfa TANAPA na rok 2026/27 za pojazdy rejestrowane lokalnie o masie od 2 001 do 3 000 kg: 35 000 TZS za wjazd do Tarangire, Jeziora Manyara i Serengeti (wszystkie sezony, od 1 lipca 2026 do 30 czerwca 2027 roku), około 13 USD według średniego kursu Banku Tanzanii, 2 681 TZS za USD."
+  },
+  {
+   "label": "Ngorongoro Crater Tanzania (serwis organizatora) · Stawki Obszaru Chronionego Ngorongoro",
+   "supports": "Stawki na stronie za Obszar Chroniony, wszystkie bez VAT, za dorosłych spoza Afryki Wschodniej. Opłata koncesyjna 50 USD za noc obowiązuje każdą osobę nocującą w okolicznej lodży lub obozie namiotowym. Kemping kosztuje 30 USD za noc na publicznym i 60 USD na specjalnym polu (około 59 USD, 35,40 USD i 70,80 USD z 18% VAT). Źródło podpiera wyłącznie kwoty z cennika organizatora."
+  }
+ ],
+ "airport": {
+  "name": "Kilimanjaro International Airport",
+  "onward": "Loty na safari na lądowiska Serengeti startują z lotniska Arusza. Zaplanuj więc noc w Aruszy przed przelotem.",
+  "alternative": {
+   "name": "Lotnisko Arusza",
+   "note": "Loty krajowe ruszają z lotniska Arusza, a samoloty międzynarodowe lądują na lotnisku Kilimandżaro."
+  }
+ },
+ "photos": {
+  "serengeti-1": {
+   "alt": "Zebry pasą się na otwartej równinie w Serengeti, w pobliżu słonia i samotnej akacji",
+   "caption": "Zebry i inne zwierzęta pasą się pod akacją o płaskiej koronie na otwartej równinie Serengeti."
+  },
+  "serengeti-2": {
+   "alt": "Gnu schodzą w kolejce po brzegu, by przeprawić się przez Marę w północnym Serengeti",
+   "caption": "Gnu tłoczą się na stromym brzegu rzeki Mara. Stado dzieli się do przeprawy do Serengeti."
+  },
+  "serengeti-3": {
+   "alt": "Lew o ciemnej grzywie idzie przez suchą trawę w dolinie Seronery",
+   "caption": "Samiec lwa idzie przez suchą trawę w dolinie Seronery w środkowym Serengeti."
+  },
+  "serengeti-4": {
+   "alt": "Lwy odpoczywają na głazach i na drzewie w dolinie Seronery",
+   "caption": "Lwy odpoczywają na skałach i drzewie w dolinie Seronery, gdzie ostańce i akacje zapewniają cień."
+  },
+  "serengeti-5": {
+   "alt": "Dwa balony na gorące powietrze unoszą się nad równinami Serengeti",
+   "caption": "Balony płyną nad równinami Serengeti podczas porannego lotu."
+  },
+  "serengeti-6": {
+   "alt": "Zwarte stado gnu na zielonych równinach Serengeti",
+   "caption": "Wielkie stado gnu przemierza równiny Serengeti podczas migracji."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}
