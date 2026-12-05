@@ -1,410 +1,462 @@
 {
- "slug": "transport-mauritius",
- "kind": "planning",
- "region": "",
- "name": "Getting around Mauritius",
- "title": "Getting around Mauritius by hire car, taxi, bus and Metro Express",
- "description": "Hire car, taxi, bus or Metro Express in Mauritius: official airport taxi fares, car-hire rates, boats to Île aux Cerfs and flights to Rodrigues.",
- "intro": "Mauritius is small enough to cross in under two hours, yet no train serves the airport or the beach resorts. The real choice is between driving yourself on the left, paying a taxi at a fixed fare, or settling on one coast and using the island's cheap, busy buses.",
- "answer": "Hire a car if you will move between coasts, and book it before you fly: Mauritius Car Rental, a local firm, lists small cars from USD 61 a day (about MUR 2,900) and delivers them to the airport for EUR 15 each way. If you stay on one coast, take a taxi from the airport at the official fares, in Mauritian rupees (MUR), from MUR 1,000 to Blue Bay to MUR 3,500 to Grand Baie, Belle Mare or Le Morne, or book a transfer ahead for less. Driving is on the left. Buses cost MUR 17 to 47 a ride and run until about 20:00 in towns and 18:30 in the countryside; the Metro Express links Port Louis with Curepipe for MUR 35 to 55. For a day on Île aux Cerfs, book the island's day package before you go.",
- "duration": "From the airport, about 20 minutes to Blue Bay, an hour to an hour and a quarter to the west coast, and one to one and a half hours to the north and east coasts",
- "base": "Pick the coast first; the airport is in the south-east, 11 km from Blue Bay",
- "season": "Between 1 November and 15 May a cyclone warning can close the airport and keep everyone indoors.",
- "searchIntent": "Choose between a hire car, taxis, buses and the Metro Express in Mauritius, and see what the airport taxi, the boats to the islands and the flight to Rodrigues cost.",
- "keywords": [
-  "Getting around Mauritius",
-  "Mauritius airport taxi fare",
-  "Mauritius car hire",
-  "Mauritius Metro Express",
-  "Mauritius buses"
- ],
- "province": "Mauritius",
- "airport": {
-  "iata": "MRU",
-  "name": "Sir Seewoosagur Ramgoolam International Airport",
-  "address": "Plaine Magnien, Mauritius"
- },
- "sections": [
-  {
-   "title": "From the airport to your coast",
-   "paragraphs": [
-    "Sir Seewoosagur Ramgoolam International Airport sits at Plaine Magnien in the south-east, close to Blue Bay and Mahébourg, so every other beach base is an hour or more away. By road it is about 11 km to Blue Bay, 47 km to Flic en Flac and to Port Louis, 48 km to Belle Mare, 49 km to Le Morne and 72 km to Grand Baie. Allow about 20 minutes to Blue Bay, an hour to an hour and a quarter to the west coast, and one to one and a half hours to the north or the east.",
-    "Licensed airport taxis work to a fixed fare list, agreed with the airport authorities and in force since January 2026. A taxi costs MUR 1,000 to Blue Bay or Mahébourg, MUR 2,500 to Port Louis, MUR 3,000 to Flic en Flac, MUR 3,200 to Tamarin or Trou d'Eau Douce, and MUR 3,500 to Grand Baie, Belle Mare or Le Morne. Between 23:00 and 05:00, a night-time charge of 10–20% extra may be applied; paying by card adds 10%, normal luggage is included, and rates may be adjusted on public holidays, at rush hour or for extra stops. The taxi counter is on level 0 of the arrivals area, in the Tour Operators Hall opposite the customs exit, where hotels and tour operators also meet their transfer guests.",
-    "A transfer booked before you fly costs less than the taxi counter, and the driver waits in arrivals with a name board. Belle Mare Tours, a local operator, charges EUR 40 (about MUR 2,100) a car for up to four people to Blue Bay, Mahébourg or Pointe d'Esny and EUR 55 (about MUR 2,900) to anywhere else on the island, one way, with free waiting time if the flight is late; a return booking costs EUR 72 or EUR 99. Hotels also arrange transfers for their guests.",
-    "With light luggage and a daytime landing, three public buses stop in the airport car park. Route 198 runs to Port Louis Victoria Square every 15 minutes and takes about 70 minutes from the airport; route 9 runs to Curepipe every 10 minutes, and route 10 runs along the south coast to Rivière des Galets every 20 minutes, all three by way of Mahébourg. The last buses leave Mahébourg between 18:00 and 19:15.",
-    "Twelve car-hire firms, among them Hertz, Sixt, Europcar, Avis and Budget, have counters on level 0 of the terminal, and local firms deliver cars to the airport and to hotels."
-   ],
-   "asOf": "2026-12-05"
+  "slug": "transport-mauritius",
+  "kind": "planning",
+  "region": "",
+  "name": "Getting around Mauritius",
+  "title": "Getting around Mauritius by hire car, taxi, bus and Metro Express",
+  "description": "Hire car, taxi, bus or Metro Express in Mauritius: official airport taxi fares, car-hire rates, boats to Île aux Cerfs and flights to Rodrigues.",
+  "intro": "Mauritius is small enough to cross in under two hours, yet no train serves the airport or the beach resorts. The real choice is between driving yourself on the left, paying a taxi at a fixed fare, or settling on one coast and using the island's cheap, busy buses.",
+  "answer": "Hire a car if you will move between coasts, and book it before you fly: Mauritius Car Rental, a local firm, lists small cars from USD 61 a day (about MUR 2,900), with the seventh day free, and delivers them to the airport for EUR 15 each way. If you stay around Belle Mare, Belle Mare Tours' small automatics from EUR 36 a day (about MUR 1,900), delivered free to the hotel, are the cheaper option. If you stay on one coast, take a taxi from the airport at the official fares, in Mauritian rupees (MUR), from MUR 1,000 to Blue Bay to MUR 3,500 to Grand Baie, Belle Mare or Le Morne, or book a transfer ahead for less. Driving is on the left. Buses cost MUR 17 to 47 a ride and run until about 20:00 in towns and 18:30 in the countryside; the Metro Express links Port Louis with Curepipe for MUR 35 to 55. For a day on Île aux Cerfs, book the island's day package before you go.",
+  "duration": "From the airport, about 20 minutes to Blue Bay, an hour to an hour and a quarter to the west coast, and one to one and a half hours to the north and east coasts",
+  "base": "Pick the coast first; the airport is in the south-east, 11 km from Blue Bay",
+  "season": "Between 1 November and 15 May a cyclone warning can close the airport and keep everyone indoors.",
+  "searchIntent": "Choose between a hire car, taxis, buses and the Metro Express in Mauritius, and see what the airport taxi, the boats to the islands and the flight to Rodrigues cost.",
+  "keywords": [
+    "Getting around Mauritius",
+    "Mauritius airport taxi fare",
+    "Mauritius car hire",
+    "Mauritius Metro Express",
+    "Mauritius buses"
+  ],
+  "province": "Mauritius",
+  "airport": {
+    "iata": "MRU",
+    "name": "Sir Seewoosagur Ramgoolam International Airport",
+    "address": "Plaine Magnien, Mauritius"
   },
-  {
-   "title": "Between the coasts: distances and drive times",
-   "paragraphs": [
-    "The tourism authority puts the drive across the island at about 1 hour 15 minutes from east to west and about 1 hour 20 minutes from north to south. The road distances between the main bases follow, with driving times on clear roads. The roads around Port Louis slow at rush hour, so add time then to any drive that passes the capital."
-   ],
-   "bullets": [
-    "**Grand Baie to Port Louis:** about 26 km, about 20 minutes.",
-    "**Flic en Flac to Port Louis:** about 25 km, about 30 minutes.",
-    "**Flic en Flac to Le Morne:** about 30 km, about 35 minutes.",
-    "**Grand Baie to Belle Mare:** about 36 km, about 40 minutes.",
-    "**Flic en Flac to Grand Baie:** about 50 km, about 50 minutes.",
-    "**Flic en Flac to Belle Mare:** about 56 km, about 1 hour.",
-    "**Blue Bay to Le Morne:** about 56 km, about 1 hour 5 to 1 hour 10 minutes.",
-    "**Le Morne to Grand Baie:** about 70 km, about 1 hour 10 minutes.",
-    "**Le Morne to Belle Mare:** about 78 km, about 1 hour 25 minutes."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Hire car: licence, left-hand roads and the yellow chalk",
-   "paragraphs": [
-    "Driving is on the left, and vehicles coming from the right have priority. Bring your national licence; what else you need depends on where it was issued. A UK photocard licence is accepted as it is, a Canadian licence is valid for up to four weeks, and a German licence must have been held for at least a year and needs an international driving permit, or a temporary permit from the police traffic branch at Line Barracks in Port Louis. Hire firms add their own conditions: Mauritius Car Rental, a local firm, asks for a minimum age of 21 and a licence held for two years. It lists small hatchbacks such as the Nissan AK13 and the Honda Fit from USD 61 (about MUR 2,900) a day with unlimited mileage, with the seventh day free on a week's hire. It charges EUR 15 (about MUR 780) each way to deliver or collect the car at the airport, free for a hire of more than 10 days, and its insurance excess is EUR 675 (about MUR 35,200) for smaller cars and EUR 1,080 (about MUR 56,300) for larger ones.",
-    "Drivers are expected to carry yellow chalk or another yellow marker, to mark the car's position and registration number on the road after an accident or breakdown before moving it. Accidents are common. Outside the towns, roads are often narrow, uneven and poorly lit, with deep ditches and no guardrails; motorbikes often ride without headlights at night, pedestrians and cyclists use the main roads, and stray dogs wander onto them. Fixed and mobile speed cameras are numerous.",
-    "The blood-alcohol limit is 0.2 g/l, a quarter of England's, so if you are driving, do not drink. Leave nothing visible in a parked car, including at the beach. Petrol (mogas) costs MUR 77.70 a litre and diesel (gas oil) MUR 78.35, the prices in force since 29 September 2026."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Taxis for day trips and evenings",
-   "paragraphs": [
-    "Away from the airport, most taxis have no meter, so agree the price for the car before you set off, and for a day's hire the hours and the stops as well. Use registered taxis only. Taxis wait outside hotels and shopping malls, and in the evening, once the buses stop, they are how most people get around; a hotel or restaurant will call one for you. Yugo, a local app, books registered taxis at a fare shown before you confirm.",
-    "A taxi for the day suits the south-west, with Chamarel and Le Morne in one run, or a day in Port Louis from a beach base. As a guide to the price, Belle Mare Tours sells a private south tour by car with a driver-guide from EUR 90 (about MUR 4,700) a vehicle for about eight hours. The driver collects you from any hotel between 07:30 and 09:30 and stops at the Trou aux Cerfs crater, Grand Bassin, the Black River Gorges viewpoint and Chamarel; entry fees and lunch are extra. Yugo's app and hotels also arrange full-day taxis. To move between coasts with luggage, book a fixed-price car from hotel to hotel through Yugo or an operator such as Belle Mare Tours, because the official fare list covers journeys from the airport only."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Buses between towns and villages",
-   "paragraphs": [
-    "Buses cross the whole island and are cheap. Standard buses stop everywhere; express buses are faster and air-conditioned but less frequent. In towns they run from 05:30 to 20:00, and in rural areas from 06:30 to 18:30, roughly every 15 minutes; a late service between Port Louis and Curepipe runs until 23:00. After the unrest of October 2026, bus services resumed step by step, and Germany's Foreign Office still reports slight restrictions, without naming routes, so plan a taxi for the last trip of the evening.",
-    "Fares are set by stages, the sections of a route between fixed stops. Under the fare regulations in force since 8 May 2022, an adult pays MUR 17 for one stage, MUR 24 to 41 for two to twelve stages, MUR 44 for 13 to 30 stages and MUR 47 beyond that; a child pays MUR 8 to 21. Tell the conductor where you are going and pay on board, with the exact fare if you can, so carry small notes and coins, and keep the ticket for the inspector.",
-    "From the capital, buses reach three of the beach bases. Route 215 runs from the Transportation Centre bus station in Port Louis to Grand Baie for MUR 43. Route 236 runs from Port Louis through Centre de Flacq to Belle Mare, a ride of 29 stages that costs MUR 44. For Flic en Flac, ride the Metro Express to Rose Hill or Quatre Bornes and change to route 189 from Rose Hill or route 57 from Quatre Bornes. Buses suit a day around Port Louis, Curepipe or one stretch of coast; with luggage, or between distant coasts, a car or taxi saves hours."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Metro Express: Port Louis to Curepipe",
-   "paragraphs": [
-    "The Metro Express is a light-rail line that runs from Victoria and Immigration stations in the capital through St Louis, Beau Bassin, Rose Hill Interchange, Quatre Bornes Interchange, Phoenix and Vacoas Interchange to Curepipe Interchange, with a branch to Ebène. Immigration Station is the nearest to the Aapravasi Ghat, covered in our [Port Louis guide](mauritius/port-louis). No station serves the airport or any beach resort, so the Metro suits a day in the capital if you sleep inland, and not much else.",
-    "The operator lists trams every 10 minutes from 06:00 to 19:00, every day including public holidays. Buy a ticket at the machine in any station. An adult MECard costs MUR 150 and includes MUR 100 of credit. A trip costs MUR 32–52 with the card and MUR 35–55 on a single-use ticket, by the stations travelled: Rose Hill Interchange to Victoria is MUR 38 with the card and MUR 40 on a single ticket, and Curepipe Interchange to Victoria MUR 52 and MUR 55.",
-    "Tap your card or ticket on the reader when you enter and again when you leave. Inspectors patrol, and fare evasion can bring a fine of up to MUR 5,000 and up to two years in prison."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Boats to Île aux Cerfs and the islets",
-   "paragraphs": [
-    "Île aux Cerfs is a private island in the lagoon off the east coast, open every day from 09:00 to 18:00. Its northern tip has white sand under casuarina trees, rustic beach bars and shallow, clear water inside the reef, where you can try parasailing, waterskiing or a speedboat ride. The island also has an 18-hole golf course designed by Bernhard Langer. Every boat trip depends on the sea: skippers change the route when the weather or the waves require it, so place a boat day early in your stay and keep a spare day after it. Two kinds of boat cross. From the public jetty at Pointe Maurice, next to the Shangri-La Le Touessrok outside Trou d'Eau Douce, the island's own 24-seat shuttle leaves every 30 minutes from 09:30 to 18:00 for the Masala jetty by the beaches, and a golf shuttle runs every 20 minutes from 06:40. The island sells the crossing inside two day packages, which must be booked in advance, each with the boat, guarded parking, a welcome cocktail, lunch, one drink, a sunbed when one is free and the last boat back at 17:00. The weekday package, Monday to Friday, costs MUR 1,950 an adult and MUR 1,550 a child aged 3–9, with a plated lunch; the weekend family package, on Saturdays and Sundays, costs MUR 1,350 an adult and MUR 950 a child aged 3–9, with a buffet lunch.",
-    "From the village of Trou d'Eau Douce, speedboat operators run the crossing and combine it with the Grand River South East waterfall and a barbecue lunch on an islet. Storm Boats, one of them, meets at Four à Chaud in the village and lists EUR 20 for the return crossing to the island, with boats every 30 minutes, EUR 22 with a stop at the waterfall and EUR 45 for a full day with the waterfall and lunch, or EUR 18, EUR 20 and EUR 40.50 with the operator's online discount. Our [Belle Mare guide](mauritius/belle-mare-and-the-east) describes the island and the waterfall.",
-    "In the north, catamarans and speedboats go to Îlot Gabriel, an islet of dazzling white sand, and around Coin de Mire, a nature reserve known for its snorkelling, where landing is not allowed. Belle Mare Tours, one of the operators, runs a shared full-day catamaran to Île Plate, Îlot Gabriel and Coin de Mire from Sunset Boulevard in Grand Baie at 09:00, about eight hours with lunch on board, from EUR 65 (about MUR 3,400) per person; our [Grand Baie and the north guide](mauritius/grand-baie-and-the-north) describes the day. In the south-east, glass-bottom boats and snorkelling trips cross Blue Bay Marine Park; see our [Blue Bay and Mahébourg guide](mauritius/blue-bay-and-mahebourg). Every boat that carries paying passengers has a registration number beginning with PC: choose one whose operator holds a tourism authority licence and carries enough life jackets, and wear the one you are given."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Rodrigues by air",
-   "paragraphs": [
-    "Rodrigues, the quieter sister island just over 600 km to the east, is a hilly volcanic island 18 km long and 8 km wide, ringed by a wide lagoon that is good for kitesurfing, diving and fishing. In the François Leguat Reserve, visitors walk among hundreds of giant Aldabra tortoises in a quiet valley, and a short boat trip reaches Île aux Cocos, an islet of white sand and seabirds. The tourism authority suggests adding five to seven days there to a Mauritius holiday.",
-    "Air Mauritius flies to Rodrigues from the main airport five times a day; the flight takes about 1 hour 35 minutes and lands at Plaine Corail, and return fares shown on its site start at about MUR 11,200. Carry your passport for the flight, although both islands belong to one country; our [Mauritius entry guide](mauritius/entry-mauritius) covers the rest. The passenger ship of the Mauritius Shipping Corporation has no Rodrigues sailing on its current schedule, so plan to fly."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Cyclone season and travel days",
-   "paragraphs": [
-    "The official cyclone season runs from 1 November to 15 May. The airport closes within three hours of a class III warning, driving is prohibited from three hours after it is issued, no one may leave their accommodation during a cyclone and car insurance often stops applying, so keep the day before your flight home free of a long drive between coasts. Our [health and safety guide](mauritius/health-and-safety-mauritius) explains the warnings, and our [best-time guide](mauritius/best-time-mauritius) compares the months."
-   ],
-   "asOf": "2026-12-05"
+  "sections": [
+    {
+      "title": "From the airport to your coast",
+      "paragraphs": [
+        "Sir Seewoosagur Ramgoolam International Airport sits at Plaine Magnien in the south-east, close to Blue Bay and Mahébourg, so every other beach base is an hour or more away. By road it is about 11 km to Blue Bay, 47 km to Flic en Flac and to Port Louis, 48 km to Belle Mare, 49 km to Le Morne and 72 km to Grand Baie. Allow about 20 minutes to Blue Bay, an hour to an hour and a quarter to the west coast, and one to one and a half hours to the north or the east.",
+        "Licensed airport taxis work to a fixed fare list, agreed with the airport authorities and in force since January 2026. A taxi costs MUR 1,000 to Blue Bay or Mahébourg, MUR 2,500 to Port Louis, MUR 3,000 to Flic en Flac, MUR 3,200 to Tamarin or Trou d'Eau Douce, and MUR 3,500 to Grand Baie, Belle Mare or Le Morne. Between 23:00 and 05:00, a night-time charge of 10–20% extra may be applied; paying by card adds 10%, normal luggage is included, and rates may be adjusted on public holidays, at rush hour or for extra stops. The taxi counter is on level 0 of the arrivals area, in the Tour Operators Hall opposite the customs exit, where hotels and tour operators also meet their transfer guests.",
+        "A transfer booked before you fly costs less than the taxi counter, and the driver waits in arrivals with a name board. Belle Mare Tours, a local operator, charges EUR 40 (about MUR 2,100) a car for up to four people to Blue Bay, Mahébourg or Pointe d'Esny and EUR 55 (about MUR 2,900) to anywhere else on the island, one way, with free waiting time if the flight is late; a return booking costs EUR 72 or EUR 99. Hotels also arrange transfers for their guests.",
+        "With light luggage and a daytime landing, three public buses stop in the airport car park. Route 198 runs to Port Louis Victoria Square every 15 minutes and takes about 70 minutes from the airport; route 9 runs to Curepipe every 10 minutes, and route 10 runs along the south coast to Rivière des Galets every 20 minutes, all three by way of Mahébourg. The last buses leave Mahébourg between 18:00 and 19:15.",
+        "Twelve car-hire firms, among them Hertz, Sixt, Europcar, Avis and Budget, have counters on level 0 of the terminal, and local firms deliver cars to the airport and to hotels."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Between the coasts: distances and drive times",
+      "paragraphs": [
+        "The tourism authority puts the drive across the island at about 1 hour 15 minutes from east to west and about 1 hour 20 minutes from north to south. The road distances between the main bases follow, with driving times on clear roads. The roads around Port Louis slow at rush hour, so add time then to any drive that passes the capital."
+      ],
+      "bullets": [
+        "**Grand Baie to Port Louis:** about 26 km, about 20 minutes.",
+        "**Flic en Flac to Port Louis:** about 25 km, about 30 minutes.",
+        "**Flic en Flac to Le Morne:** about 30 km, about 35 minutes.",
+        "**Grand Baie to Belle Mare:** about 36 km, about 40 minutes.",
+        "**Flic en Flac to Grand Baie:** about 50 km, about 50 minutes.",
+        "**Flic en Flac to Belle Mare:** about 56 km, about 1 hour.",
+        "**Blue Bay to Le Morne:** about 56 km, about 1 hour 5 to 1 hour 10 minutes.",
+        "**Le Morne to Grand Baie:** about 70 km, about 1 hour 10 minutes.",
+        "**Le Morne to Belle Mare:** about 78 km, about 1 hour 25 minutes."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Hire car and scooter: licence, left-hand roads and the yellow chalk",
+      "paragraphs": [
+        "Driving is on the left, and vehicles coming from the right have priority. Bring your full national licence: hire firms ask for it even when you also carry an international driving permit. The hire firms set the rule most readers meet. Mauritius Car Rental, a local firm, asks for drivers aged 21 to 75 with a licence held for two years, and for an international driving permit as well when the licence is printed in a non-Roman alphabet such as Arabic, Chinese, Japanese or Cyrillic; the UK government notes that hire firms often ask for an international driving permit, a year's driving experience or a higher minimum age. Beyond that, the rule depends on where your licence was issued, as each government's advice shows: a UK photocard licence is accepted as it is, a Canadian licence is valid for up to four weeks, and Germany's Foreign Office asks for an international driving permit with a German licence held for at least a year, or a temporary permit from the police traffic branch at Line Barracks in Port Louis, while noting that the card licence is tolerated in practice. If your licence is not in the Roman alphabet, or your own government's advice asks for a permit, get the international driving permit at home before you fly.",
+        "Mauritius Car Rental lists small hatchbacks, the Hyundai i10, Nissan AK13 and Honda Fit, from USD 61 (about MUR 2,900) a day and the Hyundai i20 from USD 65 (about MUR 3,100), with unlimited mileage, and a week's hire costs six days. It charges EUR 15 (about MUR 780) each way to deliver or collect the car at the airport and EUR 10 (about MUR 520) at a hotel, free for a hire of more than 10 days, and its insurance excess is EUR 675 (about MUR 35,200) for smaller cars and EUR 1,080 (about MUR 56,300) for larger ones. In the Belle Mare area, Belle Mare Tours rents small automatic cars from EUR 36 (about MUR 1,900) a day with full insurance and unlimited mileage, delivered to and collected from hotels in Belle Mare, Trou d'Eau Douce, Palmar and Poste Lafayette for free. It also rents automatic scooters for EUR 20 (about MUR 1,000) a day with two helmets and a lock, and accepts a home licence for short stays.",
+        "Drivers are expected to carry yellow chalk or another yellow marker, to mark the car's position and registration number on the road after an accident or breakdown before moving it. Accidents are common. Outside the towns, roads are often narrow, uneven and poorly lit, with deep ditches and no guardrails; motorbikes often ride without headlights at night, pedestrians and cyclists use the main roads, and stray dogs wander onto them. Keep strictly to the posted speed limits: fixed and mobile speed cameras are numerous. Two motorways carry most long drives: the M1 runs from the airport to Port Louis, about 46 km of the 47 km drive, and the M2 continues north from Port Louis towards Grand Baie, about 23 km of the 26 km.",
+        "The blood-alcohol limit is 0.2 g/l, a quarter of England's, so if you are driving, do not drink. Leave nothing visible in a parked car, including at the beach. Petrol (mogas) costs MUR 77.70 a litre and diesel (gas oil) MUR 78.35, the prices in force since 29 September 2026."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Taxis for day trips and evenings",
+      "paragraphs": [
+        "Away from the airport, most taxis have no meter, so agree the price for the car before you set off, and for a day's hire the hours and the stops as well. Use registered taxis only. Taxis wait outside hotels and shopping malls, and in the evening, once the buses stop, they are how most people get around; a hotel or restaurant will call one for you. Yugo, a local app, books registered taxis at a fare shown before you confirm.",
+        "A taxi for the day suits the south-west, with Chamarel and Le Morne in one run, or a day in Port Louis from a beach base. As a guide to the price, Belle Mare Tours sells a private south tour by car with a driver-guide from EUR 90 (about MUR 4,700) a vehicle for about eight hours. The driver collects you from any hotel between 07:30 and 09:30 and stops at the Trou aux Cerfs crater, Grand Bassin, the Black River Gorges viewpoint and Chamarel; entry fees and lunch are extra. Yugo's app and hotels also arrange full-day taxis. To move between coasts with luggage, book a fixed-price car from hotel to hotel through Yugo or Belle Mare Tours, which both show the fare before you confirm; the official fare list covers journeys from the airport only.",
+        "Car or taxis for a week, for two people at the prices above: a Mauritius Car Rental small car for seven days costs six days' hire, USD 366 (about MUR 17,500), plus EUR 30 (about MUR 1,600) to deliver and collect it at the airport and about MUR 2,300 of petrol for 500 km at about 6 litres per 100 km, so about MUR 21,400 in all. Without a car, a week on one coast with Belle Mare Tours' return airport transfer (EUR 99, about MUR 5,200) and two of its full-day private tours by car, south and north (EUR 90 each, about MUR 9,400 for both), costs about MUR 14,500, or about MUR 16,400 with the official airport taxi both ways to Grand Baie or Belle Mare (MUR 7,000) instead of the transfer. A week of Belle Mare Tours' EUR 36 car in the Belle Mare area costs about MUR 13,100, or about MUR 18,300 with the return transfer. So taxis and day tours cost less for a beach week with two outings; the car pays off when you drive most days or move between coasts."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Buses between towns and villages",
+      "paragraphs": [
+        "Buses cross the whole island and are cheap. Standard buses stop everywhere; express buses are faster and air-conditioned but less frequent. In towns they run from 05:30 to 20:00, and in rural areas from 06:30 to 18:30, roughly every 15 minutes; a late service between Port Louis and Curepipe runs until 23:00. After the unrest of October 2026, Germany's Foreign Office reports public transport running again with slight restrictions, so plan a taxi for the last trip of the evening.",
+        "Fares are set by stages, the sections of a route between fixed stops. Under the fare regulations in force since 8 May 2022, an adult pays MUR 17 for one stage, MUR 24 to 41 for two to twelve stages, MUR 44 for 13 to 30 stages and MUR 47 beyond that; a child pays MUR 8 to 21. Tell the conductor where you are going and pay on board, with the exact fare if you can, so carry small notes and coins, and keep the ticket for the inspector.",
+        "Port Louis has two main bus stations. Buses to the north and west coasts and to Belle Mare leave the North bus station on Immigration Square, which the timetables call the Transportation Centre; buses from the airport and the central towns use Victoria Square, beside the Metro's Victoria station, and shuttle route 190 links the two every 5 to 10 minutes on weekdays. For Grand Baie, the air-conditioned express route 215 costs MUR 43 and runs every 30 minutes on weekdays and Saturdays, with the last bus back from Port Louis at 17:00 and from Grand Baie at 17:30; the stopping route 82 follows the coast through Triolet, Trou aux Biches and Mont Choisy for MUR 44, takes 51 to 58 minutes to the three Grand Baie stops and runs about once an hour, the last from Port Louis at 17:15. For Flic en Flac, route 123 runs direct to Wolmar for MUR 44, 48 to 50 minutes to the Flic en Flac stops, every 15 to 20 minutes through the day, with the last bus from Port Louis at 18:15 and from Wolmar at 19:00. For Belle Mare, route 236 runs through Centre de Flacq for MUR 44.",
+        "Around the north, route 95 links Grand Baie, Trou aux Biches and Triolet with Beau Plan, the stop for L'Aventure du Sucre, and Pamplemousses: about 45 minutes and MUR 41 from Grand Baie to Beau Plan. From the airport, no bus reaches a beach base directly. For Grand Baie, ride route 198 to Victoria Square, take route 190 to the North station and change to the 215 or the 82; for Belle Mare, ride route 9 to Curepipe, then route 17 from Jan Palach North station to Centre de Flacq and Belle Mare. These times come from the transport authority's timetable guide, an old edition, so be at the stop well before the last bus. Buses suit a day around Port Louis, Curepipe or one stretch of coast; with luggage, or between distant coasts, a car or taxi saves hours."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Metro Express: Port Louis to Curepipe",
+      "paragraphs": [
+        "The Metro Express is a light-rail line that runs from Victoria and Immigration stations in the capital through St Louis, Beau Bassin, Rose Hill Interchange, Quatre Bornes Interchange, Phoenix and Vacoas Interchange to Curepipe Interchange, with a branch to Ebène. Immigration Station is the nearest to the Aapravasi Ghat, covered in our [Port Louis guide](mauritius/port-louis). No station serves the airport or any beach resort, so the Metro suits a day in the capital if you sleep inland, and not much else.",
+        "The operator lists trams every 10 minutes from 06:00 to 19:00, every day including public holidays. Buy a ticket at the machine in any station. An adult MECard costs MUR 150 and includes MUR 100 of credit. A trip costs MUR 32–52 with the card and MUR 35–55 on a single-use ticket, by the stations travelled: Rose Hill Interchange to Victoria is MUR 38 with the card and MUR 40 on a single ticket, and Curepipe Interchange to Victoria MUR 52 and MUR 55.",
+        "Tap your card or ticket on the reader when you enter and again when you leave. Inspectors patrol, and fare evasion can bring a fine of up to MUR 5,000 and up to two years in prison."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Boats to Île aux Cerfs and the islets",
+      "paragraphs": [
+        "Île aux Cerfs is a private island in the lagoon off the east coast, open every day from 09:00 to 18:00. Its northern tip has white sand under casuarina trees, rustic beach bars and shallow, clear water inside the reef, where you can try parasailing, waterskiing or a speedboat ride. The island also has an 18-hole golf course designed by Bernhard Langer. Every boat trip depends on the sea: skippers change the route when the weather or the waves require it, so place a boat day early in your stay and keep a spare day after it. Two kinds of boat cross. From the public jetty at Pointe Maurice, next to the Shangri-La Le Touessrok outside Trou d'Eau Douce, the island's own 24-seat shuttle leaves every 30 minutes from 09:30 to 18:00 for the Masala jetty by the beaches, and a golf shuttle runs every 20 minutes from 06:40. The island sells the crossing inside two day packages, which must be booked in advance, each with the boat, guarded parking, a welcome cocktail, lunch, one drink, a sunbed when one is free and the last boat back at 17:00. The weekday package, Monday to Friday, costs MUR 1,950 an adult and MUR 1,550 a child aged 3–9, with a plated lunch; the weekend family package, on Saturdays and Sundays, costs MUR 1,350 an adult and MUR 950 a child aged 3–9, with a buffet lunch.",
+        "From the village of Trou d'Eau Douce, speedboat operators run the crossing and combine it with the Grand River South East waterfall and a barbecue lunch on an islet. Storm Boats, one of them, meets at Four à Chaud in the village and lists EUR 20 for the return crossing to the island, with boats every 30 minutes, EUR 22 with a stop at the waterfall and EUR 45 for a full day with the waterfall and lunch, or EUR 18, EUR 20 and EUR 40.50 with the operator's online discount. Our [Belle Mare guide](mauritius/belle-mare-and-the-east) describes the island and the waterfall.",
+        "In the north, catamarans and speedboats go to Îlot Gabriel, an islet of dazzling white sand, and around Coin de Mire, a nature reserve known for its snorkelling, where landing is not allowed. Belle Mare Tours, one of the operators, runs a shared full-day catamaran to Île Plate, Îlot Gabriel and Coin de Mire from Sunset Boulevard in Grand Baie at 09:00, about eight hours with lunch on board, from EUR 65 (about MUR 3,400) per person; our [Grand Baie and the north guide](mauritius/grand-baie-and-the-north) describes the day. In the south-east, glass-bottom boats and snorkelling trips cross Blue Bay Marine Park; see our [Blue Bay and Mahébourg guide](mauritius/blue-bay-and-mahebourg). Every boat that carries paying passengers has a registration number beginning with PC: choose one whose operator holds a tourism authority licence and carries enough life jackets, and wear the one you are given."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Rodrigues by air",
+      "paragraphs": [
+        "Rodrigues, the quieter sister island just over 600 km to the east, is a hilly volcanic island 18 km long and 8 km wide, ringed by a wide lagoon that is good for kitesurfing, diving and fishing. In the François Leguat Reserve, visitors walk among hundreds of giant Aldabra tortoises in a quiet valley, and a short boat trip reaches Île aux Cocos, an islet of white sand and seabirds. The tourism authority suggests adding five to seven days there to a Mauritius holiday.",
+        "Air Mauritius flies to Rodrigues from the main airport five times a day; the flight takes about 1 hour 35 minutes and lands at Plaine Corail, and return fares shown on its site start at about MUR 11,200. Carry your passport for the flight, although both islands belong to one country; our [Mauritius entry guide](mauritius/entry-mauritius) covers the rest. The passenger ship of the Mauritius Shipping Corporation has no Rodrigues sailing on its current schedule, so plan to fly."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Cyclone season and travel days",
+      "paragraphs": [
+        "The official cyclone season runs from 1 November to 15 May. The airport closes within three hours of a class III warning, driving is prohibited from three hours after it is issued, no one may leave their accommodation during a cyclone and car insurance often stops applying, so keep the day before your flight home free of a long drive between coasts. Our [health and safety guide](mauritius/health-and-safety-mauritius) explains the warnings, and our [best-time guide](mauritius/best-time-mauritius) compares the months."
+      ],
+      "asOf": "2026-12-05"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much is a taxi from the airport in Mauritius?",
+      "a": "The official airport taxi fares are MUR 1,000 to Blue Bay or Mahébourg, MUR 2,500 to Port Louis, MUR 3,000 to Flic en Flac and MUR 3,500 to Grand Baie, Belle Mare or Le Morne. Between 23:00 and 05:00, a night-time charge of 10–20% extra may be applied, and paying by card adds 10%."
+    },
+    {
+      "q": "Is there a train or bus from the airport to the resorts?",
+      "a": "No train serves the airport, and no bus goes straight to a beach base. Buses 9, 10 and 198 stop in the airport car park. For Grand Baie, take route 198 to Victoria Square in Port Louis, the 190 shuttle to the North station and route 215 or 82 on; for Belle Mare, route 9 to Curepipe and route 17 on. With luggage, a taxi, a booked transfer or a hire car is far easier."
+    },
+    {
+      "q": "How much does the bus cost in Mauritius?",
+      "a": "An adult fare runs from MUR 17 for one stage to MUR 47 for the longest rides, paid to the conductor on board. From Port Louis, route 215 to Grand Baie costs MUR 43, and routes 82 to Grand Baie, 123 to Flic en Flac and 236 to Belle Mare MUR 44."
+    },
+    {
+      "q": "Which side of the road do they drive on in Mauritius?",
+      "a": "On the left, as in the UK, and vehicles coming from the right have priority."
+    },
+    {
+      "q": "Which driving licence do I need in Mauritius?",
+      "a": "Carry your full national licence. Mauritius Car Rental asks for drivers aged 21 to 75 with a licence held for two years, and an international driving permit as well if the licence is printed in a non-Roman alphabet; other hire firms may ask for a permit too. By country, a UK photocard licence is accepted, a Canadian licence is valid for up to four weeks, and Germany's Foreign Office asks for an international driving permit with a German licence. Get a permit at home if your licence is not in the Roman alphabet or your government's advice asks for one."
+    },
+    {
+      "q": "How do I get to Île aux Cerfs?",
+      "a": "By boat: the island's own shuttle leaves the Pointe Maurice jetty near Trou d'Eau Douce every 30 minutes from 09:30 to 18:00, and Storm Boats crosses from Trou d'Eau Douce village for EUR 20 return, or EUR 18 booked online."
+    },
+    {
+      "q": "How much does the Metro Express cost?",
+      "a": "From MUR 32 to MUR 52 a trip with an adult MECard, or MUR 35 to MUR 55 on a single-use ticket. The card itself is MUR 150 and includes MUR 100 of credit. Trams run every 10 minutes from 06:00 to 19:00."
+    }
+  ],
+  "related": [
+    "first-trip-mauritius",
+    "where-to-stay-mauritius",
+    "belle-mare-and-the-east",
+    "best-time-mauritius",
+    "health-and-safety-mauritius"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-05",
+  "photos": [
+    "transport-mauritius-1",
+    "transport-mauritius-2",
+    "transport-mauritius-3",
+    "transport-mauritius-4",
+    "transport-mauritius-5"
+  ],
+  "sources": [
+    {
+      "label": "Airports of Mauritius, airport taxi",
+      "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/airport-taxi",
+      "supports": "The airport taxi service counter on level 0, Tour Operators Hall, opposite the customs zone exit, and the link to the official airport taxi fare list.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airport Taxi Owners Association, official airport taxi fare list",
+      "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
+      "supports": "Fares from the airport effective January 2026: Blue Bay and Mahébourg Rs 1,000, Port Louis Rs 2,500, Flic en Flac Rs 3,000, Tamarin and Trou d'Eau Douce Rs 3,200, Grand Baie, Belle Mare and Le Morne Rs 3,500; 10-20% night surcharge 23:00-05:00; 10% for card payment; normal luggage included; adjusted rates possible on public holidays, at rush hours or for extra stops; estimated times about 20 minutes to Blue Bay, 1 h to 1 h 15 to the west, 1 h to 1 h 30 to the north and east.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Airports of Mauritius, public bus",
+      "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/public-bus",
+      "supports": "Bus routes 9 (every 10 minutes), 10 (every 20 minutes) and 198 (every 15 minutes) via the airport, journey times and the bus stop in the car park.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Airports of Mauritius, route 198 timetable",
+      "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
+      "supports": "Port Louis Victoria Square to Mahébourg via the airport (minute 14 of 85); last bus from Mahébourg 18:10 on weekdays. Routes 9 and 10 timetables (same folder) give last buses from Mahébourg at 19:15 and 18:00.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports of Mauritius, hire a car",
+      "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/hire-a-car",
+      "supports": "Twelve car-rental counters on level 0, including Hertz, Sixt, Europcar, Avis and Budget.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airports of Mauritius, general FAQ",
+      "url": "https://mauritius-airport.atol.aero/passengers/travel-tips/general-faq",
+      "supports": "The airport closes within three hours of a Cyclone Warning Class III, and driving is prohibited three hours after its issue.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Metro Express Mauritius, my journey",
+      "url": "https://mauritiusmetroexpress.mu/my-journey/?lang=en",
+      "supports": "Operates Monday to Sunday, including public holidays, from 6:00 to 19:00, every 10 minutes (subject to change at the company's discretion); MECard prices, the adult and single-use fare tables by station (published as images), tap-on and tap-off, and the fine of up to Rs 5,000 and up to 2 years' imprisonment for fare evasion.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Metro Express Mauritius, interactive map",
+      "url": "https://mauritiusmetroexpress.mu/interactive-map/?lang=en",
+      "supports": "Station list from Curepipe Interchange to Port Louis, including Rose Hill Interchange, Victoria Station and Immigration Station; the map places Immigration Station beside the Aapravasi Ghat (about 70 m away), the nearest station to it.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority, getting around",
+      "url": "https://mauritiusnow.com/getting-around-mauritius/",
+      "supports": "East to west about 45 km and around 1 hour 15 minutes by road, north to south about 61 km and around 1 hour 20 minutes; taxis outside hotels and malls and used in the evening after buses stop; fare to be negotiated; Yugo at a fixed price; standard and express buses, town hours 5.30 to 20.00, rural 6.30 to 18.30, late Port Louis-Curepipe service until 23.00, buses about every 15 minutes, check the timetable with your host or hotel reception; bring a valid driving licence, driving on the left with priority to those coming from the right; boats with a PC registration number and life jackets; tourism authority licences.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority, Île aux Cerfs",
+      "url": "https://mauritiusnow.com/blog/things-to-do/ile-aux-cerfs/",
+      "supports": "Private island off the east coast with white sandy beaches, a clear lagoon inside the coral reef and a golf course designed by Bernhard Langer; beaches, casuarinas and rustic beach bars on the northern tip; parasailing, speedboat rides, waterskiing and wakeboarding; boat shuttle from Pointe Maurice every 30 minutes from 9.30 to 18.00 to the Masala Jetty, and a golf shuttle every 20 minutes.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Île aux Cerfs Leisure Island, official site",
+      "url": "https://ileauxcerfsleisureisland.com/",
+      "supports": "Island open daily 09:00 to 18:00; public jetty at Pointe Maurice with secured parking and 24-seater boats; beach shuttle every 30 minutes 09:30 to 18:00; golf shuttle every 20 minutes from 06:40; 18-hole golf course.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Île aux Cerfs Leisure Island, weekday package",
+      "url": "https://ileauxcerfsleisureisland.com/weekday-package",
+      "supports": "Rs 1,950 per adult and Rs 1,550 per child 3-9, Monday to Friday, with parking, boat transfers (last return 17:00), welcome cocktail, lunch, a drink and a sunbed; booking compulsory.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Île aux Cerfs Leisure Island, weekend family package",
+      "url": "https://ileauxcerfsleisureisland.com/weekend-family-package",
+      "supports": "Rs 1,350 per adult and Rs 950 per child 3-9, Saturday and Sunday, meeting point Pointe Maurice jetty next to Shangri-La Le Touessrok, with parking, boat transfers, buffet lunch and a sunbed.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Storm Boats, Île aux Cerfs speedboat tour",
+      "url": "https://take.app/stromboats/p/cm6onh470004gjje5ij7folfw",
+      "supports": "Meeting point Four à Chaud, Trou d'Eau Douce; EUR 20 for the transfer only, EUR 22 with the GRSE waterfall and EUR 45 for the full package with lunch, shown at EUR 18, EUR 20 and EUR 40.50 with the online booking discount (10% on the full package); transfers every 30 minutes.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority, north",
+      "url": "https://mauritiusnow.com/mauritius-map/north-mauritius/",
+      "supports": "Boat and catamaran trips from the north to the northern islands, including Ilot Gabriel, 'an island paradise with dazzling white sand', and Coin de Mire, known for its snorkelling.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority, Coin de Mire",
+      "url": "https://mauritiusnow.com/blog/things-to-do/coin-de-mire/",
+      "supports": "Reached by speedboat or catamaran; landing not allowed, as it is a protected nature reserve.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Air Mauritius, flights to Rodrigues",
+      "url": "https://www.airmauritius.com/flights/en/flights-to-rodrigues",
+      "supports": "Rodrigues just over 600 km east; daily, five flights a day from SSR International Airport to Plaine Corail; flight duration 1 h 35; Mauritius-Rodrigues return fares from MUR 11,215 seen within 48 hours.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "UK FCDO, Mauritius safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
+      "supports": "UK photocard licence accepted; yellow chalk or marker; drink-driving limit a quarter of England's; accidents common; motorbikes without headlights; pedestrians and cyclists on main roads; no leaving accommodation during a cyclone and car insurance often invalid. Hire car companies often have stricter requirements, such as a year of driving experience, a higher minimum age and holding an IDP; pedestrians and cyclists use main roads, including motorways.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Government of Canada, Mauritius travel advice",
+      "url": "https://travel.gc.ca/destinations/mauritius",
+      "supports": "Canadian licence valid up to four weeks; narrow, uneven, poorly lit roads with deep ditches and no guardrails; most taxis without meters; use registered taxis.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Auswärtiges Amt (Germany's Foreign Office), Mauritius Reise- und Sicherheitshinweise",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
+      "supports": "International permit with a German licence held one year, or a temporary permit from the police traffic branch at Line Barracks, Port Louis; stray dogs; speed cameras; public transport, gradually resumed after the October 2026 unrest, still slightly restricted, with no routes named (page dated 5 December 2026); passport or identity card needed for flights between the main island and Rodrigues. Keep strictly to the posted speed limits; the German card licence is tolerated in practice.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "France Diplomatie, Maurice sécurité",
+      "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-securite",
+      "supports": "Do not leave bags or belongings visible in parked vehicles, including at the beach.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "State Trading Corporation, retail prices",
+      "url": "https://stcmu.com/ppm/retail-prices",
+      "supports": "Mogas Rs 77.70 and gas oil Rs 78.35 a litre from 29 September 2026.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Meteorological Services, seasonal outlook 2026-2027",
+      "url": "http://metservice.intnet.mu/climate-services/seasonal-climate-forecast.php",
+      "supports": "Official cyclone season 1 November to 15 May.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Yugo Mauritius",
+      "url": "https://yugo.mu",
+      "supports": "Taxi booking through registered taxis, fares calculated automatically and shown before you choose a payment method, and a full-day taxi service (no price published).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Car Rental, vehicles and rates",
+      "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
+      "supports": "Hyundai i10, Nissan AK13 and Honda Fit from $61; Hyundai i20 from $65.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Car Rental, general conditions",
+      "url": "https://www.mauritius-car-rental.com/general-conditions.html",
+      "supports": "Minimum age 21, maximum 75; licence held at least two years; an international driving licence required in some cases when the licence is printed in a non-Roman alphabet (Arabic, Chinese, Japanese, Cyrillic), in addition to the full licence; insurance excess EUR 675 and EUR 1,080 by vehicle category; delivery and collection anywhere on the island EUR 10 each, at the airport EUR 15 each way, free for rentals beyond 10 days.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OSRM routing on OpenStreetMap data",
+      "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.58463,-20.01302?overview=false",
+      "supports": "Road distances from the airport: Grand Baie 72 km and the other bases (11, 47, 47, 48 and 49 km).",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "OSRM routing on OpenStreetMap data, motorways",
+      "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.5028,-20.16245?overview=false&steps=true",
+      "supports": "Airport to Port Louis 47.2 km, of which 46.3 km on the M1 (Port Louis - The South Motorway); Port Louis to Grand Baie 25.8 km, of which 23.2 km on the M2 (Port Louis - The North Motorway), from the same route service with the two points reversed.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Car Rental, rental services",
+      "url": "https://www.mauritius-car-rental.com/rental-services.html",
+      "supports": "Unlimited mileage; book 7 days, pay for only 6; rates based on a 24-hour period; delivery to hotels and the airport.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Shipping Corporation, schedule",
+      "url": "https://www.mauritiusshipping.net/schedule/",
+      "supports": "The Rodrigues table (Port Louis - Port Mathurin - Port Louis) lists no voyages.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours, catamaran cruise to three northern islands",
+      "url": "https://bellemaretours.com/activities/catamaran-cruise-3-northern-island-adventure",
+      "supports": "From EUR 65; start 09:00, about 8 h; meeting point Grand Baie, Sunset Boulevard; lunch on board; Île Plate, Îlot Gabriel and Coin de Mire; the itinerary may be adjusted for weather, sea conditions or tides.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OSRM routing on OpenStreetMap data, table between the bases",
+      "url": "https://router.project-osrm.org/table/v1/driving/57.58463,-20.01302;57.36914,-20.27897;57.77473,-20.19834;57.34511,-20.46845;57.5028,-20.16245;57.71815,-20.44324?annotations=distance,duration",
+      "supports": "Road distances and free-flow times between Grand Baie, Flic en Flac, Belle Mare, Le Morne, Port Louis and Blue Bay: Grand Baie-Port Louis 25.6 km, 20 min; Flic en Flac-Port Louis 25.3 km, 29 min; Flic en Flac-Le Morne 30.4 km, 35 min; Grand Baie-Belle Mare 35.9 km, 40 min; Flic en Flac-Grand Baie 50.5 km, 48 min; Flic en Flac-Belle Mare 55.7 km, 61 min; Le Morne-Blue Bay 56.2 km, 64 min (59.3 km, 68 min the other way); Grand Baie-Le Morne 70.4 km, 72 min (72.5 km the other way); Le Morne-Belle Mare 77.7 km, 85 min.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, Road Traffic (Bus Fares) (Amendment) Regulations 2022",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Download%20Forms/100_The%20Road%20Traffic_Bus%20Fares_Amd_Reg%202022-1.pdf",
+      "supports": "In force from 8 May 2022 (the latest tariff on the authority's downloads page): adult fares by stage Rs 17 (1), 24 (2), 30 (3-4), 35 (5-6), 39 (7-8), 41 (9-12), 44 (13-30), 47 (above 30); child Rs 8 to 21; route 215 Port Louis (Transportation Centre) - Grand Bay Rs 43 adult.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, bus route numbers",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time3p.pdf",
+      "supports": "Route 236 Port Louis (Transportation Centre) - Central Flacq - Belle Mare (Waterpark), 29 fare stages; route 123 Port Louis (Transportation Centre) - Bambous - Wolmar, 15 stages; route 82 Port Louis (Transportation Centre) - Triolet - Trou aux Biches - Mon Choisy - Grand Baie - Cap Malheureux - Saint Antoine; route 95 Pamplemousses - Beau Plan (Aventure du Sucre) - Triolet - Trou aux Biches - Grand Baie - Saint Antoine; route 9 Curepipe (Jan Palach South) - SSR Airport - Mahébourg; route 17 Curepipe (Jan Palach North) - Central Flacq (Bus Station) / Belle Mare.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, bus timetable guide, routes 82, 95 and 123",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer3.pdf",
+      "supports": "Route 82 (TBS) Port Louis (Transportation Centre) - Saint Antoine, every 60 minutes, last bus from Port Louis 17:15; Trou aux Biches (Hotel) stage 11, Mon Choisy 12, Grand Baie (La Pointe Supermarket) stage 14 at minute 51, (M.C.B.) 15 at 55, (Merville Hotel) 16 at 58. Route 95 (TBS): Grand Baie (M.C.B.) stage 13 at minute 52, Beau Plan (Aventure du Sucre) stage 24 at minute 96. Route 123 (NTC) Port Louis (Transportation Centre) - Wolmar: first and last buses 05:15 and 18:15 from Port Louis, 06:10 and 19:00 from Wolmar; every 15 to 20 minutes from 05:15 to 17:45 on weekdays; Flic en Flac (Government School) stage 13 at minute 48, (Golden Beach Restaurant) stage 14 at minute 50.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, bus timetable guide, route 215",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer5.pdf",
+      "supports": "Route 215 (TBS, air-conditioned buses) Port Louis (Transportation Centre) - Grand Bay (La Jonque Restaurant): every 30 minutes on weekdays; first and last buses 07:05 and 17:00 from Port Louis and 06:30 and 17:30 from Grand Bay on weekdays and Saturdays (no Sunday times listed).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, bus timetable guide, route 190",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer4.pdf",
+      "supports": "Route 190 between Port Louis (Transportation Centre) and Port Louis (Victoria Square), every 5 to 10 minutes on weekdays, 06:00 to 19:00 from the Transportation Centre.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OpenStreetMap, Immigration Square bus station",
+      "url": "https://www.openstreetmap.org/way/33435050",
+      "supports": "Bus station named Immigration Square, also North Bus Station (Gare du Nord), in Port Louis.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority, passenger's charter",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time1p.pdf",
+      "supports": "State your destination and, as far as possible, tender the exact amount for your fare; show cards to the conductor; hand over your ticket to a ticket examiner on request.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours, airport transfers",
+      "url": "https://bellemaretours.com/airport-transfers",
+      "supports": "Fixed prices per vehicle with meet and greet, name board and free waiting time; standard car up to 4: EUR 40 one way / EUR 72 return to zone 2 (Mahébourg, Blue Bay, Pointe d'Esny, Grand Port, Ferney), EUR 55 / EUR 99 to zone 1 (elsewhere on the island); island-wide hotel-to-hotel taxi at a fixed EUR fare shown in its online price tool before booking.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours, private south tour",
+      "url": "https://bellemaretours.com/activities/south-tour-mauritius",
+      "supports": "From EUR 90 per vehicle, private car with driver-guide, about 8 hours, start between 7:30 and 9:30, hotel pickup anywhere on the island; Trou aux Cerfs, Floréal, Grand Bassin, Black River Gorges viewpoint, Chamarel, Bénitier viewpoint; entrance fees and lunch not included.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority, Rodrigues Island",
+      "url": "https://mauritiusnow.com/blog/things-to-do/rodrigues/",
+      "supports": "Hilly volcanic island 18 km long and 8 km at its widest, surrounded by coral reefs, with a vast lagoon for watersports and fishing, kitesurfing, hiking and diving; François Leguat Reserve, a valley where visitors walk among hundreds of giant Aldabra tortoises; Ile aux Cocos, a nature reserve islet of white sand famous for seabirds; add 5-7 days on Rodrigues to a Mauritius holiday.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours, car and scooter rental",
+      "url": "https://bellemaretours.com/rent",
+      "supports": "Automatic economy cars at EUR 36 or EUR 40 a day with full insurance, unlimited mileage and 24/7 roadside support; automatic scooters at EUR 20 a day with two helmets and a lock; rents to guests in the Belle Mare area (Belle Mare, Trou d'Eau Douce, Palmar, Poste Lafayette) with free delivery and collection; home licence accepted for short stays, no international licence needed.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours, private north tour",
+      "url": "https://bellemaretours.com/activities/north-tour",
+      "supports": "From EUR 90 per group up to 4 people; private full-day tour with a driver-guide, about 8 h, hotel pickup included; entrance fees not included.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Revenue Authority, rate of exchange for customs, 30 November to 6 December 2026",
+      "url": "https://www.mra.mu/download/RateOfExchangeWk482026.pdf",
+      "supports": "EUR 1 = MUR 52.1352 and USD 1 = MUR 47.8163 for customs purposes in that week.",
+      "checkedOn": "2026-12-05"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Could not open: tourismmauritius.mu, mobis.mu and ntc.mu (proxy 502), the airport operator's site (no reachable domain), travel.state.gov (not tried; US Level 2 rests on a secondary report in the research files), the Metro Express site is official but still carries old Covid-era text, so the 06:00-19:00 hours may be out of date.",
+      "Metro Express fare tables are images on the official page; fares were read by eye from the 2023 images (adult MECard MUR 32-52, single-use MUR 35-55). Check against a station machine.",
+      "Bus stage fares, operators, Victoria Station and air-conditioned buses rest on expat.com (secondary, updated 24 Feb 2026); no official fare table was reachable (NLTA site has none; maubis.mu blank). Fuel rose after that date, so bus fares may have too.",
+      "Germany's page (Aktuelles) reports riots in October 2026, curfew ended 19 Oct 2026, slight public-transport restrictions; Canada removed its demonstrations and curfew text on 3 Nov 2026. This is not in the research files: the coordinator should check that the safety, entry and first-trip guides reflect it (Germany also lists an Ebola-related All in One Travel Form and an entry ban for people from DR Congo and South Sudan).",
+      "Yellow chalk is described by the UK as expected of drivers.",
+      "Airport taxi fares come from the Airport Taxi Owners Association list (effective January 2026) linked from the airport operator's own taxi page; the association's contact there is a personal mobile and iCloud address and is not copied. belle-mare-and-the-east quotes MUR 4,000 to Belle Mare from a hotel listing; the official list gives MUR 3,500 (coordinator: align belle-mare).",
+      "Drive times now come from the taxi list's estimated travel times (about 20 minutes to Blue Bay, 1 h-1 h 15 west, 1 h-1 h 30 north and east), not from OSRM; OSRM is kept only for the shared distances.",
+      "Hire rate: Mauritius Car Rental shows '$ 61.00' with a dollar sign while its fees are in EUR; read as USD. No other firm's day rate was published without a booking search.",
+      "Bus hours now follow the tourism authority (towns 05:30-20:00, rural 06:30-18:30), matching first-trip-mauritius; Germany's general '5 to 21' line is no longer used. Bus stage fares still rest on expat.com (secondary); NTC and NLTA give no fare table.",
+      "Rodrigues ferry: the MSCL schedule page shows a 2022 calendar and the passenger tariff PDF link is dead, so no crossing time or fare is given. Air Mauritius fares are dynamic ('seen within 48 hours'); the guide says 'about MUR 11,200'.",
+      "Île aux Cerfs: the official site says 18-hole course (the MTPA page says 19-hole); the guide follows the island's own site. Whether the Pointe Maurice shuttle is sold without a package is not stated, so the guide gives the package prices only.",
+      "Blind score 7 (2026-12-01); fixed: official airport taxi fares in the answer box, body and FAQ; a hire-car day rate; airport buses; boats rewritten (Pointe Maurice and Trou d'Eau Douce, operators, fares, PC registration, northern islets); new Rodrigues section; drive times rounded from the taxi list; drink-drive limit given once; cyclone section cut to two sentences; government attributions and hedges removed.",
+      "Blind score 2 8.5 (2026-12-01); fixed: Île aux Cerfs packages split as the island's pages state (weekday MUR 1,950 adult / MUR 1,550 child 3-9, plated lunch; weekend family package MUR 1,350 adult / MUR 950 child, buffet lunch). Rest unchanged by instruction.",
+      "Blind score 3 (solo round, 2026-12-01); transport changes only: bus-service line now states Germany's current page (gradual resumption, slight restrictions remain); Storm Boats current prices EUR 18 / 20 / 40.50 (reduced from 20 / 22 / 45), re-read 2026-12-01.",
+      "Round 4 (solo round, 2026-12-01): night surcharge reworded as the official fare list gives it ('NIGHT TIME: (23:00 – 05:00) 10-20% extra charge may be applied'); Storm Boats still reads EUR 40.50, unchanged.",
+      "Metro edit by Mauritius writer M1 (coordinator's edition decision, 1 December 2026): only the Metro station names (now the operator's current station list: Victoria, Immigration, Rose Hill Interchange, Quatre Bornes Interchange, Vacoas Interchange, Curepipe Interchange), the Aapravasi Ghat sentence (Immigration Station is nearest, about 70 m on the operator's map) and the Metro hours line (removed: the operator's pages still carry Covid-era text) were changed; the fare pairs are the 2023 table figures (Rose Hill Central/Port Louis Victoria MUR 38/40; Curepipe Central/Port Louis Victoria MUR 52/55) under the list names. Nothing else in this guide was changed.",
+      "Fix round f1 (2026-12-05) after blind score r0 7.5. Done: answer box now carries the Metro fare instead of the chalk line (chalk stays once, in the hire-car section); duration field matches the body (west 1 h to 1 h 15); new section 'Between the coasts' with nine distances and clear-road times (OSRM table read today, written as the sibling guides write them: Flic en Flac-Grand Baie about 50 km, Le Morne-Grand Baie about 70 km, Blue Bay-Le Morne about 56 km and 1 h 15) plus the tourism authority's east-west and north-south times; licence text reordered (national licence first, the three rules that governments publish, a pointer to the reader's own government) and hire-firm conditions now only Mauritius Car Rental's own (age 21, licence held two years) in body and FAQ; the two 'agree the price' lines merged; Metro hours and frequency restored from the operator's page as read today (Monday to Sunday including public holidays, 6:00 to 19:00, every 10 minutes; the same page still repeats the hours under a Covid heading, which is why M1 removed the line on 1 December: coordinator, say if it should come out again); Île aux Cerfs FAQ now EUR 20 return or EUR 18 online, as the body; Îlot Gabriel has a named operator, pier, time and price (Belle Mare Tours, same facts as grand-baie-and-the-north) and one weather sentence; Trochetia: 108 passengers and four cabin classes (factsheet), no Rodrigues sailings on the schedule page, confirmation 30-36 hours ahead; German identity-card line and the Port Louis bus-station line removed; asOf and modifiedAt 2026-12-05 for sections whose sources were read today. Not done, and why: (1) sample bus fares: no official or operator fare table could be opened (NLTA site has none, ntc.mu, ubs.mu and tbs.mu return empty pages, rht.mu has no fares), so no fare is given; expat.com is kept for the single statement that the conductor takes cash, and its stage-fare, air-conditioned-fare and station claims were removed. (2) Yugo full-day price: yugo.mu describes the service but publishes no price. (3) Île aux Cerfs shuttle-only fare: not on the island's site (the guide now says the crossing is priced only inside the packages). (4) Trochetia fare and crossing time: the passenger-tariff page links only a cabin-category PDF and the schedule lists no Rodrigues voyage; no time was derived from the ship's speed. (5) A general licence rule for all nationalities: no Mauritian police or NLTA page stating it could be opened; US and Australian advice pages returned nothing through readpage. (6) Scope of the October 2026 bus restrictions from an operator or authority: none found; Germany's page (dated 5 December 2026) still says slight restrictions and names no route, and the guide now says exactly that with the tourism authority's advice to ask the hotel. (7) End-to-end Metro time: not on the operator's page. (8) Storm Boats page (take.app) returned no text today; its prices and checkedOn stay as read on 1 December. Review block and factCheckedOn: unchanged by instruction.",
+      "Fix round f2 (2026-12-05) after blind score r1o 7.5. Done: answer box now says what to book first (hire car before you fly, with airport delivery EUR 15; Île aux Cerfs day package) and the bus fare and hours, matching the body; 'Metro does not reach the airport' cut from the answer; new pre-booked transfer paragraph (Belle Mare Tours EUR 40 / EUR 55 a car, read today); a day-taxi price basis (Belle Mare Tours private south tour from EUR 90 a vehicle, about 8 h); bus fares from the NLTA fare regulations in force since 8 May 2022 (the latest tariff on the NLTA downloads page; if a newer tariff exists it is not published there) with route 215 Port Louis-Grand Baie MUR 43, route 236 to Belle Mare and routes 57/189 to Flic en Flac (NLTA route list, undated); NLTA passenger's charter replaces Expat.com for paying the conductor (Expat.com removed); 'ask hotel reception' and 'your own government's advice' hedges removed; weather line moved to the top of the boat section, before the Île aux Cerfs crossing; Île aux Cerfs, Îlot Gabriel, Coin de Mire and Rodrigues described from the tourism authority's pages; Rodrigues ship cut to one sentence (MSCL pax-info and Trochetia factsheet sources dropped); Blue Bay-Le Morne now 'about 1 hour 5 to 1 hour 10 minutes' (OSRM 64/68 min, as blue-bay-and-mahebourg's 'a little over an hour'); car-hire EUR and USD figures carry MUR equivalents at the shared customs rates; new bus-fare FAQ. Not done: bus frequencies and journey times per route (the NLTA timetables are old and give no current frequency; no operator page opened), a hotel's own transfer price (none published; an operator's price is given instead). Storm Boats (take.app) again returned no text; its prices stay as read on 1 December. Coordinator: chamarel-and-black-river-gorges says no day-taxi fare is published; this guide now gives an operator's private-tour price as a guide.",
+      "2026-12-05 fix round 2: (1) [bc] fixed in part: licence paragraph and FAQ rebuilt around the rule readers meet at the hire desk (full national licence always; Mauritius Car Rental's general conditions: age 21-75, licence held two years, IDP in addition when the licence is in a non-Roman alphabet; FCDO: hire firms often ask for an IDP, a year's experience or a higher age), then UK, Canada and Germany as examples (Germany: card licence tolerated in practice), and 'get the permit at home' for non-Roman licences; open: the Mauritian legal basis (Road Traffic Act, four-week rule) - no police, NLTA or legislation page could be opened, only expat forums and blogs, so it is not stated. (2) [bc] fixed in part: new 'Car or taxis for a week' paragraph: MCR USD 61 x 6 = 366 x 47.8163 = 17,501 -> 17,500; airport EUR 30 = 1,564 -> 1,600; petrol about 500 km x 6 l/100 km = 30 l x 77.70 = 2,331 -> 2,300 (estimate, labelled 'about'); total 21,396 -> about 21,400. Taxis: BMT return transfer EUR 99 = 5,161 + south and north tours EUR 180 = 9,384 -> 14,545, shown about 14,500; with official taxis 7,000 + 9,384 = 16,384 -> 16,400; BMT car EUR 36 x 7 = 252 = 13,138 -> 13,100, + 5,161 = 18,299 -> 18,300 (customs rates MRA week 48). Open: Belle Mare Tours publishes no hotel-to-hotel fare table, only an interactive quote tool (the zone table on its page is for airport transfers), so no coast-move fare is given; the text says the fare is shown before you confirm. (3) [bc] fixed: bus section rebuilt from the NLTA timetable guide (timer3, timer4, timer5) and route list (time3p): two Port Louis stations (North station / Immigration Square = Transportation Centre, Victoria Square, shuttle 190), 215 MUR 43 every 30 min weekdays and Saturdays, last 17:00 from Port Louis and 17:30 from Grand Bay; 82 MUR 44, 51-58 min, hourly, last 17:15; Flic en Flac settled as direct route 123 (MUR 44 at 13-14 stages, 48-50 min, every 15-20 min, last 18:15 / 19:00 from Wolmar), the Metro + 189/57 option removed, now as port-louis; 236 to Belle Mare MUR 44; route 95 Grand Baie-Beau Plan 11 stages MUR 41, minutes 52-96 = about 45 min (as grand-baie-and-the-north); airport-to-Grand Baie by 198 + 190 + 215/82 and airport-to-Belle Mare by 9 (Jan Palach South) + 17 (Jan Palach North); old-edition caution once; FAQs 2 and 3 updated. (4) fixed: one wording for the hire car: MCR i10/AK13/Fit from USD 61, i20 from USD 65 (the figure the itineraries, money and first-trip guides use, with the model named), Belle Mare Tours EUR 36 named in the answer box as the cheaper option for the Belle Mare area, with its limits (Belle Mare area guests, free delivery). (5) fixed in part: M1 (46 of the 47 km airport-Port Louis) and M2 (23 of the 26 km Port Louis-Grand Baie) from OSRM step refs; scooter hire (Belle Mare Tours EUR 20 a day, two helmets, home licence for short stays); 'keep strictly to posted speed limits' (Auswärtiges Amt). Open: numeric speed limits and town parking coupons - no official Mauritian page could be found (only expat.com, autocloud.mu and travel-guide figures), so none is stated. (6) fixed in part: unrest sentence now one plain advisory line (Auswärtiges Amt: transport running again with slight restrictions). Open: between-coast drive times stay single clear-road figures with the rush-hour sentence; OSRM gives one free-flow time per pair (both directions within 1-4 minutes of each other) and no official page gives ranges, so no range was invented. Also: hotel delivery EUR 10 each way (MCR general conditions, COMMON) added; MRA customs-rate source added."
+    ]
   }
- ],
- "faqs": [
-  {
-   "q": "How much is a taxi from the airport in Mauritius?",
-   "a": "The official airport taxi fares are MUR 1,000 to Blue Bay or Mahébourg, MUR 2,500 to Port Louis, MUR 3,000 to Flic en Flac and MUR 3,500 to Grand Baie, Belle Mare or Le Morne. Between 23:00 and 05:00, a night-time charge of 10–20% extra may be applied, and paying by card adds 10%."
-  },
-  {
-   "q": "Is there a train or bus from the airport to the resorts?",
-   "a": "No train serves the airport. Public buses 9, 10 and 198 stop in the airport car park and run to Mahébourg, Curepipe, the south coast and Port Louis, but none goes to the beach resorts of the north, west or east; for those, take a taxi, a hotel transfer or a hire car."
-  },
-  {
-   "q": "How much does the bus cost in Mauritius?",
-   "a": "An adult fare runs from MUR 17 for one stage to MUR 47 for the longest rides, paid to the conductor on board. Route 215 from Port Louis to Grand Baie costs MUR 43."
-  },
-  {
-   "q": "Which side of the road do they drive on in Mauritius?",
-   "a": "On the left, as in the UK, and vehicles coming from the right have priority."
-  },
-  {
-   "q": "Which driving licence do I need in Mauritius?",
-   "a": "It depends on where your licence was issued. A UK photocard licence is accepted, a Canadian licence is valid for up to four weeks, and a German licence needs an international driving permit. Hire firms add conditions of their own: Mauritius Car Rental asks for a minimum age of 21 and a licence held for two years."
-  },
-  {
-   "q": "How do I get to Île aux Cerfs?",
-   "a": "By boat: the island's own shuttle leaves the Pointe Maurice jetty near Trou d'Eau Douce every 30 minutes from 09:30 to 18:00, and Storm Boats crosses from Trou d'Eau Douce village for EUR 20 return, or EUR 18 booked online."
-  },
-  {
-   "q": "How much does the Metro Express cost?",
-   "a": "From MUR 32 to MUR 52 a trip with an adult MECard, or MUR 35 to MUR 55 on a single-use ticket. The card itself is MUR 150 and includes MUR 100 of credit. Trams run every 10 minutes from 06:00 to 19:00."
-  }
- ],
- "related": [
-  "first-trip-mauritius",
-  "where-to-stay-mauritius",
-  "belle-mare-and-the-east",
-  "best-time-mauritius",
-  "health-and-safety-mauritius"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-05",
- "photos": [
-  "transport-mauritius-1",
-  "transport-mauritius-2",
-  "transport-mauritius-3",
-  "transport-mauritius-4",
-  "transport-mauritius-5"
- ],
- "sources": [
-  {
-   "label": "Airports of Mauritius, airport taxi",
-   "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/airport-taxi",
-   "supports": "The airport taxi service counter on level 0, Tour Operators Hall, opposite the customs zone exit, and the link to the official airport taxi fare list.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airport Taxi Owners Association, official airport taxi fare list",
-   "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
-   "supports": "Fares from the airport effective January 2026: Blue Bay and Mahébourg Rs 1,000, Port Louis Rs 2,500, Flic en Flac Rs 3,000, Tamarin and Trou d'Eau Douce Rs 3,200, Grand Baie, Belle Mare and Le Morne Rs 3,500; 10-20% night surcharge 23:00-05:00; 10% for card payment; normal luggage included; adjusted rates possible on public holidays, at rush hours or for extra stops; estimated times about 20 minutes to Blue Bay, 1 h to 1 h 15 to the west, 1 h to 1 h 30 to the north and east.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Airports of Mauritius, public bus",
-   "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/public-bus",
-   "supports": "Bus routes 9 (every 10 minutes), 10 (every 20 minutes) and 198 (every 15 minutes) via the airport, journey times and the bus stop in the car park.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Airports of Mauritius, route 198 timetable",
-   "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
-   "supports": "Port Louis Victoria Square to Mahébourg via the airport (minute 14 of 85); last bus from Mahébourg 18:10 on weekdays. Routes 9 and 10 timetables (same folder) give last buses from Mahébourg at 19:15 and 18:00.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports of Mauritius, hire a car",
-   "url": "https://mauritius-airport.atol.aero/passengers/to-from-airport/hire-a-car",
-   "supports": "Twelve car-rental counters on level 0, including Hertz, Sixt, Europcar, Avis and Budget.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airports of Mauritius, general FAQ",
-   "url": "https://mauritius-airport.atol.aero/passengers/travel-tips/general-faq",
-   "supports": "The airport closes within three hours of a Cyclone Warning Class III, and driving is prohibited three hours after its issue.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Metro Express Mauritius, my journey",
-   "url": "https://mauritiusmetroexpress.mu/my-journey/?lang=en",
-   "supports": "Operates Monday to Sunday, including public holidays, from 6:00 to 19:00, every 10 minutes (subject to change at the company's discretion); MECard prices, the adult and single-use fare tables by station (published as images), tap-on and tap-off, and the fine of up to Rs 5,000 and up to 2 years' imprisonment for fare evasion.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Metro Express Mauritius, interactive map",
-   "url": "https://mauritiusmetroexpress.mu/interactive-map/?lang=en",
-   "supports": "Station list from Curepipe Interchange to Port Louis, including Rose Hill Interchange, Victoria Station and Immigration Station; the map places Immigration Station beside the Aapravasi Ghat (about 70 m away), the nearest station to it.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority, getting around",
-   "url": "https://mauritiusnow.com/getting-around-mauritius/",
-   "supports": "East to west about 45 km and around 1 hour 15 minutes by road, north to south about 61 km and around 1 hour 20 minutes; taxis outside hotels and malls and used in the evening after buses stop; fare to be negotiated; Yugo at a fixed price; standard and express buses, town hours 5.30 to 20.00, rural 6.30 to 18.30, late Port Louis-Curepipe service until 23.00, buses about every 15 minutes, check the timetable with your host or hotel reception; bring a valid driving licence, driving on the left with priority to those coming from the right; boats with a PC registration number and life jackets; tourism authority licences.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority, Île aux Cerfs",
-   "url": "https://mauritiusnow.com/blog/things-to-do/ile-aux-cerfs/",
-   "supports": "Private island off the east coast with white sandy beaches, a clear lagoon inside the coral reef and a golf course designed by Bernhard Langer; beaches, casuarinas and rustic beach bars on the northern tip; parasailing, speedboat rides, waterskiing and wakeboarding; boat shuttle from Pointe Maurice every 30 minutes from 9.30 to 18.00 to the Masala Jetty, and a golf shuttle every 20 minutes.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Île aux Cerfs Leisure Island, official site",
-   "url": "https://ileauxcerfsleisureisland.com/",
-   "supports": "Island open daily 09:00 to 18:00; public jetty at Pointe Maurice with secured parking and 24-seater boats; beach shuttle every 30 minutes 09:30 to 18:00; golf shuttle every 20 minutes from 06:40; 18-hole golf course.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Île aux Cerfs Leisure Island, weekday package",
-   "url": "https://ileauxcerfsleisureisland.com/weekday-package",
-   "supports": "Rs 1,950 per adult and Rs 1,550 per child 3-9, Monday to Friday, with parking, boat transfers (last return 17:00), welcome cocktail, lunch, a drink and a sunbed; booking compulsory.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Île aux Cerfs Leisure Island, weekend family package",
-   "url": "https://ileauxcerfsleisureisland.com/weekend-family-package",
-   "supports": "Rs 1,350 per adult and Rs 950 per child 3-9, Saturday and Sunday, meeting point Pointe Maurice jetty next to Shangri-La Le Touessrok, with parking, boat transfers, buffet lunch and a sunbed.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Storm Boats, Île aux Cerfs speedboat tour",
-   "url": "https://take.app/stromboats/p/cm6onh470004gjje5ij7folfw",
-   "supports": "Meeting point Four à Chaud, Trou d'Eau Douce; EUR 20 for the transfer only, EUR 22 with the GRSE waterfall and EUR 45 for the full package with lunch, shown at EUR 18, EUR 20 and EUR 40.50 with the online booking discount (10% on the full package); transfers every 30 minutes.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority, north",
-   "url": "https://mauritiusnow.com/mauritius-map/north-mauritius/",
-   "supports": "Boat and catamaran trips from the north to the northern islands, including Ilot Gabriel, 'an island paradise with dazzling white sand', and Coin de Mire, known for its snorkelling.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority, Coin de Mire",
-   "url": "https://mauritiusnow.com/blog/things-to-do/coin-de-mire/",
-   "supports": "Reached by speedboat or catamaran; landing not allowed, as it is a protected nature reserve.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Air Mauritius, flights to Rodrigues",
-   "url": "https://www.airmauritius.com/flights/en/flights-to-rodrigues",
-   "supports": "Rodrigues just over 600 km east; daily, five flights a day from SSR International Airport to Plaine Corail; flight duration 1 h 35; Mauritius-Rodrigues return fares from MUR 11,215 seen within 48 hours.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "UK FCDO, Mauritius safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "UK photocard licence accepted; yellow chalk or marker; drink-driving limit a quarter of England's; accidents common; motorbikes without headlights; pedestrians and cyclists on main roads; no leaving accommodation during a cyclone and car insurance often invalid.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Government of Canada, Mauritius travel advice",
-   "url": "https://travel.gc.ca/destinations/mauritius",
-   "supports": "Canadian licence valid up to four weeks; narrow, uneven, poorly lit roads with deep ditches and no guardrails; most taxis without meters; use registered taxis.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Auswärtiges Amt, Mauritius Reise- und Sicherheitshinweise",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "International permit with a German licence held one year, or a temporary permit from the police traffic branch at Line Barracks, Port Louis; stray dogs; speed cameras; public transport, gradually resumed after the October 2026 unrest, still slightly restricted, with no routes named (page dated 5 December 2026); passport or identity card needed for flights between the main island and Rodrigues.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "France Diplomatie, Maurice sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-securite",
-   "supports": "Do not leave bags or belongings visible in parked vehicles, including at the beach.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "State Trading Corporation, retail prices",
-   "url": "https://stcmu.com/ppm/retail-prices",
-   "supports": "Mogas Rs 77.70 and gas oil Rs 78.35 a litre from 29 September 2026.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Meteorological Services, seasonal outlook 2026-2027",
-   "url": "http://metservice.intnet.mu/climate-services/seasonal-climate-forecast.php",
-   "supports": "Official cyclone season 1 November to 15 May.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Yugo Mauritius",
-   "url": "https://yugo.mu",
-   "supports": "Taxi booking through registered taxis, fares calculated automatically and shown before you choose a payment method, and a full-day taxi service (no price published).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Car Rental, vehicles and rates",
-   "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
-   "supports": "Nissan AK13 and Honda Fit from $61; seven days for the price of six.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Car Rental, general conditions",
-   "url": "https://www.mauritius-car-rental.com/general-conditions.html",
-   "supports": "Minimum age 21, licence held two years, insurance excess EUR 675 and EUR 1,080 by vehicle category, airport delivery and collection EUR 15 each way, free for rentals beyond 10 days.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "OSRM routing on OpenStreetMap data",
-   "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.58463,-20.01302?overview=false",
-   "supports": "Road distances from the airport: Grand Baie 72 km and the other bases (11, 47, 47, 48 and 49 km).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Car Rental, rental services",
-   "url": "https://www.mauritius-car-rental.com/rental-services.html",
-   "supports": "Unlimited mileage; rates based on a 24-hour period; delivery to hotels and the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Shipping Corporation, schedule",
-   "url": "https://www.mauritiusshipping.net/schedule/",
-   "supports": "The Rodrigues table (Port Louis - Port Mathurin - Port Louis) lists no voyages.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Belle Mare Tours, catamaran cruise to three northern islands",
-   "url": "https://bellemaretours.com/activities/catamaran-cruise-3-northern-island-adventure",
-   "supports": "From EUR 65; start 09:00, about 8 h; meeting point Grand Baie, Sunset Boulevard; lunch on board; Île Plate, Îlot Gabriel and Coin de Mire; the itinerary may be adjusted for weather, sea conditions or tides.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "OSRM routing on OpenStreetMap data, table between the bases",
-   "url": "https://router.project-osrm.org/table/v1/driving/57.58463,-20.01302;57.36914,-20.27897;57.77473,-20.19834;57.34511,-20.46845;57.5028,-20.16245;57.71815,-20.44324?annotations=distance,duration",
-   "supports": "Road distances and free-flow times between Grand Baie, Flic en Flac, Belle Mare, Le Morne, Port Louis and Blue Bay: Grand Baie-Port Louis 25.6 km, 20 min; Flic en Flac-Port Louis 25.3 km, 29 min; Flic en Flac-Le Morne 30.4 km, 35 min; Grand Baie-Belle Mare 35.9 km, 40 min; Flic en Flac-Grand Baie 50.5 km, 48 min; Flic en Flac-Belle Mare 55.7 km, 61 min; Le Morne-Blue Bay 56.2 km, 64 min (59.3 km, 68 min the other way); Grand Baie-Le Morne 70.4 km, 72 min (72.5 km the other way); Le Morne-Belle Mare 77.7 km, 85 min.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority, Road Traffic (Bus Fares) (Amendment) Regulations 2022",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Download%20Forms/100_The%20Road%20Traffic_Bus%20Fares_Amd_Reg%202022-1.pdf",
-   "supports": "In force from 8 May 2022 (the latest tariff on the authority's downloads page): adult fares by stage Rs 17 (1), 24 (2), 30 (3-4), 35 (5-6), 39 (7-8), 41 (9-12), 44 (13-30), 47 (above 30); child Rs 8 to 21; route 215 Port Louis (Transportation Centre) - Grand Bay Rs 43 adult.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority, bus route numbers",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time3p.pdf",
-   "supports": "Route 215 Port Louis (Transportation Centre) - Grand Baie (La Jonque Restaurant); route 236 Port Louis (Transportation Centre) - Pamplemousses - Central Flacq - Belle Mare (Waterpark), 29 fare stages; route 57 Quatre Bornes - Bambous - Flic en Flac - Wolmar; route 189 Rose Hill - Bambous - Flic en Flac - Wolmar.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority, passenger's charter",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time1p.pdf",
-   "supports": "State your destination and, as far as possible, tender the exact amount for your fare; show cards to the conductor; hand over your ticket to a ticket examiner on request.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Belle Mare Tours, airport transfers",
-   "url": "https://bellemaretours.com/airport-transfers",
-   "supports": "Fixed prices per vehicle with meet and greet, name board, flight tracking and free waiting time; standard car up to 4: EUR 40 one way / EUR 72 return to the near-airport zone (Mahébourg, Blue Bay, Pointe d'Esny, Grand Port, Ferney), EUR 55 / EUR 99 elsewhere on the island; hotel-to-hotel taxi at fixed prices.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Belle Mare Tours, private south tour",
-   "url": "https://bellemaretours.com/activities/south-tour-mauritius",
-   "supports": "From EUR 90 per vehicle, private car with driver-guide, about 8 hours, start between 7:30 and 9:30, hotel pickup anywhere on the island; Trou aux Cerfs, Floréal, Grand Bassin, Black River Gorges viewpoint, Chamarel, Bénitier viewpoint; entrance fees and lunch not included.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority, Rodrigues Island",
-   "url": "https://mauritiusnow.com/blog/things-to-do/rodrigues/",
-   "supports": "Hilly volcanic island 18 km long and 8 km at its widest, surrounded by coral reefs, with a vast lagoon for watersports and fishing, kitesurfing, hiking and diving; François Leguat Reserve, a valley where visitors walk among hundreds of giant Aldabra tortoises; Ile aux Cocos, a nature reserve islet of white sand famous for seabirds; add 5-7 days on Rodrigues to a Mauritius holiday.",
-   "checkedOn": "2026-12-05"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Could not open: tourismmauritius.mu, mobis.mu and ntc.mu (proxy 502), the airport operator's site (no reachable domain), travel.state.gov (not tried; US Level 2 rests on a secondary report in the research files), the Metro Express site is official but still carries old Covid-era text, so the 06:00-19:00 hours may be out of date.",
-   "Metro Express fare tables are images on the official page; fares were read by eye from the 2023 images (adult MECard MUR 32-52, single-use MUR 35-55). Check against a station machine.",
-   "Bus stage fares, operators, Victoria Station and air-conditioned buses rest on expat.com (secondary, updated 24 Feb 2026); no official fare table was reachable (NLTA site has none; maubis.mu blank). Fuel rose after that date, so bus fares may have too.",
-   "Germany's page (Aktuelles) reports riots in October 2026, curfew ended 19 Oct 2026, slight public-transport restrictions; Canada removed its demonstrations and curfew text on 3 Nov 2026. This is not in the research files: the coordinator should check that the safety, entry and first-trip guides reflect it (Germany also lists an Ebola-related All in One Travel Form and an entry ban for people from DR Congo and South Sudan).",
-   "Yellow chalk is described by the UK as expected of drivers.",
-   "Airport taxi fares come from the Airport Taxi Owners Association list (effective January 2026) linked from the airport operator's own taxi page; the association's contact there is a personal mobile and iCloud address and is not copied. belle-mare-and-the-east quotes MUR 4,000 to Belle Mare from a hotel listing; the official list gives MUR 3,500 (coordinator: align belle-mare).",
-   "Drive times now come from the taxi list's estimated travel times (about 20 minutes to Blue Bay, 1 h-1 h 15 west, 1 h-1 h 30 north and east), not from OSRM; OSRM is kept only for the shared distances.",
-   "Hire rate: Mauritius Car Rental shows '$ 61.00' with a dollar sign while its fees are in EUR; read as USD. No other firm's day rate was published without a booking search.",
-   "Bus hours now follow the tourism authority (towns 05:30-20:00, rural 06:30-18:30), matching first-trip-mauritius; Germany's general '5 to 21' line is no longer used. Bus stage fares still rest on expat.com (secondary); NTC and NLTA give no fare table.",
-   "Rodrigues ferry: the MSCL schedule page shows a 2022 calendar and the passenger tariff PDF link is dead, so no crossing time or fare is given. Air Mauritius fares are dynamic ('seen within 48 hours'); the guide says 'about MUR 11,200'.",
-   "Île aux Cerfs: the official site says 18-hole course (the MTPA page says 19-hole); the guide follows the island's own site. Whether the Pointe Maurice shuttle is sold without a package is not stated, so the guide gives the package prices only.",
-   "Blind score 7 (2026-12-01); fixed: official airport taxi fares in the answer box, body and FAQ; a hire-car day rate; airport buses; boats rewritten (Pointe Maurice and Trou d'Eau Douce, operators, fares, PC registration, northern islets); new Rodrigues section; drive times rounded from the taxi list; drink-drive limit given once; cyclone section cut to two sentences; government attributions and hedges removed.",
-   "Blind score 2 8.5 (2026-12-01); fixed: Île aux Cerfs packages split as the island's pages state (weekday MUR 1,950 adult / MUR 1,550 child 3-9, plated lunch; weekend family package MUR 1,350 adult / MUR 950 child, buffet lunch). Rest unchanged by instruction.",
-   "Blind score 3 (solo round, 2026-12-01); transport changes only: bus-service line now states Germany's current page (gradual resumption, slight restrictions remain); Storm Boats current prices EUR 18 / 20 / 40.50 (reduced from 20 / 22 / 45), re-read 2026-12-01.",
-   "Round 4 (solo round, 2026-12-01): night surcharge reworded as the official fare list gives it ('NIGHT TIME: (23:00 – 05:00) 10-20% extra charge may be applied'); Storm Boats still reads EUR 40.50, unchanged.",
-   "Metro edit by Mauritius writer M1 (coordinator's edition decision, 1 December 2026): only the Metro station names (now the operator's current station list: Victoria, Immigration, Rose Hill Interchange, Quatre Bornes Interchange, Vacoas Interchange, Curepipe Interchange), the Aapravasi Ghat sentence (Immigration Station is nearest, about 70 m on the operator's map) and the Metro hours line (removed: the operator's pages still carry Covid-era text) were changed; the fare pairs are the 2023 table figures (Rose Hill Central/Port Louis Victoria MUR 38/40; Curepipe Central/Port Louis Victoria MUR 52/55) under the list names. Nothing else in this guide was changed.",
-   "Fix round f1 (2026-12-05) after blind score r0 7.5. Done: answer box now carries the Metro fare instead of the chalk line (chalk stays once, in the hire-car section); duration field matches the body (west 1 h to 1 h 15); new section 'Between the coasts' with nine distances and clear-road times (OSRM table read today, written as the sibling guides write them: Flic en Flac-Grand Baie about 50 km, Le Morne-Grand Baie about 70 km, Blue Bay-Le Morne about 56 km and 1 h 15) plus the tourism authority's east-west and north-south times; licence text reordered (national licence first, the three rules that governments publish, a pointer to the reader's own government) and hire-firm conditions now only Mauritius Car Rental's own (age 21, licence held two years) in body and FAQ; the two 'agree the price' lines merged; Metro hours and frequency restored from the operator's page as read today (Monday to Sunday including public holidays, 6:00 to 19:00, every 10 minutes; the same page still repeats the hours under a Covid heading, which is why M1 removed the line on 1 December: coordinator, say if it should come out again); Île aux Cerfs FAQ now EUR 20 return or EUR 18 online, as the body; Îlot Gabriel has a named operator, pier, time and price (Belle Mare Tours, same facts as grand-baie-and-the-north) and one weather sentence; Trochetia: 108 passengers and four cabin classes (factsheet), no Rodrigues sailings on the schedule page, confirmation 30-36 hours ahead; German identity-card line and the Port Louis bus-station line removed; asOf and modifiedAt 2026-12-05 for sections whose sources were read today. Not done, and why: (1) sample bus fares: no official or operator fare table could be opened (NLTA site has none, ntc.mu, ubs.mu and tbs.mu return empty pages, rht.mu has no fares), so no fare is given; expat.com is kept for the single statement that the conductor takes cash, and its stage-fare, air-conditioned-fare and station claims were removed. (2) Yugo full-day price: yugo.mu describes the service but publishes no price. (3) Île aux Cerfs shuttle-only fare: not on the island's site (the guide now says the crossing is priced only inside the packages). (4) Trochetia fare and crossing time: the passenger-tariff page links only a cabin-category PDF and the schedule lists no Rodrigues voyage; no time was derived from the ship's speed. (5) A general licence rule for all nationalities: no Mauritian police or NLTA page stating it could be opened; US and Australian advice pages returned nothing through readpage. (6) Scope of the October 2026 bus restrictions from an operator or authority: none found; Germany's page (dated 5 December 2026) still says slight restrictions and names no route, and the guide now says exactly that with the tourism authority's advice to ask the hotel. (7) End-to-end Metro time: not on the operator's page. (8) Storm Boats page (take.app) returned no text today; its prices and checkedOn stay as read on 1 December. Review block and factCheckedOn: unchanged by instruction.",
-   "Fix round f2 (2026-12-05) after blind score r1o 7.5. Done: answer box now says what to book first (hire car before you fly, with airport delivery EUR 15; Île aux Cerfs day package) and the bus fare and hours, matching the body; 'Metro does not reach the airport' cut from the answer; new pre-booked transfer paragraph (Belle Mare Tours EUR 40 / EUR 55 a car, read today); a day-taxi price basis (Belle Mare Tours private south tour from EUR 90 a vehicle, about 8 h); bus fares from the NLTA fare regulations in force since 8 May 2022 (the latest tariff on the NLTA downloads page; if a newer tariff exists it is not published there) with route 215 Port Louis-Grand Baie MUR 43, route 236 to Belle Mare and routes 57/189 to Flic en Flac (NLTA route list, undated); NLTA passenger's charter replaces Expat.com for paying the conductor (Expat.com removed); 'ask hotel reception' and 'your own government's advice' hedges removed; weather line moved to the top of the boat section, before the Île aux Cerfs crossing; Île aux Cerfs, Îlot Gabriel, Coin de Mire and Rodrigues described from the tourism authority's pages; Rodrigues ship cut to one sentence (MSCL pax-info and Trochetia factsheet sources dropped); Blue Bay-Le Morne now 'about 1 hour 5 to 1 hour 10 minutes' (OSRM 64/68 min, as blue-bay-and-mahebourg's 'a little over an hour'); car-hire EUR and USD figures carry MUR equivalents at the shared customs rates; new bus-fare FAQ. Not done: bus frequencies and journey times per route (the NLTA timetables are old and give no current frequency; no operator page opened), a hotel's own transfer price (none published; an operator's price is given instead). Storm Boats (take.app) again returned no text; its prices stay as read on 1 December. Coordinator: chamarel-and-black-river-gorges says no day-taxi fare is published; this guide now gives an operator's private-tour price as a guide."
-  ]
- }
 }

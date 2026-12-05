@@ -1,499 +1,514 @@
 {
- "slug": "port-louis",
- "kind": "destination",
- "region": "port-louis",
- "name": "Port Louis",
- "title": "Port Louis in a day: Aapravasi Ghat, the market and the waterfront",
- "description": "Fit the Aapravasi Ghat, the Central Market, Chinatown and Le Caudan Waterfront into one weekday in the capital, and reach it by car, bus or Metro Express.",
- "intro": "Port Louis is the capital and the island's busiest town, squeezed between its harbour and a ring of steep green mountains. It is not a beach base. People come for a day: for the street-food kiosks of the Central Market, for the UNESCO-listed depot where most Mauritians' ancestors first landed, and for the museum and shops of Le Caudan Waterfront, all within a short walk of each other around the harbour.",
- "answer": "Give Port Louis one weekday as a day trip from a coast base such as Grand Baie or Flic en Flac; you do not need a night in town. The Aapravasi Ghat, the Central Market, Chinatown and Le Caudan Waterfront lie a short walk apart by the harbour. Nothing needs booking ahead except a guided visit of the Aapravasi Ghat, which is free and arranged with the site by telephone (217 7770); the Blue Penny Museum charges a non-resident adult 325 Mauritian rupees (MUR 325). Both close on Sundays and public holidays. Drive in and park at Le Caudan Waterfront, or take bus 215 from Grand Baie (MUR 43 each way) or bus 123 from Flic en Flac (MUR 44).",
- "duration": "1 day",
- "base": "A coast base such as Grand Baie or Flic en Flac; Le Caudan Waterfront for a night in town",
- "season": "Any month; June to November is the driest, and the racing season at Champ de Mars runs from late March to early December.",
- "searchIntent": "Plan a day in Port Louis: the Aapravasi Ghat World Heritage Site, the Central Market and Chinatown, the Blue Penny Museum at Le Caudan Waterfront, and how to get in by car, bus or Metro Express.",
- "keywords": [
-  "Port Louis",
-  "Aapravasi Ghat",
-  "Port Louis Central Market",
-  "Le Caudan Waterfront",
-  "Blue Penny Museum"
- ],
- "province": "Port Louis District",
- "sections": [
-  {
-   "title": "Aapravasi Ghat: where indenture began",
-   "paragraphs": [
-    "After slavery was abolished in the British Empire in 1834, the British government chose Mauritius for its 'Great Experiment' with indentured rather than enslaved labour. The first indentured labourers landed from India on 2 November 1834, and the depot on the harbour, built in 1849, received, registered and allocated them until 1910. More than 462,000 people passed through it, 97.5% of them from India and the rest from China, the Comoros, Madagascar, Mozambique and South East Asia, on five-year contracts for the sugar plantations. Two-thirds stayed for good, and about 70% of Mauritians today descend from them. The site was inscribed on the World Heritage List on 16 July 2006.",
-    "What survives are the partial remains of three stone buildings beside Quay Street. The visit starts at the Beekrumsing Ramlallah Interpretation Centre, where an exhibition traces the indenture system and the labourers' experience at the depot, with documents and objects such as pipes and medicine, and a ten-minute film of their descendants' testimonies. Allow 30 to 40 minutes there and about 20 minutes on the site itself, about an hour in all.",
-    "Entry is free. The site opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00; it is closed on Sundays and public holidays and closes at noon on 24 and 31 December. A guided visit is the one thing to arrange ahead: it is offered on prior booking, subject to availability, and the Trust Fund also runs guided heritage trails through the surrounding streets for groups of up to 20 on request; telephone 217 7770 for both. The site and the centre's galleries are wheelchair accessible. There is no visitor parking: leave the car at the Granary or at Le Caudan Waterfront."
-   ],
-   "asOf": "2026-12-05"
+  "slug": "port-louis",
+  "kind": "destination",
+  "region": "port-louis",
+  "name": "Port Louis",
+  "title": "Port Louis in a day: Aapravasi Ghat, the market and the waterfront",
+  "description": "Fit the Aapravasi Ghat, the Central Market, Chinatown and Le Caudan Waterfront into one weekday in the capital, and reach it by car, bus or Metro Express.",
+  "intro": "Port Louis is the capital and the island's busiest town, squeezed between its harbour and a ring of steep green mountains. It is not a beach base. People come for a day: for the street-food kiosks of the Central Market, for the UNESCO-listed depot where most Mauritians' ancestors first landed, and for the museum and shops of Le Caudan Waterfront, all within a short walk of each other around the harbour.",
+  "answer": "Give Port Louis one weekday as a day trip from a coast base such as Grand Baie or Flic en Flac; you do not need a night in town. The Aapravasi Ghat, the Central Market, Chinatown and Le Caudan Waterfront lie a short walk apart by the harbour. Nothing needs booking ahead except a guided visit of the Aapravasi Ghat, which is free and arranged with the site by telephone (+230 217 7770); the Blue Penny Museum charges a non-resident adult 325 Mauritian rupees (MUR 325). Both close on Sundays and public holidays. Drive in (about 20 minutes from Grand Baie, 30 from Flic en Flac) and park at Le Caudan Waterfront, or take bus 215 from Grand Baie (MUR 43 each way) or the direct bus 123 from Flic en Flac (MUR 44).",
+  "duration": "1 day",
+  "base": "A coast base such as Grand Baie or Flic en Flac; Le Caudan Waterfront for a night in town",
+  "season": "Any month; June to November is the driest, and the racing season at Champ de Mars runs from late March to early December.",
+  "searchIntent": "Plan a day in Port Louis: the Aapravasi Ghat World Heritage Site, the Central Market and Chinatown, the Blue Penny Museum at Le Caudan Waterfront, and how to get in by car, bus or Metro Express.",
+  "keywords": [
+    "Port Louis",
+    "Aapravasi Ghat",
+    "Port Louis Central Market",
+    "Le Caudan Waterfront",
+    "Blue Penny Museum"
+  ],
+  "province": "Port Louis District",
+  "sections": [
+    {
+      "title": "Aapravasi Ghat: where indenture began",
+      "paragraphs": [
+        "After slavery was abolished in the British Empire in 1834, the British government chose Mauritius for its 'Great Experiment' with indentured rather than enslaved labour. The first indentured labourers landed from India on 2 November 1834, and the depot on the harbour, built in 1849, received, registered and allocated them until 1910. More than 462,000 people passed through it, 97.5% of them from India and the rest from China, the Comoros, Madagascar, Mozambique and South East Asia, on five-year contracts for the sugar plantations. Two-thirds stayed for good, and about 70% of Mauritians today descend from them. The site was inscribed on the World Heritage List on 16 July 2006.",
+        "What survives are the partial remains of three stone buildings beside Quay Street. The visit starts at the Beekrumsing Ramlallah Interpretation Centre, where an exhibition traces the indenture system and the labourers' experience at the depot, with documents and objects such as pipes and medicine, and a ten-minute film of their descendants' testimonies. Allow 30 to 40 minutes there and about 20 minutes on the site itself, about an hour in all.",
+        "Entry is free. The site opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00; it is closed on Sundays and public holidays and closes at noon on 24 and 31 December. A guided visit is the one thing to arrange ahead: it is offered on prior booking, subject to availability, and the Trust Fund also runs guided heritage trails through the surrounding streets for groups of up to 20 on request; telephone +230 217 7770 for both. The site and the centre's galleries are wheelchair accessible. There is no visitor parking: leave the car at the Granary or at Le Caudan Waterfront."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Place d'Armes, the Central Market and Chinatown",
+      "paragraphs": [
+        "Opposite the harbour, an avenue of royal palms runs along Place S Bissoondoyal, still called by its old name, Place d'Armes, from its days as an army parade ground. It leads from the statue of Mahé de La Bourdonnais, the governor who made Port Louis the capital in 1735, up to Government House, the oldest building on the island, restored in grey stone and not open to the public; a statue of Queen Victoria stands in its compound, behind the railings. Nearby, the shady Jardin de la Compagnie (Company's Garden) is where the first French settlers lived in thatched mud huts; today it holds statues of Mauritian figures such as Rémy Ollier, Brown-Séquard and Manilall Doctor, and a monument to the abolition of slavery.",
+        "Beside Place d'Armes, Victorian wrought-iron gates lead into the Central Market, also called the Bazaar, the island's oldest and largest market; its stone and iron works are listed as national heritage. It opens Monday to Saturday from 05:00 (05:30 in winter) to 18:00, and on Sundays and public holidays until noon. Stalls are piled with tropical fruit and vegetables, stallholders call out their prices across the hall, and the street-food kiosks sell samosas, dholl puri, sweet pastries and glasses of alouda. Clothes and bags are sold just outside, and locally made crafts on the first floor. For allergies: alouda is made with milk, dholl puri with split peas, and Chinatown's boulettes with fish.",
+        "Chinatown begins beside the market and runs along Royal Road in the centre of the city; Chinese traders created it at the beginning of the 19th century, and it is one of the oldest Chinatowns in Africa. Its narrow streets hold family shops and restaurants handed down through generations, with biscuit shops, Chinese cakes and steaming dim sum. Port Louis has more than 100 murals, and many are here: a mural of three Mauritian women by Frau Isa on Royal Road, a giant kung fu panda bursting through a wall on Emmanuel Anquetil Street, and manga figures on Venpin Street. Chinatown also holds an annual Food and Culture Festival, and the Chinese Spring Festival is celebrated here too; our [festivals guide](mauritius/festivals-and-events-mauritius) has the dates."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Le Caudan Waterfront and the Blue Penny Museum",
+      "paragraphs": [
+        "Le Caudan Waterfront lines the harbour a short walk from the market. A shop-lined walkway runs under a canopy of colourful umbrellas, with boutiques, a food court, cafés and restaurants, a cinema, the Caudan Arts Centre for exhibitions, theatre and concerts, and L'Allée des Artistes, where local artists show their work alongside musicians. Look out for the remains of the Indian Ocean's first meteorological and astronomical observatory.",
+        "The Blue Penny Museum, on the waterfront, is an art and history museum devoted to Mauritius. Its rooms trace the island's colonial history, its postal history and the story of Paul et Virginie, the French novel by Bernardin de Saint-Pierre that is forever tied to the island. Its prize is a pair of the world-famous Post Office stamps. Mauritius issued them in 1847, a one-penny red and a two-pence blue, designed by the jeweller Joseph Barnard with the words 'Post Office Mauritius'; only 500 of each value were printed, and their rarity made them famous. To protect them, they are lit for only 10 minutes, from a quarter past each hour, so time your visit for it. Photography is allowed except in the stamps room.",
+        "The museum opens Monday to Saturday from 09:30 to 16:00 and is closed on Sundays, public holidays and 1 to 3 January; on 24 and 31 December it closes at 13:00. Non-residents pay MUR 325 per adult, MUR 200 per child or student, and MUR 820 for a family of two adults and two children.",
+        "The Postal Museum stands by the waterfront in the old General Post Office, a mid-Victorian building of 1865 to 1870 listed as a national monument in 1958. It tells the story of the island's post from the Dutch and French mail to the British era, the 1847 stamps and the colonial railway, and runs free guided visits on request. It opens Monday to Friday from 08:30 to 16:30 and on Saturday from 08:30 to 12:15, closed on Sundays and public holidays; non-residents pay MUR 225 per adult, MUR 150 per child aged 6 to 18 and MUR 600 for a family of two adults and two children."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Fort Adelaide, Le Pouce, Champ de Mars, the mosque, the cathedral and the dodo",
+      "paragraphs": [
+        "Fort Adelaide, also called La Citadelle, is the stone fort on the hill above the city centre. The British built it between 1830 and 1840 to defend the capital and named it after Queen Adelaide, the wife of King William IV. Its walls give a 360-degree view over Port Louis, the harbour and the mountains; old cannons still stand on the ramparts, and the fort now holds shops and hosts shows and cultural events. It is a popular place for the sunset, and the way to do that is by car or taxi in both directions, not on foot. It has no published opening hours or fee, so treat it as a viewpoint on the drive out.",
+        "For the view from above, Le Pouce, the thumb-shaped peak of 812 m on the ridge behind the city and the third-highest mountain in Mauritius, is a hike of three to four hours up and back on a marked trail, with a final scramble to a 360-degree view; Charles Darwin climbed it in 1836. Start early to beat the heat, wear proper shoes, and make it a separate morning rather than part of the city day.",
+        "Below the fort lies the Champ de Mars, a thoroughbred racecourse ringed by hills. It opened in 1812 and is the second-oldest racecourse in the Southern Hemisphere; Mauritius declared its independence here in 1968. The racing season runs from late March to early December, with most meetings at weekends. On a race day you can take a seat in the grandstand, with food and drinks on sale and a loud crowd at the finish; no entry price is published.",
+        "The Jummah Mosque (Jummah Masjid) stands on the corner of Royal Road and Queen Street, at the edge of Chinatown. It dates from the 1850s and mixes Indian, Creole and Islamic architecture: white domes, teak doors inlaid with ivory, Mughal-Moorish arches, glass chandeliers and a quiet courtyard where an almond tree has grown since before 1852. Beside it is the marble mausoleum of Syed Jamal Shah, a holy man from Kutch in India. It is a working mosque with five prayers a day and no visiting hours for tourists, so plan to see it from the street. St Louis Cathedral, the seat of the Roman Catholic bishop of Port-Louis, stands where churches have risen since the 1750s; cyclones and weak foundations brought several down, and the present building dates from a rebuilding of 1930 to 1933, restored in 2007.",
+        "The Natural History Museum, the island's oldest museum, fills the ground floor of the Mauritius Institute, a building of 1880 to 1884 that faces the Jardin de la Compagnie. Its four galleries cover the island's mammals, reptiles and birds; marine life, with a giant clam of about 70 kg; geology, local woods and an almost complete butterfly collection; and the dodo, with a model of the bird and a skeleton whose bones all come from one animal. Entry is free. It opens on Monday, Tuesday, Thursday and Friday from 09:00 to 16:00, on Wednesday from 11:00 to 16:00 and on Saturday from 09:00 to 12:00, and is closed on Sundays and public holidays."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "A day in Port Louis, in order",
+      "paragraphs": [
+        "Come on a weekday, when the Aapravasi Ghat and the Blue Penny Museum are both open all day; on a Saturday the Aapravasi Ghat closes at noon.",
+        "For two people the day costs about MUR 1,400 by bus from Grand Baie: MUR 650 for the Blue Penny Museum, about MUR 160 for four chicken dholl puri at the market kiosks (MUR 40 each is the price at Aka Roti, a dholl puri shop in the city), MUR 420 for lunch at New Ravinale (two chicken briani and two fruit juices) and MUR 172 for four tickets on the 215 bus. The Aapravasi Ghat and the Natural History Museum are free; the Postal Museum adds MUR 450 for two. From Flic en Flac the 123 bus adds MUR 4 for the pair, and from Rose Hill the Metro costs MUR 160 for four single tickets. By hire car the day comes to about MUR 5,400 for two plus parking: a small car from Mauritius Car Rental at USD 61 (about MUR 2,900) for 24 hours, EUR 20 (about MUR 1,000) for delivery and collection at your hotel, and about MUR 250 of petrol for the 52 km there and back (about 3 litres at MUR 77.70) take the place of the bus fares.",
+        "Port Louis gets under 25 mm of rain a month from June to November, but average daily highs are 30 to 31.5 °C from November to April, so do the walking in the morning. A weekday runs like this:"
+      ],
+      "asOf": "2026-12-05",
+      "bullets": [
+        "**09:00:** start at the Aapravasi Ghat as it opens, and allow an hour for the interpretation centre and the site.",
+        "**10:30:** walk up the palm avenue of Place d'Armes to Government House, then through the Jardin de la Compagnie; the Natural History Museum and its dodo are across the street.",
+        "**11:15:** go through the iron gates of the Central Market for fruit and a dholl puri from the street-food kiosks, then wander Chinatown's streets and murals to the Jummah Mosque.",
+        "**12:30:** lunch on chicken briani at New Ravinale, on the corner of Léoville L'Homme Street and Rue Bourbon, or on fish-ball soup at Lai Min on Royal Road in Chinatown.",
+        "**14:00:** visit the Blue Penny Museum, inside by a quarter past the hour to see the stamps and with time to spare before it closes at 16:00.",
+        "**15:30:** walk the umbrella street and the waterfront, or see the Postal Museum (open until 16:30 on weekdays), then go back to the car or the bus station; with a car, Fort Adelaide and its view are a short drive up the hill on the way out."
+      ]
+    },
+    {
+      "title": "Getting there by car, taxi, bus or Metro",
+      "paragraphs": [
+        "Driving is the easiest way in for a day: Port Louis is about 26 km and 20 minutes by road from Grand Baie and about 25 km and 30 minutes from Flic en Flac on a clear road, and the roads into the capital are busy at rush hour, so leave the coast early. Park at Le Caudan Waterfront, which has plenty of parking and is a short walk from the harbour sights; it publishes no parking tariff. If you would rather not drive, Belle Mare Tours' private north tour is a car with a driver-guide for up to four from EUR 90 (about MUR 4,700) a vehicle, about eight hours with hotel pickup anywhere on the island; it starts in Port Louis with the Central Market, Le Caudan, Chinatown and the Citadel, then goes on to the Pamplemousses garden and Cap Malheureux, and entrance fees are extra.",
+        "Without a car, each coast has a direct bus at a fare fixed by regulation, paid to the conductor on board; have small change ready. From Grand Baie, the air-conditioned express route 215 of Triolet Bus Service runs between La Jonque restaurant, the police station and Port Louis for MUR 43, with no stops in between; the timetable gives no running time for it. The same company's stopping route 82 follows the coast through Mont Choisy, Trou aux Biches and Triolet for MUR 44, and the transport authority's timetable guide gives it 51 to 58 minutes between Port Louis and the three Grand Baie stops. From Flic en Flac, route 123 of the National Transport Corporation runs from Wolmar through Flic en Flac and Bambous straight to Port Louis, with no change, for MUR 44, and is listed at 48 to 50 minutes between the Flic en Flac stops and Port Louis.",
+        "All three routes end at the North bus station on Immigration Square, which the timetables call the Transportation Centre, about 250 m from the Aapravasi Ghat. The timetable guide lists the 215 every 30 minutes on weekdays and Saturdays, with the last bus back at 17:00, the 82 every 60 minutes until 17:15, and the 123 every 15 to 20 minutes through the day, with the last one back at 18:15.",
+        "Buses from the airport and the central towns use the capital's other station, Victoria Square; the Metro's Victoria station takes the same name, and shuttle route 190 links Victoria Square with the North station every 5 to 10 minutes. Port Louis is 47 km by road from the airport: bus route 198 runs to Victoria Square every 15 minutes, a trip of about 70 minutes, and the official airport taxi fare to the city is MUR 2,500 per car, 10% more paid by card.",
+        "The Metro Express light rail is the way in from the inland towns. It runs from Curepipe through Rose Hill and Beau Bassin to two stations in Port Louis, Victoria and Immigration, and Immigration Station is the nearest to the Aapravasi Ghat and a short walk from the Central Market. A trip costs MUR 32–52 with an adult MECard (MUR 150, including MUR 100 of credit) and MUR 35–55 on a single-use ticket; Rose Hill Interchange, which the fare table calls Rose Hill Central, to Victoria costs MUR 38 with the card and MUR 40 on a single ticket. The Metro serves no beach resort, so it suits a day in the capital only if you sleep inland. Our [transport guide](mauritius/transport-mauritius) compares cars, taxis, buses and the Metro."
+      ],
+      "asOf": "2026-12-05"
+    },
+    {
+      "title": "Where to sleep",
+      "paragraphs": [
+        "Most visitors sleep on the coast and come in for the day: Grand Baie is about 20 minutes away by car and on the 215 bus, and Flic en Flac about 30 minutes and on the 123. The [Grand Baie guide](mauritius/grand-baie-and-the-north) covers the north coast and the [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) the west.",
+        "A night by Le Caudan Waterfront puts you on the harbour, a short walk from the market, Chinatown and the Aapravasi Ghat: you can be at the Ghat when it opens at 09:00 and eat at the waterfront in the evening without the drive back. The business district empties after the shops close, so the waterfront is the place for the evening. Our [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the beach bases."
+      ]
+    },
+    {
+      "title": "Staying safe in town",
+      "paragraphs": [
+        "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and pickpockets work the capital's markets, so carry little and keep your bag closed. The UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district; other governments, Canada's among them, draw a wider line, so read your own government's advice before you travel. Keep an evening to the lit waterfront, and take a taxi from Le Caudan or from Fort Adelaide after sunset: the last buses to the coast leave between 17:00 and 18:15.",
+        "After riots with road blockades in October 2026 a night curfew ended on 19 October, and Germany's foreign office notes that new curfews can be ordered at short notice."
+      ],
+      "asOf": "2026-12-05"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is one day enough for Port Louis?",
+      "a": "Yes. The Aapravasi Ghat, Place d'Armes, the Central Market, Chinatown, Le Caudan Waterfront and the Blue Penny Museum are a short walk apart around the harbour, and Fort Adelaide is a short drive up the hill for the view."
+    },
+    {
+      "q": "Is the Aapravasi Ghat free, and when is it open?",
+      "a": "Entry is free. It opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00, and is closed on Sundays and public holidays. The visit takes about an hour."
+    },
+    {
+      "q": "When can I see the Blue Penny stamps?",
+      "a": "The Post Office stamps are lit for 10 minutes from a quarter past each hour while the museum is open, Monday to Saturday from 09:30 to 16:00. Be in the stamps room a few minutes early."
+    },
+    {
+      "q": "Can I visit Port Louis on a Sunday?",
+      "a": "Only in part: the Central Market is open until noon on Sundays and public holidays, and you can walk the waterfront, but the Aapravasi Ghat, the Blue Penny Museum and the Natural History Museum are all closed."
+    },
+    {
+      "q": "How do I get to Port Louis without a car?",
+      "a": "By direct bus from either coast for under MUR 50 each way: route 215 or 82 from Grand Baie and route 123 from Flic en Flac, all ending at the North bus station on Immigration Square, about 250 m from the Aapravasi Ghat. From Curepipe, Rose Hill or Beau Bassin, take the Metro Express to Victoria or Immigration Station. From the airport, bus route 198 runs to Victoria Square."
+    },
+    {
+      "q": "Is Port Louis safe for visitors?",
+      "a": "By day, with the care any busy city needs: petty crime is common, and pickpockets work the markets. After dark, keep to the lit waterfront and take a taxi instead of walking through the centre, in line with UK and Canadian government advice."
+    }
+  ],
+  "airport": {
+    "iata": "MRU",
+    "name": "Sir Seewoosagur Ramgoolam International Airport",
+    "address": "Plaine Magnien, Mauritius",
+    "mode": "gateway",
+    "onward": "Port Louis is 47 km from the airport by road; the official airport taxi fare is MUR 2,500, and bus route 198 runs to Port Louis Victoria Square in about 70 minutes."
   },
-  {
-   "title": "Place d'Armes, the Central Market and Chinatown",
-   "paragraphs": [
-    "Opposite the harbour, an avenue of royal palms runs along Place S Bissoondoyal, still called by its old name, Place d'Armes, from its days as an army parade ground. It leads from the statue of Mahé de La Bourdonnais, the governor who made Port Louis the capital in 1735, up to Government House, the oldest building on the island, restored in grey stone and not open to the public; a statue of Queen Victoria stands in its compound, behind the railings. Nearby, the shady Jardin de la Compagnie (Company's Garden) is where the first French settlers lived in thatched mud huts; today it holds statues of Mauritian figures such as Rémy Ollier, Brown-Séquard and Manilall Doctor, and a monument to the abolition of slavery.",
-    "Beside Place d'Armes, Victorian wrought-iron gates lead into the Central Market, also called the Bazaar, the island's oldest and largest market; its stone and iron works are listed as national heritage. It opens Monday to Saturday from 05:00 (05:30 in winter) to 18:00, and on Sundays and public holidays until noon. Stalls are piled with tropical fruit and vegetables, stallholders call out their prices across the hall, and the street-food kiosks sell samosas, dholl puri, sweet pastries and glasses of alouda. Clothes and bags are sold just outside, and locally made crafts on the first floor. For allergies: alouda is made with milk, dholl puri with split peas, and Chinatown's boulettes with fish.",
-    "Chinatown begins beside the market and runs along Royal Road in the centre of the city; Chinese traders created it at the beginning of the 19th century, and it is one of the oldest Chinatowns in Africa. Its narrow streets hold family shops and restaurants handed down through generations, with biscuit shops, Chinese cakes and steaming dim sum. Port Louis has more than 100 murals, and many are here: a mural of three Mauritian women by Frau Isa on Royal Road, a giant kung fu panda bursting through a wall on Emmanuel Anquetil Street, and manga figures on Venpin Street. Chinatown also holds an annual Food and Culture Festival, and the Chinese Spring Festival is celebrated here too; our [festivals guide](mauritius/festivals-and-events-mauritius) has the dates."
-   ],
-   "asOf": "2026-12-05"
+  "related": [
+    "grand-baie-and-the-north",
+    "flic-en-flac-and-the-west",
+    "food-mauritius",
+    "festivals-and-events-mauritius",
+    "transport-mauritius"
+  ],
+  "publishedAt": "2026-12-01",
+  "modifiedAt": "2026-12-05",
+  "coordinates": [
+    57.5028,
+    -20.16245
+  ],
+  "hotelBases": [
+    {
+      "name": "Le Caudan Waterfront",
+      "address": "Le Caudan Waterfront, Port Louis, Mauritius",
+      "note": "On the harbour, a short walk from the market, Chinatown and the Aapravasi Ghat, with restaurants and parking."
+    },
+    {
+      "name": "Grand Baie",
+      "address": "Grand Baie, Mauritius",
+      "note": "The north-coast base, about 26 km from Port Louis by road."
+    },
+    {
+      "name": "Flic en Flac",
+      "address": "Flic en Flac, Mauritius",
+      "note": "The west-coast base, about 25 km from Port Louis by road."
+    }
+  ],
+  "stayProfile": "city",
+  "staySection": 6,
+  "stayText": "Sleep by the harbour for an evening in town, or on the coast and drive in for the day: compare rooms in {places}.",
+  "food": [
+    {
+      "name": "Dholl puri",
+      "description": "A soft flatbread filled with yellow split peas, served with curry or tomato sauce, pickles and chilli paste; the island's favourite street food.",
+      "whereToLook": "The street-food kiosks of the Central Market, beside samosas and sweet pastries.",
+      "mealPlan": "A mid-morning snack after the Aapravasi Ghat."
+    },
+    {
+      "name": "Chicken briani",
+      "description": "The Mauritian biryani: spiced rice cooked with chicken.",
+      "whereToLook": "New Ravinale, on the corner of Léoville L'Homme Street and Rue Bourbon, where a chicken briani costs MUR 165.",
+      "mealPlan": "Lunch after the market."
+    },
+    {
+      "name": "Fish-ball soup",
+      "description": "Boulettes, Chinese-Mauritian fish balls, served in a clear broth.",
+      "whereToLook": "Lai Min on Royal Road, where a bowl of fish-ball soup costs MUR 130.",
+      "mealPlan": "A light lunch in Chinatown."
+    },
+    {
+      "name": "Mines frites",
+      "description": "Chinese-style fried noodles, here tossed with vegetables.",
+      "whereToLook": "New Ravinale, where vegetable mines frites cost MUR 120.",
+      "mealPlan": "A quick, cheap lunch."
+    },
+    {
+      "name": "Alouda",
+      "description": "A cold, milky drink with agar jelly and basil seeds, coloured pink or green.",
+      "whereToLook": "The kiosks of the Central Market.",
+      "mealPlan": "A cool drink in the middle of the day."
+    }
+  ],
+  "foodSection": 1,
+  "sources": [
+    {
+      "label": "Aapravasi Ghat Trust Fund · Your visit",
+      "url": "https://aapravasi.govmu.org/aapravasi/?page_id=816",
+      "supports": "Visit of the Beekrumsing Ramlallah Interpretation Centre (30 to 40 minutes) followed by the World Heritage Property (20 minutes), about one hour in all; free entrance; Monday to Friday 09:00 to 16:00, Saturday 09:00 to 12:00, closed Sundays and public holidays, closing at noon on 24 and 31 December; guided visits on prior booking subject to availability; wheelchair accessibility; no visitor parking, park at the Granary or Le Caudan Waterfront; address on Quay Street; telephone 217 7770.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Heritage trails",
+      "url": "https://aapravasi.govmu.org/aapravasi/?page_id=821",
+      "supports": "Guided heritage trails around the site on request and booking on 217 7770, for groups of up to 20 people.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Factsheet",
+      "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Factsheet-Aapravasi-Ghat-World-Heritage-Site.pdf",
+      "supports": "Inscribed on the World Heritage List on 16 July 2006; more than 462,000 indentured labourers, mainly from India.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Aapravasi Ghat Trust Fund · Brief history",
+      "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Brief-History-of-the-Aapravasi-Ghat-World-Heritage-Site.pdf",
+      "supports": "The depot was built in 1849; the first indentured labourers arrived from India on 2 November 1834; the depot received, registered and allocated labourers until 1910.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Aapravasi Ghat",
+      "url": "https://mauritiusnow.com/blog/things-to-do/aapravasi-ghat/",
+      "supports": "The 'Great Experiment' after the abolition of slavery in 1834; more than 462,000 labourers, 97.5% from India and others from China, the Comoros, Madagascar, Mozambique and South East Asia; five-year contracts on sugar plantations; two-thirds stayed; about 70% of Mauritians descend from them; partial remains of three stone buildings, documents and artefacts including pipes and medicine, and a ten-minute film.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Port Louis market",
+      "url": "https://mauritiusnow.com/blog/things-to-do/port-louis-market/",
+      "supports": "Central Market, also called Bazaar Port Louis; fruit and vegetable stalls; street-food kiosks with samosas and dholl puri, sweet pastries and alouda; clothes and bags outside, crafts on the first floor; a short walk from Le Caudan Waterfront and next to Chinatown.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Chinatown in Port Louis",
+      "url": "https://mauritiusnow.com/blog/things-to-do/chinatown-in-port-louis/",
+      "supports": "Chinatown around Royal Road, one of the oldest Chinatowns in Africa, near the waterfront and the Central Market; family shops and restaurants, biscuit shops, Chinese cakes and dim sum; the panda mural on Emmanuel Anquetil Street and manga art on Venpin Street; the annual Chinatown Food and Culture Festival.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Street art in Port Louis",
+      "url": "https://mauritiusnow.com/blog/things-to-do/street-art-in-port-louis/",
+      "supports": "More than 100 murals in the city; the mural of three Mauritian women by Frau Isa on Royal Road; the kung fu panda on Emmanuel Anquetil Street; manga art on Venpin Street.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Le Caudan Waterfront",
+      "url": "https://mauritiusnow.com/blog/things-to-do/le-caudan-waterfront/",
+      "supports": "Harbourside shopping, dining and culture; the walkway under colourful umbrellas; food court, cafés and restaurants; Caudan Arts Centre; L'Allée des Artistes; cinema; the Blue Penny Museum; remains of the Indian Ocean's first meteorological and astronomical observatory.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Rough Guides · Port Louis and around",
+      "url": "https://www.roughguides.com/destinations/africa/mauritius/port-louis-around/",
+      "supports": "Port Louis made capital in 1735 under Mahé de La Bourdonnais; the royal-palm avenue of Place S Bissoondoyal, still called Place d'Armes, once an army parade ground, from the statue of La Bourdonnais to Government House, the oldest building on the island, restored, grey and not open to the public, with Queen Victoria behind the railings; the Jardins de la Compagnie where the first French settlers lived in thatched mud huts; Victorian wrought-iron gates of the Central Market, the island's oldest and largest; Chinatown created by Chinese traders at the beginning of the 19th century; the Jummah Mosque's white domes and teak doors inlaid with ivory.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "National Heritage Fund · National heritage list",
+      "url": "https://nhf.govmu.org/nhf/?page_id=709",
+      "supports": "National heritage in Port Louis: Government House; the statue of Queen Victoria in the Government House compound; the statue of Mahé de Labourdonnais; statues of Rémy Ollier, Brown-Séquard and Manilall Doctor and the monument to the abolition of slavery in the Jardin de la Compagnie; the stone and iron works of the Central Market; Fort Adelaide.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Port Louis",
+      "url": "https://mauritiusnow.com/mauritius-map/port-louis-in-mauritius/",
+      "supports": "Plenty of parking at Le Caudan Waterfront; Caudan Arts Centre for exhibitions, theatre and concerts; Chinatown dim sum stuffed with meat, fish or vegetables; Jummah Masjid, St Louis Cathedral, Kwan Tee Pagoda and Sockalingum Meenatchee Ammen Kovil.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · La Citadel (Fort Adelaide)",
+      "url": "https://mauritiusnow.com/blog/things-to-do/la-citadel/",
+      "supports": "Stone fortress on the hill built by the British, 1830 to 1840, named after the wife of King William IV; 360-degree views; sunset spot; shops and a venue for shows and cultural events; old cannons.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Champ de Mars",
+      "url": "https://mauritiusnow.com/blog/things-to-do/champ-de-mars/",
+      "supports": "Thoroughbred racecourse in the centre of Port Louis surrounded by hills, inaugurated in 1812, second-oldest in the Southern Hemisphere; declaration of independence in 1968; racing season from late March to early December, mostly at weekends. Race days with seats in the grandstand, VIP rooms, drinks and food.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Museums Council · Natural History Museum, about the museum",
+      "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1847",
+      "supports": "On the ground floor of the Mauritius Institute Building, built between 1880 and 1884, in front of the Jardin de la Compagnie; the oldest museum of Mauritius; four permanent galleries: mammals, reptiles and birds; marine life, with a giant clam of about 70 kg; geology, corals, insects with an almost complete butterfly collection, and local woods; the dodo, with a model and a skeleton whose bones all come from one bird.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Museums Council · Natural History Museum, visiting hours",
+      "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1876",
+      "supports": "Monday, Tuesday, Thursday and Friday 09:00 to 16:00; Wednesday 11:00 to 16:00; Saturday 09:00 to 12:00; closed on Sundays and public holidays; entrance free.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Jummah Masjid, Port Louis",
+      "url": "https://www.jummahmasjid.org/",
+      "supports": "Mosque in Port Louis since 1852, dating from the 1850s, at Royal Road and Queen Street; Indian, Creole and Islamic architecture; glass chandeliers, Mughal-Moorish arches and a courtyard with an almond tree since before 1852; the marble mausoleum of Syed Jamal Shah, a holy man from Kutch, beside the mosque; five daily prayer times; no visiting hours for tourists listed.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Blue Penny Museum · Visit",
+      "url": "https://www.bluepennymuseum.com/",
+      "supports": "Art and history museum devoted to Mauritius at Le Caudan Waterfront, with the world-renowned Post Office stamps; rooms on Paul et Virginie, colonial history, old Port Louis and postal history; the Post Office stamps visible for 10 minutes at a quarter past each opening hour; no photography in the stamps room; open Monday to Saturday 09:30 to 16:00, closed Sundays and public holidays and 1 to 3 January, closing at 13:00 on 24 and 31 December; non-resident fees adult MUR 325, child or student MUR 200, family (two adults and two children) MUR 820.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Post · Postal Museum",
+      "url": "https://www.mauritiuspost.mu/postal-museum",
+      "supports": "Postal Museum in the General Post Office by the waterfront in the capital, a mid-Victorian building erected 1865 to 1870, listed as a national monument in 1958, a museum since 2008; Dutch, French and British postal history, the 1847 stamps and the railway; complimentary guided tours on request; Monday to Friday 08:30 to 16:30, Saturday 08:30 to 12:15, closed Sundays and public holidays; non-resident fees adult MUR 225, child 6 to 18 MUR 150, family (two adults and two children) MUR 600. Stamp history: 1d red and 2d blue (1847), designed by the jeweller Joseph Barnard, produced locally with the words 'Post Office Mauritius', 500 of each value printed.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Metro Express Mauritius · My journey (fares)",
+      "url": "https://mauritiusmetroexpress.mu/my-journey/?lang=en",
+      "supports": "MECard and single-use tickets; adult MECard MUR 150 including MUR 100 credit; Rose Hill Central ticket office; the fare tables shown on the page (images uploaded in January 2023): MUR 32–52 with the adult MECard and MUR 35–55 single-use; Rose Hill Central to Port Louis Victoria MUR 38 with the card and MUR 40 single-use.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Metro Express Mauritius · Alignment and stations",
+      "url": "https://mauritiusmetroexpress.mu/interactive-map/?lang=en",
+      "supports": "Station list from Curepipe Interchange to Port Louis, including Rose Hill Interchange, Victoria Station and Immigration Station; the map places Immigration Station beside the Aapravasi Ghat (about 70 m away), the nearest station to it.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "Airport Taxi Owners Association · Official airport taxi fare list",
+      "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
+      "supports": "Fare from the airport to Port Louis MUR 2,500, effective January 2026; 10% added for card payments.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Airports of Mauritius · Route 198 timetable",
+      "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
+      "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 70 minutes between the airport and Port Louis).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority · Road Traffic (Bus Fares) (Amendment) Regulations 2022",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Download%20Forms/100_The%20Road%20Traffic_Bus%20Fares_Amd_Reg%202022-1.pdf",
+      "supports": "Government Notice No. 100 of 2022, in operation from 8 May 2022: adult fare by number of stages on all routes other than 38, 38A, 79 and 215, from MUR 17 for one stage to MUR 44 for 13 to 30 stages and MUR 47 above 30; route 215 (Port Louis – Grand Bay via Trunk Road), adult MUR 43 between Port Louis (Transportation Centre) and Grand Bay (Police Station) or Grand Bay (La Jonque Restaurant).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority · Bus timetable guide, routes 82 and 123",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer3.pdf",
+      "supports": "Route 82 (Triolet Bus Service), Port Louis (Transportation Centre) to Saint Antoine: every 60 minutes on weekdays, last bus from Port Louis 17:15; Mon Choisy fare stage 12, Grand Baie (La Pointe Supermarket) stage 14 at minute 51, Grand Baie (M.C.B.) stage 15 at minute 55, Grand Baie (Merville Hotel) stage 16 at minute 58. Route 123 (National Transport Corporation), Port Louis (Transportation Centre) to Wolmar: first and last buses 05:15 and 18:15 from Port Louis, 06:10 and 19:00 from Wolmar; every 15 to 20 minutes between 05:15 and 17:45 on weekdays; Flic en Flac (Government School) stage 13 at minute 48, Flic en Flac (Golden Beach Restaurant) stage 14 at minute 50, Wolmar stage 15 at minute 55.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority · Bus timetable guide, route 215",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer5.pdf",
+      "supports": "Route 215 (Triolet Bus Service, air-conditioned buses), Port Louis (Transportation Centre) to Grand Baie (La Jonque Restaurant) by way of Grand Baie (Police Station): every 30 minutes in both directions on weekdays; first and last buses 07:05 and 17:00 from Port Louis and 06:30 and 17:30 from Grand Bay, on weekdays and Saturdays. The route lists only fare stages 0, 15 and 16 (Port Louis, Grand Baie Police Station, La Jonque) and no average journey times.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority · Bus timetable guide, route 190",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer4.pdf",
+      "supports": "Route 190 (National Transport Corporation) between Port Louis (Transportation Centre) and Port Louis (Victoria Square), every 5 to 10 minutes on weekdays, from 06:00.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "National Land Transport Authority · Bus timetable guide, passenger's charter",
+      "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time1p.pdf",
+      "supports": "Passengers state their destination on the bus and, as far as possible, tender the exact amount for the fare; conductors and ticket examiners; operator abbreviations NTC (National Transport Corporation) and TBS (Triolet Bus Service).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OpenStreetMap · Immigration Square bus station",
+      "url": "https://www.openstreetmap.org/way/33435050",
+      "supports": "Bus station named Immigration Square, also North Bus Station (Gare du Nord), in Port Louis; its position is about 250 m from the Aapravasi Ghat.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "UK FCDO · Mauritius safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
+      "supports": "Petty crime common in tourist areas such as Port Louis, Grand Baie and Flic en Flac; not walking alone at night in poorly lit areas, particularly the backstreets of the business district of Port Louis; demonstrations, political gatherings and marches may take place (updated 26 November 2026).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Auswärtiges Amt · Mauritius travel and security advice",
+      "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
+      "supports": "Riots with road blockades, arson and looting in several regions of the main island in October 2026; further local unrest possible; the night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations and large crowds; pickpocketing especially at the markets of Port Louis.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Government of Canada · Mauritius travel advice",
+      "url": "https://travel.gc.ca/destinations/mauritius",
+      "supports": "Take normal security precautions; petty crime such as pickpocketing and bag snatching more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; theft frequent in markets, public beaches, hotel rooms and at or near street ATMs; avoid walking alone after dark; avoid poorly lit and isolated areas.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Tourism Promotion Authority · Le Pouce",
+      "url": "https://mauritiusnow.com/blog/things-to-do/le-pouce/",
+      "supports": "Named for its thumb shape; third-highest mountain in Mauritius; 812 m; great views over Port Louis; about three to four hours up and back on the marked trail; start early, rocky terrain and a final scramble; Charles Darwin reached the summit in 1836; 360-degree views.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Belle Mare Tours · Private North Tour Mauritius",
+      "url": "https://bellemaretours.com/activities/north-tour",
+      "supports": "From EUR 90 per group up to 4 people; private full-day tour with a driver-guide, about 8 h; hotel, Airbnb or port pickup and drop-off anywhere in Mauritius included; begins in Port Louis (Central Market, Caudan Waterfront, Chinatown, Citadel), then Pamplemousses Botanical Garden, Château de Labourdonnais and Cap Malheureux; entrance fees not included; free cancellation up to 24 hours.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Car Rental · Vehicles and rates",
+      "url": "https://www.mauritius-car-rental.com/vehicules-and-rates.html",
+      "supports": "Economical car Nissan AK13 and compact Honda Fit from USD 61.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Mauritius Car Rental · General conditions",
+      "url": "https://www.mauritius-car-rental.com/general-conditions.html",
+      "supports": "Minimum driver age 21, licence held at least 2 years; delivery and recovery anywhere on the island EUR 10 each; EUR 15 each way at the airport.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "State Trading Corporation · Retail prices",
+      "url": "https://stcmu.com/ppm/retail-prices",
+      "supports": "Mogas (petrol) MUR 77.70 a litre.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "WMO World Weather Information Service · Port Louis",
+      "url": "https://worldweather.wmo.int/en/json/1219_en.json",
+      "supports": "Port Louis monthly normals: 15 to 24 mm of rain a month from June to November; daily highs of 30.2 to 31.5 °C from November to April (Mauritius Meteorological Services).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OSRM routing on OpenStreetMap data · table between the bases",
+      "url": "https://router.project-osrm.org/table/v1/driving/57.58463,-20.01302;57.36914,-20.27897;57.77473,-20.19834;57.34511,-20.46845;57.5028,-20.16245;57.71815,-20.44324?annotations=distance,duration",
+      "supports": "Grand Baie-Port Louis 25.6 km, 20 min; Flic en Flac-Port Louis 25.3 km, 29 min (free-flow; the transport guide's figures, about 20 and 30 minutes).",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "OSRM road routing · Airport to Port Louis",
+      "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.5028,-20.16245?overview=false",
+      "supports": "Road distance of 47.2 km from the airport.",
+      "checkedOn": "2026-12-01"
+    },
+    {
+      "label": "New Ravinale · Menu (Ordermanzer)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/102/new-ravinale/",
+      "supports": "Corner Léoville L'Homme and Rue Bourbon, Port Louis; Briani de Poulet MUR 165; Mine Frite Légumes MUR 120; Jus de Fruits MUR 45.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Lai Min · Menu (Ordermanzer)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/252/lai-min-restaurant/",
+      "supports": "Royal Road, Port Louis; Soupe de Boulettes de Poisson MUR 130.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Aka Roti Vallijee · Menu (Ordermanzer)",
+      "url": "https://www.ordermanzer.mu/en/restaurant/105/aka-roti-vallijee/",
+      "supports": "No. 1 Wagner Street, Cité Vallijee; Dhollpuri Poulet MUR 40; other dholl puri MUR 30 to MUR 60.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "City Council of Port Louis · Markets and fairs",
+      "url": "https://mccpl.mu/?p=257",
+      "supports": "Central Market working hours: Mondays to Saturdays 05:00 to 18:00 (summer) and 05:30 to 18:00 (winter); Sundays and public holidays 05:00 or 05:30 to 12:00.",
+      "checkedOn": "2026-12-05"
+    },
+    {
+      "label": "Wikipedia · St. Louis Cathedral, Port-Louis",
+      "url": "https://en.wikipedia.org/wiki/St._Louis_Cathedral,_Port-Louis",
+      "supports": "Roman Catholic cathedral, seat of the bishop of Port-Louis; successive churches on the site from 1752–1756, brought down by cyclones (1760, 1773) and collapses; rebuilt by Bishop Jacques Leen from 1930 to 1933; final restoration completed in 2007.",
+      "checkedOn": "2026-12-01"
+    }
+  ],
+  "review": {
+    "status": "drafted",
+    "notes": [
+      "Aapravasi Ghat hours, free entry, visit length, parking and accessibility come from the Trust Fund's own 'Your visit' page (aapravasi.govmu.org, page_id=816) read 1 December 2026. aapravasighat.org (the address on the site's entrance banner) now serves unrelated content and was not used. UNESCO's pages returned 403 in research and were not read; the inscription date comes from the Trust Fund factsheet.",
+      "Le Caudan Waterfront's own site (caudan.com) returned 403 and was not read; the waterfront's shops, umbrellas, arts centre, observatory remains and parking rest on the MTPA pages. No parking fee is given.",
+      "Airport taxi MUR 2,500 is from the official airport taxi fare list (effective January 2026), per the coordinator's edition decision.",
+      "'The roads into the capital are busy at rush hour' is a general expectation with no source (OSRM times ignore traffic); no rush-hour times are given.",
+      "Chinatown: MTPA's claim that Chinese immigrants settled there 'in the 1940s' was not used.",
+      "Safety gate: no area advised against by UK FCDO, Canada, Germany or France. The US State Department page returned 403 in research and is not used.",
+      "Photos: port-louis-1, -2, -4 and -5 were opened at 800 px and match their alt text and captions (port-louis-5's Commons description says it was taken from Fort Adelaide; camera coordinates -20.1638, 57.5099). port-louis-3 ('Port louis Citadelle - panoramio') is NOT in Mauritius: its Commons camera location is 47.7097 N, 3.3627 W, the citadel of Port-Louis in Brittany, France, miscategorised on Commons under Fort Adelaide. It is left out of this guide and replaced by port-louis-6 (an aerial view of the real Fort Adelaide; Commons title 'Mauritius citadelle fort adelaide') and port-louis-7 (the Jummah Mosque), both opened at 800 px; the coordinator should remove port-louis-3 from photos.json and site/assets/photos/mauritius/.",
+      "Mauritius Turf Club (mtc.mu) and the Mauritius Museums Council did not answer (connection failures): the racing season rests on the MTPA page; no race-day entry fee or meeting calendar and no Natural History Museum hours are given. Fort Adelaide: no official opening hours found, so the day plan ends at the waterfront and gives the fort only as an optional drive for the view, with no sunset advice.",
+      "Place d'Armes, Government House and the Jardin de la Compagnie rest on Rough Guides (editorial) and the National Heritage Fund list (official, names the statues, monument and Central Market iron works); no official visiting page for Government House exists (not open to the public). Jummah Mosque description (white domes, teak doors inlaid with ivory) from Rough Guides; no visiting rules or hours are given.",
+      "Bus: town hours (05:30-20:00) are the MTPA figure used in transport-mauritius; route 198 from the airport public-bus page. Stage fares (MUR 12-17 to MUR 37-47) rest on expat.com (secondary), worded as in transport-mauritius; no official fare table was reachable.",
+      "Food box: prices from the restaurants' menus on Ordermanzer (New Ravinale, Lai Min), read 1 December 2026; dholl puri and alouda at the Central Market from MTPA. Taste and Rough Guides food sources and the stalls they named were dropped.",
+      "Blind score 8.3 (2026-12-01); fixed: Place d'Armes, Government House and Jardin de la Compagnie paragraph and day-plan stop; Jummah Mosque described; Fort Adelaide sunset and race-day suggestion dropped (no hours, fee or calendar source); Metro names from the operator's station list with the Rose Hill-Victoria fare pair (MUR 38 card / MUR 40 single), hours removed; bus stage fares added; food box rebuilt with menu prices (briani MUR 165, fish-ball soup MUR 130, mine frite MUR 120); 'driest station' claim and the museum's 'published online' line removed; Grand Baie distance 'about 26 km'; MUR in sources.",
+      "Metro Express (coordinator's edition decision, 1 December 2026): station names follow the operator's current station list (Victoria, Immigration, Rose Hill Interchange). The operator's interactive map places Immigration Station about 70 m from the Aapravasi Ghat (map marker -20.1583, 57.5037; OSM Ghat -20.1586, 57.5030), so it is named as the nearest station. The fare pair comes from the 2023 tables, which call the stations Rose Hill Central and Port Louis Victoria (the my-journey page says Rose Hill Central is the bus interchange; the map marker reads 'Port Louis Victoria'). No hours or frequency: the my-journey and home pages still carry the Covid-era text ('Due to Covid-19 ...', 'Operating hours extended until 31 Dec 2023').",
+      "Le Caudan Waterfront parking: caudan.com returned 403 in research and was not retried; no parking tariff is given. Fort Adelaide and Champ de Mars: no opening hours or fees found (MTC unreachable); the Natural History Museum has a location (MTPA, OSM) but no hours.",
+      "Blind score 2 8.3 (2026-12-01); fixed: Metro names Victoria, Immigration and Rose Hill Interchange with Immigration named as the stop nearest the Ghat, no 'station list' phrasing, no hours (old Covid-era page text); Central Market hours in food-mauritius's wording and in the Sunday FAQ; temple name list trimmed to the Jummah Mosque and St Louis Cathedral's listed fountain; Natural History Museum location; 'Mines frites' spelling. Not fixed: Le Caudan parking tariff and Fort Adelaide hours (no reachable official page).",
+      "Hotel lines aligned with the edition hotel table (2026-12-01).",
+      "St Louis Cathedral rests on Wikipedia (secondary; no official cathedral or diocese page was found); the MTPA only names it. The racecourse ranking is attributed to the MTPA, the only source read (Mauritius Turf Club unreachable).",
+      "Blind score 3 8.5 (2026-12-01); fixed: section 3 retitled and the cathedral described; plain gap sentences for Fort Adelaide and museum hours and for Le Caudan/Granary parking; one-line day cost; racecourse ranking attributed to the tourism authority.",
+      "Fix round f1 (2026-12-05), after blind score r0 7.0. Done: 'Getting there' rebuilt for the two coast bases with route numbers, operators, regulated fares, listed times, frequencies and the arrival station (NLTA Government Notice 100 of 2022 for fares; NLTA 'Official Guide for Public Bus Transport Services' PDFs for routes 82, 123, 190 and 215; OSM for the Immigration Square / North station); Expat.com and the MTPA bus-hours line dropped; OSRM minute figure dropped (distance only); one dated day total for two (MUR 1,402, shown as about MUR 1,400) by bus from Grand Baie with the Flic en Flac and Metro variants; answer names what to book (the Aapravasi Ghat guided visit) and two prices; Natural History Museum hours, free entry and galleries from the Mauritius Museums Council (reachable today); Post Office stamps (1847, values, Barnard, 500 printed) from Mauritius Post; Jummah Mosque date, architecture and address from the mosque's own site; Fort Adelaide taken out of the timed stops and its sunset squared with the night-walking advice; safety split from the stay section so the hotel box no longer follows the unrest paragraph; pickpocket caution and weekday advice stated once; heat months now November to April as in the WMO source; one allergen sentence; asOf 2026-12-05 on every section with a price or time.",
+      "f1 cautions for the reviewer: (1) the NLTA timetable guide PDFs are the edition on the NLTA site today but their file date is April 2011; route numbers, operators, stage numbers, journey minutes, frequencies and last buses come from it, and the reader copy says once that it is an old edition. Fares are the 2022 regulation applied to those stage numbers (stages 13 to 30 = MUR 44; route 215 has its own MUR 43 fare). (2) 'Transportation Centre' in the NLTA documents is taken to be the North station at Immigration Square: Port Louis has two main stations, the NLTA names the other one Victoria Square, and OSM tags Immigration Square as 'North Bus Station'; no single official page states the equivalence. (3) The dodo skeleton year (MTPA: found 1904; Museums Council: collected 1900) was dropped. (4) Mauritius Post's '12 stamps remain' was not used. (5) The mosque's site lists prayer times and office hours only; 'no visiting hours for tourists' is the gap sentence. (6) The dholl puri line in the day total uses Aka Roti's menu price (Cité Vallijee, Port Louis) as its stated basis; no alouda price is published, so alouda is outside the total.",
+      "f1 scorer items not done: per-car taxi fare from the coast (no official fare list exists away from the airport; Yugo shows fares only in its app) and a parking fee (caudan.com returned 403 again today and was not worked around); Fort Adelaide hours and fee (no official page); Metro fare-table date (the operator's page still shows the tables uploaded in January 2023; the two table images were opened today and match MUR 32–52, 35–55 and 38/40; the station name stays 'Rose Hill Interchange' by the edition decision, with the table's 'Rose Hill Central' named once); advisory cut to a single UK-only paragraph (the UK, Canada, France and Germany lines are fact-checked edition wording and stay in full, now stated once in their own section, with the FAQ shortened); dim sum in the food box (Lai Min's menu lists none, and no other priced Chinatown menu was read); Ordermanzer kept as the restaurants' own menu listings; Wikipedia kept for St Louis Cathedral and Rough Guides for Place d'Armes (the diocese site gives no history page; no official page found); a hire-car day rate and room rates are left to transport-mauritius and where-to-stay-mauritius (rules section 14); review block and factCheckedOn unchanged by instruction. Sibling guides still carry 'about 20 minutes without traffic' (grand-baie) and '30 minutes' (flic-en-flac) for the drive; this guide now gives the distance only.",
+      "2026-12-05 fix round 2: (1) [bc] fixed: NLTA timetable guide (timer3.pdf, read today) lists route 123 NTC Port Louis (Transportation Centre)-Wolmar calling at Flic en Flac (Government School, Golden Beach), every 15-20 min, last from Port Louis 18:15, and the NLTA route list (time3p.pdf) lists 123 Port Louis-G.R.N.W.-Petite Riviere-Bambous-Wolmar; routes 57 (Quatre Bornes) and 189 (Rose Hill) also run to Flic en Flac/Wolmar; so the direct 123 stays, now called direct with no change; transport-mauritius should add it. (2) [bc] fixed: Belle Mare Tours private north tour (from EUR 90 a vehicle, 8 h, starts in Port Louis) as the no-drive day; hire-car day MUR 5,400 for two = 650 + 160 + 420 + car USD 61 (2,900 at 47.8) + hotel delivery/collection EUR 20 (1,040 at about 52) + petrol 52 km x 6 l/100 km = 3.1 l x 77.70 = 242 (250) = 5,380; parking: caudan.com 403 today, one plain line. (3) [bc] fixed in part: drive times about 20 and 30 minutes (transport's OSRM table); route 215 running time open: the timetable lists stages 0, 15, 16 and no minutes, said in one plain line. (4) fixed: 'old edition' sentence cut (2011 file date stays in these notes); Fort Adelaide and mosque gap lines shortened; open: whether non-Muslims may enter the Jummah Mosque and when (the mosque's site lists prayer times only; no MTPA page). (5) fixed: Postal Museum (Mauritius Post page: hours, non-resident fees), Le Pouce (MTPA), race-day line (MTPA: grandstand, food and drinks); race-day entry price open (Mauritius Turf Club site unreachable); Marie Reine de la Paix not added (no official page found). (6) fixed: dholl puri bought at the market kiosks at 11:15 (Aka Roti's MUR 40 as the price basis), lunch at New Ravinale at 12:30 with Lai Min as the alternative; total unchanged at MUR 1,402 (about 1,400). (7) fixed: UK line plus 'other governments, Canada's among them, draw a wider line'; France source dropped; curfew in one sentence. (8) fixed in part: +230 on the phone number; sources 43 -> 45 (France, OSM Port Louis node and two OSRM routes out; OSRM table, MTPA Le Pouce, Belle Mare Tours, two Mauritius Car Rental pages, STC in); stay section fuller; open: named hotels at Le Caudan (labourdonnais.com and lesuffrenhotel.com reset the connection today; rules section 14 keeps named hotels to stay guides and itineraries)."
+    ]
   },
-  {
-   "title": "Le Caudan Waterfront and the Blue Penny Museum",
-   "paragraphs": [
-    "Le Caudan Waterfront lines the harbour a short walk from the market. A shop-lined walkway runs under a canopy of colourful umbrellas, with boutiques, a food court, cafés and restaurants, a cinema, the Caudan Arts Centre for exhibitions, theatre and concerts, and L'Allée des Artistes, where local artists show their work alongside musicians. Look out for the remains of the Indian Ocean's first meteorological and astronomical observatory.",
-    "The Blue Penny Museum, on the waterfront, is an art and history museum devoted to Mauritius. Its rooms trace the island's colonial history, its postal history and the story of Paul et Virginie, the French novel by Bernardin de Saint-Pierre that is forever tied to the island. Its prize is a pair of the world-famous Post Office stamps. Mauritius issued them in 1847, a one-penny red and a two-pence blue, designed by the jeweller Joseph Barnard with the words 'Post Office Mauritius'; only 500 of each value were printed, and their rarity made them famous. To protect them, they are lit for only 10 minutes, from a quarter past each hour, so time your visit for it. Photography is allowed except in the stamps room.",
-    "The museum opens Monday to Saturday from 09:30 to 16:00 and is closed on Sundays, public holidays and 1 to 3 January; on 24 and 31 December it closes at 13:00. Non-residents pay MUR 325 per adult, MUR 200 per child or student, and MUR 820 for a family of two adults and two children."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Fort Adelaide, Champ de Mars, the mosque, the cathedral and the dodo",
-   "paragraphs": [
-    "Fort Adelaide, also called La Citadelle, is the stone fort on the hill above the city centre. The British built it between 1830 and 1840 to defend the capital and named it after Queen Adelaide, the wife of King William IV. Its walls give a 360-degree view over Port Louis, the harbour and the mountains; old cannons still stand on the ramparts, and the fort now holds shops and hosts shows and cultural events. It is a popular place for the sunset, and the way to do that is by car or taxi in both directions, not on foot. No opening hours or entry fee are published for the fort, so add it as a viewpoint when you have a car and do not build the day around it.",
-    "Below the fort lies the Champ de Mars, a thoroughbred racecourse ringed by hills. It opened in 1812 and is the second-oldest racecourse in the Southern Hemisphere; Mauritius declared its independence here in 1968. The racing season runs from late March to early December, with most meetings at weekends, when the grandstand fills and the crowd is loud.",
-    "The Jummah Mosque (Jummah Masjid) stands on the corner of Royal Road and Queen Street, at the edge of Chinatown. It dates from the 1850s and mixes Indian, Creole and Islamic architecture: white domes, teak doors inlaid with ivory, Mughal-Moorish arches, glass chandeliers and a quiet courtyard where an almond tree has grown since before 1852. Beside it is the marble mausoleum of Syed Jamal Shah, a holy man from Kutch in India. It is a working mosque with five prayers a day and publishes no visiting hours for tourists, so plan to see it from the street. St Louis Cathedral, the seat of the Roman Catholic bishop of Port-Louis, stands where churches have risen since the 1750s; cyclones and weak foundations brought several down, and the present building dates from a rebuilding of 1930 to 1933, restored in 2007.",
-    "The Natural History Museum, the island's oldest museum, fills the ground floor of the Mauritius Institute, a building of 1880 to 1884 that faces the Jardin de la Compagnie. Its four galleries cover the island's mammals, reptiles and birds; marine life, with a giant clam of about 70 kg; geology, local woods and an almost complete butterfly collection; and the dodo, with a model of the bird and a skeleton whose bones all come from one animal. Entry is free. It opens on Monday, Tuesday, Thursday and Friday from 09:00 to 16:00, on Wednesday from 11:00 to 16:00 and on Saturday from 09:00 to 12:00, and is closed on Sundays and public holidays."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "A day in Port Louis, in order",
-   "paragraphs": [
-    "Come on a weekday, when the Aapravasi Ghat and the Blue Penny Museum are both open all day; on a Saturday the Aapravasi Ghat closes at noon.",
-    "For two people the day costs about MUR 1,400 by bus from Grand Baie: MUR 650 for the Blue Penny Museum, MUR 420 for two chicken briani and two fruit juices at New Ravinale, about MUR 160 for four chicken dholl puri (MUR 40 each on the menu of Aka Roti, a dholl puri shop in the city) and MUR 172 for four tickets on the 215 bus. The Aapravasi Ghat and the Natural History Museum are free. From Flic en Flac the bus adds MUR 4 for the pair, and from Rose Hill the Metro costs MUR 160 for four single tickets. With a hire car, the bus fares give way to about 50 km of petrol and to parking.",
-    "Port Louis gets under 25 mm of rain a month from June to November, but average daily highs are 30 to 31.5 °C from November to April, so do the walking in the morning. A weekday runs like this:"
-   ],
-   "asOf": "2026-12-05",
-   "bullets": [
-    "**09:00:** start at the Aapravasi Ghat as it opens, and allow an hour for the interpretation centre and the site.",
-    "**10:30:** walk up the palm avenue of Place d'Armes to Government House, then through the Jardin de la Compagnie; the Natural History Museum and its dodo are across the street.",
-    "**11:15:** go through the iron gates of the Central Market for fruit and a street-food snack, then wander Chinatown's streets and murals to the Jummah Mosque.",
-    "**12:30:** lunch in Chinatown or at the waterfront's food court.",
-    "**14:00:** visit the Blue Penny Museum, inside by a quarter past the hour to see the stamps and with time to spare before it closes at 16:00.",
-    "**15:30:** walk the umbrella street and the waterfront, then go back to the car or the bus station; with a car, Fort Adelaide and its view are a short drive up the hill on the way out."
-   ]
-  },
-  {
-   "title": "Getting there by car, taxi, bus or Metro",
-   "paragraphs": [
-    "Driving is the easiest way in for a day. Port Louis is about 26 km by road from Grand Baie and about 25 km from Flic en Flac. Park at Le Caudan Waterfront, which has plenty of parking and is a short walk from the harbour sights; no parking tariff is published for it or for the Granary car park beside the Aapravasi Ghat. The roads into the capital are busy at rush hour, so leave the coast early. Taxis from the coast have no fixed fare list: agree the price per car for the return trip, with the waiting time, before you set off.",
-    "Without a car, each coast has a direct bus at a fare fixed by regulation, paid to the conductor on board; have small change ready. From Grand Baie, the air-conditioned express route 215 of Triolet Bus Service runs between La Jonque restaurant, the police station and Port Louis for MUR 43. The same company's stopping route 82 follows the coast through Mont Choisy, Trou aux Biches and Triolet for MUR 44, and the transport authority's timetable guide gives it 51 to 58 minutes between Port Louis and the three Grand Baie stops. From Flic en Flac, route 123 of the National Transport Corporation starts at Wolmar, costs MUR 44 and is listed at 48 to 50 minutes between the Flic en Flac stops and Port Louis.",
-    "All three routes end at the North bus station on Immigration Square, which the timetables call the Transportation Centre, about 250 m from the Aapravasi Ghat. The timetable guide lists the 215 every 30 minutes on weekdays and Saturdays, with the last bus back at 17:00, the 82 every 60 minutes until 17:15, and the 123 every 15 to 20 minutes through the day, with the last one back at 18:15. It is an old edition, so be at the station well before those times.",
-    "Buses from the airport and the central towns use the capital's other station, Victoria Square; the Metro's Victoria station takes the same name, and shuttle route 190 links Victoria Square with the North station every 5 to 10 minutes. Port Louis is 47 km by road from the airport: bus route 198 runs to Victoria Square every 15 minutes, a trip of about 70 minutes, and the official airport taxi fare to the city is MUR 2,500 per car, 10% more paid by card.",
-    "The Metro Express light rail is the way in from the inland towns. It runs from Curepipe through Rose Hill and Beau Bassin to two stations in Port Louis, Victoria and Immigration, and Immigration Station is the nearest to the Aapravasi Ghat and a short walk from the Central Market. A trip costs MUR 32–52 with an adult MECard (MUR 150, including MUR 100 of credit) and MUR 35–55 on a single-use ticket; Rose Hill Interchange, which the fare table calls Rose Hill Central, to Victoria costs MUR 38 with the card and MUR 40 on a single ticket. The Metro serves no beach resort, so it suits a day in the capital only if you sleep inland. Our [transport guide](mauritius/transport-mauritius) compares cars, taxis, buses and the Metro."
-   ],
-   "asOf": "2026-12-05"
-  },
-  {
-   "title": "Where to sleep",
-   "paragraphs": [
-    "Most visitors sleep on the coast and come in for the day: the [Grand Baie guide](mauritius/grand-baie-and-the-north) covers the north coast and the [Flic en Flac guide](mauritius/flic-en-flac-and-the-west) the west.",
-    "A night by Le Caudan Waterfront suits an early start at the Aapravasi Ghat or a dinner at the waterfront without the drive back, and our [where-to-stay guide](mauritius/where-to-stay-mauritius) compares the beach bases."
-   ]
-  },
-  {
-   "title": "Staying safe in town",
-   "paragraphs": [
-    "Petty crime is common in Port Louis, as in Grand Baie and Flic en Flac, and pickpockets work the capital's markets, so carry little and keep your bag closed. The UK government advises against walking alone at night in poorly lit areas, particularly the backstreets of the business district. Canada draws the wider line: it advises against walking alone after dark anywhere in Mauritius, warns of theft at markets and near street ATMs, and says pickpocketing is more frequent in Port Louis at night; France advises against carrying valuables in town centres in the evening. So keep an evening to the lit waterfront, and take a taxi from Le Caudan or from Fort Adelaide after sunset: the last buses to the coast leave in the late afternoon.",
-    "After unrest in October 2026, with road blockades, arson and looting, a night curfew ended on 19 October; Germany notes that further local unrest is possible and new curfews can be ordered at short notice, and advises staying away from demonstrations and large crowds, and the UK notes that demonstrations may take place. Check your own government's advice before you travel."
-   ],
-   "asOf": "2026-12-05"
-  }
- ],
- "faqs": [
-  {
-   "q": "Is one day enough for Port Louis?",
-   "a": "Yes. The Aapravasi Ghat, Place d'Armes, the Central Market, Chinatown, Le Caudan Waterfront and the Blue Penny Museum are a short walk apart around the harbour, and Fort Adelaide is a short drive up the hill for the view."
-  },
-  {
-   "q": "Is the Aapravasi Ghat free, and when is it open?",
-   "a": "Entry is free. It opens Monday to Friday from 09:00 to 16:00 and on Saturday from 09:00 to 12:00, and is closed on Sundays and public holidays. The visit takes about an hour."
-  },
-  {
-   "q": "When can I see the Blue Penny stamps?",
-   "a": "The Post Office stamps are lit for 10 minutes from a quarter past each hour while the museum is open, Monday to Saturday from 09:30 to 16:00. Be in the stamps room a few minutes early."
-  },
-  {
-   "q": "Can I visit Port Louis on a Sunday?",
-   "a": "Only in part: the Central Market is open until noon on Sundays and public holidays, and you can walk the waterfront, but the Aapravasi Ghat, the Blue Penny Museum and the Natural History Museum are all closed."
-  },
-  {
-   "q": "How do I get to Port Louis without a car?",
-   "a": "By direct bus from either coast for under MUR 50 each way: route 215 or 82 from Grand Baie and route 123 from Flic en Flac, all ending at the North bus station on Immigration Square, about 250 m from the Aapravasi Ghat. From Curepipe, Rose Hill or Beau Bassin, take the Metro Express to Victoria or Immigration Station. From the airport, bus route 198 runs to Victoria Square."
-  },
-  {
-   "q": "Is Port Louis safe for visitors?",
-   "a": "By day, with the care any busy city needs: petty crime is common, and pickpockets work the markets. After dark, keep to the lit waterfront and take a taxi instead of walking through the centre, in line with UK and Canadian government advice."
-  }
- ],
- "airport": {
-  "iata": "MRU",
-  "name": "Sir Seewoosagur Ramgoolam International Airport",
-  "address": "Plaine Magnien, Mauritius",
-  "mode": "gateway",
-  "onward": "Port Louis is 47 km from the airport by road; the official airport taxi fare is MUR 2,500, and bus route 198 runs to Port Louis Victoria Square in about 70 minutes."
- },
- "related": [
-  "grand-baie-and-the-north",
-  "flic-en-flac-and-the-west",
-  "food-mauritius",
-  "festivals-and-events-mauritius",
-  "transport-mauritius"
- ],
- "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-05",
- "coordinates": [
-  57.5028,
-  -20.16245
- ],
- "hotelBases": [
-  {
-   "name": "Le Caudan Waterfront",
-   "address": "Le Caudan Waterfront, Port Louis, Mauritius",
-   "note": "On the harbour, a short walk from the market, Chinatown and the Aapravasi Ghat, with restaurants and parking."
-  },
-  {
-   "name": "Grand Baie",
-   "address": "Grand Baie, Mauritius",
-   "note": "The north-coast base, about 26 km from Port Louis by road."
-  },
-  {
-   "name": "Flic en Flac",
-   "address": "Flic en Flac, Mauritius",
-   "note": "The west-coast base, about 25 km from Port Louis by road."
-  }
- ],
- "stayProfile": "city",
- "staySection": 6,
- "stayText": "Sleep by the harbour for an evening in town, or on the coast and drive in for the day: compare rooms in {places}.",
- "food": [
-  {
-   "name": "Dholl puri",
-   "description": "A soft flatbread filled with yellow split peas, served with curry or tomato sauce, pickles and chilli paste; the island's favourite street food.",
-   "whereToLook": "The street-food kiosks of the Central Market, beside samosas and sweet pastries.",
-   "mealPlan": "A mid-morning snack after the Aapravasi Ghat."
-  },
-  {
-   "name": "Chicken briani",
-   "description": "The Mauritian biryani: spiced rice cooked with chicken.",
-   "whereToLook": "New Ravinale, on the corner of Léoville L'Homme Street and Rue Bourbon, where a chicken briani costs MUR 165.",
-   "mealPlan": "Lunch after the market."
-  },
-  {
-   "name": "Fish-ball soup",
-   "description": "Boulettes, Chinese-Mauritian fish balls, served in a clear broth.",
-   "whereToLook": "Lai Min on Royal Road, where a bowl of fish-ball soup costs MUR 130.",
-   "mealPlan": "A light lunch in Chinatown."
-  },
-  {
-   "name": "Mines frites",
-   "description": "Chinese-style fried noodles, here tossed with vegetables.",
-   "whereToLook": "New Ravinale, where vegetable mines frites cost MUR 120.",
-   "mealPlan": "A quick, cheap lunch."
-  },
-  {
-   "name": "Alouda",
-   "description": "A cold, milky drink with agar jelly and basil seeds, coloured pink or green.",
-   "whereToLook": "The kiosks of the Central Market.",
-   "mealPlan": "A cool drink in the middle of the day."
-  }
- ],
- "foodSection": 1,
- "sources": [
-  {
-   "label": "Aapravasi Ghat Trust Fund · Your visit",
-   "url": "https://aapravasi.govmu.org/aapravasi/?page_id=816",
-   "supports": "Visit of the Beekrumsing Ramlallah Interpretation Centre (30 to 40 minutes) followed by the World Heritage Property (20 minutes), about one hour in all; free entrance; Monday to Friday 09:00 to 16:00, Saturday 09:00 to 12:00, closed Sundays and public holidays, closing at noon on 24 and 31 December; guided visits on prior booking subject to availability; wheelchair accessibility; no visitor parking, park at the Granary or Le Caudan Waterfront; address on Quay Street; telephone 217 7770.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Heritage trails",
-   "url": "https://aapravasi.govmu.org/aapravasi/?page_id=821",
-   "supports": "Guided heritage trails around the site on request and booking on 217 7770, for groups of up to 20 people.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Factsheet",
-   "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Factsheet-Aapravasi-Ghat-World-Heritage-Site.pdf",
-   "supports": "Inscribed on the World Heritage List on 16 July 2006; more than 462,000 indentured labourers, mainly from India.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Aapravasi Ghat Trust Fund · Brief history",
-   "url": "https://aapravasi.govmu.org/aapravasi/wp-content/uploads/2020/09/Brief-History-of-the-Aapravasi-Ghat-World-Heritage-Site.pdf",
-   "supports": "The depot was built in 1849; the first indentured labourers arrived from India on 2 November 1834; the depot received, registered and allocated labourers until 1910.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Aapravasi Ghat",
-   "url": "https://mauritiusnow.com/blog/things-to-do/aapravasi-ghat/",
-   "supports": "The 'Great Experiment' after the abolition of slavery in 1834; more than 462,000 labourers, 97.5% from India and others from China, the Comoros, Madagascar, Mozambique and South East Asia; five-year contracts on sugar plantations; two-thirds stayed; about 70% of Mauritians descend from them; partial remains of three stone buildings, documents and artefacts including pipes and medicine, and a ten-minute film.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Port Louis market",
-   "url": "https://mauritiusnow.com/blog/things-to-do/port-louis-market/",
-   "supports": "Central Market, also called Bazaar Port Louis; fruit and vegetable stalls; street-food kiosks with samosas and dholl puri, sweet pastries and alouda; clothes and bags outside, crafts on the first floor; a short walk from Le Caudan Waterfront and next to Chinatown.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Chinatown in Port Louis",
-   "url": "https://mauritiusnow.com/blog/things-to-do/chinatown-in-port-louis/",
-   "supports": "Chinatown around Royal Road, one of the oldest Chinatowns in Africa, near the waterfront and the Central Market; family shops and restaurants, biscuit shops, Chinese cakes and dim sum; the panda mural on Emmanuel Anquetil Street and manga art on Venpin Street; the annual Chinatown Food and Culture Festival.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Street art in Port Louis",
-   "url": "https://mauritiusnow.com/blog/things-to-do/street-art-in-port-louis/",
-   "supports": "More than 100 murals in the city; the mural of three Mauritian women by Frau Isa on Royal Road; the kung fu panda on Emmanuel Anquetil Street; manga art on Venpin Street.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Le Caudan Waterfront",
-   "url": "https://mauritiusnow.com/blog/things-to-do/le-caudan-waterfront/",
-   "supports": "Harbourside shopping, dining and culture; the walkway under colourful umbrellas; food court, cafés and restaurants; Caudan Arts Centre; L'Allée des Artistes; cinema; the Blue Penny Museum; remains of the Indian Ocean's first meteorological and astronomical observatory.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Rough Guides · Port Louis and around",
-   "url": "https://www.roughguides.com/destinations/africa/mauritius/port-louis-around/",
-   "supports": "Port Louis made capital in 1735 under Mahé de La Bourdonnais; the royal-palm avenue of Place S Bissoondoyal, still called Place d'Armes, once an army parade ground, from the statue of La Bourdonnais to Government House, the oldest building on the island, restored, grey and not open to the public, with Queen Victoria behind the railings; the Jardins de la Compagnie where the first French settlers lived in thatched mud huts; Victorian wrought-iron gates of the Central Market, the island's oldest and largest; Chinatown created by Chinese traders at the beginning of the 19th century; the Jummah Mosque's white domes and teak doors inlaid with ivory.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "National Heritage Fund · National heritage list",
-   "url": "https://nhf.govmu.org/nhf/?page_id=709",
-   "supports": "National heritage in Port Louis: Government House; the statue of Queen Victoria in the Government House compound; the statue of Mahé de Labourdonnais; statues of Rémy Ollier, Brown-Séquard and Manilall Doctor and the monument to the abolition of slavery in the Jardin de la Compagnie; the stone and iron works of the Central Market; Fort Adelaide.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Port Louis",
-   "url": "https://mauritiusnow.com/mauritius-map/port-louis-in-mauritius/",
-   "supports": "Plenty of parking at Le Caudan Waterfront; Caudan Arts Centre for exhibitions, theatre and concerts; Chinatown dim sum stuffed with meat, fish or vegetables; Jummah Masjid, St Louis Cathedral, Kwan Tee Pagoda and Sockalingum Meenatchee Ammen Kovil.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · La Citadel (Fort Adelaide)",
-   "url": "https://mauritiusnow.com/blog/things-to-do/la-citadel/",
-   "supports": "Stone fortress on the hill built by the British, 1830 to 1840, named after the wife of King William IV; 360-degree views; sunset spot; shops and a venue for shows and cultural events; old cannons.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Tourism Promotion Authority · Champ de Mars",
-   "url": "https://mauritiusnow.com/blog/things-to-do/champ-de-mars/",
-   "supports": "Thoroughbred racecourse in the centre of Port Louis surrounded by hills, inaugurated in 1812, second-oldest in the Southern Hemisphere; declaration of independence in 1968; racing season from late March to early December, mostly at weekends.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Mauritius Museums Council · Natural History Museum, about the museum",
-   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1847",
-   "supports": "On the ground floor of the Mauritius Institute Building, built between 1880 and 1884, in front of the Jardin de la Compagnie; the oldest museum of Mauritius; four permanent galleries: mammals, reptiles and birds; marine life, with a giant clam of about 70 kg; geology, corals, insects with an almost complete butterfly collection, and local woods; the dodo, with a model and a skeleton whose bones all come from one bird.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Museums Council · Natural History Museum, visiting hours",
-   "url": "https://mauritiusmuseums.govmu.org/mauritiusmuseums/?page_id=1876",
-   "supports": "Monday, Tuesday, Thursday and Friday 09:00 to 16:00; Wednesday 11:00 to 16:00; Saturday 09:00 to 12:00; closed on Sundays and public holidays; entrance free.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Jummah Masjid, Port Louis",
-   "url": "https://www.jummahmasjid.org/",
-   "supports": "Mosque in Port Louis since 1852, dating from the 1850s, at Royal Road and Queen Street; Indian, Creole and Islamic architecture; glass chandeliers, Mughal-Moorish arches and a courtyard with an almond tree since before 1852; the marble mausoleum of Syed Jamal Shah, a holy man from Kutch, beside the mosque; five daily prayer times; no visiting hours for tourists listed.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Blue Penny Museum · Visit",
-   "url": "https://www.bluepennymuseum.com/",
-   "supports": "Art and history museum devoted to Mauritius at Le Caudan Waterfront, with the world-renowned Post Office stamps; rooms on Paul et Virginie, colonial history, old Port Louis and postal history; the Post Office stamps visible for 10 minutes at a quarter past each opening hour; no photography in the stamps room; open Monday to Saturday 09:30 to 16:00, closed Sundays and public holidays and 1 to 3 January, closing at 13:00 on 24 and 31 December; non-resident fees adult MUR 325, child or student MUR 200, family (two adults and two children) MUR 820.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Mauritius Post · Postal Museum and stamp history",
-   "url": "https://www.mauritiuspost.mu/postal-museum",
-   "supports": "Postage stamps introduced in 1847, a one-penny red and a two-pence blue; designed by the jeweller Joseph Barnard, produced locally with the words 'Post Office Mauritius'; 500 stamps of each value printed; rare stamps whose fame rests on their scarcity.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Metro Express Mauritius · My journey (fares)",
-   "url": "https://mauritiusmetroexpress.mu/my-journey/?lang=en",
-   "supports": "MECard and single-use tickets; adult MECard MUR 150 including MUR 100 credit; Rose Hill Central ticket office; the fare tables shown on the page (images uploaded in January 2023): MUR 32–52 with the adult MECard and MUR 35–55 single-use; Rose Hill Central to Port Louis Victoria MUR 38 with the card and MUR 40 single-use.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Metro Express Mauritius · Alignment and stations",
-   "url": "https://mauritiusmetroexpress.mu/interactive-map/?lang=en",
-   "supports": "Station list from Curepipe Interchange to Port Louis, including Rose Hill Interchange, Victoria Station and Immigration Station; the map places Immigration Station beside the Aapravasi Ghat (about 70 m away), the nearest station to it.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "Airport Taxi Owners Association · Official airport taxi fare list",
-   "url": "https://mauritius-airport.atol.aero/sites/atol/files/taxi_fare_2026.pdf",
-   "supports": "Fare from the airport to Port Louis MUR 2,500, effective January 2026; 10% added for card payments.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Airports of Mauritius · Route 198 timetable",
-   "url": "https://mauritius-airport.atol.aero/sites/atol/files/pictures/public_bus_service_to_and_ssr_international_airport_-_bus_198.pdf",
-   "supports": "Route 198, Port Louis (Victoria Square) to Mahébourg via the airport, average frequency 15 minutes; average journey times from Mahébourg: airport minute 14, Port Louis minute 85 (about 70 minutes between the airport and Port Louis).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority · Road Traffic (Bus Fares) (Amendment) Regulations 2022",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Download%20Forms/100_The%20Road%20Traffic_Bus%20Fares_Amd_Reg%202022-1.pdf",
-   "supports": "Government Notice No. 100 of 2022, in operation from 8 May 2022: adult fare by number of stages on all routes other than 38, 38A, 79 and 215, from MUR 17 for one stage to MUR 44 for 13 to 30 stages and MUR 47 above 30; route 215 (Port Louis – Grand Bay via Trunk Road), adult MUR 43 between Port Louis (Transportation Centre) and Grand Bay (Police Station) or Grand Bay (La Jonque Restaurant).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority · Bus timetable guide, routes 82 and 123",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer3.pdf",
-   "supports": "Route 82 (Triolet Bus Service), Port Louis (Transportation Centre) to Saint Antoine: every 60 minutes on weekdays, last bus from Port Louis 17:15; Mon Choisy fare stage 12, Grand Baie (La Pointe Supermarket) stage 14 at minute 51, Grand Baie (M.C.B.) stage 15 at minute 55, Grand Baie (Merville Hotel) stage 16 at minute 58. Route 123 (National Transport Corporation), Port Louis (Transportation Centre) to Wolmar: first and last buses 05:15 and 18:15 from Port Louis, 06:10 and 19:00 from Wolmar; every 15 to 20 minutes between 05:15 and 17:45 on weekdays; Flic en Flac (Government School) stage 13 at minute 48, Flic en Flac (Golden Beach Restaurant) stage 14 at minute 50, Wolmar stage 15 at minute 55.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority · Bus timetable guide, route 215",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer5.pdf",
-   "supports": "Route 215 (Triolet Bus Service, air-conditioned buses), Port Louis (Transportation Centre) to Grand Baie (La Jonque Restaurant) by way of Grand Baie (Police Station): every 30 minutes in both directions on weekdays; first and last buses 07:05 and 17:00 from Port Louis and 06:30 and 17:30 from Grand Bay, on weekdays and Saturdays.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority · Bus timetable guide, route 190",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/timer4.pdf",
-   "supports": "Route 190 (National Transport Corporation) between Port Louis (Transportation Centre) and Port Louis (Victoria Square), every 5 to 10 minutes on weekdays, from 06:00.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "National Land Transport Authority · Bus timetable guide, passenger's charter",
-   "url": "https://nlta.govmu.org/Documents/Downloads/Procedures%20Forms/Bus-TimeTable/time1p.pdf",
-   "supports": "Passengers state their destination on the bus and, as far as possible, tender the exact amount for the fare; conductors and ticket examiners; operator abbreviations NTC (National Transport Corporation) and TBS (Triolet Bus Service).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "OpenStreetMap · Immigration Square bus station",
-   "url": "https://www.openstreetmap.org/way/33435050",
-   "supports": "Bus station named Immigration Square, also North Bus Station (Gare du Nord), in Port Louis; its position is about 250 m from the Aapravasi Ghat.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "UK FCDO · Mauritius safety and security",
-   "url": "https://www.gov.uk/foreign-travel-advice/mauritius/safety-and-security",
-   "supports": "Petty crime common in tourist areas such as Port Louis, Grand Baie and Flic en Flac; not walking alone at night in poorly lit areas, particularly the backstreets of the business district of Port Louis; demonstrations, political gatherings and marches may take place (updated 26 November 2026).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Auswärtiges Amt · Mauritius travel and security advice",
-   "url": "https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit-206994",
-   "supports": "Riots with road blockades, arson and looting in several regions of the main island in October 2026; further local unrest possible; the night curfew expired on the morning of 19 October 2026; new curfews can be ordered at short notice; avoid demonstrations and large crowds; pickpocketing especially at the markets of Port Louis.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Government of Canada · Mauritius travel advice",
-   "url": "https://travel.gc.ca/destinations/mauritius",
-   "supports": "Take normal security precautions; petty crime such as pickpocketing and bag snatching more frequent in Port Louis, Flic en Flac and Grand-Baie, especially at night; theft frequent in markets, public beaches, hotel rooms and at or near street ATMs; avoid walking alone after dark; avoid poorly lit and isolated areas.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "France Diplomatie · Maurice, sécurité",
-   "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/maurice/conseils-aux-voyageurs-securite",
-   "supports": "Do not walk, especially at night, in places deserted by the public, or carry valuables in the evening in town centres or outlying districts, to limit the risk of theft; assaults rare but rising since 2025.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "WMO World Weather Information Service · Port Louis",
-   "url": "https://worldweather.wmo.int/en/json/1219_en.json",
-   "supports": "Port Louis monthly normals: 15 to 24 mm of rain a month from June to November; daily highs of 30.2 to 31.5 °C from November to April (Mauritius Meteorological Services).",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "OSRM road routing · Grand Baie to Port Louis",
-   "url": "https://router.project-osrm.org/route/v1/driving/57.58463,-20.01302;57.5028,-20.16245?overview=false",
-   "supports": "Road distance of 25.6 km (about 26 km).",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM road routing · Flic en Flac to Port Louis",
-   "url": "https://router.project-osrm.org/route/v1/driving/57.36914,-20.27897;57.5028,-20.16245?overview=false",
-   "supports": "Road distance of 25.3 km.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OSRM road routing · Airport to Port Louis",
-   "url": "https://router.project-osrm.org/route/v1/driving/57.68495,-20.43256;57.5028,-20.16245?overview=false",
-   "supports": "Road distance of 47.2 km from the airport.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "OpenStreetMap · Port Louis",
-   "url": "https://www.openstreetmap.org/node/243819778",
-   "supports": "Coordinates of Port Louis.",
-   "checkedOn": "2026-12-01"
-  },
-  {
-   "label": "New Ravinale · Menu (Ordermanzer)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/102/new-ravinale/",
-   "supports": "Corner Léoville L'Homme and Rue Bourbon, Port Louis; Briani de Poulet MUR 165; Mine Frite Légumes MUR 120; Jus de Fruits MUR 45.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Lai Min · Menu (Ordermanzer)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/252/lai-min-restaurant/",
-   "supports": "Royal Road, Port Louis; Soupe de Boulettes de Poisson MUR 130.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Aka Roti Vallijee · Menu (Ordermanzer)",
-   "url": "https://www.ordermanzer.mu/en/restaurant/105/aka-roti-vallijee/",
-   "supports": "No. 1 Wagner Street, Cité Vallijee; Dhollpuri Poulet MUR 40; other dholl puri MUR 30 to MUR 60.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "City Council of Port Louis · Markets and fairs",
-   "url": "https://mccpl.mu/?p=257",
-   "supports": "Central Market working hours: Mondays to Saturdays 05:00 to 18:00 (summer) and 05:30 to 18:00 (winter); Sundays and public holidays 05:00 or 05:30 to 12:00.",
-   "checkedOn": "2026-12-05"
-  },
-  {
-   "label": "Wikipedia · St. Louis Cathedral, Port-Louis",
-   "url": "https://en.wikipedia.org/wiki/St._Louis_Cathedral,_Port-Louis",
-   "supports": "Roman Catholic cathedral, seat of the bishop of Port-Louis; successive churches on the site from 1752–1756, brought down by cyclones (1760, 1773) and collapses; rebuilt by Bishop Jacques Leen from 1930 to 1933; final restoration completed in 2007.",
-   "checkedOn": "2026-12-01"
-  }
- ],
- "review": {
-  "status": "drafted",
-  "notes": [
-   "Aapravasi Ghat hours, free entry, visit length, parking and accessibility come from the Trust Fund's own 'Your visit' page (aapravasi.govmu.org, page_id=816) read 1 December 2026. aapravasighat.org (the address on the site's entrance banner) now serves unrelated content and was not used. UNESCO's pages returned 403 in research and were not read; the inscription date comes from the Trust Fund factsheet.",
-   "Le Caudan Waterfront's own site (caudan.com) returned 403 and was not read; the waterfront's shops, umbrellas, arts centre, observatory remains and parking rest on the MTPA pages. No parking fee is given.",
-   "Airport taxi MUR 2,500 is from the official airport taxi fare list (effective January 2026), per the coordinator's edition decision.",
-   "'The roads into the capital are busy at rush hour' is a general expectation with no source (OSRM times ignore traffic); no rush-hour times are given.",
-   "Chinatown: MTPA's claim that Chinese immigrants settled there 'in the 1940s' was not used.",
-   "Safety gate: no area advised against by UK FCDO, Canada, Germany or France. The US State Department page returned 403 in research and is not used.",
-   "Photos: port-louis-1, -2, -4 and -5 were opened at 800 px and match their alt text and captions (port-louis-5's Commons description says it was taken from Fort Adelaide; camera coordinates -20.1638, 57.5099). port-louis-3 ('Port louis Citadelle - panoramio') is NOT in Mauritius: its Commons camera location is 47.7097 N, 3.3627 W, the citadel of Port-Louis in Brittany, France, miscategorised on Commons under Fort Adelaide. It is left out of this guide and replaced by port-louis-6 (an aerial view of the real Fort Adelaide; Commons title 'Mauritius citadelle fort adelaide') and port-louis-7 (the Jummah Mosque), both opened at 800 px; the coordinator should remove port-louis-3 from photos.json and site/assets/photos/mauritius/.",
-   "Mauritius Turf Club (mtc.mu) and the Mauritius Museums Council did not answer (connection failures): the racing season rests on the MTPA page; no race-day entry fee or meeting calendar and no Natural History Museum hours are given. Fort Adelaide: no official opening hours found, so the day plan ends at the waterfront and gives the fort only as an optional drive for the view, with no sunset advice.",
-   "Place d'Armes, Government House and the Jardin de la Compagnie rest on Rough Guides (editorial) and the National Heritage Fund list (official, names the statues, monument and Central Market iron works); no official visiting page for Government House exists (not open to the public). Jummah Mosque description (white domes, teak doors inlaid with ivory) from Rough Guides; no visiting rules or hours are given.",
-   "Bus: town hours (05:30-20:00) are the MTPA figure used in transport-mauritius; route 198 from the airport public-bus page. Stage fares (MUR 12-17 to MUR 37-47) rest on expat.com (secondary), worded as in transport-mauritius; no official fare table was reachable.",
-   "Food box: prices from the restaurants' menus on Ordermanzer (New Ravinale, Lai Min), read 1 December 2026; dholl puri and alouda at the Central Market from MTPA. Taste and Rough Guides food sources and the stalls they named were dropped.",
-   "Blind score 8.3 (2026-12-01); fixed: Place d'Armes, Government House and Jardin de la Compagnie paragraph and day-plan stop; Jummah Mosque described; Fort Adelaide sunset and race-day suggestion dropped (no hours, fee or calendar source); Metro names from the operator's station list with the Rose Hill-Victoria fare pair (MUR 38 card / MUR 40 single), hours removed; bus stage fares added; food box rebuilt with menu prices (briani MUR 165, fish-ball soup MUR 130, mine frite MUR 120); 'driest station' claim and the museum's 'published online' line removed; Grand Baie distance 'about 26 km'; MUR in sources.",
-   "Metro Express (coordinator's edition decision, 1 December 2026): station names follow the operator's current station list (Victoria, Immigration, Rose Hill Interchange). The operator's interactive map places Immigration Station about 70 m from the Aapravasi Ghat (map marker -20.1583, 57.5037; OSM Ghat -20.1586, 57.5030), so it is named as the nearest station. The fare pair comes from the 2023 tables, which call the stations Rose Hill Central and Port Louis Victoria (the my-journey page says Rose Hill Central is the bus interchange; the map marker reads 'Port Louis Victoria'). No hours or frequency: the my-journey and home pages still carry the Covid-era text ('Due to Covid-19 ...', 'Operating hours extended until 31 Dec 2023').",
-   "Le Caudan Waterfront parking: caudan.com returned 403 in research and was not retried; no parking tariff is given. Fort Adelaide and Champ de Mars: no opening hours or fees found (MTC unreachable); the Natural History Museum has a location (MTPA, OSM) but no hours.",
-   "Blind score 2 8.3 (2026-12-01); fixed: Metro names Victoria, Immigration and Rose Hill Interchange with Immigration named as the stop nearest the Ghat, no 'station list' phrasing, no hours (old Covid-era page text); Central Market hours in food-mauritius's wording and in the Sunday FAQ; temple name list trimmed to the Jummah Mosque and St Louis Cathedral's listed fountain; Natural History Museum location; 'Mines frites' spelling. Not fixed: Le Caudan parking tariff and Fort Adelaide hours (no reachable official page).",
-   "Hotel lines aligned with the edition hotel table (2026-12-01).",
-   "St Louis Cathedral rests on Wikipedia (secondary; no official cathedral or diocese page was found); the MTPA only names it. The racecourse ranking is attributed to the MTPA, the only source read (Mauritius Turf Club unreachable).",
-   "Blind score 3 8.5 (2026-12-01); fixed: section 3 retitled and the cathedral described; plain gap sentences for Fort Adelaide and museum hours and for Le Caudan/Granary parking; one-line day cost; racecourse ranking attributed to the tourism authority.",
-   "Fix round f1 (2026-12-05), after blind score r0 7.0. Done: 'Getting there' rebuilt for the two coast bases with route numbers, operators, regulated fares, listed times, frequencies and the arrival station (NLTA Government Notice 100 of 2022 for fares; NLTA 'Official Guide for Public Bus Transport Services' PDFs for routes 82, 123, 190 and 215; OSM for the Immigration Square / North station); Expat.com and the MTPA bus-hours line dropped; OSRM minute figure dropped (distance only); one dated day total for two (MUR 1,402, shown as about MUR 1,400) by bus from Grand Baie with the Flic en Flac and Metro variants; answer names what to book (the Aapravasi Ghat guided visit) and two prices; Natural History Museum hours, free entry and galleries from the Mauritius Museums Council (reachable today); Post Office stamps (1847, values, Barnard, 500 printed) from Mauritius Post; Jummah Mosque date, architecture and address from the mosque's own site; Fort Adelaide taken out of the timed stops and its sunset squared with the night-walking advice; safety split from the stay section so the hotel box no longer follows the unrest paragraph; pickpocket caution and weekday advice stated once; heat months now November to April as in the WMO source; one allergen sentence; asOf 2026-12-05 on every section with a price or time.",
-   "f1 cautions for the reviewer: (1) the NLTA timetable guide PDFs are the edition on the NLTA site today but their file date is April 2011; route numbers, operators, stage numbers, journey minutes, frequencies and last buses come from it, and the reader copy says once that it is an old edition. Fares are the 2022 regulation applied to those stage numbers (stages 13 to 30 = MUR 44; route 215 has its own MUR 43 fare). (2) 'Transportation Centre' in the NLTA documents is taken to be the North station at Immigration Square: Port Louis has two main stations, the NLTA names the other one Victoria Square, and OSM tags Immigration Square as 'North Bus Station'; no single official page states the equivalence. (3) The dodo skeleton year (MTPA: found 1904; Museums Council: collected 1900) was dropped. (4) Mauritius Post's '12 stamps remain' was not used. (5) The mosque's site lists prayer times and office hours only; 'no visiting hours for tourists' is the gap sentence. (6) The dholl puri line in the day total uses Aka Roti's menu price (Cité Vallijee, Port Louis) as its stated basis; no alouda price is published, so alouda is outside the total.",
-   "f1 scorer items not done: per-car taxi fare from the coast (no official fare list exists away from the airport; Yugo shows fares only in its app) and a parking fee (caudan.com returned 403 again today and was not worked around); Fort Adelaide hours and fee (no official page); Metro fare-table date (the operator's page still shows the tables uploaded in January 2023; the two table images were opened today and match MUR 32–52, 35–55 and 38/40; the station name stays 'Rose Hill Interchange' by the edition decision, with the table's 'Rose Hill Central' named once); advisory cut to a single UK-only paragraph (the UK, Canada, France and Germany lines are fact-checked edition wording and stay in full, now stated once in their own section, with the FAQ shortened); dim sum in the food box (Lai Min's menu lists none, and no other priced Chinatown menu was read); Ordermanzer kept as the restaurants' own menu listings; Wikipedia kept for St Louis Cathedral and Rough Guides for Place d'Armes (the diocese site gives no history page; no official page found); a hire-car day rate and room rates are left to transport-mauritius and where-to-stay-mauritius (rules section 14); review block and factCheckedOn unchanged by instruction. Sibling guides still carry 'about 20 minutes without traffic' (grand-baie) and '30 minutes' (flic-en-flac) for the drive; this guide now gives the distance only."
+  "photos": [
+    "port-louis-1",
+    "port-louis-2",
+    "port-louis-4",
+    "port-louis-6",
+    "port-louis-5",
+    "port-louis-7",
+    "port-louis-8",
+    "port-louis-9"
   ]
- },
- "photos": [
-  "port-louis-1",
-  "port-louis-2",
-  "port-louis-4",
-  "port-louis-6",
-  "port-louis-5",
-  "port-louis-7",
-  "port-louis-8",
-  "port-louis-9"
- ]
 }
