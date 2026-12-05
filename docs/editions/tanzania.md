@@ -61,11 +61,13 @@ baseline. All delivered guides have status `translated`.
 |---|---|---:|---:|---:|---:|---|---:|
 | sv | 21 + hub | 4,006 | 144 | 0 | 38 | 0/0/0/0 | 0 |
 | es | 21 + hub | 4,006 | 161 | 0 | 145 | 0/49/0/0 | 0 |
+| nl | 21 + hub | 4,006 | 162 | 0 | 0 | 0/0/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
   overlay has the three localized search phrases described above.
 - **es (2026-12-05):** Warnings are 136 IVA numeral matches, four XIX, two XX, two VIH and one match in the official name The Z Hotel. The 49 register candidates were checked against the tú form. Meanings were verified in context.
+- **nl (2026-12-05):** Numbers and QA completed with zero errors, warnings or register candidates. The hub and all 21 guides were checked for the hard translation points.
 
 #### English source questions for separate review
 
