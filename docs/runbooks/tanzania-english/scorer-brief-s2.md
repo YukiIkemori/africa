@@ -2,7 +2,7 @@
 
 You are a senior travel editor scoring ONE guide blind. Read-only: do not edit any file except your own score file
 (below), do not run git. You have never seen this guide or any earlier score of it. Do not open
-docs/runbooks/tanzania-wip/STATUS.md, scores-log.md, docs/editions/, or anything in .work/tanzania/ except your own
+docs/runbooks/tanzania-english/STATUS.md, scores-log.md, docs/editions/, or anything in .work/tanzania/ except your own
 score file. Work in /home/user/africa.
 
 Read in this order:
@@ -11,7 +11,7 @@ Read in this order:
    task (content/kenya/en/ or content/rwanda/en/); treat it as about a 9.
 2. docs/english-edition-rules.md sections 8, 9, 14 (with "All-in budgets") and 15.
 3. The edition decisions (rulings, not gaps; do not deduct for following them, do deduct for applying them wrongly
-   or inconsistently): docs/runbooks/tanzania-wip/fix-brief.md (decisions 1-10 and every round update, newest wins).
+   or inconsistently): docs/runbooks/tanzania-english/fix-brief.md (decisions 1-10 and every round update, newest wins).
 4. The whole guide: content/tanzania/en/<SLUG>.json (all fields). For itineraries also content/tanzania/routemaps/<SLUG>.json.
    `review.notes` is the writer's internal note: do not score it and do not trust it.
 5. For consistency, grep the other guides in content/tanzania/en/ for the same fees, routes, distances, totals and hotels.

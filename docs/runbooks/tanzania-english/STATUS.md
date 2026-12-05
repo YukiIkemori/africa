@@ -1,5 +1,7 @@
 # Tanzania English — paused state (updated 2026-12-02 07:35 UTC)
 
+**Superseded (2026-12-05):** the edition was closed and handed over; see `docs/editions/tanzania.md` and `docs/runbooks/tanzania-handoff-english.md`. This file is the paused state of 2 December, kept for history.
+
 Paused on Yuki's instruction (one country at a time after the usage reset). Resume only when the coordinator says so.
 
 Loop: blind score (score-brief.md, scorer never reads old scores) -> fixer (fix-after-score.txt, fix-brief.md wins) -> rescore. Target: every guide >= 8.5.

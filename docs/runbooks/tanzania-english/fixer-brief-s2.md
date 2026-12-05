@@ -6,8 +6,8 @@ You fix ONE guide, content/tanzania/en/<SLUG>.json (itineraries also content/tan
 
 Read first: CLAUDE.md (Non-negotiables); docs/english-edition-rules.md sections 3, 4, 5, 7, 8, 9, 11, 14 (with
 "All-in budgets") and 15; .claude/skills/africavela-review-english/briefs/editor.md (the rubric the scorer uses);
-docs/runbooks/tanzania-wip/fix-brief.md (edition decisions 1-10 and EVERY round update, newest last: they win over
-a scorer); docs/runbooks/tanzania-wip/_coordinator-sweep.md (open cross-guide items); the newest score file named in
+docs/runbooks/tanzania-english/fix-brief.md (edition decisions 1-10 and EVERY round update, newest last: they win over
+a scorer); docs/runbooks/tanzania-english/_coordinator-sweep.md (open cross-guide items); the newest score file named in
 your task (.work/tanzania/scores/<SLUG>-<ROUND>.md); the guide; the model: the accepted guide of the same kind
 named in your task (content/kenya/en/ or content/rwanda/en/).
 
