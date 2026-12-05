@@ -4,7 +4,7 @@
 
 - Branch: `codex/namibia-translation`, based on `origin/main` at `42d62fecba1c40024a2ea14d5f237a3c2c012926` (English acceptance merged in PR #27 at `5f08656`).
 - Draft PR [#29](https://github.com/YukiIkemori/africa/pull/29) targets `main`. German translation commit `f370e8b`.
-- Translate the 20 reviewed guides and the country hub in this order: `de fr it es sv nl da no fi pl pt cs hu ro`.
+- Translation order for the 20 English guides and the country hub: `de fr it es sv nl da no fi pl pt cs hu ro`.
 - Next stages are independent translation precheck and review. Completed overlays are stamped `translated`.
 
 | Language | Stage | Guides | `translation_check.py` | `translation_qa.py` short / register / other-language |
@@ -74,6 +74,12 @@ Czech `country.json` description is 151 characters. Both number candidates are t
 Hungarian `country.json` description is 145 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. The 511 register candidates were checked: most contain `NAD` or `majd`, and the others are names, nouns, adjectives or third-person verbs that happen to end in a flagged pattern. All eight other-language candidates are original English source titles. The cross-language duplicate count is 0. The 26 check warnings comprise the 15 recorded for Norwegian, eight repeated 2027 anchors, two numeric month forms (May in `money-namibia` and October in `swakopmund`), and one preserved restriction, `Az egyetlen szállás`, in `fish-river-canyon`.
 
 Romanian `country.json` description is 164 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of the 13 other-language candidates, eight are original source titles and five are Romanian notes or tables misidentified by the detector. The cross-language duplicate count is 0. The 23 check warnings include the 15 recorded for Norwegian, four repeated 2027 anchors, two number-format detections for the hiking-season dates and the early 1900s, and two preserved limitations in `damaraland` and `fish-river-canyon`: no price is published and there is only one lodge on the canyon rim.
+
+### Cross-language translation sweep
+
+Compared the English and all 14 translations by stable ID. The English uses a literal border line in the Angola safety paragraph. It contains no figurative “draw the line” travel-advice wording. The two weekend-pass strings are translated as admission in each language. Spreetshoogte Pass and the other mountain passes are geographic features. Checked rates quoted per person when two share, round-trip fares, what to book first, decimal and time formats, latest arrival times, the overnight counts in descriptions, NAD and ZAR, and neutral airport transfers. Checked night driving, walking at night in camps, staying in vehicles on Etosha roads, and the regional and seasonal malaria wording. All 28 English double-room strings use the Hungarian `franciaágyas` wording or its inflection.
+
+The sweep clarified booking order in the German first-trip search description and shared-room wording in the Norwegian, Finnish, Polish, European Portuguese, Hungarian and Romanian trip-cost descriptions. The three equivalent Dutch descriptions of private airport transfers use direction-neutral wording. Rechecked the files after the fixes. The 14 country descriptions are all at most 170 characters. The official English text and country policy match the base commit.
 
 ### English points for the pre-publication review
 
