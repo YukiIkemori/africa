@@ -1,0 +1,48 @@
+{
+ "title": "Guias do Ruanda: gorilas, Kigali, Nyungwe e Akagera",
+ "description": "Caminhada para ver gorilas no Parque Nacional dos Vulcões, 1–2 noites em Kigali, chimpanzés em Nyungwe, safari na savana de Akagera. Licenças, entrada, custos, segurança.",
+ "heading": "Ruanda",
+ "intro": "A maioria das viagens ao Ruanda gira em torno de uma hora com uma família de gorilas-das-montanhas nas encostas dos vulcões Virunga. A licença custa mais do que o resto de muitas férias. A viagem começa em Kigali, a duas ou três horas de carro. Reserve uma manhã sem pressas para o Memorial do Genocídio. Se incluir a floresta tropical de Nyungwe, a sudoeste, ou os lagos e planícies de Akagera, a leste, a licença dos gorilas pode ficar mais barata na época baixa. Escolha primeiro a caminhada e organize as noites, o motorista-guia e a época em função dela.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "A capital e a cidade de chegada: o Memorial do Genocídio, mercados e oficinas de artesanato, com uma primeira e última noite perto do aeroporto."
+  },
+  {
+   "slug": "north",
+   "name": "Parque Nacional dos Vulcões e Musanze",
+   "intro": "Caminhadas para ver gorilas e macacos-dourados a partir do posto do parque em Kinigi, o túmulo de Dian Fossey e alojamentos entre Musanze e a orla da floresta."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Floresta tropical de montanha no sudoeste, acessível por Huye: observação de chimpanzés, passadiço nas copas das árvores e trilhos florestais."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "O parque de savana do Ruanda, na fronteira com a Tanzânia, com lagos, passeios de barco e safaris no seu veículo ou num veículo do parque."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Que lugares combinar",
+   "description": "Escolha entre os gorilas do norte, a floresta de Nyungwe e a savana de Akagera, com Kigali no início e no fim."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a viagem",
+   "title": "Antes de reservar a viagem",
+   "description": "Informe-se sobre a licença dos gorilas, a entrada, o dinheiro, a época, o motorista-guia e o custo de dez dias para duas pessoas."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Roteiros",
+   "title": "Siga o percurso noite a noite",
+   "description": "Cinco dias para Kigali e os gorilas, ou nove se incluir Akagera e Nyungwe."
+  }
+ ]
+}
