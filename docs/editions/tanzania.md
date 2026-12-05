@@ -21,23 +21,30 @@ from the merged commit.
   A language is complete after all 22 files are present and its structural check, local number
   check and QA are recorded below. Keep guide overlays at `translated`.
 
-Local checkpoint (2026-12-05 15:03 UTC). The table covers existing overlays in the translation workspace.
+Local checkpoint (2026-12-05 15:15 UTC). The table covers 50 checked guide overlays in the translation workspace.
 All 14 hubs have all 17 slots and descriptions of at most 170 characters. The repository's automated
 article checks cover the indicated guide count. Full-language checks and independent precheck are pending.
 
 | Language | Guides applied | ERROR | WARNING | QA short / register candidates / other-language |
 |---|---:|---:|---:|---|
-| de | 5/21 | 0 | 0 | 0/0/0 |
-| fr | 5/21 | 0 | 0 | 0/0/0 |
-| it | 4/21 | 0 | 14 | 0/0/0 |
-| es | 5/21 | 0 | 16 | 0/8/0 |
-| sv | 5/21 | 0 | 0 | 0/0/0 |
-| nl | 5/21 | 0 | 0 | 0/0/0 |
-| da | 4/21 | 0 | 1 | 0/16/0 |
+| de | 7/21 | 0 | 0 | 0/0/0 |
+| fr | 7/21 | 0 | 2 | 0/0/0 |
+| it | 7/21 | 0 | 29 | 0/0/0 |
+| es | 8/21 | 0 | 25 | 0/14/0 |
+| sv | 7/21 | 0 | 0 | 0/0/0 |
+| nl | 8/21 | 0 | 0 | 0/0/0 |
+| da | 6/21 | 0 | 1 | 0/26/0 |
 | no, fi, pl, pt, cs, hu, ro | 0/21 each | — | — | Hub translated, guide checks pending |
 
-- The Italian and Spanish warnings are numeral detection of `IV` inside `IVA`. Danish retains the
-  negation in `health-and-safety-tanzania.json#sources[28].supports`, although the sentence matcher flags it.
+- Warnings reviewed at this checkpoint: numeral detection of `IV` inside `IVA` in Italian and
+  Spanish, and the equivalent nineteenth-century wording for “mid-1800s” in French and Spanish
+  Stone Town. The exclusion of park entry from the balloon fare is present in the Danish safari
+  guide (`safari-tanzania.json#sections[0].paragraphs[1]`), although the sentence matcher flags it.
+  The Spanish and Danish register candidates were checked against the prescribed register. QA found
+  zero cross-language duplicates in the available overlays.
+- Source comparison sampled the seven guide languages for yellow fever age and transit, insurance
+  by first entry point, malaria altitude and geographic scope, the published return fare used as
+  a ceiling for a one-way fare, and the Kilimanjaro costs per person and for two.
 
 #### English source questions for separate review
 
@@ -92,6 +99,30 @@ article checks cover the indicated guide count. Full-language checks and indepen
   the crater, while the NCAA source summary (`sources[32].supports`) says camping is generally
   barred on the crater floor. Confirm the intended strength of the wording.
   [NCAA accommodation guidance](https://www.ngorongorocrater.org/accommodations.html)
+- Safari operators: `safari-tanzania.json#sections[3].paragraphs[2]` and `sources[49].supports`
+  use overlapping 45- and 30-day cancellation boundaries. `sections[4].bullets[0]` and `faqs[2].a`
+  give unrestricted start dates for Vision's tour, while `sources[10].supports` qualifies them
+  by availability. `sections[2].bullets[3]` describes the usual boxed lunch and NCAA permit
+  for hot food, while the operator advertises hot lunch in `sources[37].supports`.
+  [Akondo booking terms](https://akondoadventures.com/terms-and-conditions/)
+  [Vision itinerary](https://www.safaribookings.com/day/t56017)
+  [Nkollo itinerary](https://www.safaribookings.com/day/t90563)
+- First-trip summary: `first-trip-tanzania.json#sections[6].bullets[4]` gives USD 22 per child,
+  while the entry guide distinguishes NIC's free cover for ages 0–2 from ZIC pricing.
+  `sections[5].paragraphs[2]` says to report one hour before the ferry, while the Azam annotation
+  (`sources[44].supports`) says at least one hour.
+  [ZIC inbound insurance](https://zic.co.tz/inbound-insurance)
+  [Azam booking terms](https://azammarine.com/general-booking-terms-and-conditions/)
+- Stone Town: `zanzibar-stone-town.json#sections[11].bullets[0]` budgets up to USD 20 in
+  infrastructure tax for two on a three-day, two-night itinerary. Confirm the number of taxable
+  days against the daily rate in `sources[22].supports`. The hotel pickup wording in
+  `sections[0].paragraphs[4]` and the shared walk's Forodhani Gardens departure in
+  `sections[2].paragraphs[1]` and `sources[42].supports` merit a check by product.
+  [Zanzibar Revenue Authority](https://www.zanrevenue.org/tax/zrb)
+  [GoZanzibar Transfers](https://gozanzibartransfers.com/tours/stone-town-tour)
+- Tarangire: `tarangire-and-lake-manyara.json#sources[16].supports` retains the agent's February 29,
+  2026 endpoint quoted in the source annotation. The article uses February 2026 without the day.
+  [African Spice Safaris](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
 
 ### English acceptance (2026-12-05)
 
