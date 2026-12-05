@@ -1,0 +1,342 @@
+{
+ "lang": "fi",
+ "source": "transport-tanzania",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Liikkuminen Tansaniassa",
+ "province": "Tansania",
+ "title": "Tansanian liikenne: lennot, Sansibarin lautta ja safarien maantiereitit",
+ "description": "Valitse lentoasema, vertaile lentoa ja nopeaa lauttaa Sansibarille ja katso, mitä matka Serengetiin maanteitse tai pienkoneella vaatii.",
+ "searchIntent": "Valitse Tansanian kotimaanlennot, Dar es Salaamin ja Sansibarin lautta tai safarin maantiekuljetus. Tarkista, mitä lentoasemaa käytät.",
+ "intro": "Tansanian-matkassa on yleensä kolme siirtymää: saapuminen lentoasemalle, matka puistoihin ja lento tai lautta Sansibarille. Jokaiselle on edullisempi ja nopeampi vaihtoehto. Pienkoneiden matkatavarasäännöt voivat yllättää.",
+ "answer": "Lennä Kilimanjarolle (JRO), josta on noin 56 km maanteitse Arushaan. Anna safarimatkan järjestäjän ajaa kierros 4x4-maastoautolla. Varaa lento Sansibarille heti, kun safarin viimeinen päivä on varmistunut. Suora lento Arushasta kestää 1 tunnin 15 minuuttia. Flightlink julkaisee 28. helmikuuta 2027 asti vain menopaluuhinnan, USD 319 henkilöltä. Varaa se budjettiin myös helmikuun yhdensuuntaiselle lennolle. Maaliskuusta 2027 alkaen yhdensuuntaiset lennot maksavat alkaen USD 175. Nopea lautta, USD 35 suuntaansa halvimmassa luokassa, sopii vain, jos reittisi kulkee jo Dar es Salaamin kautta. Pakkaa yhteen pehmeään laukkuun, jos lennät puistoihin.",
+ "duration": "Yksi lentoasema, yksi kuljetus ja yksi siirtymä Sansibarille",
+ "base": "JRO, ARK, DAR ja ZNZ",
+ "season": "Flightlinkin nykyinen aikataulu ja hinnasto ovat voimassa 28. helmikuuta 2027 asti. Seuraava kattaa maaliskuun 2027 ja toukokuun 2028 välisen ajan.",
+ "keywords": [
+  "liikkuminen Tansaniassa",
+  "lento Arushasta Sansibarille",
+  "lautta Dar es Salaamista Sansibarille",
+  "Tansanian kotimaanlennot",
+  "Kilimanjaron lentokenttäkuljetus"
+ ],
+ "sections": [
+  {
+   "title": "Mikä lentoasema sopii matkallesi",
+   "paragraphs": [
+    "Neljä lentoasemaa riittää lähes kaikille matkoille. Kilimanjaron kansainväliseltä lentoasemalta (JRO) on [Arushaan](tanzania/arusha) noin 56 km ja tunti maanteitse. Valitse se pohjoisen safarikierrokselle. Matkanjärjestäjät ovat kansainvälisiä lentoja vastassa ja vievät sinut Arushaan osana safaria. Jos saavut ennen safarin alkua tai pakettisi ei sisällä noutoa, eräs Arushan matkanjärjestäjä veloittaa yksityiskyydistä USD 60 henkilöltä suuntaansa. Lentoaseman yhteiskuljetusbussi lähtee aivan terminaalin ulkopuolelta Arushaan tai Moshiin hintaan TZS 10 000 (noin USD 4) paikalta. Arushan lentoasema (ARK) on pieni kenttä noin 8 km keskustasta. Sieltä lähtevät potkuriturbiinikoneet Sansibarille ja pienkoneet puistojen kiitoteille, myös Serengetin Seroneraan.",
+    "Rannikolla Julius Nyereren kansainvälinen lentoasema (DAR) palvelee Dar es Salaamia ja Sansibarin lauttaa. Sansibarin Abeid Amani Karumen lentoasemalta (ZNZ) viimeisen kyydin pituus riippuu siitä, minkä rannan valitset. Eräs kuljetusyritys ilmoittaa kiinteät käteishinnat autolta 6–7 matkustajalle. Maksu saapuessa: Stone Towniin USD 20, 15–20 minuuttia, ja USD 45 Pajeen (50–65 minuuttia), Jambianiin, Kendwaan (55–70 minuuttia) tai Nungwiin (60–75 minuuttia). [Sansibarin rantaoppaamme](tanzania/zanzibar-beaches) vertailee kyliä. ZNZ:lle tulee myös kansainvälisiä lentoja Itä-Afrikasta, Euroopasta ja Lähi-idästä. Voit siis lentää safari- ja rantamatkalle JRO:lle ja palata ZNZ:ltä samalla monikohdelipulla, kuten [ensimatkan oppaamme](tanzania/first-trip-tanzania) ehdottaa."
+   ]
+  },
+  {
+   "title": "Sansibarille lentäen tai lautalla",
+   "paragraphs": [
+    "Sansibarille on lyhyt lento pohjoiselta kierrokselta ja vielä lyhyempi Dar es Salaamista, josta pääset myös lautalla. Taulukko vertailee vaihtoehtoja. Hinnat ovat aikuiselta, ja jokaisella rivillä kerrotaan, onko kyse yhdensuuntaisesta vai menopaluuhinnasta.",
+    "| Reitti | Miten | Aika | Hinta aikuiselta |\n|---|---|---|---|\n| Arusha–Sansibar | Flightlink, suora lento | 1 h 15 min | USD 319 meno-paluu |\n| Kilimanjaro–Sansibar | Flightlink, suora lento | 1 h | USD 292 meno-paluu |\n| Dar es Salaam–Sansibar | Flightlink, suora lento | 20 min | USD 60 meno-paluu |\n| Dar es Salaam–Sansibar | Azamin nopea lautta | Ilmoitetaan varatessa | USD 35 yhteen suuntaan, Economy |\n| Dar es Salaam–Sansibar | ZanFastin nopea lautta | 1 h 20 min – 1 h 30 min | USD 35 yhteen suuntaan, Silver |",
+    "Helmikuussa 2027 yhdensuuntainen lento Arushasta ja auto Nungwiin tai Kendwaan maksavat kahdelta yhteensä noin USD 683. Flightlink ei julkaise yhdensuuntaisia hintoja ennen maaliskuuta 2027, vaan hinnoittelee paikat varausjärjestelmässään. Budjetoi siis enintään menopaluuhinta USD 319, kahdesta paikasta USD 638, ja autosta USD 45. Maaliskuusta 2027 alkaen yhdensuuntaiset liput maksavat maaliskuusta toukokuuhun alkaen USD 175 ja muina kuukausina USD 215. Sama matka maksaa silloin noin USD 395 tai USD 475."
+   ]
+  },
+  {
+   "title": "Lennot Arushan, Kilimanjaron, Dar es Salaamin ja Sansibarin välillä",
+   "paragraphs": [
+    "Flightlinkin ATR 72 -potkuriturbiinikoneet lentävät suoraan Arushasta Sansibarille kello 10:00, 13:00, 15:00 ja 17:00. Lento kestää 1 tunnin 15 minuuttia. Viimeinen lento lähtee kello 18:30 ja laskeutuu kello 20:15. Suorat paluulennot lähtevät Sansibarilta kello 08:00, 11:00, 15:00 ja 16:45. Kilimanjarolta Sansibarille lähdetään kello 13:00 ja lento kestää 1 tunnin. Paluulento lähtee kello 08:15. Dar es Salaamista Sansibarille lento kestää 20 minuuttia ja ensimmäinen lähtö on kello 07:00. Dar es Salaamista Arushaan suorat lennot lähtevät kello 08:00 ja 13:00.",
+    "Menopaluu aikuiselta veroineen ja polttoainelisineen maksaa USD 319 Arushan ja Sansibarin välillä, USD 292 Dar es Salaamin ja Arushan välillä sekä USD 60 Dar es Salaamin ja Sansibarin välillä. Kilimanjaron ja Sansibarin välillä meno-paluu maksaa USD 292 Kilimanjarolta lähdettäessä ja USD 294 Sansibarilta lähdettäessä. Näillä reiteillä ja alla kuvatuilla safarilennoilla 2–11-vuotiaat maksavat 90 % aikuisen hinnasta ja alle 2-vuotiaat 10 %.",
+    "Maaliskuusta 2027 alkaen lennot Arushasta Sansibarille lähtevät kello 10:00, 12:00, 13:00, 15:00, 17:00 ja 18:45 ja kestävät 1 tunnin 10 minuuttia. Meno-paluu maksaa USD 300 ja yhdensuuntainen lippu alkaen USD 215 (maaliskuusta toukokuuhun USD 175). Yhdensuuntaiset liput Sansibarilta Arushaan ja Dar es Salaamista Sansibarille maksavat alkaen USD 50 (Dar es Salaamista maaliskuusta toukokuuhun USD 40).",
+    "Kiinnitä huomiota matkatavaroihin. Tansanian kotimaan ATR 72 -lennoillaan, myös Arushasta Sansibarille, Flightlink sallii yhden 20 kg:n ruumalaukun ja yhden 5 kg:n käsimatkatavaran. Käsimatkatavara ei saa olla pyörällinen laukku tai vedettävä matkalaukku. Nairobin JKIA:lta ja sinne suuntautuvilla lennoilla ruumaraja on 23 kg. Ruumaan menevä lisäpaino maksaa USD 5 kilolta, jos tilaa on. Käsimatkatavaraan ei hyväksytä ylipainoa. Puistojen safarilennoilla noudatetaan alla kuvattua tiukempaa pehmeiden laukkujen sääntöä."
+   ]
+  },
+  {
+   "title": "Dar es Salaamista Sansibarille lautalla",
+   "paragraphs": [
+    "Nopea lautta kulkee noin 80 km avomerellä Dar es Salaamista ja kiinnittyy Stone Townin rantaan. Pääset siis suoraan saarelle astuessasi maihin. Reitillä liikennöi kaksi yritystä. ZanFast Ferries lähtee Dar es Salaamista kello 07:00, 12:00, 14:15 ja 16:30 sekä perjantaista sunnuntaihin lisäksi kello 09:30. Sansibarilta lautat lähtevät kello 07:00, 12:00, 14:15 ja 16:30. Dar es Salaamin kello 07:00:n, 09:30:n ja 12:00:n lähdöt kestävät 1 tunnin 20 minuuttia ja kello 14:15:n lähtö 1 tunnin 30 minuuttia. Toinen yhtiö, Azam Marine, käyttää samalla reitillä Kilimanjaro-katamaraaneja ja ilmoittaa ajat varatessa. Dar es Salaamissa lautat lähtevät Sokoine Driven terminaalista. Ota lentoasemalta rekisteröity taksi, jonka kuljettaja on vastassa saapuvien terminaalin sisällä. Sansibarilla lautat saapuvat Malindin terminaaliin Mizingani Roadille vanhankaupungin laidalle. [Stone Townin oppaamme](tanzania/zanzibar-stone-town) kuvaa kävelyn rantaa pitkin.",
+    "Azamin yhdensuuntaiset hinnat ulkomailla asuvalta aikuiselta ovat USD 35 Economy-luokassa, USD 40 Business-luokassa, USD 60 VIP-luokassa ja USD 100 Royal-luokassa. 5–11-vuotias maksaa Economy-luokassa USD 30 ja muissa luokissa aikuisen hinnan. Aikuisten hinnat ovat voimassa 12-vuotiaasta lähtien. Azam ei varaa lippua alle 5-vuotiaalle. ZanFast veloittaa ulkomailla asuvilta Silver-luokassa USD 35 (2–11-vuotiaalta USD 30), Gold-luokassa USD 50 ja Platinum-luokassa USD 70. Kaksi Economy-osuutta maksaa yhteensä USD 70 eli USD 10 enemmän kuin 20 minuutin lennon USD 60:n meno-paluu. Matkatavararajat ovat lähes samat: Azamilla 25 kg henkilöltä ja lisämatkatavaroista maksu, lennolla 20 kg ruumaan ja 5 kg käsimatkatavaraa. Lautan etuna on saapuminen Stone Towniin lentoaseman sijaan.",
+    "Ulkomaiset matkustajat maksavat Yhdysvaltain dollareilla, Englannin punnilla tai euroilla. Osta lippu ulkomailla asuvien varauskanavan kautta, Azamin toimistosta tai sen hyväksymältä edustajalta. Älä koskaan osta satamassa edustajaksi tekeytyvältä kaupustelijalta. Jos käytät toista yhtiötä, valitse hyvämaineinen yhtiö ja osta sen omasta toimistosta. Ilmoittaudu terminaalissa lipun ja passin kanssa vähintään tunti ennen lähtöä. Matkatavarat tarkastetaan ennen laivaan nousua, eikä myöhästyneestä lähtöselvityksestä saa hyvitystä. Pidä pakollisen maahantulovakuutuksen todistus tai QR-koodi käden ulottuvilla. Yksi vakuutus kattaa sekä Sansibarin että mantereen ja voidaan tarkistaa niiden välillä, kuten [maahantulo-oppaamme](tanzania/entry-tanzania) kertoo. Kusi puhaltaa kaakosta kesäkuusta lokakuuhun, ja huono sää voi viivästyttää lauttoja. Jos Azam ei voi lähteä varattuna aikana, se tarjoaa täyden hyvityksen tai paikan samasta luokasta seuraavalla saatavilla olevalla lautalla 24 tunnin kuluessa."
+   ]
+  },
+  {
+   "title": "Lennon varaaminen puistoihin",
+   "paragraphs": [
+    "Lento korvaa kokonaisen ajopäivän Arushan ja Serengetin välillä. Se on tavallinen tapa päättää safari Sansibarille. Ilmasta katsottuna hautavajoaman jyrkänne ja kraatterin vehreät ylängöt vaihtuvat Serengetin avoimiin tasankoihin. Vilkkain kiitotie Seronera on keskellä puistoa. Pohjoisen Kogatende on Mara-joen ylitysten tukikohta. Ndutu on Ngorongoron suojelualueella, ei kansallispuistossa, joten siellä peritään suojelualueen maksu. Laumat ovat Ndutun eteläisillä lyhyen ruohon tasangoilla suunnilleen joulukuusta maaliskuuhun, ja poikiminen on vilkkaimmillaan helmikuussa. Manyarajärven kiitotie palvelee myös Ngorongoroa. [Serengetin oppaassamme](tanzania/serengeti) näet eri alueille ja niiden kiitoteille sopivat kuukaudet.",
+    "Flightlinkin nykyisen aikataulun mukaan suorat lennot Arushasta Seroneraan lähtevät kello 07:00, 10:00 ja 13:00 ja laskeutuvat tuntia myöhemmin. Paluulennot Seronerasta lähtevät kello 08:30, 11:30 ja 14:30 ja kestävät myös tunnin. Arushasta Ngorongoroakin palvelevalle Manyarajärven kiitotielle pääsee 25 minuutissa kello 07:00, 10:30 ja 14:00, ja paluulennot lähtevät kello 13:00 ja 16:30. Lennot Serengetin ja sen ympäristön muille kiitoteille, Kogatende ja Ndutu mukaan lukien, lähtevät Arushasta kello 07:00, 10:00 ja 14:00 ja pysähtyvät matkalla. Saapumisaika riippuu kiitotiestä ja ilmoitetaan varatessa. Jos päätät safarin Sansibarille, lennot Seronerasta Sansibarille Arushan kautta lähtevät kello 08:30, 11:30 ja 14:30 ja laskeutuvat kello 11:15, 14:15 ja 18:15.",
+    "| Osuus | Miten | Aika | Hinta aikuiselta |\n|---|---|---|---|\n| Arusha–Seronera | 4x4-maastoauto | Koko päivä, 306 km | Safarin hinnassa |\n| Arusha–Seronera | Flightlink, suora lento | 1 h | USD 120 yhteen suuntaan, matkatoimistohinta |\n| Seronera–Arusha | Flightlink, suora lento | 1 h | USD 210 yhteen suuntaan, matkatoimistohinta |\n| Arusha–Manyarajärvi, Ngorongoroa varten | Flightlink, suora lento | 25 min | USD 120 yhteen suuntaan, matkatoimistohinta |\n| Manyarajärvi–Arusha | Flightlink, suora lento | 25 min | USD 160 yhteen suuntaan, matkatoimistohinta |\n| Arushasta Kogatendeen tai Ndutuun | Flightlink, yksi pysähdys | Ilmoitetaan varatessa | USD 120 yhteen suuntaan, matkatoimistohinta |\n| Kogatendesta tai Ndutusta Arushaan | Flightlink | Ilmoitetaan varatessa | USD 295 yhteen suuntaan, matkatoimistohinta |\n| Seronera–Sansibar | Flightlink, Arushan kautta | 2 h 45 min – 3 h 45 min | USD 395 yhteen suuntaan, matkatoimistohinta |\n| Serengeti–Sansibar | Coastal | 1 h 50 min | Ilmoitetaan varatessa |",
+    "Matkanjärjestäjät varaavat useimmat näistä paikoista ja lisäävät oman katteensa Flightlinkin matkatoimistohintoihin. Taulukossa ovat hinnat helmikuun 2027 loppuun asti. Arushasta kaikille Serengetin kiitoteille hinta on USD 120. Paluuhinta vaihtelee kiitotien mukaan: USD 210 Seronerasta ja USD 295 Kogatendesta, Ndutusta ja muilta kauempana olevilta kiitoteiltä. Maaliskuusta 2027 alkaen yhdensuuntaisten lippujen lähtöhinnat ovat USD 125 Arushasta Seroneraan, USD 200 takaisin ja USD 400 Seronerasta Sansibarille (maaliskuusta toukokuuhun USD 100, USD 165 ja USD 325).",
+    "Coastal Aviation lentää pienkoneilla samoihin puistoihin sekä Tarangireen. Arushasta Serengetiin lähdetään kello 07:45 ja 10:15 ja laskeudutaan kello 08:55 ja 12:15. Paluu lähtee kello 10:45 ja laskeutuu kello 11:45. Kilimanjarolta Serengetiin lennot lähtevät kello 10:50 ja 14:30. Sansibarin yhteys sopii safarille ja rannalle kummassakin järjestyksessä: Sansibarilta lähtö kello 08:00 ja saapuminen Serengetiin kello 10:50, Serengetistä lähtö kello 11:00 ja saapuminen Sansibarille kello 12:50. Coastal ilmoittaa hinnat varatessa. Yhtiöiden matkatavararajat eroavat toisistaan. Flightlinkin safarilennolla saa kuljettaa yhden pehmeän laukun, jonka yhteispaino käsimatkatavaroineen on 20 kg. Kovakuorisia tai vedettäviä laukkuja ei hyväksytä. Lisäpaino on varattava vähintään 48 tuntia etukäteen. Lähtöselvitys sulkeutuu Arushassa 60 minuuttia ennen lähtöä ja Manyarajärven ja Serengetin kiitoteillä 45 minuuttia ennen lähtöä. Coastal sallii matkustajalle yhteensä 15 kg, käsimatkatavarat ja kamerat mukaan lukien. Lisäpainon kuljetuksesta se päättää itse. Lähtöselvitys sulkeutuu suurilla lentoasemilla 40 minuuttia ennen lähtöä ja erämaakiitoteillä 20 minuuttia ennen. Jos yhdistät yhtiöitä, pakkaa pienemmän rajan mukaan.",
+    "Coastal lisää jokaiseen lippuun veron: valtion kentiltä USD 15 henkilöltä ja yksityisiltä ja erämaakiitoteiltä USD 5 henkilöltä. Yksityiset kentät saattavat veloittaa enemmän. Coastal ei palauta maksuja rahana. Jos perut yli 28 päivää ennen matkaa, yhtiö pidättää puolet hinnasta (kansallispuistojen reiteillä koko hinnan) ja hyvittää loput kuudeksi kuukaudeksi. Myöhemmin se pidättää koko hinnan. Matkoilla 1. tammikuuta 2027 alkaen Flightlink pidättää USD 50:stä koko hintaan ja summa kasvaa lähdön lähestyessä. Mahdollinen loppuosa palautetaan 12 kuukautta voimassa olevana matkakuponkina."
+   ]
+  },
+  {
+   "title": "Safarien maantiekuljetukset",
+   "paragraphs": [
+    "Pohjoisella kierroksella liikutaan yleensä maanteitse. Matkanjärjestäjä noutaa sinut lentoasemalta tai hotellista ja kuljettaa sinua koko matkan 4x4-maastoautolla. Kuljetus sisältyy safarin hintaan. Arushasta tie vie länteen. Tarangire on noin 120 km:n päässä, Manyarajärvi 115 km:n ja noin kahden tunnin päässä. Järvi on hautavajoaman jyrkän länsireunan juurella Ngorongoron tiellä. Tie nousee sitten Karatun kautta Ngorongoron suojelualueen Lodoaren portille, noin 160 km:n ja kahden ajotunnin päähän Arushasta, koko matkan päällystettynä. Sen jälkeen se kiemurtelee kraatterin reunan sademetsän halki. [Pohjoinen seitsemän päivän kierroksemme](tanzania/tanzania-7-days) näyttää järjestyksen päivä päivältä. Ensin Tarangire, sitten kraatterin ylängön yli Serengetiin ja paluumatkalla kraatteri.",
+    "Arushasta Serengetin Seroneran kiitotielle on noin 306 km. Ajoa on noin 7 tuntia ja eläimiä katsellen menee koko päivä. Tie kulkee Ngorongoron suojelualueen läpi, jolla on oma viranomainen ja kansallispuistoista erillinen maksu. Jokainen Serengetiin ajoneuvolla kulkeva aikuinen maksaa läpikulusta, vaikka ei kävisi kraatterilla, ja uudestaan palatessaan maanteitse, sillä jokaiseen sisäänpääsyyn tarvitaan uusi 24 tunnin lupa. Matkanjärjestäjät ilmoittavat hinnaksi USD 70,80 aikuiselta 24 tunniksi arvonlisäveroineen. [Safarioppaassamme](tanzania/safari-tanzania) ovat puistomaksut ja [Ngorongoron kraatterioppaassamme](tanzania/ngorongoro-crater) ylänköosuuden tiedot."
+   ]
+  },
+  {
+   "title": "Kaukobussit, juna ja muut lentoyhtiöt",
+   "paragraphs": [
+    "Moshi, [Kilimanjaron](tanzania/kilimanjaro) nousun tukikohta, on maanteitse noin 80 km:n päässä Arushasta. Kulje hotellisi tai matkanjärjestäjäsi järjestämällä autolla tai Riversiden bussilla. Bussi lähtee Arushan Kabila Junctionista kello 14:00 ja saapuu Moshin YMCA:lle kello 16:30. Moshista se lähtee kello 06:00 ja saapuu Arushaan kello 07:30. Hinta ilmoitetaan varatessa. Arushasta Dar es Salaamiin on noin 628 km ja koko ajopäivä. Reittiä ajavat kaukobussit, kuten Shabiby Line, joka myy Dar es Salaamin ja Arushan välisiä paikkoja verkossa. Kaupunkien väliset bussit ovat yleensä turvallisempia kuin kaupungin minibussit. Suora lento Dar es Salaamista Arushaan kestää 1 tunnin 15 minuuttia. Vastakkaiseen suuntaan lennot pysähtyvät Sansibarilla.",
+    "Myös kansallinen lentoyhtiö Air Tanzania lentää Sansibarille, Arushaan ja Kilimanjarolle. Etelässä ja pienemmillä saarilla Coastal Aviation lentää Selousiin, Ruahaan, Mafiasaarelle ja Pembaan. Hinnat ilmoitetaan varatessa. ZanFastin lautat jatkavat Sansibarilta Pembaan. Yhdensuuntainen matka maksaa ulkomailla asuvalta alkaen USD 50.",
+    "Sähköinen SGR-juna kulkee sisämaahan Dar es Salaamista Morogoron kautta Dodomaan. Liput myydään Tanzania Railwaysin SGR-lippusivulla. Juna ei kulje pohjoisen puistoihin eikä Sansibarille."
+   ]
+  },
+  {
+   "title": "Saapuminen Keniasta",
+   "paragraphs": [
+    "Kenian safarin voi yhdistää Tansanian-matkaan maanteitse Namangan kautta tai lyhyellä lennolla Nairobista. Nairobista Arushaan on noin 272 km maanteitse. [Maahantulo-oppaamme](tanzania/entry-tanzania) käsittelee rajanylityspaikkaa. Ranskan matkustusohje kehottaa erityiseen varovaisuuteen, sillä tien liikenneturvallisuus on poikkeuksellisen heikko. Tarkista omankin maasi ohje. Riversiden reittibussi lähtee Nairobista kello 08:00 ja 14:00 ja saapuu Arushaan kello 13:40 ja 19:30. Palveluun kuuluu nouto hotellilta, ja yhdensuuntainen lippu maksaa alkaen noin USD 37 (GBP 28). Aamulähtö saapuu päivänvalossa.",
+    "| Reitti | Miten | Aika | Hinta aikuiselta |\n|---|---|---|---|\n| Nairobi–Arusha | Riversiden bussi | 5 h 30 min – 6 h | Alkaen noin USD 37 yhteen suuntaan |\n| Nairobi (Wilson) – Arusha | Flightlink, suora lento | 1 h | USD 413 meno-paluu |\n| Nairobi (JKIA) – Kilimanjaro | Flightlink, suora lento | 45 min | USD 413 meno-paluu |\n| Nairobi (JKIA) – Sansibar | Flightlink, suora lento | 1 h 30 min | USD 454 meno-paluu |",
+    "Lentämällä vältät maantien kokonaan. Cessna Caravan lähtee Nairobin Wilsonin lentoasemalta Arushaan kello 10:30 ja laskeutuu kello 11:30. Paluulento lähtee Arushasta kello 17:00. Nairobin päälentoasemalta, Jomo Kenyattan kansainväliseltä lentoasemalta (JKIA), Flightlinkin ATR 72 lentää suoraan Kilimanjarolle kello 11:30 ja laskeutuu kello 12:15, sekä Sansibarille kello 19:00 ja laskeutuu kello 20:30. Paluulennot lähtevät Kilimanjarolta kello 10:00 (laskeutuminen kello 10:45) ja Sansibarilta kello 17:00 (laskeutuminen kello 18:30). JKIA:n ja Sansibarin meno-paluu maksaa USD 439, jos matka alkaa Sansibarilta."
+   ]
+  },
+  {
+   "title": "Omatoimiautoilu, taksit ja paikallisliikenne",
+   "paragraphs": [
+    "Autolla ajaminen sopii harvalle ensikertalaiselle. Liikenne kulkee vasemmalla. Britannian ajokortti on voimassa enintään 6 kuukautta. Kanadalainen tarvitsee ajokorttinsa lisäksi kansainvälisen ajokortin. Sansibarilla tarvitaan lisäksi paikallinen ajolupa, jonka autovuokraamo voi järjestää. Puistotiet voivat muuttua rankkasateiden jälkeen vaarallisiksi tai ajokelvottomiksi. Neliveto voi olla välttämätön pitkällä sadekaudella noin maaliskuun puolivälistä toukokuuhun ja lyhyellä sadekaudella noin lokakuun lopusta joulukuun puoliväliin. Tienvarsipalvelua ei ole, huoltoasemia on harvassa ja niiden polttoaine voi loppua. Poliisin tarkastuspisteitä on usein. Sakon maksamiseksi pitäisi saada valtion maksutunniste, eikä sakkoa koskaan makseta paikan päällä. Älä aja itse taajamien ulkopuolella pimeällä.",
+    "Sansibarilla ennalta varattu auto on helpoin tapa siirtyä Stone Townin ja rantojen välillä. Lentoasemaosiossa mainittu yritys veloittaa USD 20 autolta Malindin lauttaterminaalista Stone Townin hotelliin (10–15 minuuttia) ja USD 45 Stone Townista Nungwiin tai Kendwaan (75–100 minuuttia) tai Pajeen tai Jambianiin (60–85 minuuttia). Sen tuk-tukit maksavat saman ja kulkevat vain päivänvalossa. Jos ajat saarella itse, autovuokraamo järjestää edellä mainitun paikallisen luvan. Käytä kaupungissa hotellin tilaamaa taksia tai rekisteröityä taksia, jossa on valkoinen kilpi ja väriraita, ja sovi hinta ensin. Mantereella voit käyttää luotettavaa kyytisovellusta. Tarkista, että auton kilpi vastaa sovelluksen tietoja. Sovellukset eivät toimi Sansibarilla. Paikallisbussit eli dala dalat ovat täynnä työmatkalaisia. Boda boda -moottoripyörätaksit ja bajaji-kolmipyörät pujottelevat samoilla kaduilla. Kaikilla kolmella on heikko turvallisuushistoria ja harvoin asianmukainen vakuutus, joten jätä ne väliin. [Terveys- ja turvallisuusoppaamme](tanzania/health-and-safety-tanzania) käsittelee takseihin ja pankkiautomaatteihin liittyvää rikollisuutta."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mille lentoasemalle lennän safarille?",
+   "a": "Kilimanjaron kansainväliselle lentoasemalle (JRO), jossa matkanjärjestäjät ovat kansainvälisiä lentoja vastassa. Arushan lentoasemalta (ARK) pienkoneet lentävät Sansibarille ja puistojen kiitoteille."
+  },
+  {
+   "q": "Kuinka kauan lento Arushasta Sansibarille kestää?",
+   "a": "Noin 1 tunnin 15 minuuttia Flightlinkin suorilla ATR 72 -lennoilla. Flightlink julkaisee 28. helmikuuta 2027 asti vain menopaluuhinnan USD 319 henkilöltä ja hinnoittelee yhdensuuntaiset paikat varausjärjestelmässään. Budjetoi yksisuuntaiseen lentoon enintään meno-paluun hinta. Maaliskuusta 2027 alkaen yhdensuuntaiset paikat maksavat alkaen USD 175 maaliskuusta toukokuuhun ja USD 215 muina kuukausina."
+  },
+  {
+   "q": "Paljonko lautta Dar es Salaamista Sansibarille maksaa?",
+   "a": "Azam Marine veloittaa ulkomailla asuvilta aikuisilta yhdensuuntaisesti USD 35 Economy-luokassa, USD 40 Business-luokassa, USD 60 VIP-luokassa ja USD 100 Royal-luokassa. ZanFast Ferries aloittaa samasta USD 35:stä. ZanFastin aikataulussa useimmat matkat Stone Towniin kestävät 1 tunnin 20 minuuttia – 1 tunnin 30 minuuttia."
+  },
+  {
+   "q": "Mitä matkatavaroita voin ottaa Serengetin lennolle?",
+   "a": "Flightlinkin safarilennolla yksi pehmeä laukku, yhteensä 20 kg käsimatkatavaroineen. Coastalilla 15 kg yhteensä. Kovakuorisia tai vedettäviä laukkuja ei hyväksytä. Flightlinkin Arushan ja Sansibarin lennolla sallitaan enemmän: 20 kg ruumaan ja 5 kg:n pyörätön käsimatkatavara."
+  },
+  {
+   "q": "Pääsenkö junalla Serengetiin tai Sansibarille?",
+   "a": "Et. SGR-juna kulkee Dar es Salaamista sisämaahan Morogoron kautta Dodomaan eikä sillä pääse pohjoisen puistoihin tai Sansibarille. Lennä tai kulje maanteitse kumpaankin."
+  },
+  {
+   "q": "Kuinka kauan Arushasta Serengetiin kestää?",
+   "a": "Maanteitse Seroneraan on noin 306 km ja eläimiä katsellen kuluu koko päivä. Flightlinkin suorat lennot kestävät tunnin ja lähtevät Arushasta kello 07:00, 10:00 ja 13:00."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Flightlink · Kotimaan ja alueelliset aikataulut ja hinnat, 15. heinäkuuta 2026 – 28. helmikuuta 2027",
+   "supports": "Lähtö- ja saapumisajat ja suorien lentojen kestot Arushan, Kilimanjaron, Dar es Salaamin, Sansibarin ja Nairobin välillä (Nairobin Wilsonista Arushaan 10:30–11:30 Cessna Caravanilla, Arushasta Nairobin Wilsoniin 17:00, Nairobin JKIA:lta Kilimanjarolle suoraan 11:30–12:15, Kilimanjarolta JKIA:lle suoraan 10:00–10:45, JKIA:lta Sansibarille suoraan 19:00–20:30, Sansibarilta JKIA:lle suoraan 17:00–18:30, Dar es Salaamista Arushaan suoraan 08:00 ja 13:00, Arushasta Dar es Salaamiin Sansibarin kautta). Menopaluu­hinnat USD veroineen (Arusha–Sansibar 319, suorat lähdöt 10:00, 13:00, 15:00 ja 17:00 ja saapuminen 1 h 15 min myöhemmin sekä lähtö 18:30 ja saapuminen 20:15. Kilimanjaro–Sansibar 292, Sansibar–Kilimanjaro 294, Dar es Salaam–Arusha 292, Dar es Salaam–Sansibar 60, Nairobi Wilson–Arusha 413, JKIA–Kilimanjaro ja Kilimanjaro–JKIA 413, JKIA–Sansibar 454 ja Sansibar–JKIA 439). Yhdensuuntaiset hinnat vaihtelevat ja selviävät varausjärjestelmästä. Hintoihin sisältyvät verot ja polttoainelisä. 2–11-vuotiaat 90 %, alle kaksivuotiaat 10 %. Voimassa 15. heinäkuuta 2026 – 28. helmikuuta 2027. Matkatavarasäännöt: yksi 20 kg:n ruumalaukku kotimaan lennoilla ja 23 kg Nairobin JKIA:lta ja sinne, yksi 5 kg:n pyörätön käsimatkatavara, USD 5 ruuman ylipainokilolta tilan salliessa. Käsimatkatavaroissa ylipainoa ei sallita."
+  },
+  {
+   "label": "Flightlink · Safarilentojen aikataulut ja hinnat, 15. heinäkuuta 2026 – 28. helmikuuta 2027",
+   "supports": "Yhdensuuntaiset nettohinnat veroineen ja polttoainelisineen: Arushasta Seroneraan USD 120, Seronerasta Arushaan USD 210, Seronerasta Sansibarille USD 395, Arushasta Manyarajärvelle/Ngorongoroon USD 120, Manyarajärveltä/Ngorongorosta Arushaan USD 160, Arushasta Kogatendeen ja Serengetin muille kiitoteille USD 120, Kogatendesta ja Serengetin muilta kiitoteiltä Arushaan USD 295. Muut Serengetin kiitotiet ovat Grumeti, Kogatende, Fort Ikoma, Ndutu, Sasakwa ja Lobo. Manyarajärvi ja Ngorongoro ovat yksi kohde (Manyarajärvi/Ngorongoro). 2–11-vuotiaiden hinta 90 %. Voimassa 28. helmikuuta 2027 asti. Pehmeän laukun yhteispaino 20 kg, lisäpaino varattava 48 tuntia etukäteen. Lähtöselvityksen määräajat 60 minuuttia Arushassa ja 45 minuuttia Manyarajärven ja Ngorongoron sekä Serengetin kiitoteillä."
+  },
+  {
+   "label": "Flightlink · Lentoaikataulut, 15. heinäkuuta 2026 – 28. helmikuuta 2027",
+   "supports": "Voimassa 15. heinäkuuta 2026 – 28. helmikuuta 2027. Arusha–Seronera suoraan kello 07:00, 10:00 ja 13:00, saapuminen 08:00, 11:00 ja 14:00. Arushasta muualle Serengetiin Serengetin kautta kello 07:00, 10:00 ja 14:00. Arushasta Manyarajärvelle/Ngorongoroon suoraan kello 07:00, 10:30 ja 14:00, saapuminen 07:25, 10:55 ja 14:25. Manyarajärveltä/Ngorongorosta Arushaan suoraan kello 13:00 ja 16:30, saapuminen 13:25 ja 16:55. Seronerasta Arushaan suoraan kello 08:30, 11:30 ja 14:30, saapuminen 09:30, 12:30 ja 15:30. Seronerasta Sansibarille Arushan kautta kello 08:30, 11:30 ja 14:30, saapuminen 11:15, 14:15 ja 18:15. Suorat Dar es Salaamista Arushaan 08:00–09:15 ja 13:00–14:15."
+  },
+  {
+   "label": "Air Tanzania · Etusivu, kohteet",
+   "supports": "Air Tanzanian kotimaan kohteisiin kuuluvat Sansibar, Arusha ja Kilimanjaro."
+  },
+  {
+   "label": "Coastal Aviation · Käyttöehdot",
+   "supports": "Matkatavaroita saa olla yhteensä 15 kg käsimatkatavarat ja kamerat mukaan lukien. Coastal päättää ylipainon hyväksymisestä tapauskohtaisesti. Lähtöselvitys sulkeutuu 40 minuuttia ennen lähtöä suurilla lentoasemilla ja 20 minuuttia ennen erämaakiitoteillä. Peruutusehdoissa maksu on 50 %, kun matkaan on yli 28 päivää (kansallispuistoissa 100 %), ja 100 %, kun aikaa on alle 28 päivää tai matkustaja ei saavu. Loput 50 % saa matkakuponkina kuuden kuukauden kuluessa alkuperäisestä matkapäivästä käytettäväksi. Rahapalautuksia ei makseta."
+  },
+  {
+   "label": "Coastal Aviation · Verot ja hinnat",
+   "supports": "Lentoaseman palvelu- ja turvallisuusvero USD 15 henkilöltä valtion kiitoteiltä ja USD 5 yksityisiltä ja erämaakiitoteiltä. Yksityisillä kiitoteillä voi olla lisämaksuja."
+  },
+  {
+   "label": "Coastal Aviation · Kohteet",
+   "supports": "Coastalin kohteisiin kuuluvat Serengeti, Ngorongoro, Manyarajärvi, Tarangire, Selous, Ruaha, Mafiasaari ja Pembasaari. Hinnat ilmoitetaan varatessa."
+  },
+  {
+   "label": "Coastal Aviation · Arusha",
+   "supports": "Coastalin reittilennot Arushasta Serengetiin kello 07:45 (saapuminen 08:55) ja 10:15 (saapuminen 12:15) sekä Serengetistä Arushaan kello 10:45 (saapuminen 11:45)."
+  },
+  {
+   "label": "Coastal Aviation · Serengeti",
+   "supports": "Coastalin reittilennot Serengetiin ja sieltä: Kilimanjarolta Serengetiin kello 10:50 ja 14:30, Sansibarilta Serengetiin kello 08:00 (saapuminen 10:50) ja Serengetistä Sansibarille kello 11:00 (saapuminen 12:50)."
+  },
+  {
+   "label": "Azam Marine · Hinnat",
+   "supports": "Ulkomailla asuvien aikuisten ja lasten yhdensuuntaiset hinnat luokittain (Economy USD 35, Business USD 40, VIP USD 60, Royal USD 100. Lapselta Economy USD 30 ja muissa luokissa aikuisen hinta). Lapsihinnat 5–11-vuotiaille, aikuisten hinnat 12-vuotiaasta. Alle 5-vuotiaille ei varata lippua. Matkatavaraa sallitaan 25 kg henkilöltä, ylimääräinen matkatavara maksaa."
+  },
+  {
+   "label": "Azam Marine · Yleiset varausehdot",
+   "supports": "Ilmoittaudu lauttaterminaalissa vähintään tunti ennen lähtöä. Lippu ja passi tarkistetaan noustessa, ja matkatavarat tarkastetaan. Myöhästyneestä laivaan noususta tai lähtöselvityksestä ei hyvitetä. Jos vuoroa ei voida ajaa ajallaan, voit valita täyden hyvityksen tai paikan seuraavalta vapaalta lautalta 24 tunnin kuluessa."
+  },
+  {
+   "label": "Kite Centre Zanzibar · Leijalautailu Pajessa",
+   "supports": "Leijalautailukoulun tuulikausi: Kusi puhaltaa kaakosta kesäkuusta lokakuuhun."
+  },
+  {
+   "label": "Azam Marine · Uutiset, matkavinkit",
+   "supports": "Ulkomaiset matkustajat maksavat Yhdysvaltain dollareilla. Englannin punnat ja eurot hyväksytään myös. Osta liput Azamin toimistosta tai sen hyväksymältä edustajalta, älä kadulla edustajaksi tekeytyvältä kaupustelijalta."
+  },
+  {
+   "label": "OpenStreetMap · Dar es Salaamin ja Sansibarin lauttareitti",
+   "supports": "Azamin lauttareitti Dar es Salaamin Sokoine Driven lauttaterminaalista Mizingani Roadille Sansibarin Malindiin, Stone Towniin. Karttamatka on noin 80 km."
+  },
+  {
+   "label": "Britannian ulkoministeriö (FCDO) · Tansanian matkustusohje, turvallisuus",
+   "supports": "Sadekaudet ovat yleensä maaliskuun lopusta toukokuuhun ja lokakuusta joulukuun puoliväliin. Pituus vaihtelee. Tämän oppaan kuvaus kahdesta sadekaudesta noudattaa matkustusajankohdan opasta. Puistotiet voivat olla vaarallisia tai ajokelvottomia rankkasateiden jälkeen. 4-veto, yöajon välttäminen taajamien ulkopuolella, Britannian ajokortin 6 kuukauden voimassaolo, Sansibarin ajolupa, tienvarsipalvelua ei ole ja harvat polttoaineasemat. Poliisin tarkastuspisteet ja valtion maksutunnus, taksit hotellin tai matkanjärjestäjän kautta, dala dalat, boda bodat ja bajajit."
+  },
+  {
+   "label": "Kanadan hallitus · Tansanian matkustusohje",
+   "supports": "Vasemmanpuoleinen liikenne ja kansainvälinen ajokortti. Kyytisovelluksia on saatavilla: käytä luotettavaa sovellusta, älä jaa kyytiä ja tarkista, että rekisterikilpi vastaa sovelluksen tietoja. Säännöllinen ja luotettava sähköjunayhteys Dar es Salaamista Morogoroon. Kaukobussit ovat yleensä turvallisempia kuin dala dala -bussit. Käytä vain hyvämaineisia lauttayhtiöitä. Satamissa on suostuttelevia lipunmyyjiä. Vältä vesiliikennettä huonolla säällä. Älä pysäytä taksia kadulla ja sovi hinta etukäteen. Dala dala -bussit ovat ylikuormitettuja ja turvattomia. Moottoripyörätaksit ja kolmipyöräiset taksit joutuvat usein onnettomuuksiin."
+  },
+  {
+   "label": "Ranskan ulkoministeriö · Tansanian matkustusohje, turvallisuus",
+   "supports": "Ei Uberin kaltaisia palveluita Sansibarilla. Virallisissa takseissa on valkoinen rekisterikilpi. Ole erityisen varovainen Arushan ja Nairobin tiellä heikon liikenneturvallisuuden vuoksi. Vältä yöajoa taajamien ulkopuolella."
+  },
+  {
+   "label": "Riverside Transfers · Bussin aikataulu ja hinnat",
+   "supports": "Tämän yrityksen bussit Nairobista Arushaan kello 08:00 (saapuminen 13:40) ja 14:00 (saapuminen 19:30), matka-aika 5½–6 tuntia, nouto hotellilta, paikka yhteen suuntaan alkaen GBP 28 (noin USD 37). Samat bussit kulkevat Arushasta (Kabila Junction, 14:00) Moshiin (YMCA, 16:30) ja Moshista (06:00) Arushaan (07:30). Hinta annetaan, kun reitti ja ajankohta valitaan."
+  },
+  {
+   "label": "Saksan ulkoministeriö · Tansanian matkustus- ja turvallisuusohjeet",
+   "supports": "Rekisteröidyissä takseissa on valkoinen kilpi ja vihreä, keltainen tai sininen raita. Kuljettajat ovat vastassa Dar es Salaamin lentoaseman terminaalin sisällä. Älä ota taksia lentoasema-alueen ulkopuolelta ja vältä maantiematkoja pimeällä."
+  },
+  {
+   "label": "Jaynevy Tours · Kilimanjaron lentoasemakuljetukset",
+   "supports": "Tämän arushalaisyrityksen yksityiskuljetus Kilimanjaron lentoasemalta Arushaan hintaan USD 60 henkilöltä suuntaansa."
+  },
+  {
+   "label": "Kilimanjaron kansainvälinen lentoasema · Taksit ja yhteiskuljetukset",
+   "supports": "Yhteiskuljetusbussi terminaalin ulkopuolelta Moshiin tai Arushaan maksaa TZS 10 000 paikalta (noin USD 4 kurssilla TZS 2 681 yhtä USD:tä kohti)."
+  },
+  {
+   "label": "Jaynevy Tours · Tansanian safaripuistojen hinnat 2026 ja 2027",
+   "supports": "Tämän matkanjärjestäjän ilmoittama Ngorongoron suojelualueen maksu vuonna 2026 on USD 70,80 aikuiselta 24 tunnilta, sisältäen 18 %:n arvonlisäveron. Maksu peritään myös ajettaessa Serengetiin alueen läpi."
+  },
+  {
+   "label": "GoZanzibar Transfers · Reitit ja hinnat",
+   "supports": "Kiinteät hinnat autolta (6–7 matkustajaa), käteinen hyväksytään saapuessa: USD 20 lentoasemalta Stone Towniin (15–20 minuuttia) ja Malindin lauttaterminaalista Stone Townin hotelleihin (10–15 minuuttia). USD 45 lentoasemalta Pajeen (50–65 minuuttia), Jambianiin ja Kendwaan (55–70 minuuttia) ja Nungwiin (60–75 minuuttia). USD 45 Stone Townista Nungwiin tai Kendwaan (75–100 minuuttia) ja Pajeen tai Jambianiin (60–85 minuuttia). Tuk-tukit ovat samanhintaisia ja ajavat vain päivänvalossa. Lähde kattaa vain tämän yrityksen hinnat ja ajat."
+  },
+  {
+   "label": "OpenStreetMap-reitti · JRO–Arusha",
+   "supports": "Noin 56 km maanteitse, ajomatka kestää noin 1 tunnin."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Arushan keskustasta lentoasemalle",
+   "supports": "Arushan keskustasta Arushan lentoasemalle (ARK) on noin 8 km maanteitse."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Arushasta Seroneran lentokentälle",
+   "supports": "Maanteitse noin 306 km ja ajomatka noin 7 tuntia."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Nairobista Arushaan",
+   "supports": "Maanteitse noin 272 km Nairobin ja Namangan tiellä, rajan yli Namangassa."
+  },
+  {
+   "label": "Tansanian kansallispuistot (TANAPA), yleisesite (2020): Manyarajärvi",
+   "supports": "Manyarajärven kansallispuisto sijaitsee hautavajoaman jyrkän länsiseinämän juurella suoraan Arushan ja Ngorongoron reitin varrella."
+  },
+  {
+   "label": "Ngorongoron suojelualueviranomainen (NCAA), kraatterit ja eläimistö",
+   "supports": "Kraatterin reunan sademetsät ja Ngorongoron alueen ylänkömetsät."
+  },
+  {
+   "label": "Zanzibar Insurance Corporation (ZIC) · Tiedote pakollisesta maahantulovakuutuksesta, 7. lokakuuta 2026",
+   "supports": "Toista vakuutusta ei tarvita, vaikka reitillä olisi sekä Sansibar että manner. Pidä vakuutustodistus tai QR-koodi mukana, jotta voit näyttää sen Sansibarin ja mantereen välisellä matkalla."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Arushasta Dar es Salaamiin",
+   "supports": "Arushasta Dar es Salaamin keskustaan on noin 628 km maanteitse."
+  },
+  {
+   "label": "Flightlink · Yleiset kuljetusehdot (voimassa 1. tammikuuta 2027 – 31. toukokuuta 2028)",
+   "supports": "Omasta peruutuksesta hyvitys 12 kuukautta voimassa olevana matkakuponkina, ei rahapalautusta. Pidätys USD 50 yli 14 päivää ennen lähtöä, 25 % (vähintään USD 50), kun aikaa on 14–7 päivää, 50 % (vähintään USD 100), kun aikaa on 7–3 päivää, ja 100 %, kun aikaa on alle 72 tuntia tai matkustaja ei saavu."
+  },
+  {
+   "label": "Sansibarin lentoasemaviranomainen",
+   "supports": "Abeid Amani Karumen kansainväliseltä lentoasemalta on lentoja Itä-Afrikkaan, Eurooppaan ja Lähi-itään."
+  },
+  {
+   "label": "OpenStreetMap-reitti · Arushasta Moshiin",
+   "supports": "Arushan keskustasta Moshin keskustaan on noin 80 km maanteitse."
+  },
+  {
+   "label": "Ngorongoron suojelualueviranomainen (NCAA), saapuminen",
+   "supports": "Arushasta Lodoaren sisäänkäynnille on 160 km päällystettyä tietä. Matka kestää noin kaksi tuntia."
+  },
+  {
+   "label": "National Geographic · Ensimmäisen Serengetin kansallispuistovierailun suunnittelu",
+   "supports": "Seronera on vilkkain kiitotie ja puiston keskellä. Pohjoisen Kogatende on Mara-joen ylitysten tukikohta."
+  },
+  {
+   "label": "NASA Earth Observatory · Serengetin kierros",
+   "supports": "Ndutu on Ngorongoron suojelualueen pohjoisosassa ja Serengetin tasankojen eteläkärjessä. Useimmat gnuut ovat siellä joulukuusta maaliskuuhun ja poikivat joka helmikuu."
+  },
+  {
+   "label": "Tansanian kansallispuistot (TANAPA), pohjoisen vyöhykkeen kansallispuistojen pikaopas (lokakuu 2024, PDF)",
+   "supports": "Etäisyydet Arushasta: Manyarajärvi 115 km ja Tarangire 121 km."
+  },
+  {
+   "label": "Flightlink · Lentoaikataulut ja hinnat, maaliskuu 2027 – toukokuu 2028 (versio 1,1, 30. lokakuuta 2026)",
+   "supports": "Yhdensuuntaisten lippujen alkaen-hinnat sesonkina (kesäkuusta helmikuuhun) ja hiljaisella kaudella (maaliskuusta toukokuuhun) sekä ympärivuotiset menopaluuhinnat. Arushasta Sansibarille suoraan kello 10:00, 12:00, 13:00, 15:00, 17:00 ja 18:45, kesto 1 h 10 min, alkaen USD 215 ja USD 175 yhteen suuntaan, USD 300 meno-paluu. Sansibarilta Arushaan kello 08:00:n, 10:00:n ja 11:00:n lennoilla alkaen USD 100 (hiljaisella kaudella USD 75) ja kello 15:00:n ja 17:00:n lennoilla USD 50. Dar es Salaamista Sansibarille alkaen USD 50 ja USD 40. Arushasta Seroneraan alkaen USD 125 ja USD 100. Seronerasta Arushaan alkaen USD 200 ja USD 165. Seronerasta Sansibarille Arushan kautta alkaen USD 400 ja USD 325."
+  },
+  {
+   "label": "ZanFast Ferries · Alusluokat ja hinnat",
+   "supports": "Ulkomailla asuvien yhdensuuntaiset hinnat Dar es Salaamista Sansibarille: Silver USD 35 aikuiselta ja USD 30 lapselta, Gold USD 50, Platinum USD 70. Sansibarilta Pembaan Silver USD 50 aikuiselta."
+  },
+  {
+   "label": "ZanFast Ferries · Verkkovaraus, lauttavuorot 15.–22. joulukuuta 2026",
+   "supports": "Dar es Salaamista Sansibarille 15. ja 22. joulukuuta 2026 kello 07:00 (saapuminen 08:20), 12:00 (13:20), 14:15 (15:45) ja 16:30. Lisälähtö kello 09:30 (10:50) perjantaina 18., lauantaina 19. ja sunnuntaina 20. joulukuuta. Sansibarilta Dar es Salaamiin kello 07:00, 12:00, 14:15 ja 16:30. Lasten hinnat 2–11-vuotiaille. Silver USD 35 aikuiselta ja USD 30 lapselta, Gold USD 50 ja Platinum USD 70."
+  },
+  {
+   "label": "Shabiby Line · Bussivaraus",
+   "supports": "Tämän kaukobussiyhtiön reitti Dar es Salaamista Arushaan ja lippujen verkkomyynti."
+  },
+  {
+   "label": "Tanzania Railways Corporation · SGR-lippujen verkkomyynti",
+   "supports": "Tanzania Railwaysin SGR-junalippujen verkkokauppa."
+  },
+  {
+   "label": "Tansanian keskuspankki · Valuuttakurssit",
+   "supports": "USD-kurssi 1. joulukuuta 2026: osto 2 667,7129, myynti 2 694,39 ja keskikurssi 2 681,0514 TZS."
+  },
+  {
+   "label": "Tansanian kansallispuistot (TANAPA), Manyarajärven kansallispuiston esite (2025)",
+   "supports": "Saapuminen: maanteitse Arushasta Mto wa Mbun kylään on 115 km eli 2 tuntia ajoa Makuyunin, Ngorongoron ja Serengetin tietä. Lentäen hautavajoaman jyrkänteen yläreunalle Manyarajärven lentoasemalle."
+  },
+  {
+   "label": "Daily News (Tansania) · TRC julkaisee uuden SGR-aikataulun Dar es Salaamin ja Dodoman reitille",
+   "supports": "SGR-matkustajajunat kulkevat Dar es Salaamista Morogoron kautta Dodomaan."
+  }
+ ],
+ "airport": {
+  "name": "Kilimanjaron kansainvälinen lentoasema",
+  "onward": "Matkanjärjestäjät noutavat matkailijat lentoasemalta ja ajavat Arushaan."
+ },
+ "photos": {
+  "transport-tanzania-1": {
+   "alt": "Kilimanjaron kansainvälisen lentoaseman terminaalirakennus kukkapenkkien takana",
+   "caption": "Kilimanjaron kansainvälisen lentoaseman (JRO) terminaali, pohjoisen safarikierroksen tavallinen saapumispaikka."
+  },
+  "transport-tanzania-2": {
+   "alt": "Safariajoneuvoja pienkoneen vieressä Seroneran kiitotiellä",
+   "caption": "Safariajoneuvot vastassa pienkonetta Serengetin Seronerassa, jonne pääsee vain pienkoneella tai pitkää maantiereittiä."
+  },
+  "transport-tanzania-6": {
+   "alt": "Cessna 208 Caravan pysäköitynä Arushan lentoaseman asematasolle terminaalirakennusten viereen",
+   "caption": "Cessna 208 Caravan Arushan lentoaseman asematasolla. Sieltä lähtevät pienkoneet puistojen kiitoteille ja Sansibarille."
+  },
+  "transport-tanzania-4": {
+   "alt": "Lauttoja ja veneitä Sansibarin vanhankaupungin satamassa",
+   "caption": "Sansibarin vanhankaupungin lauttaterminaalin satama, jonka kautta useimmat Dar es Salaamissa laivaan nousseet saapuvat."
+  },
+  "transport-tanzania-5": {
+   "alt": "Sansibarille liikennöivä matkustajalautta Dar es Salaamin satamassa",
+   "caption": "Matkustajalautta Dar es Salaamin laiturissa Sansibarin merireitillä."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)"
+ }
+}

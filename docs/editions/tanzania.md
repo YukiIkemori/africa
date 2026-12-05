@@ -8,6 +8,379 @@ acceptance PR; all its commits are included). All 21 guides `review.status: publ
 dates 2026-12-05 (approved by Yuki on the decision card, 5 December). The country stays `hidden`. Translations start
 from the merged commit.
 
+### Translations applied, independent precheck did not pass (2026-12-05)
+
+- The branch `codex/tanzania-translation` starts at fetched `origin/main`
+  `7c0be59fa4e8fa9315591c13b1e266b985d3b853` (merge of English acceptance PR #31).
+- Draft PR [#33](https://github.com/YukiIkemori/africa/pull/33) targets `main`.
+- The scope covers 21 guides and the country hub for each of de, fr, it, es, sv, nl, da, no, fi, pl, pt, cs,
+  hu and ro. Stable-ID extraction yielded 4,006 records per language (22 files). The branch is for
+  one draft pull request targeting `main`.
+- Resume from this branch and the saved language-specific ID maps under
+  `.work/translations/tanzania/`. Inspect the existing maps and overlays before extracting again.
+  A language is complete after all 22 files are present and its structural check, local number
+  check and QA are recorded below. Keep guide overlays at `translated`.
+- The precheck is blocked at the residual-sample gate. German's second sample after the full
+  repeat review found 14 erroneous rows, 11 booking-critical, against limits of 5 and 1.
+  The fixes identified in the sample are recorded in this branch. The precheck procedure calls for
+  stopping after this resample. Keep PR #33 in draft and treat this checkpoint as a translation
+  work product that still requires quality review.
+- Resume from the verification table below. In German, carry forward the failed second-sample
+  patterns into the next independent review. In Spanish, Polish and Romanian, finish their
+  second full checks before sampling again. In Czech, finish the first review, then sample. Meet
+  the same first-review and sampling requirements for French, Italian, Swedish, Dutch, Danish,
+  Norwegian Bokmål, Finnish, European Portuguese and Hungarian.
+- The English `tanzania-trip-cost.json` has no `keywords` field. Because the translation check
+  requires at least three keywords, supply three localized search phrases based on the guide
+  through the overlay's existing `tanzania-trip-cost.json#keywords` array slot in the stable-ID
+  application. The 4,006 source-record count excludes these overlay-only search phrases.
+
+Local checkpoint (2026-12-05 16:02 UTC). The table covers 115 checked guide overlays in the translation workspace.
+All 14 hubs have all 17 slots and descriptions of at most 170 characters. The repository's automated
+article checks cover the indicated guide count. Full-language checks and independent precheck are pending.
+
+| Language | Guides applied | ERROR | WARNING | QA short / register candidates / other-language |
+|---|---:|---:|---:|---|
+| de | 17/21 | 0 | 0 | 0/0/0 |
+| fr | 16/21 | 0 | 8 | 0/0/0 |
+| it | 15/21 | 0 | 96 | 0/0/0 |
+| es | 17/21 | 0 | 97 | 0/35/0 |
+| sv | 18/21 | 0 | 3 | 0/0/0 |
+| nl | 17/21 | 0 | 0 | 0/0/0 |
+| da | 15/21 | 0 | 3 | 0/72/0 |
+| no, fi, pl, pt, cs, hu, ro | 0/21 each | — | — | Hub translated, guide checks pending |
+
+- Warnings reviewed at this checkpoint include numeral detection of `IV` inside `IVA` and the
+  localized forms of centuries, explicit years on both date-range endpoints, and the proper noun
+  `The Z Hotel`. Danish semantic warnings cover exclusion of park entry from the balloon fare
+  (`safari-tanzania.json#sections[0].paragraphs[1]`), admission to the national park alone
+  (`tanzania-trip-cost.json#sections[3].paragraphs[4]`), and less tidal recession
+  (`tanzania-trip-cost.json#sources[16].supports`). Each of those meanings is present.
+  The Spanish and Danish register candidates were checked against the prescribed register. QA found
+  zero cross-language duplicates in the available overlays.
+- Source comparison sampled the seven guide languages for yellow fever age and transit, insurance
+  by first entry point, malaria altitude and geographic scope, the published return fare used as
+  a ceiling for a one-way fare, and the Kilimanjaro costs per person and for two.
+
+#### Completed language deliveries
+
+Initial checks are recorded below. Independent fixes are tracked separately.
+
+The original stable IDs, complete guide sets and hub descriptions were checked against the English
+baseline. All 14 languages are on the draft branch: 294 guides have status `translated`, plus 14
+country hubs. The isolated build generated and validated 524 pages with no errors or warnings.
+No Tanzania page was indexable. The tools test suite ran 344 tests with one skip and no failures.
+
+| Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number candidates |
+|---|---|---:|---:|---:|---:|---|---:|
+| sv | 21 + hub | 4,006 | 144 | 0 | 38 | 0/0/0/0 | 0 |
+| es | 21 + hub | 4,006 | 161 | 0 | 145 | 0/49/0/0 | 0 |
+| nl | 21 + hub | 4,006 | 162 | 0 | 0 | 0/0/0/0 | 0 |
+| fr | 21 + hub | 4,006 | 164 | 0 | 12 | 0/0/0/0 | 0 |
+| de | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
+| it | 21 + hub | 4,006 | 163 | 0 | 145 | 0/0/0/0 | 0 |
+| da | 21 + hub | 4,006 | 142 | 0 | 6 | 0/113/0/0 | 0 |
+| pt | 21 + hub | 4,006 | 168 | 0 | 147 | 0/0/4/0 | 0 |
+| no | 21 + hub | 4,006 | 148 | 0 | 73 | 0/0/0/0 | 4 |
+| fi | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
+| ro | 21 + hub | 4,006 | 170 | 0 | 44 | 0/13/2/0 | 0 |
+| pl | 21 + hub | 4,006 | 147 | 0 | 11 | 0/0/0/0 | 0 |
+| cs | 21 + hub | 4,006 | 163 | 0 | 4 | 0/0/1/0 | 0 |
+| hu | 21 + hub | 4,006 | 152 | 0 | 11 | 0/521/0/0 | 0 |
+
+- **sv (2026-12-05).** 37 warnings reflect the existing year repeated on both date-range endpoints,
+  and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
+  overlay has the three localized search phrases described above.
+- **es (2026-12-05).** Warnings are 136 IVA numeral matches, four XIX, two XX, two VIH and one match in the official name The Z Hotel. The 49 register candidates were checked against the tú form. Meanings were verified in context.
+- **nl (2026-12-05).** Numbers and QA completed with zero errors, warnings or register candidates. The hub and all 21 guides were checked for the hard translation points.
+- **fr (2026-12-05).** Warnings are five repeated years, four numeral matches in XIXe, two numeral matches in VIH, and one match in the official hotel name The Z Hotel.
+- **de (2026-12-05).** The only warning is a check on the official name The Z Hotel in the lodging table. Numbers and QA scans found no pending changes.
+- **it (2026-12-05).** Warnings are 133 standalone IVA numeral matches, three combined IVA and repeated year, three repeated year alone, four XIX, one match in the official name The Z Hotel, and one visa-table exclusion retained as salvo.
+- **da (2026-12-05).** Six warnings cover three retained limitations (balloon fee exclusion, national-park-only admission, smaller tidal recession), two repeated 2027 years at date-range endpoints, and the official name The Z Hotel. The 113 register candidates are Danish prepositions or I alt, with du used for address.
+- **pt (2026-12-05).** 147 warnings cover Roman numerals detected in IVA and VIH, the Roman form XIX, repeated years on localized date ranges, the official name The Z Hotel, and the festival venue still unannounced. Four language candidates are correctly written in European Portuguese (tariff tables in Kilimanjaro and transport, money sources[9].supports, and ten-day itinerary sources[32].supports).
+- **no (2026-12-05).** Seventy warnings are repeated source years on localized date ranges, two are the Norwegian century expression 1800-tallet, and one is the official name The Z Hotel. The four number candidates are verified Flightlink version 1.1 identifiers, which retain the decimal point in transport sources[38].label, best-time sources[25].label, safari sources[13].label and Serengeti sources[46].label.
+- **fi (2026-12-05).** The sole warning concerns the official property name The Z Hotel repeated in the accommodation table. The numbers and QA scans returned zero candidates.
+- **ro (2026-12-05).** The 44 warnings cover 22 repeated years, 18 retained limitations or negations, two nineteenth-century Roman numerals, one parsed zero from localized clock formatting, and The Z Hotel. The 13 register candidates are third-person verbs or a noun. The two language candidates in Zanzibar beaches are Romanian descriptions of tides (hotelBases[0].note and sources[11].supports).
+- **pl (2026-12-05).** Two Ngorongoro warnings are Polish 1990s decade formatting, two in the ten-day itinerary and seven in Stone Town are nineteenth-century and decade notation. The source years and decades are retained. Cross-language review clarified one-way versus return fares in transport and each-way airport fares in the festival answer.
+- **cs (2026-12-05).** Four warnings cover the quoted English article title No Revolution Day parade in 2023, two Czech 1990s decade/century matches, and the official name The Z Hotel. The single other-language candidate is a Czech Flightlink source note in solo-female-travel-tanzania sources[20].supports.
+- **hu (2026-12-05).** WARNING 11: 10 repeated years in paired calendar dates and The Z Hotel proper name. QA short, other-language and duplicate 0, register 521 machine suffix matches assessed with formal Ön/third-person instructions. Numbers 0. Confirmed no kétágyas for double room.
+
+#### Final mechanical checkpoint
+
+The draft contains 14 hubs (142–170 characters in their descriptions)
+and 294 guides with all 4,006 English IDs per language. The language-by-language counts at
+initial delivery are above. All 14 language checks returned ERROR 0. Eleven Polish
+warnings remain, all from localized century and decade notation.
+The subsequent Romanian warning count is 42. Its six language
+candidates are valid Romanian and include four lodging notes and two beach passages. Czech has
+four warnings. They come from the English source title “No Revolution Day parade in 2023”,
+an official hotel name and two translated safety prohibitions. Danish register candidates decreased
+to 112. All short candidates remain zero. Norwegian has four verified version identifiers, each
+retained as 1.1.
+
+The four fidelity groups use the same guide sets for each language. Group 1 covers Arusha,
+entry, first trip, seven days and accommodation. Group 2 covers best time, food, money,
+Ngorongoro, Serengeti and transport. Group 3 covers the hub, health, Kilimanjaro, solo travel,
+trip cost and Tarangire/Lake Manyara. Group 4 covers festivals, safari, ten days, Zanzibar beaches
+and Stone Town.
+
+#### Independent translation precheck
+
+These figures describe an independent precheck of the translated overlays. Each group has an
+independent editor who did not translate its strings. Sample counts use the residual review
+threshold of five real errors and one booking-critical error per 150 strings.
+
+| Language | Groups read | Stable IDs checked | Real fixes | Booking-critical fixes | Second pass (groups, IDs, fixes / critical) | Residual sample |
+|---|---:|---:|---:|---:|---|---|
+| de | 4/4 | 4,006/4,006 | 224 | 77 | 4/4, 4,006, 185 / 81 | 17/150 real, 9 critical (seed 29365, fail); 14/150 real, 11 critical (seed 88647, fail) |
+| fr | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| it | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| es | 4/4 | 4,006/4,006 | 246 | 101 | 1/4, 1,012, 125 / 66 | 18/150 real, 12 critical (seed 61943, fail) |
+| sv | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| nl | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| da | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| no | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| fi | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| pl | 4/4 | 4,006/4,006 | 306 | 114 | 1/4, 1,012, 107 / 21 | 28/150 real, 13 critical (seed 71084, fail) |
+| pt | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| cs | 2/4 | 2,062/4,006 | 209 | 88 | — | Pending |
+| hu | 0/4 | 0/4,006 | 0 | 0 | — | Pending |
+| ro | 4/4 | 4,006/4,006 | 423 | 183 | 1/4, 1,012, 55 / 26 | 39/150 real, 18 critical (seed 45837, fail) |
+
+#### Cross-language corrections
+
+The cross-language check covered the requested booking, currency, safety and entry themes using
+paired English and all 14 localized values. Remaining cross-check work includes carrying findings
+from each subsequent fidelity group into the other languages and verifying airport, park,
+harbour, operator and law names across every guide.
+
+- Across the safari, trip-cost, and solo-travel guides, corrected the advertised price wording,
+  accommodation-sharing eligibility, and rooms booked for a single traveller's private use.
+  In the Serengeti guide, made both departures from the Serengeti explicit in the Coastal timetable
+  for the 10:45 to Arusha and 11:00 to Zanzibar, following the timetable source.
+- The QA duplicate scan flags shared official airport names and a place-name list that is naturally
+  identical in Italian and Portuguese. These matches were checked against the relevant English
+  slots and do not indicate duplicated translated prose.
+- Norwegian Bokmål, `tanzania-7-days.json#sections[7].paragraphs[1]`: restored the upper bound
+  in “by about 18:00” while retaining the 21:00 or later departure.
+- Danish, `transport-tanzania.json#sections[1].paragraphs[2]`: removed a stray preposition
+  beside the published return fare of USD 319 per person.
+- Romanian, `festivals-and-events-tanzania.json#answer`: kept the general airport-transfer
+  wording. The detailed paragraph still specifies round-trip transfers.
+- German, `first-trip-tanzania.json#sections[6].bullets[6]` and
+  `health-and-safety-tanzania.json#sections[0].paragraphs[3]`: made the scope of government
+  travel advisory areas explicit. In Stone Town `sections[10].paragraphs[0]`, kept the
+  description of the festival without adding a city-wide venue.
+- Spanish and Italian, `health-and-safety-tanzania.json#sections[0].paragraphs[3]`:
+  preserved the FCDO advice's scope for British travellers.
+- Swedish, `first-trip-tanzania.json#sections[6].bullets[6]`: restored the far south-east.
+  Portuguese, `zanzibar-beaches.json#sections[8].paragraphs[0]`: kept the specific wording
+  of burglaries in accommodation.
+- For Arusha park access, the German, Italian, Spanish, Swedish, Dutch, Danish, Polish,
+  Portuguese and Romanian translations place the vehicle-exit wording in the context of
+  walking safaris or other organized activities in `sections[3].paragraphs[4]`.
+- German fee descriptions in the Ngorongoro, best-time, first-trip and seven-day guides specify
+  that the charge applies to each descent into the crater. The Romanian transfer rates in
+  `money-tanzania.json#sources[35].supports` specify the price per direction.
+
+#### English source questions for separate review
+
+- The Serengeti NIC note in `serengeti.json#sources[31].supports` uses “USD 44 per person”, while
+  `sections[12].paragraphs[1]` and the money guide `sources[13].supports` give child-specific rules.
+  Verify the summary against the [NIC policy page](https://www.nicinsurance.co.tz/products/01a19c57-0c4b-72fc-81f4-787deae307d7).
+- The Tanzania hub's `country.json#intro` can be read as placing the Serengeti within a morning's drive;
+  `health-and-safety-tanzania.json#sections[1].paragraphs[1]` gives about seven hours from Arusha to Seronera.
+  Verify the scope of “a morning's drive” against the health guide’s cited road-distance source.
+- The Ngorongoro model `ngorongoro-crater.json#sections[2].paragraphs[7]` uses “USD 890 with its 1%”
+  beside the rounded USD 900 total. Check the published levy basis in the same guide's `sources[19].supports`.
+- The Fumba transfer descriptions in `zanzibar-beaches.json#sections[7].paragraphs[0]`
+  and `sources[30].supports` differ in the direction they explicitly name.
+  Verify exclusion of both directions with the [Safari Blue FAQ](https://www.safariblue.net/faq).
+
+- Hotel guides vary between “Shanti Town” in `where-to-stay-tanzania.json#sections[1].paragraphs[1]` and
+  “Shanty Town” in `kilimanjaro.json#sections[8].paragraphs[0]` and `sources[4].supports`.
+  Verify the neighborhood spelling with [Altezza’s hotel page](https://altezzatravel.com/hotels/brubru-lodge).
+- At Randilen, `tarangire-and-lake-manyara.json#hotelBases[0].hotels[2].rate` and
+  `where-to-stay-tanzania.json#hotelBases[3].hotels[2].rate` quote USD 55 per adult per night.
+  The Nimali Tarangire 2026 rate sheet cited in both guides lists USD 30 per adult per day for
+  conservation and USD 25 per adult per bed-night. Confirm how the combined amount is meant to
+  apply when the numbers of days and nights differ.
+  [Nimali Tarangire 2026 rate sheet](https://stwetuproduction.blob.core.windows.net/azure-blob-resources-wetu-production/Resources/55411/1754921366688rack-rates-2026.pdf)
+- For Zanzibar’s infrastructure tax, `money-tanzania.json#sections[6].paragraphs[0]` states the statutory
+  per-day unit. The worked double-room example in the next paragraph labels the amount for two
+  as a nightly amount. Confirm the intended day count in the worked example.
+  [Zanzibar Revenue Authority](https://www.zanrevenue.org/tax/zrb)
+- The yellow fever guidance in `entry-tanzania.json#sections[5].paragraphs[0]` follows the WHO annex.
+  The France Diplomatie annotation (`sources[6].supports`) in the same guide still includes Rwanda as a risk country.
+  Confirm the attribution and risk-country list at the next English source review.
+  [WHO ITH Annex 1](https://cdn.who.int/media/docs/default-source/travel-and-health/countries-with-risk-of-yellow-fever-transmission.pdf)
+  [France Diplomatie](https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-sante)
+- Under the entry thresholds, `entry-tanzania.json#faqs[3].a` exempts airport connections of up to 12 hours,
+  while the German advisory is summarized as under 12 hours (`sources[4].supports`).
+  `sections[6].paragraphs[0]` gives the USD 2,000 personal baggage exemption and the declaration rule,
+  while the source summary (`sources[18].supports`) adds more than 24 hours outside the partner states.
+  `sections[4].paragraphs[0]` describes the mainland insurance exemption for EAC and SADC travelers,
+  while the ZIC notice uses an undefined eligibility qualifier (`sources[13].supports`).
+  [German travel advisory](https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662)
+  [Tanzania Revenue Authority](https://www.tra.go.tz/page/returning-resident)
+  [ZIC notice](https://zic.co.tz/2026/10/07/public-notice-clarification-on-the-implementation-of-mandatoryinbound-travel-insurance-for-foreign-visitors-enteringzanzibar-and-tanzania-mainland)
+- Confirm the starting date for the six-month passport validity period in `entry-tanzania.json#answer`
+  and `sections[3].paragraphs[0]`. For US visitors, compare the multiple-entry requirement in
+  `sections[2].paragraphs[2]` with the “ordinary” US fee in the Washington embassy note
+  `sources[23].supports`. [UK entry guidance](https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements)
+  [Canada travel advice](https://travel.gc.ca/destinations/tanzania)
+  [Directorate of Immigration circular](https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260910_084204_a50ed70947.pdf)
+  [Tanzania Embassy in Washington](https://www.us.tzembassy.go.tz/services/category/visa-information)
+- For health advice, `health-and-safety-tanzania.json#sections[2].bullets[1]` gives the yellow fever
+  requirement from age one, while the TravelHealthPro annotation says over one (`sources[10].supports`).
+  `sections[5].paragraphs[0]` gives a maximum sleeping-altitude gain of 500 m, while the
+  TravelHealthPro annotation says under 500 m (`sources[21].supports`). The four-to-six-week clinic
+  visit in `sections[3].paragraphs[0]` and the FCDO advice to check vaccines at least eight weeks
+  ahead (`sources[3].supports`) are preserved as distinct recommendations.
+  [TravelHealthPro Tanzania](https://travelhealthpro.org.uk/country/220/tanzania)
+  [TravelHealthPro altitude illness](https://travelhealthpro.org.uk/factsheets/altitude-illness)
+  [FCDO Tanzania health advice](https://www.gov.uk/foreign-travel-advice/tanzania/health)
+- The Flightlink price in `transport-tanzania.json#answer` is a budget for a one-way
+  flight based on the published return fare. `sections[1].paragraphs[2]` explains that the actual
+  one-way price is dynamic and the return fare is a ceiling. `faqs[4].a` suggests road or air for
+  both the northern parks and Zanzibar, while `sections[3]` gives the ferry for the sea crossing.
+  The recurring ZanFast schedules in `sections[3].paragraphs[0]` cite a booking sample for
+  December 15–22, 2026 (`sources[40].supports`). Coastal's exact 28-day cutoff merits confirmation
+  in `sections[4].paragraphs[5]` against `sources[4].supports`.
+  [Flightlink schedules](https://www.flightlink.co.tz/documents/regional-domestic-schedules)
+  [ZanFast ticket shop](https://zanfastferries.co.tz/book-ticket)
+  [Coastal booking terms](https://coastal.co.tz/en/terms-and-conditions)
+- For the TANAPA season boundary, `best-time-tanzania.json#faqs[2].a` says “until 14 March 2027, when they
+  change”. `sections[6].paragraphs[0]` and `sources[8].supports` distinguish the last day of the
+  published rate (March 14) from the following period (from March 15).
+  [TANAPA entrance fees](https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000)
+- For camping in Ngorongoro, `ngorongoro-crater.json#sections[3].paragraphs[2]` says nobody may camp in
+  the crater, while the NCAA source summary (`sources[32].supports`) says camping is generally
+  barred on the crater floor. Confirm the intended strength of the wording.
+  [NCAA accommodation guidance](https://www.ngorongorocrater.org/accommodations.html)
+- For the safari operator terms, `safari-tanzania.json#sections[3].paragraphs[2]` and `sources[49].supports`
+  use overlapping 45- and 30-day cancellation boundaries. `sections[4].bullets[0]` and `faqs[2].a`
+  give unrestricted start dates for Vision's tour, while `sources[10].supports` qualifies them
+  by availability. `sections[2].bullets[3]` describes the usual boxed lunch and NCAA permit
+  for hot food, while the operator advertises hot lunch in `sources[37].supports`.
+  [Akondo booking terms](https://akondoadventures.com/terms-and-conditions/)
+  [Vision itinerary](https://www.safaribookings.com/day/t56017)
+  [Nkollo itinerary](https://www.safaribookings.com/day/t90563)
+- In the first-trip summary, `first-trip-tanzania.json#sections[6].bullets[4]` gives USD 22 per child,
+  while the entry guide distinguishes NIC's free cover for ages 0–2 from ZIC pricing.
+  `sections[5].paragraphs[2]` says to report one hour before the ferry, while the Azam annotation
+  (`sources[44].supports`) says at least one hour.
+  [ZIC inbound insurance](https://zic.co.tz/inbound-insurance)
+  [Azam booking terms](https://azammarine.com/general-booking-terms-and-conditions/)
+- In Stone Town, `zanzibar-stone-town.json#sections[11].bullets[0]` budgets up to USD 20 in
+  infrastructure tax for two on a three-day, two-night itinerary. Confirm the number of taxable
+  days against the daily rate in `sources[22].supports`. The hotel pickup wording in
+  `sections[0].paragraphs[4]` and the shared walk's Forodhani Gardens departure in
+  `sections[2].paragraphs[1]` and `sources[42].supports` merit a check by product.
+  [Zanzibar Revenue Authority](https://www.zanrevenue.org/tax/zrb)
+  [GoZanzibar Transfers](https://gozanzibartransfers.com/tours/stone-town-tour)
+- The Tarangire source annotation `tarangire-and-lake-manyara.json#sources[16].supports` retains the agent's February 29,
+  2026 endpoint quoted in the source annotation. The article uses February 2026 without the day.
+  The same invalid date appears in `tanzania-7-days.json#sources[16].supports`, where the body
+  gives February 28, and in `tanzania-10-days.json#sources[26].supports` and
+  `where-to-stay-tanzania.json#sources[9].supports`.
+  [African Spice Safaris](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+- In the trip-cost guide, `tanzania-trip-cost.json#faqs[5].a` opens with “Only at comfort” but later describes
+  lower costs at budget and mid-range levels too. `faqs[1].a` says no Zanzibar park fee is added;
+  `sections[3].paragraphs[4]` and `sections[4].paragraphs[4]` mention park or marine fees included
+  in individual tours. Confirm whether the FAQ refers to an extra fee outside those tour prices.
+  `sections[4].paragraphs[0]` calls the crater visit a full day. Confirm operator timing and how
+  it relates to the NCAA half-day wording.
+  [SafariBookings itinerary](https://www.safaribookings.com/day/t89551)
+  [Ahadi Lodge rates](https://www.ahadilodge.com/rates/)
+  [Kahawa House rates](https://africanspicesafaris.com/tour/kahawa-house-arusha-tanzania/)
+  [Arusha Coffee Lodge rates](https://elewanacollection.com/arusha-coffee-lodge/rates-and-seasons)
+  [Zuri Zanzibar listing](https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort)
+- For the seven-day itinerary, compare the roughly USD 1,410 in
+  `tanzania-7-days.json#sections[8].paragraphs[1]` with the corresponding USD 1,080, 360,
+  100 and 70 items in `sections[9].paragraphs[2]` (USD 1,610 combined). Confirm the intended subtotal.
+- For the medical time windows, `solo-female-travel-tanzania.json#sections[7].paragraphs[0]` and
+  `sources[46].supports` use 72 hours for emergency contraception and HIV PEP, matching the
+  FCDO Tanzania page. The NHS describes method-specific windows for emergency contraception.
+  Ask the source reviewer to confirm the methods available locally and the scope of the 72-hour statement.
+  [FCDO medical treatment guidance](https://www.gov.uk/government/publications/tanzania-information-for-victims-of-rape-and-sexual-assault/tanzania-information-for-victims-of-rape-and-sexual-assault#medical-treatment)
+  [NHS emergency contraception](https://www.nhs.uk/contraception/emergency-contraception/)
+- For the Serengeti concession, `solo-female-travel-tanzania.json#sections[1].paragraphs[3]` gives
+  TZS 153,300 as the latest rate, while `sources[51].supports` specifies July–September 2026.
+  Confirm which tariff applies to the February 2027 example.
+  [TANAPA concession tariff](https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Concession&pagination%5BpageSize%5D=1000)
+- For the marathon count, `festivals-and-events-tanzania.json#sections[1].paragraphs[0]` says the
+  marathon has run annually since 2003 and calls 2027 the 25th anniversary. Confirm the
+  organizer's intended distinction between anniversary and edition number.
+  [Kilimanjaro Marathon](https://www.kilimanjaromarathon.com/)
+  [Organizer's event overview](https://www.kilimanjaromarathon.com/about/the-event/)
+- For museum tickets, `arusha.json#sections[2].paragraphs[1]` gives the USD 3 rate for foreign
+  students, while `sources[10].supports` also lists foreign college students with the USD 6
+  adult rate. Confirm how the museum distinguishes the categories.
+  [National Museums of Tanzania rates](https://www.nmt.go.tz/pages/nmt-fees)
+- For access to Arusha National Park, `arusha.json#sections[3].paragraphs[3]` combines the current 24-hour
+  tariff with older day-trip permit wording of twelve daylight hours. The next two paragraphs
+  describe walking in the park and guided activities, and `sources[50].supports` specifies
+  ranger-led walks. Check the permit terms and when a ranger is mandatory.
+  [TANAPA tariffs](https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff)
+- For the Baobab high-season rate, `where-to-stay-tanzania.json#sections[4].paragraphs[1]` and
+  `hotelBases[3].hotels[1].rate` give USD 490 for August or July–October.
+  `sources[9].supports` lists that rate for December 22, 2026–January 5, 2027.
+  [African Spice Safaris rate table](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+- For the ten-day booking order, `tanzania-10-days.json#answer` puts the vehicle and evening flight after
+  the Serengeti camp. `sections[11].paragraphs[0]` puts the other five stays first after the camp,
+  then the flight and vehicle. Confirm the intended order. The one-way flight in
+  `sections[6].paragraphs[1]` is budgeted at the published return fare in `sections[12].paragraphs[5]`.
+  [Flightlink schedules and fares](https://www.flightlink.co.tz/documents/regional-domestic-schedules)
+
+- For Ngorongoro child rates, `ngorongoro-crater.json#sections[2].paragraphs[0]` gives ages 5–15.
+  NCAA's entry permit categories (`sources[2].supports`) summarize a 5–16 group, and the commercial
+  source (`sources[34].supports`) says below 16 for the area and from 16 for Olduvai's adult rate.
+  Confirm treatment at age 16. The same guide's three-hour drive from the top of Lerai in
+  `sections[2].paragraphs[3]` and OSM (`sources[36].supports`) are preserved alongside the
+  operator's four to five hours (`sources[9].supports`).
+  [NCAA fees](https://www.ngorongorocrater.org/fees.html)
+  [Operator's two-day itinerary](https://www.jaynevytours.com/2-day-tarangire-ngorongoro-safari-from-arusha.html)
+- In the Tarangire and Lake Manyara guide, `sections[6].paragraphs[0]` says “both rates” after listing three
+  accommodations. Confirm the two accommodations meant by that sentence. The TANAPA brochure
+  (`sources[0].supports`) gives both more than 550 and more than 500 bird species. The agent's
+  Farm House summary (`sources[24].supports`) gives 4 km to the gate while the lodge cited in
+  `ngorongoro-crater.json#sources[17].supports` gives 5 km.
+  [TANAPA brochure](https://www.tanzaniaparks.go.tz/uploads/publications/en-1632297156-TA.pdf)
+  [Agent's Farm House page](https://africanspicesafaris.com/tour/ngorongoro-farm-house-karatu-tanzania/)
+- For itinerary meals and availability, the 7-day itinerary (`sections[3].paragraphs[0]`,
+  `sections[9].paragraphs[5]`, `sources[16–17].supports`) and the 10-day itinerary
+  (`sections[12].paragraphs[5]`, `sources[26–28].supports`) describe some lunches in full-board
+  terms or list picnic and arrival lunches as extras. Confirm which meal is included at each
+  stay. For Zuri, the agent's rate starts January 10, while direct reservations resume January
+  15 (`tanzania-10-days.json#hotelBases[5].note`, `sources[62–63].supports`).
+  [Baobab rate sheet](https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/)
+  [Go2Africa Zuri listing](https://www.go2africa.com/accommodation/zuri-zanzibar-hotel-resort)
+  [Beachcomber Zuri page](https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar)
+- For Zanzibar events, `festivals-and-events-tanzania.json#sections[5].paragraphs[1]` places Mwaka
+  Kogwa around the third week of July; the tourism board summary (`sources[35].supports`)
+  says late July. Sauti za Busara's three price phases in `sections[4].paragraphs[2]` appear
+  alongside a four-phase source table (`sources[23].supports`). Confirm the available phases for
+  the 2027 event, since the notes on early-bird sellouts describe 2026.
+  [Zanzibar tourism events](https://zanzibartourism.go.tz/show-events)
+  [Sauti za Busara ticket policy](https://busaramusic.org/new-ticket-policy/)
+
+- In the Serengeti Ndutu model, `serengeti.json#sections[12].paragraphs[1]` refers to “a night at
+  Ndutu” in the fly-in option. The preceding table and `sections[12].paragraphs[2]` both
+  budget three nights there. Confirm whether the phrase refers to the location generally or
+  should state the three-night stay.
+
+- In Arusha, the guide and route map assign 36 km to Usa River–JRO
+  (`arusha.json#sections[1].paragraphs[2]`, `sources[36].supports`), while the Rivertrees
+  annotation lists 25 km from the property to JRO (`tanzania-7-days.json#sources[28].supports`).
+  Compare the departure points explicitly.
+  [Rivertrees restaurant](https://rivertrees.com/restaurant/)
+  [OpenStreetMap route](https://www.openstreetmap.org/directions?engine=fossgis_osrm_car&route=-3.37140%2C36.85822%3B-3.42808%2C37.07629)
+- In `money-tanzania.json#sections[4].paragraphs[5]`, the note issue-year threshold is “after
+  2006”. The UK annotation (`sources[3].supports`) uses “from 2006 on”, while the French
+  annotation (`sources[10].supports`) also uses “after 2006”. Confirm treatment of 2006-series notes.
+  [France Diplomatie entry requirements](https://www.diplomatie.gouv.fr/fr/information-par-pays/tanzanie/conseils-aux-voyageurs-entree-sejour)
+
 ### English acceptance (2026-12-05)
 
 - Mechanical gate: edition_lint 0 errors, article_check OK for all 21, 344 unit tests OK, build and validate 0 errors.

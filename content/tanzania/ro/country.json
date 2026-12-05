@@ -1,0 +1,38 @@
+{
+ "title": "Ghiduri de călătorie în Tanzania: Serengeti, Ngorongoro, Kilimanjaro și Zanzibar | AfricaVela",
+ "description": "Alegeți un safari în nord, o ascensiune pe Kilimanjaro sau centrul vechi și plajele din Zanzibar. Aflați despre intrarea în țară, taxele parcurilor, costuri și siguranță.",
+ "heading": "Tanzania",
+ "intro": "Majoritatea celor care vizitează Tanzania pentru prima oară pornesc din Arusha. De aici, într-o dimineață de mers cu mașina ajungeți la parcurile din circuitul nordic, cu baobabii din Tarangire, fundul craterului Ngorongoro și câmpiile din Serengeti. Un zbor scurt vă duce apoi în Zanzibar, unde ușile sculptate din Stone Town și plajele adăpostite de recife de pe coastele de est și de nord vă dau motive să prelungiți călătoria după safari. Ghidurile vă ajută să planificați nopțile, taxele de acces în parcuri și perioada călătoriei.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nordul Tanzaniei",
+   "intro": "Porniți din Arusha dacă vreți să vizitați parcurile Tarangire, Lacul Manyara, Ngorongoro și Serengeti sau să urcați pe Kilimanjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Petreceți o noapte sau două în Stone Town, apoi alegeți o plajă de pe coasta de nord sau de est în funcție de maree și de sezon."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Alegeți parcurile și insulele",
+   "description": "Găsiți parcul, ascensiunea sau plaja potrivită pentru numărul de nopți pe care le aveți la dispoziție."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați-vă călătoria",
+   "title": "Înainte de a rezerva",
+   "description": "Vize, taxe de acces în parcuri, organizatori de safari, sezoane, sănătate, bani și costuri."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "Șapte sau zece zile",
+   "description": "Petreceți șase nopți în circuitul nordic sau prelungiți călătoria cu o oprire în Stone Town și un sejur la plajă în Zanzibar."
+  }
+ ]
+}

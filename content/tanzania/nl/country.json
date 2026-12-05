@@ -1,0 +1,38 @@
+{
+ "title": "Tanzania-reisgidsen: Serengeti, Ngorongoro, Kilimanjaro en Zanzibar | AfricaVela",
+ "description": "Kies een safari in het noorden, beklim de Kilimanjaro of bezoek de oude stad en stranden van Zanzibar. Met gidsen over inreis, parktarieven, kosten en veiligheid.",
+ "heading": "Tanzania",
+ "intro": "De meeste eerste reizen naar Tanzania beginnen in Arusha. Een ochtend rijden brengt je naar de parken van de noordelijke safariroute: de baobabs van Tarangire, de bodem van de Ngorongorokrater en de vlakten van de Serengeti. Met een korte vlucht ben je daarna op Zanzibar. De gebeeldhouwde deuren van Stone Town en de stranden aan de oost- en noordkust, beschut achter het rif, maken van je safari een langere reis. De gidsen laten zien hoeveel nachten je nodig hebt, welke parktoegang je betaalt en welk seizoen bij je plannen past.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Noord-Tanzania",
+   "intro": "Begin in Arusha voor Tarangire, het Manyarameer, Ngorongoro en de Serengeti, of voor een beklimming van de Kilimanjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Blijf één of twee nachten in Stone Town en kies daarna een strand aan de noord- of oostkust op basis van het getij en het seizoen."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Kies de parken en de eilanden",
+   "description": "Zoek het park, de beklimming of het strand dat past bij het aantal nachten dat je hebt."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Voor je boekt",
+   "description": "Visa, parktarieven, safari-aanbieders, seizoenen, gezondheid, geld en kosten."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reisroutes",
+   "title": "Zeven of tien dagen",
+   "description": "Trek zes nachten uit voor de noordelijke safariroute, of voeg Stone Town en een strand op Zanzibar toe."
+  }
+ ]
+}
