@@ -12,6 +12,7 @@ from the merged commit.
 
 - Branch: `codex/tanzania-translation`, based on fetched `origin/main`
   `7c0be59fa4e8fa9315591c13b1e266b985d3b853` (merge of English acceptance PR #31).
+- Draft PR: [#33](https://github.com/YukiIkemori/africa/pull/33), targeting `main`.
 - Scope: 21 guides and the country hub for each of de, fr, it, es, sv, nl, da, no, fi, pl, pt, cs,
   hu and ro. Stable-ID extraction yielded 4,006 records per language (22 files). The branch is for
   one draft pull request targeting `main`.
