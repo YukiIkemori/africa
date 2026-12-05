@@ -2,7 +2,39 @@
 
 ## Stage
 
-Research and English: assigned to Yuki's second Claude account (Yuki, 2026-12-01). Nothing written yet.
+**english-reviewed (2026-12-05).** Accepted by an independent acceptor (section "Stage: english-reviewed" below);
+the merge commit into `main` is recorded there and **translation starts from it** (when Yuki asks). The country stays
+`hidden`; `site/country-policy.json` untouched.
+
+Before that: english-drafted, **all 20 guides at 8.5 or more from a fresh blind scorer** (4 Dec 2026). Ready for the English
+acceptance stage (`africavela-precheck-english` -> `africavela-review-english`). No translation (Yuki). Branch
+`claude/namibia-english`; draft PR into `main`. The country stays `hidden`; `site/country-policy.json` untouched.
+Every guide is `review.status: "drafted"`.
+
+Handoff: `docs/runbooks/namibia-handoff-english.md` (scores by round, open items per guide, rulings, blocked
+hosts). Working notes: `docs/runbooks/namibia-english/` (`scores.md` every blind score and fix, newest last;
+`shared-facts.md` with the EDITION DECISION blocks, including the resume-session block of 4 Dec; `sweep.md`;
+`scorer-brief.md`; `fixer-brief.md`; `STATUS.md`).
+
+## Final blind scores (4 Dec 2026)
+
+entry 8.8, transport 8.8, self-drive 8.8, health-and-safety 8.8, where-to-stay 8.8, namibia-10-days 8.8,
+first-trip 8.7, festivals-and-events 8.7, money 8.7, namibia-trip-cost 8.7, swakopmund 8.7, sossusvlei 8.7,
+namibia-14-days 8.7, best-time 8.6, food 8.6, solo-female-travel 8.6, windhoek 8.6, fish-river-canyon 8.6,
+etosha 8.5, damaraland 8.5. Two last scores capped guides at 8.0 for booking-critical errors (fish-river: the park
+gate rule; first-trip: the yellow-fever passport rule); both were fixed and passed on a fresh score.
+
+## Checks at handover (4 Dec 2026, after the last content change)
+
+- `article_check.py`: all 20 report only "published without review.factCheckedOn" (expected for drafts).
+- `edition_lint.py namibia`: 0 errors, 6 warnings, all official names in source text (KiKaWi, JuKa, NamEvents,
+  McGregor x2, TransNamib).
+- `edition_lint.py namibia --urls`: two 404s fixed (Joe's contact page -> home page; FNB ATM locator dropped).
+  Remaining 403/000/406 are bot-protected or slow hosts, not dead pages: lac.org.na gazette PDFs (406), thebrief.com.na
+  (403), flynam.com schedule (403 to the checker; read by a fixer), westair.com.na (403), alter-action.info (406),
+  we.com.na, namibiansun.com, mme.gov.na, flynamibia.com.na and travel.gc.ca/zambia (000).
+- Build and validate with `--origin https://africavela.com`: 169 pages, 0 indexable.
+- Unit tests: 344 passed.
 
 ## Start here
 
@@ -15,3 +47,101 @@ Research and English: assigned to Yuki's second Claude account (Yuki, 2026-12-01
 ## Open items
 
 - See the "Open questions" sections in the research files.
+
+## Stage: english-reviewed — 2026-12-05
+
+**Status: all 20 guides reviewed** (`review.status` and registry `published`; `factCheckedOn`, `photosApprovedOn`
+and `offersCheckedOn` 2026-12-05; one acceptance line in each guide's `review.notes`). The country stays `hidden` in
+`site/country-policy.json` (noindex, not in the sitemaps) until the publisher switches it. Acceptor: Claude (Yuki's
+request in the AfricaVela project, 2026-12-05), an agent that neither wrote, fixed nor scored the edition. Branch
+`claude/project-thread-77hu6w` from the writer head `af62845` (draft PR #25), which already contained `main` (`0456a56`).
+
+**Measurement** ([audit](../precheck/namibia/audit.md)): mechanical gate clean (edition_lint 0 errors; article_check
+expected errors only; `--urls`: 2 dead getaway.co.za pages, the rest bot refusals). 40-claim recheck (seed 51205):
+**1 miss (limit 1)**, a source gap (FMD easing date). Shared facts: 22 checked, 20 identical, 2 differing (rain months;
+Go2 shuttle times). Blind scores (seed 51205, review-free copies): first-trip 7.6, swakopmund 8.0, self-drive 8.0,
+damaraland 7.5, money 7.5 (writer 8.5–8.8). Photos: all opened, 44 flagged (13 to replace).
+
+**Method.** Five fact-check packets in parallel (4 guides each) with the audit and the blind lists as contracts and seven
+acceptor rulings (`R1`–`R7`: rain months, park fee per entry or per day, Deadvlei shuttle, heritage fees, night
+driving, Etosha roads, park speed limit); a second, deeper check of the eight booking-critical guides (entry,
+health and safety, transport, self-drive, first trip, Windhoek, Etosha, Sossusvlei); one cross-guide sweep fed every
+pattern; a closure check of the five blind lists and a second, last editing round to them; all five then close
+(every booking-critical item fixed or stated as unpublished; other items at least 80%). About 750 string edits in
+patch lists (`tools/patch_strings.py`) plus about 80 source entries added or corrected.
+
+### Fixes by kind
+
+- **Facts (booking-critical):**
+  - Park fee: Gazette 8877 charges it "for permission to enter" and no official page says per entry or per day, while
+    Gondwana reports a daily fee. "You pay it only once" / "each time you enter" are gone everywhere; every budget says
+    what it counts and what to add if the gate charges per day (NAD 620 for two with a car per further day; NAD 1,860
+    for the three Etosha nights of the ten-day loop).
+  - Visa fee scope: NAD 1,600 / 800 is for most non-African passports (NAD 1,200 / 600 on listed African ones); the
+    counter visa only for passports on the visa-on-arrival list. Entry needed no other change on the deeper check.
+  - Deadvlei shuttle: NWR's own NAD 180 shuttle stated beside the press-reported NAD 260 (budgets keep 260; NWR campers'
+    budget uses 180); no timetable published.
+  - Etosha: NWR camps are bed and breakfast (only Sossus Dune Lodge, Onkoshi and Dolomite are DBB); "open vehicles"
+    dropped; Gondwana rates labelled "no season given"; Okaukuejo fuel attributed to NWR's listing (OSM shows it
+    closed; fill up before Etosha); gate times labelled as NWR's 2026 table; drive to/from Windhoek costed.
+  - Sossusvlei: Sossus Dune Lodge guests reach Sossusvlei (not Deadvlei) before sunrise; Sossusvlei Lodge's 24/25/31
+    December high-season exception; Kolmanskop times and fees; Lüderitz added to first-trip.
+  - Distances and times: WDH–Windhoek 46 km (OSRM), Fish River viewpoints–/Ai-/Ais about 80 km, Okahandja direction,
+    Rundu and Katima Mulilo by road, Walvis Bay temperatures about 16–20°C; rain months aligned (wet season November to
+    April, main rains December to April, FCDO's January–April road warning attributed).
+  - Flights: Discover Airlines (Frankfurt daily, Munich from April 2027) and Edelweiss (Zurich) added beside Condor and SAA.
+  - Smaller: Namib Trails' camping Hilux carries one rooftop tent; Heroes' Acre fee (latest published); MTC SIM is
+    bought and registered at a shop, the NAD 159 is the bundle; FMD easing date sourced; dead getaway.co.za sources
+    replaced (McGregor's Desert Bakery, the settlement's own site).
+- **Safety:** strictest of UK, Canada, Germany and France applied with scope: France advises against driving at night
+  at all and recommends a 4x4 off the tar; no pre-dawn drives outside a park camp (Namib Desert Lodge's sunrise trip,
+  Etosha Safari Camp's morning and full-day drives, balloon meetings, the Okahandja procession now with a night in
+  Okahandja); late landings take a transfer and collect the car next morning (Germany: no long drives straight after
+  landing); stop only at fuel stations or police posts; wild camping not allowed; CARAN hire firms; Katutura only with a
+  guide or local driver (France); anti-poaching patrols and landmine risk off the paved roads between Katwitwi and
+  Kongola (Canada); zero-tolerance drink-driving (France). Malaria: UK values plus Germany's stricter seasonal high
+  risk for Etosha and Kunene from September to May; Zambezi and Kavango high all year.
+- **Prices and sources:** fuel lines with a basis; "about" prices given their basis or dropped; operator rates without a
+  season labelled; reseller and press figures named; money's cash table (now about NAD 11,840 for two) and a daily-cost
+  table copied from trip-cost; self-drive totals restated (NAD 24,000 / 34,000; 35,800 at 10 l/100 km); damaraland's
+  Madisa budget follows its own route, with an Adventure Camp mid-range budget (NAD 23,010) and fuel to Etosha.
+- **Photos:** 13 replaced (best-time satellite image, two festivals photos incl. a colonial archive image, two trip-cost
+  photos, the Sandwich Harbour operator upload, two first-trip near-duplicates, Namutoni slide scan, where-to-stay's
+  hero, the entry border post with a "No Entry" board, namibia-14-days' hero and Organ Pipes repeat); 1 removed for weak
+  provenance (festivals Independence Day parade); 9 recaptions; 5 credit-field fixes; windhoek hero reordered. Every
+  guide keeps 4–7 photos, none reused.
+- **Voice and contracts:** damaraland gains the desert-rhino / Palmwag section (Palmwag Lodge tracking NAD 4,375, 12+);
+  swakopmund names each unpriced activity in its own gap sentence and gives drive times; first-trip and money close
+  their lists (EUR equivalents, SIM, ATMs with a plain gap sentence, cash where banks run out).
+
+### Checks at handover
+
+`generate.py --origin https://africavela.com`: 189 pages, 0 indexable (country hidden); `validate.py`: 0 errors, 83
+published articles. Unit tests 344 OK. article_check OK for all 20; edition_lint 0 errors, 10 warnings (official names
+in `supports`).
+
+### Open items for Yuki
+
+- **Park fee per day or per entry:** no MEFT or NWR page states it. The guides say so and give the per-day add-on. An
+  answer from MEFT would let the budgets settle on one figure.
+- **Unpublished:** Go2 shuttle departure times (go2.na is script-only); Deadvlei shuttle timetable and whether non-campers
+  can use NWR's NAD 180 shuttle; Levo, Scenic Air, Desert Explorers and Waterfront transfer fares; Twyfelfontein
+  visitor-centre hours and card payment; ATM limits and fees for foreign cards; whether NWR camp pumps take cards (and
+  their fuel supply, reported unreliable by the trade in November 2026); Heroes' Acre hours; Etosha 2027 gate table;
+  December 2026 fuel gazette; Swakopmund monthly temperatures and sea temperature; Grootberg and Desert Rhino Camp rates;
+  a 2026/27 National Heritage Council fee table (the 2023 schedule ran to 30 April 2025).
+- **Attributed to press or operators only:** park speed limit 60 km/h (The Brief, 2023; Gondwana gives Etosha 50
+  km/h); Windhoek taxi seat fare NAD 15 (The Brief); NWR camps taking Visa/Mastercard ("though not everywhere").
+- **Blocked to the review client:** lac.org.na (406, gazettes read earlier by the writer), thebrief.com.na (403),
+  flynam.com (403), westair.com.na (403), chameleonsafaris.com (429), sanparks.org (403, Mata-Mata conditions),
+  travel.state.gov (403, not cited).
+- **Polish left (stop rule):** swakopmund weather numbers; self-drive answer still dense; first-trip must-cover
+  extras; Desert Quiver Camp 4 vs 5 km (5 km used); health-and-safety-namibia.json is indented with 2 spaces.
+- **Tool note:** `tools/readpage.py` sends a Chrome User-Agent; the acceptor used a copy with a descriptive
+  User-Agent in `.work/` and did not change the tool.
+- **Publish-stage items:** region map for where-to-stay, stay-boxes, calendar and entry-table rows,
+  `site/image-licenses.json` and `site/photo-copy.json` rows, og images.
+
+### Merge
+
+Recorded after the merge.
