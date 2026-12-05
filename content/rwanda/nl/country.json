@@ -1,0 +1,48 @@
+{
+ "title": "Reisgidsen voor Rwanda: gorilla’s, Kigali, Nyungwe en Akagera",
+ "description": "Gorillatocht in Nationaal Park Volcanoes, één à twee nachten in Kigali, chimpansees in Nyungwe en savannesafari in Akagera. Vergunningen, inreis, kosten en veiligheid.",
+ "heading": "Rwanda",
+ "intro": "Bij de meeste reizen naar Rwanda draait het om één uur bij een familie berggorilla’s op de hellingen van de Virungavulkanen. De vergunning daarvoor kost meer dan de rest van menige vakantie. Je reis begint in Kigali, op twee tot drie uur rijden. Trek daar rustig een ochtend uit voor de gedenkplaats van de genocide. Als je het regenwoud van Nyungwe in het zuidwesten of de meren en vlakten van Akagera in het oosten toevoegt, kan je gorillavergunning in het laagseizoen goedkoper uitvallen. Kies eerst de trektocht en stem daar je overnachtingen, je chauffeur-gids en je reisperiode op af.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Je komt aan in de hoofdstad. Bezoek de gedenkplaats van de genocide, de markten en de ambachtsateliers, en slaap je eerste en laatste nacht bij de luchthaven."
+  },
+  {
+   "slug": "north",
+   "name": "Nationaal Park Volcanoes en Musanze",
+   "intro": "Trektochten naar gorilla’s en gouden meerkatten vertrekken bij het parkkantoor in Kinigi. Je vindt hier ook het graf van Dian Fossey en lodges tussen de stad Musanze en de bosrand."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Vanuit Huye bereik je het bergregenwoud in het zuidwesten, waar je op zoek kunt naar chimpansees en over de boomkroonbrug en de bospaden kunt lopen."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "In het Rwandese savannepark aan de grens met Tanzania vind je meren en boottochten. Je kunt er op safari met je eigen auto of met een voertuig van het park."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Welke plaatsen je kunt combineren",
+   "description": "Kies uit de gorilla’s in het noorden, het bos van Nyungwe en de savanne van Akagera. Je begint en eindigt in Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Wat je uitzoekt voordat je boekt",
+   "description": "Zoek uit hoe je de gorillavergunning regelt, hoe je het land binnenkomt, hoe je betaalt, welk seizoen past, hoe je een chauffeur-gids boekt en wat tien dagen voor twee personen kosten."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reisroutes",
+   "title": "Volg de route van nacht tot nacht",
+   "description": "Vijf dagen voor Kigali en de gorilla’s, of negen dagen met Akagera en Nyungwe erbij."
+  }
+ ]
+}

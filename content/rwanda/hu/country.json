@@ -1,0 +1,48 @@
+{
+ "title": "Ruandai útikalauzok: gorillák, Kigali, Nyungwe és Akagera",
+ "description": "Gorillatúra a Vulkánok Nemzeti Parkban, 1–2 éj Kigaliban, csimpánzok Nyungwében és szavannaszafari Akagerában. Engedélyek, belépés, árak és biztonság.",
+ "heading": "Ruanda",
+ "intro": "A legtöbb ruandai út középpontjában egy óra áll egy hegyigorilla-család társaságában a Virunga-vulkánok lejtőin. Az engedély sokszor többe kerül, mint a nyaralás összes többi része. A két-három órányi autóútra fekvő Kigaliban indul az út. A népirtás emlékközpontjára szánjon egy nyugodt délelőttöt. Ha beiktatja a délnyugati Nyungwe esőerdőjét vagy a keleti Akagera tavait és síkságait, a gorillaengedély olcsóbb lehet az előszezonban és az utószezonban. Először válassza ki a gorillatúrát, majd ehhez igazítsa az éjszakákat, a sofőr-idegenvezetőt és az időszakot.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "A főváros és az érkezés helyszíne: a népirtás emlékközpontja, piacok, kézműves műhelyek, valamint az első és utolsó éjszaka a repülőtér közelében."
+  },
+  {
+   "slug": "north",
+   "name": "Vulkánok Nemzeti Park és Musanze",
+   "intro": "Gorilla- és aranycerkóf-túrák a kinigi parkirodától, Dian Fossey sírja és szállások Musanze és az erdő széle között."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Délnyugati hegyvidéki esőerdő, Huye felől megközelíthető. Csimpánzles, lombkoronasétány és erdei ösvények."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Ruanda szavannaparkja a tanzániai határnál. Tavak, csónaktúrák és szafarik saját vagy a park járművével."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Melyik helyeket érdemes összekötni?",
+   "description": "Válasszon az északi gorillák, Nyungwe erdője és Akagera szavannája közül. Az utat Kigaliban kezdje és fejezze be."
+  },
+  {
+   "slug": "planning",
+   "name": "Az út megtervezése",
+   "title": "Foglalás előtti tudnivalók",
+   "description": "Nézze meg a gorillaengedélyt, a beutazást, a pénzügyeket, a szezont, a sofőr-idegenvezető lehetőségét és tíz nap költségét két főre."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonaltervek",
+   "title": "Útvonalak éjszakánként",
+   "description": "Öt nap Kigalira és a gorillákra, vagy kilenc Akagerával és Nyungwéval."
+  }
+ ]
+}
