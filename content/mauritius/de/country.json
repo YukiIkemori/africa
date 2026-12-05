@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius-Reiseführer für Strände, Lagunen und Küsten | AfricaVela",
+ "description": "Bereisen Sie eine Küste oder drei Standorte auf Mauritius. Vergleichen Sie Grand Baie, Flic en Flac, Le Morne, Belle Mare und Blue Bay. Mit Einreise und Zyklonsaison.",
+ "heading": "Mauritius",
+ "intro": "Mauritius ist klein, doch seine Küsten unterscheiden sich. Der Norden und Westen liegen geschützt, im Südwesten locken der Berg und die Kitesurfstrände, und im Osten bläst der Passat. Wählen Sie für jeden Reiseabschnitt einen Standort und prüfen Sie vor der Flugbuchung, in welchen Monaten Zyklone auftreten.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norden",
+   "intro": "Grand Baie, Pereybère und Bootsausflüge zu den kleinen Inseln im Norden."
+  },
+  {
+   "slug": "west",
+   "name": "Westen",
+   "intro": "Flic en Flac, Tamarin und die Küste für Sonnenuntergänge."
+  },
+  {
+   "slug": "south",
+   "name": "Süden und Südwesten",
+   "intro": "Le Morne, Chamarel, die Schluchten des Black River sowie Blue Bay und Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Osten",
+   "intro": "Belle Mare, Trou d'Eau Douce und Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Die Hauptstadt mit Aapravasi Ghat, der zentralen Markthalle und der Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Wo Sie übernachten können",
+   "description": "Wählen Sie als Standort eine Küstenregion oder einen Ort und entscheiden Sie, welche Ausflüge dazu passen."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Vor der Buchung",
+   "description": "Einreisebestimmungen, Zyklonsaison, Verkehrsmittel, Geld, Gesundheit und Sicherheit."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Eine Woche oder zehn Tage",
+   "description": "Zwei Standorte in sieben Tagen oder drei Stationen rund um die Insel in zehn Tagen."
+  }
+ ]
+}

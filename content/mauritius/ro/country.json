@@ -1,0 +1,53 @@
+{
+ "title": "Ghiduri de călătorie în Mauritius: plaje, lagune și coaste | AfricaVela",
+ "description": "Planificați o vizită în Mauritius pe o coastă sau în trei zone. Comparați Grand Baie, Flic en Flac, Le Morne, Belle Mare și Blue Bay. Reguli de intrare și sezon ciclonic.",
+ "heading": "Mauritius",
+ "intro": "Mauritius este o insulă mică, dar coastele ei diferă. Nordul și vestul sunt adăpostite, în sud-vest găsiți muntele și plajele pentru kitesurfing, iar în est bat alizeele. Alegeți unde să stați în fiecare etapă a călătoriei și verificați lunile sezonului ciclonic înainte de a rezerva zborul.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord",
+   "intro": "Grand Baie, Pereybère și excursiile cu barca spre insulițele din nord."
+  },
+  {
+   "slug": "west",
+   "name": "Vest",
+   "intro": "Flic en Flac, Tamarin și coasta de unde se vede apusul."
+  },
+  {
+   "slug": "south",
+   "name": "Sud și sud-vest",
+   "intro": "Le Morne, Chamarel, cheile Black River Gorges, Blue Bay și Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Est",
+   "intro": "Belle Mare, Trou d'Eau Douce și Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Capitala, cu Aapravasi Ghat, piața centrală și Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Unde să stați",
+   "description": "Alegeți o coastă sau un oraș în care să vă cazați și vedeți ce excursii se potrivesc."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Înainte de rezervare",
+   "description": "Condiții de intrare, sezonul ciclonic, transport, bani, sănătate și siguranță."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "O săptămână sau zece zile",
+   "description": "Două baze în șapte zile sau trei baze pentru un tur al insulei în zece zile."
+  }
+ ]
+}

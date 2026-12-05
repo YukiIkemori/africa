@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius reseguider till stränder, laguner och öns kuster | AfricaVela",
+ "description": "Planera din resa till Mauritius kring en kust eller tre baser. Jämför Grand Baie, Flic en Flac, Le Morne, Belle Mare och Blue Bay. Läs om inresa och cyklonsäsong.",
+ "heading": "Mauritius",
+ "intro": "Mauritius är litet, men förhållandena skiljer sig mellan kusterna. Norra och västra kusten ligger i lä, i sydväst finns berget och stränderna för kitesurfing, och ostkusten är utsatt för passadvindarna. Välj en bas för varje del av resan och se sedan efter när cyklonsäsongen infaller innan du bokar flyget.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norr",
+   "intro": "Grand Baie, Pereybère och båtturerna till de små öarna i norr."
+  },
+  {
+   "slug": "west",
+   "name": "Väst",
+   "intro": "Flic en Flac, Tamarin och kusten där du ser solen gå ner."
+  },
+  {
+   "slug": "south",
+   "name": "Söder och sydväst",
+   "intro": "Le Morne, Chamarel, Black River Gorges och Blue Bay med Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Öst",
+   "intro": "Belle Mare, Trou d'Eau Douce och Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Huvudstaden med Aapravasi Ghat, den centrala marknaden och Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Var du kan övernatta",
+   "description": "Välj en kust eller stad som bas och avgör vilka utflykter som passar."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera din resa",
+   "title": "Innan du bokar",
+   "description": "Inreseregler, cyklonsäsong, transporter, pengar, hälsa och säkerhet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resrutter",
+   "title": "En vecka eller tio dagar",
+   "description": "Två baser på sju dagar eller tre baser runt ön på tio dagar."
+  }
+ ]
+}

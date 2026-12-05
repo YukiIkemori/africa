@@ -1,0 +1,53 @@
+{
+ "title": "Guías de Mauricio: playas, lagunas y costas de la isla | AfricaVela",
+ "description": "Organiza tu viaje a Mauricio en una costa o desde tres bases. Compara Grand Baie, Flic en Flac, Le Morne, Belle Mare y Blue Bay, con requisitos y temporada de ciclones.",
+ "heading": "Mauricio",
+ "intro": "Mauricio es una isla pequeña, pero cada costa tiene su carácter. El norte y el oeste están resguardados, el suroeste tiene la montaña y las playas de kitesurf, y el este recibe los vientos alisios. Elige una base para cada etapa del viaje y comprueba en qué meses hay ciclones antes de reservar el vuelo.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norte",
+   "intro": "Grand Baie, Pereybère y las excursiones en barco a los islotes del norte."
+  },
+  {
+   "slug": "west",
+   "name": "Oeste",
+   "intro": "Flic en Flac, Tamarin y la costa desde la que se ve la puesta de sol."
+  },
+  {
+   "slug": "south",
+   "name": "Sur y suroeste",
+   "intro": "Le Morne, Chamarel, las gargantas del Río Negro y Blue Bay junto a Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Este",
+   "intro": "Belle Mare, Trou d’Eau Douce e Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "La capital: Aapravasi Ghat, el Mercado Central y el Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Dónde alojarte",
+   "description": "Elige una base en la costa o en una localidad y decide qué excursiones te encajan."
+  },
+  {
+   "slug": "planning",
+   "name": "Organiza tu viaje",
+   "title": "Antes de reservar",
+   "description": "Requisitos de entrada, temporada de ciclones, transporte, dinero, salud y seguridad."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Una semana o diez días",
+   "description": "Dos bases en siete días o tres repartidas por la isla en diez."
+  }
+ ]
+}
