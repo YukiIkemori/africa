@@ -1,0 +1,53 @@
+{
+ "title": "Mauritiusi útikalauz: strandok, lagúnák és a sziget partvidékei | AfricaVela",
+ "description": "Mauritius egy vagy három szálláshelyről. Grand Baie, Flic en Flac, Le Morne, Belle Mare és Blue Bay összehasonlítása, beutazási szabályok és ciklonszezon.",
+ "heading": "Mauritius",
+ "intro": "Mauritius kicsi, de a partvidékei eltérnek egymástól. Az északi és a nyugati oldal szélvédett, délnyugaton hegy és kiteszörfözésre alkalmas strandok várják, a keleti partot pedig elérik a passzátszelek. Válasszon kiindulópontot az utazás egyes szakaszaihoz, majd a repülőjegy lefoglalása előtt nézze meg, mely hónapokra esik a ciklonszezon.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Észak",
+   "intro": "Grand Baie, Pereybère és hajókirándulások az északi kis szigetekre."
+  },
+  {
+   "slug": "west",
+   "name": "Nyugat",
+   "intro": "Flic en Flac, Tamarin és a naplementés nyugati part."
+  },
+  {
+   "slug": "south",
+   "name": "Dél és délnyugat",
+   "intro": "Le Morne, Chamarel, a Black River Gorges, valamint Blue Bay és Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Kelet",
+   "intro": "Belle Mare, Trou d’Eau Douce és Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "A főváros: Aapravasi Ghat, a központi piac és a Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Hol érdemes megszállni?",
+   "description": "Válasszon tengerparti vagy városi szálláshelyet, és nézze meg, milyen kirándulások férnek bele."
+  },
+  {
+   "slug": "planning",
+   "name": "Utazástervezés",
+   "title": "Foglalás előtt",
+   "description": "Beutazási szabályok, ciklonszezon, közlekedés, pénzügyek, egészség és biztonság."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Egy hét vagy tíz nap",
+   "description": "Hét nap két kiindulópontról, vagy tíznapos szigetkörút három szálláshellyel."
+  }
+ ]
+}
