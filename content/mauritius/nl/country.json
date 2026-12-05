@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius: reisgidsen voor stranden, lagunes en kusten | AfricaVela",
+ "description": "Plan je reis langs één kust of vanuit drie plekken. Vergelijk Grand Baie, Flic en Flac, Le Morne, Belle Mare en Blue Bay. Met inreisregels en het cycloonseizoen.",
+ "heading": "Mauritius",
+ "intro": "Mauritius is klein, maar elke kust is anders. In het noorden en westen lig je beschut, in het zuidwesten vind je de berg en de kitesurfstranden, en aan de oostkust blaast de passaatwind. Kies voor elk deel van je reis een uitvalsbasis en bekijk dan in welke maanden cyclonen voorkomen voordat je je vlucht boekt.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Noord",
+   "intro": "Grand Baie, Pereybère en boottochten naar de noordelijke eilandjes."
+  },
+  {
+   "slug": "west",
+   "name": "West",
+   "intro": "Flic en Flac, Tamarin en de kust waar je de zon ziet ondergaan."
+  },
+  {
+   "slug": "south",
+   "name": "Zuid en zuidwest",
+   "intro": "Le Morne, Chamarel, de kloven van de Black River en Blue Bay met Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Oost",
+   "intro": "Belle Mare, Trou d’Eau Douce en Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "De hoofdstad: Aapravasi Ghat, de centrale markt en het Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Waar overnacht je?",
+   "description": "Kies een kust of een stad als uitvalsbasis en kijk welke uitstapjes daarbij passen."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Voordat je boekt",
+   "description": "Inreisregels, het cycloonseizoen, vervoer, geld, gezondheid en veiligheid."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reisroutes",
+   "title": "Een week of tien dagen",
+   "description": "Twee uitvalsbasissen in zeven dagen of drie verspreid over het eiland in tien dagen."
+  }
+ ]
+}

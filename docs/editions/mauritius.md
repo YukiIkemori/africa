@@ -12,8 +12,16 @@
 - English starting point: `3924055bcd15c353d6dd52a1dc173d20666a484e` on `origin/main`, the independent review merge from [PR #30](https://github.com/YukiIkemori/africa/pull/30). The English history below also records PR #9.
 - Translation branch: `codex/mauritius-translation`. Delivery: [draft PR #32](https://github.com/YukiIkemori/africa/pull/32) targeting `main`.
 - This edition remains at `english-reviewed` until all 14 languages have their 20 guide overlays and country top checked and pushed. Translation overlays are stamped `translated`. Mauritius remains hidden.
-- Completed languages: none yet. Required checks per language: `translation_numbers.py`, `translation_check.py` (zero errors), and `translation_qa.py`. Record the remaining warnings and QA dispositions here before pushing each language.
+- Completed languages: nl. Check results and dispositions are recorded below.
 - Resume by fetching `origin`, checking the translation branch and its draft PR, and excluding any language already recorded as complete. In the current Cloud workspace, direct translations are saved as stable-ID dictionaries in the ignored `.work/translations/mauritius/<lang>-*.out.json` files. Compare their IDs to the extractor results before applying a language.
+
+### Completed language checks
+
+| Language | Guides + country top | Number patches | ERROR | WARNING | QA short / register / other language |
+| --- | --- | ---: | ---: | ---: | --- |
+| nl | 20/20 + country top | 0 | 0 | 82 | 0 / 2 / 14 |
+
+**nl.** All 3,745 stable IDs present. Country description 161 characters. Short candidates resolved before application. The two register hits are cyclone warning class “Klasse IV” in `best-time-mauritius#sections[3].paragraphs[1]` and `health-and-safety-mauritius#sections[1].paragraphs[1]`. The 14 language hits are Dutch prose with shared words or names, two original French newspaper titles (`festivals-and-events-mauritius#sources[42,44].label`) and official English operator names (`flic-en-flac-and-the-west#sources[45].supports`). The mechanical warnings include 24-hour renderings of “noon” and leading zeros on times, and contextual limitations such as “verboden”, “hoogstens” and “vrijwillig”. Verified the night-walking restriction and bathing bans in `health-and-safety-mauritius#sections[4].paragraphs[1]` and `#faqs[3].a`, the weekday-only route 215 interval and Sunday caveat in `transport-mauritius#sections[4].paragraphs[2]`, the national advisories in `port-louis#sections[7].paragraphs[0]`, and the full yellow-fever list, age, transit and form in `entry-mauritius#sections[2].paragraphs[0]` and `#sections[3].paragraphs[1]`. Also matched admission passes, return fares, sequence and deadlines, room occupancy and stay lengths, direction-neutral airport transfers, and the large MUR totals against the English stable IDs. The section identifier (3.1) in `le-morne#sources[1].supports` retains the source punctuation.
 
 ### Scratch checkpoint, 2026-12-05 UTC
 
@@ -49,6 +57,10 @@ The remaining languages are no, fi, pl, pt, cs, hu and ro. The partial check log
 - `port-louis.json#sections[5].paragraphs[3]` gives the 190 shuttle frequency without the weekday condition in `#sources[26].supports` and `transport-mauritius.json#sections[4].paragraphs[2]`.
 - `blue-bay-and-mahebourg.json#sections[6].paragraphs[2]` describes room rates as coming from the lodging sites. The USD 127 reference in `#sources[22].supports` is a KAYAK quote with no stated meal plan, while Chantauvent’s own pricing in `#sources[43].supports` specifies breakfast and gives rates in rupees.
 - `belle-mare-and-the-east.json#sections[3].paragraphs[0]` sends kayakers upriver, while `#sources[11].supports` describes paddling downriver. `#food[4].description` names the weekday package for a shellfish allergy while the grill menu also includes shellfish and the recorded source does not address cross-contact.
+
+
+- `grand-baie-and-the-north.json#sections[3].paragraphs[3]` and `#sources[29].supports` place age 12 in both the adult and child price bands at Domaine de Labourdonnais. `food-mauritius.json#sections[3].paragraphs[4]` lists the five-rum tasting at the age-12-and-over price, while the Grand Baie source note states that minors are not served rum. Confirm the tariff boundary and distinguish the ticket tariff from tasting eligibility.
+- `flic-en-flac-and-the-west.json#sources[26].supports` lists a May–October tour window of 09:30–12:30. The visitor guidance in `#sections[3].paragraphs[0]` gives noon as the limit on watching, and `#sections[3].paragraphs[3]` recommends the first departure. The source summary does not establish whether the half hour after noon is for the return journey.
 
 
 ## English acceptance (2026-12-05, independent acceptor)
