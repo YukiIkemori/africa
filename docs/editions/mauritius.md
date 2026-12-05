@@ -42,23 +42,22 @@
 
 **da.** All 3,745 stable IDs present. The numeric warnings are implicit years made explicit in the festival dates and weather figures, “noon” as 12.00 and a quarter hour as 15 minutes. Limitation warnings include “undtagen”, “frivillige” and the official “Adults Only” accommodation label. The two English operator tours in `flic-en-flac-and-the-west#sources[45].supports` retain their names. The register candidates are the preposition “i” at the start of a sentence or label, and the Roman numeral in cyclone class I. Reworked direct plural forms to du or an impersonal form. The language candidates are the original French newspaper titles in `festivals-and-events-mauritius#sources[42,44].label`. Checked the advisory scope, admissions and passports, one- and two-person prices, booking order and deadlines, number of nights, undirected airport transfers, return fares, large totals, time windows and days, night/cyclone/swimming, form and yellow-fever age, country list and transit against the source stable IDs. Used 14:30 for the affected clock deadlines and kept the source's section identifier (3.1) in `le-morne#sources[1].supports`.
 
-**no.** All 3,745 stable IDs present. Country description 162 characters. Direct address is du. The four register candidates are third-person possessive “deres” in `blue-bay-and-mahebourg#sections[6].paragraphs[2]`, `le-morne#sections[0].paragraphs[0]`, `mauritius-10-days#sections[5].paragraphs[0]` and `mauritius-7-days#sections[2].paragraphs[0]`. The two language candidates are the French Le Mauricien headlines in `festivals-and-events-mauritius#sources[42,44].label`. The three English-word warnings preserve the institution and UNESCO programme in `chamarel-and-black-river-gorges#sources[17].supports`, two operator tour names in `flic-en-flac-and-the-west#sources[45].supports` and menu names in `mauritius-trip-cost#sources[18].supports`. Other warnings cover “1800-tallet” for nineteenth century, leading zeros, the repeated year specifying both festival dates, and limits expressed as “forbud”, “stengt”, “frivillig”, “utenom”, “forbeholdt voksne” or “kommer i tillegg”. Compared advisory scope (“gir mer omfattende råd”), admission versus passport, two-person totals versus per-person rates, airport-transfer direction, return fares, booking order and deadlines (“senest”), nights, time and weekday/Sunday conditions, swimming and night/cyclone precautions, the travel form, and yellow-fever age/countries/transit at the source stable IDs. Used nonbreaking thousands spaces and decimal commas.
+**no.** All 3,745 stable IDs present. Country description 162 characters. Direct address is du. The four register candidates are third-person possessive “deres” in `blue-bay-and-mahebourg#sections[6].paragraphs[2]`, `le-morne#sections[0].paragraphs[0]`, `mauritius-10-days#sections[5].paragraphs[0]` and `mauritius-7-days#sections[2].paragraphs[0]`. The two language candidates are the French Le Mauricien headlines in `festivals-and-events-mauritius#sources[42,44].label`. The three English-word warnings preserve the institution and UNESCO programme in `chamarel-and-black-river-gorges#sources[17].supports`, two operator tour names in `flic-en-flac-and-the-west#sources[45].supports` and menu names in `mauritius-trip-cost#sources[18].supports`. Other warnings cover “1800-tallet” for nineteenth century, leading zeros, the repeated year specifying both festival dates, and limits expressed as “forbud”, “stengt”, “frivillig”, “utenom”, “forbeholdt voksne” or “kommer i tillegg”. Compared advisory scope (“gir mer omfattende råd”), admission versus passport, two-person totals versus per-person rates, airport-transfer direction, return fares, booking order and deadlines (“senest”), nights, time and weekday/Sunday conditions, swimming and night/cyclone precautions, the travel form, and yellow-fever age/countries/transit at the source stable IDs. Used nonbreaking thousands spaces and decimal commas. The undirected airport transfer in `solo-female-travel-mauritius#searchIntent` is “flyplasstransport”.
 
-### Scratch checkpoint, 2026-12-05 16:24 UTC
+### Scratch checkpoint, 2026-12-05 17:12 UTC
 
-In-progress languages below have all 23 country-top fields. Covered IDs count complete and partially drafted guides in the current Cloud workspace. Continue from the scratch files and do the full per-language checks before committing and pushing.
+The pending languages have all 23 country-top fields. This snapshot counts saved stable IDs for complete and partially drafted guides in the current Cloud workspace. Apply the complete collection and run all checks before committing a language.
 
 | Language | Complete guides / 20 | Covered stable IDs / 3,745 |
 | --- | ---: | ---: |
-| no | 9 | 1,642 |
-| fi | 7 | 1,202 |
-| pl | 6 | 1,019 |
-| pt | 7 | 1,147 |
-| cs | 6 | 1,050 |
-| hu | 5 | 869 |
-| ro | 2 | 281 |
+| fi | 17 | 3,231 |
+| pl | 17 | 3,148 |
+| pt | 18 | 3,393 |
+| cs | 17 | 3,296 |
+| hu | 15 | 2,782 |
+| ro | 11 | 2,025 |
 
-Use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. Per-language inspection logs are in the scratch directory. The combined QA for the seven delivered languages found six same-language-looking pairs across languages. These were the Kot Nou address shared by French, Italian and Dutch and four Danish/Swedish strings with identical vocabulary (B Don B Snack location, Grand Baie base and two itinerary headings). Local generation and validation passed with 349 pages and zero indexable pages. The unit suite passed with 346 run and one skip.
+Use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. Per-language inspection logs are in the scratch directory. Combined QA on eight completed languages found eight duplicate strings. The matches cover the Kot Nou address, three identical headings and a location phrase in Danish and Swedish, and the same bus caption in Norwegian and Swedish. Local generation and validation passed with 369 pages and zero indexable pages. The unit suite passed with 346 run and one skip.
 
 ### English source questions
 
