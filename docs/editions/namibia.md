@@ -3,6 +3,7 @@
 ## Translation progress
 
 - Branch: `codex/namibia-translation`, based on `origin/main` at `42d62fecba1c40024a2ea14d5f237a3c2c012926` (English acceptance merged in PR #27 at `5f08656`).
+- Draft PR [#29](https://github.com/YukiIkemori/africa/pull/29) targets `main`. German translation commit `f370e8b`.
 - Translate the 20 reviewed guides and the country hub in this order: `de fr it es sv nl da no fi pl pt cs hu ro`.
 - Next stages are independent translation precheck and review. Completed overlays are stamped `translated`.
 
@@ -22,10 +23,10 @@ German check warnings:
 
 ### English points for the pre-publication review
 
-- **Visa fees by age:** the opening summary, fee table, African-passport paragraph and FAQs in `entry-namibia` give child fees for ages 6–10 and adult fees from age 11. Yuki flagged that the Ministry of Home Affairs fact sheet v4 gives child fees to ages 6–11 (NAD 800 for eligible non-African passports and NAD 600 for eligible African passports) and adult fees from age 12. Review the matching statements in English and all 14 overlays together. [Ministry visa fact sheet, p. 6](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf#page=6)
+- **Visa fees by age:** the opening summary, fee table, African-passport paragraph and FAQs in `entry-namibia` give child fees for ages 6–10 and adult fees from age 11. Yuki flagged that the Ministry of Home Affairs fact sheet v4 gives child fees to ages 6–11 (NAD 800 for eligible non-African passports and NAD 600 for eligible African passports) and adult fees from age 12. `money-namibia` repeats the 6–10 band. Review the matching statements in English and all 14 overlays together. [Ministry visa fact sheet, p. 6](https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf#page=6)
 - **Passport validity:** Yuki flagged that Namibia Tourism Board's general entry FAQ measures the six months from entry, while the High Commission in the UK measures from departure in its tourist visa application materials. Check whether the two starting dates apply to different procedures before updating the English and corresponding overlays. `first-trip-namibia` also uses departure in the text while its UK FCDO source summary uses arrival. [Namibia Tourism Board FAQ](https://visitnamibia.com.na/faq/)
 - **Park fee basis:** `where-to-stay-namibia` and `sossusvlei` state that separate visit days from outside the park incur a new fee. Check that distinction against the English acceptance ruling, which leaves the charging basis open and gives the daily cost as a contingency.
-- **Before sunrise at Sossusvlei:** `namibia-10-days` and `where-to-stay-namibia` refer to reaching the pans in the plural. The English acceptance ruling specifies Sossusvlei itself, with the lodge's guided drive. Check the Dune 45 sunrise photo caption in `namibia-10-days` against the Sesriem opening time and drive from the gate.
+- **Before sunrise at Sossusvlei:** `namibia-10-days`, `namibia-14-days`, `namibia-trip-cost` and `where-to-stay-namibia` refer to reaching the pans in the plural. The English acceptance ruling specifies Sossusvlei itself, with the lodge's guided drive. Check the Dune 45 sunrise photo caption in `namibia-10-days` against the Sesriem opening time and drive from the gate.
 - **Swakopmund and Etosha budgets:** the two-night Swakopmund option drops Sandwich Harbour and day 3 dinner, although the following paragraph says each option has the same tours and meals. `etosha` gives a July–October supplement of about NAD 3,150 for two, while the two Okaukuejo nights and one Namutoni night at the listed room rates imply NAD 2,860. The diesel source labels in those two articles say December, while the figures are from November 2026.
 - **Roadside stops and SIM registration:** `solo-female-travel-namibia` includes busy rest areas in its allowed stops, while the English acceptance ruling limits the stops to fuel stations and police posts. Compare the same guide's MTC online-registration wording with the ruling on registering the SIM at a shop.
 
