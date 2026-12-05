@@ -11,8 +11,9 @@
 |---|---|---:|---|---:|
 | de | translated | 20 | ERROR 0, WARNING 18 | 0 / 0 / 8 |
 | fr | translated | 20 | ERROR 0, WARNING 23 | 0 / 0 / 13 |
+| it | translated | 20 | ERROR 0, WARNING 29 | 0 / 0 / 27 |
 
-Next language: `it`. Remaining after Italian: `es sv nl da no fi pl pt cs hu ro`.
+Next language: `es`. Remaining after Spanish: `sv nl da no fi pl pt cs hu ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -29,6 +30,15 @@ French check warnings include the same 18 retained source titles, query paramete
 - `damaraland` `sources[10].supports` and `where-to-stay-namibia` `sources[16].supports` repeat 2027 across discontinuous seasonal dates for clarity.
 - `health-and-safety-namibia` `sections[7].paragraphs[2]` and `sources[3].supports` contain the French abbreviation `VIH`, which the checker reads as a Roman numeral.
 - `solo-female-travel-namibia` `sources[41].supports` uses « 24 heures sur 24 » for the source's 24-hour coverage.
+
+Italian `country.json` description is 156 characters. The sole number-format flag is the same literal OSRM path as in German and French. The 27 other-language candidates are ten retained English titles and 17 Italian strings (16 source notes on routes, dates or rates, and the festival guide's `season`). The three-language duplicate count is 0.
+
+Italian check warnings comprise 11 original source titles, four original date query parameters and the restaurant names in the food table, documented in the German notes above. The remaining 13 are:
+
+- Ten uses of `IVA` interpreted as Roman `IV`: two in `etosha`, six in `money-namibia` and two in `swakopmund`.
+- `solo-female-travel-namibia` `sources[41].supports` repeats 24 in « 24 ore su 24 ».
+- `sossusvlei` `sources[3].supports` retains the source's 4-to-8-day hike and separate 4-day price.
+- `where-to-stay-namibia` `sources[16].supports` repeats 2027 across discontinuous dates.
 
 ### English points for the pre-publication review
 

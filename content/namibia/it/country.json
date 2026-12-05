@@ -1,0 +1,48 @@
+{
+ "title": "Namibia in auto: guide a Sossusvlei, Swakopmund ed Etosha",
+ "description": "Itinerario in auto da Windhoek alle dune di Sossusvlei, a Swakopmund ed Etosha. Guide a ingresso, noleggio, tariffe dei parchi, costi, stagioni e sicurezza.",
+ "heading": "Namibia",
+ "intro": "Il primo viaggio in Namibia è quasi sempre un viaggio in auto. Da Windhoek, un anello di circa 1.750 km porta a sud-ovest verso le dune rosse di Sossusvlei, a ovest verso la fresca Swakopmund sull’Atlantico e a nord alle pozze di Etosha, perlopiù su strade di ghiaia. Il minimo consueto per questo itinerario è dieci giorni. Con due settimane potete aggiungere le incisioni rupestri e gli elefanti del deserto del Damaraland. Scegliete prima l’itinerario e l’auto, poi prenotate i lodge e i campi nei parchi di conseguenza.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek e il centro",
+   "intro": "Windhoek, capitale e città di arrivo, con l’Aeroporto internazionale Hosea Kutako (WDH) a circa 40 km a est e i depositi delle auto a noleggio."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei e il sud",
+   "intro": "Le dune rosse e le conche d’argilla bianca di Sossusvlei e Deadvlei nel Parco del Namib-Naukluft e il canyon del Fish River nell’estremo sud."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund e la costa",
+   "intro": "Le strade dell’epoca tedesca e le attività nel deserto di Swakopmund, la laguna di Walvis Bay con fenicotteri e otarie e la Costa degli Scheletri a nord."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha e Damaraland",
+   "intro": "La salina e le pozze illuminate di Etosha, le incisioni rupestri di Twyfelfontein e gli elefanti adattati al deserto del Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Quali tappe abbinare",
+   "description": "Scegliete fra le dune del Namib, la costa di Swakopmund e la fauna di Etosha, secondo la base e il tragitto che ciascuna tappa richiede."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzate il viaggio",
+   "title": "Cosa decidere prima di prenotare",
+   "description": "Informatevi su visto, auto a noleggio, denaro, stagione e sicurezza sulle strade di ghiaia, e calcolate quanto costano dieci giorni in due."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Seguite il percorso, notte per notte",
+   "description": "Dieci giorni sul classico anello in auto, oppure quattordici con il Damaraland ed entrambi i lati di Etosha."
+  }
+ ]
+}
