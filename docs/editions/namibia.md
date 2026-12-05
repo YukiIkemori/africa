@@ -20,8 +20,9 @@
 | fi | translated | 20 | ERROR 0, WARNING 27 | 0 / 0 / 8 |
 | pl | translated | 20 | ERROR 0, WARNING 25 | 0 / 6 / 7 |
 | pt | translated | 20 | ERROR 0, WARNING 25 | 0 / 0 / 11 |
+| cs | translated | 20 | ERROR 0, WARNING 49 | 0 / 0 / 9 |
 
-Next language: `cs`. Remaining after Czech: `hu ro`.
+Next language: `hu`. Remaining after Hungarian: `ro`.
 
 German `country.json` description is 169 characters. `translation_numbers.py` flagged only the literal OSRM route path at `swakopmund` `sources[45].supports`. It keeps its original decimal dots so the route remains usable. The eight other-language candidates are seven original English source titles and the German land-border table in `entry-namibia` (`sections[7].paragraphs[1]`). Cross-language duplicate count on the current branch is 0.
 
@@ -65,6 +66,8 @@ Finnish `country.json` description is 163 characters. Both number candidates are
 Polish `country.json` description is 158 characters. The two number candidates are the same literal OSRM coordinates as in Norwegian. All six register candidates are the place name Fischer's Pan. The seven other-language candidates are original English source titles, and the cross-language duplicate count is 0. The 25 check warnings include the 15 recorded for Norwegian, four repeated 2027 anchors in `damaraland` and `festivals-and-events-namibia`, three decade or century expressions in `damaraland` (2) and `fish-river-canyon` (1), and three negation or limitation candidates: two activities unavailable to children under 12 in `damaraland`, and the canyon's size ranking in `fish-river-canyon`.
 
 European Portuguese `country.json` description is 149 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of 11 other-language candidates, eight are original English source titles and three are Portuguese text in `money-namibia`. The cross-language duplicate count is 0. The 25 check warnings include the 15 recorded for Norwegian, four repeated 2027 anchors in `damaraland` and `festivals-and-events-namibia`, four possible Roman numeral readings of `IVA` in `damaraland` and `fish-river-canyon`, the use of the Roman ordinal for the early 1900s (`século XX`), and one limitation in `fish-river-canyon` preserved as `inacessível a partir de Hobas`.
+
+Czech `country.json` description is 151 characters. Both number candidates are the same literal OSRM coordinates as in Norwegian. Of nine other-language candidates, eight are original English source titles and one is a Czech note about the Swakopmund menu. The cross-language duplicate count is 0. The 49 check warnings comprise 29 limitations or negations (including two original titles, the name `Commando No 1`, and intact Czech restrictions that the checker misses), 12 number warnings (four date query parameters, four repeated year anchors and four decade or century expressions), and eight English-word warnings for original titles or the restaurant names.
 
 ### English points for the pre-publication review
 
