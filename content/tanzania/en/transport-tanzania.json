@@ -413,7 +413,8 @@
    "Precision Air's site is a script shell (no route facts, not named); Air Tanzania's page supports only the Dar es Salaam fares panel. No Arusha-Dar coach or Arusha-Nairobi shuttle operator page was found; intercity coaches rest on Canada's advice.",
    "Flightlink safari sheet has no flight times; the Arusha-Seronera flight time is left to the operator. tanzania-7-days says 'about an hour': see .work/requests/transport-tanzania.md.",
    "Coastal's schedule PDFs return 404; only live terms, taxes and destinations pages are cited. Coastal's charter clause (15 to 30 kg, soft-sided recommended) differs from the shared fact sheet. Flightlink regional sheet prints return fares only; the safari sheet is agent NET one-way fares (Seronera to Zanzibar USD 395, Zanzibar to Seronera USD 230 as printed).",
-   "Home pages cited for narrow statements: TRC (SGR section menu), Azam (daily commutes), Air Tanzania (fares panel). The US advisory was not opened."
+   "Home pages cited for narrow statements: TRC (SGR section menu), Azam (daily commutes), Air Tanzania (fares panel). The US advisory was not opened.",
+   "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/kilimanjaro-airport-pickup.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://www.jaynevytours.com/tanzania-safari-park-fees.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://www.zaa.go.tz/ (403 bot protection, not bypassed). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor."
   ]
  },
  "photos": [
