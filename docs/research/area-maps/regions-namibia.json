@@ -1,0 +1,151 @@
+{
+  "scale": "country",
+  "country": "namibia",
+  "cc": "na",
+  "bbox": [
+    11.6,
+    -29.1,
+    25.4,
+    -16.8
+  ],
+  "pad": 0.03,
+  "simplify": 0.02,
+  "areas": [
+    {
+      "id": "central",
+      "name": "Windhoek and the centre",
+      "color": "a",
+      "provinces": [
+        "NA-KH"
+      ],
+      "labelAt": [
+        17.6,
+        -23.55
+      ]
+    },
+    {
+      "id": "south",
+      "name": "Sossusvlei and the south",
+      "color": "b",
+      "provinces": [
+        "NA-HA",
+        "NA-KA"
+      ],
+      "labelAt": [
+        17.6,
+        -26.3
+      ]
+    },
+    {
+      "id": "coast",
+      "name": "Swakopmund and the coast",
+      "color": "c",
+      "provinces": [
+        "NA-ER"
+      ],
+      "labelAt": [
+        15.6,
+        -21.6
+      ]
+    },
+    {
+      "id": "north",
+      "name": "Etosha and Damaraland",
+      "color": "d",
+      "provinces": [
+        "NA-KU",
+        "NA-ON",
+        "NA-OT"
+      ],
+      "labelAt": [
+        14.2,
+        -18.2
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "windhoek",
+      "name": "Windhoek",
+      "kind": "gateway",
+      "osm": "way/29989621",
+      "at": [
+        17.07727,
+        -22.57761
+      ],
+      "label": "e"
+    },
+    {
+      "id": "sossusvlei",
+      "name": "Sossusvlei",
+      "kind": "city",
+      "osm": "way/106127199",
+      "at": [
+        15.29236,
+        -24.73947
+      ],
+      "label": "w"
+    },
+    {
+      "id": "hobas",
+      "name": "Fish River Canyon",
+      "kind": "city",
+      "osm": "node/1375662579",
+      "at": [
+        17.71596,
+        -27.61891
+      ],
+      "label": "e"
+    },
+    {
+      "id": "swakopmund",
+      "name": "Swakopmund",
+      "kind": "city",
+      "osm": "node/33364835",
+      "at": [
+        14.52897,
+        -22.67684
+      ],
+      "label": "e"
+    },
+    {
+      "id": "walvis-bay",
+      "name": "Walvis Bay",
+      "kind": "gateway",
+      "osm": "node/33364834",
+      "at": [
+        14.50711,
+        -22.95576
+      ],
+      "label": "e"
+    },
+    {
+      "id": "twyfelfontein",
+      "name": "Twyfelfontein",
+      "kind": "city",
+      "osm": "way/595325523",
+      "at": [
+        14.41099,
+        -20.54842
+      ],
+      "label": "e"
+    },
+    {
+      "id": "okaukuejo",
+      "name": "Etosha (Okaukuejo)",
+      "kind": "city",
+      "osm": "way/224458802",
+      "at": [
+        15.91658,
+        -19.17793
+      ],
+      "label": "e"
+    }
+  ],
+  "pages": {
+    "first-trip-namibia": 0,
+    "best-time-namibia": 0,
+    "where-to-stay-namibia": 0
+  },
+  "legend": "se"
+}

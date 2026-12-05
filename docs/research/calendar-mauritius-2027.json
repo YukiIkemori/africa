@@ -1,0 +1,1134 @@
+{
+ "_note": "Mauritius rows for site/calendar.json, prepared 2026-12-01 and not yet in that file: validate.py rejects a calendar row until mauritius/festivals-and-events-mauritius has review.status published (\"no published country calendar\"). Move the rows into calendar.json rows at publish time, re-checking the dates. Taken from content/mauritius/en/festivals-and-events-mauritius.json. The Prime Minister's Office public-holiday list (pmo.govmu.org) covers 2026 only, so every public holiday is \"provisional\" and rests on two secondary calendars (timeanddate.com and Office Holidays, which agree on every 2027 date, read 2026-12-01); switch rows to \"confirmed\" once the official 2027 list is published. Ganesh Chaturthi falls on Sunday 5 September, so Monday 6 September is also a holiday (one row). Père Laval and the Kreol Festival are \"expected\" (usual dates; the Kreol Festival dates are announced each year). Only Maha Shivaratree is \"busy\" (roads to Grand Bassin congested and diverted, per the guide). Places are plain names, not guide links, because no Mauritius guide is published yet. Names and labels were written by hand in all 15 languages.",
+ "rows": [
+  {
+   "id": "mauritius-new-year",
+   "country": "mauritius",
+   "start": "2027-01-01",
+   "end": "2027-01-02",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "New Year",
+    "de": "Neujahr",
+    "fr": "Nouvel An",
+    "it": "Capodanno",
+    "es": "Año Nuevo",
+    "pt": "Ano Novo",
+    "pl": "Nowy Rok",
+    "cs": "Nový rok",
+    "hu": "Újév",
+    "ro": "Anul Nou",
+    "sv": "Nyår",
+    "nl": "Nieuwjaar",
+    "da": "Nytår",
+    "no": "Nyttår",
+    "fi": "Uusivuosi"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-thaipoosam-cavadee",
+   "country": "mauritius",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Thaipoosam Cavadee",
+    "de": "Thaipoosam Cavadee",
+    "fr": "Thaipoosam Cavadee",
+    "it": "Thaipoosam Cavadee",
+    "es": "Thaipoosam Cavadee",
+    "pt": "Thaipoosam Cavadee",
+    "pl": "Thaipoosam Cavadee",
+    "cs": "Thaipoosam Cavadee",
+    "hu": "Thaipoosam Cavadee",
+    "ro": "Thaipoosam Cavadee",
+    "sv": "Thaipoosam Cavadee",
+    "nl": "Thaipoosam Cavadee",
+    "da": "Thaipoosam Cavadee",
+    "no": "Thaipoosam Cavadee",
+    "fi": "Thaipoosam Cavadee"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-abolition-of-slavery",
+   "country": "mauritius",
+   "start": "2027-02-01",
+   "end": "2027-02-01",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Commemoration of the Abolition of Slavery",
+    "de": "Gedenktag der Abschaffung der Sklaverei",
+    "fr": "Commémoration de l’abolition de l’esclavage",
+    "it": "Commemorazione dell’abolizione della schiavitù",
+    "es": "Conmemoración de la abolición de la esclavitud",
+    "pt": "Comemoração da abolição da escravatura",
+    "pl": "Rocznica zniesienia niewolnictwa",
+    "cs": "Výročí zrušení otroctví",
+    "hu": "A rabszolgaság eltörlésének emléknapja",
+    "ro": "Comemorarea abolirii sclaviei",
+    "sv": "Minnesdagen för slaveriets avskaffande",
+    "nl": "Herdenking van de afschaffing van de slavernij",
+    "da": "Mindedag for slaveriets afskaffelse",
+    "no": "Minnedagen for avskaffelsen av slaveriet",
+    "fi": "Orjuuden lakkauttamisen muistopäivä"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-chinese-spring-festival",
+   "country": "mauritius",
+   "start": "2027-02-06",
+   "end": "2027-02-06",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "Port Louis"
+   ],
+   "name": {
+    "en": "Chinese Spring Festival",
+    "de": "Chinesisches Frühlingsfest",
+    "fr": "Fête du Printemps chinoise",
+    "it": "Festa di Primavera cinese",
+    "es": "Fiesta de la Primavera china",
+    "pt": "Festival da Primavera chinês",
+    "pl": "Chińskie Święto Wiosny",
+    "cs": "Čínský svátek jara",
+    "hu": "Kínai tavaszünnep",
+    "ro": "Sărbătoarea chineză a Primăverii",
+    "sv": "Kinesiska vårfesten",
+    "nl": "Chinees Lentefeest",
+    "da": "Kinesisk forårsfest",
+    "no": "Kinesisk vårfest",
+    "fi": "Kiinalainen kevätjuhla"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-maha-shivaratree",
+   "country": "mauritius",
+   "start": "2027-03-06",
+   "end": "2027-03-06",
+   "status": "provisional",
+   "busy": true,
+   "where": [
+    "Grand Bassin (Ganga Talao)"
+   ],
+   "name": {
+    "en": "Maha Shivaratree",
+    "de": "Maha Shivaratree",
+    "fr": "Maha Shivaratree",
+    "it": "Maha Shivaratree",
+    "es": "Maha Shivaratree",
+    "pt": "Maha Shivaratree",
+    "pl": "Maha Shivaratree",
+    "cs": "Maha Shivaratree",
+    "hu": "Maha Shivaratree",
+    "ro": "Maha Shivaratree",
+    "sv": "Maha Shivaratree",
+    "nl": "Maha Shivaratree",
+    "da": "Maha Shivaratree",
+    "no": "Maha Shivaratree",
+    "fi": "Maha Shivaratree"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-eid-ul-fitr",
+   "country": "mauritius",
+   "start": "2027-03-10",
+   "end": "2027-03-10",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Eid-ul-Fitr",
+    "de": "Eid al-Fitr (Fest des Fastenbrechens)",
+    "fr": "Aïd el-Fitr",
+    "it": "Eid al-Fitr",
+    "es": "Eid al-Fitr",
+    "pt": "Eid al-Fitr",
+    "pl": "Id al-Fitr",
+    "cs": "Íd al-fitr",
+    "hu": "Íd al-fitr",
+    "ro": "Eid al-Fitr",
+    "sv": "Eid al-fitr",
+    "nl": "Suikerfeest (Eid al-Fitr)",
+    "da": "Eid al-Fitr",
+    "no": "Eid al-Fitr",
+    "fi": "Eid al-Fitr"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-independence-and-republic-day",
+   "country": "mauritius",
+   "start": "2027-03-12",
+   "end": "2027-03-12",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Independence and Republic Day",
+    "de": "Tag der Unabhängigkeit und der Republik",
+    "fr": "Fête de l’Indépendance et de la République",
+    "it": "Festa dell’Indipendenza e della Repubblica",
+    "es": "Día de la Independencia y de la República",
+    "pt": "Dia da Independência e da República",
+    "pl": "Święto Niepodległości i Republiki",
+    "cs": "Den nezávislosti a republiky",
+    "hu": "A függetlenség és a köztársaság napja",
+    "ro": "Ziua Independenței și a Republicii",
+    "sv": "Självständighets- och republikdagen",
+    "nl": "Onafhankelijkheids- en Republiekdag",
+    "da": "Uafhængigheds- og republikdag",
+    "no": "Uavhengighets- og republikkdagen",
+    "fi": "Itsenäisyys- ja tasavaltapäivä"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-ougadi",
+   "country": "mauritius",
+   "start": "2027-04-07",
+   "end": "2027-04-07",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Ougadi",
+    "de": "Ougadi",
+    "fr": "Ougadi",
+    "it": "Ougadi",
+    "es": "Ougadi",
+    "pt": "Ougadi",
+    "pl": "Ougadi",
+    "cs": "Ougadi",
+    "hu": "Ougadi",
+    "ro": "Ougadi",
+    "sv": "Ougadi",
+    "nl": "Ougadi",
+    "da": "Ougadi",
+    "no": "Ougadi",
+    "fi": "Ougadi"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-labour-day",
+   "country": "mauritius",
+   "start": "2027-05-01",
+   "end": "2027-05-01",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Labour Day",
+    "de": "Tag der Arbeit",
+    "fr": "Fête du Travail",
+    "it": "Festa dei lavoratori",
+    "es": "Día del Trabajo",
+    "pt": "Dia do Trabalhador",
+    "pl": "Święto Pracy",
+    "cs": "Svátek práce",
+    "hu": "A munka ünnepe",
+    "ro": "Ziua Muncii",
+    "sv": "Första maj",
+    "nl": "Dag van de Arbeid",
+    "da": "Arbejdernes kampdag",
+    "no": "Arbeidernes dag",
+    "fi": "Vappu"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-ganesh-chaturthi",
+   "country": "mauritius",
+   "start": "2027-09-05",
+   "end": "2027-09-06",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Ganesh Chaturthi",
+    "de": "Ganesh Chaturthi",
+    "fr": "Ganesh Chaturthi",
+    "it": "Ganesh Chaturthi",
+    "es": "Ganesh Chaturthi",
+    "pt": "Ganesh Chaturthi",
+    "pl": "Ganesh Chaturthi",
+    "cs": "Ganesh Chaturthi",
+    "hu": "Ganesh Chaturthi",
+    "ro": "Ganesh Chaturthi",
+    "sv": "Ganesh Chaturthi",
+    "nl": "Ganesh Chaturthi",
+    "da": "Ganesh Chaturthi",
+    "no": "Ganesh Chaturthi",
+    "fi": "Ganesh Chaturthi"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-pere-laval-pilgrimage",
+   "country": "mauritius",
+   "start": "2027-09-08",
+   "end": "2027-09-09",
+   "status": "expected",
+   "busy": false,
+   "where": [
+    "Sainte-Croix"
+   ],
+   "name": {
+    "en": "Père Laval pilgrimage",
+    "de": "Wallfahrt zu Père Laval",
+    "fr": "Pèlerinage du père Laval",
+    "it": "Pellegrinaggio di Père Laval",
+    "es": "Peregrinación de Père Laval",
+    "pt": "Peregrinação do Père Laval",
+    "pl": "Pielgrzymka do Père Lavala",
+    "cs": "Pouť k Père Lavalovi",
+    "hu": "Père Laval-zarándoklat",
+    "ro": "Pelerinajul Père Laval",
+    "sv": "Pilgrimsfärden till Père Laval",
+    "nl": "Bedevaart naar Père Laval",
+    "da": "Pilgrimsrejsen til Père Laval",
+    "no": "Pilegrimsferden til Père Laval",
+    "fi": "Père Lavalin pyhiinvaellus"
+   },
+   "source": [
+    {
+     "url": "https://fr.allafrica.com/stories/202509090399.html",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "allAfrica: the Père Laval pilgrimage on 8 and 9 September (2025)",
+      "de": "allAfrica: die Wallfahrt zu Père Laval am 8. und 9. September (2025)",
+      "fr": "allAfrica : le pèlerinage du père Laval les 8 et 9 septembre (2025)",
+      "it": "allAfrica: il pellegrinaggio di Père Laval l’8 e il 9 settembre (2025)",
+      "es": "allAfrica: la peregrinación de Père Laval el 8 y el 9 de septiembre (2025)",
+      "pt": "allAfrica: a peregrinação do Père Laval a 8 e 9 de setembro (2025)",
+      "pl": "allAfrica: pielgrzymka do Père Lavala 8 i 9 września (2025)",
+      "cs": "allAfrica: pouť k Père Lavalovi 8. a 9. září (2025)",
+      "hu": "allAfrica: a Père Laval-zarándoklat szeptember 8-án és 9-én (2025)",
+      "ro": "allAfrica: pelerinajul Père Laval din 8 și 9 septembrie (2025)",
+      "sv": "allAfrica: pilgrimsfärden till Père Laval den 8 och 9 september (2025)",
+      "nl": "allAfrica: de bedevaart naar Père Laval op 8 en 9 september (2025)",
+      "da": "allAfrica: pilgrimsrejsen til Père Laval den 8. og 9. september (2025)",
+      "no": "allAfrica: pilegrimsferden til Père Laval 8. og 9. september (2025)",
+      "fi": "allAfrica: Père Lavalin pyhiinvaellus 8. ja 9. syyskuuta (2025)"
+     }
+    },
+    {
+     "url": "https://www.vaticannews.va/fr/pape/news/2019-09/pere-laval-maurice-francois-voyage-apostolique.html",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Vatican News: Père Laval, remembered by the Church on 9 September",
+      "de": "Vatican News: Père Laval, dessen die Kirche am 9. September gedenkt",
+      "fr": "Vatican News : le père Laval, dont l’Église fait mémoire le 9 septembre",
+      "it": "Vatican News: Père Laval, ricordato dalla Chiesa il 9 settembre",
+      "es": "Vatican News: Père Laval, a quien la Iglesia recuerda el 9 de septiembre",
+      "pt": "Vatican News: Père Laval, lembrado pela Igreja a 9 de setembro",
+      "pl": "Vatican News: Père Laval, wspominany przez Kościół 9 września",
+      "cs": "Vatican News: Père Laval, jehož památku církev slaví 9. září",
+      "hu": "Vatican News: Père Laval, akiről az egyház szeptember 9-én emlékezik meg",
+      "ro": "Vatican News: Père Laval, comemorat de Biserică pe 9 septembrie",
+      "sv": "Vatican News: Père Laval, som kyrkan minns den 9 september",
+      "nl": "Vatican News: Père Laval, die de Kerk op 9 september herdenkt",
+      "da": "Vatican News: Père Laval, som Kirken mindes den 9. september",
+      "no": "Vatican News: Père Laval, som Kirken minnes 9. september",
+      "fi": "Vatican News: Père Laval, jonka kirkko muistaa 9. syyskuuta"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-diwali",
+   "country": "mauritius",
+   "start": "2027-10-29",
+   "end": "2027-10-29",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Diwali",
+    "de": "Diwali",
+    "fr": "Diwali",
+    "it": "Diwali",
+    "es": "Diwali",
+    "pt": "Diwali",
+    "pl": "Diwali",
+    "cs": "Diwali",
+    "hu": "Diwali",
+    "ro": "Diwali",
+    "sv": "Diwali",
+    "nl": "Diwali",
+    "da": "Diwali",
+    "no": "Diwali",
+    "fi": "Diwali"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-all-saints-day",
+   "country": "mauritius",
+   "start": "2027-11-01",
+   "end": "2027-11-01",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "All Saints' Day",
+    "de": "Allerheiligen",
+    "fr": "Toussaint",
+    "it": "Ognissanti",
+    "es": "Día de Todos los Santos",
+    "pt": "Dia de Todos os Santos",
+    "pl": "Wszystkich Świętych",
+    "cs": "Svátek Všech svatých",
+    "hu": "Mindenszentek",
+    "ro": "Ziua Tuturor Sfinților",
+    "sv": "Alla helgons dag",
+    "nl": "Allerheiligen",
+    "da": "Allehelgensdag",
+    "no": "Allehelgensdag",
+    "fi": "Pyhäinpäivä"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-arrival-of-indentured-labourers",
+   "country": "mauritius",
+   "start": "2027-11-02",
+   "end": "2027-11-02",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Arrival of Indentured Labourers",
+    "de": "Ankunft der Vertragsarbeiter",
+    "fr": "Arrivée des travailleurs engagés",
+    "it": "Arrivo dei lavoratori a contratto",
+    "es": "Llegada de los trabajadores contratados",
+    "pt": "Chegada dos trabalhadores contratados",
+    "pl": "Przybycie robotników kontraktowych",
+    "cs": "Příchod smluvních dělníků",
+    "hu": "A szerződéses munkások érkezése",
+    "ro": "Sosirea muncitorilor sub contract",
+    "sv": "Kontraktsarbetarnas ankomst",
+    "nl": "Aankomst van de contractarbeiders",
+    "da": "Kontraktarbejdernes ankomst",
+    "no": "Kontraktarbeidernes ankomst",
+    "fi": "Sopimustyöläisten saapuminen"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mauritius-international-kreol-festival",
+   "country": "mauritius",
+   "start": "2027-12",
+   "end": "2027-12",
+   "status": "expected",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "International Kreol Festival",
+    "de": "Internationales Kreol-Festival",
+    "fr": "Festival International Kreol",
+    "it": "Festival internazionale Kreol",
+    "es": "Festival Internacional Kreol",
+    "pt": "Festival Internacional Kreol",
+    "pl": "Międzynarodowy Festiwal Kreol",
+    "cs": "Mezinárodní festival Kreol",
+    "hu": "Nemzetközi Kreol Fesztivál",
+    "ro": "Festivalul Internațional Kreol",
+    "sv": "Internationella Kreol-festivalen",
+    "nl": "Internationaal Kreol Festival",
+    "da": "Den Internationale Kreol-festival",
+    "no": "Den internasjonale Kreol-festivalen",
+    "fi": "Kansainvälinen Kreol-festivaali"
+   },
+   "source": {
+    "url": "https://mauritiusnow.com/blog/2024/12/09/mauritius-to-host-the-international-kreol-festival-from-12-to-22-december-2024",
+    "checkedOn": "2026-12-01",
+    "label": {
+     "en": "Mauritius Tourism Promotion Authority: International Kreol Festival 2024",
+     "de": "Mauritius Tourism Promotion Authority: Internationales Kreol-Festival 2024",
+     "fr": "Mauritius Tourism Promotion Authority : Festival International Kreol 2024",
+     "it": "Mauritius Tourism Promotion Authority: Festival internazionale Kreol 2024",
+     "es": "Mauritius Tourism Promotion Authority: Festival Internacional Kreol 2024",
+     "pt": "Mauritius Tourism Promotion Authority: Festival Internacional Kreol 2024",
+     "pl": "Mauritius Tourism Promotion Authority: Międzynarodowy Festiwal Kreol 2024",
+     "cs": "Mauritius Tourism Promotion Authority: Mezinárodní festival Kreol 2024",
+     "hu": "Mauritius Tourism Promotion Authority: Nemzetközi Kreol Fesztivál 2024",
+     "ro": "Mauritius Tourism Promotion Authority: Festivalul Internațional Kreol 2024",
+     "sv": "Mauritius Tourism Promotion Authority: Internationella Kreol-festivalen 2024",
+     "nl": "Mauritius Tourism Promotion Authority: Internationaal Kreol Festival 2024",
+     "da": "Mauritius Tourism Promotion Authority: Den Internationale Kreol-festival 2024",
+     "no": "Mauritius Tourism Promotion Authority: Den internasjonale Kreol-festivalen 2024",
+     "fi": "Mauritius Tourism Promotion Authority: Kansainvälinen Kreol-festivaali 2024"
+    }
+   }
+  },
+  {
+   "id": "mauritius-christmas-day",
+   "country": "mauritius",
+   "start": "2027-12-25",
+   "end": "2027-12-25",
+   "status": "provisional",
+   "busy": false,
+   "where": [
+    "*"
+   ],
+   "name": {
+    "en": "Christmas Day",
+    "de": "Erster Weihnachtstag",
+    "fr": "Noël",
+    "it": "Natale",
+    "es": "Navidad",
+    "pt": "Dia de Natal",
+    "pl": "Boże Narodzenie",
+    "cs": "Boží hod vánoční",
+    "hu": "Karácsony",
+    "ro": "Crăciunul",
+    "sv": "Juldagen",
+    "nl": "Eerste Kerstdag",
+    "da": "Juledag",
+    "no": "Første juledag",
+    "fi": "Joulupäivä"
+   },
+   "source": [
+    {
+     "url": "https://www.timeanddate.com/holidays/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "timeanddate.com: Mauritius public holidays 2027",
+      "de": "timeanddate.com: Feiertage auf Mauritius 2027",
+      "fr": "timeanddate.com : jours fériés à Maurice en 2027",
+      "it": "timeanddate.com: festività di Mauritius nel 2027",
+      "es": "timeanddate.com: días festivos de Mauricio en 2027",
+      "pt": "timeanddate.com: feriados da Maurícia em 2027",
+      "pl": "timeanddate.com: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "timeanddate.com: státní svátky na Mauriciu v roce 2027",
+      "hu": "timeanddate.com: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "timeanddate.com: sărbătorile legale din Mauritius în 2027",
+      "sv": "timeanddate.com: allmänna helgdagar på Mauritius 2027",
+      "nl": "timeanddate.com: feestdagen op Mauritius in 2027",
+      "da": "timeanddate.com: helligdage på Mauritius i 2027",
+      "no": "timeanddate.com: offentlige helligdager på Mauritius i 2027",
+      "fi": "timeanddate.com: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    },
+    {
+     "url": "https://www.officeholidays.com/countries/mauritius/2027",
+     "checkedOn": "2026-12-01",
+     "label": {
+      "en": "Office Holidays: Mauritius public holidays 2027",
+      "de": "Office Holidays: Feiertage auf Mauritius 2027",
+      "fr": "Office Holidays : jours fériés à Maurice en 2027",
+      "it": "Office Holidays: festività di Mauritius nel 2027",
+      "es": "Office Holidays: días festivos de Mauricio en 2027",
+      "pt": "Office Holidays: feriados da Maurícia em 2027",
+      "pl": "Office Holidays: dni ustawowo wolne na Mauritiusie w 2027 r.",
+      "cs": "Office Holidays: státní svátky na Mauriciu v roce 2027",
+      "hu": "Office Holidays: Mauritius munkaszüneti napjai 2027-ben",
+      "ro": "Office Holidays: sărbătorile legale din Mauritius în 2027",
+      "sv": "Office Holidays: allmänna helgdagar på Mauritius 2027",
+      "nl": "Office Holidays: feestdagen op Mauritius in 2027",
+      "da": "Office Holidays: helligdage på Mauritius i 2027",
+      "no": "Office Holidays: offentlige helligdager på Mauritius i 2027",
+      "fi": "Office Holidays: Mauritiuksen yleiset vapaapäivät 2027"
+     }
+    }
+   ]
+  }
+ ]
+}

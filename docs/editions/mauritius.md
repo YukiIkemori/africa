@@ -2,16 +2,136 @@
 
 ## Stage
 
-Research and English: assigned to Yuki's second Claude account (Yuki, 2026-12-01). Nothing written yet.
+**english-reviewed (accepted 2026-12-05).** All 20 guides `review.status: "published"` with `factCheckedOn`,
+`photosApprovedOn` and `offersCheckedOn` 2026-12-05; registry statuses `published`. Mauritius stays `hidden` in
+`site/country-policy.json` (noindex, no sitemap) until the publisher switches it. Merged to `main` through
+[PR #9](https://github.com/YukiIkemori/africa/pull/9). English only for now (Yuki, 2026-12-01).
 
-## Start here
+## English acceptance (2026-12-05, independent acceptor)
 
-- Skill: `.claude/skills/africavela-write-english/SKILL.md`; rules: `docs/english-edition-rules.md`.
-- Research and lineup: `YukiIkemori/others`, `research/africa/mauritius/` and `research/africa/LINEUP.md` (once merged;
-  `sources.md` holds the source register and open questions). Re-open each official page before using a fact.
-- Branch `claude/mauritius-english` from the latest `main`; open a draft PR; update this log at handover.
-  Claude in the AfricaVela project accepts, fixes and merges.
+Closed by checklist, not by re-scoring (Yuki, 2026-12-05): no new blind scorer. Method: five fact-check packets in
+parallel (4 guides each; entry, health and safety, solo female, money, transport, first trip and Port Louis at the
+highest effort) against the official pages; a cross-guide sweep of every shared fact and number; every photo opened
+and all 108 Commons records re-read (licence, author, SHA1). Mechanical gate: `edition_lint` 0 errors,
+`article_check` clean, build and `validate.py` OK, unit tests OK. `origin/main` merged (official-sources: Mauritius
+and Namibia rows both kept).
 
-## Open items
+Fixes (12): Ferney 5 km trail 1-1.5 h (blue-bay); route 215 every 30 minutes on weekdays only, no Sunday times
+(transport, port-louis); a pre-booked transfer is dearer than the counter to Blue Bay (solo-female); Black River
+Gorges "2% of the island" removed (7-days; 6,574 ha is about 3.5%); Blue Bay meals RO / BB / RO (where-to-stay);
+festival table in date order; trip-cost `costSummary.midPerPerson` 76,700 -> 77,500 with "about MUR 77,500 each" in
+the answer (validate's cost-summary check would have blocked publishing); rum distillery MUR 800 per adult in the
+food sample day; Wapalapam in Le Morne (10-days); yellow-fever age wording aligned (entry); banknote photo
+`money-mauritius-5` removed from money (the photo licence does not cover the note design; 5 photos remain).
 
-- See the "Open questions" sections in the research files.
+Left as is (minor, from the photo check): saturated heroes of 10-days and le-morne; weak catamaran photo
+trip-cost-4; best-time-7 caption "at Le Morne" (Commons says Rivière Noire District); two Jummah Mosque photos in
+port-louis; caption full stops differ by guide. Not re-read today: mauritiushelicopter.mu rates PDF (bot check, not
+worked around; le-morne's EUR 1,500 line rests on the 2026-12-02 read).
+
+## Finish pass (2026-12-05, after the handover)
+
+Resumed from `claude/mauritius-english-wip` and merged back into `claude/mauritius-english`. Fix round 2 on the 16
+guides below 8.5, a consistency sweep, round-3 scores, then the last fix round on 9 guides (booking-critical
+items only) and sweep 3. Closed by checklist, not by re-scoring (review-english SKILL 2b; Yuki, 2026-12-05).
+
+- Round-3 blind scores (before the last fixes): entry 8.3, festivals 8.2, first-trip 8.2, flic-en-flac 8.3,
+  trip-cost 8.2, money 8.3, port-louis 8.4, solo-female 8.2, transport 8.4; earlier in round 3: food 8.0,
+  belle-mare 8.2, grand-baie 7.9, blue-bay 8.2, chamarel 8.2, health 8.1, where-to-stay 8.2.
+- Checklist: no item MISSED; every undone item is recorded in its guide's review.notes. Results per guide:
+  `docs/runbooks/mauritius-english/finish-check-2026-12-05.md`.
+- Shared facts set in this pass: yellow fever by the Ministry list (Kenya, Tanzania, Rwanda, Uganda, Ethiopia,
+  Zambia among others), no separate transit rule, carry a certificate when connecting in a listed country;
+  All in One Travel Form free, every passenger, from 15 days before arrival to boarding; airport taxi 10-20%
+  extra 23:00-05:00 and 10% by card; Île aux Cerfs packages MUR 1,950 / 1,350, boats from 09:00, last package
+  boat 17:00; Île aux Aigrettes about EUR 24 per adult (booking agent); bus route 5 to Le Morne MUR 44;
+  coast-Port Louis 20-30 minutes, 30-45 at the morning rush.
+- Totals: 7 days MUR 132,100 and 10 days 155,000 for two at the hotels' lowest early-December rates
+  (trip-cost gives the December-average figures); festivals 3-5 March about MUR 30,200 all in;
+  flic-en-flac MUR 95,500; solo-female weeks MUR 44,000 / 72,000.
+- Open, no readable source (not invented): Casela day-ticket price; coast-Port Louis taxi fares; Blue Bay second
+  lagoon operator and dive price; Black River Gorges western entrance and Macchabée trail; Grand Baie local
+  taxi fares and glass-bottom boat; clinic and A&E fees; Christmas rates for the mid-range picks; contactless
+  payments; topless rule; Bras d'Eau size.
+
+## Finish gate (2026-12-05, on `d3ae253`)
+
+- `article_check` for each of the 20 guides: only `published without review.factCheckedOn`.
+- `edition_lint.py mauritius`: 20 articles, 0 errors, 0 warnings, 0 info.
+- `edition_lint.py mauritius --urls` (first run): 6 URLs not 2xx, all explained in the guides' `review.notes`:
+  allAfrica (2 x 403, food and festivals: bot protection), Nominatim search URLs (2 x 403, festivals: the API
+  refuses scripted requests), tourismauthority.mu curfew communiqué and accommodation-certificate page
+  (406, health-and-safety and solo-female-travel). None was worked around.
+- `generate.py` + `validate.py --origin https://africavela.com`: 169 pages, 0 indexable, validated.
+- `python3 -m unittest discover -s tools -p 'test_*.py'`: 344 tests OK (1 skipped).
+- `origin/main` merged on 2026-12-05 (`site/official-sources.json`: both sides kept, Mauritius row added after
+  South Africa, Kenya and Rwanda).
+
+## Blind scores
+
+14 guides passed 8.5 with the earlier writer's scorers (1-2 December). The six that had not were taken through
+two more fix rounds on 2026-12-05 with a fresh blind scorer per guide and per round (guide copy without the
+`review` block, the editor brief, rules and the two AsiaVela references; no edition siblings, no earlier
+scores). **None of the six reached 8.5; the two-round stop rule closed them by checklist.** Calibration: the
+same scorer set gave two guides that had passed before 8.0 (grand-baie, passed at 8.6) and 7.5 (blue-bay, passed
+at 8.5), so it reads about 0.5-1.0 lower than the earlier scorers, and round-to-round noise was about ±0.4.
+
+| Guide | 2026-12-05 scores (baseline, after round A, after round B) | Final |
+|---|---|---:|
+| where-to-stay-mauritius | 7.3, 7.0, 7.5 | 7.5 |
+| flic-en-flac-and-the-west | 7.3, 7.6, 7.4 | 7.4 |
+| le-morne | 7.5, 7.6, 7.6 | 7.6 |
+| mauritius-trip-cost | 7.5, 7.4, 7.0 | 7.0 |
+| mauritius-10-days | 7.4, 7.7, 7.5 | 7.5 |
+| mauritius-7-days | 7.5, 8.0, 7.8 | 7.8 |
+
+Passed earlier (unchanged in substance on 2026-12-05 except the shared budget figures in first-trip and money):
+entry, money, transport, health-and-safety, solo-female-travel, first-trip, food, port-louis,
+chamarel-and-black-river-gorges, belle-mare-and-the-east, grand-baie-and-the-north (8.6), festivals-and-events (8.5),
+best-time (8.5), blue-bay-and-mahebourg (8.5).
+
+## Shared facts to keep identical across guides
+
+Tourist fee EUR 3 per person per night, age 12 and over, from 1 Oct 2025 (MRA), on top of every room rate. Customs
+rates 30 Nov to 6 Dec 2026: EUR 1 = MUR 52.1352, USD 1 = MUR 47.8163, GBP 1 = MUR 62.2915 (reader copy: about 52.1 /
+47.8 / 62.3). Petrol MUR 77.70 a litre from 29 Sep 2026 (STC). Chamarel Geopark: non-resident adult MUR 800, child 5-11
+MUR 400. Cyclone season 1 November to 15 May (MMS). Dolphin watching only 06:00 to noon, swimming with dolphins
+06:00 to 09:00. Airport road distances: Blue Bay 11 km, Flic en Flac 47 km, Port Louis 47 km, Belle Mare 48 km,
+Le Morne 49 km, Grand Baie 72 km. Le Morne Brabant section 2 closed by the Trust's notice of 6 October 2026.
+
+Budget model (trip-cost after sweep 3, 2026-12-05): ten days for two at mid-range MUR 155,000 (77,500 each), about
+MUR 15,500 a day, MUR 9,600 of it besides the room and tourist fee; budget 102,100, upper 277,400. Breakfasts priced locally:
+Mugg & Bean near Mahébourg MUR 245 for Blue Bay, Wapalapam MUR 390 at Le Morne; the three mid-range Grand Baie
+breakfasts are inside the total at Sunset Restaurant, MUR 470 a person. Seven days for two
+at mid-range MUR 132,100. first-trip and money quote the per-day figures.
+
+## Open items for the acceptor
+
+- **Room rates** are KAYAK one-night "from" rates for stays of 3-9 December 2026 (LUX* from Mr & Mrs Smith, cheapest
+  double over the next 60 days from 1 December); hotels' own sites gave no readable rate text. Several stay
+  nights have now passed; December month averages are given separately. Rate refresh from hotel pages is open.
+- **Breakfast in Grand Baie** (mid-range) and **Île aux Aigrettes** (fee given only at booking; Mauritian Wildlife
+  Foundation site did not respond on 1 or 5 December) are outside the totals of trip-cost, 7-days and 10-days.
+- **Casela day ticket**: price shown only in a booking date picker, not as text; flic-en-flac gives the Good Morning
+  Safari (MUR 3,600) instead.
+- **Scorer asks not done (no source, or against edition rulings)**: all-in totals with rooms in destination guides
+  (rules section 14 keeps rooms in stay guides, itineraries and trip-cost; le-morne and flic-en-flac now give a
+  dated model "before the room"); sea temperature and wind by coast (no source); Martello Tower and salt-pan hours
+  and fees; La Tourelle guide channel; Karlos swim or watch-only; summit height of Le Morne Brabant; sources above
+  about 40 in le-morne (49), 10-days (98), trip-cost (57), 7-days (54).
+- **Calendar, stay-boxes, entry-table**: no Mauritius rows in `site/calendar.json`, `site/stay-boxes.json` or
+  `site/entry-table.json` (South Africa, Kenya and Rwanda have none either); the 2027 holidays from the festivals
+  guide (Cabinet highlights of 28 August 2026, PMO) are ready for them.
+- **Advisories**: UK, Canada, Germany and France read; the US State Department page answered 403 (Cloudflare), was
+  not read or worked around and is not cited; the research pack's "US Level 2" came from a secondary report and is
+  not used. Germany's October 2026 unrest/curfew note is in transport only.
+- Hotel source lines still name KAYAK stay dates (e.g. chamarel's Happy Days row, stay 3-4 December 2026), which
+  `tools/freshness.py` lists as expired.
+
+## Pages that could not be read (blocked or unreachable)
+
+travel.state.gov (403), Bank of Mauritius (TLS), the All in One Travel Form site (404), tourismmauritius.mu, gov.mu,
+mobis.mu and ntc.mu (proxy errors), MCB and SBM bank pages (script-rendered), the Ministry of Health yellow-fever
+country list, the airport operator's site, mauritian-wildlife.org (no response), the Turf Club, the Mahébourg
+council page (403), Ordermanzer town listings (script-rendered), allAfrica and Nominatim to scripted checks (403),
+tourismauthority.mu to the link checker (406).
