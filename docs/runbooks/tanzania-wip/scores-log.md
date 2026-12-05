@@ -24,6 +24,7 @@ are in STATUS.md. Each score from this session is appended here in full.
 | tanzania-trip-cost | r4 | 8.3 | kenya-trip-cost |
 | serengeti | r9 | 8.0 | maasai-mara |
 | tanzania-10-days | r3 | 7.8 | kenya-10-days |
+| food-tanzania | r7 | 8.4 | food-kenya |
 
 ## food-tanzania r6 (8.4)
 
@@ -563,3 +564,30 @@ SCORE: 7.8
 7. Either source Amaan Bungalows with a rate or cut the sentence. Name GoZanzibar once only. Rewrite the day-6 opening reason: go down early, when the crater is quiet; the permit is one half-day entry.
 8. Base the open-jaw USD 1,250 on something, such as the Cheapflights February or annual figure, or cut it to the range alone. Trim the sources towards about 40 (merge the 9 OSM links, drop Wikivoyage, Wikipedia and Migrationology where an official page carries the fact).
 9. Give day 9 two sentences on what the Mnemba reef shows (from the operator page), and add a Forodhani dish (for example Zanzibar pizza or urojo) with where to find it, in place of the Arusha mishkaki that conflicts with the plan.
+
+## food-tanzania r7 (8.4)
+
+SCORE: 8.4
+
+Spot-checks (5 December 2026), all correct: Kaka's (beef mishkaki 10,000, chips 3,000, karak chai 3,000, Tue-Sun 11:00-23:00); Fish Market Nungwi menu images (grilled octopus 20,000, fish curry and fish pilau 17,000, bring your own drinks, 10:00-21:30); Lilac PDF (wali nyama 12,000, samosa/chapati 2,000, juice 8,000, beer 5,000, 08:00-20:00, next to Exim Bank); East Point PDF (ndizi nyama 15,000, chips yai 5,000, juices 3,000, 06:30-21:00); Emerson Tea House PDF (12:30-16:00, mishkaki and kingfish USD 18). The cost table and both "for two" sums add up at 2,681. article_check and edition_lint are clean.
+
+**1. Booking help.** The answer gives two dated prices at named places ("beef mishkaki at Kaka's Barbecue on Navrat Street for TZS 10,000", "grilled octopus ... TZS 20,000"). The cost table is correct and readable. Gaps: (a) there is no cheap level. "about TZS 14,000 to 20,000 per person" covers only sit-down meals, yet the guide's own sources price chips yai at TZS 5,000 and the menu has wali maharage at TZS 6,000 (kilimanjaro uses that). (b) The evening the title is built on has no price at all: "Lukmaan, Passing Show and the Forodhani stalls publish no prices". Meanwhile tanzania-10-days budgets Lukmaan at "about USD 10 per person with a drink", so the two guides drift. (c) The title leads with nyama choma, but no place has a price for it. Kaka's lists "1/2 Choma Chicken 10,000" (already in the source's `supports`).
+
+**2. Voice.** Warm and concrete overall ("tear off a piece, roll it into a ball, press a dent into it with your thumb"; "you crush a clove leaf to smell it ... find the bright nutmeg seed"). There is one caution per topic and no "checked on". Weak spots: S2 p1 lists four prices for five items ("with a samosa or a chapati on the side and a fresh juice or a beer; its menu, dated April 2025, prices them at TZS 12,000, TZS 2,000, TZS 8,000 and TZS 5,000"), which is hard to map and puts the menu date in the sentence. S0 puts "the farm tour in Mto wa Mbu" straight after "Around Kilimanjaro the Chagga ...", which reads as if Mto wa Mbu were near Kilimanjaro. S0 p2 says "On the safari route, ... the Secret Garden Hotel's restaurant in Moshi", but Moshi is the climbing base, not the safari route.
+
+**3. Content value.** The dish descriptions are strong: ugali, mchicha, kachumbari, chips mayai, maandazi, chai ya viungo, pilau versus biryani, urojo, Zanzibar pizza, octopus in coconut and kahawa at Jaws Corner. The food box has five distinct dishes at five places on the route, with one caution each where needed. Two gaps: (a) On safari, where most readers eat 3-6 days of meals, there is only a picnic paragraph and "a full-board camp rate covers breakfast, lunch and dinner". The Kenya model gives a whole section with a named lodge and what it serves. (b) S2 "Karatu and the parks" is mostly logistics. Its third paragraph is a permit rule ("hot meals may be served there only under a permit from the Conservator"), not food. Its link promise "our Tarangire and Lake Manyara guide explains how to book it" is not kept: that guide only mentions "a home-cooked lunch with local women".
+
+**4. Consistency.** Kaka's 16,000, Fish Market 17,000/20,000, Lilac wali nyama, East Point ndizi nyama, the 2,681 rate, the Ramadan wording (round 10, linked) and the Materuni and Jaynevy references all match money-tanzania, kilimanjaro, ngorongoro-crater, solo and 10-days. The one drift is Lukmaan: "publish no prices" here, but "about USD 10" in tanzania-10-days.
+
+**5. Advisories.** One Ramadan line in the Stone Town section, scoped to Zanzibar, linked to the festivals guide, using the round-10 date. Correct.
+
+**Other.** Many sources are secondary media (Migrationology x3, Explore Parts Unknown x2, Matador, AFAR, Traveller, Wikivoyage, plus College Board for the clove history). That is acceptable for food culture, but the clove-plantation history would be better from UNESCO's Stone Town listing. There are 5 photos, all on Zanzibar or generic: none shows mainland grills or the octopus.
+
+Edits to reach 9, in order of effect:
+1. Add an "On safari" section after S2, or rebuild S2 around it. Say what a park lodge or tented camp actually serves (buffet or set menu, any Tanzanian night, what a lunch box holds), citing one named lodge's own dining page on the edition's routes (a lodge already used in where-to-stay or an itinerary, same name). Keep the Jaynevy picnic line. Cut the Conservator permit sentence, or reduce it to a clause.
+2. Add a cheap level to S6. Add table rows for East Point's chips yai (TZS 5,000) and wali maharage (TZS 6,000) and a fresh juice (TZS 3,000). Change the opening range to "about TZS 5,000 at a café counter to 20,000". Update FAQ "What does a meal cost" to match.
+3. Price the title dish. In S1 and S6, add Kaka's half choma chicken (kuku choma) at TZS 10,000 from the source already cited. Otherwise, retitle without "nyama choma" leading.
+4. Lukmaan and Forodhani: either give an "about" estimate with its basis that matches tanzania-10-days word for word ("about USD 10 per person with a drink"; the basis goes in that guide's sources, which must be cited here too), or have the coordinator remove the figure from 10-days. Do not leave both versions. For Forodhani, give one dated, sourced price range or keep the one plain gap sentence.
+5. Rewrite S2 p1 as one item, one price: "wali nyama, rice with beef stew, is TZS 12,000, a samosa or chapati TZS 2,000, a fresh juice TZS 8,000 and a beer TZS 5,000". Move "dated April 2025" to the source label or asOf. Either fix the Mto wa Mbu link promise (point to where the booking details are) or drop "explains how to book it".
+6. Change S0 p4 to: "Around Kilimanjaro the Chagga brew beer from bananas; on the Manyara road, the Mto wa Mbu farm tour calls on a Chagga family that makes it." Change S0 p2 "On the safari route" to "In Arusha and Moshi".
+7. Optional: swap one Zanzibar photo for a mainland grill photo, either nyama choma or mishkaki on charcoal (location-correct, licensed). Source the clove history from UNESCO's Stone Town page instead of College Board.

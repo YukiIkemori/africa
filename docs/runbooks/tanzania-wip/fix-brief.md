@@ -159,3 +159,10 @@ insurance + 10% buffer, as safari-tanzania computes it). The package lists park 
   is found once (kilimanjaro fixer, round 14) and then copied word for word by every guide that prices the flight;
   if no readable page gives a February fare, the totals are given without the flight and the flight is one
   separate line with the published monthly range.
+- **Lukmaan:** unpriced everywhere (no current menu or dated price); tanzania-10-days drops its 'about USD 10' (coordinator).
+- **Long-haul flight, the value (kilimanjaro fixer, 5 Dec):** "A London–Kilimanjaro economy return for February
+  2027 departures costs from about GBP 625 per person, about USD 810 each at the Bank of England's rate." Source:
+  https://www.kayak.co.uk/flight-routes/London-LON/Kilimanjaro-JRO (Feb 2027 deals GBP 625/664/680) and Bank of
+  England XUDLUSS 1.2978 on 3 Dec 2026. No open-jaw fare is readable: trips that end on Zanzibar give totals
+  WITHOUT the flight and one separate flight line ("... about USD 810 each; an open-jaw ticket home from Zanzibar
+  is quoted when you book"). Trips that return from JRO may add USD 810 each (USD 1,620 for two).
