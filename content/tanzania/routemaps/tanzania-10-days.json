@@ -1,0 +1,258 @@
+{
+  "stops": [
+    {
+      "id": "arusha",
+      "guide": "arusha",
+      "name": "Arusha",
+      "at": [
+        36.6334,
+        -3.38806
+      ],
+      "label": "n",
+      "nights": 1
+    },
+    {
+      "id": "tarangire",
+      "guide": "tarangire-and-lake-manyara",
+      "name": "Tarangire",
+      "at": [
+        35.95531,
+        -3.86749
+      ],
+      "label": "s",
+      "nights": 1
+    },
+    {
+      "id": "serengeti",
+      "guide": "serengeti",
+      "name": "Serengeti",
+      "at": [
+        34.81909,
+        -2.44672
+      ],
+      "label": "nw",
+      "nights": 2
+    },
+    {
+      "id": "ngorongoro",
+      "guide": "ngorongoro-crater",
+      "name": "Ngorongoro",
+      "at": [
+        35.59525,
+        -3.33867
+      ],
+      "label": "sw",
+      "nights": 1
+    },
+    {
+      "id": "stone-town",
+      "guide": "zanzibar-stone-town",
+      "name": "Stone Town",
+      "at": [
+        39.18718,
+        -6.16186
+      ],
+      "label": "sw",
+      "nights": 1
+    },
+    {
+      "id": "kendwa",
+      "guide": "zanzibar-beaches",
+      "name": "Kendwa",
+      "at": [
+        39.29122,
+        -5.75158
+      ],
+      "label": "e",
+      "nights": 3
+    }
+  ],
+  "via": [
+    {
+      "id": "jro",
+      "name": "Kilimanjaro Airport",
+      "at": [
+        37.07629,
+        -3.42808
+      ],
+      "label": "s"
+    },
+    {
+      "id": "olduvai",
+      "name": "Olduvai Gorge",
+      "at": [
+        35.35235,
+        -2.99618
+      ],
+      "label": "n"
+    },
+    {
+      "id": "crater",
+      "name": "Ngorongoro Crater",
+      "at": [
+        35.57881,
+        -3.17663
+      ],
+      "label": "w",
+      "guide": "ngorongoro-crater",
+      "indexGuide": false
+    },
+    {
+      "id": "gol",
+      "name": "Gol kopjes",
+      "at": [
+        35.09093,
+        -2.76799
+      ],
+      "label": "e"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "jro",
+        "arusha"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "arusha",
+        [
+          36.102,
+          -3.55
+        ],
+        [
+          35.971,
+          -3.738
+        ],
+        "tarangire"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "tarangire",
+        [
+          35.971,
+          -3.738
+        ],
+        [
+          36.102,
+          -3.55
+        ],
+        [
+          35.856,
+          -3.377
+        ],
+        [
+          35.673,
+          -3.339
+        ],
+        [
+          35.592,
+          -3.299
+        ],
+        [
+          35.5,
+          -3.2
+        ],
+        [
+          35.42,
+          -3.08
+        ],
+        [
+          35.3,
+          -2.98
+        ],
+        [
+          34.998,
+          -2.833
+        ],
+        "serengeti"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "serengeti",
+        "gol"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "serengeti",
+        [
+          34.998,
+          -2.833
+        ],
+        "olduvai",
+        [
+          35.42,
+          -3.08
+        ],
+        [
+          35.5,
+          -3.2
+        ],
+        [
+          35.592,
+          -3.299
+        ],
+        "ngorongoro"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "ngorongoro",
+        "crater"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "ngorongoro",
+        [
+          35.673,
+          -3.339
+        ],
+        [
+          35.856,
+          -3.377
+        ],
+        [
+          36.102,
+          -3.55
+        ],
+        "arusha"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "stone-town",
+        "kendwa"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "arusha",
+        "stone-town"
+      ]
+    }
+  ],
+  "legend": "sw",
+  "width": 700,
+  "bbox": [
+    34.2,
+    -6.5,
+    39.8,
+    -2.2
+  ]
+}
