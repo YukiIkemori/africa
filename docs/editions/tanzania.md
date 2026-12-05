@@ -57,7 +57,7 @@ article checks cover the indicated guide count. Full-language checks and indepen
 The original stable IDs, complete guide sets and hub descriptions were checked against the English
 baseline. All delivered guides have status `translated`.
 
-| Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number fixes pending |
+| Language | Files | Source IDs | Hub description | ERROR | WARNING | QA short / register candidates / other-language / duplicates | Number candidates |
 |---|---|---:|---:|---:|---:|---|---:|
 | sv | 21 + hub | 4,006 | 144 | 0 | 38 | 0/0/0/0 | 0 |
 | es | 21 + hub | 4,006 | 161 | 0 | 145 | 0/49/0/0 | 0 |
@@ -65,6 +65,7 @@ baseline. All delivered guides have status `translated`.
 | fr | 21 + hub | 4,006 | 164 | 0 | 12 | 0/0/0/0 | 0 |
 | de | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
 | it | 21 + hub | 4,006 | 163 | 0 | 145 | 0/0/0/0 | 0 |
+| da | 21 + hub | 4,006 | 142 | 0 | 6 | 0/113/0/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -74,6 +75,7 @@ baseline. All delivered guides have status `translated`.
 - **fr (2026-12-05):** Warnings are five repeated years, four numeral matches in XIXe, two numeral matches in VIH, and one match in the official hotel name The Z Hotel.
 - **de (2026-12-05):** The only warning is a check on the official name The Z Hotel in the lodging table. Numbers and QA scans found no pending changes.
 - **it (2026-12-05):** Warnings are 133 standalone IVA numeral matches, three combined IVA and repeated year, three repeated year alone, four XIX, one match in the official name The Z Hotel, and one visa-table exclusion retained as salvo.
+- **da (2026-12-05):** Six warnings: three retained limitations (balloon fee exclusion, national-park-only admission, smaller tidal recession), two repeated 2027 years at date-range endpoints, and the official name The Z Hotel. The 113 register candidates are Danish prepositions or I alt, with du used for address.
 
 #### English source questions for separate review
 
