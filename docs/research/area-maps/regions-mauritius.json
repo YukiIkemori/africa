@@ -1,0 +1,278 @@
+{
+  "scale": "country",
+  "country": "mauritius",
+  "cc": "mu",
+  "bbox": [
+    57.25,
+    -20.56,
+    57.86,
+    -19.94
+  ],
+  "pad": 0.01,
+  "simplify": 0.004,
+  "areas": [
+    {
+      "id": "north",
+      "name": "North",
+      "color": "a",
+      "provinces": [
+        "MU-RR",
+        "MU-PA"
+      ],
+      "names": {
+        "de": "Norden",
+        "fr": "Nord",
+        "it": "Nord",
+        "es": "Norte",
+        "sv": "Norr",
+        "nl": "Noorden",
+        "da": "Nord",
+        "no": "Nord",
+        "fi": "Pohjoinen",
+        "pl": "Północ",
+        "pt": "Norte",
+        "cs": "Sever",
+        "hu": "Észak",
+        "ro": "Nord"
+      }
+    },
+    {
+      "id": "port-louis",
+      "name": "Port Louis",
+      "color": "b",
+      "provinces": [
+        "MU-PL"
+      ],
+      "names": {
+        "de": "Port Louis",
+        "fr": "Port-Louis",
+        "it": "Port Louis",
+        "es": "Port Louis",
+        "sv": "Port Louis",
+        "nl": "Port Louis",
+        "da": "Port Louis",
+        "no": "Port Louis",
+        "fi": "Port Louis",
+        "pl": "Port Louis",
+        "pt": "Port Louis",
+        "cs": "Port Louis",
+        "hu": "Port Louis",
+        "ro": "Port Louis"
+      },
+      "labelAt": [
+        57.505,
+        -20.135
+      ]
+    },
+    {
+      "id": "west",
+      "name": "West",
+      "color": "c",
+      "provinces": [
+        "MU-BL"
+      ],
+      "clip": {
+        "MU-BL": [
+          57.2,
+          -20.37,
+          57.6,
+          -20.1
+        ]
+      },
+      "names": {
+        "de": "Westen",
+        "fr": "Ouest",
+        "it": "Ovest",
+        "es": "Oeste",
+        "sv": "Väster",
+        "nl": "Westen",
+        "da": "Vest",
+        "no": "Vest",
+        "fi": "Länsi",
+        "pl": "Zachód",
+        "pt": "Oeste",
+        "cs": "Západ",
+        "hu": "Nyugat",
+        "ro": "Vest"
+      },
+      "labelAt": [
+        57.4,
+        -20.33
+      ]
+    },
+    {
+      "id": "south",
+      "name": "South",
+      "color": "d",
+      "provinces": [
+        "MU-BL",
+        "MU-SA",
+        "MU-GP"
+      ],
+      "clip": {
+        "MU-BL": [
+          57.2,
+          -20.6,
+          57.6,
+          -20.37
+        ]
+      },
+      "names": {
+        "de": "Süden",
+        "fr": "Sud",
+        "it": "Sud",
+        "es": "Sur",
+        "sv": "Söder",
+        "nl": "Zuiden",
+        "da": "Syd",
+        "no": "Sør",
+        "fi": "Etelä",
+        "pl": "Południe",
+        "pt": "Sul",
+        "cs": "Jih",
+        "hu": "Dél",
+        "ro": "Sud"
+      }
+    },
+    {
+      "id": "east",
+      "name": "East",
+      "color": "e",
+      "provinces": [
+        "MU-FL"
+      ],
+      "names": {
+        "de": "Osten",
+        "fr": "Est",
+        "it": "Est",
+        "es": "Este",
+        "sv": "Öster",
+        "nl": "Oosten",
+        "da": "Øst",
+        "no": "Øst",
+        "fi": "Itä",
+        "pl": "Wschód",
+        "pt": "Este",
+        "cs": "Východ",
+        "hu": "Kelet",
+        "ro": "Est"
+      }
+    }
+  ],
+  "points": [
+    {
+      "id": "port-louis",
+      "name": "Port Louis",
+      "kind": "city",
+      "q": "Port Louis, Mauritius",
+      "names": {
+        "fr": "Port-Louis"
+      },
+      "label": "s",
+      "osm": "node/243819778",
+      "at": [
+        57.5028,
+        -20.16245
+      ]
+    },
+    {
+      "id": "grand-baie",
+      "name": "Grand Baie",
+      "kind": "city",
+      "q": "Grand Baie, Mauritius",
+      "osm": "node/1663012341",
+      "at": [
+        57.58463,
+        -20.01302
+      ]
+    },
+    {
+      "id": "flic-en-flac",
+      "name": "Flic en Flac",
+      "kind": "city",
+      "q": "Flic en Flac, Mauritius",
+      "osm": "node/821712185",
+      "at": [
+        57.36914,
+        -20.27897
+      ]
+    },
+    {
+      "id": "chamarel",
+      "name": "Chamarel",
+      "kind": "city",
+      "q": "Chamarel, Mauritius",
+      "osm": "node/828423332",
+      "at": [
+        57.39127,
+        -20.42531
+      ]
+    },
+    {
+      "id": "le-morne",
+      "name": "Le Morne",
+      "kind": "city",
+      "q": "Le Morne, Mauritius",
+      "osm": "node/2188770291",
+      "at": [
+        57.34511,
+        -20.46845
+      ]
+    },
+    {
+      "id": "mahebourg",
+      "name": "Mahébourg",
+      "kind": "city",
+      "q": "Mahébourg, Mauritius",
+      "osm": "node/247166946",
+      "at": [
+        57.70606,
+        -20.4111
+      ]
+    },
+    {
+      "id": "airport",
+      "name": "Airport (MRU)",
+      "kind": "airport",
+      "q": "Sir Seewoosagur Ramgoolam International Airport",
+      "names": {
+        "de": "Flughafen (MRU)",
+        "fr": "Aéroport (MRU)",
+        "it": "Aeroporto (MRU)",
+        "es": "Aeropuerto (MRU)",
+        "sv": "Flygplats (MRU)",
+        "nl": "Luchthaven (MRU)",
+        "da": "Lufthavn (MRU)",
+        "no": "Lufthavn (MRU)",
+        "fi": "Lentoasema (MRU)",
+        "pl": "Lotnisko (MRU)",
+        "pt": "Aeroporto (MRU)",
+        "cs": "Letiště (MRU)",
+        "hu": "Repülőtér (MRU)",
+        "ro": "Aeroport (MRU)"
+      },
+      "osm": "way/224372716",
+      "at": [
+        57.68495,
+        -20.43256
+      ]
+    },
+    {
+      "id": "belle-mare",
+      "name": "Belle Mare",
+      "kind": "city",
+      "q": "Belle Mare, Mauritius",
+      "osm": "node/1846015236",
+      "at": [
+        57.77473,
+        -20.19834
+      ]
+    }
+  ],
+  "pages": {
+    "first-trip-mauritius": 0,
+    "best-time-mauritius": 0,
+    "where-to-stay-mauritius": 0
+  },
+  "legend": "nw"
+}
