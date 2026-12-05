@@ -1,0 +1,48 @@
+{
+  "title": "Namibia travel guides: Sossusvlei, Swakopmund and Etosha by road",
+  "description": "Plan a Namibia self-drive loop from Windhoek to the Sossusvlei dunes, Swakopmund and Etosha, with guides to entry, car hire, park fees, costs, seasons and safety.",
+  "heading": "Namibia",
+  "intro": "Most first trips to Namibia are a road trip. From Windhoek a loop of about 1,750 km runs south-west to the red dunes of Sossusvlei, west to the cool Atlantic town of Swakopmund and north to the waterholes of Etosha, mostly on gravel. Ten days is the usual minimum for that loop; with two weeks you can add the rock engravings and desert elephants of Damaraland. Decide the route and the car first, then book the lodges and park camps around it.",
+  "regions": [
+    {
+      "slug": "central",
+      "name": "Windhoek and the centre",
+      "intro": "Windhoek, the capital and arrival city, with Hosea Kutako International Airport (WDH) about 40 km to the east and the hire-car depots."
+    },
+    {
+      "slug": "south",
+      "name": "Sossusvlei and the south",
+      "intro": "The red dunes and white clay pans of Sossusvlei and Deadvlei in the Namib-Naukluft Park, and the Fish River Canyon in the far south."
+    },
+    {
+      "slug": "coast",
+      "name": "Swakopmund and the coast",
+      "intro": "Swakopmund's German-era streets and desert activities, the Walvis Bay lagoon with its flamingos and seals, and the Skeleton Coast to the north."
+    },
+    {
+      "slug": "north",
+      "name": "Etosha and Damaraland",
+      "intro": "Etosha's salt pan and floodlit waterholes, and the rock engravings of Twyfelfontein and the desert-adapted elephants of Damaraland."
+    }
+  ],
+  "sections": [
+    {
+      "slug": "destinations",
+      "name": "Destinations",
+      "title": "Which places to put together",
+      "description": "Choose between the dunes of the Namib, the coast at Swakopmund and the game of Etosha, with the base and the drive each one needs."
+    },
+    {
+      "slug": "planning",
+      "name": "Plan your trip",
+      "title": "Before you commit to the trip",
+      "description": "Sort out the visa, the hire car, money, the season and safety on gravel roads, and what ten days cost for two."
+    },
+    {
+      "slug": "itineraries",
+      "name": "Itineraries",
+      "title": "Follow the route night by night",
+      "description": "Ten days on the classic self-drive loop, or fourteen with Damaraland and both sides of Etosha."
+    }
+  ]
+}
