@@ -1,0 +1,230 @@
+{
+  "stops": [
+    {
+      "id": "flic-en-flac",
+      "guide": "flic-en-flac-and-the-west",
+      "name": "Flic en Flac",
+      "at": [
+        57.36914,
+        -20.27897
+      ],
+      "label": "w",
+      "nights": 3
+    },
+    {
+      "id": "grand-baie",
+      "guide": "grand-baie-and-the-north",
+      "name": "Grand Baie",
+      "at": [
+        57.58463,
+        -20.01302
+      ],
+      "label": "ne",
+      "nights": 3
+    }
+  ],
+  "via": [
+    {
+      "id": "mru",
+      "name": "Airport (MRU)",
+      "at": [
+        57.68495,
+        -20.43256
+      ],
+      "label": "se"
+    },
+    {
+      "id": "chamarel",
+      "name": "Chamarel",
+      "at": [
+        57.39127,
+        -20.42531
+      ],
+      "label": "e",
+      "guide": "chamarel-and-black-river-gorges"
+    },
+    {
+      "id": "le-morne",
+      "name": "Le Morne",
+      "at": [
+        57.34511,
+        -20.46845
+      ],
+      "label": "sw",
+      "guide": "le-morne"
+    },
+    {
+      "id": "port-louis",
+      "name": "Port Louis",
+      "at": [
+        57.5028,
+        -20.16245
+      ],
+      "label": "e",
+      "guide": "port-louis"
+    },
+    {
+      "id": "trou-d-eau-douce",
+      "name": "Trou d'Eau Douce",
+      "at": [
+        57.78497,
+        -20.23975
+      ],
+      "label": "w",
+      "guide": "belle-mare-and-the-east"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "mru",
+        [
+          57.63253,
+          -20.43331
+        ],
+        [
+          57.57279,
+          -20.38437
+        ],
+        [
+          57.54353,
+          -20.32406
+        ],
+        [
+          57.51323,
+          -20.28339
+        ],
+        [
+          57.46145,
+          -20.29051
+        ],
+        "flic-en-flac"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "flic-en-flac",
+        "chamarel"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "flic-en-flac",
+        "le-morne"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "flic-en-flac",
+        [
+          57.40477,
+          -20.27777
+        ],
+        [
+          57.42548,
+          -20.22795
+        ],
+        [
+          57.44998,
+          -20.20672
+        ],
+        [
+          57.48112,
+          -20.20638
+        ],
+        [
+          57.48932,
+          -20.1639
+        ],
+        "port-louis"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "port-louis",
+        [
+          57.50612,
+          -20.15032
+        ],
+        [
+          57.52967,
+          -20.1291
+        ],
+        [
+          57.56466,
+          -20.10498
+        ],
+        [
+          57.59025,
+          -20.09252
+        ],
+        [
+          57.61227,
+          -20.05043
+        ],
+        "grand-baie"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "grand-baie",
+        [
+          57.6128,
+          -20.06651
+        ],
+        [
+          57.682,
+          -20.105
+        ],
+        [
+          57.74,
+          -20.175
+        ],
+        "trou-d-eau-douce"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "grand-baie",
+        [
+          57.6128,
+          -20.06651
+        ],
+        [
+          57.56187,
+          -20.15845
+        ],
+        [
+          57.54129,
+          -20.25061
+        ],
+        [
+          57.536,
+          -20.29782
+        ],
+        [
+          57.5976,
+          -20.40566
+        ],
+        "mru"
+      ]
+    }
+  ],
+  "legend": "se",
+  "bbox": [
+    57.2,
+    -20.55,
+    57.9,
+    -19.95
+  ]
+}

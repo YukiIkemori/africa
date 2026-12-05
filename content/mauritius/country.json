@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius travel guides to beaches, lagoons and the island's coasts | AfricaVela",
+ "description": "Plan a Mauritius trip around one coast or three bases. Compare Grand Baie, Flic en Flac, Le Morne, Belle Mare and Blue Bay, with entry rules and cyclone timing.",
+ "heading": "Mauritius",
+ "intro": "Mauritius is small, but its coasts behave differently: the north and west are sheltered, the south-west has the mountain and the kite beaches, and the east takes the trade winds. Pick a base for each part of the trip, then check the cyclone months before booking the flight.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "North",
+   "intro": "Grand Baie, Pereybère and the boat trips to the northern islets."
+  },
+  {
+   "slug": "west",
+   "name": "West",
+   "intro": "Flic en Flac, Tamarin and the sunset coast."
+  },
+  {
+   "slug": "south",
+   "name": "South and south-west",
+   "intro": "Le Morne, Chamarel, the Black River Gorges and Blue Bay with Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "East",
+   "intro": "Belle Mare, Trou d'Eau Douce and Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "The capital: Aapravasi Ghat, the central market and the Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Where to spend the night",
+   "description": "Choose a coast or a town base and decide which outings fit."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan your trip",
+   "title": "Before you book",
+   "description": "Entry rules, cyclone season, transport, money, health and safety."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineraries",
+   "title": "One week or ten days",
+   "description": "Two bases in seven days, or three bases around the island in ten."
+  }
+ ]
+}
