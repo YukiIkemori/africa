@@ -19,6 +19,20 @@ class ContextRegressionTests(unittest.TestCase):
                 self.assertEqual(text_checks('de', source, target, strict=True)[0], [])
                 self.assertTrue(text_checks('de', source, changed, strict=True)[0])
 
+    def test_trail_identifiers_do_not_merge_with_distance(self):
+        source = 'section 2 760 m up a gully, grade 3, 260 m to 492 m'
+        target = 'Abschnitt 2 führt 760 m durch eine Rinne, Grad 3, von 260 m auf 492 m'
+        self.assertEqual(text_checks('de', source, target, strict=True)[0], [])
+        self.assertTrue(text_checks('de', source, target.replace('760 m', '761 m'),
+                                    strict=True)[0])
+
+    def test_bed_and_breakfast_is_not_a_currency(self):
+        source = 'Licensed B&Bs and guest houses among 114 hotels'
+        target = 'Zugelassene Frühstückspensionen und Gästehäuser unter 114 Hotels'
+        self.assertEqual(text_checks('de', source, target, strict=True)[0], [])
+        self.assertTrue(text_checks('de', 'Pay Bs 114', 'Zahlen Sie 114',
+                                    strict=True)[0])
+
     def test_fare_list_and_grouped_train_fare(self):
         source = 'CNY 790 to 988, 421 to 506'
         target = 'CNY 790 a 988, 421 a 506'
