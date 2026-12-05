@@ -7,7 +7,7 @@
  "title": "Where to stay in Tanzania: Arusha, safari camps, Stone Town and the beaches",
  "description": "Ten bases and 30 named hotels and camps with rates for December 2026 and January to March 2027, from Arusha and the Serengeti to Stone Town and the Zanzibar beaches.",
  "intro": "A Tanzania trip is usually two stays in one: a safari circuit in the north, then a beach on Zanzibar. The northern parks have few hotels, most of them camps booked through the safari operator, and on top of the room each park charges a fee per adult for every 24 hours, with a concession fee per person per night at camps inside a park. Zanzibar has the opposite problem: dozens of beach villages that look alike on a map and differ by tide and mood. This guide compares ten bases and names three hotels or camps in each, with rates for December 2026 and for January to March 2027.",
- "answer": "For the classic trip sleep **1 night in Arusha, 1 in Tarangire, 2 in the Serengeti** (Seronera all year, **Ndutu** in the Ngorongoro Conservation Area from about December to March, or **Kogatende** for the Mara River crossings from about July to October), **1 in Karatu or on the crater rim**, then **1 in Stone Town and 3 to 4 on a beach**: Kendwa swims at every tide and at Nungwi the sea goes out less far, while at Paje and Jambiani it goes out a long way at low tide. Book the Serengeti camp first, through your operator, because it sets the route. From January to March, on agents' rate tables (mostly their 2026 rates), full-board doubles run about USD 370 to 430 at mid-range camps in Tarangire and Seronera and USD 700 to 1,360 at Ndutu, and the park fee comes on top: USD 82.60 per adult per 24 hours in the Serengeti, or the Conservation Area fee that operators list at USD 70.80 at Ndutu and on the rim.",
+ "answer": "For the classic trip sleep **1 night in Arusha, 1 in Tarangire, 2 in the Serengeti** (Seronera all year, **Ndutu** in the Ngorongoro Conservation Area from about December to March, or **Kogatende** for the Mara River crossings from about July to October), **1 in Karatu or on the crater rim**, then **1 in Stone Town and 3 to 4 on a beach**: Kendwa swims at every tide and at Nungwi the sea goes out less far, while at Paje and Jambiani it goes out a long way at low tide. Book the Serengeti camp first, through your operator, because it sets the route. From January to March, on agents' rate tables (mostly their 2026 rates), full-board doubles run about USD 370 to 430 at mid-range camps in Tarangire and Seronera and USD 700 to 1,360 at Ndutu, and the park fee comes on top: TZS 178,850 (about USD 67) per adult per 24 hours in the Serengeti, or the Conservation Area fee that operators list at USD 70.80 at Ndutu and on the rim.",
  "searchIntent": "Where to stay in Tanzania: Arusha, Karatu, crater rim, Tarangire, Serengeti camps, Ndutu, Stone Town and Zanzibar beach hotels with rates",
  "keywords": [
   "where to stay in tanzania",
@@ -28,7 +28,7 @@
   "mode": "gateway"
  },
  "publishedAt": "2026-12-01",
- "modifiedAt": "2026-12-02",
+ "modifiedAt": "2026-12-05",
  "sections": [
   {
    "title": "Choose a base for each stop",
@@ -99,10 +99,10 @@
   },
   {
    "title": "What a camp rate covers and what is added",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-05",
    "paragraphs": [
     "Read a quoted rate in three layers. First, the meal basis: **full board** is the room with breakfast, lunch and dinner, usually with tea, coffee and water; **half board** drops lunch; an **all-inclusive** rate adds drinks and, at the top end, game drives and airstrip transfers (Dunia, above). Second, the fees left out of the rate: the park or conservation-area fee per person per 24 hours, and, at lodges and camps inside a park, a concession fee per person per night, amounts in the [safari guide](tanzania/safari-tanzania). Third, the vehicle and guide, which your operator quotes on its own line.",
-    "One night shows the gap. In February the room for two at Kati Kati is USD 430; the Serengeti park fee (USD 82.60 per adult) and the special camping fee, which the camp's agent lists at USD 71 per adult per night, add about USD 310, so the night costs about USD 740 before the vehicle and the taxes the camp adds. In Karatu those two layers do not apply to the night. The Serengeti fee is lower from 15 March to 15 May.",
+    "One night shows the gap. In February the room for two at Kati Kati is USD 430; the Serengeti park fee (TZS 178,850, about USD 67, per adult) and the special camping fee, which the camp's agent lists at USD 71 per adult per night, add about USD 280, so the night costs about USD 710 before the vehicle and the taxes the camp adds. In Karatu those two layers do not apply to the night. These are TANAPA's 2026/27 tariff rates, listed in Tanzanian shillings with 18% VAT included. The Serengeti rate is valid to 14 March 2027; TANAPA has not yet listed its rates from 15 March 2027.",
     "Camps in the parks are unfenced, so wildlife walks through at night: after dark, ask for a staff escort between your tent and the dining area."
    ]
   },
@@ -633,10 +633,10 @@
    "checkedOn": "2026-12-02"
   },
   {
-   "label": "Tanzania National Parks Authority (TANAPA) · Tariffs 1 July 2023 to 30 June 2024",
-   "url": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1688147569-TARIFFS%20Design%20202324.pdf",
-   "supports": "The Serengeti conservation fee for non-EAC adults, USD 70 net of 18% VAT, peak season 16 May to 14 March (USD 82.60 with VAT).",
-   "checkedOn": "2026-12-01"
+   "label": "Tanzania National Parks (TANAPA) · Tariff 2026/27 (entrance fees)",
+   "url": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
+   "supports": "Serengeti National Park entrance fee for a non-resident adult, TZS 178,850 per 24 hours (about USD 67 at TZS 2,681 per USD), the tariff's \"entry high\" rate valid 16 May 2026 to 14 March 2027, with 18% VAT included; no entrance rate listed yet from 15 March 2027.",
+   "checkedOn": "2026-12-05"
   },
   {
    "label": "OpenStreetMap · car route Arusha to Seronera",
@@ -762,13 +762,13 @@
    "Coordinator sweep (5 December 2026): Nungwi tide wording as zanzibar-beaches (owner): Kendwa at every tide, Nungwi's sea goes out less far than on the east coast.",
    "Coordinator sweep (5 December 2026): Kelele Square placed as zanzibar-stone-town and OSM do (western tip of the Shangani seafront quarter), not 'inland'.",
    "Pass after blind score r5 (7.9), 5 December 2026: Treetops now on Elewana's own 2026 rates page (re-read 5 Dec: USD 849 pps full board 4 Jan-31 Mar and 1 Nov-19 Dec, 1,038 pps 20 Dec-3 Jan) per round 13, table range 250-2,076 / 300-1,698; the drinks-included claim (agent's table) cut; African Spice sentence cut from section 0; Kelele Square fixed. Not done: r5 items 2-4 (Paje/Nungwi mid-range rates, getting-to-each-base lines, day-total table), Serena 'about', photo-2 consulate clause.",
-   "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/tanzania-safari-park-fees.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2026.pdf (404 now (page removed after it was read)); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2027.pdf (404 now (page removed after it was read)). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor."
+   "URL check, edition_lint --urls on 5 December 2026: https://www.jaynevytours.com/tanzania-safari-park-fees.html (406 to the lint client only; the same page opens with a browser User-Agent, spot-checked 5 December); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2026.pdf (404 now (page removed after it was read)); https://zurizanzibar.com/media-assets/ZURI_ZANZIBAR_Rack_Rates_2027.pdf (404 now (page removed after it was read)). Facts from these pages rest on the earlier reads recorded in this guide's notes; 404 pages are open items for the acceptor.",
+   "2026-12-05 round 15 sweep: Serengeti fee moved from USD 82.60 (2023/24 PDF) to TANAPA's live 2026/27 tariff, TZS 178,850 (about USD 67) per non-resident adult per 24 hours, re-read on the tariff API 5 December 2026 (answer, rate-layers section, source entry; the 2023/24 PDF source replaced). Kati Kati February night for two recomputed: fees 2 x 67 + 2 x 71 = 276, about USD 280 (was 2 x 82.60 + 2 x 71 = 307.20, about USD 310); night 430 + 276 = 706, about USD 710 (was about USD 740). 'Lower from 15 March to 15 May' replaced by the fee-basis sentence and 'TANAPA has not yet listed its rates from 15 March 2027'. The earlier note on USD 82.60 is superseded. Unchanged: Ngorongoro Conservation Area fee USD 70.80 (Jaynevy), Ngorongoro Safari Lodge camping fee USD 59 and Kati Kati special camping fee USD 71 (agents' rate tables, not the TANAPA entrance tariff). No exchange-rate figure appears in the reader text."
   ]
  },
  "photos": [
   "where-to-stay-tanzania-6",
   "where-to-stay-tanzania-2",
-  "where-to-stay-tanzania-3",
   "where-to-stay-tanzania-4",
   "where-to-stay-tanzania-5"
  ]

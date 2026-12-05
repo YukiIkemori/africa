@@ -166,3 +166,59 @@ insurance + 10% buffer, as safari-tanzania computes it). The package lists park 
   England XUDLUSS 1.2978 on 3 Dec 2026. No open-jaw fare is readable: trips that end on Zanzibar give totals
   WITHOUT the flight and one separate flight line ("... about USD 810 each; an open-jaw ticket home from Zanzibar
   is quoted when you book"). Trips that return from JRO may add USD 810 each (USD 1,620 for two).
+
+## Round 15 decisions (2026-12-05, writer session 3, after the acceptance pass `371bc85`)
+- **The acceptance pass stands.** Keep every fix of `371bc85` (`docs/precheck/tanzania/audit.md`): agent rates
+  (African Spice Safaris, Tourgy Tourz) labelled as agent rates; Flightlink USD 319 is a RETURN fare (one-way fares
+  are set in its booking system); Kati Kati's special campsite fee USD 71 per person per night and taxes extra, as its
+  own page lists them; first-trip advisory scope includes France's Lindi, Ruvuma, Kagera and Kigoma; Zuri USD 1,220
+  attributed to Go2Africa; serengeti fly-in back leg USD 295; trip-cost mid per person 3,940.
+- **TANAPA fees (replaces decision 1 amounts and the round-5/8 fee-basis sentence).** TANAPA's live tariff
+  (`https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff`, whose table loads from
+  `https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000`,
+  re-read 5 December 2026) lists the 2026/27 fees in Tanzanian shillings, "inclusive of 18% VAT where applicable",
+  valid 24 hours from entry. It replaces the 2023/24 USD PDF for every TANAPA amount. Non-resident adult, per 24 hours:
+  **Serengeti TZS 178,850 (about USD 67)**; **Tarangire, Lake Manyara and Arusha National Park TZS 127,750 (about
+  USD 48)** — these four are the tariff's "entry high" rates, valid 16 May 2026 to 14 March 2027; **Kilimanjaro
+  TZS 178,850 (about USD 67)**, one rate to 30 June 2027. Children 5-15 (non-resident): Serengeti and Kilimanjaro
+  TZS 51,100, the other three TZS 38,325. The tariff lists no entrance rate yet for 15 March 2027 onwards: write once,
+  where the season matters, "TANAPA has not yet listed its rates from 15 March 2027" (no "less from 15 March to
+  15 May", no 70.80 / 53.10). Fee-basis sentence, word for word, once where a TANAPA fee first appears: "These are
+  TANAPA's 2026/27 tariff rates, listed in Tanzanian shillings with 18% VAT included." USD equivalents use the Bank of
+  Tanzania mean rate of TZS 2,681 per USD on 1 December 2026 (money-tanzania's source) and are written "about USD 67" /
+  "about USD 48"; models that add fees use USD 67 and USD 48 per person per 24 hours (recompute every total and every
+  per-person figure). Other TANAPA lines from the same data (category filter changed in the URL), amounts in
+  safari-tanzania only unless a model prices them: concession fee, non-resident adult per night, Tarangire, Lake
+  Manyara, Arusha and Kilimanjaro TZS 102,200 all year; Serengeti TZS 153,300 listed only for July-September 2026
+  (no amount listed for other months: say so in one plain sentence in safari-tanzania); vehicle entry, locally
+  registered 2,001-3,000 kg, TZS 35,000; licensed guide entry TZS 0; camping crew entry TZS 1,500. Source entry
+  (use exactly): label "Tanzania National Parks (TANAPA) · Tariff 2026/27 (entrance fees)", url the API URL above,
+  supports stating the amounts used, checkedOn "2026-12-05". Remove the 2023/24 PDF source wherever no amount still
+  rests on it. Fees for the Ngorongoro Conservation Area (operators list USD 70.80; crater service fee USD 295) are
+  NOT TANAPA and do not change. Packages that include park fees (Nkollo, Altezza, Go Serengeti, Avocet...) keep
+  their package prices; only the fee lines and DIY models change.
+- **Exchange rate everywhere:** "TZS 2,681" per USD (Bank of Tanzania mean, 1 December 2026); no 2,680.
+- **money-tanzania:** park fees are listed in shillings now; do not say park fees are paid in US dollars.
+
+## Round 16 decisions (2026-12-05, writer session 3; REPLACES the round-15 TANAPA amounts)
+- **TANAPA amounts are before VAT.** The 2026/27 tariff data lists each non-resident amount as the 2023/24 net USD
+  figure x TZS 2,555 (Serengeti 178,850 = 70 x 2,555; Tarangire 127,750 = 50 x 2,555), and the 2023/24 PDF says "All
+  charges are VAT (18%) exclusive". A visitor pays the listed amount plus 18% VAT. Per non-resident adult per 24 hours,
+  with VAT: **Serengeti TZS 211,043 (about USD 79)**; **Tarangire, Lake Manyara and Arusha National Park TZS 150,745
+  (about USD 56)** (both valid 16 May 2026-14 March 2027); **Kilimanjaro TZS 211,043 (about USD 79)** to 30 June 2027.
+  Children 5-15: TZS 60,298 (Serengeti, Kilimanjaro) and TZS 45,224 (the other three). Concession, non-resident adult
+  per night: TZS 120,596 (about USD 45) in Tarangire, Lake Manyara, Arusha and Kilimanjaro; Serengeti TZS 180,894
+  (about USD 67) listed for July-September 2026 only. Locally registered vehicle 2,001-3,000 kg TZS 41,300; Gol kopjes
+  vehicle entry TZS 30,149; camping crew TZS 1,770. Models add USD 79 and USD 56 per person per 24 hours.
+  Fee-basis sentence, word for word, once where a TANAPA fee first appears: "TANAPA's 2026/27 tariff lists its fees
+  in Tanzanian shillings before 18% VAT; the amounts here include the VAT." Sources: the round-15 API entry (supports:
+  the net shilling amounts used) AND the 2023/24 PDF (supports: "All charges are VAT (18%) exclusive"; the same net
+  amounts in USD). "TANAPA has not yet listed its rates from 15 March 2027" stays.
+- **Nkollo model (owner safari-tanzania):** the package includes the round-trip airport transfer, so no separate JRO
+  line: about USD 5,350 for two, about USD 2,680 each, about USD 6,970 with London flights.
+- **tanzania-trip-cost totals:** budget USD 5,070 (2,540 each); mid-range USD 7,800 (3,900 each; 9,420 with London
+  flights); comfort USD 14,320 (7,160 each). Guides quoting them copy them.
+- **Arusha-Lodoare gate:** keep round 6 ("about 160 km, about two hours of driving"; the NCAA's own figure). An
+  operator's longer range may follow once, attributed, in ngorongoro-crater only.
+- **Long-haul flight:** the GBP 625 / USD 810 sentence stays word for word; a guide may add KAYAK's typical range from
+  the same page ("Returns on the route more typically cost GBP 732 to 1,076, about USD 950 to 1,400 each").
