@@ -204,7 +204,8 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 - **es: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `e1dcb7f`。
 - **sv: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `3ee90ea`。
 - **nl: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `fbb5c47`。
-- **da: translated**。全19ガイドと `country.json`、計3,042安定ID。次は no。
+- **da: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `71b79dd`。
+- **no: translated**。ノルウェー語ブークモール。全19ガイドと `country.json`、計3,042安定ID。次は fi。
 
 | 言語 | ステータス | ERROR | WARNING | short | register 候補 | 他言語候補 |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
@@ -215,6 +216,7 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
 | sv | translated | 0 | 7 | 0 | 0 | 2 |
 | nl | translated | 0 | 8 | 0 | 0 | 11 |
 | da | translated | 0 | 7 | 0 | 101 | 2 |
+| no | translated | 0 | 7 | 0 | 8 | 2 |
 
 de の WARNING は数詞・時刻の表記差5件、引用・固有名・限定語の検出6件。register は Tour du Rwanda 等の固有名、他言語候補は英語の出典ラベル。数字整形候補2件は OSRM の座標・URL 断片だったため、原表記を保持した。注意箇所の対照検索では渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、期限、空港送迎、夜間・国境・マラリアの条件を確認した。トップ説明は165文字でキガリの1～2泊を保持。
 
@@ -229,6 +231,8 @@ sv の WARNING は引用・固有名・限定語の検出7件。他言語候補2
 nl の WARNING は引用・固有名・限定語の検出8件。他言語候補11件は英語の出典ラベル2件とオランダ語の文・表9件。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は170文字でキガリの1～2泊を保持。
 
 da の WARNING は引用・固有名・限定語の検出7件。register 候補101件は前置詞 I とローマ数字 I の検出。他言語候補2件は英語の出典ラベル。sv と同一の1件は地名・泊数の並び。数字整形候補各2件は座標・URL 断片だったため原表記を保持した。トップ説明は162文字でキガリの1～2泊を保持。
+
+no の WARNING は引用・固有名・限定語の検出7件。register 候補8件は三人称所有格 deres の検出。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は166文字でキガリの1～2泊を保持。
 
 英語原文の疑義（翻訳のみ、原文は未変更）:
 
