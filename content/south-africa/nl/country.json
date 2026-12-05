@@ -1,0 +1,43 @@
+{
+ "title": "Reisgidsen voor Zuid-Afrika: Kaapstad, de Tuinroute en Kruger",
+ "description": "Plan Kaapstad, de wijnlanden en de Tuinroute, een safari in Kruger of allebei. Lees over inreisregels, autorijden, kosten, seizoenen en veiligheid in Zuid-Afrika.",
+ "heading": "Zuid-Afrika",
+ "intro": "De meeste eerste reizen naar Zuid-Afrika combineren twee heel verschillende plekken: Kaapstad, met de Tafelberg boven de stad en de wijnvalleien op een uur landinwaarts, en de bush van Kruger in het noordoosten, waar de dag vóór zonsopgang aan de parkpoort begint. Een binnenlandse vlucht verbindt beide in ongeveer twee uur. Kies een van beide of allebei en stem daar je overnachtingen, huurauto en reistijd op af.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kaapstad en de West-Kaap",
+   "intro": "Kaapstad, de wijnvalleien van Stellenbosch en Franschhoek, het walvisseizoen bij Hermanus en de Tuinroute oostwaarts naar Knysna en Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger en de Panoramaroute",
+   "intro": "Johannesburg als vertrekpunt, de kampen en privéreservaten van Kruger en onderweg de uitkijkpunten over de kloof aan de Panoramaroute."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban en KwaZulu-Natal",
+   "intro": "De kust van Durban en de Indiase keuken, en de basaltwanden en wandelpaden van de uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Welke plekken kun je combineren?",
+   "description": "Kies tussen de Kaap, de bush rond Kruger en de bergen van KwaZulu-Natal, met voor elk een geschikte uitvalsbasis en rijroute."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Voordat je je reis vastlegt",
+   "description": "Zoek uit welke inreisregels gelden, hoe je betaalt, welk seizoen geschikt is, hoe je rijdt en wat veilig is, en wat tien dagen reizen voor twee personen kost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reisroutes",
+   "title": "Volg de route van nacht tot nacht",
+   "description": "Tien dagen vanuit Kaapstad langs de Tuinroute, of veertien met een vlucht naar Kruger."
+  }
+ ]
+}
