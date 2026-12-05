@@ -41,21 +41,21 @@
 
 **da.** All 3,745 stable IDs present. The numeric warnings are implicit years made explicit in the festival dates and weather figures, “noon” as 12.00 and a quarter hour as 15 minutes. Limitation warnings include “undtagen”, “frivillige” and the official “Adults Only” accommodation label. The two English operator tours in `flic-en-flac-and-the-west#sources[45].supports` retain their names. The register candidates are the preposition “i” at the start of a sentence or label, and the Roman numeral in cyclone class I. Reworked direct plural forms to du or an impersonal form. The language candidates are the original French newspaper titles in `festivals-and-events-mauritius#sources[42,44].label`. Checked the advisory scope, admissions and passports, one- and two-person prices, booking order and deadlines, number of nights, undirected airport transfers, return fares, large totals, time windows and days, night/cyclone/swimming, form and yellow-fever age, country list and transit against the source stable IDs. Used 14:30 for the affected clock deadlines and kept the source's section identifier (3.1) in `le-morne#sources[1].supports`.
 
-### Scratch checkpoint, 2026-12-05 UTC
+### Scratch checkpoint, 2026-12-05 16:24 UTC
 
-Counts below are from a partial check of complete guides in an isolated copy. Each active language also has its complete 23-field country top. These are progress counts for resuming on this Cloud workspace.
+In-progress languages below have all 23 country-top fields. Covered IDs count complete and partially drafted guides in the current Cloud workspace. Continue from the scratch files and do the full per-language checks before committing and pushing.
 
-| Language | Complete guides / 20 | Number patches | ERROR | WARNING | QA short / register / other language |
-| --- | ---: | ---: | ---: | ---: | --- |
-| de | 14 | 0 | 3 | 48 | 0 / 8 / 2 |
-| fr | 13 | 0 | 0 | 60 | 0 / 1 / 1 |
-| it | 13 | 0 | 0 | 75 | 0 / 1 / 5 |
-| es | 14 | 0 | 6 | 50 | 0 / 15 / 0 |
-| sv | 13 | 1 | 0 | 33 | 0 / 3 / 0 |
-| nl | 15 | 1 | 4 | 67 | 0 / 2 / 9 |
-| da | 12 | 281 | 0 | 8 | 0 / 67 / 0 |
+| Language | Complete guides / 20 | Covered stable IDs / 3,745 |
+| --- | ---: | ---: |
+| no | 9 | 1,642 |
+| fi | 7 | 1,202 |
+| pl | 6 | 1,019 |
+| pt | 7 | 1,147 |
+| cs | 6 | 1,050 |
+| hu | 5 | 869 |
+| ro | 2 | 281 |
 
-The remaining languages are no, fi, pl, pt, cs, hu and ro. The partial check logs are `.work/translations/mauritius/checkpoint/<lang>-check.log`. In the current workspace use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. The draft PR contains the edition log at this checkpoint.
+Use `python3 .work/translations/mauritius/collect.py <lang>` to count current stable-ID coverage. Per-language inspection logs are in the scratch directory. The combined QA for the seven delivered languages found six same-language-looking pairs across languages. These were the Kot Nou address shared by French, Italian and Dutch and four Danish/Swedish strings with identical vocabulary (B Don B Snack location, Grand Baie base and two itinerary headings). Local generation and validation passed with 349 pages and zero indexable pages. The unit suite passed with 346 run and one skip.
 
 ### English source questions
 
