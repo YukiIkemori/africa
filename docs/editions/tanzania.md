@@ -66,6 +66,7 @@ baseline. All delivered guides have status `translated`.
 | de | 21 + hub | 4,006 | 169 | 0 | 1 | 0/0/0/0 | 0 |
 | it | 21 + hub | 4,006 | 163 | 0 | 145 | 0/0/0/0 | 0 |
 | da | 21 + hub | 4,006 | 142 | 0 | 6 | 0/113/0/0 | 0 |
+| pt | 21 + hub | 4,006 | 168 | 0 | 147 | 0/0/4/0 | 0 |
 
 - **sv (2026-12-05):** 37 warnings reflect the existing year repeated on both date-range endpoints,
   and one is the hotel name `The Z Hotel`. The numbers scan found no pending fixes. The trip-cost
@@ -76,6 +77,7 @@ baseline. All delivered guides have status `translated`.
 - **de (2026-12-05):** The only warning is a check on the official name The Z Hotel in the lodging table. Numbers and QA scans found no pending changes.
 - **it (2026-12-05):** Warnings are 133 standalone IVA numeral matches, three combined IVA and repeated year, three repeated year alone, four XIX, one match in the official name The Z Hotel, and one visa-table exclusion retained as salvo.
 - **da (2026-12-05):** Six warnings: three retained limitations (balloon fee exclusion, national-park-only admission, smaller tidal recession), two repeated 2027 years at date-range endpoints, and the official name The Z Hotel. The 113 register candidates are Danish prepositions or I alt, with du used for address.
+- **pt (2026-12-05):** 147 warnings cover Roman numerals detected in IVA and VIH, the Roman form XIX, repeated years on localized date ranges, the official name The Z Hotel, and the festival venue still unannounced. Four language candidates are correctly written in European Portuguese (tariff tables in Kilimanjaro and transport, money sources[9].supports, and ten-day itinerary sources[32].supports).
 
 #### English source questions for separate review
 
