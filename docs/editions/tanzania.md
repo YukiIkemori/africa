@@ -537,8 +537,8 @@ English sentence misread anywhere so far, reread in all 14 languages (two parts)
 languages, each by a proofreader who had not fixed that language, plus 30 short strings (headings, captions, FAQ
 questions) per language. (8) sv resampled with seed 61207; fi (failed in round 7, never fully read) fully read in four
 groups, then sampled with seed 73519. (9) Cross-language round 3: the 163 English sentences with an error in rounds 7-8
-reread in all 14 languages (~190 fixes). Row-level results (before/after for every fix):
-`docs/runbooks/tanzania-translation-review/results-2026-12-06.json`. Patterns: [watchlist](tanzania-translation-watchlist.md).
+reread in all 14 languages (~190 fixes). Row-level worker reports stay in the git-ignored `.work/qa/tanzania/`
+(AGENTS.md evidence limits). Patterns: [watchlist](tanzania-translation-watchlist.md).
 
 | Lang | Sample 120612 (errors / booking, of 150) | Full read (fixes, booking) | Sample 206127 | Resample | Cross r3 fixes (booking) | Strings changed vs PR #33 | Result |
 |---|---|---|---|---|---:|---:|---|

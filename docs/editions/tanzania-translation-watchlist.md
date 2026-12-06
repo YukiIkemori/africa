@@ -1,8 +1,8 @@
 # Tanzania translation watchlist
 
 Patterns found in the 2026-12 translation review (three cross-language rounds, every row reread in all 14 languages).
-grep these first when a Tanzania string is retranslated or a new language is added. Row-level before/after:
-`docs/runbooks/tanzania-translation-review/results-2026-12-06.json`.
+grep these first when a Tanzania string is retranslated or a new language is added. Row-level worker reports
+stay in the git-ignored `.work/qa/tanzania/` (AGENTS.md evidence limits).
 
 | Pattern (English) | What went wrong | Languages where it was found |
 |---|---|---|
