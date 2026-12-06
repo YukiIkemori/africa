@@ -5,7 +5,7 @@
  "name": "Tanzania på 7 dage",
  "province": "Det nordlige Tanzania",
  "title": "Tanzania på 7 dage: Arusha, Tarangire, Serengeti og Ngorongoro",
- "description": "Seks nætter på den nordlige rute, fra Tarangires baobabtræer til Serengetis sletter og Ngorongoro-krateret, med overnatningssteder og en samlet pris for to.",
+ "description": "Seks nætter i nord fra Tarangires baobabtræer til Serengetis sletter og Ngorongoro-krateret, med navngivet overnatning ved hvert stop og en samlet pris for to.",
  "searchIntent": "Book seks nætter på den nordlige rute: én i Arusha, én i Tarangire, to i Serengeti og to nær Ngorongoro-krateret, med afrejse på dag 7.",
  "intro": "På en uge i det nordlige Tanzania kan du opleve fire slags landskaber: baobabland langs Tarangirefloden, åbne sletter og granitknolde i det centrale Serengeti, den grønne skål, som Ngorongoro-krateret danner, og kaffeplantagerne i højlandet imellem dem. Fem af de seks nætter er i eller ved parkerne, så de to lange køreture ender dér, hvor safariturene begynder.",
  "answer": "Book seks nætter: Arusha 1, Tarangire 1, det centrale Serengeti 2 og Ngorongoro-højlandet 2, og flyv hjem på dag 7. Bestil lejren i Serengeti først og derefter en privat Land Cruiser med chaufførguide til dag 2 til 7. Til to voksne i februar 2027 koster værelser, gebyrer, bil, måltider, drikkepenge, visum og 10 % i reserve ca. USD 6.820 (USD 3.410 pr. person) eller ca. USD 8.440 med returfly fra London. Gebyret i Serengeti er TZS 178.850 (ca. USD 67) pr. voksen pr. 24 timer, og nedkørsel i krateret koster USD 295 pr. køretøj.",
@@ -84,7 +84,7 @@
     "Book først lejren i Serengeti, fordi den afgør ruten, og derefter bilen. En privat Land Cruiser med chaufførguide kører dig fra Arusha på dag 2 og til Kilimanjaro Internationale Lufthavn på dag 7, og din gruppe bestemmer, hvornår du forlader lejren. Arusha-selskabet Joagro Safaris lejer sin Land Cruiser med seks sæder og hævetag ud til USD 220 om dagen ved leje fra seks til otte dage, inklusive chaufførguide, brændstof og ubegrænset kørsel mod et depositum på USD 500, der refunderes. Selskabet dækker sine chaufførguiders mad og overnatninger. De ordner adgangen til parkerne. Gebyrerne kommer oveni, også gebyrerne for selve bilen.",
     "Gebyrer til parkerne og naturbeskyttelsesområdet betales elektronisk, så medbring Visa eller Mastercard. TANAPA's porte tager begge kort, og reservationssystemet tager imod forudbetaling. Chaufførguiden ordner hver indkørsel, og gebyrerne trækkes på dit kort: ca. USD 1.410 for to i løbet af ugen inklusive indkørsler med bilen, Baobabs koncessionsgebyr og besøget i Olduvai.",
     "Den, der kører dig, skal have en tanzanisk rejsearrangørlicens. Tanzania Association of Tour Operators (TATO) beder om den ved alle ansøgninger om medlemskab. Vores [safariguide](tanzania/safari-tanzania) forklarer, hvordan du undersøger selskabet.",
-    "Vil du hellere købe én pakke, sælger Nkollo Tours & Safaris en privat femdagessafari for to til USD 2.178 pr. person i 2027. Prisen dækker parkgebyrer for personer uden fast bopæl, nætterne i lodges og lejre, chaufførguide, transport, skatter, lufthavnskørsel tur-retur og de anførte måltider. Drikkepenge, visum og forsikring kommer oveni. Den er kortere end denne rute, fem dage mod syv, med to nætter i Serengeti. Vores safariguide viser priser for en hel rejse omkring den tur."
+    "Vil du hellere købe én pakke, sælger Nkollo Tours & Safaris en privat femdagessafari for to til USD 2.178 pr. person i 2027. Prisen dækker parkgebyrer for personer uden bopæl i Tanzania, nætterne i lodges og lejre, chaufførguide, transport, skatter, lufthavnskørsel tur-retur og de anførte måltider. Drikkepenge, visum og forsikring kommer oveni. Den er kortere end denne rute, fem dage mod syv, med to nætter i Serengeti. Vores safariguide viser priser for en hel rejse omkring den tur."
    ]
   },
   {
@@ -179,7 +179,7 @@
   },
   {
    "label": "Tanzania National Parks (TANAPA), Tariffs 1 July 2023 to 30 June 2024 (PDF)",
-   "supports": "Alle priser er eksklusive 18 % moms. Højsæson fra 16. maj til 14. marts. Naturbeskyttelsesgebyr for voksne uden fast bopæl: USD 70 i Serengeti og USD 50 i Tarangire. Østafrikanske statsborgere betaler TZS 10.000. Det er de samme nettobeløb, som taksterne for 2026/27 angiver i shilling."
+   "supports": "Alle priser er eksklusive 18 % moms. Højsæson fra 16. maj til 14. marts. Naturbeskyttelsesgebyr for voksne uden bopæl i Tanzania: USD 70 i Serengeti og USD 50 i Tarangire. Østafrikanske statsborgere betaler TZS 10.000. Det er de samme nettobeløb, som taksterne for 2026/27 angiver i shilling."
   },
   {
    "label": "Jaynevy Tours, Tanzania safari park fees for 2026 and 2027",
@@ -311,7 +311,7 @@
   },
   {
    "label": "SafariBookings · Nkollo Tours & Safaris, 5-Day Tarangire, Serengeti 2Nights, Ngorongoro & Manyara (rates)",
-   "supports": "Arrangørens pris pr. person for en privat tur: USD 2.178 ved to på ét værelse fra 1. januar til 31. december 2027 (samme som i 2026), kan ikke bestilles af solorejsende. Børn i alle aldre, rabat under 16 år, gratis under fem. Inkluderet: parkgebyrer for personer uden fast bopæl, overnatning, chaufførguide, transport, skatter og moms, lufthavnskørsel tur-retur samt angivne måltider og drikkevarer. Ikke inkluderet: ekstra nætter, drikkepenge (anbefalingen er USD 10 pr. person pr. dag), personlige udgifter og statslige stigninger i skatter eller parkgebyrer. Gælder kun denne arrangørs pris."
+   "supports": "Arrangørens pris pr. person for en privat tur: USD 2.178 ved to på ét værelse fra 1. januar til 31. december 2027 (samme som i 2026), kan ikke bestilles af solorejsende. Børn i alle aldre, rabat under 16 år, gratis under fem. Inkluderet: parkgebyrer for personer uden bopæl i Tanzania, overnatning, chaufførguide, transport, skatter og moms, lufthavnskørsel tur-retur samt angivne måltider og drikkevarer. Ikke inkluderet: ekstra nætter, drikkepenge (anbefalingen er USD 10 pr. person pr. dag), personlige udgifter og statslige stigninger i skatter eller parkgebyrer. Gælder kun denne arrangørs pris."
   },
   {
    "label": "KAYAK, Flights from London to Kilimanjaro",
@@ -331,7 +331,7 @@
   },
   {
    "label": "Tanzania National Parks (TANAPA), Park fees and tariffs",
-   "supports": "TANAPA's takster fra 1. juli 2026 til 30. juni 2027 i tanzaniske shilling med bemærkningen »Alle gebyrer er inklusive 18 % moms, hvor det er relevant«. Indkørselsgebyr til Gol Kopjes i Serengeti TZS 25.550 pr. køretøj. I Tarangire og Serengeti TZS 35.000 for et lokalt registreret køretøj på 2.001 til 3.000 kg og TZS 0 for en guide med licens. Koncessionsgebyr i Tarangire for en voksen uden fast bopæl TZS 102.200 pr. nat. Betaling: Visa og Mastercard ved parkindgangene, mobilbetaling, bankoverførsel for rejsearrangører eller betaling på nettet i TANAPA's reservationssystem, alt via statens elektroniske betalingsportal."
+   "supports": "TANAPA's takster fra 1. juli 2026 til 30. juni 2027 i tanzaniske shilling med bemærkningen »Alle gebyrer er inklusive 18 % moms, hvor det er relevant«. Indkørselsgebyr til Gol Kopjes i Serengeti TZS 25.550 pr. køretøj. I Tarangire og Serengeti TZS 35.000 for et lokalt registreret køretøj på 2.001 til 3.000 kg og TZS 0 for en guide med licens. Koncessionsgebyr i Tarangire for en voksen uden bopæl i Tanzania TZS 102.200 pr. nat. Betaling: Visa og Mastercard ved parkindgangene, mobilbetaling, bankoverførsel for rejsearrangører eller betaling på nettet i TANAPA's reservationssystem, alt via statens elektroniske betalingsportal."
   },
   {
    "label": "OpenStreetMap directions: Seronera to the Gol kopjes",
