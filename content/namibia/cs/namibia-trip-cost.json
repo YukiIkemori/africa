@@ -1,0 +1,360 @@
+{
+ "lang": "cs",
+ "source": "namibia-trip-cost",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Kolik stojí deset dní v Namibii",
+ "province": "Namibie",
+ "title": "Cena cesty do Namibie: deset dní půjčeným autem pro dva se vším všudy",
+ "description": "Tři rozpočty na deset dní autem přes Sossusvlei, Swakopmund a Etoshu pro dva ve společném pokoji: noclehy, jídlo, auto, palivo, parky, výlety, víza a let.",
+ "searchIntent": "Kolik stojí deset dní v Namibii pro dva: součty úsporné, střední a komfortní kategorie pro okruh autem přes Sossusvlei, Swakopmund a Etoshu s půjčením auta, vstupným do parků a letem z Frankfurtu.",
+ "intro": "Tyto rozpočty počítají jednu konkrétní cestu pro dva lidi ve společném pokoji v období sucha roku 2027. Jde o náš desetidenní okruh autem z Windhoeku s jednou nocí v hlavním městě, dvěma u dun Sossusvlei, dvěma ve Swakopmundu, třemi v Etoshe a poslední nocí ve Windhoeku. Každá kategorie zahrnuje všechny noclehy a jídla, pronájem auta s palivem, poplatky do parků, kyvadlovou dopravu k Deadvlei, výlety doporučené v itineráři, víza, SIM kartu pro každého a 10 % na nápoje, spropitné a drobné výdaje. Jen let do Namibie je na samostatném řádku. Ceny jsou v namibijských dolarech (NAD), navázaných na jihoafrický rand (ZAR), který se přijímá ve stejné hodnotě.",
+ "answer": "Za **deset dní a devět nocí** utratí dva lidé sdílející pokoj přibližně **38 450 NAD na osobu v úsporné kategorii, 54 000 NAD ve střední nebo 71 000 NAD v komfortní**. Pár ve střední kategorii utratí asi **108 000 NAD**. V ceně jsou pokoje, všechna jídla, půjčené auto převzaté a vrácené na letišti Hosea Kutako s palivem, vstupné do parků (**280 NAD za dospělého** a 60 NAD za auto v Sossusvlei a znovu v Etoshe), kyvadlová doprava k Deadvlei, pouštní výlet a noční safari v Etoshe, víza po **1 600 NAD** pro většinu neafrických pasů, SIM karta pro každého a 10 % na nápoje a spropitné. Zpáteční let z Frankfurtu přidá asi 32 000 NAD na osobu. Jako první rezervujte půjčené auto a kempy v Etoshe, pro červenec až říjen s několikaměsíčním předstihem. Trasu najdete v [Namibii za 10 dní](namibia/namibia-10-days).",
+ "duration": "10 dní, devět nocí",
+ "base": "Windhoek, Sesriem, Swakopmund, Okaukuejo a Namutoni",
+ "season": "Červenec až říjen 2027, suchá hlavní sezóna. Od ledna do června jsou ceny nižší",
+ "stayText": "Porovnejte pokoje na pěti zastávkách v rozpočtu: {places}.",
+ "keywords": [
+  "cena cesty do Namibie",
+  "rozpočet na 10 dní v Namibii",
+  "kolik stojí okruh Namibií autem"
+ ],
+ "sections": [
+  {
+   "title": "Celkové náklady na deset dní",
+   "paragraphs": [
+    "| Kategorie | Na osobu (NAD) | Za dvě osoby (NAD) |\n|---|---:|---:|\n| Úsporná | 38 450 | 76 900 |\n| Střední | 54 000 | 108 000 |\n| Komfortní | 71 000 | 142 000 |",
+    "Model počítá se dvěma dospělými v jednom pokoji po devět nocí na [desetidenní trase](namibia/namibia-10-days): Windhoek, Sesriem u brány Sossusvlei, Swakopmund, Okaukuejo a Namutoni v Etoshe a znovu Windhoek před odletem 10. den. Ceny platí od července do října 2027, v suché hlavní sezóně. Všechny kategorie mají stejný plán, jízdy a výlety. Mění se jen pokoje, auto a restaurace. Celková částka pro dva je zaokrouhlena na nejbližších 100 NAD a částka na osobu je polovina celkové ceny pro dva.",
+    "| Pro dvě osoby (NAD) | Úsporná | Střední | Komfortní |\n|---|---:|---:|---:|\n| Pokoje · devět nocí | 31 040 | 51 356 | 72 846 |\n| Jídlo · obědy a večeře | 7 464 | 10 168 | 12 488 |\n| Doprava · auto, palivo a taxi ve Windhoeku | 22 440 | 27 700 | 32 200 |\n| Parky, kyvadlová doprava a výlety | 5 460 | 5 460 | 7 740 |\n| Víza a SIM karty | 3 518 | 3 518 | 3 798 |\n| 10 % na nápoje, spropitné a drobnosti | 6 992 | 9 820 | 12 907 |\n| **Celkem** | **76 914** | **108 022** | **141 979** |",
+    "Denně tedy asi 3 800 NAD na osobu v úsporné kategorii, 5 400 NAD ve střední a 7 100 NAD v komfortní. Dál najdete rozpis jednotlivých částek."
+   ]
+  },
+  {
+   "title": "Ubytování: jedno místo na zastávku v každé kategorii",
+   "paragraphs": [
+    "| Za noc pro dva, červenec až říjen 2027 (NAD) | Úsporná | Střední | Komfortní |\n|---|---:|---:|---:|\n| Windhoek, 2 noci · pokoj s manželskou postelí nebo dvěma samostatnými, snídaně | od 1 460 | 5 616 | 7 183 |\n| Sesriem, 2 noci · pokoj nebo chatka, večeře a snídaně | 4 770 | 7 810 | 14 000 |\n| Swakopmund, 2 noci · chatka, pokoj se dvěma samostatnými postelemi nebo apartmá, snídaně | 2 220 | 4 212 | 5 600 |\n| Okaukuejo, 2 noci · pokoj s manželskou postelí, běžná chatka nebo chatka u napajedla, snídaně | 4 760 | 5 360 | 6 960 |\n| Namutoni, 1 noc · pokoj s manželskou postelí nebo běžná chatka, snídaně | 4 620 | 5 360 | 5 360 |\n| **Devět nocí pro dva** | **31 040** | **51 356** | **72 846** |",
+    "Ve střední kategorii jsou ubytování z itineráře. **Hotel Heinitzburg**, 22 Heinitzburg Street, Windhoek, účtuje podle sazeb na rok 2027 za Twin Standard Deluxe pro dva se snídaní 5 616 NAD za noc. **Sossusvlei Lodge** vedle brány parku v Sesriemu stojí od 1. července do 30. listopadu 2027 za nocleh s večeří a snídaní 3 905 NAD na osobu při obsazení dvěma osobami, tedy 7 810 NAD pro dva. **The Delight Swakopmund** uvádí 2 106 NAD na osobu při obsazení dvěma osobami za pokoj se dvěma samostatnými postelemi a snídaní. Gondwana neuvádí sezónu, takže si cenu ověřte pro své termíny. Namibia Wildlife Resorts (NWR) v Etoshe účtuje za chatku v **Okaukueju** i **Namutoni** v červenci až říjnu 2027 2 680 NAD na osobu při obsazení dvěma osobami se snídaní.",
+    "V úsporné kategorii uvádí **Hotel Uhland**, 147 Dr Kenneth David Kaunda Street ve Windhoeku, pokoje s manželskou postelí se snídaní od 1 460 NAD pro dva. Jde o nejnižší zveřejněnou cenu. Od července do října může být vyšší. **Desert Quiver Camp**, 5 km od brány Sesriem, stojí 2 385 NAD na osobu při obsazení dvěma osobami, s večeří a snídaní v Sossusvlei Lodge. **Alte Brücke**, Strand Street South ve Swakopmundu, účtuje v roce 2027 za chatku s jednou ložnicí pro dva se snídaní 2 220 NAD. Pokoje NWR s manželskou postelí stojí 2 380 NAD na osobu v Okaukueju a 2 310 NAD v Namutoni.",
+    "Komfortní kategorie zahrnuje pokoj Double Superior Deluxe v Heinitzburgu (7 182,78 NAD pro dva), dvě noci v **Sossus Dune Lodge** NWR uvnitř parku, odkud hosté dojedou k pánvím před východem slunce (7 000 NAD na osobu při obsazení dvěma osobami s večeří a snídaní), apartmá ve **Swakopmund Guesthouse**, 35 Hendrik Witbooi Street (2 800 NAD na osobu se snídaní v roce 2027), a chatku u napajedla v Okaukueju (3 480 NAD na osobu). Chatka v Namutoni je ve střední i komfortní kategorii stejná. [Průvodce ubytováním](namibia/where-to-stay-namibia) uvádí další místa na každé zastávce."
+   ]
+  },
+  {
+   "title": "Jídlo: všechny obědy a večeře na trase",
+   "paragraphs": [
+    "Snídaně je v ceně všude a v Sesriemu i večeře. 10. den je před odletem pouze snídaně. Ceny ostatních jídel vycházejí z jídelních lístků v místech, kde se podle trasy každý den nacházíte. 4. den při cestě na sever a při dlouhých přejezdech 6., 8. a 9. den se počítá s balenými obědy. K večeři v Joe’s Beerhouse a The Tug se připočítává pivo. Ostatní nápoje pokrývá rezerva 10 %.",
+    "| Na osobu (NAD) | Úsporná | Střední | Komfortní |\n|---|---:|---:|---:|\n| Windhoek · 1 oběd, 2 večeře | 504 | 1 188 | 1 892 |\n| Sesriem · 2 obědy, 1 balený oběd | 730 | 730 | 865 |\n| Swakopmund · 1 oběd, 2 večeře | 583 | 1 216 | 1 387 |\n| Etosha a cesta na sever · 4 obědy, 3 večeře | 1 915 | 1 950 | 2 100 |\n| **Deset dní na osobu** | **3 732** | **5 084** | **6 244** |",
+    "**Windhoek.** V Joe’s Beerhouse, 160 Nelson Mandela Avenue, stojí Kapana & Pap i Classic Burger 135 NAD, steak z hřbetu zvěřiny 289 NAD a velká čepovaná Hansa 33 NAD. Ve všech kategoriích tam obědváte 1. den: burger nebo kapana s Hansou (168 NAD), případně hřbet ze zvěřiny v komfortní kategorii (322 NAD). Na obě večeře se úsporná kategorie vrací k Joe’s na kapanu s Hansou (168 NAD). Střední kategorie počítá s hřbetem z přímorožce v Leo’s at the Castle v Hotelu Heinitzburg (510 NAD). Komfortní přidává carpaccio z antilopy skákavé (275 NAD), dohromady 785 NAD na osobu.",
+    "**Sesriem.** Ceny za jídlo v Sossusvlei Lodge na rok 2027 jsou 290 NAD za oběd a 150 NAD za balený oběd. Obědváte v lodge 2. a 3. den a balíček si vezmete na cestu na sever 4. den. Komfortní kategorie počítá s cenami NWR v Sossus Dune Lodge, 300 NAD za oběd a 265 NAD za balený oběd.",
+    "**Swakopmund.** Večeříte 4. den v Kücki’s Pub, 22 Tobias Hainyeko Street, a 5. den v The Tug u mola. V úsporné kategorii si dáte burger v Kücki’s (163 NAD) a potom v The Tug štikozubce (235 NAD) s pivem Windhoek Lager (30 NAD). Ve střední kategorii si dáte atlantský mořský jazyk v Kücki’s (322 NAD) a pak v The Tug šest ústřic z Walvis Bay (270 NAD), kabeljou z Pobřeží koster (395 NAD) a 500 ml čepované Hansy (40 NAD). V komfortní kategorii zvolíte hovězí svíčkovou (387 NAD) se šneky na česneku (121 NAD) v Kücki’s, potom ústřice a kingklipa (375 NAD) s Hansou. Oběd po výletu Living Desert 5. den je v Café Anton v Hotelu Schweizerhaus, 1 Bismarck Street: štikozubec (155 NAD) v úsporné a střední kategorii, řízek (160 NAD) v komfortní a cappuccino (34 NAD) v obou vyšších.",
+    "**Etosha a cesta na sever.** Den 6 jedete 515 km do Okaukueja, takže na oběd máte dvě půlky housky s vajíčkovým salátem z Café Anton, které otevírá v 07.30 (35 NAD za kus). Kempy NWR účtují 300 NAD za oběd, 350 NAD za pevné menu k večeři, 400 NAD za braai a 265 NAD za balený oběd. Ve všech kategoriích si vezmete balený oběd 8. a 9. den. Den 7 jej berete jen v úsporné kategorii, v ostatních obědváte v restauraci kempu. V úsporné a střední kategorii máte všechny tři večery v Etoshe pevné menu, v komfortní braai."
+   ]
+  },
+  {
+   "title": "Doprava: půjčené auto a palivo",
+   "paragraphs": [
+    "Po příletu si vyzvedněte půjčené auto na letišti Hosea Kutako a před letem domů ho vraťte tamtéž. První den jedete jen 45 km do Windhoeku, asi 40 minut po B6 za světla. Pokud přiletíte po setmění, využijte letištní transfer hotelu a příští ráno vyzvedněte auto ve Windhoeku. Británie, Kanada a Německo nedoporučují jízdu mimo obce po setmění a Francie nedoporučuje noční jízdu vůbec. Namibia2Go předává svá auta na letišti. U ostatních půjčoven si předání na letišti zamluvte při rezervaci. Alternativní Asco Car Hire vozí zákazníky zdarma mezi letištěm a svou provozovnou ve Windhoeku.",
+    "Pronájem tedy trvá deset dní, od 1. do 10. dne. Namib Trails 4x4 ve Windhoeku účtuje za Toyotu Hilux Double Cab 4x4 pronajatou na 7 až 14 dní 2 270 NAD denně v hlavní sezóně (2 070 NAD mimo ni). V ceně je pojištění a neomezený nájezd a standardní spoluúčast je 30 000 NAD. Ve střední kategorii se počítá s tímto Hiluxem (22 700 NAD), komfortní přidává nulovou spoluúčast Namib Trails za 450 NAD denně (27 200 NAD). V úsporné kategorii je Toyota Corolla Cross 2x4 od Namibia2Go za 1 950 NAD denně od 1. července do 31. října 2027 (1 560 NAD od listopadu do června) s nulovou spoluúčastí v ceně (19 500 NAD). Na okruh v suchých měsících stačí, i když francouzská cestovní doporučení radí 4x4 vždy mimo asfalt.",
+    "Okruh z Windhoeku a zpět měří asi 1 900 km po silnicích, asi 2 100 km s jízdami k dunám a na safari a asi 2 200 km se dvěma letištními jízdami. Namib Trails uvádí spotřebu Hiluxu 7,3 litru na 100 km, takže potřebuje asi 160 litrů nafty. To vychází asi na 5 000 NAD při ceně kolem 31 NAD za litr, tedy ceně 30,86 NAD ve Walvis Bay v listopadu 2026 s přirážkou za stanice ve vnitrozemí. Namibia2Go uvádí asi 4,3 litru na 100 km u hybridní Corolly Cross, tedy asi 95 litrů benzinu. To je asi 2 700 NAD při ceně kolem 29 NAD za litr (28,58 NAD ve Walvis Bay). Můžete dostat benzinovou verzi 1,8, která spotřebuje víc a jejíž spotřeba není zveřejněná. Rozdíl pokryje rezerva 10 %.",
+    "Úsporná kategorie počítá i se čtyřmi jízdami taxíkem ve Windhoeku do Joe’s Beerhouse a zpět na dvě večeře. Taxi objednané přes hotel stojí přibližně 60 NAD za jízdu: tisk uvádí regulovanou cenu 15 NAD za místo a platíte všechna čtyři místa. Celkem tedy 240 NAD. Ve střední a komfortní kategorii večeříte v hotelu."
+   ]
+  },
+  {
+   "title": "Vstupy do parků, kyvadlová doprava k Deadvlei a výlety",
+   "paragraphs": [
+    "| Pro dvě osoby (NAD) | Úsporná | Střední | Komfortní |\n|---|---:|---:|---:|\n| Vstupy do parků Namib-Naukluft a Etosha | 1 240 | 1 240 | 1 240 |\n| Kyvadlová doprava k Deadvlei | asi 520 | asi 520 | – |\n| Vyjížďka s průvodcem Sossus Dune Lodge k pánvi | – | – | 1 500 |\n| Living Desert, Swakopmund | 2 200 | 2 200 | 2 200 |\n| Noční safari v Etoshe | 1 500 | 1 500 | 1 500 |\n| Ranní safari s průvodcem v Etoshe | – | – | 1 300 |\n| **Celkem** | **5 460** | **5 460** | **7 740** |",
+    "Oba parky vybírají při vstupu stejný poplatek: 280 NAD za osobu od 16 let ze zemí mimo Jihoafrické rozvojové společenství (SADC) a 60 NAD za auto s nejvýše deseti sedadly. Dva dospělí s autem tedy zaplatí 620 NAD v Sesriemu a znovu v Etoshe. Rozpočet počítá jeden poplatek v každém parku, protože trasa do každého vjíždí jednou. Úřední věstník neříká, zda při vícedenním pobytu v parku platíte jednou, nebo denně (podle Gondwany jde o denní poplatek). Počítejte tedy za každý další den s 620 NAD pro dva s autem, až 1 860 NAD za tři noci v Etoshe a v komfortní kategorii ještě 1 240 NAD za dvě noci za bránou Sossusvlei.",
+    "Od 1. května 2026 nesmí žádné soukromé auto za parkoviště pro 2x4 na konci asfaltu v Sossusvlei. Namibian.org uvedl v dubnu 2026, že koncesovaná doprava do Deadvlei stojí 260 NAD na osobu. NWR uvádí za vlastní dopravu pro hosty kempu v Sesriemu 180 NAD. V komfortní kategorii ji nahradí vyjížďka s průvodcem Sossus Dune Lodge k pánvi (750 NAD na osobu). Living Desert ze Swakopmundu stojí v roce 2027 1 100 NAD na osobu a safari NWR v Etoshe 750 NAD na osobu v noci a 650 NAD ráno."
+   ]
+  },
+  {
+   "title": "Víza, SIM karty a rezerva 10 %",
+   "paragraphs": [
+    "Většina návštěvníků potřebuje vízum, které koupí předem online, nebo u přepážky na letišti Hosea Kutako, pokud je jejich pas na seznamu pro vízum při příletu. Pro většinu neafrických pasů stojí 1 600 NAD za dospělého a dítě od 11 let, tedy 3 200 NAD pro dva. [Průvodce vstupem do země](namibia/entry-namibia) uvádí pasy s bezvízovým vstupem. V září 2025 vláda schválila poplatek 2 000 NAD za žádosti u přepážky od data, které teprve vyjde v úředním věstníku. Požádejte proto online.",
+    "Datový balíček MTC s 10 GB platí 30 dní a stojí 159 NAD. V úsporné a střední kategorii si každý vezme jeden (318 NAD), v komfortní 20 GB za 299 NAD na osobu (598 NAD). Kanada varuje, že v odlehlých místech může být pokrytí nespolehlivé, takže si stáhněte offline mapy.",
+    "Rezerva 10 % pokrývá nápoje v kempech a lodge, kávu a svačiny na cestách a spropitné. Pro dva vychází asi na 7 000 NAD v úsporné kategorii, 9 800 NAD ve střední a 12 900 NAD v komfortní. [Průvodce penězi](namibia/money-namibia) uvádí běžné spropitné, třeba 300 NAD denně safari průvodci ubytování."
+   ]
+  },
+  {
+   "title": "Jeden den ve střední kategorii: den 7 v Etoshe",
+   "paragraphs": [
+    "| Den 7 v Okaukueju, pro dva (NAD) | |\n|---|---:|\n| Chatka se snídaní, 2 × 2 680 NAD | 5 360 |\n| Oběd v restauraci kempu, 2 × 300 NAD | 600 |\n| Večeře z pevného menu NWR, 2 × 350 NAD | 700 |\n| Noční safari, 2 × 750 NAD | 1 500 |\n| Hilux, jeden den | 2 270 |\n| Nafta na zhruba 120 km safari | asi 300 |\n| **Den pro dva** | **asi 10 700** |",
+    "Den v parku patří k dražším, protože se k pokoji přičítá noční safari. Dny na silnici stojí na místě méně, ale spotřebují více nafty. Na 515 km ze Swakopmundu do Okaukueja jí padne asi za 1 200 NAD."
+   ]
+  },
+  {
+   "title": "Let z Frankfurtu a celkové ceny v eurech",
+   "paragraphs": [
+    "Zpáteční letenka v ekonomické třídě z Frankfurtu do Windhoeku se South African Airways s přestupem v Johannesburgu byla inzerována od 1 693 EUR (asi 32 000 NAD) pro cestu mezi 28. červnem a 28. červencem 2027, na začátku sezóny těchto rozpočtů, a od 1 795 EUR (asi 34 000 NAD) pro květen 2027. Discover Airlines létá přímo do Windhoeku denně z Frankfurtu a třikrát týdně z Mnichova (pětkrát od dubna 2027). Edelweiss létá z Curychu od poloviny března 2027, od července do října třikrát týdně. Condor létá přímo z Frankfurtu třikrát týdně od konce června 2027, tam v úterý, čtvrtek a sobotu a zpět následující den. Jejich ceny zde nejsou započítány. S červencovou cenou vyjde deset dní asi na 70 450 NAD na osobu v úsporné kategorii, 86 000 NAD ve střední a 103 000 NAD v komfortní.",
+    "Při kurzu Evropské centrální banky z 1. prosince 2026, 18,9137 ZAR za euro (namibijský dolar je navázán na rand v poměru jedna ku jedné), vychází cesta na místě ve střední kategorii za 54 000 NAD na osobu přibližně na 2 850 EUR."
+   ]
+  },
+  {
+   "title": "Cesta od ledna do června",
+   "paragraphs": [
+    "Mimo červenec až říjen stojí stejná cesta méně. Od listopadu do června klesne cena chatky NWR na 2 210 NAD na osobu v Okaukueju a 2 160 NAD v Namutoni. V Sossusvlei Lodge klesne na 2 905 NAD na osobu od ledna do června a v prosinci 2027 (kromě 24., 25. a 31. prosince), takže ubytování ve střední kategorii vyjde místo zhruba 51 400 NAD na 44 400 NAD pro dva. Mimosezónní sazba Namib Trails 2 070 NAD denně ušetří dalších 2 000 NAD za deset dní pronájmu. Půjčovna uvádí sezónu u každé rezervace. S rezervou 10 % vyjde střední kategorie asi na 98 200 NAD pro dva, tedy 49 100 NAD na osobu.",
+    "Kompromisem je počasí. Hlavní deště přicházejí od prosince do dubna, kdy šotolinové silnice mohou klouzat. Zvířata v Etoshe mají dost vody všude a méně důvodů chodit k napajedlům, jak vysvětluje [průvodce Etoshou](namibia/etosha). Květen a červen spojují nižší ceny s obdobím sucha."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Kolik stojí den při desetidenní cestě do Namibie?",
+   "a": "Asi 3 800 NAD na osobu a den v úsporné kategorii, 5 400 NAD ve střední a 7 100 NAD v komfortní, když dva sdílejí pokoj. Zahrnuje vše na místě, k tomu se připočítá let."
+  },
+  {
+   "q": "Co je největší výdaj?",
+   "a": "Ubytování, které v každé kategorii tvoří skoro polovinu, a poté půjčené auto. Hilux od Namib Trails stojí v hlavní sezóně 2 270 NAD za den, tedy 22 700 NAD za deset dní s převzetím i vrácením na letišti."
+  },
+  {
+   "q": "Platí se vstupné do parku za každý den?",
+   "a": "Podle úředního věstníku se poplatek platí za povolení ke vstupu. Věstník ale neuvádí, zda při vícedenním pobytu v parku platíte jednou, nebo denně. Gondwana uvádí denní poplatek. Je to 280 NAD za dospělého ze zemí mimo SADC a 60 NAD za auto. Rozpočet počítá s jedním poplatkem v Sossusvlei a jedním v Etoshe. Pokud se u bran platí za každý den, připočtěte 620 NAD pro dva s autem na každý další den, až 1 860 NAD za tři noci v Etoshe."
+  },
+  {
+   "q": "Dá se cestovat ještě levněji než v úsporné kategorii?",
+   "a": "Ano, při kempování. Sesriem Campsite od NWR stojí 670 NAD na osobu a kemp v Okaukueju stojí 560 NAD od července do října. Hilux s kempingovou výbavou od Namib Trails stojí 2 370 NAD za den pro jednu nebo dvě osoby. Cena jídla pak závisí na tom, co si uvaříte."
+  },
+  {
+   "q": "Je v celkové ceně i let?",
+   "a": "Ne. Zpáteční let Frankfurt–Windhoek se South African Airways byl inzerován od 1 693 EUR, asi 32 000 NAD na osobu, pro období od konce června do konce července 2027. S ním cesta ve střední kategorii vychází asi na 86 000 NAD na osobu."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Windhoek",
+   "note": "Noci 1 a 9: Hotel Uhland v úsporné kategorii, Hotel Heinitzburg ve střední a komfortní."
+  },
+  {
+   "name": "Sesriem",
+   "note": "Noci 2–3 u brány Sossusvlei: Desert Quiver Camp, Sossusvlei Lodge nebo Sossus Dune Lodge od NWR uvnitř parku."
+  },
+  {
+   "name": "Swakopmund",
+   "note": "Noci 4–5 poblíž pláže: Alte Brücke, The Delight nebo apartmá ve Swakopmund Guesthouse."
+  },
+  {
+   "name": "Okaukuejo",
+   "note": "Noci 6–7 v kempu NWR u osvětleného napajedla: pokoj s manželskou postelí, běžná chatka nebo chatka u napajedla."
+  },
+  {
+   "name": "Namutoni",
+   "note": "Noc 8 v kempu NWR u staré pevnosti ve východní Etoshe: pokoj s manželskou postelí nebo běžná chatka."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Hotel Heinitzburg · Ceny",
+   "supports": "Za pokoj a noc se snídaní: Twin Standard Deluxe 5 616,00 NAD a Double Superior Deluxe 7 182,78 NAD (2027, 1. ledna až 31. prosince)."
+  },
+  {
+   "label": "Hotel Uhland",
+   "supports": "147 Dr Kenneth David Kaunda Street, Windhoek. Pokoj s manželskou postelí od 1 460 NAD pro dva se snídaňovým bufetem."
+  },
+  {
+   "label": "Desert Quiver Camp · Ceny",
+   "supports": "Hlavní sezóna 2027 (1. července až 30. listopadu): 2 385 NAD na osobu při obsazení dvěma osobami s noclehem a večeří a snídaní v Sossusvlei Lodge. Jídlo v Sossusvlei Lodge v roce 2027: snídaně 200 NAD, oběd 290 NAD, večeře 460 NAD, balený oběd 150 NAD. 4 km od vstupu do parku Namib-Naukluft (zápatí ceníku)."
+  },
+  {
+   "label": "Sossusvlei Lodge · Ceny",
+   "supports": "Standardní ubytování v roce 2027 na osobu při obsazení dvěma osobami s večeří a snídaní: 3 905 NAD (1. července až 30. listopadu a 24., 25. a 31. prosince) a 2 905 NAD (1. ledna až 30. června a 1. až 30. prosince kromě 24., 25. a 31. prosince)."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Sossus Dune Lodge",
+   "supports": "Uvnitř parku Namib-Naukluft. Hosté mohou dorazit do Sossusvlei před východem slunce a zůstat i po západu."
+  },
+  {
+   "label": "Alte Brücke · Ceník na rok 2027",
+   "supports": "Erf 447, Strand Street South, Swakopmund. Luxusní chatka s jednou ložnicí 2 220 NAD za chatku a noc pro dva se snídaní, od 3. ledna do 18. prosince 2027."
+  },
+  {
+   "label": "Gondwana Collection · The Delight Swakopmund",
+   "supports": "Na rohu Theo Ben Gurirab Avenue a Nathaniel Maxuilili Street. 54 pokojů, kousek pěšky od Mole, bezpečné parkoviště. Pokoj se dvěma samostatnými postelemi stojí 2 106 NAD na osobu při obsazení dvěma osobami se snídaní."
+  },
+  {
+   "label": "Swakopmund Guesthouse · Ceník na rok 2027",
+   "supports": "Nocleh se snídaní na osobu při obsazení dvěma osobami v roce 2027: standard 1 900 NAD, luxusní pokoj 2 100 NAD a apartmá 2 800 NAD."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Ceník od 1. listopadu 2026 do 31. října 2027",
+   "supports": "Na osobu při obsazení dvěma osobami se snídaní: Okaukuejo, pokoj s manželskou postelí 1 900/2 380 NAD, chatka 2 210/2 680 NAD a chatka u napajedla 2 380/3 480 NAD. Namutoni, pokoj s manželskou postelí 1 840/2 310 NAD a chatka 2 160/2 680 NAD (listopad až červen / červenec až říjen). Sossus Dune Lodge 4 030/7 000 NAD s večeří, noclehem a snídaní, vyjížďka s průvodcem 750 NAD. Sesriem Campsite 670 NAD na osobu. Kemp v Okaukueju 460/560 NAD na osobu. Safari s průvodcem v Etoshe 650 NAD, noční safari 750 NAD na osobu. V období dešťů se aktivity předem nerezervují."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Ceny jídel 2026–2027",
+   "supports": "Standardní předplacená jídla na osobu: snídaně 200 NAD, oběd 300 NAD, večeře 350 NAD, braai 400 NAD a balený oběd 265 NAD."
+  },
+  {
+   "label": "Joe’s Beerhouse · Jídelní lístek",
+   "supports": "160 Nelson Mandela Avenue, Windhoek. Kapana & Pap 135 NAD, Classic Burger 135 NAD, Namibian Bobotie 195 NAD, medailonky z antilopy skákavé 265 NAD, hřbet ze zvěřiny 289 NAD a velká čepovaná Hansa 33 NAD."
+  },
+  {
+   "label": "Hotel Heinitzburg · Jídelní lístek Leo’s at the Castle",
+   "supports": "Hřbet z přímorožce 510 NAD, carpaccio z antilopy skákavé 275 NAD a čerstvé ústřice z Walvis Bay 225 NAD."
+  },
+  {
+   "label": "Kücki’s Pub · Jídelní lístek",
+   "supports": "22 Tobias Hainyeko Street, Swakopmund, otevřeno od roku 1981. Atlantský mořský jazyk 322 NAD, burger Kücki’s 163 NAD, hovězí svíčková 387 NAD, šneci na česneku 121 NAD a místní kabeljou."
+  },
+  {
+   "label": "The Tug · Restaurace",
+   "supports": "A. Schad Promenade, Molen Road, u mola ve Swakopmundu. Restaurace s mořskými plody."
+  },
+  {
+   "label": "The Tug · Jídelní lístek (19. listopadu 2026)",
+   "supports": "Šest ústřic z Walvis Bay 270 NAD, kabeljou z Pobřeží koster 395 NAD, štikozubec 235 NAD a kingklip 375 NAD. Pondělí až sobota 17.00–22.00, neděle 12.00–22.00."
+  },
+  {
+   "label": "The Tug · Nabídka vín a nápojů",
+   "supports": "Windhoek Lager 30 NAD, 500 ml čepované Hansy 40 NAD."
+  },
+  {
+   "label": "Hotel Schweizerhaus · Café Anton",
+   "supports": "Café Anton v Hotelu Schweizerhaus, 1 Bismarck Street, Swakopmund. Otevřeno denně od 07.30 do 18.00. Moučníky jako schwarzwaldský dort, florentinky a Bienenstich."
+  },
+  {
+   "label": "Hotel Schweizerhaus · Jídelní lístky Café Anton",
+   "supports": "Půlka housky Brötchen s vajíčkovým salátem 35 NAD, cappuccino 34 NAD. Oběd 12.00 až 14.00, štikozubec 155 NAD a řízek 160 NAD."
+  },
+  {
+   "label": "Namib Trails 4x4 · Vozidla a ceny",
+   "supports": "Toyota Hilux Double Cab 4x4 bez kempingové výbavy na 7 až 14 dní: 2 270 NAD za den v hlavní sezóně, 2 070 NAD mimo ni. Hilux s kempingovou výbavou pro jednu nebo dvě osoby v hlavní sezóně 2 370 NAD za den. Pojištění a neomezený nájezd v ceně. „Airport Pickup“ u všech pronájmů. Standardní spoluúčast 30 000 NAD, nulová spoluúčast 450 NAD za den. Spotřeba 7,3 l/100 km. Termíny sezón nejsou zveřejněné (vyžádejte si nabídku)."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Toyota Corolla Cross 2x4",
+   "supports": "Vedlejší sezóna od 1. listopadu 2026 do 30. června 2027 za 1 560 NAD na den, hlavní sezóna od 1. července do 31. října 2027 za 1 950 NAD na den (1 až 14 dní). Hybrid 1,8 nebo benzin 1,8, u hybridu asi 4,3 l/100 km. Pojištění bez spoluúčasti, neomezený nájezd a transfer mezi letištěm a provozovnou v ceně. Transfery z letiště do Windhoeku, palivo a poplatky za vrácení jinde nejsou v ceně."
+  },
+  {
+   "label": "Namibia2Go (Gondwana Collection) · Místa půjčení aut",
+   "supports": "Windhoek: začněte cestu autem na vlastní pěst na mezinárodním letišti Hosea Kutako nebo ve Windhoeku, s předáním vozidla a úvodními pokyny."
+  },
+  {
+   "label": "Asco Car Hire · Služby",
+   "supports": "Bezplatný letištní transfer sedm dní v týdnu na provozovnu nebo k ubytování ve městě. Údaje o letu 7 dní předem. První autobus na letiště v 07.30, poslední v 15.30."
+  },
+  {
+   "label": "Namibia Airports Company · Mezinárodní letiště Hosea Kutako",
+   "supports": "Letiště leží asi 45 km východně od Windhoeku. Letištní transfery a půjčovny aut."
+  },
+  {
+   "label": "The Namibian · Holiday fuel budget (26. listopadu 2026)",
+   "supports": "Ceny u čerpacích stanic ve Walvis Bay v listopadu 2026: benzin 28,58 NAD, nafta 30,86 NAD za litr."
+  },
+  {
+   "label": "Automobilová trasa OSRM podle dat OpenStreetMap · Z Windhoeku do Sesriemu",
+   "supports": "Po silnici asi 340 km. Stejný plánovač uvádí z letiště Hosea Kutako do Windhoeku asi 45 km, ze Sesriemu do Swakopmundu asi 345 km, ze Swakopmundu do Okaukueja asi 515 km, z Okaukueja přes Halali do Namutoni asi 155 km a z Namutoni přes Tsumeb do Windhoeku asi 545 km po asfaltu."
+  },
+  {
+   "label": "The Brief · Taxi fares to increase from N$13 to N$15 from 18 May (7. května 2026)",
+   "supports": "Regulovaná cena taxi 15 NAD za sedadlo od 18. května 2026."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · Vstupné do parků a poplatky za ochranu přírody od 1. dubna 2026",
+   "supports": "Etosha a Namib-Naukluft: zahraniční návštěvníci od 16 let ze zemí mimo SADC platí 140 NAD za vstup a 140 NAD za ochranu přírody. Ve věku 9 až 15 let 180 NAD, do 8 let včetně zdarma. Auto s nejvýše 10 sedadly 60 NAD."
+  },
+  {
+   "label": "ATTA · Kyvadlová doprava v Sossusvlei a přístup k Deadvlei (oznámení ministerstva ze 14. dubna 2026)",
+   "supports": "Od 1. května 2026 smějí za parkoviště pro 2x4 jen koncesovaná kyvadlová doprava (About Adelt Sossusvlei Management) a průvodci ubytování se svými hosty. Vlastním autem tam dál nesmíte."
+  },
+  {
+   "label": "Namibian.org · Zákaz vjezdu do Sossusvlei vlastním vozem",
+   "supports": "Uváděná cena koncesované kyvadlové dopravy 260 NAD na osobu, děti za polovinu. Asi 5 km částečně hlubokým pískem od parkoviště pro 2x4."
+  },
+  {
+   "label": "Living Desert Tours",
+   "supports": "4 až 5 hodin. Vyzvednutí v 08.00 u ubytování ve Swakopmundu (nejméně dva dospělí). Denně kromě 1. ledna a 25. prosince. V roce 2027 cena činí 1 100 NAD na osobu od 13 let a 600 NAD do 12 let včetně. Chameleoni, hadi, ještěrky, štíři a gekoni. Výlet končí na duně nad Atlantikem."
+  },
+  {
+   "label": "Vysoká komise Namibie v Londýně · Přehled vízových požadavků (ministerstvo vnitra, 28. května 2025)",
+   "supports": "Turistické vízum při příletu nebo elektronické vízum stojí 1 600 NAD za dospělého a dítě od 11 let z neafrických zemí. Brazílie má bezvízový režim."
+  },
+  {
+   "label": "New Era · Namibia adds more countries on visa-on-arrival (25. září 2025)",
+   "supports": "Vláda schválila poplatek 2 000 NAD za žádost o vízum při příletu podanou u přepážky. Elektronické vízum zůstává za 1 600 NAD, změna se zavede po zveřejnění v úředním věstníku."
+  },
+  {
+   "label": "MTC · Předplacené datové balíčky",
+   "supports": "Balíčky Giga s platností 30 dní: 10 GB za 159 NAD a 20 GB za 299 NAD."
+  },
+  {
+   "label": "South African Airways · Lety do Windhoeku",
+   "supports": "Zpáteční Frankfurt–Windhoek v ekonomické třídě od 1 693 EUR na 28. června až 28. července 2027. Ceny zjištěné v posledních 48 hodinách."
+  },
+  {
+   "label": "South African Airways · Lety z Frankfurtu do Windhoeku",
+   "supports": "Zpáteční let v ekonomické třídě od 1 795 EUR na květen 2027. V nabídce s lety z Johannesburgu."
+  },
+  {
+   "label": "Evropská centrální banka · Referenční kurz ZAR",
+   "supports": "18,9137 ZAR za EUR dne 1. prosince 2026. Namibijský dolar je navázán na rand v poměru jedna ku jedné."
+  },
+  {
+   "label": "Namibia Tourism Board · Podnebí",
+   "supports": "Zima od května do září, hlavní deště od prosince do dubna. Pobřeží je chladné a většinou suché, mlha se rozpouští v průběhu dopoledne."
+  },
+  {
+   "label": "Tiskové centrum Condoru · Condor returns to Windhoek (24. června 2026)",
+   "supports": "Přímá linka Frankfurt–Windhoek v letním letovém řádu 2027 třikrát týdně od konce června. Odlety z Frankfurtu v úterý, čtvrtek a sobotu, zpět z Windhoeku následující den (středa, pátek, neděle)."
+  },
+  {
+   "label": "Namibian.org (Gondwana Collection) · Namibie zvyšuje vstupné do parků o 80 až 100 procent",
+   "supports": "Uvádí poplatek v Etoshe pro evropské návštěvníky od 1. dubna 2026 ve výši 280 namibijských dolarů na osobu a den. Dva lidé s autem zaplatí 620 NAD."
+  },
+  {
+   "label": "Britské ministerstvo zahraničí · Namibie: bezpečnost",
+   "supports": "Vyhněte se noční jízdě mimo obce, protože divoká a hospodářská zvířata představují vážné nebezpečí."
+  },
+  {
+   "label": "Kanadská vláda · Cestovní doporučení pro Namibii",
+   "supports": "Vyhněte se noční jízdě mimo obce a chůzi venku po setmění. Používejte registrovaná taxi vybraná důvěryhodným hotelem nebo restaurací. Nikdy nenechávejte osobní věci ve vozidle bez dozoru, ani v kufru. Pokrytí mobilní sítí může být v odlehlých oblastech nespolehlivé."
+  },
+  {
+   "label": "Auswärtiges Amt · Namibia: Reise- und Sicherheitshinweise",
+   "supports": "Dostupnost paliva v ubytování NWR není zaručená, naplánujte tankování před Etoshou. V období dešťů (leden až duben) hrozí záplavy mezi pánví Etoshy a hranicemi s Angolou a Zambií. Vyhněte se jízdě mezi obcemi za tmy. Hned po příletu nejezděte půjčeným autem na dlouhé vzdálenosti. Při vjezdu do severních národních parků se zeptejte na protipytlácké jednotky a uzavřené silnice. Malárie: v Etoshe a velké části Kunene vysoké sezónní riziko od září do května a střední od června do srpna, s prudkým nárůstem případů na severu v letech 2025 a 2026. Jižní polovina včetně Windhoeku, Namibu a pobřeží je bez malárie."
+  },
+  {
+   "label": "France Diplomatie · Namibie: conseils aux voyageurs, sécurité",
+   "supports": "Důrazně nedoporučuje řízení v noci („Il est fortement déconseillé de conduire la nuit“) kvůli zvířatům na silnici. Při jízdě mimo asfalt doporučuje 4x4 s potkávacími světly. Na šotolině (silnice C a nižší třídy) nepřekračujte 80 km/h, limit stanovený mnoha půjčovnami."
+  },
+  {
+   "label": "Tiskové centrum Discover Airlines · Discover Airlines expands Munich-Windhoek service (23. června 2026)",
+   "supports": "Lety z Frankfurtu do Windhoeku denně. Mnichov–Windhoek třikrát týdně od jara 2025 a pětkrát týdně celoročně od dubna 2027 (pondělí, středa, čtvrtek, pátek a neděle). Edelweiss v letních měsících létá bez mezipřistání z Curychu."
+  },
+  {
+   "label": "Tiskové centrum Edelweiss · Letní letový řád na rok 2027 (říjen 2026)",
+   "supports": "Sezóna na lince Curych–Windhoek začíná v polovině března 2027. Tři lety týdně od července do října 2027."
+  },
+  {
+   "label": "Desert Quiver Camp · Úvodní stránka",
+   "supports": "„Pouhých 5 km od vstupní brány do Sossusvlei.“"
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Hosea Kutako"
+ },
+ "photos": {
+  "namibia-trip-cost-1": {
+   "alt": "Oranžové duny nad světlou jílovou pánví pod modrou oblohou v Sossusvlei",
+   "caption": "Duny kolem pánve Sossusvlei, kam se dostanete koncesovanou kyvadlovou dopravou z parkoviště pro 2x4"
+  },
+  "namibia-trip-cost-6": {
+   "alt": "Bílá Toyota Hilux s dvojitou kabinou a dvěma složenými střešními stany parkuje pod palmami v Tsumebu",
+   "caption": "Hilux se dvěma střešními stany v Tsumebu jako příklad kempingové výbavy vozu 4x4"
+  },
+  "namibia-trip-cost-7": {
+   "alt": "Přístřešek z rákosu se solárním ohřívačem vody vedle zaparkovaného auta na písečném místě v Sossus Oasis Campu v Sesriemu s horami na obzoru",
+   "caption": "Místo v Sossus Oasis Campu v Sesriemu. Kempování je nejlevnější nocleh u dun"
+  },
+  "namibia-trip-cost-4": {
+   "alt": "Prostřený restaurační stůl se sklenicemi u okna, za nímž zapadá slunce nad mořem a molem ve Swakopmundu",
+   "caption": "Večeře u moře u mola ve Swakopmundu"
+  },
+  "namibia-trip-cost-5": {
+   "alt": "Akácie velbloudí a dřevěné cedule na písku na konci silnice v Sossusvlei",
+   "caption": "Stromy poskytující stín na konci silnice v Sossusvlei"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

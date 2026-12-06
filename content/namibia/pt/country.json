@@ -1,0 +1,48 @@
+{
+ "title": "Guias de viagem da Namíbia: Sossusvlei, Swakopmund e Etosha de carro",
+ "description": "Planeie um circuito de carro de Windhoek a Sossusvlei, Swakopmund e Etosha. Guias de entrada, aluguer, taxas dos parques, custos, épocas e segurança.",
+ "heading": "Namíbia",
+ "intro": "A maioria das primeiras viagens à Namíbia faz-se de carro. A partir de Windhoek, um circuito de cerca de 1 750 km segue para sudoeste até às dunas vermelhas de Sossusvlei, para oeste até à fresca cidade atlântica de Swakopmund e para norte até aos pontos de água de Etosha, sobretudo por estradas de gravilha. Dez dias é o mínimo habitual para esse circuito. Com duas semanas pode acrescentar as gravuras rupestres e os elefantes do deserto de Damaraland. Defina primeiro o percurso e o carro, e só depois reserve os alojamentos e os acampamentos dos parques em função do itinerário.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek e o centro",
+   "intro": "Windhoek, a capital e cidade de chegada, com o Aeroporto Internacional Hosea Kutako (WDH) a cerca de 40 km a leste e os locais de recolha dos carros de aluguer."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei e o sul",
+   "intro": "As dunas vermelhas e as depressões de argila branca de Sossusvlei e Deadvlei no Parque Namib-Naukluft, e o desfiladeiro do rio Fish no extremo sul."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund e a costa",
+   "intro": "As ruas de Swakopmund da época alemã e as atividades no deserto, a lagoa de Walvis Bay com flamingos e focas, e a Costa dos Esqueletos a norte."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha e Damaraland",
+   "intro": "A depressão salina e os pontos de água iluminados de Etosha, as gravuras rupestres de Twyfelfontein e os elefantes adaptados ao deserto de Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Que locais pode combinar",
+   "description": "Escolha entre as dunas do Namibe, a costa de Swakopmund e a fauna de Etosha. Saiba onde ficar e quanto terá de conduzir em cada caso."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a viagem",
+   "title": "Antes de se comprometer com a viagem",
+   "description": "Trate do visto, do aluguer do carro e do dinheiro. Escolha a época, saiba como conduzir em segurança na gravilha e quanto custam dez dias para duas pessoas."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Siga o percurso, noite a noite",
+   "description": "Dez dias no circuito clássico de carro, ou catorze com Damaraland e os dois lados de Etosha."
+  }
+ ]
+}

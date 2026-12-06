@@ -1,0 +1,48 @@
+{
+ "title": "Namíbiai útikalauz: autóval Sossusvleibe, Swakopmundba és Etoshába",
+ "description": "Tervezzen autós kört Windhoekból Sossusvlei dűnéihez, Swakopmundba és Etoshába. Belépés, autóbérlés, parkdíjak, költségek, évszakok és biztonság.",
+ "heading": "Namíbia",
+ "intro": "Az első namíbiai utazás legtöbbször autós körút. A mintegy 1 750 km-es út Windhoekból délnyugatra vezet Sossusvlei vörös dűnéihez, nyugatra a hűvös atlanti-parti Swakopmundba és északra Etosha itatóihoz, többnyire kavicsos úton. A körúthoz rendszerint legalább tíz nap kell. Két hétbe Damaraland sziklavésetei és sivatagi elefántjai is beleférnek. Először az útvonalat és az autót válassza ki, majd igazítsa hozzájuk a szállásokat és a parkok táborhelyeit.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek és az ország közepe",
+   "intro": "Windhoek a főváros és az érkezés helye. A Hosea Kutako nemzetközi repülőtér (WDH) mintegy 40 km-re van keletre, és a város környékén autókölcsönzők is vannak."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei és a déli vidék",
+   "intro": "Sossusvlei és Deadvlei vörös dűnéi és fehér agyagmedencéi a Namib-Naukluft parkban, a messzi délen pedig a Fish River-kanyon."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund és a part",
+   "intro": "Swakopmund német korszakból származó utcái és sivatagi programjai, a flamingós és fókás Walvis Bay-i lagúna, és északra a Csontvázpart."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha és Damaraland",
+   "intro": "Etosha sómedencéje és kivilágított itatói, Twyfelfontein sziklavésetei és Damaraland sivataghoz alkalmazkodott elefántjai."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Mely helyszíneket érdemes összekötni",
+   "description": "Válasszon a Namib dűnéi, Swakopmund tengerpartja és Etosha vadállatai közül. Nézze meg, hol szálljon meg, és mennyit kell vezetnie hozzá."
+  },
+  {
+   "slug": "planning",
+   "name": "Tervezze meg az utat",
+   "title": "Mielőtt lefoglalja az utat",
+   "description": "Nézzen utána a vízumnak, az autóbérlésnek, a fizetésnek, az idénynek és a kavicsos utak biztonságának, valamint annak, mennyibe kerül tíz nap két főnek."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Kövesse az útvonalat éjszakáról éjszakára",
+   "description": "Tíz nap a klasszikus autós körúton, vagy tizennégy Damaralanddal és Etosha mindkét oldalával együtt."
+  }
+ ]
+}
