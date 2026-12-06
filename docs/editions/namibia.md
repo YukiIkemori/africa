@@ -301,3 +301,7 @@ partly left in their original language; "bush chalet" in three forms in fi.
 PR #40 merged into `main` as `51cbc34d80796ca291d5c94f73a567b31f853b89` after one green CI run. Codex's draft PR #29
 was closed as merged by GitHub (all its commits are in #40). Namibia stays `hidden`; overlays are `reviewed`, ready for
 `africavela-publish`.
+
+## Stay22 hotel names in the body (6 December 2026, Claude)
+
+The stay guide now writes six hotels by their exact names so the generator links them (rules section 9): Okaukuejo Camp, Halali Camp, Namutoni Camp, Onkoshi Camp and The Delight Swakopmund. English and the 14 overlays changed together; no fact changed. A separate reviewer agent read all 15 languages; its three article fixes (de, hu, pt) are applied.
