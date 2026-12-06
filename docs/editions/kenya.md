@@ -357,3 +357,9 @@ night-drive minimums ("asks for two nights", "runs once four have booked") softe
 earlier list above still stands.
 
 **Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
+
+### Merge (2026-12-06)
+
+PR #34 merged into `main` as `65822aefef0fdff9116c3ab4cf050139ed9b12fd` after one green CI run. Codex's draft PR #21
+was closed as superseded (all its commits are in #34). Kenya stays `hidden`; overlays are `reviewed`, ready for
+`africavela-publish`.
