@@ -1,0 +1,53 @@
+{
+ "title": "Reisgidsen voor Kenia: de Maasai Mara, Amboseli, Nairobi en de kust",
+ "description": "Plan een safari in de Maasai Mara, Amboseli of Laikipia, met Diani of Watamu aan de kust. Lees over de eTA, parkentree, kosten en seizoenen.",
+ "heading": "Kenia",
+ "intro": "Een eerste reis naar Kenia begint meestal in Nairobi en gaat verder naar de graslanden van de Maasai Mara, waar de dag al voor zonsopgang begint met een safaririt. In Amboseli zie je olifanten aan de voet van de Kilimanjaro. Laikipia en Samburu brengen je naar het drogere noorden, en met een korte vlucht oostwaarts verruil je de savanne voor de Indische Oceaan bij Diani of Watamu. Kies eerst de parken en stem je seizoen, vluchten en overnachtingen daarop af.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "De hoofdstad is de toegangspoort tot het land. Aan de rand van de stad liggen een nationaal park, het olifantenweeshuis en het Giraffe Centre. De safarivluchten vertrekken vanaf Wilson Airport."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "De Maasai Mara en de Grote Slenk",
+   "intro": "De open vlaktes en particuliere natuurreservaten van de Maasai Mara, het zoetwatermeer bij Naivasha en de wandelingen door de kloof van Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Moerassen, stoffige vlaktes en grote kuddes olifanten aan de voet van de Kilimanjaro, vlak bij de grens met Tanzania."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta en Samburu",
+   "intro": "Particuliere reservaten op het Laikipiaplateau aan de voet van Mount Kenya, en de droge noordelijke reservaten langs de rivier de Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "De kust",
+   "intro": "Witte zandstranden, koraalriffen en de Swahilikeuken in Diani ten zuiden van Mombasa en in Watamu ten zuiden van Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Bestemmingen",
+   "title": "Welke parken en stranden combineer je?",
+   "description": "Kies tussen de Mara, Amboseli, Laikipia en Samburu en beslis of je wilt afsluiten met een paar nachten aan de kust."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan je reis",
+   "title": "Wat je wilt weten voordat je boekt",
+   "description": "Bekijk de eTA, de parkentree, de regenseizoenen en het vervoer, en bereken wat een reis voor twee met safari en strand kost."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reisroutes",
+   "title": "Volg de route van nacht tot nacht",
+   "description": "Zeven dagen op safari vanuit Nairobi, of tien dagen met drie nachten aan het strand in Diani."
+  }
+ ]
+}

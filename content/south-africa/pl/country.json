@@ -1,0 +1,43 @@
+{
+ "title": "Przewodniki po RPA: Kapsztad, Garden Route i Kruger",
+ "description": "Zaplanuj Kapsztad, regiony winiarskie i Garden Route, safari w Krugerze albo oba wyjazdy. Sprawdź wjazd, jazdę autem, koszty, pory roku i bezpieczeństwo.",
+ "heading": "Republika Południowej Afryki",
+ "intro": "Większość pierwszych podróży do RPA łączy dwa bardzo różne miejsca: Kapsztad, nad którym góruje Góra Stołowa, z dolinami winiarskimi godzinę drogi w głąb lądu, oraz busz Krugera na północnym wschodzie, gdzie dzień zaczyna się przy bramie parku przed wschodem słońca. Lot krajowy łączy je w około dwie godziny. Wybierz jeden region lub oba i dopasuj do tego noclegi, wynajem samochodu i porę roku.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kapsztad i Prowincja Przylądkowa Zachodnia",
+   "intro": "Kapsztad, doliny winiarskie Stellenbosch i Franschhoek, sezon na wieloryby w Hermanus i przejazd Garden Route na wschód do Knysny i Tsitsikammy."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger i Panorama Route",
+   "intro": "Johannesburg jako punkt wypadowy, obozowiska i prywatne rezerwaty Krugera oraz punkty widokowe nad kanionem po drodze na Panorama Route."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban i KwaZulu-Natal",
+   "intro": "Nadmorska promenada i indyjska kuchnia Durbanu oraz ściany z bazaltu i szlaki piesze w uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kierunki podróży",
+   "title": "Które miejsca warto połączyć?",
+   "description": "Wybierz okolice Przylądka, busz wokół Krugera albo góry KwaZulu-Natal. Sprawdź, gdzie się zatrzymać i jak dojechać w każdym przypadku."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Zanim zdecydujesz się na wyjazd",
+   "description": "Sprawdź zasady wjazdu, pieniądze, porę roku, jazdę i bezpieczeństwo oraz koszt dziesięciodniowego wyjazdu dla dwóch osób."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy podróży",
+   "title": "Podążaj trasą noc po nocy",
+   "description": "Dziesięć dni z Kapsztadu wzdłuż Garden Route lub czternaście z przelotem do Krugera."
+  }
+ ]
+}

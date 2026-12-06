@@ -1,0 +1,43 @@
+{
+ "title": "Etelä-Afrikan matkaoppaat: Kapkaupunki, Garden Route ja Kruger",
+ "description": "Suunnittele Kapkaupunki, viinialueet, Garden Route, Krugerin safari tai molemmat. Oppaat maahantuloon, autoiluun, kuluihin, vuodenaikoihin ja turvallisuuteen.",
+ "heading": "Etelä-Afrikka",
+ "intro": "Useimmilla ensimmäisillä Etelä-Afrikan-matkoilla yhdistetään kaksi hyvin erilaista paikkaa: Kapkaupunki, jossa Pöytävuori kohoaa kaupungin yllä ja viinilaaksot ovat tunnin päässä sisämaassa, ja koillisen Krugerin bush, jossa päivä alkaa puiston portilla ennen auringonnousua. Kotimaanlento yhdistää paikat noin kahdessa tunnissa. Valitse toinen tai molemmat ja suunnittele yöpymiset, vuokra-auto ja matka-aika sen mukaan.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kapkaupunki ja Länsi-Kap",
+   "intro": "Kapkaupunki, Stellenboschin ja Franschhoekin viinilaaksot, Hermanusin valaskausi sekä ajomatka Garden Routea itään Knysnaan ja Tsitsikammaan."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger ja Panorama Route",
+   "intro": "Johannesburg lähtöpaikkana, Krugerin leirit ja yksityiset suojelualueet sekä Panorama Routen kanjoninäköalapaikat matkan varrella."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban ja KwaZulu-Natal",
+   "intro": "Durbanin rantakatu ja intialainen ruoka sekä uKhahlamba-Drakensbergin basalttiseinämät ja vaellusreitit."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Matkakohteet",
+   "title": "Mitkä kohteet kannattaa yhdistää?",
+   "description": "Valitse Kapin seutu, Krugeria ympäröivä bush tai KwaZulu-Natalin vuoret. Katso, missä kussakin kannattaa yöpyä ja miten sinne ajetaan."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Mitä selvittää ennen varaamista",
+   "description": "Ota selvää maahantulosta, rahasta, vuodenajasta, autoilusta ja turvallisuudesta sekä siitä, mitä kymmenen päivän matka maksaa kahdelle."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Seuraa reittiä yö yöltä",
+   "description": "Kymmenen päivää Kapkaupungista Garden Routelle tai neljätoista päivää, jos lennät myös Krugeriin."
+  }
+ ]
+}

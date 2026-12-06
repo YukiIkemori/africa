@@ -1,0 +1,53 @@
+{
+ "title": "Ghiduri de călătorie în Kenya: Maasai Mara, Amboseli, Nairobi și coasta",
+ "description": "Planificați un safari în Maasai Mara, Amboseli sau Laikipia. Adăugați Diani ori Watamu pe coastă și aflați totul despre eTA, taxele parcurilor, costuri și sezoane.",
+ "heading": "Kenya",
+ "intro": "O primă călătorie în Kenya începe de obicei în Nairobi și continuă spre câmpiile înierbate din Maasai Mara, unde ziua începe cu un safari înainte de răsărit. În Amboseli vedeți elefanți la poalele Kilimanjaro, iar în Laikipia și Samburu descoperiți nordul mai uscat. Un zbor scurt spre est schimbă savana cu Oceanul Indian, la Diani sau Watamu. Alegeți mai întâi parcurile, apoi potriviți sezonul, zborurile și nopțile.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Capitala și poarta de intrare: un parc național la marginea orașului, orfelinatul de elefanți și Giraffe Centre, plus aeroportul Wilson pentru zborurile de safari."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara și Valea Marelui Rift",
+   "intro": "Câmpiile deschise și rezervațiile private din Maasai Mara, lacul de apă dulce Naivasha și traseele prin defileul Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Mlaștini, câmpii prăfuite și turme mari de elefanți la poalele Kilimanjaro, aproape de granița cu Tanzania."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta și Samburu",
+   "intro": "Rezervațiile de pe platoul Laikipia, la poalele muntelui Kenya, și rezervațiile aride din nord, de-a lungul râului Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "Coasta",
+   "intro": "Plaje cu nisip alb, recife de corali și bucătărie swahili la Diani, la sud de Mombasa, și la Watamu, la sud de Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Ce parcuri și plaje puteți combina?",
+   "description": "Alegeți între Mara, Amboseli, Laikipia și Samburu și decideți dacă încheiați călătoria cu câteva nopți pe coastă."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Înainte să rezervați călătoria",
+   "description": "Aflați detaliile despre eTA, taxele de intrare în parcuri, ploi, transport și costul unui safari cu sejur la plajă pentru două persoane."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "Urmați traseul noapte de noapte",
+   "description": "Șapte zile de safari din Nairobi sau zece zile cu trei nopți la plajă în Diani."
+  }
+ ]
+}

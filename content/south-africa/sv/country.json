@@ -1,0 +1,43 @@
+{
+ "title": "Reseguider till Sydafrika: Kapstaden, Garden Route och Kruger",
+ "description": "Planera Kapstaden, vinlandet och Garden Route, en safari i Kruger eller båda. Läs om inresa, bilkörning, kostnader, årstider och säkerhet i Sydafrika.",
+ "heading": "Sydafrika",
+ "intro": "De flesta som reser till Sydafrika för första gången kombinerar två väldigt olika platser. Taffelberget reser sig över Kapstaden, och vindalarna ligger en timme inåt landet. I bushen i Kruger i nordost börjar dagen vid parkporten före soluppgången. Ett inrikesflyg tar dig mellan dem på cirka två timmar. Välj vilken del du vill besöka, eller ta båda, och planera sedan övernattningar, hyrbil och säsong efter det.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kapstaden och Västra Kapprovinsen",
+   "intro": "Kapstaden, vindalarna kring Stellenbosch och Franschhoek, valsäsongen i Hermanus och bilresan österut på Garden Route till Knysna och Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger och Panorama Route",
+   "intro": "Johannesburg som utgångspunkt, Krugers övernattningsläger och privata reservat samt utsiktsplatserna över kanjonen längs Panorama Route på vägen."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban och KwaZulu-Natal",
+   "intro": "Durbans stränder och indiska mat samt basaltbranterna och vandringslederna i uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vilka platser du kan kombinera",
+   "description": "Välj mellan Kapområdet, bushen runt Kruger och bergen i KwaZulu-Natal. Se var du kan bo och hur du kör på varje plats."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera resan",
+   "title": "Innan du bestämmer dig för resan",
+   "description": "Ta reda på vad som gäller för inresa, pengar, säsong, bilkörning och säkerhet och vad en tiodagarsresa kostar för två personer."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resrutter",
+   "title": "Följ resrutten natt för natt",
+   "description": "Tio dagar från Kapstaden längs Garden Route eller fjorton dagar med flyg till Kruger."
+  }
+ ]
+}
