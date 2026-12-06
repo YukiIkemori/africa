@@ -1,0 +1,43 @@
+{
+ "title": "Ghiduri pentru Africa de Sud: Cape Town, Garden Route și Kruger",
+ "description": "Planificați Cape Town, regiunile viticole și Garden Route, un safari în Kruger sau ambele. Ghiduri despre intrare, condus, costuri, sezoane și siguranță.",
+ "heading": "Africa de Sud",
+ "intro": "Cele mai multe prime călătorii în Africa de Sud îmbină două locuri foarte diferite: Cape Town, cu Muntele Table deasupra orașului și văile viticole la o oră spre interior, și savana din Kruger, în nord-est, unde ziua începe la poarta parcului înainte de răsărit. Le leagă un zbor intern de circa două ore. Alegeți una dintre regiuni sau pe amândouă și stabiliți în funcție de alegere nopțile, mașina de închiriat și anotimpul.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Cape Town și Capul de Vest",
+   "intro": "Cape Town, văile viticole din Stellenbosch și Franschhoek, sezonul balenelor la Hermanus și drumul cu mașina spre est, pe Garden Route, până la Knysna și Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger și Panorama Route",
+   "intro": "Johannesburg ca punct de plecare, taberele și rezervațiile private din Kruger și punctele de belvedere asupra canionului de pe Panorama Route, aflate în drum spre parc."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban și KwaZulu-Natal",
+   "intro": "Faleza și mâncarea indiană din Durban, alături de pereții de bazalt și traseele de drumeție din uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Ce locuri puteți combina",
+   "description": "Alegeți între regiunea Capului, savana din jurul parcului Kruger și munții din KwaZulu-Natal. Aflați unde să vă cazați și ce drum aveți de parcurs pentru fiecare."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Înainte de a vă decide asupra călătoriei",
+   "description": "Aflați condițiile de intrare, cum gestionați banii, când să mergeți, ce trebuie să știți despre condus și siguranță și cât costă zece zile pentru două persoane."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "Urmați itinerarul noapte de noapte",
+   "description": "Zece zile din Cape Town de-a lungul Garden Route sau paisprezece cu un zbor spre Kruger."
+  }
+ ]
+}

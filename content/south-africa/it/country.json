@@ -1,0 +1,43 @@
+{
+ "title": "Guide del Sudafrica: Città del Capo, Garden Route e Kruger",
+ "description": "Organizzate un viaggio a Città del Capo, tra vigneti e Garden Route, un safari al Kruger o entrambi. Guide a ingresso, guida, costi, stagioni e sicurezza in Sudafrica.",
+ "heading": "Sudafrica",
+ "intro": "La maggior parte dei primi viaggi in Sudafrica unisce due luoghi molto diversi: Città del Capo, con la Montagna della Tavola sopra la città e le valli vinicole a un'ora nell'entroterra, e la savana del Kruger, a nord-est, dove la giornata comincia all'ingresso del parco prima dell'alba. Un volo interno li collega in circa due ore. Scegliete quale delle due zone visitare, o se abbinarle, poi organizzate le notti, l'auto a noleggio e il periodo di conseguenza.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Città del Capo e Capo Occidentale",
+   "intro": "Città del Capo, le valli vinicole di Stellenbosch e Franschhoek, la stagione delle balene a Hermanus e la Garden Route, da percorrere in auto verso est fino a Knysna e Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger e Panorama Route",
+   "intro": "Johannesburg come punto di partenza, i campi del Kruger e le riserve private, con i belvedere sul canyon lungo la Panorama Route."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban e KwaZulu-Natal",
+   "intro": "Il lungomare e la cucina indiana di Durban, le pareti di basalto e i sentieri dell'uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Quali luoghi abbinare",
+   "description": "Scegliete tra il Capo, la savana intorno al Kruger e le montagne del KwaZulu-Natal, con le basi e i tragitti in auto adatti a ogni zona."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzate il viaggio",
+   "title": "Prima di decidere e prenotare",
+   "description": "Informatevi su ingresso, denaro, stagioni, guida e sicurezza, e scoprite quanto costa un viaggio di dieci giorni per due persone."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Seguite il percorso notte per notte",
+   "description": "Dieci giorni da Città del Capo lungo la Garden Route, oppure quattordici aggiungendo un volo per il Kruger."
+  }
+ ]
+}
