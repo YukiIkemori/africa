@@ -604,3 +604,15 @@ health-and-safety meta descriptions were shortened to 170 or fewer where they ha
 
 See the build line in the PR. Open items: none for the translations. English source queries from the translated
 stages (Featherbed lunch option, 14-days source 46) stay with the English owner.
+
+## Stay22 hotel links (6 December 2026, Claude)
+
+Yuki asked for more Stay22 links before launch, as on LatamVela (#90, #91, #93; rules section 9). The generator now
+links each named hotel at its first body mention and adds district buttons after the section that names them;
+`site/stay-picks.json` gives the nine South African destination guides their stay-guide districts.
+`where-to-stay-south-africa` named only 3 of its 43 hotels in the body, so one sentence per district now names its
+picks, and four hotels already described are written by their exact names (Sabi Sabi Bush Lodge, Kruger Shalati
+Bridge House, Thendele Camp, The Cavern Drakensberg Resort and Spa). The same sentences were written into all 14
+overlays by Claude (no fact or number changed; `sourceModifiedAt` moved to 2026-12-06, status kept `reviewed`).
+`translation_check.py` adds only the expected "English words: The" warning for the Knysna hotel names.
+A separate reviewer agent read the added sentences and name fixes in all 14 languages against the English on 6 December 2026; its fixes (de, cs comma; nl, da "Resort ... resort"; ro "tabăra Thendele Camp"; it connectors) are applied.
