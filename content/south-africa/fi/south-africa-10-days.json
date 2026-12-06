@@ -8,7 +8,7 @@
  "description": "Yhdeksän yötä vuokra-autolla: neljä Kapkaupungissa vuoren ja Kapin niemimaan äärellä, kaksi Stellenboschin viinitarhoilla ja kolme Knysnan laguunin rannalla.",
  "searchIntent": "Yhdeksän yön autoreitti Etelä-Afrikassa Kapkaupungista viinialueen halki Knysnaan Garden Routella. Mukana päiväretket, ajoajat ja hotellien nimet.",
  "intro": "Kymmenen päivää riittää Länsi-Kapin klassiseen kierrokseen ilman, että istut koko matkan autossa. Käy ensin Pöytävuorella ja Kapin niemimaalla, sitten Stellenboschin viinitarhoilla ja lopuksi Garden Routen rannikolla Knysnassa. Yksi vuokra-auto riittää koko matkalle. Ainoa pitkä päivä on ajo itään Knysnaan Hermanusin kautta. Viimeisenä päivänä voit joko ajaa Georgen lentoasemalle tai palata Kapkaupunkiin. Yksikään pysähdyskohteista ei ole viiden suuren eläimen suojelualue. Reitin puistoissa suojellaan fynboskasvillisuutta, metsiä, pingviinejä, hylkeitä ja valaita. Jos haluat nähdä leijonia, leopardeja ja sarvikuonoja, [14 päivän reittimme](south-africa/south-africa-14-days) lisää matkaan neljä yötä Krugerissa ja suoran lennon Kapkaupungista. [Kruger-opas](south-africa/kruger-national-park) vertailee puiston leirejä ja lodgeja.",
- "answer": "Varaa neljä yötä Kapkaupungissa, kaksi Stellenboschissa ja kolme Knysnassa ja vuokraa auto Kapkaupungin lentoasemalta koko reitille. Päivänä 10 ajat 473 km takaisin lentoasemalle. Varaa ensin Franschhoek Wine Tram ja sen kuljetus Stellenboschista (lippu 370 ZAR henkilöltä, päivittäin rajallinen määrä). Osta sitten Pöytävuoren köysiradan lippu verkosta (aikuisen meno-paluu 475 ZAR). Keskihintaisella matkalla kaksi huoneen jakavaa käyttää paikan päällä noin 58 800 ZAR, eli 29 400 ZAR henkilöltä, ennen lentoja. [Kymmenen päivän budjetti](south-africa/south-africa-trip-cost) kattaa kaikki kolme hintatasoa.",
+ "answer": "Varaa neljä yötä Kapkaupungissa, kaksi Stellenboschissa ja kolme Knysnassa ja vuokraa auto Kapkaupungin lentoasemalta koko reitille. Päivänä 10 ajat 473 km takaisin lentoasemalle. Varaa ensin Franschhoek Wine Tram ja sen kuljetus Stellenboschista (lippu 370 ZAR henkilöltä, päivittäin rajallinen määrä). Osta sitten Pöytävuoren köysiradan lippu verkosta (aikuisen meno-paluu 475 ZAR). Keskihintaisella matkalla kaksi huoneen jakavaa käyttää paikan päällä noin 58 800 ZAR, eli 29 400 ZAR henkilöltä, lentoja lukuun ottamatta. [Kymmenen päivän budjetti](south-africa/south-africa-trip-cost) kattaa kaikki kolme hintatasoa.",
  "duration": "10 päivää / 9 yötä",
  "base": "Yövy Kapkaupungissa (4), Stellenboschissa (2) ja Knysnassa (3)",
  "season": "Lokakuusta huhtikuuhun Kapkaupungissa on kuivaa. Jos haluat nähdä valaita Hermanusissa, matkusta elokuusta lokakuuhun.",
@@ -136,8 +136,8 @@
    "mealPlan": "Lounaaksi tai illalliseksi Kapkaupungissa päivänä, jolloin käyt Waterfrontilla tai Kirstenboschissa."
   },
   {
-   "name": "Hyppygasellipihvi",
-   "description": "Grillattua hyppygasellin fileetä. Tämä vähärasvainen antilooppi on Etelä-Afrikan kansalliseläin ja tavallista riistaa viinialueen ruokalistoilla.",
+   "name": "Hyppyantilooppipihvi",
+   "description": "Grillattua hyppyantiloopin fileetä. Tämä vähärasvainen antilooppi on Etelä-Afrikan kansalliseläin ja tavallista riistaa viinialueen ruokalistoilla.",
    "whereToLook": "Oude Werf Stellenboschissa tarjoilee sen maustetun punajuuren ja polentan kanssa hintaan 240 ZAR.",
    "mealPlan": "Illalliseksi Neethlingshofin viinimaistelun jälkeen päivänä 5."
   },
@@ -281,7 +281,7 @@
   },
   {
    "label": "Oude Werf, Stellenbosch: ruokalista Dineplanissa",
-   "supports": "Grillattu hyppygasellipihvi 240 ZAR."
+   "supports": "Grillattu hyppyantilooppipihvi 240 ZAR."
   },
   {
    "label": "Knysna Oyster Company, Knysna: ruokalista Dineplanissa",
