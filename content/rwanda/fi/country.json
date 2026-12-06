@@ -1,0 +1,48 @@
+{
+ "title": "Ruandan matkaoppaat: gorillat, Kigali, Nyungwe ja Akagera",
+ "description": "Gorillavaellus Volcanoesin kansallispuistossa, yö tai kaksi Kigalissa, simpansseja Nyungwessa ja savannisafari Akagerassa. Luvat, maahantulo, kulut ja turvallisuus.",
+ "heading": "Ruanda",
+ "intro": "Useimmat Ruandan-matkat rakentuvat yhden tunnin ympärille: saat seurata vuorigorillaperhettä Virungan tulivuorten rinteillä. Lupa maksaa enemmän kuin monen loman koko muu ohjelma. Matka alkaa Kigalista kahden tai kolmen ajotunnin päästä. Varaa kansanmurhan muistokeskukseen rauhallinen aamupäivä. Kun lisäät matkaan Nyungwen sademetsän lounaassa tai Akageran järvet ja tasangot idässä, voit saada gorillaluvan edullisemmin hiljaisella kaudella. Valitse ensin vaellus ja sovita yöpymiset, kuljettajaopas ja matkustusajankohta sen mukaan.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Pääkaupunki ja saapumiskaupunki: kansanmurhan muistokeskus, markkinoita ja käsityöpajoja sekä ensimmäinen ja viimeinen yö lähellä lentoasemaa."
+  },
+  {
+   "slug": "north",
+   "name": "Volcanoesin kansallispuisto ja Musanze",
+   "intro": "Vaelluksia gorillojen ja kultamarakattien luo Kinigin puistotoimistolta, Dian Fosseyn hauta ja majapaikkoja Musanzen kaupungin ja metsänreunan välissä."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Lounais-Ruandan vuoristosademetsään pääset Huyen kautta. Kohteita ovat simpanssien jäljitys, latvussilta ja metsäpolut."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Ruandan savannipuisto Tansanian rajalla. Tarjolla on järviä, veneretkiä ja safariajoja omalla tai puiston ajoneuvolla."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Mitkä kohteet voi yhdistää?",
+   "description": "Valitse pohjoisen gorillat, Nyungwen metsä tai Akageran savanni. Aloita ja päätä matka Kigalissa."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Ennen kuin varaat matkan",
+   "description": "Selvitä gorillalupa, maahantulo, raha-asiat, matkustuskausi, kuljettajaopas ja se, mitä kymmenen päivää maksaa kahdelle."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Seuraa reittiä yö kerrallaan",
+   "description": "Viisi päivää Kigaliin ja gorillojen luo tai yhdeksän, jos käyt myös Akagerassa ja Nyungwessa."
+  }
+ ]
+}

@@ -2,7 +2,14 @@
 
 ## Stage
 
-**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`: **translation starts from this commit** (when Yuki asks). The country stays `hidden`. Precheck record below ("English precheck").
+**translation-reviewed (2026-12-06).** All 19 guides reviewed in all 14 languages (`translation_check.py --mark reviewed`;
+not `published`). Rwanda stays `hidden`. Details in "Stage: translation-reviewed" below.
+
+Before that: **translated（2026-12-05）**。英語の全19ガイドと `country.json` を14言語に翻訳済み。ブランチ `codex/rwanda-translation`、翻訳最終コミット `6c6ae8d`、[ドラフト PR #26](https://github.com/YukiIkemori/africa/pull/26)。英語の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。ルワンダは `hidden`、`liveLanguages` は `en`。
+
+### 英語版の履歴
+
+**english-reviewed (2026-12-04).** Merged to `main` in PR #22, merge commit `a88ad667677324a130e99707f2bf2c1526f6741f`. PR #24 later superseded #22 as the translation base. The country stays `hidden`. Precheck record below ("English precheck").
 Before that: **english-drafted, finish gate passed (2026-12-03).** The English writing stage is complete; next is the
 acceptance (`africavela-precheck-english`, then `africavela-review-english`) by an agent that did not write it.
 Translation is out of scope until Yuki asks (Yuki, 2026-12-01 22:10Z: English only, through the check). The
@@ -193,3 +200,141 @@ Audit record: [docs/precheck/rwanda/audit.md](../precheck/rwanda/audit.md).
   with one finding (P2): health-and-safety's answer box said only the Lake Kivu strip is singled out, leaving out
   Canada's caution for the Volcanoes National Park border section. Fixed in PR #24; **translation starts from #24's
   merge commit** on `main`.
+
+## 翻訳作業ログ（2026-12-05）
+
+- 英語原稿の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。
+- 作業ブランチは `codex/rwanda-translation`。ドラフト [PR #26](https://github.com/YukiIkemori/africa/pull/26) は同ブランチから `main` 向け。
+- **de: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `9c322b5`。
+- **fr: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `d0f5b9f`。
+- **it: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `1f8ad89`。
+- **es: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `e1dcb7f`。
+- **sv: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `3ee90ea`。
+- **nl: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `fbb5c47`。
+- **da: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `71b79dd`。
+- **no: translated**。ノルウェー語ブークモール。全19ガイドと `country.json`、計3,042安定ID。コミット `4079df7`。
+- **fi: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `b000504`。
+- **pl: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `1318fa1`。
+- **pt: translated**。欧州ポルトガル語。全19ガイドと `country.json`、計3,042安定ID。コミット `9bf8b00`。
+- **cs: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `ae39804`。
+- **hu: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `bdf8b86`。
+- **ro: translated**。全19ガイドと `country.json`、計3,042安定ID。コミット `6c6ae8d`。
+
+| 言語 | ステータス | ERROR | WARNING | short | register 候補 | 他言語候補 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| de | translated | 0 | 11 | 0 | 6 | 2 |
+| fr | translated | 0 | 10 | 0 | 0 | 2 |
+| it | translated | 0 | 8 | 0 | 0 | 9 |
+| es | translated | 0 | 7 | 0 | 22 | 2 |
+| sv | translated | 0 | 7 | 0 | 0 | 2 |
+| nl | translated | 0 | 8 | 0 | 0 | 11 |
+| da | translated | 0 | 7 | 0 | 101 | 2 |
+| no | translated | 0 | 7 | 0 | 8 | 2 |
+| fi | translated | 0 | 8 | 0 | 0 | 2 |
+| pl | translated | 0 | 9 | 0 | 0 | 3 |
+| pt | translated | 0 | 15 | 0 | 0 | 1 |
+| cs | translated | 0 | 61 | 0 | 0 | 0 |
+| hu | translated | 0 | 17 | 0 | 415 | 0 |
+| ro | translated | 0 | 16 | 0 | 0 | 1 |
+
+de の WARNING は数詞・時刻の表記差5件、引用・固有名・限定語の検出6件。register は Tour du Rwanda 等の固有名、他言語候補は英語の出典ラベル。数字整形候補2件は OSRM の座標・URL 断片だったため、原表記を保持した。注意箇所の対照検索では渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、期限、空港送迎、夜間・国境・マラリアの条件を確認した。トップ説明は165文字でキガリの1～2泊を保持。
+
+fr の WARNING は時刻表記差4件と、引用・固有名・限定語の検出6件。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は169文字でキガリの1～2泊を保持。
+
+it の WARNING は日時・年代表記差2件と、引用・固有名・限定語の検出6件。他言語候補9件は英語の出典ラベル2件と、イタリア語の表・日付表現7件。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は162文字でキガリの1～2泊を保持。
+
+es の WARNING は日付表記差1件と、引用・固有名・限定語の検出6件。register 候補は文中の接続法や名詞の判定、他言語候補2件は英語の出典ラベル。it と同一の1件は地名・泊数の並び。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は168文字でキガリの1～2泊を保持。
+
+sv の WARNING は引用・固有名・限定語の検出7件。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は168文字でキガリの1～2泊を保持。
+
+nl の WARNING は引用・固有名・限定語の検出8件。他言語候補11件は英語の出典ラベル2件とオランダ語の文・表9件。数字整形候補2件は座標・URL 断片だったため原表記を保持した。対照確認時にトップ説明にアカゲラのサバンナを補い、167文字（`5c56468`）。キガリの1～2泊を保持。
+
+da の WARNING は引用・固有名・限定語の検出7件。register 候補101件は前置詞 I とローマ数字 I の検出。他言語候補2件は英語の出典ラベル。sv と同一の1件は地名・泊数の並び。数字整形候補各2件は座標・URL 断片だったため原表記を保持した。トップ説明は162文字でキガリの1～2泊を保持。
+
+no の WARNING は引用・固有名・限定語の検出7件。register 候補8件は三人称所有格 deres の検出。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は166文字でキガリの1～2泊を保持。
+
+fi の WARNING は英語の引用タイトル、固有名 One&Only、片道と限定表現の検出8件。他言語候補2件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は164文字でキガリの1～2泊を保持。
+
+pl の WARNING は年代の書式差1件と、引用・固有名・片道・限定表現の検出8件。他言語候補3件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は162文字でキガリの1～2泊を保持。
+
+pt の WARNING は時刻・日付の書式差と年またぎ料金の開始年の明示5件、引用・固有名・片道・否定や限定語の検出10件。他言語候補1件は英語の出典ラベル。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は170文字でキガリの1～2泊を保持。você の動詞形を用い、指定のブラジル語彙と tu 系代名詞は検出なし。
+
+cs の WARNING は時刻・数字表記差および年またぎ料金の開始年の明示5件、チェコ語の接頭辞 ne- を用いた否定や限定語、引用・固有名の検出56件。禁止・限定の意味を原文と照合し、入国ガイドのケニアの免除条件を明確化した（`bf2cd12`）。数字整形候補3件は座標・URL 断片だったため原表記を保持した。トップ説明は150文字でキガリの1～2泊を保持。
+
+hu の WARNING は時刻の書式差と年またぎ料金の開始年の明示3件、引用・固有名・片道・否定や限定語の検出14件。register 候補415件は USD、majd、固有名、三人称の動詞等の誤検出。呼びかけは Ön の形で、franciaágyas szoba と別々のベッドを訳し分け、kétágyas は検出なし。数字整形候補3件は座標・URL 断片だったため原表記を保持した。トップ説明は150文字でキガリの1～2泊を保持。
+
+ro の WARNING は時刻書式と年またぎ料金の開始年の明示3件、引用・固有名・片道・否定や限定語の検出13件。他言語候補1件は Chez Lando と Remera を含むルーマニア語の出典説明。数字整形候補2件は座標・URL 断片だったため原表記を保持した。トップ説明は165文字でキガリの1～2泊を保持。
+
+ドイツ外務省の引用ページ名「Ruanda: Reise- und Sicherheitshinweise」は原言語に統一した。pt `0930f9e`、cs `db006fb`、hu `fb0dd06` と ro の翻訳コミットに反映。上記の検査件数は修正後の値。
+
+### 14言語の完了時確認
+
+- 266ガイドの `review.status` は `translated`。14件の `country.json` を含む全42,588安定IDが入力済み。トップ説明は各150～170文字で、すべてキガリの1～2泊を保持。
+- 渡航勧告の範囲、入場券、相部屋時の1人料金、往復運賃、予約順、到着期限、空港送迎、夜間運転・園内徒歩・コンゴ民主共和国国境側・マラリア、ハンガリー語の客室種別を、検索で抽出した原文279安定IDと照合した。通貨と数値は言語別検査で照合し、座標・URLの表記差は上記のとおり扱った。
+- 全14言語の `translation_check.py` は ERROR 0、WARNING 計191、`translation_qa.py` は short 0。残存 WARNING と敬称・他言語候補は上表に記録。言語間で同一と検出された5件は地名・泊数の並びや共通語によるもの。
+- 翻訳最終コミットでサイト生成・検証に成功。435ページ、インデックス対象0ページ。ユニットテスト344件を実行し、1件スキップ。翻訳の precheck と review-translation は別セッションに引き継ぐ。
+
+### 英語原文の疑義
+
+英語原文の記述を保持して翻訳した。
+
+- 入国ガイドでは旅券の残存期間を出国後6か月とし、引用先の英国の記載は到着後6か月。黄熱の乗継時の扱いは既存の英語版ログに根拠の不足が記録されている。
+- 交通ガイドの空港から虐殺記念館までは本文13 km、出典欄14 km。
+- 平和マラソンの EAC 割引対象は本文の「国民」と出典欄の「居住者」で異なる。Kigali Serena Hotel は本文で客室とスイートを合わせ148室、出典欄で客室148室とスイート25室。
+- Musanze の洞窟には07:00集合と午後の立ち寄り案が併記され、午後枠の時刻・条件が不明。Volcanoes の出典欄には Dian Fossey の家が見える説明と墓地のみ現存する説明が併記されている。
+- 9日間ガイドの費用表で、食事・ビザを指す “The last line” の後に予備費と合計の行がある。
+- アカゲラの Karenge で同行ガイドが泊まる場合の宿泊・食事代は、公園の料金表で 20,000 RWF、公園 FAQ で 30,000 RWF。英語ガイドに併記されている両額を保持した。
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 19 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-05/06), an agent
+that did not translate. Branch `claude/rwanda-translation-review` from Codex's `codex/rwanda-translation` (draft PR #26),
+merged with `main`. Procedure: skill `africavela-review-translation` and the project's translation-check prompt.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR, `translation_qa` short 0 (register hits in hu and da are
+false positives of the suffix and "I" patterns); pt has no tu forms; country.json descriptions all within 170 characters.
+(2) First sample, seed 61205, and fixes (counts not recorded). (3) Cross-language fixes. (4) Full reads of de fr it and a
+native read-through of cs hu ro; no fi pl pt got sample fixes (scope not recorded). The session stopped at a usage limit.
+(5) Fresh residual sample, seed 48317, every language: 150 long strings plus 30 short ones (headings, captions, labels,
+country.json), each by a proofreader who had not fixed that language. (6) The 22 sentences with an error in (5) reread in
+all 14 languages. (7) sv and pl, which failed (5), fully reread by fresh workers in eight guide groups each. (8) The patterns
+the full reads found (121 English strings) reread in all 14 languages. (9) sv and pl sampled again with seed 27604; nl and
+cs, which had the most pattern fixes, sampled again as a check. Row-level results:
+`docs/runbooks/rwanda-translation-review/results-2026-12-06.json`.
+
+| Lang | Sample 48317: errors / booking (of 150), short (of 30) | Cross fixes (booking) | Full read (booking) | Pattern fixes (booking) | Sample 27604 | Result |
+|---|---|---|---|---|---|---|
+| de | 4 / 0, 0 | 5 (4) | – | 6 (2) | – | pass |
+| fr | 1 / 0, 0 | 4 (4) | – | 6 (5) | – | pass |
+| it | 1 / 0, 0 | 10 (6) | – | 3 (0) | – | pass |
+| es | 2 / 0, 0 | 6 (5) | – | 13 (4) | – | pass |
+| sv | 5 / **2**, 0 | – | 66 (12) | 29 (4) | 2 / 0, 0 | pass after full read |
+| nl | 1 / 0, 0 | 5 (2) | – | 24 (15) | 3 / 1, 0 | pass |
+| da | 3 / 0, 0 | 14 (4) | – | 15 (4) | – | pass |
+| no | 3 / 1, 0 | 2 (1) | – | 34 (6) | – | pass |
+| fi | 4 / 1, 0 | 4 (3) | – | 12 (5) | – | pass |
+| pl | 5 / **2**, 0 | – | 126 (23) | 77 (7) | 0 / 0, 0 | pass after full read |
+| pt | 4 / 0, 0 | 14 (6) | – | 10 (6) | – | pass |
+| cs | 3 / 0, 0 | 10 (3) | – | 22 (14) | 1 / 0, 0 | pass |
+| hu | 4 / 1, 1 | 13 (6) | – | 13 (3) | – | pass |
+| ro | 2 / 0, 0 | 5 (2) | – | 4 (2) | – | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes.
+Sample fixes also went to every string of the same language with the same wrong term (grep). After the last samples, the
+entry-rwanda meta description was tightened in hu and ro ("what other passports pay at Kigali airport" had become "what
+you pay in Kigali").
+
+**Main mistranslations** (all fixed in every language; full list in the [watchlist](rwanda-translation-watchlist.md)):
+RDB's permit transfer service (a date change) read as a transfer to another person; Day 4's "the city" (Kigali) read as
+Musanze; a per-night rate read as a two-night total; cancellation tiers read as surcharges; "inside the southern gate"
+dropped; "and/or" collapsed to "or" in the low-season permit condition; "all in" as "in total"; "return flight" as the
+flight back; "does not recommend" strengthened.
+
+**English issues reported, not changed:** the cancellation tiers ("cancelling costs 25% more than 45 days ahead") are
+easy to misread; best-time and rwanda-9-days could say "a 25% fee if you cancel more than 45 days ahead".
+
+**Left as style (not errors):** mixed "USD 90" / "90 USD" order in some languages (the currency check needs adjacent
+pairs), "07:00" vs "07.00" time formats (fi, no), English source labels, several names for the German Foreign Office.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
