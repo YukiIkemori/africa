@@ -42,7 +42,7 @@
    "paragraphs": [
     "A reggeli mindenhol benne van az árban, Sesriemben a vacsora is. A 10. napon csak a repülés előtti reggeli szerepel. A többi étkezés ára az adott nap útvonalán szereplő helyek étlapjáról származik. A 4. napi északi útra és a 6., 8. és 9. nap hosszú szakaszaira csomagolt ebédet számoltunk. A Joe’s Beerhouse és a The Tug vacsorájához egy-egy sör tartozik, a többi italt a 10% fedezi.",
     "| Fejenként (NAD) | Takarékos | Közép | Kényelmi |\n|---|---:|---:|---:|\n| Windhoek · 1 ebéd, 2 vacsora | 504 | 1 188 | 1 892 |\n| Sesriem · 2 ebéd, 1 csomagolt ebéd | 730 | 730 | 865 |\n| Swakopmund · 1 ebéd, 2 vacsora | 583 | 1 216 | 1 387 |\n| Etosha és az északi út · 4 ebéd, 3 vacsora | 1 915 | 1 950 | 2 100 |\n| **Tíz nap fejenként** | **3 732** | **5 084** | **6 244** |",
-    "**Windhoek.** A Joe’s Beerhouse-ban, 160 Nelson Mandela Avenue, a Kapana & Pap és a Classic Burger 135 NAD, a vadgerincsteak 289 NAD, a nagy csapolt Hansa 33 NAD. Az 1. napon minden kategória itt ebédel: burger vagy kapana Hansával (168 NAD), a kényelmi kategóriában vadgerincsteak (322 NAD). A két vacsorára takarékos kategóriában a Joe’sba tér vissza kapanára és Hansára (168 NAD). Középkategóriában oryxgerincet eszik a Hotel Heinitzburg Leo’s at the Castle éttermében (510 NAD), kényelmi kategóriában a Leo’s vándorantilop-carpaccióját (275 NAD) is kéri, összesen fejenként 785 NAD-ért.",
+    "**Windhoek.** A Joe’s Beerhouse-ban, 160 Nelson Mandela Avenue, a Kapana & Pap és a Classic Burger 135 NAD, a vadgerincsteak 289 NAD, a nagy csapolt Hansa 33 NAD. Az 1. napon minden kategória itt ebédel: burger vagy kapana Hansával (168 NAD), a kényelmi kategóriában vadgerincsteak (322 NAD). A két vacsorára takarékos kategóriában a Joe’sba tér vissza kapanára és Hansára (168 NAD). Középkategóriában oryxgerincet eszik a Hotel Heinitzburg Leo’s at the Castle éttermében (510 NAD), kényelmi kategóriában a Leo’s szökőantilop-carpaccióját (275 NAD) is kéri, összesen fejenként 785 NAD-ért.",
     "**Sesriem.** A Sossusvlei Lodge 2027-es ételárai: ebéd 290 NAD, csomagolt ebéd 150 NAD. A 2. és a 3. napon a szálláson ebédel, a 4. napi északi útra csomagot visz. A kényelmi kategória az NWR Sossus Dune Lodge-beli árait fizeti, 300 NAD-ot ebédre és 265 NAD-ot csomagolt ebédre.",
     "**Swakopmund.** A 4. napon a Kücki’s Pubban, 22 Tobias Hainyeko Street, az 5. napon a móló melletti The Tugban vacsorázik. A takarékos kategória a Kücki’s burgerét (163 NAD), aztán a The Tugban hekket (235 NAD) és Windhoek Lagert (30 NAD) választ. A középkategória a Kücki’s atlanti nyelvhalát (322 NAD) eszi, majd hat Walvis Bay-i osztrigát (270 NAD), Csontvázpartról származó kabeljou-t (395 NAD) és 500 ml csapolt Hansát (40 NAD) a The Tugban. A kényelmi kategória marhabélszínt (387 NAD) és fokhagymás csigát (121 NAD) eszik a Kücki’sben, majd osztrigát és kingklipet (375 NAD) Hansával. Az 5. napi Living Desert-túra után a Hotel Schweizerhaus Café Anton kávézójában ebédel, 1 Bismarck Street: hekk (155 NAD) a takarékos és középkategóriában, rántott hús (160 NAD) a kényelmiben, és cappuccino (34 NAD) a két felső kategóriában.",
     "**Etosha és az északi út.** A 6. napon 515 km-t vezet Okaukuejóig, ezért az ebéd két fél tojássalátás Brötchen a 07.30-kor nyitó Café Antonból (darabonként 35 NAD). Az NWR táboraiban az ebéd 300 NAD, a rögzített vacsoramenü 350 NAD, a braai 400 NAD, a csomagolt ebéd 265 NAD. A 8. és 9. napon minden kategóriában csomagolt ebéd van. A 7. napon a takarékos kategóriában csomagot visz, a többiben a tábor éttermében eszik. A takarékos és középkategória mindhárom etoshai estén rögzített menüt, a kényelmi braait kap."
@@ -183,11 +183,11 @@
   },
   {
    "label": "Joe’s Beerhouse · Étlap",
-   "supports": "160 Nelson Mandela Avenue, Windhoek. Kapana & Pap 135 NAD, Classic Burger 135 NAD, Namibian Bobotie 195 NAD, vándorantilop-érmék 265 NAD, vadgerinc 289 NAD és nagy csapolt Hansa 33 NAD."
+   "supports": "160 Nelson Mandela Avenue, Windhoek. Kapana & Pap 135 NAD, Classic Burger 135 NAD, Namibian Bobotie 195 NAD, szökőantilop-érmék 265 NAD, vadgerinc 289 NAD és nagy csapolt Hansa 33 NAD."
   },
   {
    "label": "Hotel Heinitzburg · A Leo’s at the Castle étlapja",
-   "supports": "Oryxgerinc 510 NAD, vándorantilop-carpaccio 275 NAD, friss Walvis Bay-i osztriga 225 NAD."
+   "supports": "Oryxgerinc 510 NAD, szökőantilop-carpaccio 275 NAD, friss Walvis Bay-i osztriga 225 NAD."
   },
   {
    "label": "Kücki’s Pub · Étlap",

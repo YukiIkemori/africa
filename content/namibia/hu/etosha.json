@@ -7,7 +7,7 @@
  "title": "Etosha: NWR-táborok, szállás a kapuknál és kivilágított itatók",
  "description": "Hány éjszakát szánjon Etoshára, melyik NWR-tábort válassza, mikor jó a kapun kívül aludni, kapunyitás, parkdíjak és vezetett szafarik.",
  "searchIntent": "Válasszon az Etoshán belüli NWR-táborok és a kapukon kívüli szállások közül. Nézze meg a nyitvatartást, parkdíjakat, vezetett szafarikat, valamint az Okaukuejo és Namutoni közötti utat.",
- "intro": "Etosha önállóan bejárható autóval. Középen fehér sómedence terül el, peremén itatók sora csalogatja elő a bozótból az elefántokat, orrszarvúakat, oroszlánokat, zebrákat és vándorantilopokat, különösen a száraz hónapokban. Az itatókat és a bekerített táborokat jobbára murvás utak kötik össze. A szabály egyszerű: maradjon az autóban, tartsa magát a jelzett utakhoz, és legkésőbb napnyugtakor legyen vissza a tábor kerítésén belül. A látogatást az határozza meg leginkább, hogy a Namibia Wildlife Resorts parkon belüli táborában, kivilágított itató mellett alszik, vagy egy kapun kívüli szálláson.",
+ "intro": "Etosha önállóan bejárható autóval. Középen fehér sómedence terül el, peremén itatók sora csalogatja elő a bozótból az elefántokat, orrszarvúakat, oroszlánokat, zebrákat és szökőantilopokat, különösen a száraz hónapokban. Az itatókat és a bekerített táborokat jobbára murvás utak kötik össze. A szabály egyszerű: maradjon az autóban, tartsa magát a jelzett utakhoz, és legkésőbb napnyugtakor legyen vissza a tábor kerítésén belül. A látogatást az határozza meg leginkább, hogy a Namibia Wildlife Resorts parkon belüli táborában, kivilágított itató mellett alszik, vagy egy kapun kívüli szálláson.",
  "answer": "Szánjon Etoshára **három éjszakát**. Kettőt töltsön **Okaukuejóban**, az Andersson-kaputól 17 km-re a parkban, a kivilágított itató miatt, egyet pedig keleten, **Namutoniban**. Így a közöttük vezető út a sómedence mellett egész napos állatlessé válik. Elsőként együtt foglalja le a bérautót és a Namibia Wildlife Resorts (NWR) szobáit, júliustól októberig hónapokkal előre. Egy franciaágyas szoba Okaukuejóban reggelivel **1 900 NAD fejenként két fő elhelyezése esetén** novembertől júniusig (2 380 NAD júliustól októberig). A parkdíj **280 NAD felnőttenként** az SADC-n kívülről érkezőknek, plusz 60 NAD az autóért. Egy NWR vezetett szafari **650 NAD fejenként** (éjjel 750 NAD).",
  "duration": "3 éjszaka",
  "base": "Okaukuejo (2 éjszaka) és Namutoni (1 éjszaka), mindkettő NWR-tábor a parkban, vagy szállás az Andersson- vagy a Von Lindequist-kapun kívül.",
@@ -24,8 +24,8 @@
   {
    "title": "A sómedence, az itatók és az állatok",
    "paragraphs": [
-    "Etoshát 1907-ben nyilvánították parkká, és 22 935 km²-es területe több európai országénál nagyobb. Középen fekszik a sekély sós mélyedés, amely egykor a Kunene folyó táplálta nagy tó része volt. Oshindonga nyelven az Etotha név jelentése „a hely, ahol nem nőnek növények”. A sómedencétől távol a terep lapos és nyílt, füves, mopanés bozóttal. Dombok csak Halali környékén és a távoli nyugaton vannak. A parkban 114 emlősfaj és több mint 400 megfigyelt madárfaj található. Az emlősök között van elefánt, keskenyszájú és szélesszájú orrszarvú, oroszlán, leopárd, gepárd, zsiráf, jávorantilop, zebra, kék gnú, nyársas antilop, vándorantilop, apró damara-dikdik és fekete arcú impala, egy ritka antilop, amelynek állománya a park munkájának köszönhetően erősödött meg.",
-    "Az állatok a vízhez jönnek, így az itatóknál érdemes várni. Többségük mesterséges, fúrt kutakból szél- vagy napenergiás szivattyúk táplálják. A száraz időszak vége a legforgalmasabb, amikor a vadak a kevés, még vizes itató köré tömörülnek. Délelőtt járja sorra az itatókat, és időzzön el, ahol isznak az állatok. Zebra- és vándorantilopcsordákat, fürdőző elefántcsaládokat vagy az út mellett árnyékban heverő oroszlánfalkát láthat.",
+    "Etoshát 1907-ben nyilvánították parkká, és 22 935 km²-es területe több európai országénál nagyobb. Középen fekszik a sekély sós mélyedés, amely egykor a Kunene folyó táplálta nagy tó része volt. Oshindonga nyelven az Etotha név jelentése „a hely, ahol nem nőnek növények”. A sómedencétől távol a terep lapos és nyílt, füves, mopanés bozóttal. Dombok csak Halali környékén és a távoli nyugaton vannak. A parkban 114 emlősfaj és több mint 400 megfigyelt madárfaj található. Az emlősök között van elefánt, keskenyszájú és szélesszájú orrszarvú, oroszlán, leopárd, gepárd, zsiráf, jávorantilop, zebra, kék gnú, nyársas antilop, szökőantilop, apró damara-dikdik és fekete arcú impala, egy ritka antilop, amelynek állománya a park munkájának köszönhetően erősödött meg.",
+    "Az állatok a vízhez jönnek, így az itatóknál érdemes várni. Többségük mesterséges, fúrt kutakból szél- vagy napenergiás szivattyúk táplálják. A száraz időszak vége a legforgalmasabb, amikor a vadak a kevés, még vizes itató köré tömörülnek. Délelőtt járja sorra az itatókat, és időzzön el, ahol isznak az állatok. Zebra- és szökőantilopcsordákat, fürdőző elefántcsaládokat vagy az út mellett árnyékban heverő oroszlánfalkát láthat.",
     "Három tábornak van saját kerítésén belüli, sötétedés után kivilágított itatója. Az **okaukuejói** a híres: sötétedés után keskenyszájú orrszarvúk, oroszlánok és elefántok jönnek inni néhány méterre a kőfaltól, ahol a vendégek ülnek. Ez a legjobb ok arra, hogy két éjszakát töltsön ott. A kanadai utazási tájékoztató szerint vadállatok gyakran bejutnak a park táboraiba, ezért ne járkáljon éjszaka. Sötétedés után maradjon a szobája és a fal közötti rövid, táboron belüli ösvényen. A dolomitdomb tövében, sűrű mopanésban fekvő **Halalinak** saját kivilágított itatója van, a környező bozótban pedig leopárdok élnek. **Namutoni** egy 1897-es fehér német erőd köré épült, és a kivilágított King Nehale itatóra néz. Vízi madarakat a közeli Fischer-medencénél láthat.",
     "Nyugaton **Dolomite** a park korábban korlátozott részét nyitja meg, 15 környékbeli itatóval. Klippannál gyakran látni keskenyszájú és szélesszájú orrszarvút. **Onkoshi** magában áll a sómedence peremén, a nyilvános autós útvonalaktól távol. Az esős évszakban flamingók gyülekeznek ott. A vendégek a saját, egyengetett úton jutnak be, a King Nehale-kaputól körülbelül 30 km-re vagy a Von Lindequist-kaputól 52 km-re. Okaukuejo és a park nyugati része között a Fairytale Forest duzzadt, csavarodott törzsű afrikai moringafák ligete, amilyen máshol nincs a parkban."
    ]
@@ -41,7 +41,7 @@
   {
    "title": "A sómedence útja: Okaukuejótól Namutoniig, itatóról itatóra",
    "paragraphs": [
-    "**Okaukuejóból** két rövid kör kitölt egy délelőttöt. Északon **Okondeka** a tábortól körülbelül 22 km-re, a sómedence nyugati szélén, nyílt, lapos terepen fekvő természetes forrás, amely az oroszlánjairól ismert. Zsiráf, zebra, vándorantilop, strucc és gnú is iszik itt, a sík terepen pedig messziről láthatja a közeledő állatokat. Keleten a tábortól körülbelül 9 km-re lévő **Nebrownii** kicsi, így elefántok, zebrák, vándorantilopok és nyársas antilopok gyűlnek köré, az elefántok pedig lökdösődnek. Ugyanezen az úton a tábortól körülbelül 16 km-re **Gemsbokvlakte**, és 24 km-re **Olifantsbad** („elefántfürdő”) következik.",
+    "**Okaukuejóból** két rövid kör kitölt egy délelőttöt. Északon **Okondeka** a tábortól körülbelül 22 km-re, a sómedence nyugati szélén, nyílt, lapos terepen fekvő természetes forrás, amely az oroszlánjairól ismert. Zsiráf, zebra, szökőantilop, strucc és gnú is iszik itt, a sík terepen pedig messziről láthatja a közeledő állatokat. Keleten a tábortól körülbelül 9 km-re lévő **Nebrownii** kicsi, így elefántok, zebrák, szökőantilopok és nyársas antilopok gyűlnek köré, az elefántok pedig lökdösődnek. Ugyanezen az úton a tábortól körülbelül 16 km-re **Gemsbokvlakte**, és 24 km-re **Olifantsbad** („elefántfürdő”) következik.",
     "A keletre vezető, nagyjából 85 km-es út **Halaliig** helyenként közel fut a sómedence széléhez, amelynek fehér felszíne vibrál a forróságban. **Salvadorából** északra nyílik kilátás a sómedencén át a látóhatárig. Nagy zebracsordák és időnként gepárdok járnak ide. A Halalitól nyugatra fekvő **Rietfontein** a park egyik legnagyobb vízfelülete. Százával érkeznek a zebrák, mellettük elefánt, kudu, zsiráf és gnú, a fákon fehérhátú keselyűk, pusztai sasok és afrikai halászsasok ülnek. Halaliból körülbelül 24 km-es mellékút vezet az **Etosha Lookouthoz**, a sómedencében lévő kilátóhoz, ahol a látóhatárig nem nő semmi. **Goas**, Halalitól körülbelül 14 km-re keletre, fákkal körülvett természetes forrás. Azon itatók egyike, ahol néha leopárdot is látni, az elefántok és a fekete arcú impalák mellett.",
     "Az utolsó 70 km **Namutoniig** zöldebb, fásabb vidéken vezet. **Chudob**, körülbelül 7 km-rel a tábor előtt, nyugodtabb itató a sűrűbb bozótban, ahol az állatok eltűnnek a fák között, majd előbukkannak. Az erődtől kevesebb mint 3 km-re lévő **Klein Namutoni** a késő délutáni megálló. Zsiráfok, elefántok, fekete arcú impalák és damara-dikdikek jönnek inni, az alacsony nap pedig kirajzolja sziluettjüket. A tábor kapuja csak néhány percre van, így nem sokkal napnyugta előttig maradhat. A teljes út Okaukuejótól Namutoniig körülbelül 155 km. Megállókkal a kapunyitástól késő délutánig tart."
    ]
@@ -191,7 +191,7 @@
   },
   {
    "label": "Namibia Wildlife Resorts · Etosha Nemzeti Park (áttekintés)",
-   "supports": "Elefánt, keskenyszájú és szélesszájú orrszarvú, oroszlán, leopárd, gepárd, vándorantilop, zebra, gnú és zsiráf. Az NWR etoshai táborai: Dolomite, Halali, Namutoni, Okaukuejo, Olifantsrus és Onkoshi."
+   "supports": "Elefánt, keskenyszájú és szélesszájú orrszarvú, oroszlán, leopárd, gepárd, szökőantilop, zebra, gnú és zsiráf. Az NWR etoshai táborai: Dolomite, Halali, Namutoni, Okaukuejo, Olifantsrus és Onkoshi."
   },
   {
    "label": "Namibia Tourism Board · Az Etosha Nemzeti Park adatlapja",
@@ -283,7 +283,7 @@
   },
   {
    "label": "Viatu (namíbiai utazásszervező) · Útmutató az Etosha Nemzeti Park itatóihoz",
-   "supports": "Okondeka természetes forrás Okaukuejótól északra, oroszlánjairól ismert. Nebrownii kicsi, zsúfolt elefántokkal, zebrákkal, vándorantilopokkal és nyársas antilopokkal. Olifantsbad jelentése „elefántfürdő”. Salvadoránál kilátás a sómedencére, zebrák és gepárdok. Rietfontein az egyik nagyobb vízfelület, több száz zebrával, keselyűkkel, pusztai sasokkal és afrikai halászsasokkal. Goas természetes forrás fák között, leopárdokkal. Chudob nyugodtabb, sűrűbb bozótban. Klein Namutoni Namutonitól 2–3 km-re, dikdikekkel, fekete arcú impalákkal és délutáni ellenfénnyel. A keleti rész zöldebb és fásabb."
+   "supports": "Okondeka természetes forrás Okaukuejótól északra, oroszlánjairól ismert. Nebrownii kicsi, zsúfolt elefántokkal, zebrákkal, szökőantilopokkal és nyársas antilopokkal. Olifantsbad jelentése „elefántfürdő”. Salvadoránál kilátás a sómedencére, zebrák és gepárdok. Rietfontein az egyik nagyobb vízfelület, több száz zebrával, keselyűkkel, pusztai sasokkal és afrikai halászsasokkal. Goas természetes forrás fák között, leopárdokkal. Chudob nyugodtabb, sűrűbb bozótban. Klein Namutoni Namutonitól 2–3 km-re, dikdikekkel, fekete arcú impalákkal és délutáni ellenfénnyel. A keleti rész zöldebb és fásabb."
   },
   {
    "label": "OpenStreetMap (Nominatim) és OSRM autós útvonaltervezés · Etosha itatói",
@@ -340,8 +340,8 @@
  },
  "photos": {
   "etosha-1": {
-   "alt": "Zebrák és vándorantilopok isznak az okaukuejói itatónál az Etosha Nemzeti Parkban",
-   "caption": "Zebrák és vándorantilopok az okaukuejói itatónál a tábor mellett"
+   "alt": "Zebrák és szökőantilopok isznak az okaukuejói itatónál az Etosha Nemzeti Parkban",
+   "caption": "Zebrák és szökőantilopok az okaukuejói itatónál a tábor mellett"
   },
   "etosha-2": {
    "alt": "Fehér sókéreg és alacsony bozót az etoshai sómedence peremén",
@@ -356,8 +356,8 @@
    "caption": "Az 1897-ben épült Fort Namutoni ma az NWR tábora a park keleti részén"
   },
   "etosha-5": {
-   "alt": "Zebrák és vándorantilopok kelnek át egy murvás úton Okaukuejo és Halali között",
-   "caption": "Murvás parki út Okaukuejo és Halali között, zebrákkal és vándorantilopokkal"
+   "alt": "Zebrák és szökőantilopok kelnek át egy murvás úton Okaukuejo és Halali között",
+   "caption": "Murvás parki út Okaukuejo és Halali között, zebrákkal és szökőantilopokkal"
   }
  },
  "review": {

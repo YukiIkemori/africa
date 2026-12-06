@@ -5,10 +5,10 @@
  "name": "Ételek Namíbiában",
  "province": "Namíbia",
  "title": "Namíbiai ételek: kapana, vadhús, Walvis Bay-i osztriga és német sütemény",
- "description": "A namíbiai autós út ételei: Kapanát Windhoekban, vándorantilopot és nyársas antilopot, Walvis Bay-i osztrigát Swakopmundban, Brötchent, süteményt és braait a táborban.",
- "searchIntent": "Tudja meg, mit és hol érdemes enni Namíbiában: kapana Windhoekban, vándorantilop és nyársas antilop az étlapokon, Walvis Bay-i osztriga és kabeljou Swakopmundban, Brötchen és sütemény a Café Antonban, braai vagy potjie a táborban és oshifima északon, étlapi árakkal.",
- "intro": "A namíbiai ételek az autós út során változnak. Windhoekban kapana, azaz nyílt tűzön grillezett, kézzel és salsával fogyasztott marhahús, az éttermekben pedig vadhús, például vándorantilop és nyársas antilop várja. A tengerparti Swakopmundban a Walvis Bay lagúnájában tenyésztett osztrigát és atlanti halat, például kabeljout talál. Reggel a város régi kávézói német zsemlét és tejszínes süteményeket kínálnak. A parkokban és a köztük futó murvás utak mentén braait esznek, vagyis faparazson sült húst, gyakran pap nevű kukoricakásával. Az étlapok namíbiai dollárban (NAD) adják meg az árakat. A dél-afrikai randot (ZAR) névértéken elfogadják.",
- "answer": "Egyen **kapanát** a windhoeki Oshetu piac grillsütőinél, amikor üzemelnek (a 2026-os ragadós száj- és körömfájás miatti korlátozások után), vagy a Joe's Beerhouse-ban, ahol pappal **135 NAD-ért** adják. Éttermi vacsorára kóstoljon **vándorantilopot vagy nyársas antilopot**, Swakopmundban **Walvis Bay-i osztrigát és kabeljout**, a parkokban pedig **braait**. A swakopmundi The Tug étlapján, a mólónál, hat osztriga **270 NAD**. A távolabbi szállások többnyire tartalmazzák a vacsorát és a reggelit, de az NWR etoshai táboraiban reggelis szállást árulnak. Így az ebédekért, a városi vacsorákért és az etoshai vacsoráért fizetnie kell. Először a The Tugban foglaljon, amint a tengerparti éjszakák időpontja biztos. A piaci grillsütőkhöz és a Café Antonba nem kell foglalni.",
+ "description": "A namíbiai autós út ételei: Kapanát Windhoekban, szökőantilopot és nyársas antilopot, Walvis Bay-i osztrigát Swakopmundban, Brötchent, süteményt és braait a táborban.",
+ "searchIntent": "Tudja meg, mit és hol érdemes enni Namíbiában: kapana Windhoekban, szökőantilop és nyársas antilop az étlapokon, Walvis Bay-i osztriga és kabeljou Swakopmundban, Brötchen és sütemény a Café Antonban, braai vagy potjie a táborban és oshifima északon, étlapi árakkal.",
+ "intro": "A namíbiai ételek az autós út során változnak. Windhoekban kapana, azaz nyílt tűzön grillezett, kézzel és salsával fogyasztott marhahús, az éttermekben pedig vadhús, például szökőantilop és nyársas antilop várja. A tengerparti Swakopmundban a Walvis Bay lagúnájában tenyésztett osztrigát és atlanti halat, például kabeljout talál. Reggel a város régi kávézói német zsemlét és tejszínes süteményeket kínálnak. A parkokban és a köztük futó murvás utak mentén braait esznek, vagyis faparazson sült húst, gyakran pap nevű kukoricakásával. Az étlapok namíbiai dollárban (NAD) adják meg az árakat. A dél-afrikai randot (ZAR) névértéken elfogadják.",
+ "answer": "Egyen **kapanát** a windhoeki Oshetu piac grillsütőinél, amikor üzemelnek (a 2026-os ragadós száj- és körömfájás miatti korlátozások után), vagy a Joe's Beerhouse-ban, ahol pappal **135 NAD-ért** adják. Éttermi vacsorára kóstoljon **szökőantilopot vagy nyársas antilopot**, Swakopmundban **Walvis Bay-i osztrigát és kabeljout**, a parkokban pedig **braait**. A swakopmundi The Tug étlapján, a mólónál, hat osztriga **270 NAD**. A távolabbi szállások többnyire tartalmazzák a vacsorát és a reggelit, de az NWR etoshai táboraiban reggelis szállást árulnak. Így az ebédekért, a városi vacsorákért és az etoshai vacsoráért fizetnie kell. Először a The Tugban foglaljon, amint a tengerparti éjszakák időpontja biztos. A piaci grillsütőkhöz és a Café Antonba nem kell foglalni.",
  "duration": "Városonként egy utcai étkezés és egy éttermi vacsora, valamint egy braai a parkban töltött egyik éjszakán",
  "base": "Windhoek, Swakopmund és az NWR etoshai táborai",
  "season": "Osztriga és hal egész évben van az étlapon, a braai pedig minden évszakban esti étkezés. A kapanapiacok péntektől vasárnapig és ebédidőben a legforgalmasabbak.",
@@ -16,7 +16,7 @@
   "namíbiai ételek",
   "kapana Windhoek",
   "Walvis Bay-i osztriga",
-  "vándorantilop nyársas antilop Namíbia",
+  "szökőantilop nyársas antilop Namíbia",
   "Café Anton Swakopmund",
   "braai Namíbia",
   "oshifima mahangu"
@@ -31,10 +31,10 @@
    ]
   },
   {
-   "title": "Vándorantilop és nyársas antilop: vadhús az étlapon",
+   "title": "Szökőantilop és nyársas antilop: vadhús az étlapon",
    "paragraphs": [
-    "A vadhús mindennapos Namíbia éttermeiben, és az étlap megnevezi az állatot. A vándorantilop kis termetű antilop, amely nagy számban él [Etosha](namibia/etosha) síkságain. A nyársas antilop (gemsbok) a sivatag nagy, egyenes szarvú antilopja. A harmadik, amelyet érdemes keresni, a nagy, csavart szarvú kudu. Ha az étlapon csak „vadhús” szerepel, kérdezze meg, melyik állatot adják aznap este.",
-    "| Hely | Étel | Ár |\n|---|---|---|\n| Joe's Beerhouse, Windhoek | Vándorantilop-érmék spätzlén csilis csokoládémártással | 265 NAD |\n| Joe's Beerhouse, Windhoek | Vadgerincsteak, 300 g, gombamártással és spätzlével | 289 NAD |\n| Leo's at the Castle, Hotel Heinitzburg, 22 Heinitzburg Street, Windhoek | Nyársasantilop-gerinc zöldfűszeres Knöpflével, erdei gombás és kalahári szarvasgombás krémmel | 510 NAD |\n| Leo's at the Castle, Windhoek | Vándorantilop-carpaccio | 275 NAD |\n| The Tug, Swakopmund | Magvas bundájú vándorantilop-szelet apró burgonyával | 295 NAD |\n| Kücki's Pub, 22 Tobias Hainyeko Street, Swakopmund | Kücki's Burger, 150 g-os nyílt lángon grillezett nyársasantilop-húspogácsával | 163 NAD |",
+    "A vadhús mindennapos Namíbia éttermeiben, és az étlap megnevezi az állatot. A szökőantilop kis termetű antilop, amely nagy számban él [Etosha](namibia/etosha) síkságain. A nyársas antilop (gemsbok) a sivatag nagy, egyenes szarvú antilopja. A harmadik, amelyet érdemes keresni, a nagy, csavart szarvú kudu. Ha az étlapon csak „vadhús” szerepel, kérdezze meg, melyik állatot adják aznap este.",
+    "| Hely | Étel | Ár |\n|---|---|---|\n| Joe's Beerhouse, Windhoek | Szökőantilop-érmék spätzlén csilis csokoládémártással | 265 NAD |\n| Joe's Beerhouse, Windhoek | Vadgerincsteak, 300 g, gombamártással és spätzlével | 289 NAD |\n| Leo's at the Castle, Hotel Heinitzburg, 22 Heinitzburg Street, Windhoek | Nyársasantilop-gerinc zöldfűszeres Knöpflével, erdei gombás és kalahári szarvasgombás krémmel | 510 NAD |\n| Leo's at the Castle, Windhoek | Szökőantilop-carpaccio | 275 NAD |\n| The Tug, Swakopmund | Magvas bundájú szökőantilop-szelet apró burgonyával | 295 NAD |\n| Kücki's Pub, 22 Tobias Hainyeko Street, Swakopmund | Kücki's Burger, 150 g-os nyílt lángon grillezett nyársasantilop-húspogácsával | 163 NAD |",
     "A Joe's német fogásokat is kínál a vadhús mellett, például eisbeint, ropogós sertéscsülköt savanyú káposztán 309 NAD-ért, a vadhús pedig a kínálattól függ. Az elegánsabb választás a Leo's at the Castle a Heinitzburgban, egy dombtetőre épült kastélyszállóban, Windhoekra néző kilátással. A Kücki's, egy 1981 óta működő swakopmundi pub és étterem, körülbelül 300 g-os vadsteaket is kínál 334 NAD-ért, és vadászszeletet vadhúsból gombamártással és szalonnával 332 NAD-ért, mindkettőt a kínálattól függően."
    ]
   },
@@ -81,7 +81,7 @@
    "title": "Mennyibe kerül egy étkezés?",
    "paragraphs": [
     "A két főre szóló árak az éttermek saját étlapjairól származnak, 10% borravalóval. Namíbiában jó kiszolgálásért 10–15% szokásos, a The Tug pedig legalább nyolcfős társaságoknál maga számít fel 10%-ot. A távoli szállások többnyire vacsorával és reggelivel adják a szállást, de az NWR etoshai Okaukuejo, Halali és Namutoni táborai reggelis szállást kínálnak. Egy jellemző útvonalon ezért az ebédekért, a windhoeki és swakopmundi vacsorákért, valamint az etoshai vacsoráért kell külön fizetnie. A [szállásútmutató](namibia/where-to-stay-namibia) megmutatja, melyik szállás ára tartalmazza ezeket.",
-    "| Étkezés két főre | Rendelés | Körülbelül |\n|---|---|---|\n| Reggeli a Café Antonban, Swakopmund | Egy-egy egész Brötchen, mindkét fél tojássalátával (140 NAD), két cappuccino (68 NAD) | 230 NAD |\n| Vacsora a Joe's Beerhouse-ban, Windhoek | Kapana & Pap (135 NAD), vándorantilop-érmék (265 NAD), két 330 ml-es Windhoek Lager (70 NAD) | 520 NAD |\n| Vacsora a The Tugban, Swakopmund | Hat Walvis Bay-i osztriga (270 NAD), két adag csontvázparti kabeljou (790 NAD), két üdítő (50 NAD) | 1 220 NAD |\n| Braaivacsora egy etoshai NWR-táborban | Két előre fizetett braaivacsora | 800 NAD |",
+    "| Étkezés két főre | Rendelés | Körülbelül |\n|---|---|---|\n| Reggeli a Café Antonban, Swakopmund | Egy-egy egész Brötchen, mindkét fél tojássalátával (140 NAD), két cappuccino (68 NAD) | 230 NAD |\n| Vacsora a Joe's Beerhouse-ban, Windhoek | Kapana & Pap (135 NAD), szökőantilop-érmék (265 NAD), két 330 ml-es Windhoek Lager (70 NAD) | 520 NAD |\n| Vacsora a The Tugban, Swakopmund | Hat Walvis Bay-i osztriga (270 NAD), két adag csontvázparti kabeljou (790 NAD), két üdítő (50 NAD) | 1 220 NAD |\n| Braaivacsora egy etoshai NWR-táborban | Két előre fizetett braaivacsora | 800 NAD |",
     "A legtöbb étterem elfogadja a Visát és a Mastercardot, de nem mindegyik. A piaci standokhoz és út menti farmárusokhoz vigyen készpénzt. A készpénzről, kártyákról és borravalóról a [namíbiai pénzügyi útmutatóban](namibia/money-namibia) olvashat."
    ]
   }
@@ -116,9 +116,9 @@
    "mealPlan": "Utcai ebéd Windhoekban vagy előétel vacsorához."
   },
   {
-   "name": "Vándorantilop és nyársas antilop",
+   "name": "Szökőantilop és nyársas antilop",
    "description": "Antilophús érmékként, gerincként, rántott szeletként vagy carpaccióként tálalva.",
-   "whereToLook": "Vándorantilop-érmék a Joe's Beerhouse-ban (265 NAD), nyársasantilop-gerinc a Leo's at the Castle-ben, Hotel Heinitzburg (510 NAD), nyársasantilop-burger a swakopmundi Kücki's Pubban (163 NAD).",
+   "whereToLook": "Szökőantilop-érmék a Joe's Beerhouse-ban (265 NAD), nyársasantilop-gerinc a Leo's at the Castle-ben, Hotel Heinitzburg (510 NAD), nyársasantilop-burger a swakopmundi Kücki's Pubban (163 NAD).",
    "mealPlan": "Éttermi vacsora Windhoekban."
   },
   {
@@ -162,11 +162,11 @@
   },
   {
    "label": "Joe's Beerhouse · Étlap",
-   "supports": "Kapana & Pap 135 NAD, vándorantilop-érmék 265 NAD, 300 g-os vadgerincsteak 289 NAD, namíbiai bobotie 195 NAD, eisbein 309 NAD. Namíbiai osztriga egyenként 31 NAD, hat 185 NAD. Két mieliepap-lepény 23 NAD, 330 ml-es Windhoek Lager 35 NAD. Vadhús a kínálattól függően. 160 Nelson Mandela Avenue, Windhoek. Közepes Hansa Draught 26 NAD."
+   "supports": "Kapana & Pap 135 NAD, szökőantilop-érmék 265 NAD, 300 g-os vadgerincsteak 289 NAD, namíbiai bobotie 195 NAD, eisbein 309 NAD. Namíbiai osztriga egyenként 31 NAD, hat 185 NAD. Két mieliepap-lepény 23 NAD, 330 ml-es Windhoek Lager 35 NAD. Vadhús a kínálattól függően. 160 Nelson Mandela Avenue, Windhoek. Közepes Hansa Draught 26 NAD."
   },
   {
    "label": "Boutique Hotel Heinitzburg · A Leo's at the Castle étlapja",
-   "supports": "Nyársasantilop-gerinc zöldfűszeres Knöpflével és kalahári szarvasgombával 510 NAD. Vándorantilop-carpaccio 275 NAD."
+   "supports": "Nyársasantilop-gerinc zöldfűszeres Knöpflével és kalahári szarvasgombával 510 NAD. Szökőantilop-carpaccio 275 NAD."
   },
   {
    "label": "Boutique Hotel Heinitzburg · Kapcsolat",
@@ -174,7 +174,7 @@
   },
   {
    "label": "The Tug Restaurant · Étlap (PDF, 2026. november)",
-   "supports": "Hat Walvis Bay-i osztriga 270 NAD, egy 45 NAD. Csontvázparti kabeljou 395 NAD és a kabeljou (kob) leírása. Hekk 235 NAD, kingklip 375 NAD, O' Kapana 350 NAD, magvas bundájú vándorantilop-szelet 295 NAD, üdítők 25 NAD. Az osztrigát Walvis Bayben tenyésztik. Szokásos borravaló 10–15%, legalább 8 fős társaságoknak 10%-ot számítanak fel. A konyha 21.00-kor veszi fel az utolsó rendelést. Az 1993-ban megnyílt étterem központi eleme a Danie Hugo vontatóhajó kormányállása."
+   "supports": "Hat Walvis Bay-i osztriga 270 NAD, egy 45 NAD. Csontvázparti kabeljou 395 NAD és a kabeljou (kob) leírása. Hekk 235 NAD, kingklip 375 NAD, O' Kapana 350 NAD, magvas bundájú szökőantilop-szelet 295 NAD, üdítők 25 NAD. Az osztrigát Walvis Bayben tenyésztik. Szokásos borravaló 10–15%, legalább 8 fős társaságoknak 10%-ot számítanak fel. A konyha 21.00-kor veszi fel az utolsó rendelést. Az 1993-ban megnyílt étterem központi eleme a Danie Hugo vontatóhajó kormányállása."
   },
   {
    "label": "The Tug Restaurant · À la carte étlap és nyitvatartás",
