@@ -1,0 +1,43 @@
+{
+ "title": "Dél-afrikai útikalauzok: Fokváros, Garden Route és Kruger",
+ "description": "Tervezze meg a fokvárosi, borvidéki és Garden Route-i utat, a Kruger-szafarit vagy mindkettőt. Belépés, vezetés, költségek, évszakok és biztonság.",
+ "heading": "Dél-Afrika",
+ "intro": "A legtöbb első dél-afrikai út két nagyon különböző helyet kapcsol össze: Fokvárost, amely fölé a Tábla-hegy magasodik, a szárazföld belseje felé egy órára fekvő borvölgyekkel, és az északkeleti Kruger bozótosát, ahol a nap napkelte előtt, a park kapujánál kezdődik. A két hely között nagyjából kétórás a belföldi repülőút. Válassza ki, melyik részt szeretné felkeresni, vagy válassza mindkettőt, és ehhez igazítsa az éjszakák számát, az autóbérlést és az utazás időpontját.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Fokváros és Nyugat-Fokföld",
+   "intro": "Fokváros, Stellenbosch és Franschhoek borvölgyei, a hermanusi bálnaszezon és az autóút kelet felé a Garden Route-on Knysnáig és Tsitsikammáig."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger és Panorama Route",
+   "intro": "Johannesburg mint kiindulópont, a Kruger táborai és magánrezervátumai, valamint útközben a Panorama Route kanyonra néző kilátói."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban és KwaZulu-Natal",
+   "intro": "Durban tengerparti sétánya és indiai ételei, valamint az uKhahlamba-Drakensberg bazaltfalai és túraútvonalai."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Mely helyeket érdemes összekapcsolni?",
+   "description": "Válasszon a fokföldi vidék, a Kruger körüli bozótos és KwaZulu-Natal hegyei közül. Nézze meg, hol érdemes megszállni, és mennyit kell vezetni az egyes helyekhez."
+  },
+  {
+   "slug": "planning",
+   "name": "Tervezze meg az utat",
+   "title": "Mielőtt véglegesíti az utat",
+   "description": "Nézzen utána a belépésnek, a pénzügyeknek, az évszaknak, a vezetésnek és a biztonságnak, valamint annak, mennyibe kerül tíz nap két főre."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Kövesse az útvonalat éjszakáról éjszakára",
+   "description": "Tíz nap Fokvárostól a Garden Route mentén, vagy tizennégy nap, ha repülővel továbbutazik a Krugerhez."
+  }
+ ]
+}
