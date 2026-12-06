@@ -8,7 +8,7 @@
  "description": "Járja be Stone Town faragott ajtós sikátorait, a rabszolgapiac helyén álló székesegyházat és a parti palotákat. Naplemente Forodhaniban, utána teknősök vagy fűszerfarm.",
  "searchIntent": "Tervezzen három napot Stone Townban. Járja be gyalog az UNESCO-védett óvárost, a rabszolgapiac helyén emelt székesegyházat és Forodhanit naplementekor. Válasszon fűszerfarmot vagy Prison Islandet, szállással és költségekkel.",
  "intro": "Stone Town korallkő házak, faragott ajtók és szűk sikátorok labirintusa a parti paloták és az ománi erőd mögött. Esténként a Forodhani Gardensé a főszerep, ahol naplementekor települ ki az ételpiac. Két éjszakából három nap jön ki: érkezés naplementére, egy teljes nap gyalog az óvárosban, továbbutazás előtt egy délelőtt fűszerfarmon vagy Changuu teknőseinél.",
- "answer": "Foglaljon két éjszakát Shangani tengerparti negyedében az Old Fort mellett, és kezdje a szobával. Érkezzen naplementére a Forodhani Gardensbe, a 2. napon járja be az óvárost, a 3. nap délelőttjén látogasson el egy fűszerfarmra vagy Changuura, aztán utazzon tovább. Arushából a Flightlink közvetlenül 1 óra 15 perc alatt repül fejenként 319 USD retúr áron. Dar es Salaamból a gyorskomp egy irányban 35 USD, a Flightlink 20 perces repülőútja retúr 60 USD. A közös óvárosi séta és a közös fűszertúra egyaránt fejenként 25 USD. 2027 januárjában a három nap két főre kb. 670 USD szobával, étkezéssel, túrákkal és autókkal.",
+ "answer": "Foglaljon két éjszakát Shangani tengerparti negyedében az Old Fort mellett, és elsőként a szobát foglalja le. Érkezzen naplementére a Forodhani Gardensbe, a 2. napon járja be az óvárost, a 3. nap délelőttjén látogasson el egy fűszerfarmra vagy Changuura, aztán utazzon tovább. Arushából a Flightlink közvetlenül 1 óra 15 perc alatt repül fejenként 319 USD retúr áron. Dar es Salaamból a gyorskomp egy irányban 35 USD, a Flightlink 20 perces repülőútja retúr 60 USD. A közös óvárosi séta és a közös fűszertúra egyaránt fejenként 25 USD. 2027 januárjában a három nap két főre kb. 670 USD szobával, étkezéssel, túrákkal és autókkal.",
  "duration": "2 éjszaka",
  "base": "Shangani a tengerparton, az Old Fort mellett",
  "season": "Egész évben. A hosszú esők nagyjából március közepétől májusig tartanak.",
@@ -124,7 +124,7 @@
     "A privát sétára és fűszerfarmra váltás kb. 170 USD többlet két főre. Changuu a fűszerfarm helyett kb. 30 USD plusz. A Palotamúzeum és a Hamamni fürdő kisebb készpénzes díja külön fizetendő. A repülő vagy komp Zanzibárra, a beutazási biztosítás és egy SIM-kártya az egész úthoz tartozik, ezeket a [költségútmutató](tanzania/tanzania-trip-cost) adja össze."
    ],
    "bullets": [
-    "Szobák: kb. 310 USD. Éjszakánként 130 USD, plusz 12% szállodai adó és legfeljebb 20 USD zanzibári infrastruktúraadó, amely a szálloda csillagszámától függően fejenként és naponként 1–5 USD.",
+    "Szobák: kb. 310 USD. Éjszakánként 130 USD, plusz 12% szállodai illeték és legfeljebb 20 USD zanzibári infrastruktúraadó, amely a szálloda csillagszámától függően fejenként és naponként 1–5 USD.",
     "Étkezés: kb. 120 USD. A reggeli a szobaárban van. Két Forodhani vacsora esténként kb. 30 USD két főre, ebéd a Lukmaan pultjánál kb. 11 USD két főre és ebéd a Tea House-ban a 3. napon fejenként 18 USD-s főfogással és 6 USD-s kahawával (összesen 48 USD). A Forodhani és Lukmaan összegei a jellemző 2026-os Stone Town-i utcai és pultos árak.",
     "Közlekedés: 65 USD. A repülőtérről 20 USD az autó, a továbbutazás Nungwiba, Kendwába, Pajéba vagy Jambianiba 45 USD.",
     "Látnivalók és túrák: kb. 120 USD. Közös séta belépőkkel (50 USD), közös fűszertúra (50 USD) és Freddie Mercury Múzeum (16 USD).",
@@ -301,7 +301,7 @@
    "supports": "A ZIC-nél kötendő, felnőttenként 44 USD díjú kötelező beutazási biztosítás, amikor Zanzibár az első belépési pont. Az SADC- és EAC-tagállamokból érkezőknek 22 USD."
   },
   {
-   "label": "Zanzibári Adóhatóság, infrastruktúraadó és szállodai adó",
+   "label": "Zanzibári Adóhatóság, infrastruktúraadó és szállodai illeték",
    "supports": "Szállodai adó 12%, az infrastruktúraadó fejenként és naponként 1–5 USD a hotel csillagszámától függően (adóoldal https://www.zanrevenue.org/tax/zrb)."
   },
   {
