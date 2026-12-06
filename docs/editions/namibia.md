@@ -92,6 +92,8 @@ The sweep clarified booking order in the German first-trip search description an
 
 ## Stage
 
+**translation-reviewed (2026-12-06).** See "Stage: translation-reviewed" at the end.
+
 **translated (2026-12-05).** All 20 guides and the country hub are translated into the 14 languages listed above. The overlays are stamped `translated` and the country stays `hidden`.
 
 ### Previous stage
@@ -238,3 +240,58 @@ in `supports`).
 
 PR #27 merged into `main` as `5f08656ede664a7dff3e1db3361624ab3a338af6` after one green CI run. The writer's draft
 PR #25 was closed as superseded (all its commits are in #27). **Translations of the 20 guides start from `5f08656`.**
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 20 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-05/06), an agent
+that did not translate. Branch `claude/namibia-translation-review` from Codex's `codex/namibia-translation` (draft PR #29),
+merged with `main`. Procedure: skill `africavela-review-translation` and the project's translation-check prompt.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR, `translation_qa` short 0, duplicates 0; pt has no tu forms;
+country.json descriptions all within 170 characters. (2) First sample, seed 61205, and fixes (counts not recorded); cross-language
+fixes; full reads of da nl sv hu (earlier session, stopped at a usage limit). (3) Fresh residual sample, seed 72814, every
+language, each by a proofreader who had not fixed that language. (4) Native read-through of cs and ro, all 20 guides
+(five guide groups each). (5) sv no pl hu, which failed (3), fully reread by fresh workers in five guide groups each.
+(6) The sentences misread anywhere reread in the other ten languages (105 strings each), then 16 more strings in all 14,
+then the 4 booking-critical strings from (7) in all 14. (7) Final sample, seed 39157, every language. Row-level results and
+fix-list sizes: `docs/runbooks/namibia-translation-review/results-2026-12-06.json`.
+
+| Lang | Sample 72814: errors / booking (of 150) | Read-through or full read: fixes | Cross fixes (pass 1 / 2) | Sample 39157 | Result |
+|---|---|---|---|---|---|
+| de | 3 / 0 | – | 14 / 0 | 3 / 0 | pass |
+| fr | 2 / 0 | – | 15 / 1 | 3 / 0 | pass |
+| it | 4 / 1 | – | 18 / 2 | 1 / 0 | pass |
+| es | 4 / 1 | – | 14 / 2 | 2 / 0 | pass |
+| sv | 4 / **2** | full read 107 | (in full read) / 3 | 1 / 0 | pass after full read |
+| nl | 4 / 1 | – | 14 / 2 | 2 / 0 | pass |
+| da | 1 / 0 | – | 9 / 3 | 4 / 1 | pass |
+| no | **6** / 0 | full read 210 | (in full read) / 0 | 1 / 0 | pass after full read |
+| fi | 5 / 0 | – | 15 / 0 | 4 / 1 | pass |
+| pl | **6** / 0 | full read 164 | (in full read) / 3 | 0 / 0 | pass after full read |
+| pt | 2 / 0 | – | 20 / 3 | 4 / 0 | pass |
+| cs | 2 / 1 | read-through 330 | 11 / 2 | 0 / 0 | pass |
+| hu | **13** / 0 | full read 180 | (in full read) / 1 | 2 / 1 | pass after full read |
+| ro | 4 / 0 | read-through 278 | 10 / 0 | 3 / 0 | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes. Fix counts
+in the read-through and full-read column are strings changed (real errors plus naturalness and name fixes). Sample fixes
+also went to every string of the same language with the same wrong term (grep). The last pass (15 strings in 11 languages)
+made weekly departures, room-only rates and per-day hire prices explicit everywhere.
+
+**Main mistranslations** (all fixed in every language; full list in the [watchlist](namibia-translation-watchlist.md)):
+"before X" in prices read as a time; the press-report tag covering NWR's own NAD 180 shuttle price; "ride on" by shuttle
+read as driving on; the NAD 32,000 Frankfurt return read as loop plus flight; "credit for petrol" read as buying on credit;
+"tell the lodge about your drop-off" read as naming a drop-off point; "in the rains" read as "when it rains"; advice
+("keep to 80 km/h", "advise against") turned into law; Namibian-dollar limit read as a limit on all cash.
+
+**English issues reported, not changed:** `first-trip-namibia` faqs[4].a "a week covers Sossusvlei and Swakopmund or
+Etosha, not all three" is ambiguous (translations now say Sossusvlei plus one of the two). The English points in
+"English points for the pre-publication review" above are still open.
+
+**Left as style or checker limits (not errors):** `translation_check` reads "NAD 1,600 over 11", "NAD 180, 8 and under",
+"NAD 120, 6 and under free" and "children aged 4 to 12 until 31 October 2027" as prices or dates, so a few source notes and
+`swakopmund` faqs[4].a keep a note-like word order in cs, hu, pl, ro, sv; mixed "NAD 300" / "300 NAD" order; source labels
+partly left in their original language; "bush chalet" in three forms in fi.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.

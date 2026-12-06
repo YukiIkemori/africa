@@ -1,4 +1,4 @@
-# Namibia translation review: handoff (paused 2026-12-06, Yuki's request)
+# Namibia translation review: handoff (paused 2026-12-06; resumed and completed the same day, see docs/editions/namibia.md)
 
 Branch `claude/namibia-translation-review`. Old Codex draft PR #29 (close as superseded once the new PR merges).
 Rules: skill `africavela-review-translation` (3b: 150 rows, at most 5 real errors and at most 1 booking-critical)
