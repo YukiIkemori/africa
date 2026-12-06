@@ -55,7 +55,7 @@
   {
    "title": "Időpontmódosítás, meg nem jelenés és visszatérítés",
    "paragraphs": [
-    "A kifizetett engedély ára 20%-ának megfizetésével másik napra tehető át. Az RDB automatikusan jóváhagyja a több mint hét nappal előre kért módosítást. Hét napon belül az RDB jóváhagyása szükséges. Az RDB engedélyátruházási szolgáltatása jelenleg átmenetileg nem érhető el.",
+    "A kifizetett engedély ára 20%-ának megfizetésével másik napra tehető át. Az RDB automatikusan jóváhagyja a több mint hét nappal előre kért módosítást. Hét napon belül az RDB jóváhagyása szükséges. Az engedélyek más időpontra való áthelyezésére szolgáló RDB-szolgáltatás jelenleg átmenetileg nem érhető el.",
     "Ha nem jelenik meg, az engedély lejártnak minősül. Késés, járatkésés, meg nem jelenés vagy bármilyen más okból lemondott út esetén nincs visszatérítés. Az engedély vásárlásakor érdemes azt is fedező utasbiztosítást kötnie. Ha dokumentumokkal igazol egy előre nem látható eseményt, az RDB saját belátása szerint átütemezheti a lejárt engedélyt. A döntés ellen nincs fellebbezés.",
     "Két esetben jár térítés. Ha a csoportja egész nap követi a nyomokat, de a család elmozdult, és nem érik el, újabb lehetőséget vagy teljes visszatérítést kap. Ha a csoport az egész napos keresés ellenére más okból nem találkozik a gorillákkal, az RDB a díj 75%-át téríti vissza. Betegség miatt nem jár visszatérítés. Az RDB a gorillák védelmében megtagadhatja a belépést attól, aki náthás, influenzás, vagy akinek más fertőző betegsége van, hogy korlátozza az emberi betegségek átterjedését. Meg nem jelenés esetén sem jár visszatérítés."
    ]
@@ -174,8 +174,8 @@
    "supports": "Az átütemezés díja az igénylési díj 20%-a. A több mint 7 nappal korábbi módosítást automatikusan jóváhagyják, a 7 napon belüli módosítás az RDB jóváhagyását igényli."
   },
   {
-   "label": "Rwanda Development Board foglalási portál · Turistaengedély átruházása",
-   "supports": "Az engedélyátruházási szolgáltatás átmenetileg nem érhető el a portál szerint."
+   "label": "Rwanda Development Board foglalási portál · Turistaengedély áthelyezése más időpontra",
+   "supports": "Az engedélyek más időpontra való áthelyezésére szolgáló szolgáltatás átmenetileg nem érhető el a portál szerint."
   },
   {
    "label": "Rwanda Development Board foglalási portál · Lejárt engedély átütemezése előre nem látható körülmények esetén",
