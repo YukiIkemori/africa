@@ -295,3 +295,9 @@ Etosha, not all three" is ambiguous (translations now say Sossusvlei plus one of
 partly left in their original language; "bush chalet" in three forms in fi.
 
 **Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
+
+### Merge (2026-12-06)
+
+PR #40 merged into `main` as `51cbc34d80796ca291d5c94f73a567b31f853b89` after one green CI run. Codex's draft PR #29
+was closed as merged by GitHub (all its commits are in #40). Namibia stays `hidden`; overlays are `reviewed`, ready for
+`africavela-publish`.
