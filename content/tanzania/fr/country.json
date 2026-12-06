@@ -1,0 +1,38 @@
+{
+ "title": "Voyage en Tanzanie : Serengeti, Ngorongoro, Kilimandjaro et Zanzibar | AfricaVela",
+ "description": "Safari dans le Nord, ascension du Kilimandjaro, vieille ville et plages de Zanzibar : nos guides sur les formalités, les tarifs des parcs, le budget et la sécurité.",
+ "heading": "Tanzanie",
+ "intro": "La plupart des premiers voyages en Tanzanie commencent à Arusha, à une matinée de route des parcs du circuit du Nord : les baobabs du Tarangire, le fond du cratère du Ngorongoro et les plaines du Serengeti. Un vol court vous emmène ensuite à Zanzibar, où les portes sculptées de Stone Town et les plages des côtes est et nord, abritées par les récifs, donnent envie de prolonger le safari. Les guides vous aident à organiser vos nuits en fonction des droits d’entrée dans les parcs et de la saison.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord de la Tanzanie",
+   "intro": "Partez d’Arusha pour visiter les parcs du Tarangire, du lac Manyara, du Ngorongoro et du Serengeti ou pour gravir le Kilimandjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Passez une nuit ou deux à Stone Town, puis choisissez une plage de la côte nord ou est en fonction des marées et de la saison."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Choisissez vos parcs et vos îles",
+   "description": "Trouvez un parc, une ascension ou une plage adaptés au nombre de nuits dont vous disposez."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparez votre voyage",
+   "title": "Avant de réserver",
+   "description": "Visas, droits d’entrée dans les parcs, organisateurs de safaris, saisons, santé, argent et budget."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Sept ou dix jours",
+   "description": "Passez six nuits sur le circuit du Nord, ou ajoutez Stone Town et une plage de Zanzibar."
+  }
+ ]
+}

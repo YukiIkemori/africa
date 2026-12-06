@@ -1,0 +1,38 @@
+{
+ "title": "Tansanian matkaoppaat: Serengeti, Ngorongoro, Kilimanjaro ja Sansibar | AfricaVela",
+ "description": "Lähde safarille pohjoiseen, nouse Kilimanjarolle tai tutustu Sansibarin vanhaankaupunkiin ja rantoihin. Lue maahantulosta, puistomaksuista, kuluista ja turvallisuudesta.",
+ "heading": "Tansania",
+ "intro": "Useimmat ensimmäistä kertaa Tansaniaan matkustavat aloittavat Arushasta. Sieltä ajaa aamupäivässä pohjoisen safarireitin puistoihin, Tarangiren apinanleipäpuiden, Ngorongoron kraatterin pohjan ja Serengetin tasankojen äärelle. Lyhyen lennon päässä Sansibarilla voit jatkaa matkaa safarin jälkeen Stone Townin kaiverrettujen ovien luo ja itä- ja pohjoisrannikon rannoille, joita riutat suojaavat. Oppaat auttavat suunnittelemaan matkan yöpymisten, puistomaksujen ja vuodenajan mukaan.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Pohjois-Tansania",
+   "intro": "Aloita Arushasta, jos suuntaat Tarangiren, Manyarajärven, Ngorongoron ja Serengetin puistoihin tai aiot kiivetä Kilimanjarolle."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Sansibar",
+   "intro": "Vietä Stone Townissa yö tai kaksi ja valitse sitten pohjois- tai itärannikon ranta vuoroveden ja vuodenajan mukaan."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Matkakohteet",
+   "title": "Valitse puistot ja saaret",
+   "description": "Etsi puisto, vuoriretki tai ranta, joka sopii käytettävissäsi olevien öiden määrään."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Ennen varaamista",
+   "description": "Viisumit, puistomaksut, safarijärjestäjät, vuodenajat, terveys, raha ja kulut."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Seitsemän tai kymmenen päivää",
+   "description": "Vietä kuusi yötä pohjoisen reitillä tai jatka Stone Towniin ja Sansibarin rannalle."
+  }
+ ]
+}

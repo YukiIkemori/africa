@@ -1,0 +1,38 @@
+{
+ "title": "Reiseführer Tansania: Serengeti, Ngorongoro, Kilimandscharo und Sansibar | AfricaVela",
+ "description": "Safari im Norden, Besteigung des Kilimandscharo oder Sansibars Altstadt und Strände. Reiseführer zu Einreise, Parkgebühren, Kosten und Sicherheit.",
+ "heading": "Tansania",
+ "intro": "Die meisten ersten Reisen nach Tansania beginnen in Arusha. Von dort erreichen Sie innerhalb eines Vormittags die Parks der Nordroute: die Affenbrotbäume von Tarangire, den Boden des Ngorongoro-Kraters und die Ebenen der Serengeti. Ein kurzer Flug bringt Sie anschließend nach Sansibar. Mit den geschnitzten Türen von Stone Town und den riffgeschützten Stränden an der Ost- und Nordküste können Sie Ihre Safari dort verlängern. Die Reiseführer richten sich nach Übernachtungen, Parkgebühren und Reisezeit.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nordtansania",
+   "intro": "Starten Sie in Arusha, wenn Sie die Parks Tarangire, Manyarasee, Ngorongoro und Serengeti besuchen oder den Kilimandscharo besteigen möchten."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Sansibar",
+   "intro": "Bleiben Sie eine oder zwei Nächte in Stone Town und wählen Sie danach je nach Gezeiten und Jahreszeit einen Strand an der Nord- oder Ostküste."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Welche Parks und Inseln passen zu Ihrer Reise?",
+   "description": "Finden Sie einen Park, eine Bergtour oder einen Strand, der zur Zahl Ihrer Übernachtungen passt."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Vor der Buchung",
+   "description": "Visa, Parkgebühren, Safariveranstalter, Reisezeiten, Gesundheit, Geld und Kosten."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Sieben oder zehn Tage",
+   "description": "Verbringen Sie sechs Nächte auf der Nordroute oder hängen Sie Stone Town und einen Strand auf Sansibar an."
+  }
+ ]
+}

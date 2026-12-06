@@ -1,0 +1,38 @@
+{
+ "title": "Tanzániai útikalauzok: Serengeti, Ngorongoro, Kilimandzsáró és Zanzibár | AfricaVela",
+ "description": "Válasszon északi szafarit, Kilimandzsáró-túrát vagy zanzibári óvárost és strandokat. Olvasson a beutazásról, parkdíjakról, költségekről és biztonságról.",
+ "heading": "Tanzánia",
+ "intro": "A legtöbben Arushában kezdik első tanzániai útjukat. Innen egy délelőtt alatt el lehet autózni az északi körút parkjaihoz, a Tarangire majomkenyérfáihoz, a Ngorongoro-kráter aljára és a Serengeti síkságaira. Egy rövid repülőút után már Zanzibáron jár. Stone Town faragott ajtói és a keleti és északi part zátonyok védte strandjai miatt érdemes meghosszabbítania a szafariutat. Az útikalauzok segítenek megtervezni az éjszakákat és a parkbelépők költségeit, valamint kiválasztani az évszakot.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Észak-Tanzánia",
+   "intro": "Induljon Arushából, ha Tarangire, a Manyara-tó, Ngorongoro és Serengeti parkjait keresi fel, vagy megmássza a Kilimandzsárót."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibár",
+   "intro": "Töltsön egy vagy két éjszakát Stone Townban, majd válasszon strandot az északi vagy keleti parton az árapály és az évszak alapján."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Úti célok",
+   "title": "Válasszon parkokat és szigeteket",
+   "description": "Keresse meg azt a parkot, hegyi túrát vagy strandot, amelyre jut ideje a rendelkezésére álló éjszakák száma alapján."
+  },
+  {
+   "slug": "planning",
+   "name": "Tervezze meg az utazását",
+   "title": "Foglalás előtt",
+   "description": "Vízumok, parkbelépők, szafariszervezők, évszakok, egészség, pénz és költségek."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Útvonalak",
+   "title": "Hét vagy tíz nap",
+   "description": "Töltsön hat éjszakát az északi körúton, vagy egészítse ki az utat Stone Townnal és egy zanzibári stranddal."
+  }
+ ]
+}

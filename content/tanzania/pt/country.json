@@ -1,0 +1,38 @@
+{
+ "title": "Guias de viagem na Tanzânia: Serengeti, Ngorongoro, Kilimanjaro e Zanzibar | AfricaVela",
+ "description": "Escolha um safari no norte, uma subida ao Kilimanjaro ou a cidade velha e as praias de Zanzibar. Consulte os guias sobre entrada, taxas dos parques, custos e segurança.",
+ "heading": "Tanzânia",
+ "intro": "A maioria das primeiras viagens à Tanzânia começa em Arusha. Daí, uma manhã de viagem de carro leva aos parques do circuito do norte, com os embondeiros de Tarangire, o fundo da cratera de Ngorongoro e as planícies do Serengeti. Depois, um voo curto leva a Zanzibar, onde as portas esculpidas de Stone Town e as praias abrigadas pelos recifes das costas leste e norte prolongam a viagem para além do safari. Os guias ajudam a planear a viagem em função das noites, das taxas dos parques e da época do ano.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norte da Tanzânia",
+   "intro": "Comece em Arusha para visitar os parques de Tarangire, do lago Manyara, de Ngorongoro e do Serengeti, ou para subir ao Kilimanjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Passe uma ou duas noites em Stone Town e depois escolha uma praia na costa norte ou leste em função das marés e da época do ano."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Escolha os parques e as ilhas",
+   "description": "Encontre o parque, a subida ou a praia que melhor se adapta ao número de noites de que dispõe."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a sua viagem",
+   "title": "Antes de reservar",
+   "description": "Vistos, taxas dos parques, operadores de safari, épocas do ano, saúde, dinheiro e custos."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Sete ou dez dias",
+   "description": "Passe seis noites no circuito do norte ou acrescente Stone Town e uma praia de Zanzibar ao itinerário."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "title": "Reiseguider til Tanzania: Serengeti, Ngorongoro, Kilimanjaro og Zanzibar | AfricaVela",
+ "description": "Velg safari i nord, en tur opp Kilimanjaro eller Zanzibars gamleby og strender. Her finner du råd om innreise, parkavgifter, kostnader og sikkerhet.",
+ "heading": "Tanzania",
+ "intro": "De fleste som reiser til Tanzania for første gang, starter i Arusha. Herfra tar det en formiddag å kjøre til parkene langs den nordlige ruten, med baobabtrærne i Tarangire, bunnen av Ngorongoro-krateret og slettene i Serengeti. En kort flytur tar deg videre til Zanzibar, der de utskårne dørene i Stone Town og strendene som ligger skjermet av rev langs øst- og nordkysten, gjør safarien til en lengre reise. Guidene hjelper deg med å planlegge etter antall netter, parkavgifter og sesong.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord-Tanzania",
+   "intro": "Start i Arusha hvis du vil besøke parkene Tarangire, Manyarasjøen, Ngorongoro og Serengeti eller bestige Kilimanjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Sett av en natt eller to til Stone Town, og velg deretter en strand på nord- eller østkysten etter tidevannet og sesongen."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Velg parker og øyer",
+   "description": "Finn parken, fjellturen eller stranden som passer til antall netter du har."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Før du bestiller",
+   "description": "Visum, parkavgifter, safariarrangører, sesonger, helse, penger og kostnader."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Sju eller ti dager",
+   "description": "Tilbring seks netter langs den nordlige ruten, eller legg til Stone Town og en strand på Zanzibar."
+  }
+ ]
+}

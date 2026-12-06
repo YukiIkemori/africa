@@ -1,0 +1,38 @@
+{
+ "title": "Tanzania: guías del Serengueti, Ngorongoro, el Kilimanjaro y Zanzíbar | AfricaVela",
+ "description": "Elige un safari por el circuito norte, una ascensión al Kilimanjaro o la ciudad vieja y las playas de Zanzíbar. Consulta requisitos, tarifas, costes y seguridad.",
+ "heading": "Tanzania",
+ "intro": "La mayoría de los primeros viajes a Tanzania empiezan en Arusha, a una mañana en coche de los parques del circuito norte: los baobabs de Tarangire, el fondo del cráter del Ngorongoro y las llanuras del Serengueti. Un vuelo corto te lleva después a Zanzíbar, donde las puertas talladas de Stone Town y las playas resguardadas por arrecifes de las costas este y norte convierten el safari en un viaje más largo. Las guías tienen en cuenta las noches, las tarifas de los parques y la temporada.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Norte de Tanzania",
+   "intro": "Empieza en Arusha si vas a los parques de Tarangire, el lago Manyara, Ngorongoro y el Serengueti, o si vas a subir al Kilimanjaro."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzíbar",
+   "intro": "Pasa una o dos noches en Stone Town y luego elige una playa de la costa norte o este según la marea y la temporada."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Elige los parques y las islas",
+   "description": "Encuentra el parque, la ascensión o la playa que encaje con las noches que tienes."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Antes de reservar",
+   "description": "Visados, tarifas de los parques, operadores de safari, temporadas, salud, dinero y costes."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Siete o diez días",
+   "description": "Pasa seis noches en el circuito norte, o añade Stone Town y una playa de Zanzíbar."
+  }
+ ]
+}
