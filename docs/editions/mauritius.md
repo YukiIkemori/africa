@@ -48,14 +48,20 @@ strings were rewritten to "uten X" anyway (counting them would have made no 6/2,
 (Maurícias -> Maurícia, 47 strings). Several languages unified Flat Island to Île Plate and fixed species and term names.
 Misread patterns: `docs/editions/mauritius-translation-watchlist.md`.
 
-### English points for the English owner (the English was not changed)
+### English points settled after the review (2026-12-06)
 
-- `health-and-safety-mauritius#sections[5].paragraphs[2]` says Mauritius "asks for" a yellow-fever certificate; `entry-mauritius`
-  says the ministry "requires" it. Each translation follows its own English.
-- `transport-mauritius#sections[2].paragraphs[1]`: "EUR 15 each way to deliver or collect the car at the airport and EUR 10 each way
-  at a hotel, free for a hire of more than 10 days" can be read as waiving both fees; the translations waive only the hotel fee.
-- `le-morne#intro`: "on the other the open ocean breaks on it": "it" can be the reef or the peninsula; languages differ.
-- `mauritius-trip-cost#sections[3].paragraphs[3]`: "MUR 21,300 less with the 10%" is ambiguous about what includes the 10%.
+Fixed in the English and all 14 translations (guides' `modifiedAt` and overlays' `sourceModifiedAt` 2026-12-06), then checked
+by a separate agent against the sources (all confirmed, translations ok):
+- `health-and-safety-mauritius#sections[5].paragraphs[2]`: Mauritius **requires** the yellow-fever certificate (was "asks for"),
+  as in `entry-mauritius`. Source: Government of Mauritius health advice, "A yellow fever vaccination certificate is required for
+  travellers over 1 year of age coming from infected areas".
+- `transport-mauritius#sections[2].paragraphs[1]` and `#sources[25].supports`: for a hire of more than 10 days Mauritius Car Rental
+  waives **both** the airport (EUR 15 each way) and the hotel (EUR 10) delivery fee ("For rental beyond 10 days, delivery and
+  recovery are free at the airport or at your hotel or private accommodation", checked 2026-12-06). The review had first read it
+  as the hotel fee only; the translations now waive both.
+- `le-morne#intro`: "Inside the reef the lagoon is pale and shallow; outside it, the open ocean breaks on the reef" (ION Club, Le Morne Kite School).
+- `mauritius-trip-cost#sections[3].paragraphs[3]`: "about MUR 80,800 for two with the 10%, which is MUR 21,300 less than with the car"
+  ((92,700 - 29,400 + 10,100) x 1.1 = 80,740; 102,100 - 80,800 = 21,300).
 - Checker false positives that force stiff wording: "Days 2 and 3, EUR 72" (belle-mare), "on Day 2, and MUR 325" and
   "Days 1 and 3" (mauritius-7-days), "route 82 and MUR 82" (grand-baie): `translation_currency.py` reads the day or route
   numbers as amounts; "MUR 2 million" must keep "MUR" before the number in cs, hu and ro.
