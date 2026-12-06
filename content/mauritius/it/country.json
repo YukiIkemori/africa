@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius: guide alle spiagge, alle lagune e alle coste dell’isola | AfricaVela",
+ "description": "Organizzate un viaggio a Mauritius con una o tre basi. Confrontate Grand Baie, Flic en Flac, Le Morne, Belle Mare e Blue Bay. Requisiti d’ingresso e stagione dei cicloni.",
+ "heading": "Mauritius",
+ "intro": "Mauritius è piccola, ma le sue coste hanno caratteri diversi: il nord e l’ovest sono riparati, a sud-ovest ci sono la montagna e le spiagge per il kitesurf, mentre l’est è esposto agli alisei. Scegliete una base per ogni tappa del viaggio, poi controllate in quali mesi possono arrivare i cicloni prima di prenotare il volo.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord",
+   "intro": "Grand Baie, Pereybère e le escursioni in barca agli isolotti del nord."
+  },
+  {
+   "slug": "west",
+   "name": "Ovest",
+   "intro": "Flic en Flac, Tamarin e la costa da cui ammirare il tramonto."
+  },
+  {
+   "slug": "south",
+   "name": "Sud e sud-ovest",
+   "intro": "Le Morne, Chamarel, le gole della Rivière Noire e Blue Bay con Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Est",
+   "intro": "Belle Mare, Trou d’Eau Douce e Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Nella capitale, visitate Aapravasi Ghat, il mercato centrale e il lungomare del Caudan."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Dove pernottare",
+   "description": "Scegliete una base sulla costa o in città e valutate quali escursioni si adattano al vostro programma."
+  },
+  {
+   "slug": "planning",
+   "name": "Organizzate il viaggio",
+   "title": "Prima di prenotare",
+   "description": "Requisiti d’ingresso, stagione dei cicloni, trasporti, denaro, salute e sicurezza."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Una settimana o dieci giorni",
+   "description": "Due basi in sette giorni o tre basi intorno all’isola in dieci."
+  }
+ ]
+}

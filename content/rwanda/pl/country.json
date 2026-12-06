@@ -1,0 +1,48 @@
+{
+ "title": "Przewodniki po Rwandzie: goryle, Kigali, Nyungwe i Akagera",
+ "description": "Trekking do goryli w Parku Narodowym Wulkanów, 1–2 noce w Kigali, szympansy w Nyungwe i safari na sawannie w Akagerze. Zezwolenia, wjazd, koszty i bezpieczeństwo.",
+ "heading": "Rwanda",
+ "intro": "Większość podróży do Rwandy planuje się wokół godziny spędzonej z rodziną goryli górskich na zboczach wulkanów Wirunga. Zezwolenie kosztuje więcej niż cała reszta niejednego urlopu. Podróż zaczyna się w Kigali, oddalonym o dwie do trzech godzin jazdy. Zarezerwuj tam spokojny poranek na wizytę w miejscu pamięci o ludobójstwie. Jeśli dodasz do planu las deszczowy Nyungwe na południowym zachodzie lub jeziora i równiny Akagery na wschodzie, poza sezonem zezwolenie na wyprawę do goryli może kosztować mniej. Najpierw wybierz trekking, a potem dopasuj do niego noclegi, kierowcę-przewodnika i porę wyjazdu.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Stolica i miasto przylotu: miejsce pamięci o ludobójstwie, targi i pracownie rzemiosła oraz pierwsza i ostatnia noc w pobliżu lotniska."
+  },
+  {
+   "slug": "north",
+   "name": "Park Narodowy Wulkanów i Musanze",
+   "intro": "Wyprawy do goryli i koczkodanów złocistych z biura parku w Kinigi, grób Dian Fossey i ośrodki noclegowe między Musanze a skrajem lasu."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Górski las deszczowy na południowym zachodzie, z dojazdem przez Huye: tropienie szympansów, kładka w koronach drzew i leśne szlaki."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Rwandyjski park sawannowy przy granicy z Tanzanią, z jeziorami, rejsami i safari we własnym pojeździe lub w pojeździe parku."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Miejsca",
+   "title": "Które miejsca połączyć",
+   "description": "Wybierz goryle na północy, las Nyungwe albo sawannę Akagery. Zacznij i zakończ podróż w Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Zanim zarezerwujesz wyjazd",
+   "description": "Ustal: zezwolenie na wyprawę do goryli, wjazd, płatności, porę wyjazdu, kierowcę-przewodnika i koszt dziesięciu dni dla dwojga."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy",
+   "title": "Prześledź trasę noc po nocy",
+   "description": "Pięć dni na Kigali i goryle albo dziewięć, jeśli pojedziesz także do Akagery i Nyungwe."
+  }
+ ]
+}

@@ -1,0 +1,752 @@
+{
+ "country": "rwanda",
+ "date": "2026-12-06",
+ "acceptance": "<=5 of 150 real errors and <=1 booking-critical, counted before fixes",
+ "langs": {
+  "de": {
+   "sample48317": {
+    "long_errors": 4,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 2
+   },
+   "cross1_fixes": 5,
+   "cross1_booking": 4,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 6,
+   "cross2_booking": 2,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/de/akagera.json",
+     "path": "sections[5].paragraphs[5]",
+     "en": "You enter at the southern gate, 24 km from Kabarondo; reception is 3 km further in, open with the visitor centre 06:00–18:00, with a shop and a café serving tea, espresso, cold drinks and beer, toasted sandwiches, baguettes and cakes, the bread and cakes baked on site. Mutumba Gate, about 60 km from Kayonza, opens only if you ask the day before. From November to May, two paid nights in Akagera and/or Nyungwe, or one night in each on consecutive nights, plus one paid activity there earn each person one discounted gorilla permit, USD 1,050 instead of USD 1,500, per two-night stay. The discounted permit is bought on RDB's \"Low season discount\" service with the lodge's payment receipt and the paid activity; processing takes one day.",
+     "old": "Sie fahren durch das Südtor in den Park, 24 km von Kabarondo entfernt. Der Empfang liegt 3 km weiter im Park und ist wie das Besucherzentrum von 06:00 bis 18:00 Uhr geöffnet. Es gibt einen Laden und ein Café, das Tee, Espresso, kalte Getränke und Bier sowie überbackene Sandwiches, Baguettes und Kuchen anbietet. Brot und Kuchen werden vor Ort gebacken. Das Mutumba Gate, rund 60 km von Kayonza entfernt, öffnet nur auf Anfrage am Vortag. Von November bis Mai erhält jede Person bei zwei bezahlten Nächten in Akagera und/oder Nyungwe oder je einer direkt aufeinanderfolgenden Nacht in beiden Parks und einer bezahlten Aktivität dort je Aufenthalt von zwei Nächten eine ermäßigte Gorilla-Genehmigung für USD 1.050 statt USD 1.500. Sie kaufen die ermäßigte Genehmigung über den RDB-Dienst „Low season discount“, mit dem Zahlungsbeleg der Lodge und der bezahlten Aktivität. Die Bearbeitung dauert einen Tag.",
+     "new": "Sie fahren durch das Südtor in den Park, 24 km von Kabarondo entfernt. Der Empfang liegt 3 km weiter im Park und ist wie das Besucherzentrum von 06:00 bis 18:00 Uhr geöffnet. Es gibt einen Laden und ein Café, das Tee, Espresso, kalte Getränke und Bier sowie getoastete Sandwiches, Baguettes und Kuchen anbietet. Brot und Kuchen werden vor Ort gebacken. Das Mutumba Gate, rund 60 km von Kayonza entfernt, öffnet nur auf Anfrage am Vortag. Von November bis Mai erhält jede Person bei zwei bezahlten Nächten in Akagera und/oder Nyungwe oder je einer direkt aufeinanderfolgenden Nacht in beiden Parks und einer bezahlten Aktivität dort je Aufenthalt von zwei Nächten eine ermäßigte Gorilla-Genehmigung für USD 1.050 statt USD 1.500. Sie kaufen die ermäßigte Genehmigung über den RDB-Dienst „Low season discount“, mit dem Zahlungsbeleg der Lodge und der bezahlten Aktivität. Die Bearbeitung dauert einen Tag.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"toasted sandwiches\" rendered as \"überbackene\" (gratinated); now \"getoastete\", as in rwanda-9-days"
+    },
+    {
+     "file": "content/rwanda/de/festivals-and-events-rwanda.json",
+     "path": "faqs[6].a",
+     "en": "2 January moves to Monday 4 January, Labour Day to Monday 3 May, Liberation Day to Monday 5 July, Assumption Day to Monday 16 August, and Christmas and Boxing Day share Monday 27 December. Eid al-Adha, expected around Sunday 16 May, would move to Monday 17 May. 7 April never moves.",
+     "old": "Der 2. Januar wird auf Montag, den 4. Januar, verlegt, der Tag der Arbeit auf Montag, den 3. Mai, der Tag der Befreiung auf Montag, den 5. Juli, und Mariä Himmelfahrt auf Montag, den 16. August. Für beide Weihnachtsfeiertage gemeinsam ist Montag, der 27. Dezember, frei. Das islamische Opferfest, voraussichtlich um Sonntag, den 16. Mai, würde auf Montag, den 17. Mai, verlegt. Der 7. April wird nie verlegt.",
+     "new": "Der 2. Januar wird auf Montag, den 4. Januar, verlegt, der Tag der Arbeit auf Montag, den 3. Mai, der Tag der Befreiung auf Montag, den 5. Juli, und Mariä Himmelfahrt auf Montag, den 16. August. Für beide Weihnachtsfeiertage gemeinsam ist Montag, der 27. Dezember, frei. Das islamische Opferfest, voraussichtlich um den 16. Mai (Sonntag), würde auf Montag, den 17. Mai, verlegt. Der 7. April wird nie verlegt.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"expected around Sunday 16 May\" rendered as ungrammatical \"um Sonntag, den 16. Mai\""
+    },
+    {
+     "file": "content/rwanda/de/where-to-stay-rwanda.json",
+     "path": "sections[1].paragraphs[1]",
+     "en": "East of the centre, **Kimihurura**, **Remera** and **Nyarutarama** sit between the city and the airport. The **Radisson Blu Hotel & Convention Centre** stands on the Kimihurura roundabout with its convention centre, the address for anyone in Kigali for a conference. **Hotel Chez Lando**, in Remera, includes airport transfers and a 24-hour reception, which makes it the easy choice for a late landing. **Flame Tree Village** is a cosy bed-and-breakfast hotel in the quiet residential streets of Nyarutarama, about 20 minutes' drive from the airport.",
+     "old": "Östlich des Zentrums liegen **Kimihurura**, **Remera** und **Nyarutarama** zwischen Stadt und Flughafen. Das **Radisson Blu Hotel & Convention Centre** steht mit seinem Kongresszentrum am Kreisverkehr von Kimihurura, die Adresse für alle, die für eine Tagung nach Kigali kommen. Das **Hotel Chez Lando** in Remera bietet Flughafentransfers und eine 24-Stunden-Rezeption. Das macht es bei später Landung besonders unkompliziert. **Flame Tree Village** ist ein gemütliches Hotel mit Übernachtung und Frühstück in den ruhigen Wohnstraßen von Nyarutarama, etwa 20 Autominuten vom Flughafen entfernt.",
+     "new": "Östlich des Zentrums liegen **Kimihurura**, **Remera** und **Nyarutarama** zwischen Stadt und Flughafen. Das **Radisson Blu Hotel & Convention Centre** steht mit seinem Kongresszentrum am Kreisverkehr von Kimihurura, die Adresse für alle, die für eine Tagung nach Kigali kommen. Im **Hotel Chez Lando** in Remera sind Flughafentransfers im Preis enthalten, und eine 24-Stunden-Rezeption gibt es auch. Das macht es bei später Landung besonders unkompliziert. **Flame Tree Village** ist ein gemütliches Hotel mit Übernachtung und Frühstück in den ruhigen Wohnstraßen von Nyarutarama, etwa 20 Autominuten vom Flughafen entfernt.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"includes airport transfers\" weakened to \"offers airport transfers\": the inclusion in the rate was lost"
+    },
+    {
+     "file": "content/rwanda/de/festivals-and-events-rwanda.json",
+     "path": "faqs[0].a",
+     "en": "The date is not yet announced; it was Friday 4 September in 2026, in Kinigi, and the Rwanda Development Board publishes it on kwitaizina.rw. Once it is out, book the gorilla permit for the morning after the ceremony, then two nights in Kinigi.",
+     "old": "Das Datum ist noch nicht bekannt gegeben. Es fand am Freitag, dem 4. September 2026, in Kinigi statt. Das Rwanda Development Board veröffentlicht den Termin auf kwitaizina.rw. Sobald er feststeht, buchen Sie die Gorilla-Genehmigung für den Morgen nach der Zeremonie und danach zwei Nächte in Kinigi.",
+     "new": "Der Termin für 2027 ist noch nicht bekannt gegeben. Zuletzt fand Kwita Izina am Freitag, dem 4. September 2026, in Kinigi statt. Das Rwanda Development Board veröffentlicht den Termin auf kwitaizina.rw. Sobald er feststeht, buchen Sie die Gorilla-Genehmigung für den Morgen nach der Zeremonie und danach zwei Nächte in Kinigi.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"it was Friday 4 September in 2026\" rendered with \"Es\" pointing back to \"Das Datum\" (the date took place); subject made explicit"
+    }
+   ]
+  },
+  "fr": {
+   "sample48317": {
+    "long_errors": 1,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 4,
+   "cross1_booking": 4,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 6,
+   "cross2_booking": 5,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/fr/akagera.json",
+     "path": "sections[7].paragraphs[3]",
+     "en": "Three of the four fenced **campsites** cost USD 25 per person a night: Muyumbu, on a ridge above Lake Ihema with Tanzania to the east, and Shakani, on its own lake with flush toilets and solar-heated showers, both 15 minutes inside the southern gate; and Mutumba, high in the Mutumba Hills, a two-to-three-hour drive inside the southern gate, with pit latrines and no running water. Mihindi, in the north, costs USD 50 with breakfast and is the only site that hires out bedding as well as tents. At the southern sites, a six-person 3 m × 3 m tent costs USD 30 to hire, without bedding; Mutumba hires nothing. For hotels in Kigali and the other parks, see our [where-to-stay guide](rwanda/where-to-stay-rwanda).",
+     "old": "Trois des quatre **campings** clôturés coûtent 25 USD par personne et par nuit. Muyumbu, sur une crête dominant le lac Ihema, avec la Tanzanie à l’est, et Shakani, au bord du lac du même nom, avec des toilettes à chasse d’eau et des douches chauffées à l’énergie solaire, sont tous deux à 15 minutes de la porte sud. Mutumba, en hauteur dans les collines du même nom, est à deux à trois heures de route après la porte sud. Il a des latrines et pas d’eau courante. Mihindi, dans le nord, coûte 50 USD avec petit-déjeuner. C’est le seul camping qui loue de la literie en plus des tentes. Dans les campings du sud, la location d’une tente de six personnes, de 3 m × 3 m, coûte 30 USD sans literie. Mutumba ne loue aucun matériel. Pour les hôtels à Kigali et dans les autres parcs, consultez notre [guide des hébergements](rwanda/where-to-stay-rwanda).",
+     "new": "Trois des quatre **campings** clôturés coûtent 25 USD par personne et par nuit. Muyumbu, sur une crête dominant le lac Ihema, avec la Tanzanie à l’est, et Shakani, au bord du lac du même nom, avec des toilettes à chasse d’eau et des douches chauffées à l’énergie solaire, sont tous deux à 15 minutes à l’intérieur du parc après la porte sud. Mutumba, en hauteur dans les collines du même nom, est à deux à trois heures de route après la porte sud. Il a des latrines et pas d’eau courante. Mihindi, dans le nord, coûte 50 USD avec petit-déjeuner. C’est le seul camping qui loue de la literie en plus des tentes. Dans les campings du sud, la location d’une tente de six personnes, de 3 m × 3 m, coûte 30 USD sans literie. Mutumba ne loue aucun matériel. Pour les hôtels à Kigali et dans les autres parcs, consultez notre [guide des hébergements](rwanda/where-to-stay-rwanda).",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'both 15 minutes inside the southern gate' lost 'inside': the Muyumbu and Shakani campsites read as 15 minutes from the gate, not inside the park. Same drop fixed in akagera hotelBases[0].note (Ruzizi tents)."
+    }
+   ]
+  },
+  "it": {
+   "sample48317": {
+    "long_errors": 1,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 0
+   },
+   "cross1_fixes": 10,
+   "cross1_booking": 6,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 3,
+   "cross2_booking": 0,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/it/volcanoes-national-park.json",
+     "path": "description",
+     "en": "How many nights Volcanoes National Park needs, what each trek costs, the walk to Dian Fossey's grave and Bisoke's crater lake, and Kinigi lodges against Musanze town.",
+     "old": "Quante notti e quanto costano i trekking ai Vulcani: tomba di Dian Fossey, lago craterico del Bisoke e scelta tra lodge a Kinigi e hotel a Musanze.",
+     "new": "Quante notti servono al Parco nazionale dei Vulcani, quanto costa ogni trekking, la tomba di Dian Fossey, il lago craterico del Bisoke e lodge a Kinigi o hotel a Musanze.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "Compressed fragment: 'how many nights [the park] needs' lost its verb and subject and was fused with 'how much the treks cost' ('Quante notti e quanto costano'), and the park name was shortened to 'ai Vulcani'."
+    }
+   ]
+  },
+  "es": {
+   "sample48317": {
+    "long_errors": 2,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 6,
+   "cross1_booking": 5,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 13,
+   "cross2_booking": 4,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/es/akagera.json",
+     "path": "sections[5].paragraphs[5]",
+     "en": "You enter at the southern gate, 24 km from Kabarondo; reception is 3 km further in, open with the visitor centre 06:00–18:00, with a shop and a café serving tea, espresso, cold drinks and beer, toasted sandwiches, baguettes and cakes, the bread and cakes baked on site. Mutumba Gate, about 60 km from Kayonza, opens only if you ask the day before. From November to May, two paid nights in Akagera and/or Nyungwe, or one night in each on consecutive nights, plus one paid activity there earn each person one discounted gorilla permit, USD 1,050 instead of USD 1,500, per two-night stay. The discounted permit is bought on RDB's \"Low season discount\" service with the lodge's payment receipt and the paid activity; processing takes one day.",
+     "old": "Entra por la puerta sur, a 24 km de Kabarondo. Recepción queda 3 km más adentro y abre de 06:00 a 18:00 junto al centro de visitantes. Hay una tienda y un café que sirve té, café expreso, bebidas frías, cerveza, bocadillos tostados, baguettes y tartas. El pan y las tartas se hornean allí. La puerta de Mutumba, a unos 60 km de Kayonza, solo abre si la solicitas el día anterior. De noviembre a mayo, dos noches pagadas en Akagera y/o Nyungwe, o una noche en cada uno en dos noches consecutivas, más una actividad de pago allí dan derecho por persona a un permiso para ver gorilas con descuento por cada estancia de dos noches: USD 1.050 en vez de USD 1.500. Cómpralo a través del servicio «Low season discount» del RDB con el recibo de pago del alojamiento y la actividad pagada. La tramitación tarda un día.",
+     "new": "Entra por la puerta sur, a 24 km de Kabarondo. La recepción queda 3 km más adentro y abre de 06:00 a 18:00 junto al centro de visitantes. Hay una tienda y un café que sirve té, café expreso, bebidas frías, cerveza, bocadillos tostados, baguettes y tartas. El pan y las tartas se hornean allí. La puerta de Mutumba, a unos 60 km de Kayonza, solo abre si la solicitas el día anterior. De noviembre a mayo, dos noches pagadas en Akagera y/o Nyungwe, o una noche en cada uno en dos noches consecutivas, más una actividad de pago allí dan derecho por persona a un permiso para ver gorilas con descuento por cada estancia de dos noches: USD 1.050 en vez de USD 1.500. Cómpralo a través del servicio «Low season discount» del RDB con el recibo de pago del alojamiento y la actividad pagada. La tramitación tarda un día.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"Recepción queda 3 km más adentro\" lacked the article, a note-like fragment; now \"La recepción queda\"."
+    },
+    {
+     "file": "content/rwanda/es/akagera.json",
+     "path": "sections[7].paragraphs[3]",
+     "en": "Three of the four fenced **campsites** cost USD 25 per person a night: Muyumbu, on a ridge above Lake Ihema with Tanzania to the east, and Shakani, on its own lake with flush toilets and solar-heated showers, both 15 minutes inside the southern gate; and Mutumba, high in the Mutumba Hills, a two-to-three-hour drive inside the southern gate, with pit latrines and no running water. Mihindi, in the north, costs USD 50 with breakfast and is the only site that hires out bedding as well as tents. At the southern sites, a six-person 3 m × 3 m tent costs USD 30 to hire, without bedding; Mutumba hires nothing. For hotels in Kigali and the other parks, see our [where-to-stay guide](rwanda/where-to-stay-rwanda).",
+     "old": "Tres de los cuatro **campings** vallados cuestan 25 USD por persona y noche: Muyumbu, en una cresta por encima del lago Ihema con Tanzania al este, y Shakani, junto al lago del mismo nombre, con inodoros con cisterna y duchas calentadas con energía solar, están ambos a 15 minutos de la puerta sur ya dentro del parque. Mutumba está en lo alto de las colinas de Mutumba, a dos o tres horas de la puerta sur, con letrinas de pozo y sin agua corriente. Mihindi, en el norte, cuesta 50 USD con desayuno y es el único que alquila ropa de cama además de tiendas. En los campings del sur una tienda de 3 m × 3 m para seis personas cuesta 30 USD de alquiler sin ropa de cama. Mutumba no alquila nada. Para ver hoteles en Kigali y en los demás parques, consulta nuestra [guía de alojamiento](rwanda/where-to-stay-rwanda).",
+     "new": "Tres de los cuatro **campings** vallados cuestan 25 USD por persona y noche: Muyumbu, en una cresta por encima del lago Ihema con Tanzania al este, y Shakani, junto al lago del mismo nombre, con inodoros con cisterna y duchas calentadas con energía solar, ambos a 15 minutos de la puerta sur ya dentro del parque, y Mutumba, en lo alto de las colinas de Mutumba, a dos o tres horas en coche desde la puerta sur por el interior del parque, con letrinas de pozo y sin agua corriente. Mihindi, en el norte, cuesta 50 USD con desayuno y es el único que alquila ropa de cama además de tiendas. En los campings del sur una tienda de 3 m × 3 m para seis personas cuesta 30 USD de alquiler sin ropa de cama. Mutumba no alquila nada. Para ver hoteles en Kigali y en los demás parques, consulta nuestra [guía de alojamiento](rwanda/where-to-stay-rwanda).",
+     "booking": false,
+     "kind": "meaning",
+     "note": "English lists three USD 25 campsites (Muyumbu, Shakani, Mutumba) after the colon; the Spanish broke the list so Mutumba was no longer tied to the USD 25 price and the clause on Muyumbu/Shakani did not parse. Rejoined the list and restored \"drive inside the southern gate\"."
+    }
+   ]
+  },
+  "sv": {
+   "sample48317": {
+    "long_errors": 5,
+    "long_booking": 2,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 0,
+   "cross1_booking": 0,
+   "fullread_fixes": 66,
+   "fullread_booking": 12,
+   "cross2_fixes": 29,
+   "cross2_booking": 4,
+   "sample27604": {
+    "long_errors": 2,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 4
+   },
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/sv/rwanda-9-days.json",
+     "path": "sections[10].bullets[0]",
+     "en": "**Ruzizi Tented Lodge and the sunset boat**, with the park: two nights at USD 227 per person sharing in the low season, plus USD 45 per person for the boat. Akagera confirms an activity booking once it is paid, and the lodge's payment receipt with one paid activity is what RDB asks for with the low-season gorilla discount.",
+     "old": "**Ruzizi Tented Lodge och båtturen i solnedgången**, hos parken: två nätter för 227 USD per person vid två personer i tältet under lågsäsong, plus 45 USD per person för båtturen. Akagera bekräftar aktivitetsbokningen när den är betald. RDB kräver lodgens betalningskvitto och en betald aktivitet för lågsäsongsrabatten på gorillatillståndet.",
+     "new": "**Ruzizi Tented Lodge och båtturen i solnedgången**, hos parken: två nätter för 227 USD per person och natt vid två personer i tältet under lågsäsong, plus 45 USD per person för båtturen. Akagera bekräftar aktivitetsbokningen när den är betald. RDB kräver lodgens betalningskvitto och en betald aktivitet för lågsäsongsrabatten på gorillatillståndet.",
+     "booking": true,
+     "kind": "booking",
+     "note": "Per-night rate read as a two-night total: \"two nights at USD 227 per person sharing\" became \"två nätter för 227 USD per person\" (227 for both nights); added \"och natt\"."
+    },
+    {
+     "file": "content/rwanda/sv/gorilla-trekking-rwanda.json",
+     "path": "sections[0].paragraphs[1]",
+     "en": "A family meets visitors for one hour a day at most, and only one group of eight sees it. You spend that hour on the bamboo-covered slopes, often crouching close to the gorillas as they go about their daily lives. When the hour is up, the group walks back. The hour is short, so the rest of the day is built around getting you there.",
+     "old": "En familj tar emot besök i högst en timme per dag och får ses av bara en grupp på åtta personer. Du tillbringar timmen på de bambuklädda sluttningarna, ofta på huk intill gorillorna medan de gör det de brukar. När timmen är över går gruppen tillbaka. Den korta stunden med gorillorna styr hela resten av dagens färd dit.",
+     "new": "En familj tar emot besök i högst en timme per dag och får ses av bara en grupp på åtta personer. Du tillbringar timmen på de bambuklädda sluttningarna, ofta på huk intill gorillorna medan de gör det de brukar. När timmen är över går gruppen tillbaka. Timmen är kort, så resten av dagen går ut på att ta dig dit.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"The hour is short, so the rest of the day is built around getting you there\" rendered as a garbled sentence (\"the short moment steers the rest of the day's journey there\")."
+    },
+    {
+     "file": "content/rwanda/sv/gorilla-trekking-rwanda.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "A paid permit can be moved to another date for a fee of 20% of the permit price. RDB approves a change requested more than seven days ahead automatically; within seven days the change needs RDB's approval. RDB's permit transfer service is currently marked as temporarily unavailable.",
+     "old": "Ett betalt tillstånd kan flyttas till ett annat datum mot en avgift på 20 % av priset. RDB godkänner automatiskt ändringar som begärs mer än sju dagar i förväg. Inom de sju dagarna före vandringen krävs RDB:s godkännande. RDB:s tjänst för överlåtelse av tillstånd är för närvarande markerad som tillfälligt otillgänglig.",
+     "new": "Ett betalt tillstånd kan flyttas till ett annat datum mot en avgift på 20 % av priset. RDB godkänner automatiskt ändringar som begärs mer än sju dagar i förväg. Inom de sju dagarna före vandringen krävs RDB:s godkännande. RDB:s tjänst för att flytta tillstånd är för närvarande markerad som tillfälligt otillgänglig.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"permit transfer service\" (moving a permit to another date) translated as \"överlåtelse\" (handing the permit to another person), so the reader thinks date changes still work."
+    },
+    {
+     "file": "content/rwanda/sv/volcanoes-national-park.json",
+     "path": "sections[8].bullets[3]",
+     "en": "**Day 4:** heading back to Kigali. For the Musanze caves (USD 50, from age 12, about two and a half hours), RDB says visits start at 07:00 from the Park Headquarters in Musanze: that is the park office at Kinigi, in Musanze District, so report there, not in town. The caves are about 4 km west of Musanze centre and about 11 km, a quarter of an hour by road, from the park office. Then drive down to reach the city around midday. Going on to [Nyungwe](rwanda/nyungwe) instead, skip the caves and leave Kinigi at first light, about 06:00. Munazi Lodge is about 310 km away by way of Kigali and Huye: about 7 hours 30 minutes to 8 hours 30 minutes of driving, or about 10 hours 30 minutes door to door with a lunch stop in Huye. You reach it by about 16:30, with the forest stretch in daylight.",
+     "old": "**Dag 4:** åter till Kigali. Besöken i Musanzes grottor (USD 50, från 12 år, cirka två och en halv timme) börjar kl. 07.00 vid ”Park Headquarters in Musanze” enligt RDB. Det betyder parkens kontor i Kinigi i Musanzedistriktet. Anmäl dig där, inte inne i staden. Grottorna ligger ungefär 4 km väster om centrum i Musanze och cirka 11 km, en kvarts bilfärd, från parkens kontor. Kör sedan ner till staden så att du är framme vid lunchtid. Om du i stället fortsätter till [Nyungwe](rwanda/nyungwe) hoppar du över grottorna och lämnar Kinigi när det ljusnar, omkring 06.00. Munazi Lodge ligger ungefär 310 km bort via Kigali och Huye. Räkna med cirka 7 timmar och 30 minuter till 8 timmar och 30 minuter bakom ratten, eller cirka 10 timmar och 30 minuter från dörr till dörr med lunchstopp i Huye. Du är framme senast omkring 16.30 och kör genom skogen i dagsljus.",
+     "new": "**Dag 4:** åter till Kigali. Besöken i Musanzes grottor (USD 50, från 12 år, cirka två och en halv timme) börjar kl. 07.00 vid ”Park Headquarters in Musanze” enligt RDB. Det betyder parkens kontor i Kinigi i Musanzedistriktet. Anmäl dig där, inte inne i staden. Grottorna ligger ungefär 4 km väster om centrum i Musanze och cirka 11 km, en kvarts bilfärd, från parkens kontor. Kör sedan ner till Kigali så att du är framme vid lunchtid. Om du i stället fortsätter till [Nyungwe](rwanda/nyungwe) hoppar du över grottorna och lämnar Kinigi när det ljusnar, omkring 06.00. Munazi Lodge ligger ungefär 310 km bort via Kigali och Huye. Räkna med cirka 7 timmar och 30 minuter till 8 timmar och 30 minuter bakom ratten, eller cirka 10 timmar och 30 minuter från dörr till dörr med lunchstopp i Huye. Du är framme senast omkring 16.30 och kör genom skogen i dagsljus.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"drive down to reach the city\" (Kigali) became \"ner till staden\", which right after \"inte inne i staden\" reads as Musanze town; destination made explicit."
+    },
+    {
+     "file": "content/rwanda/sv/rwanda-9-days.json",
+     "path": "faqs[2].a",
+     "en": "Because Lake Kivu's shore is the border with the DR Congo, where the UK, Canada and Germany all advise caution or worse; day seven gives each government's wording. Day seven takes the inland road through Huye instead.",
+     "old": "Kivusjöns strand ligger vid gränsen till Kongo-Kinshasa, och Storbritannien, Kanada och Tyskland uppmanar alla till minst försiktighet där. Dag sju återger varje lands formulering. Den dagen går rutten i stället genom inlandet via Huye.",
+     "new": "Kivusjöns strand ligger vid gränsen till Kongo-Kinshasa, och Storbritannien, Kanada och Tyskland uppmanar alla åtminstone till försiktighet där. Dag sju återger varje lands formulering. Den dagen går rutten i stället genom inlandet via Huye.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"advise caution or worse\" became \"uppmanar till minst försiktighet\", readable as \"the least caution\"; reworded to \"åtminstone till försiktighet\"."
+    }
+   ],
+   "sample27604_errors": [
+    {
+     "file": "content/rwanda/sv/festivals-and-events-rwanda.json",
+     "path": "sections[4].paragraphs[2]",
+     "en": "The Kigali International Peace Marathon is in June: in 2027, a 10 km Run for Peace without timing on Saturday 12 June, and the full and half marathons on Sunday 13 June, over a 21.1 km lap run twice for the full distance and once for the half. Registration opens in January 2027; in 2026 foreign runners paid USD 100 (EUR 90) for any of the races, and citizens of East African Community countries USD 80 (EUR 70).",
+     "old": "Kigali International Peace Marathon går i juni. År 2027 hålls Run for Peace på 10 km utan tidtagning lördag 12 juni och maraton och halvmaraton söndag 13 juni. Varvet är 21,1 km och springs två gånger för helmaraton och en gång för halvmaraton. Anmälan öppnar i januari 2027. År 2026 betalade utländska löpare USD 100 (EUR 90) för valfritt lopp, medan medborgare i de östafrikanska gemenskapsländerna betalade USD 80 (EUR 70).",
+     "new": "Kigali International Peace Marathon går i juni. År 2027 hålls Run for Peace på 10 km utan tidtagning lördag 12 juni och maraton och halvmaraton söndag 13 juni. Varvet är 21,1 km och springs två gånger för helmaraton och en gång för halvmaraton. Anmälan öppnar i januari 2027. År 2026 betalade utländska löpare USD 100 (EUR 90) för valfritt lopp, medan medborgare i Östafrikanska gemenskapens medlemsländer betalade USD 80 (EUR 70).",
+     "booking": false,
+     "kind": "name",
+     "note": "'East African Community countries' rendered as 'de östafrikanska gemenskapsländerna'; elsewhere sv uses Östafrikanska gemenskapen"
+    },
+    {
+     "file": "content/rwanda/sv/volcanoes-national-park.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "Dian Fossey founded the Karisoke Research Centre in 1967 in the saddle between Karisimbi and Bisoke, at about 3,000 metres, and named it after the two volcanoes. She was murdered at the camp in December 1985. The camp was abandoned during the unrest of the 1990s and all that remains is the graveyard she made for her gorillas: Fossey lies next to Digit, her favourite, and about 20 other gorillas killed by poachers or lost for other reasons. Her life is portrayed in the 1988 film Gorillas in the Mist.",
+     "old": "Dian Fossey grundade Karisoke Research Centre 1967 på cirka 3 000 meters höjd i sadeln mellan Karisimbi och Bisoke och döpte centret efter de två vulkanerna. Hon mördades i lägret i december 1985. Lägret övergavs under oroligheterna på 1990-talet. Allt som återstår är begravningsplatsen hon anlade åt gorillorna, där Fossey ligger bredvid Digit, hennes favorit, och cirka 20 andra gorillor som dödades av tjuvjägare eller dog av andra orsaker. Hennes liv skildras i filmen De dimhöljda bergens gorillor från 1988.",
+     "new": "Dian Fossey grundade Karisoke Research Centre 1967 på cirka 3 000 meters höjd i sadeln mellan Karisimbi och Bisoke och döpte centret efter de två vulkanerna. Hon mördades i lägret i december 1985. Lägret övergavs under oroligheterna på 1990-talet. Allt som återstår är begravningsplatsen hon anlade åt gorillorna, där Fossey ligger bredvid Digit, hennes favorit, och cirka 20 andra gorillor som dödades av tjuvjägare eller dog av andra orsaker. Hennes liv skildras i filmen Gorillorna i dimman från 1988.",
+     "booking": false,
+     "kind": "name",
+     "note": "Film 'Gorillas in the Mist' given an invented Swedish title; Swedish release title is 'Gorillorna i dimman' (also fixed in sources[8].supports)"
+    }
+   ]
+  },
+  "nl": {
+   "sample48317": {
+    "long_errors": 1,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 5
+   },
+   "cross1_fixes": 5,
+   "cross1_booking": 2,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 24,
+   "cross2_booking": 15,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/nl/food-rwanda.json",
+     "path": "sections[4].paragraphs[1]",
+     "en": "Musanze, the town below the volcanoes, is Rwanda's potato country: the fertile volcanic soil grows the 'Kinigi' variety, named after the village at the park gate, and it ends up as chips in the town's restaurants and bars or boiled with vegetables as imvange, a popular village dish and a filling plate after a morning on the gorilla trail.",
+     "old": "Musanze, de stad onder de vulkanen, is Rwandas aardappelstreek. In de vruchtbare vulkaangrond groeit het ras ‘Kinigi’, genoemd naar het dorp bij de parkpoort. In de restaurants en bars van de stad krijg je het als friet of met groenten gekookt als imvange. Dat is een populair dorpsgerecht en een stevige maaltijd na een ochtend op de gorillatocht.",
+     "new": "Musanze, de stad onder de vulkanen, is Rwanda’s aardappelstreek. In de vruchtbare vulkaangrond groeit het ras ‘Kinigi’, genoemd naar het dorp bij de parkpoort. In de restaurants en bars van de stad krijg je het als friet of met groenten gekookt als imvange. Dat is een populair dorpsgerecht en een stevige maaltijd na een ochtend op de gorillatocht.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "Dutch genitive of a name ending in -a needs an apostrophe: 'Rwandas' -> 'Rwanda’s'. Same misspelling (and 'Kigalis' -> 'Kigali’s') fixed in 5 other strings of food-rwanda.json and kigali.json."
+    }
+   ],
+   "sample27604": {
+    "long_errors": 3,
+    "long_booking": 1,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "sample27604_errors": [
+    {
+     "file": "content/rwanda/nl/entry-rwanda.json",
+     "path": "description",
+     "en": "Which passports get Rwanda's free 30-day visa, what other passports pay at Kigali airport, the East Africa Tourist Visa, the Ebola rule and the plastic-bag ban.",
+     "old": "Met welke paspoorten krijg je 30 dagen gratis, wat kost het in Kigali en wat geldt voor het Oost-Afrika-visum, ebola en plastic tassen?",
+     "new": "Welke paspoorten een gratis visum van 30 dagen krijgen, wat andere paspoorten op de luchthaven van Kigali betalen, het Oost-Afrika-visum, ebola en plastic tassen.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'30 dagen gratis' lost 'visa'; 'wat kost het in Kigali' lost 'other passports' and 'at the airport'"
+    },
+    {
+     "file": "content/rwanda/nl/kigali.json",
+     "path": "food[1].description",
+     "en": "Cassava leaves pounded to a deep-green paste and simmered in groundnut sauce, the dish most Rwandans would name as their own.",
+     "old": "Cassavebladeren, fijngestampt tot een donkergroene pasta en gestoofd in pindasaus. Dit gerecht noemen veel Rwandezen als hun eigen gerecht.",
+     "new": "Cassavebladeren, fijngestampt tot een donkergroene pasta en gestoofd in pindasaus. De meeste Rwandezen zouden dit hun eigen gerecht noemen.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'most Rwandans' rendered as 'veel Rwandezen' (many)"
+    },
+    {
+     "file": "content/rwanda/nl/akagera.json",
+     "path": "faqs[4].a",
+     "en": "The park names November to April as the best time to visit, and in the rains a 4x4 is recommended. The park is open daily, 06:00–18:00.",
+     "old": "Het park noemt november tot april als beste periode. Bij regen wordt een 4x4 aangeraden. Het park is dagelijks open van 06.00 tot 18.00 uur.",
+     "new": "Het park noemt november tot april als beste periode. In het regenseizoen wordt een 4x4 aangeraden. Het park is dagelijks open van 06.00 tot 18.00 uur.",
+     "booking": true,
+     "kind": "condition",
+     "note": "'in the rains' (rainy season) rendered as 'bij regen' (when it rains): 4x4 recommendation condition narrowed; same fix applied to akagera season via grep"
+    }
+   ]
+  },
+  "da": {
+   "sample48317": {
+    "long_errors": 3,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 3
+   },
+   "cross1_fixes": 14,
+   "cross1_booking": 4,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 15,
+   "cross2_booking": 4,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/da/transport-rwanda.json",
+     "path": "answer",
+     "en": "For the parks, hire a driver-guide with a 4x4 from a licensed operator, at about **USD 350 a day** (Visit Rwanda's 2024 package prices). Self-drive costs less, from USD 60 a day for a RAV4 at Rwanda Car Rental in Kigali, but needs an International Driving Permit and daylight driving. Ritco runs buses from Kigali's Nyabugogo station to Musanze (**RWF 3,821**), and Ritco and Horizon Express to Huye (RWF 5,068); buses stop at the towns, so inside the parks you need your own vehicle. From the airport, a taxi from the airport ranks costs about **RWF 9,200** on RURA's 2019 tariff for the 12 km into the centre, or book a transfer for about USD 60 per vehicle (Visit Rwanda's 2024 package price).",
+     "old": "Til parkerne kan du hyre en chaufførguide med 4x4 hos en godkendt arrangør til omkring **350 USD om dagen** (Visit Rwandas pakkepriser for 2024). Kør selv er billigere, fra 60 USD om dagen for en RAV4 hos Rwanda Car Rental i Kigali, men kræver et internationalt kørekort og kørsel i dagslys. Ritco har busser fra Kigalis Nyabugogo-station til Musanze (**3.821 RWF**), og Ritco og Horizon Express kører til Huye (5.068 RWF). Busserne stopper i byerne, så i parkerne skal du have dit eget køretøj. Fra lufthavnens taxiholdepladser koster en taxi for de 12 km til centrum cirka **9.200 RWF** efter RURA’s takst fra 2019. Eller book en transfer for cirka 60 USD pr. køretøj (Visit Rwandas pakkepris for 2024).",
+     "new": "Til parkerne kan du hyre en chaufførguide med 4x4 hos en godkendt arrangør til omkring **350 USD om dagen** (Visit Rwandas pakkepriser for 2024). Det er billigere at køre selv, fra 60 USD om dagen for en RAV4 hos Rwanda Car Rental i Kigali, men kræver et internationalt kørekort og kørsel i dagslys. Ritco har busser fra Kigalis Nyabugogo-station til Musanze (**3.821 RWF**), og Ritco og Horizon Express kører til Huye (5.068 RWF). Busserne stopper i byerne, så i parkerne skal du have dit eget køretøj. Fra lufthavnens taxiholdepladser koster en taxi for de 12 km til centrum cirka **9.200 RWF** efter RURA’s takst fra 2019. Eller book en transfer for cirka 60 USD pr. køretøj (Visit Rwandas pakkepris for 2024).",
+     "booking": false,
+     "kind": "grammar",
+     "note": "'Self-drive costs less' rendered as an imperative used as subject ('Kor selv er billigere'); not publishable Danish"
+    },
+    {
+     "file": "content/rwanda/da/best-time-rwanda.json",
+     "path": "description",
+     "en": "Rain and temperatures month by month for Kigali and Musanze, gorilla treks in the rains, the November–May permit discount and the dates that change a trip.",
+     "old": "Regn og temperaturer måned for måned i Kigali og Musanze, gorillavandring i regn, rabat på tilladelsen november til maj og datoer for din rejse.",
+     "new": "Regn og temperaturer måned for måned i Kigali og Musanze, gorillavandring i regn, rabat på tilladelsen november til maj og datoer, der kan ændre din rejse.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'the dates that change a trip' became 'dates for your trip'; the point (dates such as Umuganda/Kwibuka that alter plans) was lost"
+    },
+    {
+     "file": "content/rwanda/da/volcanoes-national-park.json",
+     "path": "sections[8].bullets[3]",
+     "en": "**Day 4:** heading back to Kigali. For the Musanze caves (USD 50, from age 12, about two and a half hours), RDB says visits start at 07:00 from the Park Headquarters in Musanze: that is the park office at Kinigi, in Musanze District, so report there, not in town. The caves are about 4 km west of Musanze centre and about 11 km, a quarter of an hour by road, from the park office. Then drive down to reach the city around midday. Going on to [Nyungwe](rwanda/nyungwe) instead, skip the caves and leave Kinigi at first light, about 06:00. Munazi Lodge is about 310 km away by way of Kigali and Huye: about 7 hours 30 minutes to 8 hours 30 minutes of driving, or about 10 hours 30 minutes door to door with a lunch stop in Huye. You reach it by about 16:30, with the forest stretch in daylight.",
+     "old": "**Dag 4:** tilbage til Kigali. Besøgene i Musanzes grotter (USD 50, fra 12 år, cirka to en halv time) starter ifølge RDB kl. 07.00 ved »Park Headquarters in Musanze«. Det er parkens kontor i Kinigi i Musanze-distriktet. Mød dér og ikke i byen. Grotterne ligger cirka 4 km vest for centrum af Musanze og cirka 11 km, et kvarters kørsel, fra parkens kontor. Kør derefter ned til byen, så du er fremme omkring middag. Kører du i stedet videre til [Nyungwe](rwanda/nyungwe), skal du springe grotterne over og forlade Kinigi ved daggry, omkring 06.00. Munazi Lodge ligger cirka 310 km væk via Kigali og Huye: omkring 7 timer og 30 minutter til 8 timer og 30 minutters kørsel, eller cirka 10 timer og 30 minutter fra dør til dør med frokoststop i Huye. Du når frem senest omkring 16.30 og kører gennem skoven i dagslys.",
+     "new": "**Dag 4:** tilbage til Kigali. Besøgene i Musanzes grotter (USD 50, fra 12 år, cirka to en halv time) starter ifølge RDB kl. 07.00 ved »Park Headquarters in Musanze«. Det er parkens kontor i Kinigi i Musanze-distriktet. Mød dér og ikke i byen. Grotterne ligger cirka 4 km vest for centrum af Musanze og cirka 11 km, et kvarters kørsel, fra parkens kontor. Kør derefter ned til Kigali, så du er fremme omkring middag. Kører du i stedet videre til [Nyungwe](rwanda/nyungwe), skal du springe grotterne over og forlade Kinigi ved daggry, omkring 06.00. Munazi Lodge ligger cirka 310 km væk via Kigali og Huye: omkring 7 timer og 30 minutter til 8 timer og 30 minutters kørsel, eller cirka 10 timer og 30 minutter fra dør til dør med frokoststop i Huye. Du når frem senest omkring 16.30 og kører gennem skoven i dagslys.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'drive down to reach the city' (Kigali) rendered as 'ned til byen' right after 'byen' meant Musanze town; destination ambiguous, now 'Kigali'"
+    }
+   ]
+  },
+  "no": {
+   "sample48317": {
+    "long_errors": 3,
+    "long_booking": 1,
+    "short_errors": 0,
+    "other_fixes_from_grep": 4
+   },
+   "cross1_fixes": 2,
+   "cross1_booking": 1,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 34,
+   "cross2_booking": 6,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/no/best-time-rwanda.json",
+     "path": "sections[4].paragraphs[2]",
+     "en": "From June to September the park's lodge and guesthouses accept no provisional reservations; in other months a provisional booking is held for 14 days. In every season a 25% deposit confirms a room and the balance is due 45 days before arrival; cancelling costs 25% more than 45 days ahead, 50% at 30 to 45 days and 100% inside 30 days or for a no-show.",
+     "old": "Fra juni til september tar parkens lodge og gjestehus ikke imot foreløpige reservasjoner. Andre måneder holdes en foreløpig bestilling i 14 dager. Til alle årstider bekrefter et depositum på 25 % rommet, og restbeløpet må betales 45 dager før ankomst. Avbestilling koster 25 % mer enn 45 dager i forveien, 50 % fra 30 til 45 dager og 100 % mindre enn 30 dager før ankomst eller ved uteblivelse.",
+     "new": "Fra juni til september tar parkens lodge og gjestehus ikke imot foreløpige reservasjoner. Andre måneder holdes en foreløpig bestilling i 14 dager. Til alle årstider bekrefter et depositum på 25 % rommet, og restbeløpet må betales 45 dager før ankomst. Avbestiller du mer enn 45 dager i forveien, koster det 25 %, fra 30 til 45 dager i forveien 50 % og mindre enn 30 dager før ankomst eller ved uteblivelse 100 %.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"cancelling costs 25% more than 45 days ahead\" rendered word for word as \"Avbestilling koster 25 % mer enn 45 dager i forveien\", which parses first as \"costs 25% more\"; facts were present, reordered so the window and fee are unambiguous. Same pattern fixed in 3 more strings."
+    },
+    {
+     "file": "content/rwanda/no/volcanoes-national-park.json",
+     "path": "sections[8].bullets[3]",
+     "en": "**Day 4:** heading back to Kigali. For the Musanze caves (USD 50, from age 12, about two and a half hours), RDB says visits start at 07:00 from the Park Headquarters in Musanze: that is the park office at Kinigi, in Musanze District, so report there, not in town. The caves are about 4 km west of Musanze centre and about 11 km, a quarter of an hour by road, from the park office. Then drive down to reach the city around midday. Going on to [Nyungwe](rwanda/nyungwe) instead, skip the caves and leave Kinigi at first light, about 06:00. Munazi Lodge is about 310 km away by way of Kigali and Huye: about 7 hours 30 minutes to 8 hours 30 minutes of driving, or about 10 hours 30 minutes door to door with a lunch stop in Huye. You reach it by about 16:30, with the forest stretch in daylight.",
+     "old": "**Dag 4:** Tilbake til Kigali. For Musanze-grottene (USD 50, fra 12 år, omtrent to og en halv time) oppgir RDB at besøket starter kl. 07.00 ved parkens hovedkontor i Musanze. Det er parkontoret i Kinigi, i Musanze-distriktet, så møt opp der og ikke i byen. Grottene ligger omtrent 4 km vest for sentrum av Musanze og ca. 11 km fra parkontoret, et kvarters kjøring. Kjør deretter ned til byen for å komme frem rundt middagstid. Hvis du fortsetter til [Nyungwe](rwanda/nyungwe), hopper du over grottene og drar fra Kinigi ved daggry, rundt kl. 06.00. Munazi Lodge ligger omtrent 310 km unna via Kigali og Huye. Beregn omtrent 7 timer og 30 minutter til 8 timer og 30 minutter bak rattet, eller rundt 10 timer og 30 minutter fra dør til dør med lunsjstopp i Huye. Du kommer frem senest rundt kl. 16.30 og kjører gjennom skogen i dagslys.",
+     "new": "**Dag 4:** Tilbake til Kigali. For Musanze-grottene (USD 50, fra 12 år, omtrent to og en halv time) oppgir RDB at besøket starter kl. 07.00 ved parkens hovedkontor i Musanze. Det er parkkontoret i Kinigi, i Musanze-distriktet, så møt opp der og ikke i byen. Grottene ligger omtrent 4 km vest for sentrum av Musanze og ca. 11 km fra parkkontoret, et kvarters kjøring. Kjør deretter ned til Kigali, dit du kommer rundt midt på dagen. Hvis du fortsetter til [Nyungwe](rwanda/nyungwe), hopper du over grottene og drar fra Kinigi ved daggry, rundt kl. 06.00. Munazi Lodge ligger omtrent 310 km unna via Kigali og Huye. Beregn omtrent 7 timer og 30 minutter til 8 timer og 30 minutter bak rattet, eller rundt 10 timer og 30 minutter fra dør til dør med lunsjstopp i Huye. Du kommer frem senest rundt kl. 16.30 og kjører gjennom skogen i dagslys.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"Then drive down to reach the city around midday\": \"the city\" (Kigali) became \"byen\", which after \"ikke i byen\" reads as Musanze town, and \"midday\" became \"middagstid\" (Norwegian dinner time, late afternoon). Also typo parkontoret -> parkkontoret."
+    },
+    {
+     "file": "content/rwanda/no/where-to-stay-rwanda.json",
+     "path": "faqs[0].a",
+     "en": "Kinigi, if the budget allows: the lodges are minutes from the 07:00 briefing at the park office. Musanze, 13 km away, has cheaper hotels (a standard double at La Palme Hotel costs USD 90), restaurants and ATMs, and a start around 06:30. From either base you need a vehicle after the briefing to reach the trailhead, so with a driver-guide Musanze is a straight saving; on your own, budget for a car and driver for the day wherever you sleep.",
+     "old": "Kinigi hvis budsjettet tillater det. Lodgene ligger noen minutter fra orienteringen på parkkontoret kl. 07:00. Musanze, 13 km unna, har billigere hoteller (et standard dobbeltrom på La Palme Hotel koster 90 USD), restauranter og minibanker. Du drar derfra rundt kl. 06:30. Fra begge steder trenger du et kjøretøy etter orienteringen for å komme til starten på stien. Med sjåførguide sparer du derfor hele prisforskjellen i Musanze. Reiser du selv, må du sette av penger til bil og sjåfør for dagen der du sover.",
+     "new": "Kinigi hvis budsjettet tillater det. Lodgene ligger noen minutter fra orienteringen på parkkontoret kl. 07:00. Musanze, 13 km unna, har billigere hoteller (et standard dobbeltrom på La Palme Hotel koster 90 USD), restauranter og minibanker. Du drar derfra rundt kl. 06:30. Fra begge steder trenger du et kjøretøy etter orienteringen for å komme til starten på stien. Med sjåførguide sparer du derfor hele prisforskjellen i Musanze. Reiser du selv, må du sette av penger til bil og sjåfør for dagen, uansett hvor du sover.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"budget for a car and driver for the day wherever you sleep\" became \"der du sover\" (where you sleep), losing \"regardless of base\"."
+    }
+   ]
+  },
+  "fi": {
+   "sample48317": {
+    "long_errors": 4,
+    "long_booking": 1,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 4,
+   "cross1_booking": 3,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 12,
+   "cross2_booking": 5,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/fi/volcanoes-national-park.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "Dian Fossey founded the Karisoke Research Centre in 1967 in the saddle between Karisimbi and Bisoke, at about 3,000 metres, and named it after the two volcanoes. She was murdered at the camp in December 1985. The camp was abandoned during the unrest of the 1990s and all that remains is the graveyard she made for her gorillas: Fossey lies next to Digit, her favourite, and about 20 other gorillas killed by poachers or lost for other reasons. Her life is portrayed in the 1988 film Gorillas in the Mist.",
+     "old": "Dian Fossey perusti Karisoken tutkimuskeskuksen vuonna 1967 Karisimbin ja Bisoken väliseen satulaan noin 3 000 metriin ja nimesi sen kahden tulivuoren mukaan. Hänet murhattiin leirissä joulukuussa 1985. Leiri hylättiin 1990-luvun levottomuuksien aikana. Jäljellä on vain Fosseyn gorilloille perustama hautausmaa. Fossey lepää suosikkinsa Digitin ja noin 20 muun salametsästäjien tappaman tai muista syistä kuolleen gorillan vieressä. Hänen elämästään kertoo vuoden 1988 elokuva Gorillas in the Mist (Sademetsän gorillat).",
+     "new": "Dian Fossey perusti Karisoken tutkimuskeskuksen vuonna 1967 Karisimbin ja Bisoken väliseen satulaan noin 3 000 metriin ja nimesi sen kahden tulivuoren mukaan. Hänet murhattiin leirissä joulukuussa 1985. Leiri hylättiin 1990-luvun levottomuuksien aikana. Jäljellä on vain Fosseyn gorilloille perustama hautausmaa. Fossey lepää suosikkinsa Digitin ja noin 20 muun salametsästäjien tappaman tai muista syistä kuolleen gorillan vieressä. Hänen elämästään kertoo vuoden 1988 elokuva Gorillas in the Mist (suomeksi Gorillat sumussa).",
+     "booking": false,
+     "kind": "name",
+     "note": "Finnish title of the film Gorillas in the Mist given as \"Sademetsän gorillat\"; the Finnish release title is \"Gorillat sumussa\"."
+    },
+    {
+     "file": "content/rwanda/fi/where-to-stay-rwanda.json",
+     "path": "sections[2].paragraphs[3]",
+     "en": "**Musanze town** stands at 1,850 m, 13 km from the Kinigi headquarters, and is the cheaper base, with restaurants, markets and ATMs. **La Palme Hotel**, a three-star hotel in the town, is the budget pick: it lists a standard double at USD 90 and an executive suite double at USD 120. **Hotel Muhabura**, built of volcanic stone in 1954-1956 and an early Musanze hotel, keeps room 12 as the Dian Fossey room, where she stayed when she came down from her research camp; no rate is published. **Five Volcanoes Boutique Hotel**, on the main road towards Kinigi, charges about USD 850 a night for two, full board, in the high seasons (1 January to 28 February, 1 June to 30 September, 16 to 31 December) and USD 600 in the low seasons (1 March to 31 May, 1 October to 15 December), on African Spice Safaris' 2026 rate table.",
+     "old": "**Musanzen kaupunki** on 1 850 metrin korkeudessa, 13 km:n päässä Kinigin päätoimistosta. Se on edullisempi tukikohta, jossa on ravintoloita, markkinoita ja pankkiautomaatteja. Kaupungin kolmen tähden **La Palme Hotel** on budjettivalinta: tavallinen kahden hengen huone maksaa 90 USD ja executive-sviitti kahdelle 120 USD. **Hotel Muhabura**, joka rakennettiin vulkaanisesta kivestä 1954–1956, oli Musanzen ensimmäisiä hotelleja. Huone 12 on säilytetty Dian Fosseyn huoneena. Hän yöpyi siellä tullessaan alas tutkimusleiriltään. Hintaa ei julkaista. Kinigiin johtavan päätien **Five Volcanoes Boutique Hotel** maksaa African Spice Safarisin vuoden 2026 hintataulukon mukaan noin 850 USD yöltä kahdelle täysihoidolla vilkkaina kausina (1. tammikuuta – 28. helmikuuta, 1. kesäkuuta – 30. syyskuuta ja 16.–31. joulukuuta) ja 600 USD hiljaisina kausina (1. maaliskuuta – 31. toukokuuta ja 1. lokakuuta – 15. joulukuuta).",
+     "new": "**Musanzen kaupunki** on 1 850 metrin korkeudessa, 13 km:n päässä Kinigin päätoimistosta. Se on edullisempi tukikohta, jossa on ravintoloita, markkinoita ja pankkiautomaatteja. Kaupungin kolmen tähden **La Palme Hotel** on budjettivalinta: tavallinen kahden hengen huone maksaa 90 USD ja executive-sviitti kahdelle 120 USD. **Hotel Muhabura**, joka rakennettiin vulkaanisesta kivestä 1954–1956, oli Musanzen ensimmäisiä hotelleja. Huone 12 on säilytetty Dian Fosseyn huoneena. Hän yöpyi siellä tullessaan alas tutkimusleiriltään. Hintaa ei julkaista. Kinigiin johtavan päätien varrella oleva **Five Volcanoes Boutique Hotel** maksaa African Spice Safarisin vuoden 2026 hintataulukon mukaan noin 850 USD yöltä kahdelle täysihoidolla vilkkaina kausina (1. tammikuuta – 28. helmikuuta, 1. kesäkuuta – 30. syyskuuta ja 16.–31. joulukuuta) ja 600 USD hiljaisina kausina (1. maaliskuuta – 31. toukokuuta ja 1. lokakuuta – 15. joulukuuta).",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"on the main road towards Kinigi\" rendered as a bare genitive (\"the main road's Five Volcanoes\"); added \"varrella oleva\"."
+    },
+    {
+     "file": "content/rwanda/fi/gorilla-trekking-rwanda.json",
+     "path": "sections[4].paragraphs[0]",
+     "en": "Every trek starts at the RDB visitor centre at Kinigi, the park headquarters, where you report at **07:00** for registration and a briefing on the rules. Visit Rwanda's sample trek day has groups at the head office between 06:30 and 07:00. Guides assign each group of eight to a family on the spot, taking fitness into account, so say clearly if you want a shorter walk or are happy to go high.",
+     "old": "Jokainen vaellus alkaa RDB:n vierailukeskuksesta puiston päätoimistolta Kinigissä. Ilmoittaudu kello **07.00**, jolloin kuulet myös vaelluksen säännöt. Visit Rwandan esimerkkipäivässä ryhmät ovat päätoimistolla kello 06.30–07.00. Oppaat määräävät paikan päällä kullekin kahdeksan hengen ryhmälle gorillaperheen kunnon perusteella. Kerro selvästi, haluatko lyhyemmän kävelyn vai nousetko mielelläsi korkealle.",
+     "new": "Jokainen vaellus alkaa RDB:n vierailukeskuksesta puiston päätoimistolta Kinigissä. Ilmoittaudu kello **07.00**, jolloin kuulet myös vaelluksen säännöt. Visit Rwandan esimerkkipäivässä ryhmät ovat päätoimistolla kello 06.30–07.00. Oppaat määräävät paikan päällä kullekin kahdeksan hengen ryhmälle gorillaperheen ja ottavat huomioon osallistujien kunnon. Kerro selvästi, haluatko lyhyemmän kävelyn vai nousetko mielelläsi korkealle.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"taking fitness into account\" attached to the gorilla family (\"on the basis of the gorilla family's fitness\"); now the participants' fitness."
+    },
+    {
+     "file": "content/rwanda/fi/gorilla-trekking-rwanda.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "A paid permit can be moved to another date for a fee of 20% of the permit price. RDB approves a change requested more than seven days ahead automatically; within seven days the change needs RDB's approval. RDB's permit transfer service is currently marked as temporarily unavailable.",
+     "old": "Maksetun luvan voi siirtää toiselle päivälle maksamalla 20 % luvan hinnasta. Jos pyydät muutosta yli seitsemän päivää etukäteen, RDB hyväksyy sen automaattisesti. Kun aikaa on enintään seitsemän päivää, muutokselle tarvitaan RDB:n hyväksyntä. RDB:n palvelu luvan siirtämiseksi toiselle henkilölle on merkitty väliaikaisesti poissa käytöstä.",
+     "new": "Maksetun luvan voi siirtää toiselle päivälle maksamalla 20 % luvan hinnasta. Jos pyydät muutosta yli seitsemän päivää etukäteen, RDB hyväksyy sen automaattisesti. Kun aikaa on enintään seitsemän päivää, muutokselle tarvitaan RDB:n hyväksyntä. RDB:n luvansiirtopalvelu on tällä hetkellä merkitty väliaikaisesti poissa käytöstä.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"RDB's permit transfer service is temporarily unavailable\" narrowed to \"transfer to another person\", so the reader could assume date changes still work online; made neutral as in the English (source label also neutralised)."
+    }
+   ]
+  },
+  "pl": {
+   "sample48317": {
+    "long_errors": 5,
+    "long_booking": 2,
+    "short_errors": 0,
+    "other_fixes_from_grep": 6
+   },
+   "cross1_fixes": 0,
+   "cross1_booking": 0,
+   "fullread_fixes": 126,
+   "fullread_booking": 23,
+   "cross2_fixes": 77,
+   "cross2_booking": 7,
+   "sample27604": {
+    "long_errors": 0,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 0
+   },
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/pl/volcanoes-national-park.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "Dian Fossey founded the Karisoke Research Centre in 1967 in the saddle between Karisimbi and Bisoke, at about 3,000 metres, and named it after the two volcanoes. She was murdered at the camp in December 1985. The camp was abandoned during the unrest of the 1990s and all that remains is the graveyard she made for her gorillas: Fossey lies next to Digit, her favourite, and about 20 other gorillas killed by poachers or lost for other reasons. Her life is portrayed in the 1988 film Gorillas in the Mist.",
+     "old": "Dian Fossey założyła ośrodek badawczy Karisoke w 1967 r. w przełęczy między Karisimbi a Bisoke, na wysokości około 3 000 metrów. Nazwa pochodzi od obu wulkanów. Fossey zamordowano w obozie w grudniu 1985 r. Obóz opuszczono podczas niepokojów w latach 1990. Został tylko cmentarz, który założyła dla swoich goryli. Fossey spoczywa obok swojego ulubieńca Digita i około 20 innych goryli zabitych przez kłusowników lub zmarłych z innych powodów. Jej życie przedstawia film „Goryle we mgle” z 1988 r.",
+     "new": "Dian Fossey założyła ośrodek badawczy Karisoke w 1967 r. na przełęczy między Karisimbi a Bisoke, na wysokości około 3 000 metrów. Nazwa pochodzi od obu wulkanów. Fossey zamordowano w obozie w grudniu 1985 r. Obóz opuszczono podczas niepokojów w latach 90. XX wieku. Został tylko cmentarz, który założyła dla swoich goryli. Fossey spoczywa obok swojego ulubieńca Digita i około 20 innych goryli zabitych przez kłusowników lub zmarłych z innych powodów. Jej życie przedstawia film „Goryle we mgle” z 1988 r.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "\"in the 1990s\" rendered as \"w latach 1990\" (not Polish; = w latach 90. XX wieku); also \"w przełęczy\" for \"in the saddle\" (na przełęczy)."
+    },
+    {
+     "file": "content/rwanda/pl/gorilla-trekking-rwanda.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "A paid permit can be moved to another date for a fee of 20% of the permit price. RDB approves a change requested more than seven days ahead automatically; within seven days the change needs RDB's approval. RDB's permit transfer service is currently marked as temporarily unavailable.",
+     "old": "Opłacone zezwolenie można przenieść na inny dzień za 20% jego ceny. RDB automatycznie zatwierdza zmianę zgłoszoną ponad siedem dni przed trekkingiem. Na siedem dni lub mniej przed nim trzeba uzyskać zgodę RDB. Usługa przeniesienia zezwolenia na inną osobę jest obecnie oznaczona jako tymczasowo niedostępna.",
+     "new": "Opłacone zezwolenie można przenieść na inny dzień za 20% jego ceny. RDB automatycznie zatwierdza zmianę zgłoszoną ponad siedem dni przed trekkingiem. Na siedem dni lub mniej przed nim trzeba uzyskać zgodę RDB. Usługa RDB do przenoszenia zezwoleń jest obecnie oznaczona jako tymczasowo niedostępna.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"RDB's permit transfer service\" (the date-change service just described) was read as transfer of the permit to another person, implying date changes still work online."
+    },
+    {
+     "file": "content/rwanda/pl/volcanoes-national-park.json",
+     "path": "sections[8].bullets[3]",
+     "en": "**Day 4:** heading back to Kigali. For the Musanze caves (USD 50, from age 12, about two and a half hours), RDB says visits start at 07:00 from the Park Headquarters in Musanze: that is the park office at Kinigi, in Musanze District, so report there, not in town. The caves are about 4 km west of Musanze centre and about 11 km, a quarter of an hour by road, from the park office. Then drive down to reach the city around midday. Going on to [Nyungwe](rwanda/nyungwe) instead, skip the caves and leave Kinigi at first light, about 06:00. Munazi Lodge is about 310 km away by way of Kigali and Huye: about 7 hours 30 minutes to 8 hours 30 minutes of driving, or about 10 hours 30 minutes door to door with a lunch stop in Huye. You reach it by about 16:30, with the forest stretch in daylight.",
+     "old": "**Dzień 4:** Powrót do Kigali. Według RDB zwiedzanie jaskiń Musanze (50 USD, od 12 lat, około dwóch i pół godziny) zaczyna się o 07.00 w siedzibie parku w Musanze. Chodzi o biuro parku w Kinigi w dystrykcie Musanze, więc zgłoś się tam, a nie w mieście. Jaskinie leżą około 4 km na zachód od centrum Musanze i około 11 km, czyli kwadrans jazdy, od biura parku. Potem jedź do miasta, by dotrzeć około południa. Jeśli zamiast tego jedziesz dalej do [Nyungwe](rwanda/nyungwe), pomiń jaskinie i wyjedź z Kinigi o świcie, około 06.00. Do Munazi Lodge jest około 310 km przez Kigali i Huye. Sama jazda zajmuje od około 7 godzin i 30 minut do 8 godzin i 30 minut, a z obiadem w Huye łącznie około 10 godzin i 30 minut. Dotrzesz najpóźniej około 16.30 i przejedziesz odcinek leśny za dnia.",
+     "new": "**Dzień 4:** Powrót do Kigali. Według RDB zwiedzanie jaskiń Musanze (50 USD, od 12 lat, około dwóch i pół godziny) zaczyna się o 07.00 w siedzibie parku w Musanze. Chodzi o biuro parku w Kinigi w dystrykcie Musanze, więc zgłoś się tam, a nie w mieście. Jaskinie leżą około 4 km na zachód od centrum Musanze i około 11 km, czyli kwadrans jazdy, od biura parku. Potem zjedź do Kigali, gdzie dotrzesz około południa. Jeśli zamiast tego jedziesz dalej do [Nyungwe](rwanda/nyungwe), pomiń jaskinie i wyjedź z Kinigi o świcie, około 06.00. Do Munazi Lodge jest około 310 km przez Kigali i Huye. Sama jazda zajmuje od około 7 godzin i 30 minut do 8 godzin i 30 minut, a z obiadem w Huye łącznie około 10 godzin i 30 minut. Dotrzesz najpóźniej około 16.30 i przejedziesz odcinek leśny za dnia.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"drive down to reach the city around midday\" (= Kigali) became \"jedź do miasta\", which right after \"not in town\" reads as Musanze: wrong destination."
+    },
+    {
+     "file": "content/rwanda/pl/festivals-and-events-rwanda.json",
+     "path": "season",
+     "en": "February (Tour du Rwanda), April (Kwibuka), June (Peace Marathon), July (Ubumuntu, Liberation Day), early August (Umuganura) and Kwita Izina, held on 4 September in 2026",
+     "old": "Luty (Tour du Rwanda), kwiecień (Kwibuka), czerwiec (maraton pokoju), lipiec (Ubumuntu i Dzień Wyzwolenia), początek sierpnia (Umuganura) i Kwita Izina, które w poprzednim roku odbyło się 4 września 2026",
+     "new": "Luty (Tour du Rwanda), kwiecień (Kwibuka), czerwiec (maraton pokoju), lipiec (Ubumuntu i Dzień Wyzwolenia), początek sierpnia (Umuganura) i Kwita Izina, które w 2026 roku odbyło się 4 września",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"held on 4 September in 2026\" became \"held in the previous year on 4 September 2026\" (self-contradictory year framing)."
+    },
+    {
+     "file": "content/rwanda/pl/solo-female-travel-rwanda.json",
+     "path": "searchIntent",
+     "en": "Plan a solo trip to Rwanda as a woman: airport transfers, taxis and moto-taxis, accommodation, driver-guides, gorilla treks, what it costs for one person and the emergency numbers.",
+     "old": "Zaplanuj samotną podróż do Rwandy: transfery lotniskowe, zwykłe taksówki i taksówki motocyklowe, noclegi, kierowcy-przewodnicy i wyprawy do goryli. Sprawdź koszt dla jednej osoby i numery alarmowe.",
+     "new": "Zaplanuj samotną podróż do Rwandy jako kobieta: transfery lotniskowe, zwykłe taksówki i taksówki motocyklowe, noclegi, kierowcy-przewodnicy i wyprawy do goryli. Sprawdź koszt dla jednej osoby i numery alarmowe.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"Plan a solo trip to Rwanda as a woman\" lost \"as a woman\", the point of the guide."
+    }
+   ],
+   "sample27604_errors": []
+  },
+  "pt": {
+   "sample48317": {
+    "long_errors": 4,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 14,
+   "cross1_booking": 6,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 10,
+   "cross2_booking": 6,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/pt/entry-rwanda.json",
+     "path": "sections[0].paragraphs[3]",
+     "en": "Applied for through the High Commission in London instead of on arrival, the single- and multiple-entry visas cost GBP 40 and GBP 50, take seven working days and need a hotel booking or invitation letter, a return flight confirmation and proof of funds.",
+     "old": "Pedidos pela Alta Comissão em Londres, os vistos custam 40 GBP para uma entrada e 50 GBP para entradas múltiplas. Demoram sete dias úteis e exigem reserva de hotel ou carta-convite, confirmação de voo de regresso e prova de meios financeiros.",
+     "new": "Pedidos pela Alta Comissão em Londres, em vez de à chegada, os vistos custam 40 GBP para uma entrada e 50 GBP para entradas múltiplas. Demoram sete dias úteis e exigem reserva de hotel ou carta-convite, confirmação de voo de regresso e prova de meios financeiros.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'instead of on arrival' dropped: the London High Commission route is an alternative to the visa on arrival"
+    },
+    {
+     "file": "content/rwanda/pt/transport-rwanda.json",
+     "path": "sections[1].paragraphs[1]",
+     "en": "Rwanda Airports Company lists two airport taxi services, both at the ranks outside the arrivals gate at any hour: the sky-blue cars of ATAK and the cars of Move, Volkswagen's mobility service. RURA's 2019 taxi tariff sets fares by distance: RWF 1,500 for the first kilometre and RWF 700 for each further kilometre up to 30 km, so the 12 km to the city centre comes to about RWF 9,200, plus RWF 1,500 for every 15 minutes of waiting after the first 15. A private airport-to-hotel transfer booked ahead costs about **USD 60 per vehicle** one way (Visit Rwanda's 2024 package prices). Do not photograph the airport.",
+     "old": "A Rwanda Airports Company indica dois serviços de táxi no aeroporto, ambos disponíveis a qualquer hora nas praças à saída das chegadas: os carros azul-celeste da ATAK e os carros da Move, o serviço de mobilidade da Volkswagen. A tarifa de táxis de 2019 da RURA é calculada à distância: 1 500 RWF no primeiro quilómetro e 700 RWF por cada quilómetro a seguir até 30 km. Assim, os 12 km até ao centro dão cerca de 9 200 RWF, mais 1 500 RWF por cada 15 minutos de espera após os primeiros 15. Um transfer privado do aeroporto para o hotel reservado com antecedência custa cerca de **60 USD por veículo** só de ida (preços dos pacotes de 2024 da Visit Rwanda). Não fotografe o aeroporto.",
+     "new": "A Rwanda Airports Company indica dois serviços de táxi no aeroporto, ambos disponíveis a qualquer hora nas praças à saída das chegadas: os carros azul-celeste da ATAK e os carros da Move, o serviço de mobilidade da Volkswagen. A tarifa de táxis de 2019 da RURA é calculada em função da distância: 1 500 RWF no primeiro quilómetro e 700 RWF por cada quilómetro a seguir até 30 km. Assim, os 12 km até ao centro dão cerca de 9 200 RWF, mais 1 500 RWF por cada 15 minutos de espera após os primeiros 15. Um transfer privado do aeroporto para o hotel reservado com antecedência custa cerca de **60 USD por veículo** só de ida (preços dos pacotes de 2024 da Visit Rwanda). Não fotografe o aeroporto.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "'sets fares by distance' rendered 'calculada à distância' (= calculated remotely); now 'em função da distância'"
+    },
+    {
+     "file": "content/rwanda/pt/gorilla-trekking-rwanda.json",
+     "path": "sections[3].paragraphs[0]",
+     "en": "A paid permit can be moved to another date for a fee of 20% of the permit price. RDB approves a change requested more than seven days ahead automatically; within seven days the change needs RDB's approval. RDB's permit transfer service is currently marked as temporarily unavailable.",
+     "old": "Pode mudar a data de uma licença paga mediante uma taxa de 20% do seu preço. O RDB aprova automaticamente as alterações pedidas com mais de sete dias de antecedência. Quando faltam sete dias ou menos, é necessária a aprovação do RDB. O serviço de transferência da licença para outra pessoa está assinalado como temporariamente indisponível.",
+     "new": "Pode mudar a data de uma licença paga mediante uma taxa de 20% do seu preço. O RDB aprova automaticamente as alterações pedidas com mais de sete dias de antecedência. Quando faltam sete dias ou menos, é necessária a aprovação do RDB. O serviço de transferência de licenças do RDB está assinalado como temporariamente indisponível.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'permit transfer service' narrowed to transfer 'to another person', which the English does not say (the paragraph is about moving dates)"
+    },
+    {
+     "file": "content/rwanda/pt/entry-rwanda.json",
+     "path": "faqs[4].a",
+     "en": "Only if you arrive from a country with a risk of yellow fever transmission, such as Kenya, Uganda or Ethiopia; the rule applies from the age of one. Travellers flying in directly from Europe or North America do not need one.",
+     "old": "Só se chegar de um país com risco de transmissão, como o Quénia, o Uganda ou a Etiópia. A regra aplica-se a partir de um ano de idade. Quem chega num voo direto da Europa ou da América do Norte não precisa do certificado.",
+     "new": "Só se chegar de um país com risco de transmissão da febre amarela, como o Quénia, o Uganda ou a Etiópia. A regra aplica-se a partir de um ano de idade. Quem chega num voo direto da Europa ou da América do Norte não precisa do certificado.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'risk of yellow fever transmission' lost 'yellow fever' (risk of transmission of what)"
+    }
+   ]
+  },
+  "cs": {
+   "sample48317": {
+    "long_errors": 3,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 2
+   },
+   "cross1_fixes": 10,
+   "cross1_booking": 3,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 22,
+   "cross2_booking": 14,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/cs/where-to-stay-rwanda.json",
+     "path": "sections[2].paragraphs[3]",
+     "en": "**Musanze town** stands at 1,850 m, 13 km from the Kinigi headquarters, and is the cheaper base, with restaurants, markets and ATMs. **La Palme Hotel**, a three-star hotel in the town, is the budget pick: it lists a standard double at USD 90 and an executive suite double at USD 120. **Hotel Muhabura**, built of volcanic stone in 1954-1956 and an early Musanze hotel, keeps room 12 as the Dian Fossey room, where she stayed when she came down from her research camp; no rate is published. **Five Volcanoes Boutique Hotel**, on the main road towards Kinigi, charges about USD 850 a night for two, full board, in the high seasons (1 January to 28 February, 1 June to 30 September, 16 to 31 December) and USD 600 in the low seasons (1 March to 31 May, 1 October to 15 December), on African Spice Safaris' 2026 rate table.",
+     "old": "Město **Musanze** leží ve výšce 1 850 m, 13 km od správy parku v Kinigi. Je levnější základnou s restauracemi, trhy a bankomaty. Úspornou možností je tříhvězdičkový **La Palme Hotel**. Běžný dvoulůžkový pokoj stojí 90 USD a dvoulůžkové apartmá executive 120 USD. **Hotel Muhabura** byl postaven ze sopečného kamene v letech 1954–1956 jako jeden z prvních hotelů v Musanze. Pokoj 12 si připomíná Dian Fosseyovou, která v něm bydlela při sestupu z výzkumné stanice. Hotel ceny nezveřejňuje. **Five Volcanoes Boutique Hotel** u hlavní silnice do Kinigi účtuje asi 850 USD za noc pro dva s plnou penzí v hlavní sezoně (1. ledna až 28. února, 1. června až 30. září, 16. až 31. prosince) a 600 USD mimo hlavní sezonu (1. března až 31. května, 1. října až 15. prosince) podle přehledu African Spice Safaris pro rok 2026.",
+     "new": "Město **Musanze** leží ve výšce 1 850 m, 13 km od správy parku v Kinigi. Je levnější základnou s restauracemi, trhy a bankomaty. Úspornou možností je tříhvězdičkový **La Palme Hotel**. Běžný dvoulůžkový pokoj stojí 90 USD a dvoulůžkové apartmá executive 120 USD. **Hotel Muhabura** byl postaven ze sopečného kamene v letech 1954–1956 jako jeden z prvních hotelů v Musanze. Pokoj 12 nese jméno Dian Fosseyové, která v něm bydlela při sestupu z výzkumné stanice. Hotel ceny nezveřejňuje. **Five Volcanoes Boutique Hotel** u hlavní silnice do Kinigi účtuje asi 850 USD za noc pro dva s plnou penzí v hlavní sezoně (1. ledna až 28. února, 1. června až 30. září, 16. až 31. prosince) a 600 USD mimo hlavní sezonu (1. března až 31. května, 1. října až 15. prosince) podle přehledu African Spice Safaris pro rok 2026.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "'keeps room 12 as the Dian Fossey room' rendered 'Pokoj 12 si připomíná' (the room 'remembers' her): reflexive with a room as subject is unpublishable Czech"
+    },
+    {
+     "file": "content/rwanda/cs/volcanoes-national-park.json",
+     "path": "sections[8].bullets[3]",
+     "en": "**Day 4:** heading back to Kigali. For the Musanze caves (USD 50, from age 12, about two and a half hours), RDB says visits start at 07:00 from the Park Headquarters in Musanze: that is the park office at Kinigi, in Musanze District, so report there, not in town. The caves are about 4 km west of Musanze centre and about 11 km, a quarter of an hour by road, from the park office. Then drive down to reach the city around midday. Going on to [Nyungwe](rwanda/nyungwe) instead, skip the caves and leave Kinigi at first light, about 06:00. Munazi Lodge is about 310 km away by way of Kigali and Huye: about 7 hours 30 minutes to 8 hours 30 minutes of driving, or about 10 hours 30 minutes door to door with a lunch stop in Huye. You reach it by about 16:30, with the forest stretch in daylight.",
+     "old": "**Den 4:** Návrat do Kigali. Podle RDB začíná návštěva jeskyní Musanze (50 USD, od 12 let, asi dvě a půl hodiny) v 07.00 v sídle parku v Musanze. Tím se myslí kancelář parku v Kinigi v okrese Musanze, takže se hlaste tam, ne ve městě. Jeskyně leží asi 4 km západně od centra Musanze a asi 11 km, tedy čtvrt hodiny jízdy, od kanceláře parku. Pak jeďte dolů do města, abyste dorazili kolem poledne. Pokud místo toho pokračujete do [Nyungwe](rwanda/nyungwe), vynechte jeskyně a vyjeďte z Kinigi za rozbřesku kolem 06.00. Munazi Lodge je asi 310 km přes Kigali a Huye. Čistá jízda trvá přibližně 7 hodin a 30 minut až 8 hodin a 30 minut, celkem s obědem v Huye asi 10 hodin a 30 minut. Dorazíte nejpozději kolem 16.30 a lesní úsek projedete za světla.",
+     "new": "**Den 4:** Návrat do Kigali. Podle RDB začíná návštěva jeskyní Musanze (50 USD, od 12 let, asi dvě a půl hodiny) v 07.00 v sídle parku v Musanze. Tím se myslí kancelář parku v Kinigi v okrese Musanze, takže se hlaste tam, ne ve městě. Jeskyně leží asi 4 km západně od centra Musanze a asi 11 km, tedy čtvrt hodiny jízdy, od kanceláře parku. Pak sjeďte do Kigali, kam dorazíte kolem poledne. Pokud místo toho pokračujete do [Nyungwe](rwanda/nyungwe), vynechte jeskyně a vyjeďte z Kinigi za rozbřesku kolem 06.00. Munazi Lodge je asi 310 km přes Kigali a Huye. Čistá jízda trvá přibližně 7 hodin a 30 minut až 8 hodin a 30 minut, celkem s obědem v Huye asi 10 hodin a 30 minut. Dorazíte nejpozději kolem 16.30 a lesní úsek projedete za světla.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'drive down to reach the city' (= Kigali) rendered 'do města' right after 'ne ve městě' (= Musanze town), so the destination read as Musanze"
+    },
+    {
+     "file": "content/rwanda/cs/solo-female-travel-rwanda.json",
+     "path": "sections[8].paragraphs[2]",
+     "en": "The **Isange One Stop Centre** is Rwanda's service for survivors of gender-based violence, bringing medical care, police and justice services together in one place. The first centre opened in June 2009 at Kacyiru Police Hospital in Gasabo District, Kigali, and Muhima Hospital in Nyarugenge District has its own; 3029 is the Isange hotline. The Rwanda Investigation Bureau's emergency hotlines are available 24 hours a day at weekends and on public holidays.",
+     "old": "**Integrovaná centra Isange** pomáhají lidem, kteří zažili genderově podmíněné násilí. Na jediném místě sdružují zdravotní péči, policii a justiční služby. První centrum bylo otevřeno v červnu 2009 v policejní nemocnici Kacyiru v okrese Gasabo v Kigali a vlastní centrum má i nemocnice Muhima v okrese Nyarugenge. Linka Isange je 3029. Tísňové linky Rwandského úřadu pro vyšetřování jsou v provozu 24 hodin denně i o víkendech a státních svátcích.",
+     "new": "**Integrovaná centra Isange** pomáhají lidem, kteří zažili genderově podmíněné násilí. Na jediném místě sdružují zdravotní péči, policii a justiční služby. První centrum bylo otevřeno v červnu 2009 v policejní nemocnici Kacyiru v okrese Gasabo v Kigali a vlastní centrum má i nemocnice Muhima v okrese Nyarugenge. Linka Isange je 3029. Tísňové linky Rwandského úřadu pro vyšetřování jsou o víkendech a státních svátcích v provozu 24 hodin denně.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'available 24 hours a day at weekends and on public holidays' got an added 'i' (also at weekends), turning it into an every-day 24h claim the English does not make"
+    }
+   ],
+   "sample27604": {
+    "long_errors": 1,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 0
+   },
+   "sample27604_errors": [
+    {
+     "file": "content/rwanda/cs/entry-rwanda.json",
+     "path": "description",
+     "en": "Which passports get Rwanda's free 30-day visa, what other passports pay at Kigali airport, the East Africa Tourist Visa, the Ebola rule and the plastic-bag ban.",
+     "old": "Kdo dostane bezplatné vízum na 30 dní, kolik se platí v Kigali, jak funguje vízum pro východní Afriku a jaká pravidla platí pro ebolu a plastové tašky.",
+     "new": "Které pasy mají bezplatné vízum na 30 dní, kolik ostatní zaplatí na letišti v Kigali, vízum pro východní Afriku, pravidlo k ebole a zákaz plastových tašek.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'what other passports pay at Kigali airport' became 'kolik se platí v Kigali' (how much things cost in Kigali): dropped 'airport' and 'other passports'; also dropped 'which passports'. No other occurrence in cs."
+    }
+   ]
+  },
+  "hu": {
+   "sample48317": {
+    "long_errors": 4,
+    "long_booking": 1,
+    "short_errors": 1,
+    "other_fixes_from_grep": 5
+   },
+   "cross1_fixes": 13,
+   "cross1_booking": 6,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 13,
+   "cross2_booking": 3,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/hu/nyungwe.json",
+     "path": "sections[1].paragraphs[2]",
+     "en": "The **zipline** runs 1,935 m in three sections; it costs USD 100, or USD 125 with the canopy walkway, plus the park fee. The park's rope course, where you cross hanging tyres, hanging nets, swinging logs and 18 more obstacles in the trees (USD 35, park fee extra), is at Gisakura, on the road west of Uwinka that this guide does not use.",
+     "old": "A **kötélpálya** 1935 m hosszú, három szakaszból áll. Ára 100 USD, a lombkoronasétánnyal 125 USD, a parkdíjon felül. A park magaslati akadálypályája függő gumiabroncsokon, lógó hálókon, lengő farönkökön és további 18 akadályon vezet át (35 USD, a parkdíjon felül). Gisakurában, az Uwinkától nyugatra tartó úton található, amely nem része ennek az útvonalnak.",
+     "new": "A **csúszópálya** 1935 m hosszú, három szakaszból áll. Ára 100 USD, a lombkoronasétánnyal 125 USD, a parkdíjon felül. A park magaslati akadálypályája függő gumiabroncsokon, lógó hálókon, lengő farönkökön és további 18 akadályon vezet át (35 USD, a parkdíjon felül). Gisakurában, az Uwinkától nyugatra tartó úton található, amely nem része ennek az útvonalnak.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"zipline\" rendered as \"kötélpálya\", which in Hungarian means a cableway or a high ropes course, the very activity the same paragraph sets apart; now \"csúszópálya\" (also fixed in 5 other nyungwe strings)"
+    },
+    {
+     "file": "content/rwanda/hu/rwanda-trip-cost.json",
+     "path": "searchIntent",
+     "en": "How much a ten-day Rwanda trip costs for two people sharing: gorilla permits, Akagera and Nyungwe fees, a driver-guide, lodges and meals at budget, mid-range and comfort levels, in the low and high permit seasons.",
+     "old": "Mennyibe kerül egy tíznapos ruandai út két közös szobában megszálló utazónak? Gorillaengedély, Akagera és Nyungwe díjai, sofőr-idegenvezető, szállás és étkezés három árszinten, főszezonban és azon kívül.",
+     "new": "Mennyibe kerül egy tíznapos ruandai út két, egy szobában megszálló utazónak? Gorillaengedély, Akagera és Nyungwe díjai, sofőr-idegenvezető, szállás és étkezés három árszinten, főszezonban és azon kívül.",
+     "booking": true,
+     "kind": "booking",
+     "note": "\"for two people sharing\" became \"két közös szobában\" (= in two shared rooms); per-room basis shifted; now \"két, egy szobában megszálló utazónak\""
+    },
+    {
+     "file": "content/rwanda/hu/solo-female-travel-rwanda.json",
+     "path": "sections[0].paragraphs[1]",
+     "en": "Three rules shape everything below. First, be indoors or in a booked car after dark: Canada advises against going out alone, travelling outside the major cities or using public transport after dark, and France against walking alone at night or at dusk on empty, poorly lit streets. Second, take car taxis rather than moto-taxis, by day as well as by night, as France advises; the UK notes that shared minibuses and moto-taxis are very vulnerable to accidents. The one public transport worth using is Ritco's direct coach north to Musanze, in daylight. Third, sleep where someone staffs the door at night.",
+     "old": "Három szabály határozza meg az alábbiakat. Először sötétedés után legyen épületen belül vagy lefoglalt autóban. Kanada azt tanácsolja, hogy sötétedés után ne menjen ki egyedül, ne utazzon a nagyvárosokon kívül és ne használjon tömegközlekedést. Franciaország szerint éjjel vagy alkonyatkor kerülje az egyedüli gyaloglást a kihalt, rosszul megvilágított utcákon. Másodszor nappal és éjjel is autós taxit válasszon motoros helyett, ahogy Franciaország javasolja. Az Egyesült Királyság szerint a közös kisbuszok és a motoros taxik különösen balesetveszélyesek. A tömegközlekedésből a Ritco közvetlen buszjáratát érdemes igénybe venni északra, Musanzéba, nappal. Harmadszor olyan helyen szálljon meg, ahol éjjel is van valaki a bejáratnál.",
+     "new": "Három szabály határozza meg az alábbiakat. Először sötétedés után legyen épületen belül vagy lefoglalt autóban. Kanada azt tanácsolja, hogy sötétedés után ne menjen ki egyedül, ne utazzon a nagyvárosokon kívül és ne használjon tömegközlekedést. Franciaország szerint éjjel vagy alkonyatkor kerülje az egyedüli gyaloglást a kihalt, rosszul megvilágított utcákon. Másodszor nappal és éjjel is autós taxit válasszon motoros helyett, ahogy Franciaország javasolja. Az Egyesült Királyság szerint a közös kisbuszok és a motoros taxik különösen balesetveszélyesek. A tömegközlekedésből csak a Ritco északra, Musanzéba tartó közvetlen buszjáratát érdemes igénybe venni, nappal. Harmadszor olyan helyen szálljon meg, ahol éjjel is van valaki a bejáratnál.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"The one public transport worth using\" lost \"only\" (csak); the safety advice no longer excludes other public transport"
+    },
+    {
+     "file": "content/rwanda/hu/food-rwanda.json",
+     "path": "answer",
+     "en": "Eat the lunch buffet once for isombe, mashed green bananas (ibitoki) and stews, and brochettes once in the evening; drink ikivuguto at a milk bar and Rwandan coffee in Kigali, and try Kinigi-potato chips and banana beer near Volcanoes National Park. Afrika Bite's all-you-can-eat buffet in Kimihurura costs about RWF 6,000–7,000 (about USD 4–5) per person, and two goat, beef or chicken brochettes with chips and salad cost RWF 12,000 (about USD 8) at SipStack, a café-restaurant in Kimironko. Question Coffee's seed-to-cup masterclass in Kigali costs USD 70 for foreign visitors. Pay in Rwandan francs (RWF) and drink bottled water.",
+     "old": "Ebédeljen egyszer büfében, ahol isombét, zöldbanán-pürét (ibitoki) és ragukat kóstolhat, egy este pedig kérjen nyársakat. Igyon ikivugutót egy tejbárban és ruandai kávét Kigaliban, a Vulkánok Nemzeti Park közelében pedig kóstolja meg a kinigi krumpliból készült hasábburgonyát és a banánsört. Az Afrika Bite korlátlan fogyasztású büféje Kimihururában fejenként körülbelül RWF 6 000–7 000 (nagyjából USD 4–5). A kimironkói SipStack kávézó-étteremben két kecske-, marha- vagy csirkenyárs sült krumplival és salátával RWF 12 000 (körülbelül USD 8). A kigali Question Coffee a magtól a csészéig tartó tanfolyama külföldi látogatóknak USD 70. Fizessen ruandai frankban (RWF), és igyon palackozott vizet.",
+     "new": "Ebédeljen egyszer büfében, ahol isombét, zöldbanán-pürét (ibitoki) és ragukat kóstolhat, egy este pedig kérjen nyársakat. Igyon ikivugutót egy tejbárban és ruandai kávét Kigaliban, a Vulkánok Nemzeti Park közelében pedig kóstolja meg a kinigi krumpliból készült hasábburgonyát és a banánsört. Az Afrika Bite korlátlan fogyasztású büféje Kimihururában fejenként körülbelül RWF 6 000–7 000 (nagyjából USD 4–5). A kimironkói SipStack kávézó-étteremben két kecske-, marha- vagy csirkenyárs sült krumplival és salátával RWF 12 000 (körülbelül USD 8). A kigali Question Coffee magtól a csészéig tartó tanfolyama külföldi látogatóknak USD 70. Fizessen ruandai frankban (RWF), és igyon palackozott vizet.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "possessive with a stray article (\"Question Coffee a ... tanfolyama\") does not parse as standard Hungarian"
+    },
+    {
+     "file": "content/rwanda/hu/rwanda-9-days.json",
+     "path": "photos.rwanda-9-days-4.caption",
+     "en": "Huye, the university town on the inland road to Nyungwe",
+     "old": "Huye, az egyetemváros a Nyungwébe vezető belföldi úton",
+     "new": "Huye, az egyetemváros az ország belsején át Nyungwébe vezető úton",
+     "booking": false,
+     "kind": "meaning",
+     "note": "\"inland road\" rendered \"belföldi út\" (= domestic route); now \"az ország belsején át vezető út\""
+    }
+   ]
+  },
+  "ro": {
+   "sample48317": {
+    "long_errors": 2,
+    "long_booking": 0,
+    "short_errors": 0,
+    "other_fixes_from_grep": 1
+   },
+   "cross1_fixes": 5,
+   "cross1_booking": 2,
+   "fullread_fixes": 0,
+   "fullread_booking": 0,
+   "cross2_fixes": 4,
+   "cross2_booking": 2,
+   "sample48317_errors": [
+    {
+     "file": "content/rwanda/ro/where-to-stay-rwanda.json",
+     "path": "sections[1].paragraphs[1]",
+     "en": "East of the centre, **Kimihurura**, **Remera** and **Nyarutarama** sit between the city and the airport. The **Radisson Blu Hotel & Convention Centre** stands on the Kimihurura roundabout with its convention centre, the address for anyone in Kigali for a conference. **Hotel Chez Lando**, in Remera, includes airport transfers and a 24-hour reception, which makes it the easy choice for a late landing. **Flame Tree Village** is a cosy bed-and-breakfast hotel in the quiet residential streets of Nyarutarama, about 20 minutes' drive from the airport.",
+     "old": "La est de centru, **Kimihurura**, **Remera** și **Nyarutarama** se află între oraș și aeroport. **Radisson Blu Hotel & Convention Centre** se află în sensul giratoriu din Kimihurura, lângă propriul centru de conferințe, și este o alegere practică dacă veniți la Kigali pentru o conferință. **Hotel Chez Lando**, în Remera, include transferuri aeroportuare și are recepție cu program de 24 de ore, ceea ce simplifică lucrurile dacă aterizați târziu. **Flame Tree Village** este un hotel primitor, cu mic dejun inclus, pe străzile rezidențiale liniștite din Nyarutarama, la circa 20 de minute cu mașina de aeroport.",
+     "new": "La est de centru, **Kimihurura**, **Remera** și **Nyarutarama** se află între oraș și aeroport. **Radisson Blu Hotel & Convention Centre** se află la sensul giratoriu din Kimihurura, lângă propriul centru de conferințe, și este o alegere practică dacă veniți la Kigali pentru o conferință. **Hotel Chez Lando**, în Remera, include transferuri aeroportuare și are recepție cu program de 24 de ore, ceea ce simplifică lucrurile dacă aterizați târziu. **Flame Tree Village** este un hotel primitor, cu mic dejun inclus, pe străzile rezidențiale liniștite din Nyarutarama, la circa 20 de minute cu mașina de aeroport.",
+     "booking": false,
+     "kind": "grammar",
+     "note": "Hotel 'stands on the roundabout' rendered 'se află în sensul giratoriu' (inside the roundabout); Romanian needs 'la sensul giratoriu'. Same error fixed in where-to-stay hotelBases[1].hotels[2].note."
+    },
+    {
+     "file": "content/rwanda/ro/gorilla-trekking-rwanda.json",
+     "path": "sections[5].bullets[2]",
+     "en": "Speak quietly, make no sudden movements and, if you need to cough or sneeze, cover your mouth and turn away. Do not spit anywhere in the park.",
+     "old": "Vorbiți încet și nu faceți mișcări bruște. Dacă trebuie să tușiți sau să strănutați, acoperiți-vă gura și întoarceți-vă. Nu scuipați nicăieri în parc.",
+     "new": "Vorbiți încet și nu faceți mișcări bruște. Dacă trebuie să tușiți sau să strănutați, acoperiți-vă gura și întoarceți capul în altă parte. Nu scuipați nicăieri în parc.",
+     "booking": false,
+     "kind": "meaning",
+     "note": "'cover your mouth and turn away' rendered 'întoarceți-vă', which in Romanian reads as 'turn back / return'; now 'întoarceți capul în altă parte'."
+    }
+   ]
+  }
+ }
+}

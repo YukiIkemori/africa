@@ -1,0 +1,48 @@
+{
+ "title": "Namibia-Reiseführer: Sossusvlei, Swakopmund und Etosha mit dem Mietwagen",
+ "description": "Namibia im Mietwagen: von Windhoek zu den Dünen von Sossusvlei, nach Swakopmund und Etosha. Tipps zu Einreise, Mietwagen, Parkgebühren, Kosten, Reisezeit und Sicherheit.",
+ "heading": "Namibia",
+ "intro": "Die meisten ersten Reisen nach Namibia sind Rundreisen mit dem Auto. Ab Windhoek führt eine etwa 1.750 km lange Runde größtenteils über Schotter. Sie fahren südwestwärts zu den roten Dünen von Sossusvlei, westwärts in die kühle Atlantikstadt Swakopmund und nordwärts zu den Wasserlöchern von Etosha. Für diese Runde brauchen Sie in der Regel mindestens zehn Tage. Mit zwei Wochen können Sie die Felsgravuren und Wüstenelefanten des Damaralands in die Route aufnehmen. Legen Sie zuerst die Route und den Mietwagen fest und buchen Sie dann die dazu passenden Lodges und Parkcamps.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek und Zentralnamibia",
+   "intro": "Windhoek ist Namibias Hauptstadt und der Ausgangspunkt der Reise, mit dem Internationalen Flughafen Hosea Kutako (WDH) etwa 40 km östlich und den Stationen der Autovermietungen."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei und der Süden",
+   "intro": "Die roten Dünen und weißen Lehmpfannen von Sossusvlei und Deadvlei im Namib-Naukluft-Park und der Fish River Canyon im äußersten Süden."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund und die Küste",
+   "intro": "Die Straßen aus der deutschen Kolonialzeit und die Wüstenausflüge von Swakopmund, die Lagune von Walvis Bay mit Flamingos und Robben und die Skelettküste weiter nördlich."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha und Damaraland",
+   "intro": "Die Salzpfanne und die beleuchteten Wasserlöcher von Etosha, die Felsgravuren von Twyfelfontein und die Wüstenelefanten des Damaralands."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Welche Orte sich gut verbinden lassen",
+   "description": "Wählen Sie zwischen den Dünen der Namib, der Küste bei Swakopmund und den Wildtieren von Etosha. Lesen Sie, wo Sie jeweils übernachten und wie Sie dorthin fahren."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Was Sie vor der Buchung klären sollten",
+   "description": "Klären Sie Visum, Mietwagen, Geld, Reisezeit und Sicherheit auf Schotterstraßen und rechnen Sie aus, was zehn Tage zu zweit kosten."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rundreisen",
+   "title": "Die Route mit allen Übernachtungen",
+   "description": "Zehn Tage auf der klassischen Selbstfahrerroute oder vierzehn Tage mit dem Damaraland und beiden Seiten von Etosha."
+  }
+ ]
+}

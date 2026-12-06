@@ -1,0 +1,48 @@
+{
+ "title": "Reiseguider til Rwanda: gorillaer, Kigali, Nyungwe og Akagera",
+ "description": "Gorillavandring i Volcanoes nasjonalpark, én eller to netter i Kigali, sjimpanser i Nyungwe og savannesafari i Akagera. Om tillatelser, innreise, priser og sikkerhet.",
+ "heading": "Rwanda",
+ "intro": "De fleste reiser til Rwanda planlegges rundt én time med en familie fjellgorillaer i skråningene på Virunga-vulkanene. Tillatelsen koster mer enn resten av mange ferier. Reisen begynner i Kigali, to til tre timer unna med bil. Sett av en rolig formiddag til minnesenteret for folkemordet. Legger du til regnskogen i Nyungwe i sørvest eller innsjøene og slettene i Akagera i øst, kan gorillatillatelsen koste mindre i lavsesongen. Velg vandringen først, og planlegg deretter overnattingene, sjåførguiden og reisetiden rundt den.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Hovedstaden og ankomstbyen: minnesenteret for folkemordet, markeder og håndverksverksteder, med første og siste natt nær flyplassen."
+  },
+  {
+   "slug": "north",
+   "name": "Volcanoes nasjonalpark og Musanze",
+   "intro": "Vandringer for å se gorillaer og gullaper fra parkkontoret i Kinigi, Dian Fosseys grav og lodger mellom Musanze by og skogkanten."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Fjellregnskog sørvest i landet, med adkomst via Huye: sporing av sjimpanser, gangbroen i tretoppene og skogsstier."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Rwandas savannepark ved grensen til Tanzania, med innsjøer, båtturer og safari i ditt eget kjøretøy eller parkens."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvilke steder kan kombineres?",
+   "description": "Velg mellom gorillaene i nord, skogen i Nyungwe og savannen i Akagera, med Kigali ved reisens start og slutt."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Før du bestiller reisen",
+   "description": "Sett deg inn i gorillatillatelsen, innreisereglene, penger, sesongen, sjåførguiden og hva ti dager koster for to."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Følg ruten natt for natt",
+   "description": "Fem dager for Kigali og gorillaene, eller ni med Akagera og Nyungwe."
+  }
+ ]
+}

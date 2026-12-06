@@ -1,0 +1,380 @@
+{
+ "lang": "cs",
+ "source": "transport-mauritius",
+ "sourceModifiedAt": "2026-12-06",
+ "name": "Doprava po Mauriciu",
+ "province": "Mauricius",
+ "title": "Doprava po Mauriciu autem z půjčovny, taxíkem, autobusem a Metro Express",
+ "description": "Auto z půjčovny, taxi, autobus nebo Metro Express na Mauriciu: oficiální ceny letištních taxíků, ceny pronájmu aut, lodě na Île aux Cerfs a lety na Rodrigues.",
+ "searchIntent": "Vyberte si mezi autem z půjčovny, taxíky, autobusy a Metro Express a zjistěte, kolik stojí letištní taxi, plavby na okolní ostrovy a let na Rodrigues.",
+ "intro": "Mauricius je tak malý, že ho přejedete za méně než dvě hodiny. Vlaky ale nejezdí k letišti ani do plážových letovisek. Ve skutečnosti volíte mezi tím, zda budete sami řídit vlevo, platit taxi za pevnou cenu, nebo zůstanete na jednom pobřeží a budete jezdit levnými, plnými autobusy.",
+ "answer": "Pokud budete přejíždět mezi pobřežími, rezervujte si auto před odletem. V místní půjčovně Mauritius Car Rental stojí malé vozy zhruba od 2 900 MUR za den a půjčovna je přistaví na letišti. Při pobytu na jednom pobřeží si z letiště vezměte taxi za oficiální sazbu v mauricijských rupiích (MUR) za auto. Do Blue Bay stojí 1 000 MUR, do Grand Baie, Belle Mare či Le Morne 3 500 MUR. Na výlety využijte taxi nebo celodenní výlet s řidičem. Autobusy za 17 až 47 MUR za jízdu se hodí na přejezdy podél jednoho úseku pobřeží nebo den v Port Louis. Se zavazadly jsou nepraktické a končí kolem 20:00 ve městech a kolem 18:30 na venkově. Jezdí se vlevo.",
+ "duration": "Z letiště asi 20 minut do Blue Bay, hodinu až hodinu a čtvrt na západní pobřeží a hodinu až hodinu a půl na severní a východní pobřeží",
+ "base": "Nejdříve zvolte pobřeží. Letiště leží na jihovýchodě, 11 km od Blue Bay.",
+ "season": "Od 1. listopadu do 15. května může výstraha před cyklonem uzavřít letiště a nařídit všem zůstat uvnitř.",
+ "keywords": [
+  "Doprava na Mauriciu",
+  "Cena taxi z letiště na Mauriciu",
+  "Pronájem auta na Mauriciu",
+  "Metro Express na Mauriciu",
+  "Autobusy na Mauriciu"
+ ],
+ "sections": [
+  {
+   "title": "Z letiště na vybrané pobřeží",
+   "paragraphs": [
+    "Mezinárodní letiště Sira Seewoosagura Ramgoolama leží v Plaine Magnien na jihovýchodě poblíž Blue Bay a Mahébourgu, takže do všech dalších plážových letovisek cesta trvá hodinu nebo déle. Po silnici je to asi 11 km do Blue Bay, 47 km do Flic en Flac a do Port Louis, 48 km do Belle Mare, 49 km do Le Morne a 72 km do Grand Baie. Počítejte asi s 20 minutami do Blue Bay, hodinou až hodinou a čtvrt na západní pobřeží a hodinou až hodinou a půl na sever nebo východ.",
+    "Licencovaná letištní taxi mají pevný ceník dohodnutý s vedením letiště a platný od ledna 2026. Taxi stojí 1 000 MUR do Blue Bay či Mahébourgu, 2 500 MUR do Port Louis, 3 000 MUR do Flic en Flac, 3 200 MUR do Tamarinu či Trou d’Eau Douce a 3 500 MUR do Grand Baie, Belle Mare či Le Morne. Mezi 23:00 a 05:00 se může účtovat noční příplatek 10–20 %. Platba kartou zvyšuje cenu o 10 %. Běžná zavazadla jsou zahrnuta a ceny se mohou měnit o svátcích, ve špičce nebo při zastávkách navíc. Přepážka taxi je v podlaží 0 v příletové části v hale cestovních kanceláří naproti východu z celnice. Na cestující s transferem tam čekají také hotely a pořadatelé zájezdů.",
+    "Transfer rezervovaný před odletem vyjde levněji než taxi od přepážky a řidič počká v příletové hale s cedulkou se jménem. Místní Belle Mare Tours účtuje za auto až pro čtyři osoby jednosměrně 40 EUR (asi 2 100 MUR) do Blue Bay, Mahébourgu či Pointe d’Esny a 55 EUR (asi 2 900 MUR) kamkoli jinam na ostrově, s čekáním zdarma při zpoždění letu. Zpáteční rezervace stojí 72 EUR nebo 99 EUR. Transfery pro své hosty zajišťují i hotely.",
+    "Při příletu ve dne a s lehkým zavazadlem můžete využít tři autobusové linky se zastávkou na letištním parkovišti. Linka 198 na Victoria Square v Port Louis jezdí každých 15 minut a cesta z letiště trvá asi 70 minut. Linka 9 do Curepipe jezdí každých 10 minut a linka 10 po jižním pobřeží do Rivière des Galets každých 20 minut. Všechny tři jedou přes Mahébourg. Poslední autobusy z Mahébourgu odjíždějí mezi 18:00 a 19:15.",
+    "V podlaží 0 terminálu má přepážku dvanáct autopůjčoven, mimo jiné Hertz, Sixt, Europcar, Avis a Budget. Místní autopůjčovny přistavují auta na letišti i u hotelů."
+   ]
+  },
+  {
+   "title": "Mezi pobřežími: vzdálenosti a doby jízdy",
+   "paragraphs": [
+    "Podle organizace cestovního ruchu trvá přejezd ostrova z východu na západ asi 1 hodinu 15 minut a ze severu na jih asi 1 hodinu 20 minut. Níže jsou vzdálenosti po silnici mezi hlavními letovisky a doby jízdy bez zácp. Silnice kolem Port Louis se ve špičce zpomalují, proto si při průjezdu kolem hlavního města nechte více času."
+   ],
+   "bullets": [
+    "**Grand Baie – Port Louis:** asi 26 km a 20 minut, v ranní špičce 30 až 45 minut.",
+    "**Flic en Flac – Port Louis:** asi 25 km a 30 minut, v ranní špičce 30 až 45 minut.",
+    "**Flic en Flac – Le Morne:** asi 30 km a 35 minut.",
+    "**Grand Baie – Belle Mare:** asi 36 km a 40 minut.",
+    "**Flic en Flac – Grand Baie:** asi 50 km a 50 minut.",
+    "**Flic en Flac – Belle Mare:** asi 56 km a 1 hodina.",
+    "**Blue Bay – Le Morne:** asi 56 km a 1 hodina 5 minut až 1 hodina 10 minut.",
+    "**Le Morne – Grand Baie:** asi 70 km a 1 hodina 10 minut.",
+    "**Le Morne – Belle Mare:** asi 78 km a 1 hodina 25 minut."
+   ]
+  },
+  {
+   "title": "Auto a skútr z půjčovny: řidičský průkaz, jízda vlevo a žlutá křída",
+   "paragraphs": [
+    "Jezdí se vlevo a přednost mají vozidla přijíždějící zprava. Vezměte si plnohodnotný řidičský průkaz své země. Půjčovny ho vyžadují, i když máte mezinárodní řidičský průkaz. S podmínkami půjčoven se setká většina cestujících. Místní Mauritius Car Rental vyžaduje věk od 21 do 75 let a nejméně dva roky držení řidičského průkazu. U průkazu psaného nelatinkovým písmem, jako je arabské, čínské či japonské písmo nebo cyrilice, vyžaduje i mezinárodní řidičský průkaz. Britská vláda upozorňuje, že půjčovny často požadují mezinárodní průkaz, roční praxi nebo vyšší minimální věk. Další pravidla závisí na zemi vydání průkazu, jak ukazují cestovní doporučení jednotlivých vlád: britský průkaz s fotografií platí sám o sobě, kanadský platí až čtyři týdny a německé ministerstvo zahraničí požaduje mezinárodní průkaz k německému průkazu drženému nejméně rok, případně dočasné povolení od oddělení dopravní policie v Line Barracks v Port Louis, a zároveň uvádí, že německá kartička bývá v praxi tolerována. Pokud váš průkaz není psaný latinkou nebo pokud cestovní doporučení vaší vlády uvádí, že mezinárodní průkaz potřebujete, vyřiďte si ho doma před odletem.",
+    "Mauritius Car Rental nabízí malé hatchbacky Hyundai i10, Nissan AK13 a Honda Fit od 61 USD (asi 2 900 MUR) za den a Hyundai i20 od 65 USD (asi 3 100 MUR) s neomezeným počtem kilometrů. Za týden platíte jako za šest dní. Za přistavení nebo převzetí na letišti účtuje v každém směru 15 EUR (asi 780 MUR) a u hotelu 10 EUR (asi 520 MUR); při pronájmu na více než 10 dní je přistavení i převzetí zdarma na letišti i u hotelu. Spoluúčast je u menších aut 675 EUR (asi 35 200 MUR) a u větších 1 080 EUR (asi 56 300 MUR). V oblasti Belle Mare půjčuje Belle Mare Tours malá auta s automatem od 36 EUR (asi 1 900 MUR) za den s plným pojištěním a neomezeným počtem kilometrů. Přistavení a převzetí u hotelů v Belle Mare, Trou d’Eau Douce, Palmaru a Poste Lafayette je zdarma. Půjčuje také skútry s automatem za 20 EUR (asi 1 000 MUR) za den se dvěma přilbami a zámkem a pro krátké pobyty přijímá běžný průkaz vydaný ve vaší zemi.",
+    "Řidiči mají vozit žlutou křídu nebo jinou žlutou značkovací pomůcku, aby po nehodě či poruše před přemístěním auta označili na vozovce jeho polohu a registrační značku. Nehody jsou časté. Mimo města bývají silnice úzké, nerovné a špatně osvětlené, s hlubokými příkopy a bez svodidel. Motorky v noci často jezdí bez světel, po hlavních silnicích chodí pěší a jezdí cyklisté a zabíhají na ně toulaví psi. Důsledně dodržujte vyznačené rychlostní limity. Pevných i mobilních radarů je hodně. Většinu delších tras pokrývají dvě dálnice. M1 vede z letiště do Port Louis a pokrývá asi 46 km z celkových 47 km. M2 pokračuje z Port Louis na sever ke Grand Baie a pokrývá zhruba 23 km z celkových 26 km.",
+    "Limit alkoholu v krvi je 0,2 g/l, čtvrtina anglického limitu. Pokud řídíte, nepijte. V zaparkovaném autě nenechávejte nic na očích, ani na pláži. Benzín (mogas) stojí 77,70 MUR za litr a nafta (gas oil) 78,35 MUR. Ceny platí od 29. září 2026."
+   ]
+  },
+  {
+   "title": "Taxíky na výlety a večerní jízdy",
+   "paragraphs": [
+    "Mimo letiště většina taxíků nemá taxametr. Před odjezdem si dohodněte cenu za auto a u celodenního pronájmu i čas a zastávky. Využívejte pouze registrované taxíky. Čekají před hotely a nákupními centry a večer po skončení autobusového provozu jsou nejběžnějším způsobem dopravy. Taxi vám zavolá hotel nebo restaurace. Místní aplikace Yugo objednává registrované taxíky a cenu ukazuje před potvrzením.",
+    "Celodenní taxi se hodí na jihozápad se zastávkami v Chamarelu i Le Morne nebo na den v Port Louis z plážového letoviska. Orientačně stojí soukromý výlet po jihu od Belle Mare Tours s řidičem a průvodcem v jedné osobě od 90 EUR (asi 4 700 MUR) za vozidlo na zhruba osm hodin. Řidič vás vyzvedne u kteréhokoli hotelu mezi 07:30 a 09:30 a zastaví u kráteru Trou aux Cerfs, Grand Bassin, vyhlídky Black River Gorges a v Chamarelu. Vstupy a oběd se platí zvlášť. Celodenní taxi zajišťují také aplikace Yugo a hotely. Při přesunu mezi pobřežími se zavazadly si u Yugo nebo Belle Mare Tours rezervujte auto mezi hotely za pevnou cenu. Obě služby cenu ukážou před potvrzením. Oficiální ceník platí pouze pro jízdy z letiště.",
+    "Auto nebo taxíky na týden pro dvě osoby při výše uvedených cenách: malé auto od Mauritius Car Rental stojí na sedm dní jako šest dní pronájmu, tedy 366 USD (asi 17 500 MUR), k tomu 30 EUR (asi 1 600 MUR) za přistavení a převzetí na letišti a asi 2 300 MUR za benzín na 500 km se spotřebou kolem 6 litrů na 100 km, celkem zhruba 21 400 MUR. Bez auta vyjde týden na jednom pobřeží se zpátečním letištním transferem od Belle Mare Tours (99 EUR, asi 5 200 MUR) a dvěma soukromými celodenními výlety autem po jihu a severu (po 90 EUR, zhruba 9 400 MUR za oba) asi na 14 500 MUR. S oficiálním letištním taxi oběma směry do Grand Baie nebo Belle Mare (7 000 MUR) místo transferu je to asi 16 400 MUR. Týden s autem od Belle Mare Tours v oblasti Belle Mare při sazbě 36 EUR stojí asi 13 100 MUR, případně asi 18 300 MUR se zpátečním transferem. Na týden u pláže se dvěma výlety vyjdou levněji taxíky a organizované výlety. Auto se vyplatí při jízdách po většinu dní nebo přesunech mezi pobřežími."
+   ]
+  },
+  {
+   "title": "Autobusy mezi městy a vesnicemi",
+   "paragraphs": [
+    "Autobusy jezdí po celém ostrově a jsou levné. Běžné spoje zastavují všude, expresní jsou rychlejší a klimatizované, ale méně časté. Ve městech jezdí od 05:30 do 20:00, na venkově od 06:30 do 18:30, přibližně každých 15 minut. Pozdní spoj mezi Port Louis a Curepipe jezdí do 23:00.",
+    "Jízdné se určuje podle tarifních úseků mezi stanovenými zastávkami. Podle předpisů platných od 8. května 2022 platí dospělý 17 MUR za jeden úsek, 24 až 41 MUR za dva až dvanáct úseků, 44 MUR za 13 až 30 úseků a 47 MUR za delší cestu. Dítě platí 8 až 21 MUR. Průvodčímu řekněte cíl a plaťte v autobuse pokud možno přesnou částkou. Noste proto drobné bankovky a mince a lístek si nechte pro případ kontroly.",
+    "Port Louis má dvě hlavní autobusová nádraží. Spoje na severní a západní pobřeží i do Belle Mare odjíždějí ze severního nádraží na Immigration Square, v jízdních řádech uváděného jako Transportation Centre. Autobusy z letiště a měst ve vnitrozemí jezdí na Victoria Square vedle stanice metra Victoria. Obě nádraží spojuje ve všední dny každých 5 až 10 minut linka 190. Klimatizovaný expres 215 do Grand Baie stojí 43 MUR a ve všední dny jezdí každých 30 minut. Poslední autobus odjíždí z Port Louis v 17:00 a z Grand Baie v 17:30 ve všední dny a v sobotu, pro neděli nejsou časy uvedeny. Zastávková linka 82 jede podél pobřeží přes Triolet, Trou aux Biches a Mont Choisy za 44 MUR, na tři zastávky v Grand Baie trvá 51 až 58 minut a jezdí zhruba každou hodinu; poslední odjezd z Port Louis je v 17:15. Do Flic en Flac jezdí linka 123 přímo do Wolmaru za 44 MUR, na zastávky ve Flic en Flac trvá 48 až 50 minut a přes den jezdí každých 15 až 20 minut. Poslední odjíždí z Port Louis v 18:15 a z Wolmaru v 19:00. Do Belle Mare jezdí linka 236 přes Centre de Flacq za 44 MUR.",
+    "Na severu spojuje linka 95 Grand Baie, Trou aux Biches a Triolet s Beau Plan, zastávkou pro L’Aventure du Sucre, a Pamplemousses. Z Grand Baie do Beau Plan trvá cesta asi 45 minut a stojí 41 MUR. Z letiště nejezdí do plážových letovisek žádný přímý autobus. Do Grand Baie jeďte linkou 198 na Victoria Square, linkou 190 na severní nádraží a tam přestupte na 215 nebo 82. Do Belle Mare jeďte linkou 9 do Curepipe a poté linkou 17 z nádraží Jan Palach North přes Centre de Flacq do Belle Mare. Do Le Morne a na jihozápad jezdí linka 5 z Quatre Bornes přes křižovatku na Flic en Flac, Tamarin, Black River, Case Noyale a La Gaulette k zastávkám ve vesnici Le Morne a u jejích hotelů, pak do Baie du Cap. Stojí 44 MUR, ve všední dny jezdí každých 15 až 20 minut a celá trasa trvá asi 1 hodinu 45 minut. Poslední autobus odjíždí z Quatre Bornes v 16:30 a z Baie du Cap v 14:30, takže po dni na pláži Le Morne budete cestovat zpět taxíkem. Do Chamarelu jezdí linka 5A z Baie du Cap pouze v době školních spojů a ve špičce. Autobusy se hodí na den v okolí Port Louis, Curepipe nebo na jednom úseku pobřeží. Se zavazadly nebo mezi vzdálenými pobřežími ušetříte autem či taxíkem hodiny."
+   ]
+  },
+  {
+   "title": "Metro Express: z Port Louis do Curepipe",
+   "paragraphs": [
+    "Metro Express je lehká kolejová dráha, která vede od stanic Victoria a Immigration v hlavním městě přes St Louis, Beau Bassin, Rose Hill Interchange, Quatre Bornes Interchange, Phoenix a Vacoas Interchange do Curepipe Interchange, s odbočkou do Ebène. Stanice Immigration je nejblíže Aapravasi Ghat, o němž píšeme v [průvodci po Port Louis](mauritius/port-louis). Žádná stanice není u letiště ani v plážovém letovisku, takže se metro hodí hlavně na den v hlavním městě, pokud bydlíte ve vnitrozemí.",
+    "Podle provozovatele jezdí tramvaje každých 10 minut od 06:00 do 19:00 denně včetně svátků. Lístek koupíte v automatu na kterékoli stanici. Karta MECard pro dospělého stojí 150 MUR a zahrnuje kredit 100 MUR. Podle projetých stanic stojí jízda s kartou 32–52 MUR a na jednorázový lístek 35–55 MUR. Z Rose Hill Interchange do stanice Victoria zaplatíte 38 MUR s kartou a 40 MUR za jednotlivou jízdu, z Curepipe Interchange do stanice Victoria 52 MUR a 55 MUR.",
+    "Při vstupu i při výstupu přiložte kartu nebo lístek ke čtečce. Probíhají kontroly a za jízdu bez platného jízdného může hrozit pokuta až 5 000 MUR a až dva roky vězení."
+   ]
+  },
+  {
+   "title": "Lodě na Île aux Cerfs a další ostrůvky",
+   "paragraphs": [
+    "Île aux Cerfs je soukromý ostrov v laguně u východního pobřeží, otevřený denně od 09:00 do 18:00. Na severním cípu najdete bílý písek pod přesličníky, jednoduché plážové bary a mělkou průzračnou vodu v laguně chráněné útesem, kde můžete zkusit parasailing, vodní lyžování nebo jízdu motorovým člunem. Na ostrově je také 18jamkové golfové hřiště od Bernharda Langera. Každá plavba závisí na moři. Kapitáni podle počasí nebo vln mění trasu, proto si plavbu naplánujte na začátek pobytu a nechte si po ní jeden volný den. Na ostrov jezdí dva typy lodí. Z veřejného mola Pointe Maurice u Shangri-La Le Touessrok za Trou d’Eau Douce plují každých 30 minut k molu Masala u pláží vlastní lodě ostrova pro 24 cestujících. Hosté s balíčkem mohou jet od 09:00, pravidelná kyvadlová doprava je od 09:30 do 18:00 a lodní spoj pro golfisty jezdí od 06:40 každých 20 minut. Ostrov nabízí plavbu z Pointe Maurice ve dvou celodenních balíčcích, které je nutné objednat předem. Oba zahrnují loď, hlídané parkoviště, uvítací koktejl, oběd, jeden nápoj, lehátko podle dostupnosti a poslední zpáteční loď v 17:00. Balíček od pondělí do pátku se servírovaným obědem stojí 1 950 MUR za dospělého a 1 550 MUR za dítě ve věku 3–9 let. Víkendový rodinný balíček v sobotu a neděli s obědem formou bufetu stojí 1 350 MUR za dospělého a 950 MUR za dítě ve věku 3–9 let.",
+    "Z vesnice Trou d’Eau Douce vás na ostrov vezmou motorové čluny a plavbu můžete spojit s vodopádem Grand River South East a grilovaným obědem na ostrůvku. Například u Storm Boats je sraz ve vesnici v místě Four à Chaud v 09:30 a návrat v 16:00. Zpáteční plavbu na ostrov s odjezdy každých 30 minut nabízí za 20 EUR, plavbu se zastávkou u vodopádu za 22 EUR a celodenní variantu s vodopádem a obědem za 45 EUR. Při online slevě jsou ceny 18 EUR, 20 EUR a 40,50 EUR. Ostrov a vodopád popisuje náš [průvodce po Belle Mare](mauritius/belle-mare-and-the-east).",
+    "Na severu jezdí katamarány a rychlé čluny na Îlot Gabriel, ostrůvek s oslnivě bílým pískem, a kolem přírodní rezervace Coin de Mire, známé šnorchlováním, kde není dovoleno vystoupit. Například Belle Mare Tours vypravuje sdílený celodenní katamarán na Île Plate, Îlot Gabriel a kolem Coin de Mire od Sunset Boulevard v Grand Baie v 09:00. Plavba s obědem na palubě trvá asi osm hodin a stojí od 65 EUR (asi 3 400 MUR) za osobu. Den popisuje náš [průvodce po Grand Baie a severu](mauritius/grand-baie-and-the-north). Na jihovýchodě plují po mořském parku Blue Bay lodě s proskleným dnem i výlety se šnorchlováním. Na Île aux Aigrettes, přírodní rezervaci 850 m od břehu v zálivu Mahébourg, se dostanete jen s průvodcem. Rezervujte u Mauritian Wildlife Foundation na +230 631 2396, kde vám sdělí čas lodi. Místní agentura Mauritius Attractions prodává plavbu z Pointe Jérôme, vstup do rezervace a 90minutovou procházku s průvodcem za 24 EUR za dospělého. Podrobnosti najdete v [průvodci po Blue Bay a Mahébourgu](mauritius/blue-bay-and-mahebourg). Každá loď přepravující platící cestující má registrační číslo začínající PC. Vyberte loď s provozovatelem, který má licenci turistického úřadu a dostatek záchranných vest, a oblékněte si tu, kterou dostanete.",
+    "Na západním pobřeží lodě vyplouvají brzy za delfíny dlouhozobými a skákavými, kteří žijí u pobřeží, a k Île aux Bénitiers, ostrůvku v laguně pod Le Morne. Celodenní plavba Karlos Excursions za 6 500 MUR na osobu odplouvá z Le Morne v čase, který si vyberete od 06:30. Zahrnuje pozorování delfínů, šnorchlování u Crystal Rock a grilování na pláži ostrůvku Île aux Bénitiers s živou hudbou sega. Za plaváním s delfíny vyplouvá Whale Dream v 06:00 z jachtařského klubu v Black River. Za místo na sdíleném výletu s plaváním s delfíny a pozorováním velryb, který trvá asi tři a půl až čtyři a půl hodiny, zaplatíte 8 000 MUR. Pokud chcete vyrazit později, Catamaran Cruises Mauritius pořádá sdílenou šestihodinovou plavbu z Black River na Île aux Bénitiers v 09:00 od 70 EUR (asi 3 650 MUR) za osobu. Lodě porovnává náš [průvodce po Flic en Flac a západu](mauritius/flic-en-flac-and-the-west)."
+   ]
+  },
+  {
+   "title": "Let na Rodrigues",
+   "paragraphs": [
+    "Rodrigues, klidnější sesterský ostrov jen o něco více než 600 km východně, je kopcovitý sopečný ostrov dlouhý 18 km a široký 8 km. Obklopuje ho rozlehlá laguna vhodná pro kitesurfing, potápění a rybaření. V rezervaci François Leguat můžete v tichém údolí procházet mezi stovkami želv obrovských. Krátká plavba vás dovede na ostrůvek Île aux Cocos s bílým pískem a mořskými ptáky. Turistický úřad doporučuje přidat k dovolené na Mauriciu pět až sedm dní na Rodrigues.",
+    "Air Mauritius létá z hlavního letiště na Rodrigues pětkrát denně. Let trvá asi 1 hodinu 35 minut a končí v Plaine Corail. Zpáteční letenky na webu aerolinky začínají asi na 11 200 MUR. Vezměte si na let cestovní pas, i když oba ostrovy patří ke stejnému státu. Další podrobnosti uvádí [průvodce vstupem na Mauricius](mauritius/entry-mauritius). Osobní loď společnosti Mauritius Shipping Corporation v aktuálním jízdním řádu na Rodrigues nepluje, proto plánujte let."
+   ]
+  },
+  {
+   "title": "Sezona cyklonů a dny na cestě",
+   "paragraphs": [
+    "Oficiální sezona cyklonů trvá od 1. listopadu do 15. května. Letiště se uzavírá do tří hodin od výstrahy III. stupně, po třech hodinách od jejího vyhlášení je zakázáno řídit, během cyklonu nikdo nesmí opustit ubytování a pojištění auta často přestává platit. Na den před letem domů si proto neplánujte dlouhý přejezd mezi pobřežími. Výstrahy vysvětluje náš [průvodce zdravím a bezpečností](mauritius/health-and-safety-mauritius) a jednotlivé měsíce porovnáváme v [průvodci termínem návštěvy](mauritius/best-time-mauritius)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Kolik stojí taxi z letiště na Mauriciu?",
+   "a": "Oficiální ceny letištních taxíků jsou 1 000 MUR do Blue Bay nebo Mahébourgu, 2 500 MUR do Port Louis, 3 000 MUR do Flic en Flac a 3 500 MUR do Grand Baie, Belle Mare nebo Le Morne. Mezi 23:00 a 05:00 se může účtovat 10–20 % navíc za noční jízdu a platba kartou přidává 10 %."
+  },
+  {
+   "q": "Jezdí z letiště do letovisek vlak nebo autobus?",
+   "a": "Na letiště nejezdí vlak a žádný autobus nejede přímo do plážového letoviska. Na letištním parkovišti zastavují linky 9, 10 a 198. Do Grand Baie jeďte linkou 198 na Victoria Square v Port Louis, spojem 190 na severní nádraží a dál linkou 215 nebo 82. Do Belle Mare jeďte linkou 9 do Curepipe a dál linkou 17. Se zavazadly je mnohem snazší taxi, rezervovaný transfer či auto z půjčovny."
+  },
+  {
+   "q": "Kolik stojí autobus na Mauriciu?",
+   "a": "Jízdenka pro dospělého stojí od 17 MUR za jeden úsek po 47 MUR za nejdelší jízdu a platí se průvodčímu v autobuse. Z Port Louis stojí linka 215 do Grand Baie 43 MUR a linky 82 do Grand Baie, 123 do Flic en Flac a 236 do Belle Mare stojí 44 MUR."
+  },
+  {
+   "q": "Po které straně se na Mauriciu jezdí?",
+   "a": "Jezdí se vlevo stejně jako ve Spojeném království a přednost mají vozidla zprava."
+  },
+  {
+   "q": "Jaký řidičský průkaz potřebuji na Mauriciu?",
+   "a": "Mějte s sebou plnohodnotný řidičský průkaz z domovské země. Mauritius Car Rental požaduje věk od 21 do 75 let a průkaz držený dva roky. Pokud je vytištěn jiným písmem než latinkou, vyžaduje i mezinárodní řidičský průkaz. Ten mohou požadovat také jiné půjčovny. Podle země vydání platí následující: britský průkaz s fotografií je přijímán, kanadský platí až čtyři týdny a německé ministerstvo zahraničí požaduje k německému průkazu také mezinárodní. Vyřiďte si mezinárodní průkaz doma, pokud váš průkaz není v latince nebo jej požaduje doporučení vaší vlády."
+  },
+  {
+   "q": "Jak se dostanu na Île aux Cerfs?",
+   "a": "Lodí ze dvou míst poblíž Trou d’Eau Douce. Z mola Pointe Maurice je v předem rezervovaných denních balíčcích zahrnuta kyvadlová loď ostrova. Balíček s obědem stojí ve všední den 1 950 MUR za dospělého a o víkendu 1 350 MUR. Poslední zpáteční loď v rámci balíčku jede v 17:00. Bez balíčku odplouvá Storm Boats z Four à Chaud ve vesnici Trou d’Eau Douce v 09:30 a vrací se v 16:00. Zpáteční cesta stojí 20 EUR, při rezervaci online 18 EUR."
+  },
+  {
+   "q": "Kolik stojí Metro Express?",
+   "a": "Jedna jízda stojí 32 až 52 MUR s kartou MECard pro dospělé a 35 až 55 MUR na jednorázový lístek. Karta stojí 150 MUR a zahrnuje kredit 100 MUR. Tramvaje jezdí každých 10 minut od 06:00 do 19:00."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Airports of Mauritius · letištní taxi",
+   "supports": "Přepážka letištních taxíků je v podlaží 0 v hale cestovních kanceláří naproti východu z celní zóny. Stránka odkazuje na oficiální ceník letištních taxíků."
+  },
+  {
+   "label": "Airport Taxi Owners Association · oficiální sazebník taxi z letiště",
+   "supports": "Ceny jízd z letiště platné od ledna 2026: Blue Bay a Mahébourg 1 000 Rs, Port Louis 2 500 Rs, Flic en Flac 3 000 Rs, Tamarin a Trou d’Eau Douce 3 200 Rs, Grand Baie, Belle Mare a Le Morne 3 500 Rs. Noční příplatek 10–20 % v době 23:00–05:00 a 10 % za platbu kartou. Běžná zavazadla v ceně. Jízdné se může měnit o svátcích, ve špičce nebo při zastávkách navíc. Průměrně asi 20 minut do Blue Bay, 1 hodina až 1 hodina 15 minut na západ a 1 hodina až 1 hodina 30 minut na sever a východ."
+  },
+  {
+   "label": "Airports of Mauritius · veřejný autobus",
+   "supports": "Autobusové linky 9 (každých 10 minut), 10 (každých 20 minut) a 198 (každých 15 minut) přes letiště, doby jízdy a zastávka na parkovišti."
+  },
+  {
+   "label": "Airports of Mauritius · jízdní řád linky 198",
+   "supports": "Z Victoria Square v Port Louis do Mahébourgu přes letiště (14. minuta z 85). Poslední autobus z Mahébourgu ve všední dny v 18:10. Podle jízdních řádů linek 9 a 10 ve stejné složce odjíždějí poslední autobusy z Mahébourgu v 19:15 a 18:00."
+  },
+  {
+   "label": "Airports of Mauritius · půjčovny aut",
+   "supports": "Dvanáct přepážek autopůjčoven v podlaží 0 včetně Hertz, Sixt, Europcar, Avis a Budget."
+  },
+  {
+   "label": "Airports of Mauritius · časté otázky",
+   "supports": "Letiště se uzavře do tří hodin od výstrahy před cyklónou III. stupně. Tři hodiny po jejím vydání platí zákaz jízdy autem."
+  },
+  {
+   "label": "Metro Express Mauritius · cesta tramvají",
+   "supports": "Provoz od pondělí do neděle včetně svátků od 6:00 do 19:00 každých 10 minut (provozovatel může interval změnit). Ceny karet MECard a jízdného pro dospělé i jednotlivé jízdy podle stanic (tabulky jako obrázky), přiložení karty při vstupu a výstupu a za jízdu načerno pokuta až 5 000 Rs a až 2 roky vězení."
+  },
+  {
+   "label": "Metro Express Mauritius · interaktivní mapa",
+   "supports": "Seznam stanic z Curepipe Interchange do Port Louis včetně Rose Hill Interchange, Victoria Station a Immigration Station. Mapa ukazuje Immigration Station vedle Aapravasi Ghat, asi 70 m daleko, je k němu nejblíže."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · doprava",
+   "supports": "Z východu na západ asi 45 km a kolem 1 hodiny 15 minut po silnici, ze severu na jih asi 61 km a kolem 1 hodiny 20 minut. Taxíky u hotelů a nákupních center, využívané večer po skončení autobusového provozu, cenu si dohodněte. Yugo má pevnou cenu. Běžné a expresní autobusy, městské spoje od 05:30 do 20:00, venkovské od 06:30 do 18:30, pozdní spoj Port Louis–Curepipe do 23:00, odjezdy asi každých 15 minut. Na jízdní řád se zeptejte hostitele nebo recepce. Vezměte si platný řidičský průkaz. Jízda vlevo, přednost zprava. Lodě s registračním číslem PC, záchranné vesty a licence turistického úřadu."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · ostrov Île aux Cerfs",
+   "supports": "Soukromý ostrov u východního pobřeží s bílými plážemi, průzračnou lagunou uvnitř korálového útesu a golfovým hřištěm od Bernharda Langera. Na severním cípu pláže, přesličníky a jednoduché plážové bary. Parasailing, rychlé čluny, vodní lyže a wakeboarding. Kyvadlová loď z Pointe Maurice k molu Masala každých 30 minut od 9.30 do 18.00 a golfová loď každých 20 minut."
+  },
+  {
+   "label": "Île aux Cerfs Leisure Island · oficiální web",
+   "supports": "Ostrov je přístupný denně od 09:00 do 18:00. Veřejné molo Pointe Maurice s hlídaným parkovištěm a loděmi pro 24 cestujících. Kyvadlová loď k pláži každých 30 minut od 09:30 do 18:00, golfová každých 20 minut od 06:40. Golfové hřiště s 18 jamkami."
+  },
+  {
+   "label": "Île aux Cerfs Leisure Island · balíček od pondělí do pátku",
+   "supports": "1 950 Rs za dospělého a 1 550 Rs za dítě ve věku 3–9 let, od pondělí do pátku mezi 09:00 a 17:00. Parkování, lodní doprava každých 30 minut od 09:00 (poslední návrat v 17:00), uvítací koktejl, oběd, nápoj a lehátko. Rezervace povinná."
+  },
+  {
+   "label": "Île aux Cerfs Leisure Island · rodinný víkendový balíček",
+   "supports": "1 350 Rs za dospělého a 950 Rs za dítě ve věku 3–9 let, v sobotu a v neděli. Sraz u mola Pointe Maurice vedle Shangri-La Le Touessrok. Parkování, lodní doprava, oběd formou bufetu a lehátko."
+  },
+  {
+   "label": "Storm Boats · výlet rychlým člunem na Île aux Cerfs",
+   "supports": "Sraz na Four à Chaud v Trou d’Eau Douce, odjezd 09:30, návrat 16:00. Jen doprava 20 EUR, s vodopádem GRSE 22 EUR a kompletní balíček s obědem 45 EUR. Po slevě online 18 EUR, 20 EUR a 40,50 EUR. Lodě jezdí každých 30 minut."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · sever ostrova",
+   "supports": "Plavby člunem a katamaránem ze severu k severním ostrovům včetně Îlot Gabriel, „ostrovního ráje s oslnivě bílým pískem“, a Coin de Mire, známého šnorchlováním."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · ostrůvek Coin de Mire",
+   "supports": "Dostupný rychlým člunem nebo katamaránem. Vylodění je zakázáno, protože jde o chráněnou přírodní rezervaci."
+  },
+  {
+   "label": "Air Mauritius · lety na Rodrigues",
+   "supports": "Rodrigues leží jen něco přes 600 km na východ. Denně pět spojů z mezinárodního letiště SSR do Plaine Corail, doba letu 1 hodina 35 minut. V nabídce za posledních 48 hodin zpáteční letenky Mauricius–Rodrigues od 11 215 MUR."
+  },
+  {
+   "label": "Britské FCDO · bezpečnost na Mauriciu",
+   "supports": "Britský průkaz s fotografií se uznává. Žlutá křída nebo značkovač. Limit alkoholu za volantem je čtvrtinový oproti Anglii. Časté nehody, neosvětlené motorky a pěší i cyklisté na hlavních silnicích. Při cyklóně zákaz opustit ubytování a pojištění auta často neplatí. Půjčovny často mají přísnější požadavky, například rok praxe, vyšší minimální věk a mezinárodní řidičský průkaz. Chodci a cyklisté používají hlavní komunikace včetně dálnic."
+  },
+  {
+   "label": "Kanadská vláda · cestovní doporučení pro Mauricius",
+   "supports": "Kanadský průkaz platí až čtyři týdny. Úzké, nerovné, špatně osvětlené silnice s hlubokými příkopy a bez svodidel. Většina taxíků nemá taxametr. Využívejte registrované taxíky."
+  },
+  {
+   "label": "Německé ministerstvo zahraničí · cestovní a bezpečnostní doporučení pro Mauricius",
+   "supports": "Mezinárodní průkaz k německému průkazu drženému rok nebo dočasné povolení od dopravní policie v Line Barracks v Port Louis. Toulaví psi a radary. Veřejná doprava se po nepokojích v říjnu 2026 postupně obnovila a stále je mírně omezená, bez uvedení dotčených linek (stránka z 5. prosince 2026). Pro let mezi hlavním ostrovem a Rodrigues je nutný cestovní pas nebo občanský průkaz. Důsledně dodržujte vyznačené rychlostní limity. Německý průkaz ve formě kartičky je v praxi tolerován."
+  },
+  {
+   "label": "France Diplomatie · bezpečnost na Mauriciu",
+   "supports": "V zaparkovaných vozidlech nenechávejte viditelně tašky ani jiné věci, a to ani na pláži."
+  },
+  {
+   "label": "State Trading Corporation · maloobchodní ceny",
+   "supports": "Benzín (mogas) za 77,70 Rs a nafta (gas oil) za 78,35 Rs za litr od 29. září 2026."
+  },
+  {
+   "label": "Mauritius Meteorological Services · sezonní výhled na roky 2026–2027",
+   "supports": "Oficiální sezona cyklonů od 1. listopadu do 15. května."
+  },
+  {
+   "label": "Taxislužba Yugo Mauritius",
+   "supports": "Objednávání registrovaných taxíků s automatickým výpočtem ceny před výběrem způsobu platby a možnost taxi na celý den bez uvedené ceny."
+  },
+  {
+   "label": "Mauritius Car Rental · vozidla a ceny",
+   "supports": "Hyundai i10, Nissan AK13 a Honda Fit od 61 $, Hyundai i20 od 65 $."
+  },
+  {
+   "label": "Mauritius Car Rental · všeobecné podmínky",
+   "supports": "Minimální věk 21 let, nejvyšší 75 let. Řidičský průkaz nejméně dva roky. V některých případech, pokud je národní průkaz v jiném písmu než latince (arabském, čínském, japonském nebo cyrilici), je vedle plnohodnotného průkazu zapotřebí i mezinárodní průkaz. Spoluúčast 675 EUR a 1 080 EUR podle kategorie. Přistavení a převzetí kdekoli na ostrově po 10 EUR, na letišti po 15 EUR za směr. U pronájmu delšího než 10 dní je přistavení i převzetí zdarma na letišti, u hotelu nebo u soukromého ubytování."
+  },
+  {
+   "label": "Trasy OSRM na datech OpenStreetMap",
+   "supports": "Vzdálenosti po silnici z letiště: Grand Baie 72 km a další letoviska 11, 47, 47, 48 a 49 km."
+  },
+  {
+   "label": "Trasy OSRM na datech OpenStreetMap · dálnice",
+   "supports": "Z letiště do Port Louis 47,2 km, z toho 46,3 km na M1 (Port Louis – The South Motorway). Z Port Louis do Grand Baie 25,8 km, z toho 23,2 km na M2 (Port Louis – The North Motorway). Stejná trasovací služba s opačným pořadím bodů."
+  },
+  {
+   "label": "Mauritius Car Rental · podmínky pronájmu",
+   "supports": "Neomezený počet kilometrů. Při rezervaci 7 dní platíte jen za 6. Sazby jsou za 24hodinové období. Přistavení u hotelů a na letišti."
+  },
+  {
+   "label": "Mauritius Shipping Corporation · jízdní řád",
+   "supports": "Tabulka pro Rodrigues (Port Louis – Port Mathurin – Port Louis) neuvádí žádné plavby."
+  },
+  {
+   "label": "Belle Mare Tours · plavba katamaránem ke třem severním ostrovům",
+   "supports": "Od 65 EUR, odjezd v 09:00, asi 8 hodin. Sraz na Sunset Boulevard v Grand Baie. Oběd na palubě. Île Plate, Îlot Gabriel a Coin de Mire. Trasa se může měnit podle počasí, stavu moře nebo přílivu a odlivu."
+  },
+  {
+   "label": "Trasy OSRM na datech OpenStreetMap · tabulka tras mezi letovisky",
+   "supports": "Vzdálenosti po silnici a doby jízdy bez zácp mezi Grand Baie, Flic en Flac, Belle Mare, Le Morne, Port Louis a Blue Bay: Grand Baie–Port Louis 25,6 km a 20 minut; Flic en Flac–Port Louis 25,3 km a 29 minut; Flic en Flac–Le Morne 30,4 km a 35 minut; Grand Baie–Belle Mare 35,9 km a 40 minut; Flic en Flac–Grand Baie 50,5 km a 48 minut; Flic en Flac–Belle Mare 55,7 km a 61 minut; Le Morne–Blue Bay 56,2 km a 64 minut (opačně 59,3 km a 68 minut); Grand Baie–Le Morne 70,4 km a 72 minut (opačně 72,5 km); Le Morne–Belle Mare 77,7 km a 85 minut."
+  },
+  {
+   "label": "National Land Transport Authority · novela předpisu o autobusovém jízdném z roku 2022",
+   "supports": "Platí od 8. května 2022, nejnovější tarif na stránce úřadu ke stažení. Jízdné pro dospělého podle počtu úseků: 17 Rs (1), 24 Rs (2), 30 Rs (3–4), 35 Rs (5–6), 39 Rs (7–8), 41 Rs (9–12), 44 Rs (13–30), 47 Rs (nad 30). Dítě 8 až 21 Rs. Linka 215 Port Louis (Transportation Centre) – Grand Bay 43 Rs za dospělého."
+  },
+  {
+   "label": "National Land Transport Authority · čísla autobusových linek",
+   "supports": "Linka 236 Port Louis (Transportation Centre) – Central Flacq – Belle Mare (Waterpark), 29 tarifních úseků. Linka 123 Port Louis (Transportation Centre) – Bambous – Wolmar, 15 úseků. Linka 82 Port Louis (Transportation Centre) – Triolet – Trou aux Biches – Mon Choisy – Grand Baie – Cap Malheureux – Saint Antoine. Linka 95 Pamplemousses – Beau Plan (Aventure du Sucre) – Triolet – Trou aux Biches – Grand Baie – Saint Antoine. Linka 9 Curepipe (Jan Palach South) – letiště SSR – Mahébourg. Linka 17 Curepipe (Jan Palach North) – Central Flacq (Bus Station) / Belle Mare."
+  },
+  {
+   "label": "National Land Transport Authority · jízdní řády autobusových linek 82, 95 a 123",
+   "supports": "Linka 82 (TBS) Port Louis (Transportation Centre) – Saint Antoine, každých 60 minut, poslední autobus z Port Louis v 17:15. Trou aux Biches (Hotel) úsek 11, Mon Choisy 12, Grand Baie (La Pointe Supermarket) úsek 14 v 51. minutě, (M.C.B.) úsek 15 v 55. minutě, (Merville Hotel) úsek 16 v 58. minutě. Linka 95 (TBS): Grand Baie (M.C.B.) úsek 13 v 52. minutě, Beau Plan (Aventure du Sucre) úsek 24 v 96. minutě. Linka 123 (NTC) Port Louis (Transportation Centre) – Wolmar: první a poslední autobus z Port Louis v 05:15 a 18:15 a z Wolmaru v 06:10 a 19:00. Ve všední dny každých 15 až 20 minut od 05:15 do 17:45. Flic en Flac (Government School) úsek 13 ve 48. minutě, (Golden Beach Restaurant) úsek 14 v 50. minutě."
+  },
+  {
+   "label": "National Land Transport Authority · jízdní řád autobusové linky 215",
+   "supports": "Linka 215 (TBS, klimatizované autobusy) Port Louis (Transportation Centre) – Grand Bay (La Jonque Restaurant) každých 30 minut ve všední dny. První a poslední autobus z Port Louis v 07:05 a 17:00, z Grand Bay v 06:30 a 17:30, ve všední dny a v sobotu. Nedělní časy nejsou uvedeny."
+  },
+  {
+   "label": "National Land Transport Authority · jízdní řád autobusové linky 190",
+   "supports": "Linka 190 mezi Port Louis (Transportation Centre) a Port Louis (Victoria Square) jezdí ve všední dny každých 5 až 10 minut, z Transportation Centre od 06:00 do 19:00."
+  },
+  {
+   "label": "OpenStreetMap · autobusové nádraží Immigration Square",
+   "supports": "Autobusové nádraží Immigration Square v Port Louis, též North Bus Station (Gare du Nord)."
+  },
+  {
+   "label": "National Land Transport Authority · pravidla pro cestující",
+   "supports": "Sdělte cíl jízdy a pokud možno zaplaťte přesné jízdné. Kartu ukažte průvodčímu a lístek na vyžádání předložte revizorovi."
+  },
+  {
+   "label": "Belle Mare Tours · transfery z letiště a na letiště",
+   "supports": "Pevné ceny za vozidlo se setkáním s řidičem, cedulkou se jménem a čekáním zdarma. Běžné auto do 4 osob: 40 EUR jedním směrem či 72 EUR zpátečně pro zónu 2 (Mahébourg, Blue Bay, Pointe d’Esny, Grand Port, Ferney), 55 EUR či 99 EUR pro zónu 1 (zbytek ostrova). Taxi mezi hotely po celém ostrově za pevnou cenu v EUR zobrazenou v online kalkulačce před rezervací."
+  },
+  {
+   "label": "Belle Mare Tours · soukromý výlet po jihu",
+   "supports": "Od 90 EUR za vozidlo, soukromé auto s řidičem a průvodcem v jedné osobě, asi 8 hodin, odjezd mezi 7:30 a 9:30, vyzvednutí u hotelu kdekoli na ostrově. Trou aux Cerfs, Floréal, Grand Bassin, vyhlídka Black River Gorges, Chamarel a vyhlídka na Bénitier. Vstupné a oběd nejsou v ceně."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · ostrov Rodrigues",
+   "supports": "Kopcovitý sopečný ostrov dlouhý 18 km a v nejširším místě 8 km, obklopený korálovými útesy s rozlehlou lagunou pro vodní sporty a rybaření, kitesurfing, pěší turistiku a potápění. V údolí rezervace François Leguat se chodí mezi stovkami želv obrovských. Ile aux Cocos je ostrůvek s bílým pískem známý mořskými ptáky a přírodní rezervací. K dovolené na Mauriciu přidejte 5–7 dní na Rodrigues."
+  },
+  {
+   "label": "Belle Mare Tours · pronájem aut a skútrů",
+   "supports": "Úsporná auta s automatem za 36 EUR nebo 40 EUR na den s plným pojištěním, neomezeným počtem kilometrů a asistenční službou 24/7. Skútry s automatem za 20 EUR na den se dvěma přilbami a zámkem. Pro hosty v oblasti Belle Mare (Belle Mare, Trou d’Eau Douce, Palmar, Poste Lafayette) je přistavení a převzetí zdarma. Pro krátký pobyt stačí národní průkaz, mezinárodní není třeba."
+  },
+  {
+   "label": "Belle Mare Tours · soukromý výlet po severu",
+   "supports": "Od 90 EUR za skupinu až 4 osob. Soukromý celodenní výlet s řidičem a průvodcem v jedné osobě, asi 8 hodin, s vyzvednutím u hotelu. Vstupné není v ceně."
+  },
+  {
+   "label": "Mauritius Revenue Authority · celní směnný kurz od 30. listopadu 2026 do 6. prosince 2026",
+   "supports": "Celní kurz daného týdne: 1 EUR = 52,1352 MUR a 1 USD = 47,8163 MUR."
+  },
+  {
+   "label": "National Land Transport Authority · jízdní řád linky 5",
+   "supports": "Linka 5 z Quatre Bornes (Traffic Centre) do Baie du Cap přes odbočku do Flic en Flac, Tamarin, Grande Riviere Noire, Case Noyale, La Gaulette a Le Morne (Hotel Junction, Le Paradis Hotel, Le Berjaya Hotel, Football Ground, End of Village). Poslední autobus denně z Quatre Bornes v 16:30 a z Baie du Cap ve 14:30. Ve všední dny interval 15 nebo 20 minut. Le Morne (Hotel Junction) je tarifní úsek 24 z 30. Celá cesta trvá 105 minut (jízdné pro dospělého 44 MUR za 13–30 úseků podle předpisů z roku 2022)."
+  },
+  {
+   "label": "National Land Transport Authority · čísla autobusových linek (linka 5A)",
+   "supports": "Linka 5 Quatre Bornes – Beaux Songes – Bambous – Riviere Noire – Le Morne – Baie du Cap, 30 úseků. Linka 5A Baie du Cap – Chamarel (Saint Anne Church) v době školních spojů a ve špičce (timer1.pdf)."
+  },
+  {
+   "label": "Karlos Excursions · delfíni, Crystal Rock a mauricijská kultura (celý den)",
+   "supports": "6 500 Rs za osobu (dospělý nebo dítě od 13 let). Pozorování delfínů, Crystal Rock a šnorchlování, grilování na pláži Île aux Bénitiers s živou hudbou sega. Plavba jihozápadní lagunou s výhledem na Le Morne. Preferované časy od 6:30. Provozovatel vyplouvá od veřejné pláže Le Morne."
+  },
+  {
+   "label": "Whale Dream · ceny a podmínky",
+   "supports": "Sdílený výlet s plaváním s delfíny a pozorováním velryb za 8 000 Rs za osobu. Základna v jachtařském klubu, Colonel Dean Avenue, Black River. Odjezd v 06:00, délka asi 3,5 až 4,5 hodiny (stránka dolphins-whales-combined)."
+  },
+  {
+   "label": "Katamaránová společnost Catamaran Cruises Mauritius",
+   "supports": "Celodenní sdílená plavba na Ilot Benitiers z Black River. Trvá 6 hodin a vyplouvá v 9:00. Od 70 EUR."
+  },
+  {
+   "label": "Protected Endemic Sanctuaries · Île aux Aigrettes",
+   "supports": "Ostrov o rozloze 27 ha v zálivu Mahébourg asi 850 m od jihovýchodního pobřeží. Přírodní rezervace od roku 1965. Prohlídka s průvodcem. O návštěvě se domluvte s Mauritian Wildlife Foundation na (230) 631 2396."
+  },
+  {
+   "label": "Mauritius Attractions · návštěva a prohlídka ostrova Île aux Aigrettes",
+   "supports": "24 EUR za dospělého, 11 EUR za dítě ve věku 4–11 let. Cena zahrnuje loď z Pointe Jérôme (asi 10 minut), vstup do ostrovní rezervace a prohlídku s průvodcem v délce asi 1 hodiny a 30 minut."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Sira Seewoosagura Ramgoolama"
+ },
+ "photos": {
+  "transport-mauritius-1": {
+   "alt": "Autobusy na nádraží v Curepipe pod jasnou oblohou",
+   "caption": "Autobusy na nádraží v Curepipe."
+  },
+  "transport-mauritius-2": {
+   "alt": "Tramvaj Metro Express čeká u nástupiště stanice Rose Hill Central",
+   "caption": "Tramvaj Metro Express ve stanici Rose Hill Central."
+  },
+  "transport-mauritius-3": {
+   "alt": "Autobus na St Jean Road v Quatre Bornes",
+   "caption": "Autobus na St Jean Road v Quatre Bornes."
+  },
+  "transport-mauritius-4": {
+   "alt": "Označník autobusové zastávky v Port Louis s linkami 69 a 156",
+   "caption": "Označník v Port Louis s linkami 69 a 156."
+  },
+  "transport-mauritius-5": {
+   "alt": "Zastávka Metro Express v Port Louis s přístřešky nad nástupišti",
+   "caption": "Zastávka Metro Express v Port Louis."
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

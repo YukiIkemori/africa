@@ -1,0 +1,48 @@
+{
+ "title": "Namibie : guides de Sossusvlei, Swakopmund et Etosha en voiture",
+ "description": "En voiture de Windhoek aux dunes de Sossusvlei, à Swakopmund et à Etosha. Formalités, location, droits d’entrée des parcs, budget, saisons et sécurité.",
+ "heading": "Namibie",
+ "intro": "La plupart des premiers voyages en Namibie se font en voiture. Une boucle d’environ 1 750 km depuis Windhoek mène au sud-ouest vers les dunes rouges de Sossusvlei, à l’ouest vers la fraîcheur de la ville atlantique de Swakopmund et au nord vers les points d’eau d’Etosha, principalement sur des pistes de gravier. Comptez en général au moins dix jours pour cette boucle. Avec deux semaines, vous pourrez ajouter les gravures rupestres et les éléphants du désert du Damaraland. Déterminez d’abord l’itinéraire et choisissez la voiture, puis réservez les lodges et camps des parcs en fonction de ce parcours.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek et le centre",
+   "intro": "Windhoek, capitale et ville d’arrivée, avec l’aéroport international Hosea Kutako (WDH) à environ 40 km à l’est et les agences de location de voitures."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei et le sud",
+   "intro": "Les dunes rouges et cuvettes d’argile blanche de Sossusvlei et Deadvlei, dans le parc du Namib-Naukluft, et le canyon de la Fish River, dans l’extrême sud."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund et la côte",
+   "intro": "Les rues de l’époque allemande et les activités dans le désert de Swakopmund, le lagon de Walvis Bay avec ses flamants roses et ses otaries, et la côte des Squelettes au nord."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha et le Damaraland",
+   "intro": "La cuvette salée et les points d’eau éclairés d’Etosha, les gravures rupestres de Twyfelfontein et les éléphants adaptés au désert du Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Quelles étapes combiner ?",
+   "description": "Choisissez entre les dunes du Namib, le littoral de Swakopmund et la faune d’Etosha, selon les hébergements et le trajet à prévoir pour chaque étape."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Les points à régler avant de réserver",
+   "description": "Renseignez-vous sur le visa, la location de voiture, l’argent, la saison et la sécurité sur les pistes de gravier, et calculez le budget de dix jours à deux."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Suivez le circuit nuit par nuit",
+   "description": "Dix jours sur la boucle classique en voiture ou quatorze en passant par le Damaraland et les deux côtés d’Etosha."
+  }
+ ]
+}

@@ -38,9 +38,10 @@ dots receives requests through the relay.
       front teaser names Easter, Eid al-Fitr and Diwali: keep them as rows when the calendar is built.
 - [x] Hungarian pages named "AsiaVela" in inflected forms (AsiaVelát, AsiaVelával ...): fixed to AfricaVela, and
       "a AfricaVela" to "az AfricaVela".
-- [ ] Festival calendar rows and entry-table rows (`site/calendar.json`, `site/entry-table.json`,
-      `site/entry-americas.json` cells): build from the reviewed entry guides and official sources once the English
-      editions are accepted (the pages appear when rows exist).
+- [x] Festival calendar rows and entry-table rows (2026-12-06): 127 calendar rows (every 2027 public holiday, Easter,
+      Eid al-Fitr, Divali, festivals and events), six entry-table rows and US/CA/AU cells, from the reviewed festival
+      and entry guides and official sources; dates and sources checked and translations reviewed by separate agents
+      (reports in the PR). The pages appear when a country is public. Festival-date Stay22 boxes use the dated rows.
 - [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
 
 ## Launch day (when the first country is published)

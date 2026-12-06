@@ -1,0 +1,48 @@
+{
+ "title": "Namibia i bil: guider til Sossusvlei, Swakopmund og Etosha",
+ "description": "Planlæg en bilrundtur fra Windhoek til klitterne i Sossusvlei, Swakopmund og Etosha. Guider til indrejse, billeje, parkafgifter, budget, sæsoner og sikkerhed.",
+ "heading": "Namibia",
+ "intro": "De fleste rejser rundt i bil på deres første besøg i Namibia. Fra Windhoek går en rundtur på omkring 1.750 km mod sydvest til Sossusvleis røde klitter, mod vest til det kølige Swakopmund ved Atlanterhavet og mod nord til vandhullerne i Etosha, mest ad grusveje. Normalt er ti dage minimum for rundturen. Med to uger kan du føje helleristningerne og ørkenelefanterne i Damaraland til ruten. Vælg først rute og bil, og book derefter lodger og parklejre efter ruten.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek og det centrale Namibia",
+   "intro": "Windhoek, hovedstaden og ankomstbyen, med Hosea Kutako Internationale Lufthavn (WDH) omkring 40 km mod øst og biludlejningsstederne."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei og det sydlige Namibia",
+   "intro": "Sossusvleis og Deadvleis røde klitter og hvide lerflader i Namib-Naukluft-parken og Fish River Canyon længst mod syd."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund og kysten",
+   "intro": "Swakopmunds gader fra den tyske tid og aktiviteter i ørkenen, Walvis Bay-lagunen med flamingoer og sæler og Skeletkysten mod nord."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha og Damaraland",
+   "intro": "Etoshas saltslette og oplyste vandhuller samt helleristningerne i Twyfelfontein og de ørkentilpassede elefanter i Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Rejsemål",
+   "title": "Hvilke steder kan du kombinere?",
+   "description": "Vælg mellem Namibs klitter, kysten ved Swakopmund og Etoshas dyreliv, og se hvor du kan bo, og hvor langt du skal køre til hvert sted."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Det skal du have styr på før du booker",
+   "description": "Få styr på visum, lejebil, penge, sæson og sikkerhed på grusveje, og find ud af, hvad ti dage for to koster."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Ruter",
+   "title": "Følg ruten nat for nat",
+   "description": "Ti dage på den klassiske bilrundtur eller fjorten med Damaraland og begge sider af Etosha."
+  }
+ ]
+}

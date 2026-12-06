@@ -1,0 +1,440 @@
+{
+ "lang": "da",
+ "source": "where-to-stay-mauritius",
+ "sourceModifiedAt": "2026-12-06",
+ "name": "Hvor skal du bo i Mauritius?",
+ "province": "Mauritius",
+ "title": "Hvor skal du bo i Mauritius? Fem kyster og femten overnatningssteder",
+ "description": "Vælg kyst først. Sammenlign Flic en Flac, Grand Baie, Le Morne, Belle Mare og Blue Bay, med tre navngivne steder på hver kyst, priser og måltider.",
+ "searchIntent": "Vælg, hvor du skal bo i Mauritius. Sammenlign Grand Baie, Flic en Flac, Le Morne, Belle Mare og Blue Bay med tre navngivne hoteller pr. kyst, priser og hvad der er inkluderet.",
+ "intro": "Mauritius er lille, men den kyst, du sover på, afgør, hvordan du tilbringer aftenen. Solnedgang over havet mod vest, en by fuld af restauranter mod nord, et bjerg og en kitesurflagune mod sydvest, en lang strand med resorts mod øst og en rolig havpark ved lufthavnen. Vælg først kysten og derefter overnatningsstedet.",
+ "answer": "Book seks nætter til en rejse på syv dage: Tre i **Flic en Flac** mod vest, en strandby med restauranter ud mod solnedgangen, og derefter tre i **Grand Baie** mod nord. Flyv ud på dag 7. **Book først** de små hoteller og pensionater, hvor nogle kun har seks til ti værelser, og ugerne omkring jul og nytår. Vælg en pris, du kan ændre, hvis dine datoer falder i cyklonsæsonen fra 1. november til 15. maj. Værelser til de seks nætter med turistafgiften på EUR 3 pr. nat for hver gæst fra 12 år koster ca. MUR 20.800 for to i lavprisklassen, MUR 38.900 i mellemklassen og MUR 122.100 på de dyrere steder, til priserne først i december. Den officielle lufthavnstaxa koster MUR 3.000 til Flic en Flac og MUR 3.500 til Grand Baie. Vil du have en lang resortstrand frem for en by, så byt Grand Baie ud med **Belle Mare** mod øst. **Blue Bay**, 11 km fra lufthavnen, passer til første eller sidste nat.",
+ "duration": "Seks nætter: Tre mod vest, tre mod nord",
+ "base": "Flic en Flac, Grand Baie, Le Morne, Belle Mare og Blue Bay",
+ "season": "Cyklonsæsonen varer fra 1. november til 15. maj. Fra juni til september blæser passatvinden kraftigst ved øst- og sydkysten i Belle Mare, Blue Bay og Le Morne. Flic en Flac på vestkysten ligger mest i læ, og Grand Baie ligger i en beskyttet bugt.",
+ "stayText": "Tre overnatningssteder på hver af baserne {places}, fra billige til dyrere, med laveste pris for to og inkluderede måltider. La Reine Creole inkluderer ingen måltider og har værelser med køkken. Chantauvent inkluderer morgenmad, og både Chantauvent og Eden Villa har egen restaurant.",
+ "keywords": [
+  "hvor skal man bo i Mauritius",
+  "bedste område at bo i Mauritius",
+  "Mauritius hoteller efter kyst",
+  "Grand Baie eller Flic en Flac"
+ ],
+ "sections": [
+  {
+   "title": "Fem kyster i overblik",
+   "paragraphs": [
+    "| Kyst | Fra lufthavnen | Hvad kan du forvente? | Værelser til to pr. nat fra, MUR: lavpris / mellemklasse / dyrere | Måltider i prisen | Passer til |\n|---|---|---|---|---|---|\n| Flic en Flac (vest) | 47 km, en time til en time og et kvarter, taxa MUR 3.000 | En lang offentlig strand foran en landsby, ud mod solnedgangen. Den kyst, der ligger mest i læ for passatvinden fra juni til september | 3.100 / 5.600 / 20.600 | BB / RO / BB | Strandby, hvor du kan gå til det meste, dagsture til Chamarel og Port Louis |\n| Grand Baie (nord) | 72 km, én til halvanden time, taxa MUR 3.500 | En by ved en bugt, beskyttet mod det åbne hav, med ca. 50 caféer og restauranter og øens livligste aftener | 3.300 / 6.700 / 19.500 | BB / RO / RO | Spise ude hver aften, bådture til de små øer mod nord |\n| Le Morne (sydvest) | 49 km, en time til en time og et kvarter, taxa MUR 3.500 | En rolig halvø neden for et UNESCO-bjerg med kitesurflagune. Mest vind fra juni til september, kitesurfingsæsonens bedste måneder | 3.300 / 12.300 / 17.700 | RO / AI / AI | Kitesurfing, vandring og all inclusive |\n| Belle Mare (øst) | 48 km, én til halvanden time, taxa MUR 3.500 | En af øens længste hvide strande med resorts langs kysten, med vind fra juni til september | 2.300 / 12.000 / 13.400 | RO / BB / RO | Stranddage med all inclusive, Île aux Cerfs |\n| Blue Bay (sydøst) | 11 km, ca. 20 minutter, taxa MUR 1.000 | En lagune i en havpark ved den gamle havneby Mahébourg, med vind fra juni til september | 4.000 / 6.100 / 13.300 | RO / BB / RO | En første eller sidste nat, snorkling |",
+    "Værelsespriserne er hvert hotels laveste pris for to, der deler et værelse, for én nat mellem 7. og 12. december 2026, afrundet til MUR 100. Hvert hotels egen pris i amerikanske dollar står i boksen nedenfor, her omregnet til omkring MUR 47,8 for en amerikansk dollar. Måltider: RO kun værelse, BB morgenmad og AI all inclusive. De fleste hoteller sælger andre måltidspakker til en højere pris. Turistafgiften på EUR 3 (ca. MUR 160) pr. nat for hver gæst fra 12 år kommer oveni. Taxapriserne er fra lufthavnens officielle takstliste og gælder pr. bil. Fra 23:00 til 05:00 kan der opkræves 10 til 20 % i nattillæg, og kortbetaling koster 10 % ekstra.",
+    "Fra Flic en Flac til Grand Baie er der ca. 50 km ad landevejen forbi Port Louis, et nemt skift på en halv dag. Vores [rejserute på 7 dage](mauritius/mauritius-7-days) lægger en dag i hovedstaden ind undervejs. Se taxaer, busser og lejebiler mellem kysterne i [transportguiden](mauritius/transport-mauritius)."
+   ]
+  },
+  {
+   "title": "Værelser til 7-dagesruten: Flic en Flac og Grand Baie",
+   "paragraphs": [
+    "På syvdagesruten sover du tre nætter i Flic en Flac og tre i Grand Baie med skift mellem dem på dag 4. Tre nætter på hvert hotel til priserne fra tabellen ovenfor koster omtrent disse beløb i rupees for to personer:",
+    "| Seks nætter, to personer | Lavpris | Mellemklasse | Højere prisniveau |\n|---|---|---|---|\n| Flic en Flac, nat 1 til 3 | Rayan Tourist Villa, MUR 9.200 | Gosun Beach Residence, MUR 16.800 | Sugar Beach, MUR 61.700 |\n| Grand Baie, nat 4 til 6 | Stella Rina, MUR 9.800 | Veranda Grand Baie, MUR 20.200 | LUX* Grand Baie, MUR 58.500 |\n| Turistafgift, 2 gæster × 6 nætter | MUR 1.900 | MUR 1.900 | MUR 1.900 |\n| Værelser med turistafgift | MUR 20.800 | MUR 38.900 | MUR 122.100 |",
+    "På vores [rejserute på 7 dage](mauritius/mauritius-7-days) er de første tre nætter i stedet på Les 2 canons, et hotel med seks værelser ved stranden på Klondike Road, fra USD 227 pr. nat for to (deluxeværelse, morgenmad fås, men er ikke inkluderet). Med det hotel koster rutens værelser i mellemklassen ca. MUR 54.700. Jul og nytår koster mere, især på resorts. Ifølge KAYAKs gennemsnit for de seneste tolv måneder var december den dyreste måned på begge steder i den dyre ende, med ca. USD 1.010 pr. nat på Sugar Beach og USD 1.220 på LUX* Grand Baie, mere end det dobbelte af deres priser først i december. Rayan Tourist Villa lå omkring 7 % over sit årsgennemsnit.",
+    "Priser på måltider, lejebil og seværdigheder står i [guiden til rejsebudgettet](mauritius/mauritius-trip-cost)."
+   ]
+  },
+  {
+   "title": "Flic en Flac: Strandbyen på vestkysten",
+   "paragraphs": [
+    "Flic en Flac vender mod vest, så om aftenen er den bedst. Den offentlige strand på ca. 8 km er en af øens længste og følger landsbyen under kasuarinatræerne, med en varm lagune inden for koralrevet til snorkling og dykkerstederne Snake Reef og Cathedral inden for nem rækkevidde. Sammen med Grand Baie og Port Louis er den et af de få steder med mange restauranter åbne om aftenen. Butikker, gademadsboder og restauranter ligger i gåafstand fra de fleste værelser, hvilket gør den til den nemmeste base uden lejebil. Ved sydenden ligger Wolmar, en roligere strækning med store resorts med egen strand. Læs om stranden, reglerne for delfinbåde og Casela i vores [guide til Flic en Flac](mauritius/flic-en-flac-and-the-west).",
+    "Rayan Tourist Villa, et bed and breakfast i landsbyen, er det billigste sted at bo. Gosun Beach Residence på Royal Road få skridt fra stranden har pool, bar og restaurant. Den billigste pris gælder kun værelset, med mulighed for kontinental morgenmad, og landsbyens restauranter er en kort gåtur væk til aftensmad. Sugar Beach ved Wolmar er et fuldt udstyret resort, hvor børn under 12 år overnatter og spiser gratis sammen med en voksenreservation. Les 2 canons fra vores [rejserute på 7 dage](mauritius/mauritius-7-days) har kun seks værelser, så book i god tid."
+   ]
+  },
+  {
+   "title": "Grand Baie: Byen på nordkysten",
+   "paragraphs": [
+    "Grand Baie, også skrevet Grand Bay, voksede fra en landsby til en ferieby omkring en hesteskoformet bugt på nordvestkysten, i læ for det åbne hav. Katamaranerne ligger for anker i den smaragdgrønne lagune. Omkring 50 caféer og restauranter ligger langs bugten og kystvejen nordpå mod Pereybère. Aftenerne er øens livligste med strandklubber, barer, livebands, jamsessions og segashows i løbet af ugen og natklubber, der især åbner fredag og lørdag. Heldagsturene til de nordlige småøer sejler fra den offentlige strand i bugten. Vores [guide til Grand Baie](mauritius/grand-baie-and-the-north) beskriver turene.",
+    "Stella Rina, et pensionat kun for voksne med morgenmad inkluderet, er det billige valg, hvis du vil gå ud og spise. Veranda Grand Baie passer til familier med børneklub og en strandbar ved lagunen. LUX* Grand Baie er det femstjernede valg, hvis du vil have egen strand. Den billigste pris på begge steder er kun værelse, så aftensmaden er på restauranterne ved bugten, ca. 1 km fra Veranda. Begge hoteller tilbyder også all inclusive. Du behøver ingen bil til aftenerne her. Lej en, eller tag en taxa, til dage på andre kyster."
+   ]
+  },
+  {
+   "title": "Le Morne: Bjerget og kitesurflagunen",
+   "paragraphs": [
+    "Le Morne er en lav halvø neden for Le Morne Brabant, bjerget på UNESCOs verdensarvsliste som et minde om de slavegjorte mennesker, der flygtede dertil. Stranden følger bjergets fod. Kitesurfingsæsonen varer fra april til november. Kitesurfere lærer i lagunen inden for revet, og One Eye ved Pointe du Morne er et af øens to mest berømte kitesteder. Den øverste del af bjergstien, strækning 2, har været lukket for alle med eller uden guide siden Le Morne Heritage Trust Funds meddelelse af 6. oktober 2026. Vores [guide til Le Morne](mauritius/le-morne) fortæller, hvor langt du stadig kan gå, og navngiver kiteskolerne.",
+    "Få restauranter holder åbent om aftenen, så afgør, hvordan du vil spise, før du vælger. Pensionaterne ligger i landsbyen La Gaulette, ca. 4 km nord for stranden. La Reine Creole passer til rejsende, der selv laver mad, med køkken på nogle værelser og ingen måltider inkluderet. På stranden inkluderer begge Riu-hoteller mad og drikke døgnet rundt, så aftensmaden er på plads. Hotel Riu Turquoise er familiehotellet, med underholdning for børn, og Hotel Riu Palace Mauritius ved siden af er kun for voksne. Regn med lejebil eller taxaer her. Når busserne stopper om aftenen, er det sådan de fleste kommer rundt."
+   ]
+  },
+  {
+   "title": "Belle Mare: Resorts på østkysten",
+   "paragraphs": [
+    "Belle Mare er en af Mauritius' længste strande, ca. 10 km hvidt sand og klart akvamarinblåt vand med kasuarinatræer til skygge. Stranden vender mod øst, så her kan du gå tur ved solopgang frem for at se solen gå ned over havet. Resorts ligger langs Coastal Road bag sandet, og aftenerne foregår mest inden for deres områder. Et par kilometer mod syd sejler både fra Pointe Maurice og fiskerlandsbyen Trou d'Eau Douce til Île aux Cerfs. Overfarten og resten af østkysten er i vores [guide til Belle Mare](mauritius/belle-mare-and-the-east).",
+    "Eden Villa er guidens billigste overnatningssted, et lille pensionat med pool og restaurant til aftensmad ca. 600 m fra stranden. Veranda Belle Mare tilbyder et trestjernet ophold ved selve lagunen, med morgenmad inkluderet. LUX* Belle Mare passer til familier og dykkere. Den store pool har en børneafdeling med livredder fra 09:00 til 18:00, og resortet har et PADI-dykkercenter. Den billigste pris først i december, kun værelse, ligger kun lidt over Verandas. Spis aftensmad på resortets restauranter, eller vælg halvpension eller all inclusive. Regn med lejebil eller taxaer til bådene til Île aux Cerfs og resten af østkysten."
+   ]
+  },
+  {
+   "title": "Blue Bay: Første eller sidste nat ved havparken",
+   "paragraphs": [
+    "Blue Bay er den nærmeste base til lufthavnen, 11 km ad landevejen. Stranden med blødt, hvidt sand i skyggen af kasuarinatræer har udsigt over Blue Bay Marine Park, 353 hektar beskyttet lagune med en koralhave, der tiltrækker snorklere og både med glasbund. Den gamle havneby Mahébourg ligger få minutter væk. Vores [guide til Blue Bay og Mahébourg](mauritius/blue-bay-and-mahebourg) beskriver havparken og Île aux Aigrettes. Aftenerne er rolige, så området egner sig til en nat efter sen landing eller før et tidligt fly, eller til to eller tre rolige dage.",
+    "Astroea Beach Hotel er den billigste nat på stranden. Kontinental morgenmad fås, men er ikke inkluderet i prisen. Chantauvent Guest House i Pointe d'Esny med egen strandstrækning og pool er et roligere sted i gåafstand fra Blue Bay, med morgenmad inkluderet. Shandrani Beachcomber Resort & Spa på en privat halvø med tre strande passer til både familier og par. Børneklubben er gratis for børn fra 3 til 11 år, og Shandrani for 2 er en fløj med 69 værelser kun for voksne. Den billigste pris er kun for værelset. Astroea og Chantauvent har restauranter til aftensmad, og Mahébourg ligger få minutter væk. Du behøver ingen bil til en nat eller to."
+   ]
+  },
+  {
+   "title": "Andre baser: Pereybère, Trou aux Biches, Tamarin, Bel Ombre og Port Louis",
+   "paragraphs": [
+    "Pereybère lige nord for Grand Baie har sin egen offentlige strand med restauranter langs kystvejen i nærheden. Trou aux Biches sydvest for byen er en lang strand under kasuarinatræerne, ofte regnet blandt øens bedste, med dykkerskoler i nærheden og frit udsyn til solnedgangen. Le Grand Bleu Hotel på Coastal Road ca. 800 m fra stranden har to pools og balkoner med udsigt over bugten. Fra USD 119 pr. nat for to (deluxeværelse, kun værelse, for en nat først i december 2026).",
+    "Tamarin på vestkysten mellem Flic en Flac og Le Morne er den anden base for kitesurfing. Cap Dal er sammen med One Eye ved Le Morne et af øens to mest berømte kitesteder, med flere surf- og kiteskoler at vælge imellem.",
+    "Sydkysten ved Bel Ombre er vildere og mere rolig, med fiskerlandsbyer, brede strande og bølger mod de vulkanske klipper, og en håndfuld store resorts. Autoriseret taxa fra lufthavnen koster MUR 3.000. Outrigger Mauritius Beach Resort ved stranden har fire pools og børneklub, fra USD 148 pr. nat for to (dobbeltværelse, kun værelse, for en nat først i december 2026).",
+    "I hovedstaden passer en nat ved Le Caudan Waterfront ved havnen, med restauranter, spiseområde og kunstcenter, til en tidlig start i byen. De fleste besøgende sover ved kysten og kører ind, som vores [guide til Port Louis](mauritius/port-louis) forklarer."
+   ]
+  },
+  {
+   "title": "Før du booker: Villaer, sæson og sikkerhed",
+   "paragraphs": [
+    "Villaer og boliger med eget køkken er andre måder at bo på. Ud over de 114 hoteller har øen godkendte bed and breakfast-steder, pensionater, villaer og økolodges. Villaer er ofte resorternes øverste værelseskategori, og selvstændige villaer, mange med fuld bemanding, bliver lejet ud separat. De britiske myndigheder anbefaler kun at leje overnatning, der er registreret hos Mauritius Tourism Authority. Bed derfor ejeren af en privat villa om registreringen, før du betaler. Andre landes myndigheder formulerer rådene anderledes, så læs dit eget lands vejledning, før du bestiller.",
+    "Under en cyklon må gæster ikke forlade deres overnatningssted, og de billigste priser kan ofte ikke refunderes. Vores [guide til det bedste rejsetidspunkt](mauritius/best-time-mauritius) sammenholder månederne med vejret. Småkriminalitet er almindelig i turistområder, bl.a. Grand Baie og Flic en Flac. Brug pengeskabet på værelset, og lad intet ligge på stranden eller i en parkeret bil. Vores [guide til sundhed og sikkerhed](mauritius/health-and-safety-mauritius) dækker resten."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Hvilken kyst i Mauritius passer bedst til det første besøg?",
+   "a": "Del opholdet op. Tre nætter mod vest i Flic en Flac til solnedgange og strandby, derefter tre mod nord i Grand Baie til restauranter og bådture eller mod øst i Belle Mare til resortstrand."
+  },
+  {
+   "q": "Hvilken base ligger nærmest lufthavnen?",
+   "a": "Blue Bay ligger 11 km ad landevejen, og det gør den til det letteste valg til den første eller sidste nat."
+  },
+  {
+   "q": "Hvor kan jeg gå ud og spise om aftenen?",
+   "a": "Grand Baie og Flic en Flac er de to kystbyer med mange restauranter åbne om aftenen. Le Morne og Belle Mare har kun få, og det er ikke nemt at køre på øen efter mørkets frembrud. Der kan det derfor betale sig at vælge et værelse et sted med restaurant eller måltidspakke."
+  },
+  {
+   "q": "Hvor lang tid tager turen i bil fra lufthavnen til hver kyst?",
+   "a": "Ca. 20 minutter til Blue Bay, en time til en time og et kvarter til Flic en Flac eller Le Morne og én til halvanden time til Grand Baie eller Belle Mare, ifølge lufthavnstaxaernes forening."
+  },
+  {
+   "q": "Er turistafgiften inkluderet i priserne?",
+   "a": "Nej. Turistafgiften kommer oven i alle værelsespriser i guiden og opkræves af hotellet, pensionatet eller villaen på vegne af Mauritius Revenue Authority."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Flic en Flac",
+   "note": "Strandbyen på vestkysten med pensionater nær centrum og resorts ved Wolmar.",
+   "hotels": [
+    {
+     "note": "Et lille bed and breakfast med pool i landsbyen, 400 m fra stranden ved Flic en Flac.",
+     "rate": "Fra USD 64 pr. nat for to (dobbeltværelse, for én nat først i december 2026). Kontinental morgenmad eller halalmorgenmad er inkluderet."
+    },
+    {
+     "note": "Et hotel ved stranden midt i landsbyen, med pool, bar og restaurant, en kort gåtur fra landsbyens restauranter.",
+     "rate": "Fra USD 117 pr. nat for to (standardværelse, for én nat først i december 2026). Den billigste viste pris er kun for værelset. Kontinental morgenmad fås."
+    },
+    {
+     "note": "Femstjernet resort med 238 værelser ved stranden i Wolmar fordelt på villaer i kreolsk stil og en herregård.",
+     "rate": "Fra USD 430 pr. nat for to (deluxeværelse, for én nat først i december 2026). Morgenmad inkluderet. Hotellet sælger også halvpension, helpension og all inclusive."
+    }
+   ]
+  },
+  {
+   "name": "Grand Baie",
+   "note": "Byen på nordkysten til restauranter, barer og heldagsture med båd til de små øer mod nord.",
+   "hotels": [
+    {
+     "note": "Pensionat kun for voksne med pool, ca. 1 km fra centrum og i gåafstand fra restauranterne.",
+     "rate": "Fra USD 68 pr. nat for to (superior-værelse, for én nat først i december 2026). Morgenmad inkluderet."
+    },
+    {
+     "note": "Firestjernet hotel ca. 1 km fra centrum med strandbar med udsigt over lagunen og børneklub.",
+     "rate": "Fra USD 141 pr. nat for to (værelse med kingsize-seng, for én nat først i december 2026). Den billigste viste pris er kun for værelset. Hotellet sælger også all inclusive."
+    },
+    {
+     "note": "Femstjernet resort på en bue af sand ved Grand Baie med poolbar på taget og en strandklub.",
+     "rate": "Fra USD 408 pr. nat for to (værelse med kingsize-seng, for én nat først i december 2026). Den billigste viste pris er kun for værelset. Hotellet sælger også all inclusive."
+    }
+   ]
+  },
+  {
+   "name": "Le Morne",
+   "note": "Halvøen mod sydvest neden for Le Morne Brabant med all inclusive-resorts ved stranden og pensionater i La Gaulette.",
+   "hotels": [
+    {
+     "note": "Værelser ved haven i landsbyen La Gaulette med siddepladser inde og ude, nogle med køkken, ca. 4 km fra Le Morne Beach.",
+     "rate": "Fra USD 68 pr. nat for to (dobbeltværelse, for én nat først i december 2026)."
+    },
+    {
+     "note": "Familieresort ved stranden i Pointe Sud Ouest med børneunderholdning og 24-timers all inclusive.",
+     "rate": "Fra USD 257 pr. nat for to (dobbeltværelse, for én nat først i december 2026). All inclusive (24 timer i døgnet)."
+    },
+    {
+     "note": "Resort kun for voksne på stranden i Pointe Sud Ouest.",
+     "rate": "Fra USD 370 pr. nat for to (værelse med kingsize-seng, for én nat først i december 2026). All inclusive (24 timer i døgnet)."
+    }
+   ]
+  },
+  {
+   "name": "Belle Mare",
+   "note": "En lang strand på østkysten med resorts på Coastal Road.",
+   "hotels": [
+    {
+     "note": "Et pensionat med ti værelser, pool og restaurant 0,3 km fra centrum af Belle Mare og ca. 600 m fra stranden.",
+     "rate": "Fra USD 49 pr. nat for to (standardværelse, for én nat først i december 2026)."
+    },
+    {
+     "note": "Trestjernet resort ved lagunen, tidligere Veranda Palmar Beach.",
+     "rate": "Fra USD 251 pr. nat for to (dobbeltværelse, for én nat først i december 2026). Morgenmad inkluderet. Hotellet sælger også all inclusive."
+    },
+    {
+     "note": "Femstjernet resort lige bag stranden ved Belle Mare med en af øens største pools, børneklub og PADI-dykkercenter.",
+     "rate": "Fra USD 280 pr. nat for to (værelse med kingsize-seng, for én nat først i december 2026). Den billigste viste pris er kun for værelset. Hotellet sælger også ophold med morgenmad, halvpension, helpension og all inclusive."
+    }
+   ]
+  },
+  {
+   "name": "Blue Bay",
+   "note": "Det sydøstlige hjørne ved Blue Bay Marine Park, 11 km ad landevejen fra lufthavnen.",
+   "hotels": [
+    {
+     "note": "Et hotel på stranden med restaurant og bar, ca. 1 km fra centrum af Blue Bay.",
+     "rate": "Fra USD 83 pr. nat for to (standardværelse, deluxe fra USD 147, for én nat først i december 2026). Kontinental morgenmad fås."
+    },
+    {
+     "note": "Pensionat med egen strandstrækning i Pointe d'Esny og pool og restaurant, ca. 0,5 km fra centrum af Blue Bay.",
+     "rate": "Fra USD 127 pr. nat for to (dobbeltværelse, for én nat først i december 2026). Morgenmad inkluderet."
+    },
+    {
+     "note": "Firestjernet resort på en privat halvø ved Blue Bay Marine Park med tre strande, en børneklub fra 3 til 11 år og en fløj kun for voksne, Shandrani for 2.",
+     "rate": "Fra USD 279 pr. nat for to (superior-værelse, for én nat først i december 2026). Den billigste viste pris er kun for værelset. Hotellet sælger også to pakker, All-inclusive og Serenity Plus."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "KAYAK · Stella Rina 'Adults Only'",
+   "supports": "Adresse på Reservoir Road, 1,1 km fra Grand Baies centrum, pool, kun voksne ifølge stedets navn og gratis kontinental morgenmad blandt faciliteterne. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 68 for et superior-værelse (natten den 7. december 2026, læst 5. december 2026). Sæsonoversigten viser august som lavsæson og december som højsæson. Afbestilling: »Vilkårene for afbestilling og forudbetaling varierer efter værelsestype og udbyder«."
+  },
+  {
+   "label": "Veranda Resorts · Veranda Grand Baie",
+   "supports": "Sidetitel: Firestjernet all inclusive-hotel. »I hjertet af Grand Baie«, »midt i bugten«, en 25 meter lang infinitypool og en strandbar med udsigt over Grand Baie-lagunen."
+  },
+  {
+   "label": "KAYAK · Veranda Grand Baie",
+   "supports": "Adresse på Royal Road, 1,1 km fra centrum, børneklub og mulighed for all inclusive. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 141 for værelse med kingsize-seng (natten den 8. december 2026, læst 5. december 2026), alle tilbud markeret »Intet inkluderet«. Børneklub og all inclusive i beskrivelsen. Sæsonoversigten viser juli som lavsæson og oktober som højsæson. De seneste 12 måneder var juni billigst i gennemsnit til USD 238 pr. nat og november dyrest til USD 369. Afbestilling: »Vilkårene for afbestilling og forudbetaling varierer efter værelsestype og udbyder«."
+  },
+  {
+   "label": "LUX* Resorts · LUX* Grand Baie",
+   "supports": "Sidetitel: »Hotel i Grand Baie, Mauritius (5★)«. På en bue af sand på nordkysten, med pool på taget, restaurant og bar. All inclusive-pakke tilbydes."
+  },
+  {
+   "label": "Mr & Mrs Smith · LUX* Grand Baie",
+   "supports": "Adresse på Coastal Road, på en bue af sand, med poolbar på taget og strandklub."
+  },
+  {
+   "label": "KAYAK · Rayan Tourist Villa",
+   "supports": "Adresse 24 Morcellement Bismic, 400 m fra stranden ved Flic en Flac. Bed and breakfast med pool, kontinental morgenmad og halalmorgenmad. »Morgenmad inkluderet i opholdet«. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 64 for dobbeltværelse (natten den 8. december 2026, læst 5. december 2026). Lavsæson i oktober, højsæson i december, december dyrest med en gennemsnitlig prisstigning på 7 %. Afbestilling: »Vilkårene for afbestilling og forudbetaling varierer efter værelsestype og udbyder«."
+  },
+  {
+   "label": "KAYAK · Les 2 canons",
+   "supports": "Adresse på Klondike Road ved stranden. Seks værelser, familieværelser, pool, nogle værelser med havudsigt, morgenmadsbuffet og à la carte-morgenmad samt restaurant på stedet. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 227 for et deluxeværelse (først i december 2026, genlæst 5. december 2026). Ingen måltider inkluderet i tilbuddene. Lavsæson i maj, højsæson i december, december dyrest med en gennemsnitlig prisstigning på 20 %. Afbestilling: »Vilkårene for afbestilling og forudbetaling varierer efter værelsestype og udbyder«."
+  },
+  {
+   "label": "KAYAK · Gosun Beach Residence (Seavilla Mauritius)",
+   "supports": "Adresse på Royal Road i Flic en Flac. Facilitet »ved stranden«, »få skridt fra den smukke strand«. Udendørs pool, restaurant på stedet, bar og lounge, »kontinental morgenmad kan fås hver dag«. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 117 for et standardværelse (sidens søgedato 12. december 2026, læst 5. december 2026), tilbud uden inkluderede måltider. Højsæson december."
+  },
+  {
+   "label": "KAYAK · Sugar Beach",
+   "supports": "Gratis morgenmad blandt faciliteterne. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 430 for et deluxeværelse (natten den 8. december 2026, læst 5. december 2026). Børn under 12 år overnatter og spiser gratis ved voksenreservation. Afbestilling: »Vilkårene for afbestilling og forudbetaling varierer efter værelsestype og udbyder«. De seneste 12 måneder var maj billigst i gennemsnit til USD 437 pr. nat og december dyrest til USD 1.011."
+  },
+  {
+   "label": "Sunlife · Faktaark om Sugar Beach 2025-26",
+   "supports": "»Et indbydende femstjernet resort i herregårdsstil« i Flic en Flac med 238 værelser. Adresse Coastal Road, Wolmar, Flic en Flac. Halvpension, helpension og all inclusive."
+  },
+  {
+   "label": "KAYAK · La Reine Creole",
+   "supports": "103 Rue des Manguiers, La Gaulette. Haveværelser, nogle med fuldt udstyret køkken. Stranden ved Le Morne er 4 km væk. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 68 for et dobbeltværelse (natten den 10. december 2026, læst 5. december 2026). Udsigt til haven, siddepladser inde og ude ved hvert værelse. Seven Coloured Earth ved Chamarel, 10 minutters kørsel."
+  },
+  {
+   "label": "RIU · Hotel Riu Palace Mauritius",
+   "supports": "Hotel Riu Palace Mauritius, Pointe Sud Ouest, 91202. Kun for voksne, ved stranden på Le Morne Brabant, med 24-timers all inclusive. Siden nævner også Rius nabohotel Hotel Riu Turquoise."
+  },
+  {
+   "label": "KAYAK · Hotel Riu Palace Mauritius",
+   "supports": "»Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 370 for værelse med kingsize-seng (natten den 8. december 2026, læst 5. december 2026). Annoncen hedder »Hotel Riu Palace Mauritius - Adults Only« i Pointe Sud Ouest, Le Morne. Beskrivelsen bruger stadig det gamle navn »Riu Le Morne - All Inclusive - Adults only« og angiver all inclusive."
+  },
+  {
+   "label": "KAYAK · Eden Villa",
+   "supports": "Adresse »Right Off B58 Into Ram Mandir Road«, 0,3 km fra centrum af Belle Mare. Ti værelser, pool og restaurant. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 49 for et standardværelse (natten den 8. december 2026, læst 5. december 2026). »I nærheden«: Belle Mare Beach 0,4 mi (ca. 600 m)."
+  },
+  {
+   "label": "Veranda Resorts · Veranda Belle Mare",
+   "supports": "Sidetitel: Trestjernet all inclusive-resort."
+  },
+  {
+   "label": "KAYAK · Veranda Belle Mare (Veranda Palmar Beach Hotel)",
+   "supports": "Adresse på Coastal Road, ved lagunen langs stranden med kasuarinatræer. Gratis morgenmad blandt faciliteterne. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 251 for et dobbeltværelse (natten den 7. december 2026, læst 1. december 2026). Børneklub på stedet."
+  },
+  {
+   "label": "LUX* Resorts · LUX* Belle Mare",
+   "supports": "Sidetitel: »5* luksushotel i Mauritius«. Værelse med morgenmad, halvpension, helpension eller all inclusive. Gæster i alle aldre er velkomne."
+  },
+  {
+   "label": "Mr & Mrs Smith · LUX* Belle Mare",
+   "supports": "Adresse på Coastal Road, »lige bag« Belle Mare Beach. Hovedpoolen er en af øens største, med børneklub og PADI-dykkercenter. Hovedpoolen har børneafsnit og er åben med livredder fra kl. 9 om morgenen til 6 om aftenen. Alle aldre er velkomne."
+  },
+  {
+   "label": "KAYAK · Astroea Beach Hotel",
+   "supports": "Adresse på Coastal Road, 1 km fra centrum af Blue Bay. Restaurant og bar, kontinental morgenmad blandt faciliteterne. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 83 for et standardværelse og USD 147 for et deluxeværelse (natten den 11. december 2026, læst 5. december 2026). Intet inkluderet i tilbudsrækkerne. Kontinental morgenmad blandt faciliteterne. Stedet er opført som »Astroea Beach Hotel«."
+  },
+  {
+   "label": "KAYAK · Chantauvent Guest House",
+   "supports": "Adresse Route Cotier Coastal Road, Pointe d'Esny, 0,5 km fra centrum af Blue Bay. Privat strand, udendørs pool, restaurant, bar og køkken. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 127 for et dobbeltværelse (natten den 8. december 2026, læst 5. december 2026). Balkon, køleskab, minibar og have."
+  },
+  {
+   "label": "KAYAK · Shandrani Beachcomber Resort & Spa",
+   "supports": "»Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer (»Det samlede beløb inkluderer anslåede lokale skatter og gebyrer, der betales ved udtjekning«): USD 279 for et superior-værelse (natten den 7. december 2026, læst 5. december 2026). Hver tilbudsrække er markeret »Intet inkluderet«."
+  },
+  {
+   "label": "Beachcomber Resorts · Shandrani Beachcomber",
+   "supports": "Firestjernet resort på en privat halvø omgivet af Blue Bay Marine Park med tre strande. »En særlig børneklub, gratis for børn fra 3 til 11 år«. »Shandrani for 2«, »en fløj kun for voksne«, med 69 værelser. »To valgfrie pakker: All-inclusive og Serenity Plus«. Adresse: »Shandrani Beachcomber, Blue Bay, Le Chaland 51510, Mauritius«."
+  },
+  {
+   "label": "Mauritius Revenue Authority · Meddelelse til turister",
+   "supports": "Turistafgift på EUR 3 (3 €) pr. nat, som hver turist fra 12 år på et turistovernatningssted (hoteller, pensionater, ferieboliger eller »domaines«) skal betale fra 1. oktober 2025. Overnatningsstedernes ansvarlige skal opkræve den og sende den til Mauritius Revenue Authority hver måned."
+  },
+  {
+   "label": "Mauritius Meteorological Services · Sæsonprognose",
+   "supports": "Officiel cyklonsæson fra 1. november til 15. maj."
+  },
+  {
+   "label": "Det britiske udenrigsministerium (FCDO) · Tryghed og sikkerhed i Mauritius",
+   "supports": "Du må ikke forlade dit overnatningssted under en cyklon. Råd om kun at leje overnatning registreret hos Mauritius Tourism Authority. Småkriminalitet i turistområderne, bl.a. Grand Baie og Flic en Flac."
+  },
+  {
+   "label": "Ruteplanlægning med OpenStreetMap (OSRM) · Lufthavnen til de fem kyster og Flic en Flac til Grand Baie",
+   "supports": "Afstand ad landevejen på 10,8 km fra lufthavnen til Blue Bay. Samme tjeneste angiver 46,8 km til Flic en Flac, 48,0 km til Belle Mare, 48,7 km til Le Morne og 72,0 km til Grand Baie. Fra Flic en Flac til Grand Baie 50,0 km."
+  },
+  {
+   "label": "Airport Taxi Owners Association · Officiel takstliste for lufthavnstaxaer",
+   "supports": "Takster fra lufthavnen fra januar 2026: Blue Bay MUR 1.000, Flic en Flac og Wolmar MUR 3.000, Bel Ombre MUR 3.000 (de nævnte resorts), Grand Baie, Belle Mare og Le Morne MUR 3.500. Le Morne og La Gaulette er opført under vest, med RIU Palace og RIU Turquoise blandt hotellerne i Le Morne. Anslået køretid fra lufthavnen: Mod nord 1 time til 1 time og 30 minutter, mod vest 1 time til 1 time og 15 minutter, mod øst 1 time til 1 time og 30 minutter og til Blue Bay ca. 20 minutter. Takstvilkår: Nattillæg på 10 til 20 % kan opkræves fra 23:00 til 05:00, med 10 % i tillæg for kortbetaling. Listen angiver kun takster fra lufthavnen."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Grand Baie",
+   "supports": "Landsby ved en hesteskoformet bugt i læ omkring en smaragdgrøn lagune på nordvestkysten. Ca. 50 caféer og restauranter langs bugten og kystvejen til Pereybère. Strandklubber og barer, natklubber især fredag og lørdag, samt jamsessions, livebands og sega i løbet af ugen."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Stranden ved Belle Mare",
+   "supports": "En af Mauritius' længste strande med ca. seks miles (10 km) hvidt sand og akvamarinblåt vand. Skygge fra kasuarinatræer og gåture ved solopgang."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Stranden ved Trou aux Biches",
+   "supports": "Bliver ofte beskrevet som en af øens bedste strande. Solnedgange, dykkerskoler i nærheden og gåture i skyggen af kasuarinatræer."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Vestkysten",
+   "supports": "Stærke, stabile passatvinde mod syd, især fra april til november. One Eye ved Pointe du Morne og Cap Dal i Tamarin er øens mest berømte kitesurfområder med flere surf- og kiteskoler."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Le Caudan Waterfront",
+   "supports": "Ved havnen i Port Louis: Butikker, spiseområde, caféer og restauranter samt Caudan Arts Centre."
+  },
+  {
+   "label": "Rough Guides · Mad og drikke i Mauritius",
+   "supports": "Uden for større turistområder som Flic en Flac, Grand Baie og Port Louis er der få restauranter åbne om aftenen, og det er ikke nemt at køre på øen efter mørkets frembrud."
+  },
+  {
+   "label": "Ministeriet for blå økonomi · Afdelingen for havbeskyttelse",
+   "supports": "Blue Bay Marine Park dækker 353 hektar."
+  },
+  {
+   "label": "UNESCOs verdensarvskomité · Beslutning 32 COM 8B.18",
+   "supports": "Le Mornes kulturlandskab kom på verdensarvslisten i 2008. Bjerget fungerede som fæstning og gav ly til mennesker på flugt fra slaveriet."
+  },
+  {
+   "label": "Mauritius Revenue Authority · Valutakurs til toldformål, 30. november til 6. december 2026",
+   "supports": "EUR 1 = MUR 52,1352 og USD 1 = MUR 47,8163 til toldformål i den uge."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Sydkysten",
+   "supports": "En vild, klippefyldt kyst med autentiske fiskerlandsbyer, brede strande og bølger mod vulkanske klipper. Afslappet og fredelig."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Overnatning",
+   "supports": "Godkendte hoteller, bed and breakfast-steder, pensionater, villaer og økolodges. Øen har 114 hoteller. Villaer er ofte resorternes øverste værelseskategori. Selvstændige villaer findes også, mange med fuld bemanding."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Stranden ved Flic en Flac",
+   "supports": "Omkring otte kilometer, en af Mauritius' længste strande, langs kasuarinatræer og med gademadsboder tæt på. Dykkerstederne Snake Reef og Cathedral er let tilgængelige. Snorkling i den varme lagune og ved koralrevet."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Blue Bay Beach",
+   "supports": "Blødt hvidt sand og skygge fra kasuarinatræer mod sydøst. Et af de bedste steder til bådtur med glasbund ved Blue Bay Marine Park. Have med hjernekoraller samt fisk og koraller, som kan ses ved at vade fra stranden."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Sådan kommer du rundt",
+   "supports": "Taxaer bruges ofte om aftenen, når busserne er holdt op med at køre. De venter ved hoteller og indkøbscentre, og dit overnatningssted kan bestille en for dig. Aftal taksten før turen. I apps som Yugo kan du bestille en taxa og betale en fast pris."
+  },
+  {
+   "label": "Le Morne Heritage Trust Fund · Meddelelse om midlertidig lukning af strækning 2 (6. oktober 2026)",
+   "supports": "Strækning 2 på bjergstien på Le Morne Brabant er midlertidigt lukket indtil videre af sikkerhedshensyn. Ingen adgang med eller uden vandreguide. Der er gratis adgang til bjerget."
+  },
+  {
+   "label": "KAYAK · Hotel Riu Turquoise",
+   "supports": "Pointe Sud Ouest, Le Morne 91202. All inclusive, udendørs pool og legeplads. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 257 for et dobbeltværelse (sidens søgedato 12. december 2026, læst 5. december 2026). De seneste 12 måneder var juni billigst (USD 329) og december dyrest (USD 562)."
+  },
+  {
+   "label": "RIU · Hotel Riu Turquoise",
+   "supports": "Pointe Sud Ouest, 91202, Le Morne Brabant. Ved stranden. 24-timers all inclusive, velegnet til familier, med RIU Land-underholdning til børn."
+  },
+  {
+   "label": "KAYAK · LUX* Grand Baie",
+   "supports": "Coastal Road, Grand Baie 30510. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 408 for et værelse med kingsize-seng (sidens søgedato 12. december 2026, læst 5. december 2026). Intet inkluderet i nogen tilbudsrække. De seneste 12 måneder var juni billigst (USD 457) og december dyrest (USD 1.215)."
+  },
+  {
+   "label": "KAYAK · LUX* Belle Mare",
+   "supports": "Coastal Road, Belle Mare. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 280 for et værelse med kingsize-seng (sidens søgedato 12. december 2026, læst 5. december 2026), ingen måltider med i nogen tilbudsrække. De seneste 12 måneder var juni billigst (USD 278) og december dyrest (USD 770)."
+  },
+  {
+   "label": "KAYAK · Le Grand Bleu Hotel",
+   "supports": "Coastal Road, Trou aux Biches. To swimmingpools, balkoner eller terrasser med udsigt over bugten. Trou aux Biches Beach 0,48 mi væk. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 119 for et deluxeværelse (sidens søgedato 12. december 2026, læst 5. december 2026), tilbud uden inkluderede måltider."
+  },
+  {
+   "label": "KAYAK · Outrigger Mauritius Beach Resort",
+   "supports": "Allee des Cocotiers, Bel Ombre. 181 værelser, fire swimmingpools og Coral Kids Club, meget tæt på stranden. »Tilbud fra«, laveste pris pr. nat for 2 gæster i 1 værelse med gebyrer: USD 148 for et dobbeltværelse (sidens søgedato 12. december 2026, læst 5. december 2026), tilbud uden inkluderede måltider."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Vejret i Mauritius",
+   "supports": "Vinden tager til om vinteren, især langs øst- og sydkysten. Juli og august er mest blæsende. Strandene på vestkysten er mere i læ om vinteren. Kitesurfingsæson fra april til november."
+  },
+  {
+   "label": "Chantauvent Guest House · Confort-værelser",
+   "supports": "Hotellets egen værelsesside: »Fra Rs 2400 pr. nat | Morgenmad inkluderet«."
+  }
+ ],
+ "airport": {
+  "name": "Sir Seewoosagur Ramgoolam Internationale Lufthavn"
+ },
+ "photos": {
+  "where-to-stay-mauritius-1": {
+   "alt": "Hvidt sand og turkis vand ved stranden La Cuvette i Grand Baie",
+   "caption": "La Cuvette-stranden i Grand Baie"
+  },
+  "where-to-stay-mauritius-2": {
+   "alt": "Palmer langs en hvid sandstrand med en lagune beskyttet af et rev ved Flic en Flac",
+   "caption": "Stranden ved Flic en Flac"
+  },
+  "where-to-stay-mauritius-3": {
+   "alt": "Le Morne Brabant hæver sig over en række træer og en turkis lagune under en dybblå himmel",
+   "caption": "Le Morne Brabant over lagunen mod sydvest"
+  },
+  "where-to-stay-mauritius-4": {
+   "alt": "En hvid sandstrand i Blue Bay med lavt, klart vand og både fortøjet i bugten",
+   "caption": "Stranden ved Blue Bay på sydøstkysten, ved havparken"
+  },
+  "where-to-stay-mauritius-5": {
+   "alt": "En bådebro, en løfteramme og fortøjede både i silhuet mod en gylden himmel over den rolige lagune ved Belle Mare",
+   "caption": "Gyldent lys over en bådebro og fortøjede både ved Belle Mare på østkysten"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

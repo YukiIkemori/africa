@@ -1,0 +1,391 @@
+{
+ "lang": "cs",
+ "source": "sossusvlei",
+ "sourceModifiedAt": "2026-12-05",
+ "name": "Sossusvlei",
+ "province": "Hardap",
+ "title": "Sossusvlei a Deadvlei: ráno na dunách, kyvadlová doprava a ubytování",
+ "description": "Dvě noci v Sesriemu: od otevření brány za východu slunce k Duně 45 a Deadvlei, kaňon Sesriem, poplatky, kyvadlová doprava a ubytování po obou stranách brány.",
+ "searchIntent": "Naplánujte návštěvu Sossusvlei a Deadvlei: otevírací doba brány v Sesriemu, poplatky do parku, kyvadlová doprava z parkoviště 2x4, Duna 45 a Big Daddy brzy ráno a ubytování uvnitř nebo vně brány.",
+ "intro": "V Sossusvlei obklopují červené duny Namibu bílé jílové pánve. Cesta od brány v Sesriemu vede asi 60 km na západ mezi dunami, které s vycházejícím sluncem mění barvu z oranžové na sytě červenou. Končí tam, kde řeka Tsauchab, tekoucí jen po vydatných deštích, mizí v písku. Rozhodují první hodiny denního světla: stíny na hřebenech dun, chladný vzduch pro výstup a prázdná pánev Deadvlei, než nastoupí vedro a davy. Místo noclehu určuje, jak brzy se na cestu dostanete. Od května 2026 se poslední písčitý úsek k pánvím smí překonat jen schválenou kyvadlovou dopravou.",
+ "answer": "Na Sossusvlei si v Sesriemu vyhraďte **dvě noci**, abyste měli na duny celé ráno. Nejdřív si rezervujte ubytování, hned jak znáte termín, na červenec až říjen s několikaměsíčním předstihem. Namibia Wildlife Resorts (NWR) přijímá e-mailem (reservations@nwr.com.na) rezervace do Sossus Dune Lodge uvnitř parku a do kempu Sesriem Campsite. Ostatní ubytování rezervujte na jejich stránkách. Brána parku se otevírá při východu a zavírá při západu slunce. Ráno na dunách tedy začíná u brány. Jen Sossus Dune Lodge vozí hosty do Sossusvlei před východem slunce na projížďce s průvodcem (750 NAD na osobu). Vstupné činí pro většinu zahraničních návštěvníků **280 NAD na osobu** plus 60 NAD za auto. Od 1. května 2026 nesmí žádné soukromé auto vjet na poslední písčitý úsek za parkovištěm 2x4. Kyvadlová doprava koncesionáře stojí podle tisku **asi 260 NAD na osobu**. NWR uvádí 180 NAD za vlastní spoj pro hosty kempu v Sesriemu. Od ledna do června 2027 vyjdou dvě noci pro dva celkem asi na **12 900 až 21 600 NAD** (od Desert Quiver Camp po Sossus Dune Lodge), v kempu asi na 7 800 NAD, bez půjčovného za auto a cesty sem a dál.",
+ "duration": "2 noci",
+ "base": "Sesriem u brány parku (Sossus Dune Lodge v parku, Sesriem Campsite a Sossusvlei Lodge u brány) nebo ubytování 60 km na sever na C19",
+ "season": "Od května do září jsou dny teplé a noci chladné, někdy pod nulou. Od října do dubna může být v Namibu v poledne přes 40 °C, takže v každém období vyrazte za svítání.",
+ "stayText": "Na ráno na dunách se ubytujte v Sesriemu: {places}, od ubytování s kuchyňkou po chatky NWR uvnitř parku. Pro stanování si rezervujte Sesriem Campsite. Ubytování na C19 nabízí více prostoru za cenu pozdějšího startu.",
+ "keywords": [
+  "Sossusvlei",
+  "Deadvlei",
+  "Duna 45",
+  "Sesriem",
+  "kyvadlová doprava do Sossusvlei",
+  "park Namib-Naukluft"
+ ],
+ "sections": [
+  {
+   "title": "Červené duny, bílé pánve a 600 let staré stromy",
+   "paragraphs": [
+    "Sossusvlei leží v parku Namib-Naukluft, nejrozmanitější chráněné oblasti Namibie o rozloze téměř 50 000 km², a zároveň v písečném moři Namibu, které je na seznamu světového dědictví. Duny se od úpatí zvedají až o 325 m. Jde o hvězdicové duny, jejichž dlouhé ostré hřebeny vytvořily větry z několika směrů. Písek přechází od meruňkové a oranžové k červené a vínové. U paty leží rovné pánve ze suchého bílého jílu. Právě tento kontrast se snaží zachytit každá fotografie odtud.",
+    "Samotné **Sossusvlei** je pánev, v níž končí řeka Tsauchab, zadržená dunami. Může být suchá mnoho let, po vydatných deštích ve vnitrozemí však může zadržet vodu až rok. Tehdy přilétají plameňáci a další vodní ptáci. Vysoká duna **Big Mama** se zvedá přímo z pánve a je protějškem Big Daddy u Deadvlei.",
+    "**Deadvlei** je důvod, proč sem většina lidí jede. K pánvi popraskaného bílého jílu se jde asi 1,1 km pískem. Proti dunám stále stojí černé kostry akácií velbloudích, podle radiokarbonového datování staré 500 až 600 let. **Big Daddy**, která Deadvlei obklopuje, patří k nejvyšším dunám kolem pánví. Výstup je nejtěžší túrou rána: dlouhý hřeben měkkého písku a na konci prudký sestup přímo do pánve.",
+    "**Duna 45** stojí u silnice asi 45 km od brány a odtud má jméno. Jde o klasický ranní výstup. Od brány, která se otevírá s východem slunce, k ní dorazíte asi za 45 minut. Slunce je ještě nízko a hřeben vycházející přímo od parkoviště má výrazné stíny.",
+    "**Hiddenvlei** je klidnější možnost: menší pánev mezi dunami, asi 2,5 km na jih od parkoviště 2x4. Dojdete k ní pískem přímo z parkoviště, takže můžete jít bez kyvadlové dopravy. Vyrazte brzy, před vedrem.",
+    "Druhá strana parku leží severovýchodně od Sesriemu. **Pohoří Naukluft** je kraj soutěsek a pramenů, kde vede trasa Naukluft Hiking Trail od NWR na čtyři až osm dní (400 NAD na osobu za čtyři dny). Je to samostatný výlet s vlastními noclehy a nelze ho připojit k ránu na dunách."
+   ]
+  },
+  {
+   "title": "Ráno na dunách: brána při východu slunce, Duna 45, Deadvlei a Big Daddy",
+   "paragraphs": [
+    "Ráno na dunách se řídí bránou, která se otevírá při východu slunce: začátkem prosince asi v 06.00 a začátkem července asi v 07.40. Od brány pokračuje asfalt na západ s limitem 60 km/h, který MEFT uvedlo tisku. K Duně 45 je to asi 45 minut a k parkovišti 2x4 asi hodina. Začátkem prosince jste u Duny 45 kolem 06.45 a na parkovišti kolem 07.00, začátkem července kolem 08.25 a 08.40. Slunce už vyšlo, ale je stále dost nízko, aby osvětlovalo jen jednu stranu každého hřebene. Před východem slunce dojede do Sossusvlei jen projížďka s průvodcem ze Sossus Dune Lodge. Jak slunce vychází nad pískem, můžete vidět také z balónu, o němž je řeč níže. Počítejte s pěti až šesti hodinami od vjezdu po výjezd.",
+    "Nejdřív vystoupejte na Dunu 45, dokud je slunce nízko, a pak dojeďte po asfaltu na parkoviště 2x4. Odtud vede asi 5 km dlouhá cesta k Deadvlei a pánvi Sossusvlei korytem řeky Tsauchab, zčásti v hlubokém písku. Jezdí po ní jen spoje popsané níže. Nejdřív dojeďte spojem na zastávku Deadvlei, přejděte 1,1 km pískem do pánve a nespěchejte. Stromy vypadají nejlépe, dokud je duna za nimi z poloviny ve stínu. S dobrou kondicí můžete přidat výstup na Big Daddy a na konci sejít do Deadvlei. Pak pokračujte spojem k pánvi Sossusvlei, vraťte se spojem k autu a vyjeďte z parku před polednem.",
+    "Posnídejte po Deadvlei. Sossusvlei Lodge připraví piknikový koš, pokud o něj požádáte na recepci před 18.00 předchozího večera. NWR prodává snídaňový balíček placený předem za 165 NAD. Oficiální stránky neuvádějí délku výstupu na Dunu 45 ani Big Daddy a nepopisují služby u parkoviště 2x4. Vezměte si proto ze Sesriemu všechnu vodu na ráno. Obchod u čerpací stanice je poslední místo, kde ji koupíte. Na dunách, v Deadvlei ani cestou zpět na zastávku není stín. Vezměte si pokrývku hlavy a uzavřené boty, protože koncem dopoledne je písek příliš horký pro bosé nohy."
+   ]
+  },
+  {
+   "title": "Poslední úsek: od května 2026 jen kyvadlovou dopravou",
+   "paragraphs": [
+    "Od **1. května 2026** nesmí za parkoviště 2x4 žádné soukromé auto, ani 4x4. Ministerstvo životního prostředí, lesnictví a cestovního ruchu (MEFT) přidělilo písčitý úsek k parkovišti 4x4 v Deadvlei jedinému dopravci s koncesí, společnosti Grow Namibia pod názvem About Adelt Sossusvlei Management. Průvodcům z ubytování v parku Namib-Naukluft a jeho okolí registrovaným u Namibia Tourism Board umožňuje přepravovat vlastní hosty. Nezávislí pořadatelé zájezdů také končí na parkovišti 2x4. NWR provozuje kemp a ubytování uvnitř parku a svým hostům prodává vlastní spoje a projížďky s průvodcem. Pokud jedete sami a spíte jinde, nechte auto na parkovišti 2x4 a pokračujte kyvadlovým spojem koncesionáře.",
+    "V dubnu 2026 uvedl Namibian.org jízdné 260 NAD na osobu, pro děti za polovinu. Jízdní řád ani platební podmínky nejsou zveřejněné, proto si vedle karty vezměte hotovost na jízdenku. Další možnosti jízdy po písku závisí na noclehu. Projížďky s průvodcem nahradí vlastní jízdu i kyvadlový spoj:",
+    "| Možnost | Pro koho | Cena na osobu | Odkud a kdy |\n|---|---|---|---|\n| Kyvadlový spoj koncesionáře (About Adelt) | Pro každého | Asi 260 NAD, děti za polovinu | Z parkoviště 2x4, jízdní řád není zveřejněn |\n| Kyvadlový spoj NWR | Hosté Sesriem Campsite | 180 NAD | Z parkoviště 2x4 do Deadvlei |\n| Ranní projížďka NWR s průvodcem | Hosté Sesriem Campsite | 600 NAD, 700 NAD se snídaní | Z kempu při východu slunce |\n| Projížďka NWR s průvodcem na východ slunce | Hosté Sossus Dune Lodge | 750 NAD | Z ubytování uvnitř brány, příjezd do Sossusvlei před východem slunce |\n| Výlet do Sossusvlei a Deadvlei | Hosté Sossusvlei Lodge | 1 370 NAD na osobu při obsazení dvěma osobami včetně vstupného do parku a vody | Od ubytování u brány, projížďka s průvodcem a zastávkami u zajímavostí a pěší cesta do Deadvlei s průvodcem |\n| Výlet do Sossusvlei s průvodcem | Hosté Namib Desert Lodge | 3 320 NAD s brunchem, nápoji a poplatky do parku | Od ubytování na C19 hodinu před východem slunce. Po veřejné silnici jede před svítáním, v rozporu s doporučeními Británie, Kanady, Německa a Francie nejezdit v noci. Trvá pět až šest hodin. |",
+    "Ceny NWR platí od listopadu 2026 do října 2027 a děti od 6 do 12 let platí polovinu. Sossusvlei Lodge u ceny výletu neuvádí platnost, proto ji potvrďte při rezervaci pokoje."
+   ]
+  },
+  {
+   "title": "Otevírací doba brány, poplatky do parku a cesta z Windhoeku",
+   "paragraphs": [
+    "Brána v Sesriemu se otevírá při východu slunce a zavírá při západu. Podle pravidel je překročení hranice parku mezi západem a východem slunce přestupkem, takže otevírací doba se během roku mění o více než hodinu a půl. Konkrétní časy jsou v ranním plánu výše. Kemp Sesriem Campsite je uvnitř brány a jeho hosté frontu vynechají, stejná pravidla však zakazují opustit kemp před východem slunce. Vyjíždějí tedy také při východu.",
+    "V Sossusvlei stejně jako v Etoshe platí vstupné do národního parku účinné od 1. dubna 2026. Občané států mimo Jihoafrické rozvojové společenství (SADC) ve věku od 16 let platí 280 NAD na osobu, z toho 140 NAD za vstup a 140 NAD na ochranu přírody. Od 9 do 15 let se platí 180 NAD, do 8 let včetně je vstup zdarma a za auto do 10 míst se platí 60 NAD. Za návštěvu v každém novém dni se platí znovu. Kdo bydlí mimo park a přijede odpoledne v den příjezdu a pak ráno na duny, zaplatí dvakrát. Úřední věstník neuvádí, zda se za několik nocí uvnitř parku platí jednou, nebo po dnech. Gondwana uvádí denní sazbu, počítejte tedy při noclehu uvnitř s 620 NAD za dva a auto na každý další den. Občané států SADC platí 180 NAD (dospělí) a 100 NAD (9–15 let), občané Namibie 60 NAD (dospělí), děti zdarma. Zaplaťte u brány v Sesriemu a mějte hotovost, protože žádná stránka ministerstva nepotvrzuje platbu kartou u bran. Všechny ceny jsou v namibijských dolarech (NAD). Jihoafrický rand (ZAR) se přijímá v poměru jedna ku jedné.",
+    "Z Windhoeku do Sesriemu je to silnicí asi 340 km a velká část vede po štěrku. Počítejte se 4 až 5 hodinami řízení při limitu 80 km/h na štěrku, který stanovuje řada půjčoven. Se zastávkami zabere cesta většinu dne. Vyrazte ráno a jeďte za světla. Po setmění se na neosvětlených silnicích pohybují divoká zvířata i dobytek. Německá cestovní doporučení radí mít na štěrku dvě náhradní kola a francouzská doporučují 4x4 vždy, když opustíte asfalt. Půjčení auta a jízdu po štěrku rozebírá [průvodce cestou autem](namibia/self-drive-namibia). V Sesriemu je čerpací stanice a obchod u kempu NWR. Natankujte před ranní jízdou na duny, ale přijeďte s palivem i na cestu do Swakopmundu, protože podle německých doporučení není dostupnost paliva v areálech NWR zaručena. Bez auta využijte Go2 Tourism Shuttle z Windhoeku do Sesriemu přes Namib Desert Lodge za 850 NAD na osobu jedním směrem podle ceníku Gondwany. Časy odjezdů a místa nástupu dostanete při rezervaci."
+   ]
+  },
+  {
+   "title": "Kaňon Sesriem, duna Elim a duny ze vzduchu",
+   "paragraphs": [
+    "**Kaňon Sesriem** je cílem na odpoledne v den příjezdu. Je pár minut od brány uvnitř parku, takže ho pokrývá vstupné. Tsauchab za staletí vyhloubil do vrstev usazenin úzkou soutěsku dlouhou asi 1 km a hlubokou 30 až 40 m. Na dně jsou tůně, které se znovu plní po vydatných deštích. Název připomíná první osadníky, kteří vázali dohromady šest řemenů ze surové kůže (riem), aby z tůní vytáhli vodu. Sejděte do soutěsky za chladným stínem a stěnami z oblázků. NWR pořádá jízdu do kaňonu z kempu za 200 NAD na osobu a Sossus Dune Lodge pěší prohlídku s průvodcem za 440 NAD na osobu.",
+    "**Duna Elim**, také uvnitř parku a asi 5 km po silnici od Sesriemu, je nejbližší červená duna s výhledem přes pláně k pohoří Naukluft. Kdo může zůstat na západ slunce, závisí na ubytování. Uvnitř brány jezdí hosté Sesriem Campsite s NWR na západ slunce (300 NAD na osobu). Hosté Sossus Dune Lodge smějí zůstat do doby po západu slunce a na dunu jedou s průvodcem ubytování (440 NAD na osobu), takže neřídí po tmě sami. Pokud bydlíte mimo park, vyjděte na ni pozdě odpoledne a sejděte za světla, abyste projeli branou před zavřením při západu. Pro samotný západ slunce pořádá Sossusvlei Lodge projížďku ve vlastní rezervaci mimo park (den 2 v plánu níže).",
+    "Ze vzduchu uvidíte celé moře dun. **Namib Sky Balloon Safaris** má koncesi na lety nad oblastí Sossusvlei. Setkání je v kanceláři před svítáním v čase potvrzeném předchozí den; ceník uvádí odjezd asi 80 minut před východem slunce. Příjezd znamená jízdu po tmě, kterou Británie, Kanada, Německo a Francie nedoporučují. Pokud let rezervujete, požádejte kancelář o odvoz z ubytování místo vlastní jízdy. Platí se zvlášť a nabízí se jen z některých ubytování. Let trvá asi hodinu, po přistání vás čeká snídaně v poušti se šumivým vínem a návrat kolem 10.00 až 11.00. Od 1. července 2026 do 30. června 2027 stojí **10 720 NAD na osobu** včetně poplatků do parku a dopravy z kanceláře. Dětem musí být nejméně 7 let a nelétá se od 15. ledna do 15. února ani 25. prosince a 1. ledna. Balón zabere celé ráno, přidejte tedy noc, pokud chcete i ráno na dunách. Adventure Centre v Sossusvlei Lodge rezervuje také lety vrtulníkem a vyhlídkové lety pětimístnou Cessnou, některé až nad pobřeží a k vrakům lodí."
+   ]
+  },
+  {
+   "title": "Výběr ubytování uvnitř nebo vně brány",
+   "paragraphs": [
+    "Míst u brány je málo a obsadí se první, hlavně od července do října. Uvnitř brány dojedou hosté Sossus Dune Lodge do Sossusvlei před východem slunce s průvodcem NWR. Přímo u brány čekáte ve frontě při východu. Z C19 připočtěte hodinu jízdy, na kterou byste neměli vyrážet před východem slunce.",
+    "| Kde | Cena | Co získáte |\n|---|---|---|\n| Sossus Dune Lodge (NWR), uvnitř brány | 4 030 NAD na osobu při obsazení dvěma osobami, večeře, nocleh a snídaně (do června 2027); 7 000 NAD od července do října 2027 | Chatky v parku, večeře a snídaně v ceně |\n| Sesriem Campsite (NWR), uvnitř brány | 670 NAD na osobu a noc | 44 stání u kaňonu Sesriem, kyvadlový spoj NWR a ranní a večerní projížďky |\n| Sossusvlei Lodge u brány | 2 725 NAD na osobu při obsazení dvěma osobami ve standardním pokoji s večeří, noclehem a snídaní v prosinci 2026 (3 662,50 NAD 24., 25. a 31. prosince); 2 905 NAD od ledna do června 2027 a 3 905 NAD od července do listopadu 2027 | Osvětlené napajedlo, večeře formou bufetu, Adventure Centre |\n| Desert Quiver Camp, 5 km od brány | 2 250 NAD na osobu při obsazení dvěma osobami s večeří a snídaní v Sossusvlei Lodge od ledna do června 2027; 2 385 NAD od července do listopadu 2027 | Ubytování s kuchyňkou, nejlevnější pokoje u brány |\n| Namib Desert Camping2Go (Gondwana), C19 | 1 150 NAD na osobu při obsazení dvěma osobami, bez stravy, období neuvedeno | Safari stany s vlastní sprchou a venkovní kuchyní, 60 km od brány |\n| Namib Desert Lodge (Gondwana), C19 | 2 542 NAD na osobu při obsazení dvěma osobami se snídaní, období neuvedeno; večeře zvlášť | Pokoje pod fosilními dunami, napajedlo a výlet do Sossusvlei s průvodcem |\n| The Desert Grace (Gondwana), C19 | 5 930 NAD na osobu při obsazení dvěma osobami se snídaní, období neuvedeno; večeře zvlášť | Luxusnější ubytování Gondwany na stejném úseku |",
+    "V Sossus Dune Lodge je v ceně večeře i snídaně, což je v místě bez města podstatné. Hosté Desert Quiver Camp jedí v Sossusvlei Lodge 5 km daleko, pokud si nevaří sami.",
+    "Ubytování na C19, 60 km na sever, nabízí víc prostoru, ale odjezd je pozdější. K bráně trvá jízda asi hodinu a neměla by začít před východem slunce. Na duny tedy přijedete asi hodinu po otevření brány. Výlet z Namib Desert Lodge odjíždí hodinu před východem slunce. Po veřejné silnici tak jede před svítáním v rozporu s doporučeními Británie, Kanady, Německa a Francie v noci neřídit. Gondwana uvádí jedinou cenu bez sezón. Zahrnuje jen nocleh a snídani, proto při srovnání s cenami u brány připočtěte večeři, která je u brány v ceně. [Průvodce ubytováním](namibia/where-to-stay-namibia) srovnává zastávky na zbytku trasy."
+   ]
+  },
+  {
+   "title": "Vedro, chladná rána a dvě noci v praxi",
+   "paragraphs": [
+    "V Namibu bývá v poledne málokdy příjemně. Od října do dubna může jih Namibie, zvlášť Namib, překročit 40 °C. Od května do září jsou dny teplé až horké, ale v noci může mrznout. Na jízdu za svítání si přibalte teplou vrstvu v každém měsíci a opusťte duny nejpozději koncem dopoledne. Riziko malárie v Sossusvlei je velmi nízké. Počasí po měsících najdete v [průvodci výběrem termínu](namibia/best-time-namibia).",
+    "Dvě noci se sem dobře hodí:"
+   ],
+   "bullets": [
+    "**Den 1:** přijeďte z Windhoeku (asi 340 km, 4 až 5 hodin řízení) nejpozději uprostřed odpoledne. Ubytujte se, projděte kaňon Sesriem a vystoupejte na dunu Elim. Pokud spíte uvnitř brány, zůstaňte na západ slunce s průvodcem NWR. Pokud bydlíte mimo park, sestupte za světla a projeďte branou před uzavřením. Pro hosty mimo park jsou toto odpoledne a další ráno dva vstupy, tedy dalších 620 NAD za dva a auto. Chcete-li platit jednou, vynechte odpolední vstup a projděte kaňon při odjezdu po ránu na dunách.",
+    "**Den 2:** buďte u brány, jakmile se otevře při východu slunce. Duna 45, kyvadlový spoj do Deadvlei a Big Daddy, pánev Sossusvlei a návrat nejpozději koncem dopoledne. Během vedra odpočívejte. Pozdně odpolední projížďka Sossusvlei Lodge na západ slunce (500 NAD na osobu při obsazení dvěma osobami) nevyjíždí ze soukromé rezervace ubytování mimo park, takže třetí vstup není potřeba.",
+    "**Den 3:** krátce po východu slunce jeďte na sever do Swakopmundu, asi 345 km a 4 až 5½ hodiny řízení. Natankujte v Sesriemu a zastavte na kávu v Solitaire. Odtud pokračuje [průvodce Swakopmundem](namibia/swakopmund)."
+   ]
+  },
+  {
+   "title": "Kolik stojí dvě noci pro dva",
+   "paragraphs": [
+    "Celkové náklady pro dva dospělé s vlastním autem na plán dvou nocí výše od ledna do června 2027: pokoje s večeří a snídaní, dva obědové balíčky na osobu, poplatky do parku, kyvadlový spoj koncesionáře (hosté Sossus Dune Lodge místo toho jedou na východ slunce s NWR), asi 150 km místních jízd a 10 % na nápoje a spropitné. Balón a projížďka při západu slunce jsou navíc stejně jako půjčení auta a cesta z Windhoeku a dál do Swakopmundu: asi 685 km, tedy asi 1 550 NAD za naftu navíc při stejných cenách. Vstupné je započteno za každý den vjezdu. Pokud brána účtuje hostům uvnitř parku každý den pobytu, přičtěte 1 240 NAD ke sloupci Sossus Dune Lodge.",
+    "| NAD pro dva | Sossusvlei Lodge | Sossus Dune Lodge | Desert Quiver Camp |\n|---|---:|---:|---:|\n| Dvě noci, večeře, nocleh a snídaně | 11 620 | 16 120 | 9 000 |\n| Čtyři obědové balíčky | 600 | 1 060 | 600 |\n| Poplatky do parku, dva dospělí a auto | 1 240 (dva vstupy) | 620 (jeden vstup) | 1 240 (dva vstupy) |\n| Kyvadlový spoj nebo projížďka s průvodcem | asi 520 (spoj) | 1 500 (projížďka na východ slunce s průvodcem) | asi 520 (spoj) |\n| Nafta, asi 150 km | asi 350 | asi 350 | asi 350 |\n| Nápoje a spropitné, 10 % | asi 1 430 | asi 1 970 | asi 1 170 |\n| **Celkem, leden až červen 2027** | **asi 15 800** | **asi 21 600** | **asi 12 900** |\n| **Celkem, červenec až říjen 2027** | **asi 20 200** | **asi 34 700** | **asi 13 500** |",
+    "Obědové balíčky stojí 150 NAD v Sossusvlei Lodge a 265 NAD u NWR. Nafta se počítá při spotřebě 7,3 l na 100 km a ceně asi 31 NAD za litr. Hosté kempu Sesriem Campsite uvnitř brány zaplatí 2 680 NAD za dvě noci pro dva (670 NAD za osobu a noc) a 620 NAD za jeden vstup do parku s autem (o 1 240 NAD více, pokud se uvnitř účtuje každý den). S předplacenými večeřemi NWR (350 NAD na osobu; kemp uvádí jen obchod, proto u NWR ověřte, kde se podávají), snídaňovými balíčky na brzký start (165 NAD na osobu), obědovými balíčky, vlastním spojem NWR do Deadvlei (180 NAD na osobu), naftou a 10 % navíc vyjde pobyt asi na 7 800 NAD pro dva. [Průvodce náklady](namibia/namibia-trip-cost) počítá půjčení auta, cestu z Windhoeku i celý desetidenní okruh."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mohu jet do Deadvlei vlastním autem 4x4?",
+   "a": "Ne. Od 1. května 2026 ministerstvo nepovoluje žádné soukromé auto za parkovištěm 2x4 na konci asfaltu. Využijte kyvadlový spoj koncesionáře (asi 260 NAD na osobu), spoj NWR či ranní projížďku s průvodcem při stanování v Sesriemu (180 nebo 600 NAD na osobu) nebo výlet s průvodcem přímo z ubytování."
+  },
+  {
+   "q": "V kolik se otevírá brána v Sesriemu?",
+   "a": "Otevírá se při východu slunce a zavírá při západu. Začátkem prosince je otevřeno asi od 06.00 do 19.30, začátkem července asi od 07.40 do 18.20."
+  },
+  {
+   "q": "Dá se do Sossusvlei jet z Windhoeku na den?",
+   "a": "Spíš ne. Sesriem leží asi 340 km daleko, převážně po štěrku, a cesta zabere většinu dne. Nejhezčí světlo na dunách je za svítání. Rezervujte dvě noci, nebo nejméně jednu s příjezdem odpoledne."
+  },
+  {
+   "q": "Jak dlouhá je pěší cesta do Deadvlei?",
+   "a": "Asi 1,1 km v každém směru pískem od zastávky. Na pánev si vyhraďte hodinu nebo více, při výstupu na Big Daddy podstatně déle. Jděte před vedrem na konci dopoledne."
+  },
+  {
+   "q": "Platí děti vstupné do parku?",
+   "a": "Děti do 8 let včetně mají vstup zdarma. Zahraniční děti od 9 do 15 let platí 180 NAD, dospělí 280 NAD a auto dalších 60 NAD. NWR účtuje za aktivity polovinu dětem od 6 do 12 let."
+  },
+  {
+   "q": "Kolik stojí let balónem nad Sossusvlei?",
+   "a": "10 720 NAD na osobu u Namib Sky Balloon Safaris od 1. července 2026 do 30. června 2027, včetně poplatků do parku, snídaně a svozu z kanceláře. Setkání před svítáním znamená jízdu po tmě v rozporu s doporučeními Británie, Kanady, Německa a Francie. Let zabere celé ráno, proto přidejte noc, pokud chcete i ráno na dunách."
+  },
+  {
+   "q": "Kolik stojí dvě noci v Sossusvlei pro dva?",
+   "a": "Celkem od ledna do června 2027 asi 12 900 NAD v Desert Quiver Camp, 15 800 NAD v Sossusvlei Lodge a 21 600 NAD v Sossus Dune Lodge včetně večeří, obědových balíčků, poplatků do parku, kyvadlového spoje či projížďky s průvodcem, nafty a 10 % na nápoje a spropitné. V kempu v Sesriemu s jídlem a spojem NWR asi 7 800 NAD. Půjčení auta a cesta sem a dál se platí zvlášť."
+  }
+ ],
+ "food": [
+  {
+   "name": "Bobotie",
+   "description": "Kořeněné mleté maso s kari zapečené pod slanou vaječnou vrstvou. Pokrm kapských Malajců si v celé jižní Africe upravují po svém. V Namibii se často připravuje ze zvěřiny.",
+   "whereToLook": "Joe’s Beerhouse, 160 Nelson Mandela Avenue, Windhoek: namibijské bobotie z mleté zvěřiny s kari a rýží z formičky, 195 NAD.",
+   "mealPlan": "Večeře ve Windhoeku večer před cestou na jih."
+  },
+  {
+   "name": "Braai: boerewors a jehněčí kotlety",
+   "description": "Namibijské grilování na dřevěných uhlících: stočená klobása boerewors s koriandrem, kotlety a kukuřičná kaše (pap) s rajčatovo-cibulovou omáčkou.",
+   "whereToLook": "Předplacená večeře braai od NWR (400 NAD na osobu; ověřte u NWR, kde ji v Sesriemu podávají, protože kemp uvádí jen obchod), nebo vlastní oheň v Sesriem Campsite s masem z Windhoeku.",
+   "mealPlan": "Druhý večer po ránu na dunách a odpočinku."
+  },
+  {
+   "name": "Gril a pokrmy z woku u večeře formou bufetu",
+   "description": "Maso na grilu a jídla z woku se připravují na objednávku přímo u kuchaře. Kolem jsou saláty, přílohy, dezerty a sýry.",
+   "whereToLook": "Večerní bufet v Sossusvlei Lodge na terase nad osvětleným napajedlem. Je součástí ceny s večeří a snídaní v Sossusvlei Lodge i v Desert Quiver Camp.",
+   "mealPlan": "Večeře kteroukoli noc, pokud bydlíte u brány."
+  },
+  {
+   "name": "Jablečný koláč v Solitaire",
+   "description": "V Namibii se mluví o jablečném koláči Moose McGregora z McGregor’s Desert Bakery v Solitaire. Zastávka leží tam, kde se C19 ze Sesriemu potkává s C14 do Walvis Bay. Pekárna ceny nezveřejňuje.",
+   "whereToLook": "Solitaire asi 80 km severně od Sesriemu na cestě do Swakopmundu.",
+   "mealPlan": "Uprostřed dopoledne v den odjezdu na sever."
+  }
+ ],
+ "hotelBases": [
+  {
+   "name": "Sesriem, u brány parku",
+   "note": "Nejkratší cesta na duny: Sossus Dune Lodge od NWR uvnitř brány, Sossusvlei Lodge u brány a Desert Quiver Camp 5 km daleko. Pro stanování si rezervujte Sesriem Campsite od NWR, také uvnitř brány (670 NAD na osobu a noc).",
+   "hotels": [
+    {
+     "note": "Ubytování s kuchyňkou 5 km od brány, večeře a snídaně v Sossusvlei Lodge.",
+     "rate": "2 250 NAD na osobu při obsazení dvěma osobami s večeří a snídaní od ledna do června 2027. Od července do listopadu 2027 2 385 NAD (jen pokoj 1 590 / 1 725 NAD)."
+    },
+    {
+     "note": "Větší ubytování hned vně brány s osvětleným napajedlem, večerními bufety a přepážkou pro rezervaci letů balónem a projížděk s průvodcem.",
+     "rate": "2 725 NAD na osobu při obsazení dvěma osobami ve standardním ubytování s večeří, noclehem a snídaní v prosinci 2026 (3 662,50 NAD 24., 25. a 31. prosince). Od ledna do června 2027 2 905 NAD a od července do listopadu 2027 3 905 NAD."
+    },
+    {
+     "note": "Chatky NWR uvnitř parku, večeře a snídaně jsou zahrnuté v ceně.",
+     "rate": "4 030 NAD na osobu při obsazení dvěma osobami, večeře, nocleh a snídaně do června 2027. Od července do října 2027 7 000 NAD."
+    }
+   ]
+  },
+  {
+   "name": "C19, 60 km severně od Sesriemu",
+   "note": "Klidnější ubytování v soukromé rezervaci asi hodinu jízdy za světla od brány.",
+   "hotels": [
+    {
+     "note": "Osm safari stanů Gondwany se čtyřmi lůžky, vlastní sprchou a venkovní kuchyní.",
+     "rate": "1 150 NAD na osobu při obsazení dvěma osobami, bez stravy, období neuvedeno."
+    },
+    {
+     "note": "Ubytování Gondwany s 66 pokoji pod fosilními dunami, dvěma bazény, napajedlem a výletem s průvodcem do Sossusvlei.",
+     "rate": "2 542 NAD na osobu při obsazení dvěma osobami s noclehem a snídaní, období neuvedeno. Večeře zvlášť."
+    },
+    {
+     "note": "Luxusnější ubytování Gondwany na stejném úseku C19, s vlastními bazénky a stejným výletem s průvodcem do Sossusvlei.",
+     "rate": "5 930 NAD na osobu při obsazení dvěma osobami s noclehem a snídaní, období neuvedeno. Večeře zvlášť."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Ministerstvo životního prostředí, lesnictví a cestovního ruchu · Oznámení o kyvadlové dopravě do Sossusvlei a přístupu do Deadvlei (14. dubna 2026)",
+   "supports": "Od 1. května 2026 smějí mezi parkovištěm 2x4 a parkovištěm 4x4 v Deadvlei jezdit jen Grow Namibia pod názvem About Adelt Sossusvlei Management a průvodci ubytování uvnitř a v okolí parku registrovaní u NTB se svými klienty. Všichni návštěvníci Deadvlei musí využít schválený spoj. Samostatná jízda za parkoviště 2x4 není povolena."
+  },
+  {
+   "label": "ATTA · Informace o kyvadlové dopravě do Sossusvlei a přístupu do Deadvlei",
+   "supports": "Odkaz na oznámení ministerstva. Od 1. května už soukromé výlety pořadatelů registrovaných u NTB nejezdí dál než k parkovišti 2x4."
+  },
+  {
+   "label": "Namibian.org · Zákaz přístupu do Sossusvlei vlastním autem",
+   "supports": "Z parkoviště pro osobní auta do Deadvlei a Sossusvlei je to asi 5 km korytem Tsauchabu, místy hlubokým pískem. Uváděné jízdné koncesionáře 260 NAD na osobu, děti za polovinu. Článek o dopravě (namibian.org/blog/shuttle-service-to-sossusvlei-becomes-a-four-by-four-excursion) označuje Big Mama a Big Daddy za nejvyšší duny."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Ceník od 1. listopadu 2026 do 31. října 2027",
+   "supports": "Ceny v NAD zahrnují 15 % DPH a turistické poplatky. Děti od 6 do 12 let platí 50 % za ubytování a aktivity. Sesriem Campsite 670 NAD na osobu, projížďka na dunu Elim na západ slunce 300 NAD, projížďka do kaňonu 200 NAD, kyvadlový spoj (2x4–Deadvlei) 180 NAD na osobu. Chatka v Sossus Dune Lodge 4 030 NAD / 7 000 NAD na osobu při obsazení dvěma osobami s večeří, noclehem a snídaní. Projížďka s průvodcem v parku nebo do pánve 750 NAD, výlet na dunu Elim a pěší prohlídka kaňonu Sesriem 440 NAD na osobu. Ranní projížďky ze Sesriem Campsite 600 NAD na osobu bez snídaně, 700 NAD se snídaní. Naukluft Hiking Trail na 4–8 dní, 4 dny za 400 NAD na osobu. Rezervace ve Windhoeku: reservations@nwr.com.na, +264 61 285 7200."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Sossus Dune Lodge",
+   "supports": "Uvnitř parku Namib-Naukluft. Hosté dojedou do Sossusvlei před východem slunce a mohou zůstat do doby po západu. 23 chatek v dunách a 2 novomanželská apartmá, restaurace, bar, bazén, ceny a aktivity. 340 km z Windhoeku. Rezervace na reservations@nwr.com.na, pokud není dostupný internetový systém."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Sesriem Campsite",
+   "supports": "U kaňonu Sesriem při vjezdu do Sossusvlei. Kaňon dlouhý asi 1 km a hluboký 30–40 m, po vydatném dešti tůně. Původ názvu. 44 stání pro nejvýše 8 osob, čerpací stanice a obchod. Sossusvlei 60 km, Windhoek 334 km. Ceny kempu a aktivit."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Park Namib-Naukluft",
+   "supports": "Nejrozmanitější chráněná oblast Namibie, téměř 50 000 km². Duny až 325 m od úpatí, hvězdicové duny, barvy písku, bílé jílové pánve. Radiokarbonové stáří koster akácií velbloudích v Deadvlei 500–600 let. Plameňáci po naplnění hlavní pánve řekou Tsauchab. Mezi hlavní zajímavosti patří pohoří Naukluft."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Parkový řád (část F: podmínky)",
+   "supports": "Je nezákonné opustit kemp před východem slunce, dorazit po západu nebo překročit hranice parku mezi západem a východem slunce."
+  },
+  {
+   "label": "Ministerstvo životního prostředí, lesnictví a cestovního ruchu · Vstupné a poplatek na ochranu přírody od 1. dubna 2026",
+   "supports": "Sazebník pro Namib-Naukluft a Etoshu: ostatní cizinci 140 NAD + 140 NAD = 280 NAD (dospělí), 180 NAD (nad 8 a pod 16 let); SADC 180 NAD / 100 NAD; občané Namibie 60 NAD; do 8 let včetně zdarma; vozidla nejvýše s 10 místy 60 NAD."
+  },
+  {
+   "label": "Government Gazette 8877, Government Notice 115 (vstupné do parků od 1. dubna 2026)",
+   "supports": "Zákonný sazebník národních parků včetně Namib-Naukluftu. Poplatek se platí za povolení ke vstupu. Není uvedeno, zda se několikadenní pobyt platí jednou, nebo denně."
+  },
+  {
+   "label": "Namibia Tourism Board · Jižní oblast",
+   "supports": "Sossusvlei vzniklo tam, kde duny zadržely Tsauchab. Nejlepší je přijít brzy ráno. Pánev může být suchá roky a po silných deštích držet vodu až rok. Do Deadvlei vede 1,1 km dlouhá cesta dunami k mrtvým kmenům akácií velbloudích."
+  },
+  {
+   "label": "Namibia Tourism Board · Lety horkovzdušným balónem",
+   "supports": "Lety u Sossusvlei denně při východu slunce, s krátkou přestávkou od Vánoc do začátku ledna. Asi hodina nad písečným mořem Namibu na seznamu světového dědictví. Po přistání snídaně se šampaňským."
+  },
+  {
+   "label": "Namibia Tourism Board · Podnebí",
+   "supports": "V Namibu je v zimě (od června do září) teplo až horko a v noci může klesnout teplota k bodu mrazu. V létě (od října do dubna) může teplota na jihu překročit 40 °C, zvlášť v Namibu."
+  },
+  {
+   "label": "Sossusvlei Lodge · Ceny",
+   "supports": "V roce 2026 stojí standardní ubytování s večeří, noclehem a snídaní 2 725 NAD na osobu při obsazení dvěma osobami (mimo hlavní sezónu, včetně 1.–30. prosince 2026, kromě 24., 25. a 31. prosince, kdy platí vyšší sazba 3 662,50 NAD). V roce 2027 stojí 2 905 NAD (1. ledna–30. června a 1.–30. prosince kromě 24., 25. a 31. prosince) a 3 905 NAD (1. července–30. listopadu). Obědový balíček v roce 2027 stojí 150 NAD."
+  },
+  {
+   "label": "Sossusvlei Lodge · Aktivity a vybavení",
+   "supports": "U vstupní brány parku Namib-Naukluft. Výlet do Sossusvlei a Deadvlei za 1 370 NAD na osobu při obsazení dvěma osobami, s průvodcem, zastávkami u zajímavostí a pěší prohlídkou Deadvlei, včetně vstupného a neperlivé vody. Projížďka na západ slunce v soukromé rezervaci ubytování 500 NAD na osobu při obsazení dvěma osobami. Adventure Centre rezervuje lety balónem, vrtulníkem a vyhlídkové lety Cessnou 210, některé až na pobřeží k vrakům lodí. Rezervace na webu a reservations@sossusvleilodge.com."
+  },
+  {
+   "label": "Gondwana Collection · Namib Desert Lodge",
+   "supports": "60 km severně od Sesriemu na C19. 66 pokojů pod fosilními dunami, dva bazény, napajedlo a restaurace. Pokoj se dvěma samostatnými lůžky se snídaní za 2 542 NAD na osobu při obsazení dvěma osobami (cena z prosince 2026, období neuvedeno). Výlet s průvodcem do Sossusvlei odjíždí hodinu před východem slunce, trvá asi 5–6 hodin a stojí 3 320 NAD na osobu včetně brunche, občerstvení a vstupného. Go2 Tourism Shuttle za 850 NAD na osobu mezi Sesriemem a Windhoekem přes Namib Desert Lodge, odjezd denně z Windhoeku. Na stránce nejsou časy ani platnost."
+  },
+  {
+   "label": "Gondwana Collection · The Desert Grace",
+   "supports": "60 km severně od Sesriemu na C19. 24 chatek s vlastním malým bazénkem. Nocleh se snídaní 5 930 NAD na osobu při obsazení dvěma osobami (cena z prosince 2026, období není uvedeno). Výlet s průvodcem do Sossusvlei za 3 320 NAD odjíždí 1 hodinu před východem slunce."
+  },
+  {
+   "label": "Namibia Wildlife Resorts (NWR) · Standardní ceny předplacených jídel (23. září 2026)",
+   "supports": "Předplacená jídla v areálech NWR: snídaně 200 NAD, oběd 300 NAD, večeře 350 NAD, braai 400 NAD, obědový balíček 265 NAD a snídaňový balíček 165 NAD."
+  },
+  {
+   "label": "Kanadská vláda · Doporučení na cestu do Namibie",
+   "supports": "Vyhněte se noční jízdě mimo města."
+  },
+  {
+   "label": "Britské ministerstvo zahraničních věcí · Namibie: bezpečnost",
+   "supports": "Vyhněte se noční jízdě mimo města. Divoká zvířata a dobytek představují vážné riziko."
+  },
+  {
+   "label": "TravelHealthPro · Namibie",
+   "supports": "Velmi nízké riziko malárie mimo severní oblasti, včetně Namibu."
+  },
+  {
+   "label": "OpenStreetMap · Silnice do Sossusvlei, Duna 45 a parkoviště 2x4",
+   "supports": "Cesta do Sossusvlei označená jako asfaltová a parkoviště 2x4. Duna 45 leží po silnici asi 46 km a parkoviště 2x4 asi 61 km od Sesriemu (trasa autem OSRM). Hidden Vlei (uzel 1384906737) asi 2,6 km jižně od parkoviště 2x4."
+  },
+  {
+   "label": "Namib Sky Balloon Safaris · Ceník od července 2026 do června 2027 (PDF)",
+   "supports": "10 720 NAD na osobu se vším v ceně od 1. července 2026 do 30. června 2027. Celkem asi 5 hodin, z toho asi 1 hodina letu. Odjezd od kanceláře Namib Sky asi 80 minut před východem slunce. Snídaně, doprava z kanceláře tam i zpět a vstup do parku a rezervace v ceně."
+  },
+  {
+   "label": "Namib Sky Balloon Safaris · Lety balónem, časté otázky a kontakt",
+   "supports": "Zavřeno od 15. ledna do 15. února i 25. prosince a 1. ledna. Sraz v kanceláři asi 1 hodinu před východem slunce, přesný čas potvrzen den předem. Návrat mezi 10.00 a 11.00. Do Windhoeku 4 až 5 hodin jízdy. Nejnižší věk 7 let. Kancelář zajišťuje odvoz jen z vybraných ubytování za příplatek. Ceník uvádí výhradní koncese v parku Namib-Naukluft a v rezervaci NamibRand."
+  },
+  {
+   "label": "US Naval Observatory · Východ a západ slunce v Sesriemu (24,49° j. š., 15,80° v. d., UTC+2)",
+   "supports": "Východ v 06.00 a západ v 19.32 dne 1. prosince 2027. Východ v 07.41 a západ v 18.20 dne 1. července 2027 (stejný dotaz s date=2027-07-01)."
+  },
+  {
+   "label": "Desert Quiver Camp · Ceny",
+   "supports": "V roce 2027 na osobu při obsazení dvěma osobami: pouze pokoj 1 590 NAD (mimo hlavní sezónu, 1. ledna–30. června a 1.–30. prosince) nebo 1 725 NAD (hlavní sezóna, 1. července–30. listopadu). Večeře, nocleh a snídaně v Sossusvlei Lodge 2 250 NAD / 2 385 NAD."
+  },
+  {
+   "label": "Gondwana Collection · Namib Desert Camping2Go",
+   "supports": "60 km severně od Sesriemu na C19. Osm safari stanů se čtyřmi lůžky, vlastní koupelnou a venkovní kuchyní. 1 150 NAD na osobu při obsazení dvěma osobami."
+  },
+  {
+   "label": "Trasy autem OSRM na datech OpenStreetMap · Ze Sesriemu na parkoviště 2x4 a z Windhoeku do Sesriemu",
+   "supports": "Ze Sesriemu na parkoviště 2x4 v Sossusvlei 61 km, asi 77 minut. Z Windhoeku do Sesriemu 339 km, asi 4 hodiny (stejný plánovač tras)."
+  },
+  {
+   "label": "Namib Trails 4x4 · Vozidla a ceny",
+   "supports": "Uvedená spotřeba Toyoty Hilux je 7,3 litru na 100 km."
+  },
+  {
+   "label": "The Namibian · This December, start your holiday budget with fuel",
+   "supports": "V listopadu 2026 stála nafta ve Walvis Bay 30,86 NAD za litr, ve vnitrozemí o něco více."
+  },
+  {
+   "label": "Gondwana Collection · Sossusvlei, místo, které stojí za návštěvu v poušti Namib (14. prosince 2023)",
+   "supports": "Big Daddy na okraji Deadvlei je považována za nejvyšší dunu oblasti, odhadem až 380 m. Výstup je prudký po měkkém písku. O něco nižší Big Mama leží několik kilometrů daleko."
+  },
+  {
+   "label": "Sossusvlei Lodge · Vybavení: recepce a restaurace",
+   "supports": "Piknikový koš se snídaní na ranní samostatnou jízdu do Sossusvlei a Deadvlei se objednává na recepci před 18.00 předchozího večera, stejně jako obědové balíčky. Večerní bufet se saláty, přílohami, čerstvým grilovaným masem a wokem připravovaným před hosty, dezerty a sýry. Terasa nad osvětleným napajedlem."
+  },
+  {
+   "label": "Solitaire (web osady) · Úvodní stránka",
+   "supports": "McGregor’s Desert Bakery v Solitaire nabízí čerstvé pečivo, espresso a proslulý jablečný koláč Moose McGregora. Ceny nejsou uvedeny."
+  },
+  {
+   "label": "The Brief · Ministerstvo zvažuje pokutu N$10k za překročení rychlosti v národních parcích (červen 2023)",
+   "supports": "Nejvyšší rychlost v národních parcích je 60 km/h (ministerstvo životního prostředí, lesnictví a cestovního ruchu)."
+  },
+  {
+   "label": "Namib Trails 4x4 · Podmínky pronájmu (PDF)",
+   "supports": "Pro auta z půjčovny platí limit 80 km/h na štěrku a 120 km/h na asfaltu. Podle tabulky etap průvodce cestou autem asi 4 až 5 hodin řízení z Windhoeku do Sesriemu a asi 4 až 5½ hodiny ze Sesriemu do Swakopmundu."
+  },
+  {
+   "label": "Joe’s Beerhouse · Jídelní lístek",
+   "supports": "Namibijské bobotie, zapečená mletá zvěřina s kari pod slanou vaječnou vrstvou a rýží z formičky, 195 NAD. 160 Nelson Mandela Avenue, Windhoek."
+  },
+  {
+   "label": "Namibian.org (Gondwana Collection) · Namibie zvyšuje vstupné do parků o 80 až 100 procent",
+   "supports": "Vstupné do Etoshy od 1. dubna 2026 pro návštěvníky z Evropy uvádí jako 280 namibijských dolarů na osobu a den. Dva lidé s autem 620 NAD."
+  },
+  {
+   "label": "Německé ministerstvo zahraničních věcí · Namibie: cestovní a bezpečnostní doporučení",
+   "supports": "Nejezděte vypůjčeným autem na dlouhé vzdálenosti ihned po příletu. Vyhněte se jízdě po tmě mimo města. Na štěrk si podle možností vezměte dvě náhradní kola. Dostupnost paliva v ubytování NWR není zaručena."
+  },
+  {
+   "label": "France Diplomatie · Namibie: doporučení pro cestovatele, bezpečnost",
+   "supports": "Důrazně nedoporučuje noční jízdu („Il est fortement déconseillé de conduire la nuit“) kvůli zvířatům na silnici. Po opuštění asfaltu doporučuje 4x4 a potkávací světla. Na štěrku (silnice C a nižší) nepřekračujte 80 km/h, což je limit řady půjčoven."
+  },
+  {
+   "label": "Gondwana Collection · The Weinberg Windhoek (trasy Go2 Tourism Shuttle)",
+   "supports": "Go2 Tourism Shuttle z Windhoek Fuel Centre do Sesriemu (přes Namib Desert Lodge) a Etoshy (přes Etosha Trading Post), 850 NAD na osobu. Na stránce nejsou časy odjezdu ani platnost."
+  },
+  {
+   "label": "Desert Quiver Camp · Úvodní stránka",
+   "supports": "Pouhých 5 km od vstupní brány do Sossusvlei."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Hosea Kutako",
+  "onward": "První noc stravte ve Windhoeku, protože německá doporučení varují před dlouhou jízdou hned po přistání. Pak jeďte asi 340 km do Sesriemu vypůjčeným autem převzatým na letišti nebo ve městě a přijeďte před setměním. Případně jeďte z Windhoeku spojem Go2 Tourism Shuttle."
+ },
+ "photos": {
+  "sossusvlei-1": {
+   "alt": "Mrtvá akácie velbloudí na bílé jílové ploše Deadvlei, v pozadí červené duny a modré nebe",
+   "caption": "Mrtvé akácie velbloudí stojí v jílové pánvi Deadvlei po staletí"
+  },
+  "sossusvlei-2": {
+   "alt": "Duna 45 u Sossusvlei při východu slunce, z poloviny oranžová a z poloviny ve stínu nad plání suché trávy",
+   "caption": "Duna 45 při východu slunce, asi 45 km od brány Sesriem"
+  },
+  "sossusvlei-3": {
+   "alt": "Pohled ze hřebene Big Daddy dolů na bílou pánev Deadvlei mezi červenými dunami",
+   "caption": "Pohled z Big Daddy dolů na Deadvlei"
+  },
+  "sossusvlei-4": {
+   "alt": "Přímorožec mezi zelenými keři před dlouhým svahem duny Big Daddy",
+   "caption": "Přímorožec pod Big Daddy nedaleko pánve Sossusvlei"
+  },
+  "sossusvlei-5": {
+   "alt": "Úzké štěrkové dno kaňonu Sesriem mezi vysokými vrstvami usazenin",
+   "caption": "Kaňon Sesriem, vyhloubený řekou Tsauchab poblíž brány parku"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

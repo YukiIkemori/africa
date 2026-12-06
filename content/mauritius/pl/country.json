@@ -1,0 +1,53 @@
+{
+ "title": "Mauritius: przewodniki po plażach, lagunach i wybrzeżach | AfricaVela",
+ "description": "Zaplanuj pobyt na jednym wybrzeżu lub w trzech bazach. Porównaj Grand Baie, Flic en Flac, Le Morne, Belle Mare i Blue Bay. Sprawdź zasady wjazdu i sezon cyklonów.",
+ "heading": "Mauritius",
+ "intro": "Mauritius jest niewielki, ale jego wybrzeża różnią się warunkami. Północ i zachód są osłonięte, na południowym zachodzie czekają góra i plaże do kitesurfingu, a wschód jest wystawiony na pasaty. Wybierz bazę na każdą część podróży, a przed rezerwacją lotu sprawdź, w których miesiącach występują cyklony.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Północ",
+   "intro": "Grand Baie, Pereybère i rejsy na wysepki na północy."
+  },
+  {
+   "slug": "west",
+   "name": "Zachód",
+   "intro": "Flic en Flac, Tamarin i wybrzeże z widokiem na zachody słońca."
+  },
+  {
+   "slug": "south",
+   "name": "Południe i południowy zachód",
+   "intro": "Le Morne, Chamarel, wąwozy Rivière Noire oraz Blue Bay i Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Wschód",
+   "intro": "Belle Mare, Trou d’Eau Douce i Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Stolica: Aapravasi Ghat, targ centralny i Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Miejsca",
+   "title": "Gdzie przenocować",
+   "description": "Wybierz bazę na wybrzeżu lub w mieście i zdecyduj, które wycieczki wpiszą się w twój plan."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Przed rezerwacją",
+   "description": "Zasady wjazdu, sezon cyklonów, transport, pieniądze, zdrowie i bezpieczeństwo."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy",
+   "title": "Tydzień lub dziesięć dni",
+   "description": "Dwie bazy w siedem dni lub trzy bazy wokół wyspy w dziesięć dni."
+  }
+ ]
+}

@@ -1,0 +1,458 @@
+{
+ "lang": "cs",
+ "source": "where-to-stay-rwanda",
+ "sourceModifiedAt": "2026-12-03",
+ "name": "Kde se ubytovat ve Rwandě",
+ "province": "Rwanda",
+ "title": "Kde se ubytovat ve Rwandě: Kigali, noclehy u goril, Akagera a Nyungwe",
+ "description": "Kigali, Kinigi nebo Musanze pro výpravy za gorilami, nocleh v Akageře a chata v Uwince v Nyungwe. Konkrétní hotely, další ubytování a kempy s cenami na rok 2026.",
+ "searchIntent": "Vyberte si, kde ve Rwandě přespat. Čtvrti Kigali, Kinigi nebo Musanze na výpravu za gorilami, ubytování a kempy uvnitř Akagery a Uwinka v Nyungwe, s názvy hotelů a cenami na rok 2026.",
+ "intro": "Rwanda je malá, ale mezi jejími čtyřmi základnami jsou hodiny jízdy a z každé se vyráží ráno. Na výpravu za gorilami se v 07.00 hlaste u správy parku v Kinigi. První loď na jezeře Ihema v Akageře vyplouvá v 07.30. Na lávku v korunách stromů a na výpravu za guerézami v Nyungwe se vychází z návštěvnického centra v Uwince. Přespěte tam, kde začíná vaše ráno. Vyberte ubytování na okraji Národního parku sopek, stan nebo pokoj uvnitř Akagery a chatu v Uwince nebo Munazi uprostřed Nyungwe. Kigali je na noc po příletu. Před ranním odletem přidejte poslední noc tamtéž. Na výběr je od velkého hotelu z roku 1973 v centru po hotely se zahradami na silnici k letišti.",
+ "answer": "Rezervujte v tomto pořadí. Nejdříve **povolení ke gorilám** od RDB za **1 500 USD** na osobu. Denně se vydává jen 96 povolení. Pak rezervujte **tři noci v Kinigi**, pár minut od správy parku, kde se hlásíte v 07.00. Ubytování se všemi jídly stojí pro dva od 350 USD. V Musanze, 13 km daleko, stojí běžný dvoulůžkový pokoj od 90 USD. Rezervujte také **jednu noc v Kigali**, v Kiyovu, odkud dojdete na večeři pěšky, nebo v Remeře či Kimihuruře u letiště. Na delší cestě přidejte **dvě noci uvnitř Akagery** a **dvě v Uwince nebo Munazi** v Nyungwe. Na červen až září rezervujte Nyungwe včas, protože park tehdy nepřijímá předběžné rezervace. Od listopadu do května stojí povolení **1 050 USD**, zaplatíte-li také dvě noci v Akageře a/nebo Nyungwe (nebo jednu v každém parku po sobě) a jednu placenou aktivitu na místě. Při noclehu uvnitř Akagery zůstává parkovní poplatek za dvě noci na 150 USD na osobu.",
+ "duration": "Jedna až tři noci na každé základně",
+ "base": "Kigali, Kinigi nebo Musanze, uvnitř Akagery a Uwinka v Nyungwe",
+ "season": "Ubytování spravované parky v Akageře a Nyungwe účtuje mimosezonní ceny od 1. března do 31. května a od 1. října do 14. prosince. Sleva na povolení ke gorilám platí od listopadu do května.",
+ "stayText": "Konkrétní ubytování v {places}, zdroj ceny je vždy v poznámce.",
+ "keywords": [
+  "kde se ubytovat ve Rwandě",
+  "hotely Kigali",
+  "ubytování v Kinigi",
+  "hotely Musanze",
+  "ubytování v Akageře",
+  "ubytování v Nyungwe"
+ ],
+ "sections": [
+  {
+   "title": "Čtyři základny pro čtyři různé začátky dne",
+   "paragraphs": [
+    "Vzdálenosti na mapě Rwandy vypadají krátké, jízda ale trvá dlouho. Národní park sopek i Akagera jsou po silnici asi dvě a půl hodiny od Kigali. Uwinka uprostřed Nyungwe leží 213 km daleko, pět až šest hodin jízdy přes Huye. Ani jeden park se na jednodenní výlet moc nehodí. Na výpravu za gorilami byste z hotelu v Kigali vyjížděli okolo 04.30 kvůli instruktáži v 07.00. Do Nyungwe a zpět za jeden den je to příliš daleko. V Akageře, z centra Kigali asi 109 km do Ruzizi, zbude jen pár hodin v parku. Zpáteční cesta trvá asi dvě a půl hodiny a park zavírá v 18.00, takže vyjeďte nejpozději v polovině odpoledne. Naplánujte si tedy vlastní nocleh u každého parku.",
+    "Při pětidenní cestě za gorilami přespěte jednou v Kigali a třikrát v Kinigi. Zůstane vám volné ráno, kdyby nepřálo počasí nebo vám došly síly. Tak je sestaven [pětidenní itinerář Rwandy](rwanda/rwanda-5-days). Na devět dní je obvyklá jedna noc v Kigali, dvě v Akageře, tři v Národním parku sopek a dvě v Nyungwe, jako v [devítidenním itineráři Rwandy](rwanda/rwanda-9-days). Pokud máte zpáteční let ráno, přidejte poslední noc v Kigali.",
+    "Tabulka srovnává základny. Ceny jsou za noc a pokoj v Kigali a Musanze a za dvě osoby v ubytování v parcích, na místech uvedených níže. Ubytování v parcích zahrnuje všechna jídla a hotely v Kigali snídani. Poslední část přidává parkovní poplatky za dvě noci.",
+    "| Základna | Pro koho | Z centra Kigali | Za noc |\n|---|---|---|---|\n| Kiyovu, centrum Kigali | První a poslední noc s pěší cestou k restauracím | V centru | Asi 100–450 USD |\n| Remera, Kimihurura a Nyarutarama | Pozdní přílet, brzký let, kongresové centrum | Na straně u letiště | Asi 115–250 USD |\n| Kinigi, u správy parku | Nejkratší cesta na instruktáž před výpravou za gorilami v 07.00 | 105 km, asi 2 h 30 min | Asi 350–7 590 USD pro dva s jídlem |\n| Město Musanze | Nižší ceny, restaurace a bankomaty | Asi 92 km, dalších 13 km do Kinigi | Od 90 USD za dvoulůžkový pokoj ve městě po 850 USD s plnou penzí ve Five Volcanoes |\n| Akagera, uvnitř parku | Safari za úsvitu a soumraku, loď po jezeře Ihema, sleva na povolení | Asi 109 km, asi 2 h 30 min | Od 80 USD v pronajatém stanu do asi 2 930 USD |\n| Nyungwe, Uwinka | Lávka v korunách stromů, výpravy za guerézami a sleva na povolení | 213 km, pět až šest hodin | 30 USD ve vlastním stanu, od 115 USD v penzionu do 370–460 USD s plnou penzí |"
+   ]
+  },
+  {
+   "title": "Kigali: v Kiyovu pěšky, u letiště před brzkým odletem",
+   "paragraphs": [
+    "**Kiyovu** je hotelová čtvrť na okraji obchodní oblasti, odkud i při první návštěvě můžete dojít na večeři pěšky. **Hôtel des Mille Collines** byl otevřen v roce 1973 jako nejhonosnější hotel v zemi. V roce 1994 poskytl během genocidy Tutsiů útočiště asi 2 000 lidem. Stojí v ústřední obchodní čtvrti. **Kigali Serena Hotel** se 148 pokoji a apartmá je pět minut od obchodní čtvrti a asi 13 km po silnici od letiště. Levnější **Urban by CityBlue** ve stejné oblasti má 17 pokojů na kopci a restauraci a střešní bar s výhledem na město. Do obchodní čtvrti dojdete asi za 20 minut.",
+    "Východně od centra leží mezi městem a letištěm **Kimihurura**, **Remera** a **Nyarutarama**. **Radisson Blu Hotel & Convention Centre** stojí u kruhového objezdu v Kimihuruře spolu s kongresovým centrem a hodí se při cestě na konferenci. **Hotel Chez Lando** v Remeře má v ceně letištní transfery a recepci otevřenou 24 hodin, což usnadní pozdní přílet. **Flame Tree Village** je útulný hotel se snídaní v klidné obytné části Nyarutaramy, asi 20 minut jízdy od letiště.",
+    "V seznamu hotelů pro jednání OSN v Kigali v červenci 2026 jsou orientační ceny se snídaní kolem 100 USD za pokoj deluxe v Urban by CityBlue, 115 USD za běžný dvoulůžkový pokoj v Chez Lando, 190 USD za klasický dvoulůžkový pokoj v Mille Collines a 250 USD za pokoj superior v Radisson Blu. Rwandská cestovní kancelář African Spice Safaris uvádí za dvoulůžkový pokoj ve Flame Tree Village asi 200 USD pro roky 2026–2027 a za běžný dvoulůžkový pokoj v Sereně pro rok 2026 asi 450 USD, v obou případech se snídaní. Letištní transfer sjednaný u cestovní kanceláře stojí v balíčcích Visit Rwanda z roku 2024 asi 60 USD za vozidlo a směr. [Průvodce Kigali](rwanda/kigali) popisuje Památník genocidy a trhy.",
+    "Přilétáte-li poslední sobotu v měsíci, počítejte s Umugandou, celostátním dnem veřejně prospěšné práce. Většina běžných služeb je zavřená od 07.00 do 11.00. Dopoledne zůstaňte v hotelu a vyjeďte do parků až po 11.00. Každou první a třetí neděli v měsíci má Kigali od 07.00 do 10.00 také dopoledne bez aut."
+   ]
+  },
+  {
+   "title": "Národní park sopek: Kinigi u vstupu, nebo město Musanze",
+   "paragraphs": [
+    "Národní park sopek chrání rwandské svahy pohoří Virunga: nejvyšší Karisimbi s 4 507 m, Bisoke s kráterovým jezerem, Sabyinyo, Gahingu a Muhaburu. Každá výprava za gorilami začíná instruktáží v 07.00 u správy Rwanda Development Board (RDB) v Kinigi. Pokud se nedostavíte, RDB vás eviduje jako nepřítomné a povolení propadá. Přespěte poblíž. Tři noci v Kinigi stačí na jednu výpravu i druhou aktivitu.",
+    "V **Kinigi** se ceny za noc pro dva se všemi jídly pohybují od asi 350 USD po několik tisíc dolarů. Pokud šetříte, zvolte hotely v Musanze. **Mountain Gorilla View Lodge** na úpatí Sabyinya asi 6 km nebo 10 minut od správy parku má 25 kamenných chatek s doškovou střechou a krbem. Podle sazebníku African Spice Safaris na roky 2026–2027 stojí zhruba 350 USD pro dva se všemi jídly nebo kolem 325 USD jen se snídaní a večeří, včetně DPH. African Spice Safaris uvádí pro **Amakoro Songa Lodge** na sedmiakrovém pozemku ve vesnici u Kinigi s výhledem na Muhaburu, Gahingu a Sabyinyo 1 850 USD pro dva se všemi jídly a vybranými nápoji do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027 (ceny pro rok 2026).",
+    "Ve špičkové kategorii zveřejňují vlastní ceny dvě ubytování. **Wilderness Bisate Lodge** má šest lesních vil s krby v sopečné kotlině s výhledem na Bisoke, Karisimbi a Mikeno, asi 15 km od Musanze. Od 1. listopadu do 15. prosince 2026 stojí 2 869 USD za osobu na noc a od 16. prosince 2026 do 28. února 2027 stojí 3 795 USD. V ceně jsou všechna jídla, místní nápoje, praní a 3% turistická daň. Příspěvek na ochranu přírody, parkovní poplatky a povolení se platí navíc. **Singita Kwitonda Lodge** stojí 2 720 USD na dospělého a noc při ubytování ve dvou od 1. listopadu do 14. prosince 2026 a 3 630 USD od 15. prosince 2026 do 5. ledna 2027. V ceně jsou všechna jídla, nápoje a 18% DPH. Další poplatky se hradí zvlášť. **One&Only Gorilla's Nest** ceny nezveřejňuje.",
+    "Město **Musanze** leží ve výšce 1 850 m, 13 km od správy parku v Kinigi. Je levnější základnou s restauracemi, trhy a bankomaty. Úspornou možností je tříhvězdičkový **La Palme Hotel**. Běžný dvoulůžkový pokoj stojí 90 USD a dvoulůžkové apartmá executive 120 USD. **Hotel Muhabura** byl postaven ze sopečného kamene v letech 1954–1956 jako jeden z prvních hotelů v Musanze. Pokoj 12 nese jméno Dian Fosseyové, která v něm bydlela při sestupu z výzkumné stanice. Hotel ceny nezveřejňuje. **Five Volcanoes Boutique Hotel** u hlavní silnice do Kinigi účtuje asi 850 USD za noc pro dva s plnou penzí v hlavní sezoně (1. ledna až 28. února, 1. června až 30. září, 16. až 31. prosince) a 600 USD mimo hlavní sezonu (1. března až 31. května, 1. října až 15. prosince) podle přehledu African Spice Safaris pro rok 2026.",
+    "Ať přespíte kdekoli, v den výpravy potřebujete auto. Po instruktáži v 07.00 se od správy parku jede k začátku stezky. Auto s řidičem tedy potřebujete z Kinigi i z Musanze, odkud na 13 km k instruktáži vyjeďte nejpozději kolem 06.30. Pokud jedete s řidičem, který je i průvodcem, vozidlo už je v ceně a za levnější pokoj v Musanze ušetříte. Při cestě na vlastní pěst si z obou základen najměte auto s řidičem na den. Rwanda Car Rental v Kigali pronajímá čtyřdveřovou Toyotu RAV4 za 60 USD na den mimo hlavní sezonu nebo za 65 USD v hlavní sezoně a Land Cruiser TZ za 100 USD. Na stravné a ubytování řidiče připočítává 40 USD, tedy asi 100–140 USD denně s řidičem. V balíčcích Visit Rwanda z roku 2024 stojí soukromé 4x4 s řidičem asi 350 USD za den. Při výběru tedy zvažte cenu pokoje a časný odjezd. [Průvodce Musanze](rwanda/musanze) popisuje město a [průvodce Národním parkem sopek](rwanda/volcanoes-national-park) i výpravy mimo gorily."
+   ]
+  },
+  {
+   "title": "Akagera: přespěte uvnitř parku",
+   "paragraphs": [
+    "Akagera na východní hranici Rwandy je park jezer, mokřadů a otevřené savany. Od návratu lvů v roce 2015 a východních nosorožců dvourohých v roce 2017 jsou tu opět lvi, nosorožci, sloni, buvoli, levharti, zebry a žirafy. Jezera jsou plná hrochů a velkých krokodýlů. Park lze projíždět vlastním vozem od 06.00 do 18.00. Nejlepší denní světlo nejsnáze využijete s noclehem uvnitř parku.",
+    "Nocleh uvnitř parku ušetří i na poplatcích. Zahraniční návštěvník zaplatí 100 USD za den nebo noc, 150 USD za dvě noci a 200 USD za tři. Za další noci až do týdne už nepřiplácí. Pokud přespíte mimo park, platíte vstup jako denní návštěvník každý den, kdy do parku vjedete. Za vozidlo registrované ve Rwandě nebo Východoafrickém společenství stojí vstup 10 USD, za registraci jinde 40 USD. Park nepřijímá hotovost. Platí se přes MTN MoMo, kartou, Direct Pay Online nebo bankovním převodem.",
+    "Na obvyklé dvě noci je základnou **Ruzizi Tented Lodge**. Park ho provozuje přímo na břehu jezera Ihema. Má devět stanů mezi palmami a fíkovníky, dřevěnou terasu nad vodou, místo pro 20 hostů a solární elektřinu. Leží 6 km nebo asi 15 minut za jižní branou, poblíž lodí a jižních plání. Běžný stan stojí 227 USD za osobu při obsazení dvěma osobami mimo hlavní sezonu (1. března až 31. května a 1. října až 14. prosince) a 258 USD v hlavní sezoně. Zahrnuje tři jídla. Za nápoje, vstup a aktivity se platí zvlášť. **Karenge Bush Camp**, kemp parku nad plání Kilala na severu, se hodí na druhou noc, pokud vyjíždíte severem parku. Od jižní brány je to čtyřhodinová jízda. Severní brána slouží pouze k výjezdu a je asi 100 km, tedy pět až šest hodin jízdy parkem, od jižní brány. Kemp má sedm plátěných stanů až pro 16 hostů, je otevřený celý rok a účtuje stejné ceny jako Ruzizi. Průvodci tam nejsou, proto si průvodce vyzvedněte na jižní recepci, než pojedete na sever.",
+    "**Wilderness Magashi** v nejvyšší kategorii má osm stanových apartmá u jezera Rwanyakizinga na severu parku, v soukromém areálu s procházkami s průvodcem a nočním safari. V letech 2026–2027 účtuje podle termínu 1 012 až 1 467 USD za osobu a noc (1 117 USD od 1. listopadu do 15. prosince 2026). V ceně jsou všechna jídla, místní nápoje, praní, turistická daň 3 % a vlastní aktivity kempu. Příspěvek na ochranu přírody a poplatky parku se přičítají. Pokud chcete hotelový pokoj, zvolte **SALT of Akagera**, hotel na hřebeni na jihu parku s balkony nad jezerem Ihema, do roku 2026 známý jako Akagera Game Lodge. Cenu nezveřejňuje.",
+    "Nejlevnější nocleh v parku je v kempu. **Muyumbu** je na hřebeni nad jezerem Ihema s výhledem do Tanzanie, **Shakani** na břehu stejnojmenného jezera, se splachovacími toaletami a sprchami ohřívanými sluncem. Oba kempy jsou 15 minut za jižní branou a stojí 25 USD na osobu za noc. Park půjčuje šestilůžkové plátěné stany bez ložního prádla za 30 USD za stan. **Mihindi** je na severu, tři až čtyři hodiny jízdy od jižní brány. Jako jediný půjčuje i ložní prádlo. Kempování za 50 USD na osobu zahrnuje snídani. V bývalém výzkumném domě vedle je kavárna. Z Muyumbu nebo Shakani dojedete za chvíli k lodím na jezeře Ihema. Vyplouvají v 07.30, 09.00 a 15.00 (35 USD na osobu) a na západ slunce v 16.30 (45 USD). Hosté s noclehem mohou rezervovat noční safari v 17.30 (40 USD). Jízdy za zvířaty vám pomůže naplánovat [průvodce Akagerou](rwanda/akagera)."
+   ]
+  },
+  {
+   "title": "Nyungwe: Uwinka a Munazi uprostřed lesa",
+   "paragraphs": [
+    "V horském deštném lese Nyungwe o rozloze 1 019 km² žije 13 druhů primátů včetně šimpanze východního a tlupy s více než 400 guerézami. Z návštěvnického centra Uwinka na hlavní silnici začíná lávka v korunách stromů, deset stezek a výpravy za guerézami. Nejpraktičtější je tedy vlastní ubytování parku v Uwince a kousek východně od ní. Pozorování šimpanzů stojí 150 USD na osobu, ale začíná v 05.30. Německo doporučuje jezdit ve vnitrozemí pouze za dne. Spojené království upozorňuje, že mnoho silnic není po setmění osvětleno. Německo rovněž uvádí riziko teroristických útoků v oblasti lesa Nyungwe a na silnici Rusizi–Nyamagabe. [Devítidenní itinerář Rwandy](rwanda/rwanda-9-days) proto počítá s denními výpravami z Uwinky, lávkou v korunách stromů a výpravou za guerézami, každou za 40 USD na osobu. [Průvodce Nyungwe](rwanda/nyungwe) popisuje skupiny šimpanzů a stezky.",
+    "**Uwinka Guesthouse** je levnější možnost. Chata u návštěvnického centra má dvě ložnice pro čtyři, kuchyň a krb. Pro dva stojí 115 USD za noc mimo hlavní sezonu a 145 USD v sezoně. Kavárna na recepci v Uwince prodává jídlo od 07.00 do 17.00. Ostatní potraviny si vezměte z Huye. Nejbližší obchody jsou v Gisakuře, 5 km směrem na Kamembe, po silnici západně od Uwinky, kterou tento průvodce nevyužívá. **Kemp Uwinka** u návštěvnického centra má vyvýšené plošiny. Ve vlastním stanu stojí noc 15 USD na osobu, tedy 30 USD pro dva. Stan parku s ložním prádlem, nejvýše pro dvě osoby, přidá 50 USD na osobu. Pro dva to vyjde na 130 USD za noc, tedy více než penzion mimo hlavní sezonu. **Munazi Lodge** je ubytování spravované parkem. Chatky ve tvaru písmene A z použitého dřeva jsou vyvýšené nad lesním terénem, 1,2 km od hlavní silnice u Pindury a asi 4 km východně od Uwinky. Mají výhled do údolí na sever. Běžná chata stojí při obsazení dvěma osobami 185 USD za osobu mimo sezonu a 230 USD v sezoně. Zahrnuje všechna jídla, nealkoholické nápoje a vodu. Parkovní poplatky a dovážené nápoje se platí navíc.",
+    "Druhou možností je **Kitabi**, východní vstup 55 km od Huye. V Kitabi jsou Nyungwe Nziza Ecolodge a Kitabi EcoCenter, takže dojezd k noclehu je kratší. Každé ráno vás ale čeká 35 km lesní silnice do Uwinky. Vstup se platí za každý den, kdy vstoupíte (sazba za jednu noc je 100 USD na osobu), místo 150 USD za dvě noci uvnitř parku. Výjimkou je ubytování s uzavřenou smlouvou s parkem.",
+    "Luxusní ubytování jako One&Only Nyungwe House a Icyayi Songa Lodge leží kolem Gisakury na silnici západně od Uwinky směrem k pohraničnímu okresu Rusizi. Tento průvodce tuto cestu nevyužívá. Noci v Nyungwe rezervujte v Uwince nebo Munazi, aby příjezd i odjezd vedly východní silnicí přes Huye. Spojené království nedoporučuje žádné cesty kromě nezbytných do částí okresu Rusizi do 10 km od hranice s DR Kongo, včetně ostrovů v jezeře Kivu a letiště Kamembe. Kanada doporučuje vysokou míru opatrnosti mezi silnicemi NR11 a NR2 a hranicí včetně Gisenyi. Německo nedoporučuje zbytné cesty do pohraničních oblastí s DR Kongo. K vodě zamiřte k jezerům Burera a Ruhondo u Musanze nebo Ihema v Akageře namísto jezera Kivu.",
+    "Poplatek za zahraničního dospělého činí 100 USD za jednu noc, 150 USD za dvě a 200 USD za tři. Park vyžaduje k potvrzení rezervace zálohu 25 % s doplatkem 45 dní před příjezdem. Od června do září park nedrží předběžné rezervace, zálohu tedy zaplaťte při objednávce. Zrušení stojí 25 % z ceny více než 45 dní před příjezdem, 50 % mezi 30 a 45 dny a celou částku méně než 30 dní předem nebo pokud se nedostavíte. Z Kinigi do Munazi je po silnici asi 310 km přes Kigali a Huye. Jízda trvá 7 h 30 min až 8 h 30 min, nebo asi 10 h 30 min od dveří ke dveřím s obědem v Huye. Vyjeďte kolem 06.00 a dorazíte nejpozději kolem 16.30, před setměním. Huye je poslední velké město, kde se před lesem můžete najíst a natankovat."
+   ]
+  },
+  {
+   "title": "Sleva na povolení ke gorilám: které dvě noci se počítají",
+   "paragraphs": [
+    "Od listopadu do května dává RDB slevu 30 % na povolení ke gorilám návštěvníkům, kteří přidají návštěvu dalšího národního parku. Cena z 1 500 USD klesne na 1 050 USD na osobu. Podmínkou jsou dvě noci v Akageře a/nebo Nyungwe doložené potvrzením o zaplacení a jedna placená aktivita na místě. Počítá se i jedna noc v Akageře a další noc hned po ní v Nyungwe. Na osobu připadá jedno zlevněné povolení za takový pobyt, takže na druhou výpravu potřebujete další dvě noci. Povolení koupíte přes službu RDB Low season discount, která uvádí zpracování za jeden den.",
+    "Podle toho vyberte nocleh. Dvě noci v Ruzizi, Karenge či Magashi vám zajistí potvrzení z ubytování v Akageře. Nejjednodušší placená aktivita je plavba při západu slunce za 45 USD. V Nyungwe poslouží dvě noci v Munazi Lodge či Uwince a lávka v korunách stromů za 40 USD. Dvě osoby na slevě ušetří 900 USD, asi tolik, co stojí dvě noci mimo sezonu v Ruzizi.",
+    "Sezony ubytování v parcích a platnosti slevy na povolení se překrývají jen částečně. Od 1. listopadu do 14. prosince a od března do května je levnější ubytování i povolení. Od 15. prosince do konce února je povolení zlevněné, ale Ruzizi, Karenge a Munazi účtují ceny hlavní sezony. Od června do září platí plné ceny u obojího. V říjnu je levnější pouze ubytování. Samotnou výpravu popisuje [průvodce výpravami za gorilami](rwanda/gorilla-trekking-rwanda)."
+   ]
+  },
+  {
+   "title": "Celková cena dvou nocí pro dva",
+   "paragraphs": [
+    "V parcích se ceny uvádějí za osobu s jídlem, v hotelech v Kigali a Musanze za pokoj. Porovnejte proto celkovou cenu pro dva za celý pobyt. Tabulky uvádějí ceny dvou nocí pro dva dospělé v období od 1. listopadu do 14. prosince 2026. Kde cena stoupá, je v závorce částka od poloviny prosince. Částka zahrnuje pokoj a jídla v ceně a poplatky parku za oba dny. V Akageře jde o vstup na dvě noci (300 USD pro dva), 10 USD za vozidlo registrované ve Rwandě a u ubytování provozovaného parkem plavbu při západu slunce v 16.30 (90 USD pro dva). V Nyungwe jde o poplatek za dvě noci (300 USD pro dva) a výpravu za guerézami s lávkou v korunách stromů (160 USD pro dva). Doprava do parků, další nápoje ani spropitné nejsou zahrnuty. Nezahrnuje se ani jídlo v Musanze a Nyungwe, kde žádná restaurace ceny nezveřejňuje.",
+    "V Národním parku sopek se bez ohledu na nocleh připočte povolení ke gorilám. Stojí 1 500 USD na osobu. Od listopadu do května s výše uvedenou slevou stojí 1 050 USD.",
+    "| Základna | Ubytování | Kategorie | Dvě noci pro dva včetně poplatků | V ceně |\n|---|---|---|---|---|\n| Město Musanze | La Palme Hotel | Úsporná | 180 USD | Běžný dvoulůžkový pokoj. Cena neuvádí, zda zahrnuje snídani |\n| Kinigi | Mountain Gorilla View Lodge | Střední | Asi 700 USD celý rok | Všechna jídla a DPH |\n| Město Musanze | Five Volcanoes Boutique Hotel | Vyšší | Asi 1 200 USD (1 700 USD od 16. prosince) | Všechna jídla |\n| Kinigi | Amakoro Songa Lodge | Vyšší | 3 700 USD (4 840 USD od 15. prosince) | Všechna jídla a vybrané nápoje |\n| Kinigi | Wilderness Bisate Lodge | Vyšší | 11 476 USD (15 180 USD od 16. prosince) | Všechna jídla, místní nápoje, praní a 3% turistická daň. Příspěvek na ochranu přírody zvlášť |",
+    "U ubytování provozovaného parkem v Akageře je placenou aktivitou plavba při západu slunce. Cena Magashi už zahrnuje vlastní aktivity kempu.",
+    "| Základna | Ubytování | Kategorie | Dvě noci pro dva včetně poplatků | V ceně |\n|---|---|---|---|---|\n| Jih, jezero Shakani | Shakani Campsite | Úsporná | 560 USD | Kempování, pronájem stanu pro šest bez ložního prádla (30 USD za každou noc), vstup, poplatek za vozidlo a plavba při západu slunce. Vezměte jídlo a ložní prádlo |\n| Jih, jezero Ihema | Ruzizi Tented Lodge | Střední | 1 308 USD (1 432 USD od 15. prosince) | Tři jídla denně, vstupné, poplatek za vozidlo a plavba při západu slunce. Nápoje zvlášť |\n| Sever, jezero Rwanyakizinga | Wilderness Magashi | Vyšší | 4 778 USD (5 898 USD od 16. prosince) | Všechna jídla, místní nápoje, praní, turistická daň 3 %, aktivity kempu, vstup a poplatek za vozidlo. Příspěvek na ochranu přírody zvlášť |",
+    "Všechny částky pro Nyungwe zahrnují poplatek parku a obě denní vycházky z Uwinky.",
+    "| Základna | Ubytování | Kategorie | Dvě noci pro dva včetně poplatků | V ceně |\n|---|---|---|---|---|\n| Uwinka | Kemp Uwinka, vlastní stan | Kempování | 520 USD | Kempovné, parkovní poplatek a obě vycházky. Vezměte stan, ložní prádlo a jídlo |\n| Uwinka | Uwinka Guesthouse | Úsporná | 690 USD (750 USD od 15. prosince) | Chata s kuchyní, parkovní poplatek a obě vycházky |\n| Pindura, 4 km východně od Uwinky | Munazi Lodge | Vyšší | 1 200 USD (1 380 USD od 15. prosince) | Všechna jídla, nealkoholické nápoje a voda, parkovní poplatek a obě vycházky |",
+    "Vlastní ubytování parků je výhodné. Dvě noci v Ruzizi nebo Munazi s jídlem a parkovními poplatky stojí pro dva od listopadu do poloviny prosince USD 1 308 nebo USD 1 200, méně než jediná noc pro dva v Bisate. Parky i noclehy můžete rezervovat společně u cestovní kanceláře s řidičem a průvodcem v jedné osobě. [Průvodce dopravou ve Rwandě](rwanda/transport-rwanda) tuto možnost porovnává s jízdou vlastním vozem. Ubytování provozované parky v Akageře a Nyungwe lze rezervovat také přímo na stránkách parků. Celkové náklady na desetidenní cestu ve třech kategoriích najdete v [přehledu nákladů na cestu do Rwandy](rwanda/rwanda-trip-cost)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Je na výpravu za gorilami lepší Kinigi, nebo Musanze?",
+   "a": "Kinigi, pokud to rozpočet dovolí. Ubytování je pár minut od instruktáže v 07.00 u správy parku. O 13 km vzdálené Musanze má levnější hotely (běžný dvoulůžkový pokoj v La Palme Hotel vyjde na 90 USD), restaurace a bankomaty a vyjíždí se kolem 06.30. Z obou základen potřebujete po instruktáži vozidlo k začátku stezky. Pokud máte řidiče s průvodcovskými službami, v Musanze jednoduše ušetříte. Při cestě na vlastní pěst si bez ohledu na nocleh na tento den započítejte auto s řidičem."
+  },
+  {
+   "q": "Mohu navštívit Akageru z hotelu v Kigali?",
+   "a": "Jen krátce během dlouhého dne. Ruzizi je asi 109 km od centra Kigali, asi dvě a půl hodiny jízdy. Park zavírá v 18.00, takže musíte vyjet nejpozději v polovině odpoledne. Za každý den, kdy vjedete, zaplatíte 100 USD. Jednodenní návštěva se do slevy na povolení ke gorilám nepočítá. Lepší je jedna nebo dvě noci v parku."
+  },
+  {
+   "q": "Je v cenách hotelů v Kigali snídaně?",
+   "a": "Ve všech šesti zde uvedených cenách ano. V parcích je to jinak. Ruzizi, Karenge, Munazi a Mountain Gorilla View Lodge uvádějí plnou penzi. Porovnejte tedy celkový pobyt pro dva včetně parkovních poplatků podle poslední části."
+  },
+  {
+   "q": "Kde mám přespat poslední noc?",
+   "a": "V Kigali, pokud odlétáte před polednem. Nejblíže k letišti jsou Remera a Kimihurura. Na večerní let můžete z Kinigi či Akagery přijet ve stejný den."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Kigali · Kiyovu a centrum města",
+   "note": "Zelené ulice nad obchodní čtvrtí, restaurace v pěší vzdálenosti. Vhodné na první noc při krátkém pobytu v Kigali.",
+   "hotels": [
+    {
+     "note": "Hotel se 17 pokoji na kopci v Kiyovu, s restaurací s výhledem na město a střešním barem, asi 20 minut pěšky od obchodní čtvrti.",
+     "rate": "Asi 100 USD za pokoj Deluxe se snídaní a daněmi (seznam hotelů v Kigali pro zasedání OSN v červenci 2026)."
+    },
+    {
+     "note": "Přední luxusní hotel země v centrální obchodní čtvrti, otevřený v roce 1973.",
+     "rate": "Asi 190 USD za klasický dvoulůžkový pokoj se snídaní (seznam hotelů v Kigali pro zasedání OSN v červenci 2026)."
+    },
+    {
+     "note": "Hotel se 148 pokoji a apartmá pět minut od obchodní čtvrti a asi 13 km po silnici od letiště.",
+     "rate": "Asi 450 USD za standardní dvoulůžkový pokoj se snídaní v roce 2026 (ceník African Spice Safaris)."
+    }
+   ]
+  },
+  {
+   "name": "Kigali · Remera, Kimihurura a Nyarutarama",
+   "note": "Část města na straně letiště, kde je kongresové centrum. Hodí se pro pozdní přílety a časné odlety.",
+   "hotels": [
+    {
+     "note": "Hotel na straně města u letiště, s letištními transfery v ceně a recepcí otevřenou 24 hodin denně.",
+     "rate": "Asi 115 USD za standardní dvoulůžkový pokoj se snídaní a letištními transfery (seznam hotelů v Kigali pro zasedání OSN v červenci 2026)."
+    },
+    {
+     "note": "Útulný hotel se snídaní v klidné rezidenční čtvrti Nyarutarama, asi 20 minut jízdy od letiště.",
+     "rate": "Asi 200 USD za dvoulůžkový pokoj se snídaní a DPH v letech 2026–2027 (ceník African Spice Safaris)."
+    },
+    {
+     "note": "Velký konferenční hotel u kruhového objezdu v Kimihuruře s vlastním kongresovým centrem.",
+     "rate": "Asi 250 USD za pokoj Superior se snídaní (seznam hotelů v Kigali pro zasedání OSN v červenci 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Kinigi · u správy Národního parku sopek",
+   "note": "Ubytování v okolí Kinigi poblíž místa, kde v 07:00 začíná instruktáž před výpravou za gorilami. Tři noci stačí na jednu výpravu a druhou aktivitu. Pokud máte omezený rozpočet, přenocujte v Musanze, kde La Palme Hotel uvádí standardní dvoulůžkový pokoj za 90 USD.",
+   "hotels": [
+    {
+     "note": "Kamenné chatky s doškovou střechou a krbem pod horou Sabyinyo, asi 6 km neboli 10 minut od správy parku.",
+     "rate": "Asi 350 USD za dva s plnou penzí nebo asi 325 USD s polopenzí, včetně DPH v letech 2026–2027 (ceník African Spice Safaris)."
+    },
+    {
+     "note": "Ubytování na pozemku o sedmi akrech za Kinigi s výhledem na Muhaburu, Gahingu a Sabyinyo, s nápoji v ceně.",
+     "rate": "Za dva s plnou penzí a vybranými nápoji 1 850 USD do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027, což je poslední datum v tabulce (ceník African Spice Safaris pro rok 2026)."
+    },
+    {
+     "note": "Šest lesních vil s krby v sopečné kotlině s výhledem na Bisoke, Karisimbi a Mikeno. Nejluxusnější varianta cesty za gorilami.",
+     "rate": "Na osobu a noc 2 869 USD od 1. listopadu do 15. prosince 2026 a 3 795 USD od 16. prosince 2026 do 28. února 2027. V ceně všechna jídla, místní nápoje, praní prádla a 3% turistická daň. Příspěvek na ochranu přírody, parkové poplatky a povolení se platí zvlášť (ceník Wilderness)."
+    }
+   ]
+  },
+  {
+   "name": "Město Musanze",
+   "note": "Město 13 km pod správou parku v Kinigi. Nižší ceny, restaurace a bankomaty. Na instruktáž před výpravou za gorilami vyrazte v 06:30.",
+   "hotels": [
+    {
+     "note": "Tříhvězdičkový městský hotel s restaurací a s ulicemi Musanze hned za dveřmi. Má nejlevnější dvoulůžkový pokoj ve městě mezi nabídkami s doloženou cenou a datem.",
+     "rate": "90 USD za standardní dvoulůžkový pokoj a 120 USD za apartmá Executive pro dva (web hotelu, údaje z 2. prosince 2026)."
+    },
+    {
+     "note": "Menší stylový hotel na hlavní silnici směrem na Kinigi se všemi jídly v ceně.",
+     "rate": "Asi 850 USD pro dva s plnou penzí v hlavní sezóně (od 1. ledna do 28. února, od 1. června do 30. září, od 16. do 31. prosince) a 600 USD ve vedlejší sezóně (od 1. března do 31. května a od 1. října do 15. prosince) (ceník African Spice Safaris pro rok 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Akagera · uvnitř parku",
+   "note": "Přenocujte uvnitř parku, abyste vstupné platili za noc a mohli vyrazit na parkové cesty už v 06:00. Karenge Bush Camp na severu se hodí na druhou noc, když vyjíždíte severním východem.",
+   "hotels": [
+    {
+     "note": "Kemp na břehu jezera v jižní části parku se splachovacími toaletami a sprchami ohřívanými sluncem. Přivezte si vlastní lůžkoviny.",
+     "rate": "25 USD na osobu plus 30 USD za pronájem parkového stanu pro šest osob bez lůžkovin. Vstupné do parku se platí zvlášť (ceník parku 2026–2027)."
+    },
+    {
+     "note": "Ubytování provozované parkem: devět stanů na břehu jezera Ihema, 6 km za jižní branou. Základna pro pobyt na dvě noci.",
+     "rate": "Na osobu při obsazení stanu dvěma lidmi s plnou penzí 227 USD ve vedlejší sezóně (od 1. března do 31. května a od 1. října do 14. prosince) a 258 USD v hlavní sezóně (od 15. prosince do 28. února a od 1. června do 30. září) (ceník ubytování 2026–2027)."
+    },
+    {
+     "note": "Osm stanových apartmá u jezera Rwanyakizinga v soukromé severní části se safari po setmění a vycházkami s průvodcem.",
+     "rate": "Od 1 012 USD do 1 467 USD na osobu a noc v letech 2026–2027 podle termínu (1 117 USD od 1. listopadu do 15. prosince 2026). Všechna jídla, místní nápoje a aktivity kempu v ceně. Příspěvek na ochranu přírody a parkové poplatky zvlášť (ceník Wilderness)."
+    }
+   ]
+  },
+  {
+   "name": "Nyungwe · Uwinka a východní strana lesa",
+   "note": "Parkový penzion a ubytování přímo na začátku stezek nebo několik minut východně, s kempem u návštěvnického centra. Druhou možností je Kitabi, dalších 35 km na východ.",
+   "hotels": [
+    {
+     "note": "Chatka pro čtyři s možností vlastního stravování u návštěvnického centra, s kuchyní a krbem. Nejlevnější pokoj pro dva v parku.",
+     "rate": "Za noc při obsazení dvěma lidmi 115 USD ve vedlejší sezóně (od 1. března do 31. května a od 1. října do 14. prosince) a 145 USD v hlavní sezóně (od 15. prosince do 28. února a od 1. června do 30. září) (ceník parku 2025–2026)."
+    },
+    {
+     "note": "Lesní chatky typu A provozované parkem, asi 4 km východně od Uwinky, se všemi jídly v ceně.",
+     "rate": "Za osobu při obsazení chatky dvěma lidmi s plnou penzí 185 USD ve vedlejší sezóně (od 1. března do 31. května a od 1. října do 14. prosince) a 230 USD v hlavní sezóně (od 15. prosince do 28. února a od 1. června do 30. září) (ceník parku 2025–2026)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Visit Rwanda · balíčky s cenami (březen 2024)",
+   "supports": "Doby jízdy z Kigali: Akagera 2 hodiny a 30 minut, Národní park sopek 2 hodiny a 30 minut, Nyungwe 6 hodin. Transfer mezi letištěm a hotelem 60 USD za vůz jedním směrem. Soukromý terénní vůz 4x4 (5 nebo 7 míst) za 350 USD na jednodenní výlet. Příklad výpravy za gorilami: 06:30–07:00 přesun na správu Národního parku sopek k instruktáži, 07:10–07:20 jízda na začátek stezky."
+  },
+  {
+   "label": "Národní park Nyungwe · časté otázky",
+   "supports": "Cesta z Kigali do Nyungwe trvá po silnici 5 až 6 hodin, k návštěvnickému centru Uwinka je to 213 km."
+  },
+  {
+   "label": "Visit Rwanda · Musanze",
+   "supports": "Musanze leží ve výšce 1 850 m a je základnou pro návštěvu Národního parku sopek. Správa parku v Kinigi je 13 km daleko. Restaurace, bankomaty, trhy a menší stylové hotely na okraji parku."
+  },
+  {
+   "label": "Visit Rwanda · Národní park sopek",
+   "supports": "Pět sopek masivu Virunga: Karisimbi (4 507 m), Bisoke s kráterovým jezerem, Sabyinyo, Gahinga a Muhabura."
+  },
+  {
+   "label": "Rwanda Development Board · povolení k výpravě za gorilami horskými",
+   "supports": "Povolení ke gorilám pro cizince 1 500 USD. Dostavte se v 07:00 na správu parku v Kinigi. Pokud se nedostavíte, povolení propadne. V parku nelze platit hotově."
+  },
+  {
+   "label": "Rwanda Development Board · mimosezónní sleva (výpravy za gorilami)",
+   "supports": "Sleva 30 % od listopadu do května pro kombinované pobyty: dvě noci v Akageře a/nebo Nyungwe s dokladem o úhradě ubytování a jednou placenou aktivitou, případně po jedné noci v každém parku hned po sobě. Jedno zlevněné povolení na osobu na pobyt 3 dny / 2 noci."
+  },
+  {
+   "label": "Britské FCDO · cestovní doporučení pro Rwandu: varování a pojištění",
+   "supports": "Nedoporučuje žádné cesty kromě nezbytných do částí okresu Rusizi do 10 km od hranice s Demokratickou republikou Kongo, včetně rwandských ostrovů na jezeře Kivu a letiště Kamembe."
+  },
+  {
+   "label": "Vláda Kanady · cestovní doporučení pro Rwandu",
+   "supports": "Zvýšená opatrnost mezi silnicemi NR11 a NR2 a hranicí s Demokratickou republikou Kongo včetně Gisenyi."
+  },
+  {
+   "label": "Visit Rwanda · výpravy za gorilami",
+   "supports": "12 rodin goril zvyklých na lidi, denně 8 povolení na rodinu, celkem 96 povolení denně."
+  },
+  {
+   "label": "Britské FCDO · cestovní doporučení pro Rwandu: bezpečnost",
+   "supports": "Umuganda poslední sobotu v měsíci. Většina běžných služeb mimo provoz od 07:00 do 11:00. Kigali bez aut od 07:00 do 10:00 první a třetí neděli dopoledne. Po setmění je mnoho silnic mimo větší města neosvětlených a úroveň řízení je špatná."
+  },
+  {
+   "label": "Auswärtiges Amt · Ruanda: Reise- und Sicherheitshinweise",
+   "supports": "Nedoporučuje zbytné cesty do příhraničních oblastí s Demokratickou republikou Kongo. Riziko teroristických útoků v oblasti Národního parku Nyungwe, na silnici Rusizi–Nyamagabe a poblíž Národního parku sopek."
+  },
+  {
+   "label": "Národní park Akagera · úvodní stránka",
+   "supports": "Východní hranice Rwandy. Návrat lvů (2015), nosorožců dvourohých východních (2017) a nosorožců tuponosých jižních (2021). Sloni, buvoli, zebry, žirafy, levharti, hroši a krokodýli. Vlastním vozem lze park navštívit od 06:00 do 18:00. Plavby v 07:30, 09:00, 15:00 a 16:30."
+  },
+  {
+   "label": "Národní park Akagera · ceník 2026–2027",
+   "supports": "Vstup pro zahraniční návštěvníky 100 / 150 / 200 USD za 1 / 2 / 3 noci, při týdenním pobytu se za další noci po 3 nocích nepřiplácí. Hosté ubytovaní mimo park platí vstupné na den. Vjezd 10 USD za vůz registrovaný ve Rwandě či jiné zemi EAC nebo 40 USD za zahraniční vůz. Plavby 35 USD, při západu slunce 45 USD. Noční safari 40 USD od 17:30. Kempování 25 USD na osobu, Mihindi 50 USD na osobu se snídaní. Pronájem stanu pro 6 osob za 30 USD, bez lůžkovin. Bezhotovostní úhrada."
+  },
+  {
+   "label": "Národní park Akagera · kempy",
+   "supports": "Čtyři kempy: Muyumbu na hřebeni nad jezerem Ihema směrem k Tanzanii, Shakani u stejnojmenného jezera se splachovacími toaletami a sprchami ohřívanými sluncem, Mihindi s kavárnou v bývalé výzkumné stanici a jako jediný s pronájmem stanů a lůžkovin a Mutumba na severu. Muyumbu a Shakani jsou 15 minut jízdy za hlavní jižní branou. Mihindi je v severním sektoru, 3–4 hodiny jízdy od jižní brány."
+  },
+  {
+   "label": "Národní park Akagera · Ruzizi Tented Lodge",
+   "supports": "Devět stanů u jezera Ihema, terasa nad jezerem, kapacita 20 hostů, solární energie. Provozuje park. Od Kigali k jižní bráně 2 1/2 hodiny, od brány dalších 6 km (15 minut)."
+  },
+  {
+   "label": "Ruzizi Tented Lodge · běžné ceny 2026–2027",
+   "supports": "Standardní stan pro zahraniční hosty za 227 USD ve vedlejší sezóně (od 1. března do 31. května a od 1. října do 14. prosince) a 258 USD v hlavní sezóně na osobu při obsazení dvěma lidmi. Večeře, snídaně a oběd v ceně, nápoje, vstupné do parku a aktivity zvlášť."
+  },
+  {
+   "label": "Národní park Akagera · Karenge Bush Camp",
+   "supports": "Sedm plátěných stanů, nejvýše 16 hostů, výhled na pláň Kilala. Otevřeno celoročně. V Karenge nejsou průvodci, vyzvedněte průvodce u jižní recepce."
+  },
+  {
+   "label": "Karenge Bush Camp · běžné ceny 2026–2027",
+   "supports": "Standardní stan za 227 USD ve vedlejší a 258 USD v hlavní sezóně na osobu při obsazení dvěma lidmi, včetně tří jídel."
+  },
+  {
+   "label": "SALT of Akagera · stránka hotelu",
+   "supports": "Hotel v jižní části Národního parku Akagera, asi 2,5 hodiny od letiště v Kigali. Balkony s výhledem na jezero Ihema."
+  },
+  {
+   "label": "Národní park Nyungwe · ceník 2025–2026",
+   "supports": "Vstupné 100 / 150 / 200 USD za 1 / 2 / 3 noci. Hosté ubytovaní mimo park platí vstupné na den. Standardní chatka typu A v Munazi Lodge za 185 / 230 USD na osobu při obsazení dvěma lidmi (vedlejší / hlavní sezóna), v ceně všechna jídla, nealko a voda. Uwinka Guest House 115 / 145 USD při obsazení dvěma lidmi (pro jednoho 95 / 120 USD). Kempování za 15 USD na osobu a noc, pronájem stanu s lůžkovinami v Uwince navíc za 50 USD na osobu (maximálně 2). Lávka v korunách stromů a vycházka za primáty 40 USD na osobu, výprava za šimpanzi 150 USD na osobu. Vedlejší sezóna od 1. března do 31. května a od 1. října do 14. prosince. Záloha 25 %, doplatek 45 dní před příjezdem. Od června do září bez předběžných rezervací. Storno 25 % při zrušení více než 45 dní před příjezdem, 50 % při 30–45 dnech před příjezdem, 100 % při méně než 30 dnech nebo nedostavení se. Hosté ubytovaní mimo park platí jako jednodenní návštěvníci s výjimkou hostů schválených partnerů."
+  },
+  {
+   "label": "Národní park Nyungwe · Uwinka",
+   "supports": "Kempy v Uwince na vyvýšených plošinách a penzion s možností vlastního stravování (2 ložnice, 4 hosté, kuchyň, krb). Kavárna otevřena v 07:00–17:00. V Uwince začíná lávka v korunách stromů, deset stezek a výprava za guerézami. Čerstvá zelenina a základní potraviny se prodávají v Gisakuře, 5 km směrem na Kamembe. Penzion stojí na mýtině poblíž návštěvnického centra."
+  },
+  {
+   "label": "Národní park Nyungwe · Munazi Lodge",
+   "supports": "Vyvýšené chatky typu A z recyklovaného dřeva, 1,2 km od hlavní silnice Kigali–Rusizi poblíž Pindury, s výhledem do údolí na sever."
+  },
+  {
+   "label": "African Spice Safaris · hotely v Nyungwe",
+   "supports": "Nyungwe Forest Lodge (One&Only Nyungwe House) v Gisakuře na fungující čajové plantáži. Icyayi Songa Lodge na plantáži Gisakura Tea Estate. Kitabi EcoCenter v Kitabi. Nyungwe Nziza Ecolodge je podle zdroje „poslední budova před vstupem do Národního parku Nyungwe“ u Kitabi, východně od parku."
+  },
+  {
+   "label": "Sekretariát OSN pro ozon · seznam hotelů v Kigali (červenec 2026)",
+   "supports": "Orientační ceny za noc. Klasický pokoj v Hôtel des Mille Collines při obsazení dvěma lidmi za 190 USD se snídaní a daněmi. Pokoj Superior v Radisson Blu za 250 USD se snídaní (obsazenost neuvedena). Standardní dvoulůžkový pokoj v Chez Lando za 115 USD se snídaní a bezplatnými letištními transfery. Pokoj Deluxe v Urban Boutique Hotel (CityBlue) za 100 USD se snídaní a daněmi (obsazenost neuvedena)."
+  },
+  {
+   "label": "Hôtel des Mille Collines · o nás",
+   "supports": "Otevřen v roce 1973 jako přední luxusní hotel v zemi. V roce 1994 během genocidy Tutsiů hotel otevřel své dveře přibližně 2 000 lidem, kteří díky tomu přežili. Nachází se v centrální obchodní čtvrti na adrese 2 KN 6th Ave."
+  },
+  {
+   "label": "Kigali Serena Hotel · stránka hotelu",
+   "supports": "148 pokojů a 25 apartmá. Pět minut od centrální obchodní čtvrti a 20 minut od mezinárodního letiště v Kigali."
+  },
+  {
+   "label": "African Spice Safaris · ceny Kigali Serena Hotel",
+   "supports": "Standardní dvoulůžkový pokoj se snídaní a daněmi za 450 USD podle cen pro rok 2026."
+  },
+  {
+   "label": "African Spice Safaris · ceny Flame Tree Village",
+   "supports": "Hotel se snídaní s hodnocením 3,5 hvězdičky v rezidenční čtvrti Nyarutarama, 20 minut jízdy od letiště. V letech 2026–2027 stojí pokoj s manželskou postelí nebo oddělenými lůžky 200 USD se snídaní a 18% DPH."
+  },
+  {
+   "label": "Priceline · Hotel Chez Lando",
+   "supports": "KG 201 St, Airport Road, Remera, do 1,9 míle od mezinárodního letiště v Kigali. Restaurace Chez Lando Grill podává rwandské pokrmy z grilu."
+  },
+  {
+   "label": "Karibu Rwanda · Muhabura Hotel",
+   "supports": "Postaven v letech 1954–1956 ze sopečného kamene jako první hotel v Musanze. Přejmenován v roce 1968. Pokoj 12 je pokoj Dian Fosseyové."
+  },
+  {
+   "label": "La Palme Hotel · úvodní stránka",
+   "supports": "Tříhvězdičkový hotel v Musanze. Standardní pokoj pro jednoho 80 USD, pro dva 90 USD. Apartmá Executive pro jednoho 110 USD, pro dva 120 USD. Rodinný pokoj 150 USD. Restaurace podává snídaně, obědy i večeře. Zahrnutí snídaně v ceně pokoje není uvedeno."
+  },
+  {
+   "label": "African Spice Safaris · ceny Mountain Gorilla View Lodge",
+   "supports": "25 chatek z kamene s doškovou střechou a krbem na úpatí hory Sabyinyo. V letech 2026–2027 stojí dvoulůžkový pokoj s polopenzí 325 USD, s plnou penzí 350 USD, včetně 18% DPH."
+  },
+  {
+   "label": "African Spice Safaris · ceny Five Volcanoes Boutique Hotel",
+   "supports": "Na hlavní silnici do Kinigi v Musanze. Dvoulůžkový pokoj Deluxe s plnou penzí stojí 850 USD (1. ledna až 28. února, 1. června až 30. září, 16. až 31. prosince) a 600 USD (1. března až 31. května, 1. října až 15. prosince), podle ceníku na rok 2026."
+  },
+  {
+   "label": "African Spice Safaris · ceny Amakoro Songa Lodge",
+   "supports": "Pozemek o rozloze sedmi akrů ve vesnici za Kinigi s výhledem na Muhaburu, Gahingu a Sabyinyo. Ceník dvoulůžkového pokoje s plnou penzí, vybranými nápoji (domácí vína, místní piva a nealkoholické nápoje) a daněmi v ceně. 2 420 USD od 6. ledna do 15. února 2026, od 1. června do 31. října 2026 a od 15. prosince 2026 do 5. ledna 2027. 1 850 USD od 16. února do 31. května 2026 a od 1. listopadu do 14. prosince 2026. Ceník končí 5. ledna 2027."
+  },
+  {
+   "label": "Trip.com · Amakoro Songa Lodge",
+   "supports": "Adresa HJ97+3W4, Musanze, Severní provincie."
+  },
+  {
+   "label": "Wilderness · ceny Magashi Camp pro roky 2026 a 2027",
+   "supports": "Osm stanových apartmá u jezera Rwanyakazinga. Na osobu a noc 1 397 USD (1. června až 31. října 2026), 1 117 USD (1. listopadu až 15. prosince 2026), 1 397 USD (16. prosince 2026 až 28. února 2027), 1 012 USD (1. března až 30. dubna 2027), 1 173 USD (květen 2027), 1 467 USD (1. června až 31. října 2027). V ceně všechna jídla, místní nápoje, praní prádla, 3% turistická daň i veškeré aktivity ubytování (vycházky do přírody s průvodcem, pozorování ptáků a další). Příspěvek na ochranu přírody, parkové poplatky a povolení ke gorilám se platí zvlášť (výše příspěvku na stránce není). Mezi uvedené aktivity patří safari ve dne i v noci. Magashi je jediná oblast Akagery se soukromým přístupem."
+  },
+  {
+   "label": "Národní park Akagera · návštěva parku a časté otázky (PDF, červenec 2026)",
+   "supports": "Severní brána slouží pouze k výjezdu. Z jižní k severní bráně je to v parku kolem 100 km, vyhraďte si alespoň 5–6 hodin. Mantis Akagera Game Lodge stojí na hřebeni nad jezerem Ihema."
+  },
+  {
+   "label": "Bizcommunity · The Lux Collective vstupuje do Rwandy (19. května 2026)",
+   "supports": "První fáze od poloviny roku 2026 zahrnuje změnu značky Akagera Game Lodge na Salt of Akagera."
+  },
+  {
+   "label": "Národní park Nyungwe · náš příběh",
+   "supports": "13 druhů primátů včetně šimpanze východního. Skupina gueréz rwenzorských s více než 400 jedinci."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Z Kigali Serena Hotel na mezinárodní letiště v Kigali",
+   "supports": "Po silnici asi 13 km (12,95 km)."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Z Kigali City Tower na autobusové nádraží Musanze a do Kinigi",
+   "supports": "Z Kigali City Tower na autobusové nádraží Musanze přibližně 92 km, dále ke správě Národního parku sopek v Kinigi asi 13,5 km, dohromady asi 105 km."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Z Pindury (Munazi Lodge) do Uwinky",
+   "supports": "Po silnici z Pindury (uzel OSM 5758344958) do Uwinky (uzel OSM 5758347927) asi 4 km."
+  },
+  {
+   "label": "African Spice Safaris · ubytování a hotely u Národního parku sopek",
+   "supports": "Hotel Muhabura naproti správě okresu Musanze na hlavní silnici do Rubavu, přibližně 20 minut od správy Národního parku sopek."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Od správy Národního parku sopek k Mountain Gorilla View Lodge, do Huye a do Pindury (Munazi)",
+   "supports": "Od správy Národního parku sopek (Kinigi) k Mountain Gorilla View Lodge přibližně 6 km (5,6 km, asi 10 minut), od ubytování do Huye přes Kigali asi 223 km, z Huye do Pindury asi 87 km. Z Kinigi je to celkem asi 310 km."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Z Kigali City Tower do Ruzizi Tented Lodge",
+   "supports": "Po silnici asi 109 km."
+  },
+  {
+   "label": "Národní park Nyungwe · mapa parku",
+   "supports": "Rozloha parku 1 019 km². Vstup v Kitabi je 55 km od Huye. Munazi leží východně od Uwinky."
+  },
+  {
+   "label": "OSRM (trasy OpenStreetMap) · Z Kitabi do Uwinky",
+   "supports": "Po silnici z Kitabi Eco-Center do Uwinky asi 35 km."
+  },
+  {
+   "label": "Visit Rwanda · výpravy za primáty",
+   "supports": "Výpravy za šimpanzi v Nyungwe začínají brzy, v 5.30. Trvají jednu až několik hodin, z toho nejvýše jednu hodinu se šimpanzi."
+  },
+  {
+   "label": "Urban by CityBlue, Kigali · stránka hotelu",
+   "supports": "Ve čtvrti Kiyovu na vyvýšeném místě s pěkným výhledem. Celkem 17 pokojů, restaurace The Bistro s výhledem na město a střešní bar The Office Sky Lounge. 15 minut jízdy od mezinárodního letiště v Kigali a 20 minut pěšky od centrální obchodní čtvrti."
+  },
+  {
+   "label": "Rwanda Car Rental · ceník",
+   "supports": "Toyota RAV4 se 4 dveřmi za 60 USD mimo hlavní sezónu a 65 USD v hlavní sezóně. Toyota Land Cruiser TZ za 100 USD v obou sezónách. Za stravné a ubytování řidiče se připlácí 40 USD."
+  },
+  {
+   "label": "Wilderness · ceny Bisate Lodge pro roky 2026 a 2027",
+   "supports": "Šest lesních vil s krby v přírodní sopečné kotlině s výhledem na Bisoke, Karisimbi a Mikeno. Asi 15 km od Musanze na okraji Národního parku sopek. Na osobu a noc 3 795 USD (1. července až 31. října 2026), 2 869 USD (1. listopadu až 15. prosince 2026), 3 795 USD (16. prosince 2026 až 28. února 2027), 2 723 USD (březen až duben 2027), 3 041 USD (květen 2027), 4 023 USD (1. června až 31. října 2027). V ceně všechna jídla, místní nápoje, praní prádla, 3% turistická daň a aktivity pořádané ubytováním. Zvlášť se platí příspěvek na ochranu přírody, parkové poplatky a povolení ke gorilám."
+  },
+  {
+   "label": "Singita · ceny v Kwitondě (2026)",
+   "supports": "Ceny apartmá v roce 2026 za dospělého a noc při obsazení dvěma lidmi. Hlavní sezóna (1. června až 31. října a 15. prosince 2026 až 5. ledna 2027) za 3 630 USD. Vedlejší sezóna (6. ledna až 31. května a 1. listopadu až 14. prosince) za 2 720 USD. Ceny zahrnují 18% DPH, ubytování, všechna jídla a nápoje, praní prádla i Wi-Fi. Nezahrnují příspěvek Singita na ochranu přírody a spolupráci s komunitami, poplatek za kompenzaci uhlíkové stopy, turistický poplatek, transfery a povolení ke gorilám."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště v Kigali",
+  "onward": "Na první noc si rezervujte transfer přes hotel nebo poskytovatele dopravy. Transfer od poskytovatele z letiště do hotelu v Kigali stojí asi 60 USD za vůz v jednom směru (cena balíčku Visit Rwanda z roku 2024)."
+ },
+ "photos": {
+  "where-to-stay-rwanda-1": {
+   "alt": "Jezero Ihema v Národním parku Akagera za zelenými keři s ostrůvkem a nízkými kopci v pozadí",
+   "caption": "Jezero Ihema v Akageře, na jehož břehu stojí Ruzizi Tented Lodge"
+  },
+  "where-to-stay-rwanda-2": {
+   "alt": "Centrum Kigali přes zelené údolí ze svahu v Kimihuruře",
+   "caption": "Centrum Kigali z Kimihurury na straně města u letiště"
+  },
+  "where-to-stay-rwanda-3": {
+   "alt": "Zelený trávník a živé ploty v Kinigi se zubatými vrcholy hory Sabyinyo v pozadí pod jasně modrou oblohou",
+   "caption": "Areál správy parku v Kinigi pod horou Sabyinyo, kde se v 07:00 hlásí účastníci výprav za gorilami"
+  },
+  "where-to-stay-rwanda-4": {
+   "alt": "Zelené kopce a střechy Kigali za hotelovým bazénem a zahradou v Kiyovu",
+   "caption": "Pohled na Kigali ze zahrady Hôtel des Mille Collines v Kiyovu, čtvrti v centru města, kterou lze snadno projít pěšky"
+  },
+  "where-to-stay-rwanda-6": {
+   "alt": "Letecký pohled na ubytování s červenými střechami na zeleném hřebeni pod sopkou s vrcholem v oblacích v rwandské oblasti Virunga",
+   "caption": "Virunga Lodge na hřebeni v severní Rwandě se sopkami Virunga v pozadí"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

@@ -1,12 +1,101 @@
 {
-  "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money, payment and solo female travel guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'.",
-  "events": {},
-  "arrival": {},
-  "placeNames": {
-    "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language."
-  },
-  "hold": {
-    "until": "2026-11-08",
-    "guides": []
-  }
+ "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money, payment and solo female travel guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'.",
+ "events": {
+  "south-africa/festivals-and-events-south-africa": [
+   {
+    "row": "south-africa-cycle-tour",
+    "nightsBefore": 1,
+    "nights": 2
+   },
+   {
+    "row": "south-africa-cape-town-jazz"
+   },
+   {
+    "row": "south-africa-kknk"
+   },
+   {
+    "row": "south-africa-two-oceans"
+   },
+   {
+    "row": "south-africa-cape-town-marathon"
+   },
+   {
+    "row": "south-africa-comrades"
+   },
+   {
+    "row": "south-africa-knysna-oyster"
+   },
+   {
+    "row": "south-africa-durban-july"
+   }
+  ],
+  "kenya/festivals-and-events-kenya": [
+   {
+    "row": "kenya-magical-kenya-open"
+   },
+   {
+    "row": "kenya-safari-rally"
+   },
+   {
+    "row": "kenya-nairobi-marathon",
+    "nightsBefore": 2,
+    "nights": 2
+   }
+  ],
+  "tanzania/festivals-and-events-tanzania": [
+   {
+    "row": "tanzania-kilimanjaro-marathon",
+    "nightsBefore": 2,
+    "nights": 2
+   },
+   {
+    "row": "tanzania-sauti-za-busara"
+   }
+  ],
+  "namibia/festivals-and-events-namibia": [
+   {
+    "row": "namibia-wika"
+   }
+  ],
+  "rwanda/festivals-and-events-rwanda": [
+   {
+    "row": "rwanda-tour-du-rwanda"
+   },
+   {
+    "row": "rwanda-peace-marathon"
+   },
+   {
+    "row": "rwanda-ubumuntu"
+   }
+  ],
+  "mauritius/festivals-and-events-mauritius": [
+   {
+    "row": "mauritius-thaipoosam-cavadee"
+   },
+   {
+    "row": "mauritius-spring-festival"
+   },
+   {
+    "row": "mauritius-maha-shivaratree",
+    "where": "mauritius/chamarel-and-black-river-gorges",
+    "nightsBefore": 3,
+    "nights": 2
+   }
+  ]
+ },
+ "arrival": {
+  "south-africa": "south-africa/johannesburg",
+  "kenya": "kenya/nairobi",
+  "tanzania": "tanzania/arusha",
+  "namibia": "namibia/windhoek",
+  "rwanda": "rwanda/kigali",
+  "mauritius": "mauritius/blue-bay-and-mahebourg"
+ },
+ "placeNames": {
+  "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language."
+ },
+ "hold": {
+  "until": "2026-11-08",
+  "guides": []
+ }
 }
