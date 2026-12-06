@@ -1,0 +1,53 @@
+{
+ "title": "Mauritiuksen matkaoppaat: rannat, laguunit ja saaren eri rannikot | AfricaVela",
+ "description": "Mauritiuksen matka yhdelle rannikolle tai kolmeen tukikohtaan: vertaa Grand Baieta, Flic en Flacia, Le Mornea, Belle Marea ja Blue Bayta, maahantuloa ja syklonikautta.",
+ "heading": "Mauritius",
+ "intro": "Mauritius on pieni, mutta rannikot eroavat toisistaan. Pohjoinen ja länsi ovat suojaisia, lounaassa on vuori ja leijalautailurantoja, ja idässä puhaltavat pasaatituulet. Valitse jokaiselle matkan vaiheelle tukikohta ja tarkista sitten syklonikauden ajankohta ennen lennon varaamista.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Pohjoinen",
+   "intro": "Grand Baie, Pereybère ja veneretket pohjoisille pikkusaarille."
+  },
+  {
+   "slug": "west",
+   "name": "Länsi",
+   "intro": "Flic en Flac, Tamarin ja auringonlaskujen rannikko."
+  },
+  {
+   "slug": "south",
+   "name": "Etelä ja lounas",
+   "intro": "Le Morne, Chamarel, Black Riverin rotkot sekä Blue Bay ja Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Itä",
+   "intro": "Belle Mare, Trou d'Eau Douce ja Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Pääkaupunki: Aapravasi Ghat, keskustori ja Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Kohteet",
+   "title": "Missä yöpyä",
+   "description": "Valitse tukikohdaksi rannikko tai kaupunki ja päätä, mitkä retket sopivat matkaasi."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Ennen kuin varaat",
+   "description": "Maahantuloehdot, syklonikausi, liikkuminen, raha, terveys ja turvallisuus."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Viikko tai kymmenen päivää",
+   "description": "Kaksi tukikohtaa seitsemässä päivässä tai kolme tukikohtaa eri puolilla saarta kymmenessä päivässä."
+  }
+ ]
+}

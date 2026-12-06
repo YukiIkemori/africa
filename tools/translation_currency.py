@@ -21,6 +21,9 @@ ALIASES = {alias: code for code, aliases in CONFIG['currencies'].items()
 # in an ordinary word. Longest alternatives prevent overlapping code/symbols.
 def _currency_pattern(alias, compact=True):
     escaped = re.escape(alias)
+    if alias == 'Bs':
+        # The 'Bs' in the lodging abbreviation 'B&Bs' is not a boliviano.
+        escaped = r'(?<!B&)' + escaped
     if not alias[0].isalpha() and alias != '$':
         return escaped + r'(?![^\W\d])'
     bounded = r'(?<![^\W\d])' + escaped + r'(?![^\W\d])'
@@ -119,6 +122,10 @@ def number_context_text(text, lang='en'):
         + CURRENCY.pattern + r'))', r'\1;', text)
     if lang != 'en':
         return text
+    # A trail identifier or difficulty grade can precede a distance as a
+    # separate fact, e.g. "section 2 760 m" and "grade 3, 260 m".
+    text = re.sub(r'(?i)\b((?:section|grade)\s+\d+)(?:,\s*|\s+)'
+                  r'(?=\d+(?:[.,]\d+)?\s+(?:m|km)\b)', r'\1; ', text)
     grouped = re.compile(r'(?<![\d.,])\d{1,3}(?:,[ \t\u00a0\u202f]+\d{3})+(?!\d)')
 
     def join(match):

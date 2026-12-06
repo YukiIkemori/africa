@@ -1,0 +1,53 @@
+{
+ "title": "Voyage à Maurice : plages, lagons et côtes de l’île | AfricaVela",
+ "description": "Préparez votre voyage à Maurice : une côte ou trois étapes ? Comparez Grand Baie, Flic en Flac, Le Morne, Belle Mare et Blue Bay. Formalités et saison des cyclones.",
+ "heading": "Maurice",
+ "intro": "Maurice est une petite île, mais ses côtes diffèrent : le nord et l’ouest sont abrités, le sud-ouest réunit la montagne et les plages de kitesurf, et l’est est exposé aux alizés. Choisissez où loger à chaque étape, puis repérez les mois où les cyclones sont possibles avant de réserver votre vol.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord",
+   "intro": "Grand Baie, Pereybère et les sorties en bateau vers les îlots du nord."
+  },
+  {
+   "slug": "west",
+   "name": "Ouest",
+   "intro": "Flic en Flac, Tamarin et les couchers de soleil sur la côte."
+  },
+  {
+   "slug": "south",
+   "name": "Sud et sud-ouest",
+   "intro": "Le Morne, Chamarel, les gorges de la Rivière Noire et Blue Bay avec Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Est",
+   "intro": "Belle Mare, Trou d’Eau Douce et l’île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Dans la capitale : l’Aapravasi Ghat, le marché central et le Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Où passer la nuit",
+   "description": "Choisissez où loger, sur la côte ou en ville, et les sorties qui s’y prêtent."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Avant de réserver",
+   "description": "Formalités d’entrée, saison cyclonique, transports, argent, santé et sécurité."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Une semaine ou dix jours",
+   "description": "Deux points de chute en sept jours ou trois aux quatre coins de l’île en dix jours."
+  }
+ ]
+}

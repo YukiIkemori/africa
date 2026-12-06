@@ -1,0 +1,53 @@
+{
+ "title": "Rejseguider til Mauritius' strande, laguner og kyster | AfricaVela",
+ "description": "Planlæg en tur til én kyst eller med tre baser. Sammenlign Grand Baie, Flic en Flac, Le Morne, Belle Mare og Blue Bay. Se indrejseregler og cyklonsæson.",
+ "heading": "Mauritius",
+ "intro": "Mauritius er lille, men forholdene varierer fra kyst til kyst: Nord- og vestkysten ligger i læ, mod sydvest finder du bjerget og kitesurfstrandene, og østkysten får passatvinden ind. Vælg en base til hver del af rejsen, og tjek, hvilke måneder der er cyklonsæson, før du bestiller flyet.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Nord",
+   "intro": "Grand Baie, Pereybère og bådturene til de små øer mod nord."
+  },
+  {
+   "slug": "west",
+   "name": "Vest",
+   "intro": "Flic en Flac, Tamarin og kysten med udsigt til solnedgangen."
+  },
+  {
+   "slug": "south",
+   "name": "Syd og sydvest",
+   "intro": "Le Morne, Chamarel, Black River Gorges og Blue Bay med Mahébourg."
+  },
+  {
+   "slug": "east",
+   "name": "Øst",
+   "intro": "Belle Mare, Trou d'Eau Douce og Île aux Cerfs."
+  },
+  {
+   "slug": "port-louis",
+   "name": "Port Louis",
+   "intro": "Hovedstaden med Aapravasi Ghat, det centrale marked og Caudan Waterfront."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Rejsemål",
+   "title": "Hvor du kan overnatte",
+   "description": "Vælg en base ved kysten eller i en by, og find de udflugter, der passer til dit ophold."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Før du bestiller",
+   "description": "Indrejseregler, cyklonsæson, transport, penge, sundhed og sikkerhed."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseruter",
+   "title": "En uge eller ti dage",
+   "description": "To baser på syv dage eller tre baser rundt på øen på ti dage."
+  }
+ ]
+}
