@@ -538,3 +538,69 @@ Translations start from the merge commit of this follow-up instead of `150c3aa`.
 - The final site build passed with 436 pages and 0 indexable. English guide files and
   `site/country-policy.json` match the English baseline. The country remains hidden.
 - Independent translation precheck and review are pending.
+
+## Stage: translation-reviewed — 2026-12-06
+
+Reviewer: Claude (AfricaVela project, Yuki's request of 2026-12-06), an agent that did not translate. Branch
+`claude/south-africa-translation-review` from Codex's `codex/south-africa-translation` (draft PR #19), with `main` merged.
+Procedure: skill `africavela-review-translation` (3b residual sample) and Yuki's translation-check prompt
+(`10-translation-check-prompt.md`). The country stays `hidden`; all 308 guide overlays are now `reviewed` (not published).
+Watchlist of misreadings: [south-africa-translation-watchlist.md](south-africa-translation-watchlist.md).
+
+### Rounds
+
+1. Mechanical checks (`translation_check`, `translation_numbers`, `translation_qa`): 0 errors in every language.
+2. First residual sample, seed **61205** (150 long strings per language), fixes in every language; then a
+   cross-language pass on the misread English sentences (2026-12-05). Per-language error counts of this round were
+   not written down before the session stopped, so the languages that were read in full are treated as failed.
+3. Full independent read of every string: de, es, pt (full read and sample fixes), then a native read-through of
+   cs, hu and ro.
+4. Second residual sample, seed **90417**, drawn by fresh workers that had not fixed the language, in **all 14
+   languages** (not only the failed ones): 150 long strings (`translation_sample.py`) plus 40 random short items
+   (headings, captions, labels) and a scan of the 194 strings whose English holds a known risky phrase ("before" in
+   a price, airport transfer, return, overnight, says to / urges, your own government's advice, twin / double).
+5. Cross-language pass on every misread English sentence found in round 4 (about 40 sentences, 115 strings per
+   language), all 14 languages, with a grep of each wrong term across the whole language.
+
+### Results (acceptance: at most 5 of 150 long strings with a real error and at most 1 booking-critical)
+
+| Lang | Rounds 2–3 strings changed | Sample 90417: errors / 150 | booking-critical | short items / 40 | risky-phrase errors | Round 4 + 5 strings changed | Result |
+|---|---:|---:|---:|---:|---:|---:|---|
+| de | ~90 (full read) | 1 | 1 | 0 | 1 | 1 + 11 | pass |
+| fr | ~56 | 4 | 0 | 0 | 0 | 11 + 16 | pass |
+| it | ~34 | 4 | 1 | 0 | 6 | 8 + 21 | pass |
+| es | ~127 (full read) | 2 | 0 | 0 | 0 | 18 + 31 | pass |
+| sv | ~27 | 3 | 1 | 0 | 0 | 13 + 34 | pass |
+| nl | ~44 | 3 | 0 | 2 | 7 | 12 + 21 | pass |
+| da | ~47 | 2 | 0 | 1 | 0 | 3 + 33 | pass |
+| no | ~52 | 3 | 0 | 1 | 0 | 16 + 39 | pass |
+| fi | ~38 | 3 | 0 | 3 | 1 | 45 + 23 | pass |
+| pl | ~41 | 4 | 1 | 0 | 2 | 12 + 33 | pass |
+| pt | ~188 (full read) | 0 | 0 | 0 | 0 | 1 + 40 | pass |
+| cs | ~197 (full read) | 2 | 1 | 0 | 0 | 5 + 33 | pass |
+| hu | ~213 (full read) | 3 | 1 | 1 | 1 | 27 + 20 | pass |
+| ro | ~155 (full read) | 2 | 1 | 1 | 2 | 4 + 14 | pass |
+
+"Strings changed" are changed JSON lines from `git diff --numstat` (about one per string), including name and
+consistency fixes. pt has no tu forms (você throughout). Every `country.json` description is 142–167 characters; the
+health-and-safety meta descriptions were shortened to 170 or fewer where they had dropped items or ran over (ro 176).
+
+### Main misreadings fixed (details in the watchlist)
+
+- "before X" after a price (= X not included) translated as a time word: kruger levies "before transfers and tips",
+  cape-winelands "ZAR 665 each before lunch", 14-days and trip-cost "before a car, meals and drives", 10-days "before
+  the flight", food "before drinks and tip", health "before the doctor's fee" (de nl it hu ro da fi sv pt fr no).
+- "self-catering" translated as "no meals / room only" instead of "with a kitchen" (fr pl fi ro it cs pt nl).
+- A private lodge's "ranger" (the safari guide) translated as a park warden or guard (fr sv fi pl hu da it ro de pt no).
+- "car guards" translated as parking wardens (fi pl hu da sv no it nl fr).
+- first-trip answer "After the long-haul flight, book the Kruger nights": the order of bookings, not after flying.
+- "asks for bookings" strengthened to "requires"; "must leave by sunset" and "must file / must show" weakened.
+- entry "an extension of up to 90 days" read as a 90-day deadline (pl); "for the December holiday secure the camp" read
+  as "before the holiday" (pl, hu); "holiday" narrowed to school holidays (it, pl, hu, sv, cs).
+- johannesburg "the central business district in Germany's warning" (apposition) and "around the Monday closures".
+- springbok named as another antelope or inconsistently between guides (hu, fi, da, sv, no, pt, cs).
+
+### Checks at handover
+
+See the build line in the PR. Open items: none for the translations. English source queries from the translated
+stages (Featherbed lunch option, 14-days source 46) stay with the English owner.
