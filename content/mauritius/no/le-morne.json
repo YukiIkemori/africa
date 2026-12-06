@@ -8,7 +8,7 @@
  "description": "Et UNESCO-fjell med gratis sti til utsiktspunktet på 260 moh., Slave Route Monument, kitekurs fra MUR 4 500 og båter til Île aux Bénitiers.",
  "searchIntent": "Turen på Le Morne Brabant og stengingen av del 2, Slave Route Monument, kitekurs, båter til Île aux Bénitiers og overnatting ved Le Morne.",
  "intro": "Le Morne Brabant reiser seg rett opp fra en lav halvøy på sørvestspissen av Mauritius, en flat basaltblokk omgitt av klipper. På den ene siden ligger en lys, grunn lagune innenfor revet. På den andre bryter det åpne havet mot revet. Fjellet er også et minnesmerke. Mennesker som hadde rømt fra slaveri, fant ly på klippene og platået, og UNESCO har oppført det på grunn av denne historien.",
- "answer": "Bo tre netter i La Gaulette eller på halvøya, og bestill rommet først. Fotturen på Le Morne Brabant er gratis og fyller en formiddag. Den ender ved det andre utsiktspunktet på 260 moh. Del 2, renna til metallkorset på 492 moh., har vært stengt siden Le Morne Heritage Trust Funds melding 6. oktober 2026. Den andre bestillingen avhenger av måneden. I kitesesongen fra april til november kan nybegynnere bestille seks timers gruppekurs til MUR 12 900 per person, med én økt på to timer per dag. Fra desember til mars kan du heller bestille båtdagen til Île aux Bénitiers med grilling på stranden, MUR 6 500 per person. ION Club Le Morne underviser likevel hele året. Før rom koster tre dager rundt MUR 56 800 for to med kurset eller MUR 41 070 med båtdagen og Chamarel.",
+ "answer": "Bo tre netter i La Gaulette eller på halvøya, og bestill rommet først. Fotturen på Le Morne Brabant er gratis og fyller en formiddag. Den ender ved det andre utsiktspunktet på 260 moh. Del 2, renna til metallkorset på 492 moh., har vært stengt siden Le Morne Heritage Trust Funds melding 6. oktober 2026. Den andre bestillingen avhenger av måneden. I kitesesongen fra april til november kan nybegynnere bestille seks timers gruppekurs til MUR 12 900 per person, med én økt på to timer per dag. Fra desember til mars kan du heller bestille båtdagen til Île aux Bénitiers med grilling på stranden, MUR 6 500 per person. ION Club Le Morne underviser likevel hele året. Uten rom koster tre dager rundt MUR 56 800 for to med kurset eller MUR 41 070 med båtdagen og Chamarel.",
  "duration": "3 netter",
  "base": "Le Morne-halvøya eller La Gaulette",
  "season": "Kitesesong april til november, med jevnest vind fra mai til oktober og mest vind i juli og august. Stien stenges ved kraftig regn og fra syklonvarsel i klasse II.",
@@ -74,7 +74,7 @@
    "title": "Hva de tre dagene koster",
    "paragraphs": [
     "Begge planene er for to voksne over tre netter og tre dager med leiebil. De inkluderer alt utenom rommet, som er priset i hotelloversikten nedenfor. Turistavgiften er med.",
-    "| Plan før romkostnad | Per person | For to |\n|---|---|---|\n| Kitesesong: fottur, seks timers kitekurs og strand | rundt MUR 28 400 | rundt MUR 56 800 |\n| Desember til mars: fottur, båtdag og Chamarel | rundt MUR 20 540 | rundt MUR 41 070 |",
+    "| Plan uten rom | Per person | For to |\n|---|---|---|\n| Kitesesong: fottur, seks timers kitekurs og strand | rundt MUR 28 400 | rundt MUR 56 800 |\n| Desember til mars: fottur, båtdag og Chamarel | rundt MUR 20 540 | rundt MUR 41 070 |",
     "Måltidene er priset fra menyene der planen legger dem. Frokost på Wapalapam koster MUR 390. Lunsj er Ensos grillede blekksprutsalat til MUR 490 på dag 1, Le Morne Plages lokale kyllingkarri til MUR 1 200 på dag 2 og Ensos fiskekarri til MUR 750 på dag 3. Middag på Wapalapam er karri til MUR 790 til 990. Det er regnet med en brus og en øl hver til strandlunsjen på dag 2. Prisene er MUR 270 og MUR 410. Kaffe og drikke ved andre måltider går av de 10 % til ekstrautgifter. Bilen er en småbil fra Mauritius Car Rental i tre dager, levert og hentet på flyplassen, med bensin til rundt 160 km. I desember–mars-planen inkluderer båtdagen til MUR 6 500 hver grillunsjen med drikke. Geoparken koster MUR 800 per voksen uten lokalt bosted, lunsjen på dag 3 er L’Alchimistes palmehjertesalat med røkt marlin til MUR 1 025, og tur-retur til Chamarel legger til bensin for rundt 24 km. Priser i dollar og euro regnes om til rundt MUR 47,8 og MUR 52,1.",
     "| Post for to (MUR) | Kitesesong | Desember til mars |\n|---|---|---|\n| Kitekurs, eller båtdag og geopark | 25 800 | 14 600 |\n| Måltider | 12 480 | 10 630 |\n| Drikke | 1 360 | Inkludert i båtturen |\n| Leiebil, levering på flyplassen og bensin | 11 060 | 11 170 |\n| Turistavgift, tre netter | 940 | 940 |\n| 10 % til tips og ekstrautgifter | 5 160 | 3 730 |\n| **Totalt** | **56 800** | **41 070** |",
     "Turist-SIM og fly til Mauritius hører til hele reisen. [Reisebudsjettguiden](mauritius/mauritius-trip-cost) priser dem, med rom, for ti dager."
@@ -341,7 +341,7 @@
   },
   {
    "label": "Mauritius Car Rental · Kjøretøy og priser",
-   "supports": "Hyundai i10, Nissan AK13 og Honda Fit, femdørs kombibiler, fra USD 61,00. Hyundai i20 fra USD 65,00."
+   "supports": "Hyundai i10, Nissan AK13 og Honda Fit, femdørs kombikupeer, fra USD 61,00. Hyundai i20 fra USD 65,00."
   },
   {
    "label": "Mauritius Car Rental · Generelle vilkår",

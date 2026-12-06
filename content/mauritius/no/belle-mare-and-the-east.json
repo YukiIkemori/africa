@@ -12,7 +12,7 @@
  "duration": "3 netter",
  "base": "Belle Mare på Coastal Road",
  "season": "September og oktober er tørrest på østkysten.",
- "stayText": "Belle Mare er en strandbase med båtdager fra Pointe Maurice og Trou d’Eau Douce. Sammenlign tre hoteller i {places}. Prisene gjelder rom for to før turistavgift.",
+ "stayText": "Belle Mare er en strandbase med båtdager fra Pointe Maurice og Trou d’Eau Douce. Sammenlign tre hoteller i {places}. Prisene gjelder rom for to, uten turistavgift.",
  "keywords": [
   "Belle Mare",
   "Île aux Cerfs",
@@ -39,7 +39,7 @@
    "title": "Overfart til Île aux Cerfs: brygger, båter og priser",
    "paragraphs": [
     "Båtene går fra to steder like sør for Belle Mare: landsbyen Trou d’Eau Douce, 7,5 km langs vei, og den offentlige bryggen i Pointe Maurice ved Shangri-La Le Touessrok, 10 km unna. Øya ligger rundt 2 km over lagunen fra Pointe Maurice, så selve overfarten er kort. Velg den roligste dagen. Er havet urolig eller syklonvarsel holder båtene tilbake, bytter du om på båtdagen og dagen i innlandet.",
-    "**Fra Pointe Maurice** inngår overfarten med øyas to dagspakker. Det er ingen publisert pris for bare båten. Bestilling er obligatorisk, og det er ingen publiserte avbestillingsvilkår. Pakkegjester parkerer på bryggens bevoktede og kameraovervåkede parkeringsplass. Båter med 24 plasser går hvert 30. minutt fra 09:00 til Masala Jetty på nordvestsiden av øya. Siste returbåt går kl. 17:00. Øya er åpen hver dag fra 09:00 til 18:00, og pendelbåten går hvert 30. minutt fra 09:30 til 18:00. Golfere har egen båt til golfklubbens brygge hvert 20. minutt fra 06:40. Begge pakker omfatter parkering, båt, velkomstdrink, lunsj fra 12:30 til 14:30, en lokal øl eller brus til lunsj og solseng hvis det er ledig.",
+    "**Fra Pointe Maurice** inngår overfarten i øyas to dagspakker. Det er ingen publisert pris for bare båten. Bestilling er obligatorisk, og det er ingen publiserte avbestillingsvilkår. Pakkegjester parkerer på bryggens bevoktede og kameraovervåkede parkeringsplass. Båter med 24 plasser går hvert 30. minutt fra 09:00 til Masala Jetty på nordvestsiden av øya. Siste returbåt går kl. 17:00. Øya er åpen hver dag fra 09:00 til 18:00, og pendelbåten går hvert 30. minutt fra 09:30 til 18:00. Golfere har egen båt til golfklubbens brygge hvert 20. minutt fra 06:40. Begge pakker omfatter parkering, båt, velkomstdrink, lunsj fra 12:30 til 14:30, en lokal øl eller brus til lunsj og solseng hvis det er ledig.",
     "Hverdagspakken (mandag til fredag) koster MUR 1 950 per voksen og MUR 1 550 per barn fra 3 til 9 år, med tallerkenservering fra grillen: fiskefilet, kalamari eller reker, eller kylling, lammepølser eller en liten biff. Familiepakken i helgen (lørdag og søndag) koster MUR 1 350 per voksen og MUR 950 per barn, med buffé med mauritiske retter som sjømatkarri med aubergine, storfepølserougaille og grønnsaksachard med gurkemeie og hvitløk.",
     "Hurtigbåter går fra selve landsbyen Trou d’Eau Douce. Storm Boats møtes på Four à Chaud i landsbyen kl. 09:30, med retur kl. 16:00 og båt hvert 30. minutt mellom landsbyen og øya. Delt hurtigbåt koster EUR 20 tur-retur og dekker bare båten. Lunsj på Sands Grill og vannsport betales på øya. Med stopp ved Grand River South East-fossen koster turen EUR 22. Hele pakken med fossen, snorkling og grillunsj på Île Mangénie koster EUR 45. Nettbestilling gir 10 % rabatt, så prisene blir EUR 18, EUR 20 og EUR 40,50.",
     "Belle Mare Tours starter også i Trou d’Eau Douce. Heldagsturen med hurtigbåt varer seks timer og koster EUR 50 per person, med fossen, tid på Île aux Cerfs og grillunsj med kylling, fisk og pølse med drikke på Île Mangénie. Katamaranen går kl. 09:00 for rundt sju timer med fossen, snorklestopp og grillunsj om bord, til EUR 55 per person. Begge kan avbestilles gratis inntil 24 timer før. Henting på hotell koster ekstra. Andre hurtigbåtarrangører går også fra landsbyen. Båter med lisens til å føre betalende passasjerer har registreringsnummer som begynner med PC. Bruk redningsvesten du får til overfarten."
@@ -157,7 +157,7 @@
   },
   {
    "name": "Sjømatkarri med aubergine",
-   "description": "Mauritisk sjømatkarri kokt med aubergine og spist med dampet ris på en buffé som også har grønnsaksachard og storfepølserougaille. Karrien inneholder skalldyr. Ved allergi kan du ta hverdagspakken i stedet. Grillmenyen på den har også kylling, lammepølser eller en liten biff.",
+   "description": "Mauritisk sjømatkarri kokt med aubergine og spist med dampet ris på en buffé som også har grønnsaksachard og storfepølserougaille. Karrien inneholder skalldyr. Ved skalldyrallergi kan du ta hverdagspakken i stedet. Grillmenyen på den har også kylling, lammepølser eller en liten biff.",
    "whereToLook": "Helgens lunsjbuffé på Île aux Cerfs, som følger med øyas lørdags- og søndagspakke.",
    "mealPlan": "Lunsj på en båtdag i helgen."
   }
