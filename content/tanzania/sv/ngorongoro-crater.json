@@ -8,7 +8,7 @@
  "description": "Bo i Karatu eller vid kraterkanten för en halvdag på kraterbotten. Se vad varje upplägg från Arusha kostar för två och läs om Olduvai, Empakaai och Ndutu.",
  "searchIntent": "Planera nedfarten i Ngorongorokratern med halvdagstillstånd och avgifter per person och fordon. Jämför kostnaden för två dagar med en natt i Karatu eller vid kraterkanten.",
  "intro": "Från kanten ser kratern ut som en skål fylld med gräs och omgiven av skogsklädda sluttningar. En blek sjö ligger i mitten och djuren på bottnen ser ut som små prickar i rörelse. Det som finns kvar är resterna av en vulkan som en gång kan ha varit lika hög som Kilimanjaro. På kraterbottnen lever gnuer, zebror, lejon och den utrotningshotade spetsnoshörningen. Du ser den på en halvdag med en guide som har tillstånd, nerför en väg vid första ljuset och uppför en annan innan eftermiddagen är slut.",
- "answer": "Tillbringa en natt nära kratern, ge dig av tidigt och boka via en arrangör med tillstånd som betalar avgifterna åt dig. Det billigare alternativet är en privat tvådagarssafari med Tarangire dag 1 och en natt i Karatu utanför naturskyddsområdet. I februari 2027 kostar det från cirka USD 1 770 för två med allt inräknat, och du är på kraterbotten från ungefär kl. 07:30. Alternativet är en natt på ett läger vid kraterkanten, där du är på väg ner när portarna öppnar kl. 06:00, för cirka USD 2 380 för två. Avgifterna är USD 70,80 per vuxen för varje inträde i naturskyddsområdet som gäller i 24 timmar, och USD 295 per fordon för nedfarten.",
+ "answer": "Tillbringa en natt nära kratern, ge dig av tidigt och boka via en arrangör med tillstånd som betalar avgifterna åt dig. Det billigare alternativet är en privat tvådagarssafari med Tarangire dag 1 och en natt i Karatu utanför naturskyddsområdet. I februari 2027 kostar det från cirka USD 1 770 för två med allt inräknat, och du är på kraterbotten från ungefär kl. 07:30. Alternativet är en natt på ett läger vid kraterkanten för cirka USD 2 380 för två, så att du är på väg ner när portarna öppnar kl. 06:00. Avgifterna är USD 70,80 per vuxen för varje inträde i naturskyddsområdet som gäller i 24 timmar, och USD 295 per fordon för nedfarten.",
  "duration": "1 natt (en halvdag med nedfart i kratern)",
  "base": "Karatu eller ett läger vid kraterkanten",
  "season": "Kratern är öppen året runt. Djurskådningen på bottnen är bäst under de torra månaderna, utanför den långa regnperioden (ungefär mitten av mars till maj) och den korta (ungefär slutet av oktober till mitten av december).",
@@ -141,7 +141,7 @@
      "rate": "USD 240 för dubbelrum med halvpension från 1 december 2026 till 31 mars 2027 (African Spice Safaris, ombudets prislista)."
     },
     {
-     "note": "Tjugofyra stugor i kolonial stil ovanför en kaffeplantage i utkanten av Karatu, med utsikt mot Oldeani och en uppvärmd pool.",
+     "note": "Tjugofyra stugor i kolonial stil ovanför en kaffeplantage i utkanten av Karatu, med utsikt mot Oldeani och med uppvärmd pool.",
      "rate": "USD 290 för dubbelrum med helpension från 1 till 15 december 2026. USD 330 från 16 december och i januari till mars, enligt priset för 2026 för de månaderna (African Spice Safaris, ombudets prislista)."
     },
     {
@@ -315,15 +315,15 @@
    "supports": "Arrangörens riktlinje för dricks på USD 15 per person och dag. Gäller bara företagets riktlinje."
   },
   {
-   "label": "OpenStreetMap directions: från Leraivägen till Arusha flygplats",
+   "label": "OpenStreetMap, vägbeskrivning från Leraivägen till Arusha flygplats",
    "supports": "Ungefär 166 km på väg från uppfarten vid Lerai till Arusha flygplats via Lodoareporten, cirka tre timmars körning."
   },
   {
-   "label": "OpenStreetMap directions: från Lodoareporten till stigen vid Empakaaikratern",
+   "label": "OpenStreetMap, vägbeskrivning från Lodoareporten till stigen vid Empakaaikratern",
    "supports": "Ungefär 71 km på väg från Lodoareporten till början av stigen till Empakaaisjön, cirka två timmar. Stigen går ner till sjön från kraterkanten."
   },
   {
-   "label": "OpenStreetMap directions: från Manyarasjöns landningsbana till Lodoareporten",
+   "label": "OpenStreetMap, vägbeskrivning från Manyarasjöns landningsbana till Lodoareporten",
    "supports": "Ungefär 36 km på väg från flygplatsen vid Manyarasjön (på B144 vid Rhotia i Karatudistriktet) till Lodoareporten, under en timme."
   },
   {

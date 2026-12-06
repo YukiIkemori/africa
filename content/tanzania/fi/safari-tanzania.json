@@ -8,7 +8,7 @@
  "description": "Pohjoisen safari: valitse luvallinen järjestäjä ja vertaa viiden päivän teltta-, keskitason ja luksussafarin hintoja kahdelle sekä puisto- ja kraatterimaksuja.",
  "searchIntent": "Valitse Tansaniassa toimiluvan saanut safarijärjestäjä ja jaettu tai yksityinen ajoneuvo. Katso puisto-, majoitus- ja Ngorongoron kraatterimaksut.",
  "intro": "Tansanian safari ostetaan pakettina matkanjärjestäjältä. Paketti määrää lähes kaiken: kuinka monta yötä vietät Serengetissä, jaatko ajoneuvon ja mitkä maksut on jo maksettu. Näin päivät kuluvat, valitset matkanjärjestäjän ja selvität matkan ja maksujen hinnat.",
- "answer": "Varaa ensin toimiluvan saanut järjestäjä, joka päättää reitin ja leirit ja maksaa puistomaksut. Suunnittele viiden päivän ja neljän yön kierros Arushasta. Vietä kaksi yötä Serengetissä ja yö Arushassa ennen lähtöä. Yksityisen keskihintaisen kierroksen hinta vuonna 2027 on USD 2 178 henkilöltä kahden hengen seurueessa, ulkomailla asuvien puistomaksut mukaan lukien. Serengetin maksu on TZS 178 850 (noin USD 67) aikuiselta 24 tunnilta. Helmikuussa 2027 kaksi käyttää kohteessa yhteensä noin USD 5 650 ennen kansainvälistä lentoa. Varaa kesä–lokakuulle vähintään vuosi etukäteen.",
+ "answer": "Varaa ensin toimiluvan saanut järjestäjä, joka päättää reitin ja leirit ja maksaa puistomaksut. Suunnittele viiden päivän ja neljän yön kierros Arushasta. Vietä kaksi yötä Serengetissä ja yö Arushassa ennen lähtöä. Yksityisen keskihintaisen kierroksen hinta vuonna 2027 on USD 2 178 henkilöltä kahden hengen seurueessa, ulkomailla asuvien puistomaksut mukaan lukien. Serengetin maksu on TZS 178 850 (noin USD 67) aikuiselta 24 tunnilta. Helmikuussa 2027 kaksi käyttää kohteessa yhteensä noin USD 5 650 ilman kansainvälistä lentoa. Varaa kesä–lokakuulle vähintään vuosi etukäteen.",
  "duration": "Neljästä kuuteen yötä",
  "base": "Arusha",
  "season": "Ympäri vuoden. Kuukausi määrää, mistä Serengetin osasta kannattaa varata majoitus.",
@@ -123,7 +123,7 @@
   },
   {
    "q": "Voinko lähteä yksin safarille?",
-   "a": "Kyllä, jaetulle retkelle. Vision Safari & Toursin viiden päivän jaettu safari maksaa yksin omassa huoneessa matkustavalle USD 2 441 vuonna 2027 minä tahansa lähtöpäivänä. Dream Peak Safarisin jaettu safari maksaa yksin USD 1 806, mutta se lähtee vain 17.–20. tammikuuta 2027 ja toteutuu, kun kuusi on varannut. Keskihintaista yksityiskierrosta ei myydä yksin matkustaville."
+   "a": "Kyllä, jaetulle retkelle. Vision Safari & Toursin viiden päivän jaettu safari maksaa yksin omassa huoneessa matkustavalle USD 2 441 vuonna 2027 minä tahansa lähtöpäivänä. Dream Peak Safarisin jaettu safari maksaa yksin USD 1 806, mutta se lähtee vain 17.–20. tammikuuta 2027 ja toteutuu vasta, kun kuusi henkilöä on varannut. Keskihintaista yksityiskierrosta ei myydä yksin matkustaville."
   },
   {
    "q": "Entä jos puistomaksut nousevat varauksen jälkeen?",

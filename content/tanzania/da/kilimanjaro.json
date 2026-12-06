@@ -8,7 +8,7 @@
  "description": "Vælg rute og antal dage på Kilimanjaro, se parkgebyrerne og den samlede pris for syv dage på Machame-ruten, og bestil hos en arrangør med licens og gode bærervilkår.",
  "searchIntent": "Vælg rute og antal dage på Kilimanjaro, se parkgebyrerne og den samlede pris på en syvdages tur ad Machame-ruten fra Moshi, og book hos en arrangør med licens.",
  "intro": "Kilimanjaro er Afrikas højeste bjerg, en fritstående vulkan med tre kegler. Bestigningen er en lang vandretur uden teknisk klatring. Undervejs går du gennem bjergskov, hede og højtliggende moser til en alpin ørken med lavatårne og videre til Kibos kraterkant. Her ligger den sidste is nær toppen i 5.895 m højde. Tre valg former turen: ruten, antallet af dage og arrangøren med licens. Parkens daglige gebyrer sætter den nedre grænse for prisen. Basen er Moshi, byen ved foden af bjerget.",
- "answer": "Sæt otte nætter af til en syvdages bestigning ad Machame-ruten: én på et hotel nær Moshi før turen, seks i telt på bjerget og én på hotel bagefter. Book først hos en arrangør med licens, der står på International Mountain Explorers Connections (IMEC) liste over arrangører med ordentlige vilkår for bærerne. Parkgebyrerne er ca. USD 776 pr. voksen for de syv dage. Altezza Travels gruppetur fra 3. til 11. februar 2027 koster USD 3.210 pr. person og omfatter gebyrerne, guide, kok og bærere, telte, måltider på bjerget samt én hotelnat nær Moshi i hver ende af turen. Med drikkepenge, leje af udstyr, visum, indrejseforsikring og måltider koster bestigningen ca. USD 4.320 pr. person inden flybilletten, alt inklusive bortset fra vandreforsikring.",
+ "answer": "Sæt otte nætter af til en syvdages bestigning ad Machame-ruten: én på et hotel nær Moshi før turen, seks i telt på bjerget og én på hotel bagefter. Book først hos en arrangør med licens, der står på International Mountain Explorers Connections (IMEC) liste over arrangører med ordentlige vilkår for bærerne. Parkgebyrerne er ca. USD 776 pr. voksen for de syv dage. Altezza Travels gruppetur fra 3. til 11. februar 2027 koster USD 3.210 pr. person og omfatter gebyrerne, guide, kok og bærere, telte, måltider på bjerget samt én hotelnat nær Moshi i hver ende af turen. Med drikkepenge, leje af udstyr, visum, indrejseforsikring og måltider koster bestigningen ca. USD 4.320 pr. person uden flybilletten, alt inklusive bortset fra vandreforsikring.",
  "duration": "8 nætter til en tur på 7 dage",
  "base": "Moshi",
  "season": "De bedste måneder er fra slutningen af juni til oktober og fra slutningen af december til februar, årets to tørre sæsoner.",
@@ -25,7 +25,7 @@
    "title": "Kibo, Mawenzi og Shira: landskabet undervejs",
    "paragraphs": [
     "Kilimanjaro rejser sig til 5.895 m og er verdens største fritstående stratovulkan, bygget op omkring tre vulkanske centre. Kibo, den yngste, bærer det brede topkrater med askehuller og de sidste rester af gletsjerne. Mawenzi er en ældre kegle med skarpe kamme og dybe botner. Ved skyfri daggry kaster den sin skygge over Saddle, den høje slette, der forbinder den med Kibo. Shira, den ældste, er styrtet sammen og har dannet Shira-plateauet, et højt fladt terræn af forvitret lava med vid udsigt, som de vestlige ruter krydser.",
-    "På vej op vandrer du gennem flere klimabælter. I bjergskoven på de lavere skråninger lever blå marekatte og colobusaber. Ovenfor ligger hede og højtliggende moser med kæmpebrandbæger og lobelier, dernæst alpin ørken og den nøgne zone omkring toppen. Lava Tower er en vulkansk prop på den sydlige flanke i den højtliggende hede, og flere ruter går forbi den. Fra kraterkanten ser du tværs over calderaen til Mawenzi og ud over Pangani-bassinet. Isen er svundet kraftigt og ligger nu i enkelte felter nær toppen."
+    "På vej op vandrer du gennem flere klimabælter. I bjergskoven på de lavere skråninger lever blå marekatte og colobusaber. Ovenfor ligger hede og højtliggende moser med kæmpebrandbæger og lobelier, dernæst alpin ørken og den nøgne zone omkring toppen. Lava Tower, en vulkansk prop på den sydlige flanke, står i den højtliggende hede, og flere ruter går forbi klippen. Fra kraterkanten ser du tværs over calderaen til Mawenzi og ud over Pangani-bassinet. Isen er svundet kraftigt og ligger nu i enkelte felter nær toppen."
    ]
   },
   {
@@ -296,7 +296,7 @@
  ],
  "airport": {
   "name": "Kilimanjaro Internationale Lufthavn",
-  "onward": "Fra Kilimanjaro Lufthavn er der 47 km ad landevejen til Moshi, omkring en times kørsel."
+  "onward": "Fra Kilimanjaro-lufthavnen er der 47 km ad landevejen til Moshi, omkring en times kørsel."
  },
  "photos": {
   "kilimanjaro-1": {
