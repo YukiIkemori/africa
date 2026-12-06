@@ -214,16 +214,16 @@
         "officer": "Wie lange Sie tatsächlich bleiben dürfen, entscheidet der Grenzbeamte.",
         "unconfirmed": "Aufenthaltsdauer nicht bestätigt.",
         "zareset": "Aus- und Wiedereinreise ergeben nicht automatisch weitere 90 Tage.",
-        "keins": "Kenias staatliche Reisekrankenversicherung im selben Antrag abschließen; eine eigene Police ersetzt sie nicht.",
+        "keins": "Schließen Sie im selben Antrag Kenias staatliche Reisekrankenversicherung ab; eine eigene Police ersetzt sie nicht.",
         "keus5": "Kenia verkauft US-Bürgern auch eine fünfjährige eTA für mehrere Einreisen für 185 USD (Standard-eTA 30 USD).",
         "keeta": "eTA vor der Reise nötig: 30 USD für eine Einreise.",
-        "tzins": "Vor dem Flug Tansanias Pflichtversicherung für Einreisende abschließen: 44 USD pro Erwachsenem, bei NIC (zuerst Festland) oder ZIC (zuerst Sansibar).",
+        "tzins": "Schließen Sie vor dem Flug Tansanias Pflichtversicherung für Einreisende ab: 44 USD pro Erwachsenem, bei NIC (zuerst Festland) oder ZIC (zuerst Sansibar).",
         "tzus": "US-Bürger brauchen das Visum für mehrere Einreisen für 100 USD, online beantragt; es kann bis zu 12 Monate gelten, doch Sie müssen mindestens alle drei Monate ausreisen.",
-        "tzvoa": "E-Visum 50 USD für eine Einreise; ein Visum für eine Einreise gibt es auch bei Ankunft an den wichtigsten Flughäfen und Häfen, auf dem Landweg aber nur mit E-Visum einreisen.",
+        "tzvoa": "E-Visum 50 USD für eine Einreise; ein Visum für eine Einreise gibt es auch bei Ankunft an den wichtigsten Flughäfen und Häfen, auf dem Landweg reisen Sie aber nur mit E-Visum ein.",
         "naevisa": "Visum bei Ankunft oder E-Visum vor der Reise, NAD 1.600 ab 11 Jahren; mehrere Einreisen, höchstens 90 Tage im Kalenderjahr.",
         "rwfee": "50 USD für die einfache oder 70 USD für die mehrfache Einreise (90 Tage), zahlbar am Flughafen oder online über Irembo.",
-        "rwfree": "Gebührenfrei: Ruanda erlässt sie Bürgern des Commonwealth.",
-        "muform": "Vor dem Einsteigen das kostenlose All in One Travel Form online ausfüllen."
+        "rwfree": "Gebührenfrei: Ruanda erlässt Bürgern des Commonwealth die Gebühr.",
+        "muform": "Füllen Sie vor dem Einsteigen das kostenlose All in One Travel Form online aus."
       }
     },
     "fr": {
@@ -253,7 +253,7 @@
         "keeta": "eTA obligatoire avant le voyage : 30 USD pour une entrée.",
         "tzins": "Souscrivez avant le vol l’assurance obligatoire de la Tanzanie : 44 USD par adulte, auprès de NIC (d’abord le continent) ou de ZIC (d’abord Zanzibar).",
         "tzus": "Les citoyens américains ont besoin du visa à entrées multiples à 100 USD, demandé en ligne ; il peut valoir jusqu’à 12 mois, mais il faut sortir du pays au moins tous les trois mois.",
-        "tzvoa": "E-visa à 50 USD pour une entrée ; un visa à entrée unique est aussi vendu à l’arrivée dans les principaux aéroports et ports, mais par la route, ayez un e-visa.",
+        "tzvoa": "E-visa à 50 USD pour une entrée ; un visa à entrée unique est aussi vendu à l’arrivée dans les principaux aéroports et ports, mais si vous arrivez par la route, munissez-vous d’un e-visa.",
         "naevisa": "Visa à l’arrivée ou e-visa avant le départ, 1 600 NAD dès 11 ans ; plusieurs entrées, jusqu’à 90 jours par année civile.",
         "rwfee": "50 USD pour une entrée unique ou 70 USD pour des entrées multiples (90 jours), à payer à l’aéroport ou en ligne sur Irembo.",
         "rwfree": "Gratuit : le Rwanda exonère les citoyens du Commonwealth.",
@@ -287,11 +287,11 @@
         "keeta": "eTA obligatoria antes del viaje: 30 USD por una entrada.",
         "tzins": "Antes del vuelo, compra el seguro obligatorio de Tanzania: 44 USD por adulto, a NIC (primero el continente) o a ZIC (primero Zanzíbar).",
         "tzus": "Los ciudadanos estadounidenses necesitan el visado de entradas múltiples de 100 USD, solicitado en línea; puede valer hasta 12 meses, pero hay que salir del país al menos cada tres meses.",
-        "tzvoa": "Visado electrónico de 50 USD por una entrada; también se vende un visado de entrada única a la llegada en los principales aeropuertos y puertos, pero por carretera lleva el visado electrónico.",
+        "tzvoa": "Visado electrónico de 50 USD por una entrada; también se vende un visado de entrada única a la llegada en los principales aeropuertos y puertos, pero si llegas por carretera, lleva ya el visado electrónico.",
         "naevisa": "Visado a la llegada o visado electrónico antes del viaje, 1.600 NAD desde los 11 años; varias entradas, hasta 90 días por año natural.",
         "rwfee": "50 USD por una entrada única o 70 USD por entradas múltiples (90 días), en el aeropuerto o en línea en Irembo.",
         "rwfree": "Gratuito: Ruanda exime de la tasa a los ciudadanos de la Commonwealth.",
-        "muform": "Rellene en línea el formulario gratuito All in One Travel Form antes de embarcar."
+        "muform": "Rellena en línea el formulario gratuito All in One Travel Form antes de embarcar."
       }
     },
     "it": {
@@ -320,7 +320,7 @@
         "keus5": "Il Kenya offre ai cittadini statunitensi anche un’eTA a ingressi multipli di cinque anni a 185 USD (eTA standard 30 USD).",
         "keeta": "eTA obbligatoria prima del viaggio: 30 USD per un ingresso.",
         "tzins": "Prima del volo acquistate l’assicurazione obbligatoria della Tanzania: 44 USD per adulto, da NIC (prima il continente) o ZIC (prima Zanzibar).",
-        "tzus": "I cittadini statunitensi richiedono il visto a ingressi multipli da 100 USD, da chiedere online; può valere fino a 12 mesi, ma bisogna lasciare il paese almeno ogni tre mesi.",
+        "tzus": "I cittadini statunitensi hanno bisogno del visto a ingressi multipli da 100 USD, da chiedere online; può valere fino a 12 mesi, ma bisogna lasciare il paese almeno ogni tre mesi.",
         "tzvoa": "Visto elettronico da 50 USD per un ingresso; un visto a ingresso singolo si compra anche all’arrivo nei principali aeroporti e porti, ma via terra serve il visto elettronico.",
         "naevisa": "Visto all’arrivo o e-visa prima della partenza, 1.600 NAD dagli 11 anni; più ingressi, fino a 90 giorni per anno solare.",
         "rwfee": "50 USD per un ingresso singolo o 70 USD per ingressi multipli (90 giorni), da pagare in aeroporto o online su Irembo.",
@@ -350,12 +350,12 @@
         "officer": "De grensambtenaar beslist hoe lang je verblijf werkelijk mag duren.",
         "unconfirmed": "Duur van het verblijf niet bevestigd.",
         "zareset": "Uitreizen en terugkomen geeft niet automatisch opnieuw 90 dagen.",
-        "keins": "Koop in dezelfde aanvraag de Keniaanse overheidsreisverzekering voor medische kosten; uw eigen polis vervangt die niet.",
+        "keins": "Koop in dezelfde aanvraag de Keniaanse overheidsreisverzekering voor medische kosten; je eigen polis vervangt die niet.",
         "keus5": "Kenia verkoopt Amerikaanse staatsburgers ook een vijfjarige eTA voor meerdere binnenkomsten voor USD 185 (standaard-eTA USD 30).",
         "keeta": "eTA verplicht vóór vertrek: USD 30 voor één binnenkomst.",
         "tzins": "Koop vóór de vlucht de verplichte Tanzaniaanse verzekering voor bezoekers: USD 44 per volwassene, bij NIC (eerst het vasteland) of ZIC (eerst Zanzibar).",
-        "tzus": "Amerikaanse staatsburgers hebben het visum voor meerdere binnenkomsten van USD 100 nodig, online aangevraagd; het kan tot 12 maanden gelden, maar u moet het land minstens elke drie maanden verlaten.",
-        "tzvoa": "E-visum USD 50 voor één binnenkomst; een visum voor één binnenkomst is ook bij aankomst te koop op de belangrijkste luchthavens en in de havens, maar over land reist u met een e-visum.",
+        "tzus": "Amerikaanse staatsburgers hebben het visum voor meerdere binnenkomsten van USD 100 nodig, online aangevraagd; het kan tot 12 maanden gelden, maar je moet het land minstens elke drie maanden verlaten.",
+        "tzvoa": "E-visum USD 50 voor één binnenkomst; een visum voor één binnenkomst is ook bij aankomst te koop op de belangrijkste luchthavens en in de havens, maar over land reis je met een e-visum.",
         "naevisa": "Visum bij aankomst of e-visum vóór de reis, NAD 1.600 vanaf 11 jaar; meerdere binnenkomsten, maximaal 90 dagen per kalenderjaar.",
         "rwfee": "USD 50 voor een enkele of USD 70 voor meervoudige binnenkomst (90 dagen), te betalen op de luchthaven of online via Irembo.",
         "rwfree": "Kosteloos: Rwanda scheldt de kosten kwijt voor burgers van het Gemenebest.",
@@ -388,7 +388,7 @@
         "keus5": "Kenia sprzedaje obywatelom USA także pięcioletnią eTA wielokrotnego wjazdu za 185 USD (standardowa eTA 30 USD).",
         "keeta": "eTA wymagana przed podróżą: 30 USD za jeden wjazd.",
         "tzins": "Przed lotem kup obowiązkowe ubezpieczenie Tanzanii: 44 USD za osobę dorosłą, w NIC (najpierw kontynent) lub ZIC (najpierw Zanzibar).",
-        "tzus": "Obywatele USA potrzebują wizy wielokrotnego wjazdu za 100 USD, składanej online; może być ważna do 12 miesięcy, ale co najmniej co trzy miesiące trzeba opuścić kraj.",
+        "tzus": "Obywatele USA potrzebują wizy wielokrotnego wjazdu za 100 USD, o którą wnioskuje się online; może być ważna do 12 miesięcy, ale co najmniej co trzy miesiące trzeba opuścić kraj.",
         "tzvoa": "E-wiza 50 USD na jeden wjazd; wizę jednokrotną można też kupić po przylocie na głównych lotniskach i w portach, ale drogą lądową wjeżdżaj z e-wizą.",
         "naevisa": "Wiza po przylocie lub e-wiza przed podróżą, 1 600 NAD od 11 lat; wielokrotny wjazd, maksymalnie 90 dni w roku kalendarzowym.",
         "rwfee": "50 USD za wjazd jednokrotny lub 70 USD za wielokrotny (90 dni), płatne na lotnisku albo online przez Irembo.",
@@ -494,7 +494,7 @@
         "tzvoa": "E-visum 50 USD for én indrejse; visum til én indrejse sælges også ved ankomsten i de største lufthavne og havne, men ad landevejen skal du have e-visum.",
         "naevisa": "Visum ved ankomst eller e-visum før rejsen, 1.600 NAD fra 11 år; flere indrejser, højst 90 dage pr. kalenderår.",
         "rwfee": "50 USD for én indrejse eller 70 USD for flere indrejser (90 dage), betales i lufthavnen eller online via Irembo.",
-        "rwfree": "Gebyrfrit: Rwanda fritager borgere i Commonwealth.",
+        "rwfree": "Gebyrfrit: Rwanda fritager borgere i Commonwealth for gebyret.",
         "muform": "Udfyld den gratis All in One Travel Form online, inden du går om bord."
       }
     },
@@ -528,7 +528,7 @@
         "tzvoa": "E-visum 50 USD for én innreise; visum for én innreise selges også ved ankomst på de største flyplassene og havnene, men kommer du landeveien, må du ha e-visum.",
         "naevisa": "Visum ved ankomst eller e-visum før reisen, NAD 1 600 fra 11 år; flere innreiser, høyst 90 dager per kalenderår.",
         "rwfee": "50 USD for én innreise eller 70 USD for flere innreiser (90 dager), betales på flyplassen eller på nett via Irembo.",
-        "rwfree": "Gebyrfritt: Rwanda fritar borgere i Samveldet.",
+        "rwfree": "Gebyrfritt: Rwanda fritar borgere i Samveldet fra gebyret.",
         "muform": "Fyll ut det gratis All in One Travel Form på nett før du går om bord."
       }
     },
@@ -626,7 +626,7 @@
         "keus5": "Kenya az amerikai állampolgároknak ötéves, többszöri belépésre szóló eTA-t is kínál 185 USD-ért (normál eTA: 30 USD).",
         "keeta": "Utazás előtt eTA szükséges: egy belépésre 30 USD.",
         "tzins": "Indulás előtt kösse meg Tanzánia kötelező beutazási biztosítását: felnőttenként 44 USD, a NIC-nél (előbb szárazföld) vagy a ZIC-nél (előbb Zanzibár).",
-        "tzus": "Az amerikai állampolgároknak a 100 USD-s, többszöri belépésre szóló vízum kell, online igényelve; legfeljebb 12 hónapig érvényes, de legalább háromhavonta el kell hagyni az országot.",
+        "tzus": "Az amerikai állampolgároknak a 100 USD-s, többszöri belépésre szóló vízum kell, online igényelve; legfeljebb 12 hónapig lehet érvényes, de legalább háromhavonta el kell hagyni az országot.",
         "tzvoa": "E-vízum egy belépésre 50 USD; egyszeri belépésre szóló vízumot a fő repülőtereken és kikötőkben érkezéskor is árulnak, de közúton e-vízummal érkezzen.",
         "naevisa": "Érkezéskor kiadott vízum vagy utazás előtti e-vízum, 11 éves kortól 1 600 NAD; többszöri belépés, naptári évenként legfeljebb 90 nap.",
         "rwfee": "50 USD egyszeri vagy 70 USD többszöri belépésre (90 nap), a repülőtéren vagy online az Irembón fizetve.",
@@ -661,10 +661,10 @@
         "keeta": "eTA obligatorie înainte de călătorie: 30 USD pentru o intrare.",
         "tzins": "Înainte de zbor cumpărați asigurarea obligatorie a Tanzaniei: 44 USD de adult, de la NIC (întâi continentul) sau ZIC (întâi Zanzibarul).",
         "tzus": "Cetățenii americani au nevoie de viza cu intrări multiple de 100 USD, solicitată online; poate fi valabilă până la 12 luni, dar trebuie să părăsiți țara cel puțin o dată la trei luni.",
-        "tzvoa": "Viză electronică de 50 USD pentru o intrare; o viză cu o singură intrare se vinde și la sosire în principalele aeroporturi și porturi, dar pe drum veniți cu viză electronică.",
+        "tzvoa": "Viză electronică de 50 USD pentru o intrare; o viză cu o singură intrare se vinde și la sosire în principalele aeroporturi și porturi, dar dacă intrați pe cale terestră, aveți nevoie de viză electronică.",
         "naevisa": "Viză la sosire sau viză electronică înainte de călătorie, 1 600 NAD de la 11 ani; mai multe intrări, până la 90 de zile pe an calendaristic.",
         "rwfee": "50 USD pentru o singură intrare sau 70 USD pentru intrări multiple (90 de zile), plătiți la aeroport sau online pe Irembo.",
-        "rwfree": "Fără taxă: Rwanda o elimină pentru cetățenii Commonwealthului.",
+        "rwfree": "Fără taxă: Rwanda îi scutește de taxă pe cetățenii Commonwealthului.",
         "muform": "Completați online formularul gratuit All in One Travel Form înainte de îmbarcare."
       }
     }
