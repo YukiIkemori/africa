@@ -8,7 +8,7 @@
  "description": "Yövy Belle Maren pitkän rannan äärellä, lähde Île aux Cerfsille Pointe Mauricesta tai Trou d’Eau Doucesta ja käy GRSE-putouksella, Bras d’Eaussa ja Flacqin torilla.",
  "searchIntent": "Suunnittele oleskelu Belle Maressa ja veneretki Île aux Cerfsille Pointe Mauricesta tai Trou d’Eau Doucesta. Lisää ohjelmaan GRSE-putous, Bras d’Eaun kansallispuisto ja Centre de Flacqin tori.",
  "intro": "Belle Maressa on noin kymmenen kilometriä valkoista hiekkarantaa itärannikolla, kasuariinapuiden varjoa, hieman taempana lomakeskuksia ja riutan sisäpuolella tyyni laguuni. Muutama kilometri etelään veneet lähtevät Pointe Mauricesta ja Trou d’Eau Doucen kalastajakylästä Île aux Cerfsille, laguunisaarelle, joka on itärannikon retkien pääkohteita.",
- "answer": "Varaa kolme yötä Belle Maressa ja varaa veneretki ensin. Saaren oma päiväpaketti lähtee Pointe Mauricesta 10 km Belle Maresta etelään. Varaa etukäteen. Paketti maksaa MUR 1 950 aikuiselta arkena ja MUR 1 350 viikonloppuisin, vene ja lounas mukaan lukien. Halvin ylitys on Storm Boatsin yhteispikavene Trou d’Eau Doucen kylästä 7,5 km:n päästä. Meno-paluu maksaa EUR 20 tai verkosta varattuna EUR 18. Saavu maanantaina, jotta sisämaan päivä osuu keskiviikoksi. Silloin Centre de Flacqin torin kaikki kojut ovat avoinna, ja siellä järjestetään katuruokaretki. Lentoasemalle on 48 km eli tunnista puoleentoista tuntiin. Virallinen hinta on MUR 3 500 autolta. Kolmen yön kokonaiskulut kahdelta ovat noin MUR 39 800 majatalossa tai noin MUR 68 800 kolmen tähden rantalomakeskuksessa.",
+ "answer": "Varaa kolme yötä Belle Maressa ja varaa veneretki ensin. Saaren oma päiväpaketti lähtee Pointe Mauricesta 10 km Belle Maresta etelään. Paketti on varattava etukäteen, ja se maksaa MUR 1 950 aikuiselta arkena ja MUR 1 350 viikonloppuisin, vene ja lounas mukaan lukien. Halvin ylitys on Storm Boatsin yhteispikavene Trou d’Eau Doucen kylästä 7,5 km:n päästä. Meno-paluu maksaa EUR 20 tai verkosta varattuna EUR 18. Saavu maanantaina, jotta sisämaan päivä osuu keskiviikoksi. Silloin Centre de Flacqin torin kaikki kojut ovat avoinna, ja siellä järjestetään katuruokaretki. Lentoasemalle on 48 km eli tunnista puoleentoista tuntiin. Virallinen hinta on MUR 3 500 autolta. Kolmen yön kokonaiskulut kahdelta ovat noin MUR 39 800 majatalossa tai noin MUR 68 800 kolmen tähden rantalomakeskuksessa.",
  "duration": "3 yötä",
  "base": "Belle Mare Coastal Roadilla",
  "season": "Syys- ja lokakuu ovat itärannikon kuivimmat kuukaudet.",
@@ -103,7 +103,7 @@
   },
   {
    "q": "Paljonko päivä Île aux Cerfsillä maksaa?",
-   "a": "Halvin tapa on Storm Boatsin yhteispikavene Trou d’Eau Doucen kylästä: EUR 18 meno-paluu verkosta varattuna tai EUR 40,50 vesiputouksen ja grillilounaan kanssa. Pointe Mauricesta lähteviin saaren omiin päiväpaketteihin sisältyvät vene ja lounas, ja ne maksavat MUR 1 950 aikuiselta arkipäivinä tai MUR 1 350 viikonloppuisin. Varaa etukäteen."
+   "a": "Halvin tapa on Storm Boatsin yhteispikavene Trou d’Eau Doucen kylästä: EUR 18 meno-paluu verkosta varattuna tai EUR 40,50 vesiputouksen ja grillilounaan kanssa. Pointe Mauricesta lähteviin saaren omiin päiväpaketteihin sisältyvät vene ja lounas, ja ne maksavat MUR 1 950 aikuiselta arkipäivinä tai MUR 1 350 viikonloppuisin. Paketit on varattava etukäteen."
   },
   {
    "q": "Milloin viimeinen paluuvene lähtee Île aux Cerfsiltä?",
