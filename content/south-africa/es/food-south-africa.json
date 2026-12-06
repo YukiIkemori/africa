@@ -5,7 +5,7 @@
  "name": "Cocina sudafricana",
  "province": "Sudáfrica",
  "title": "Cocina sudafricana: braai, bobotie malayo del Cabo, bunny chow y vino",
- "description": "Braai, gacela saltarina y avestruz, bobotie malayo del Cabo, pescado y ostras del Cabo, bunny chow y kota, precios de las comidas y vinos del Cabo que probar.",
+ "description": "Braai, springbok y avestruz, bobotie malayo del Cabo, pescado y ostras del Cabo, bunny chow y kota, precios de las comidas y vinos del Cabo que probar.",
  "searchIntent": "Conoce la cocina sudafricana antes del viaje: braai, carne de caza, platos malayos del Cabo, pescado y marisco del Cabo, bunny chow y otra comida callejera, precios de los platos, rooibos y vinos que probar.",
  "intro": "Para conocer la cocina sudafricana, lo mejor es empezar por unas cuantas mesas. En un braai, la carne va al fuego y todo el mundo se reúne alrededor. En Bo-Kaap, en Ciudad del Cabo, la cocina malaya del Cabo convierte las especias, la fruta seca y la cocción lenta en bobotie y bredie. En la costa, el snoek, la merluza y las ostras llegan directamente de los barcos, y en Durban el curry se sirve dentro de un pan ahuecado. Añade biltong para el camino, malva pudding de postre y una copa de pinotage o chenin blanc y tendrás casi todo lo que llegará a tu plato en un primer viaje.",
  "answer": "Prueba la cocina malaya del Cabo en Bo-Kaap, pescado con patatas fritas en un puerto del Cabo, un bunny chow en Durban y boerewors a la parrilla. Cata pinotage o chenin blanc en las tierras del vino. Reserva primero en Bo-Kaap Kombuis, en Ciudad del Cabo, porque el restaurante pide reserva. Allí, el bobotie cuesta 195 ZAR. Un almuerzo normal sentado en Ciudad del Cabo va de unos 110 ZAR en la gama económica a unos 280 ZAR en la alta. Un cuarto de bunny de carnero en Kebabish, Durban, cuesta 135 ZAR, y la cata guiada en Spier, cerca de Stellenbosch, cuesta 105 ZAR por persona.",
@@ -29,10 +29,10 @@
    ]
   },
   {
-   "title": "Gacela saltarina, avestruz y cordero del Karoo",
+   "title": "Springbok, avestruz y cordero del Karoo",
    "paragraphs": [
-    "Los asadores y los restaurantes de las fincas hacen a la parrilla tanto carne de caza como de ternera. Vale la pena incluir una cena con carne de caza en un primer viaje. The Hussar Grill, en Hermanus, ofrece un solomillo de avestruz de 250 g y un filete de caza de 250 g, cuyo corte depende de la caza del día, a 260 ZAR cada uno. Entre los entrantes hay carpaccio curado de gacela saltarina por 136 ZAR. En Stellenbosch, Oude Werf sirve un filete de gacela saltarina a la parrilla con remolacha especiada por 240 ZAR.",
-    "En Johannesburgo, para cenar carne de caza y cordero sentado a la mesa, ve a The Butcher Shop & Grill en Nelson Mandela Square, Sandton, donde puedes elegir el corte en el mostrador de la carnicería. El solomillo de avestruz cuesta 270 ZAR, la carne de caza del día cuesta 280 ZAR y el carpaccio de gacela saltarina o kudú sale por 150 ZAR. Entre sus platos de cordero figuran el curry de cordero con una base de curry malayo del Cabo (335 ZAR) y las izimbambo zemvu, costillas de cordero saladas a la parrilla (480 ZAR).",
+    "Los asadores y los restaurantes de las fincas hacen a la parrilla tanto carne de caza como de ternera. Vale la pena incluir una cena con carne de caza en un primer viaje. The Hussar Grill, en Hermanus, ofrece un solomillo de avestruz de 250 g y un filete de caza de 250 g, cuyo corte depende de la caza del día, a 260 ZAR cada uno. Entre los entrantes hay carpaccio curado de springbok por 136 ZAR. En Stellenbosch, Oude Werf sirve un filete de springbok a la parrilla con remolacha especiada por 240 ZAR.",
+    "En Johannesburgo, para cenar carne de caza y cordero sentado a la mesa, ve a The Butcher Shop & Grill en Nelson Mandela Square, Sandton, donde puedes elegir el corte en el mostrador de la carnicería. El solomillo de avestruz cuesta 270 ZAR, la carne de caza del día cuesta 280 ZAR y el carpaccio de springbok o kudú sale por 150 ZAR. Entre sus platos de cordero figuran el curry de cordero con una base de curry malayo del Cabo (335 ZAR) y las izimbambo zemvu, costillas de cordero saladas a la parrilla (480 ZAR).",
     "Las cartas identifican por su origen al cordero del Karoo, de la meseta seca del interior. Además del cordero asado al espetón de Spier, The Fat Fish, en Plettenberg Bay, prepara un bredie de cordero del Karoo aromático y picante, con arroz al comino y sambals (265 ZAR)."
    ]
   },
@@ -90,7 +90,7 @@
    "a": "Un plato malayo del Cabo de carne picada especiada con pasas, horneada bajo una crema de huevo y servida con arroz. Bo-Kaap Kombuis, en Ciudad del Cabo, lo tiene por 195 ZAR."
   },
   {
-   "q": "¿Dónde puedes probar gacela saltarina o avestruz?",
+   "q": "¿Dónde puedes probar springbok o avestruz?",
    "a": "En un asador. The Hussar Grill, en Hermanus, tiene solomillo de avestruz y filete de caza por 260 ZAR cada uno. The Butcher Shop & Grill, en Nelson Mandela Square, Sandton, tiene solomillo de avestruz por 270 ZAR."
   },
   {
@@ -242,7 +242,7 @@
   },
   {
    "label": "Oude Werf, Stellenbosch: carta en Dineplan",
-   "supports": "Bocadillos a 95 R, hamburguesas a 140 R y platos principales de hasta 265 R. Filete de gacela saltarina a la parrilla con remolacha especiada, polenta frita y ensalada de cebolla del Cabo a 240 R. Potjie de cuello de avestruz con bredie de tomate a 235 R (carta actualizada por el local el 14 de mayo de 2024)."
+   "supports": "Bocadillos a 95 R, hamburguesas a 140 R y platos principales de hasta 265 R. Filete de springbok a la parrilla con remolacha especiada, polenta frita y ensalada de cebolla del Cabo a 240 R. Potjie de cuello de avestruz con bredie de tomate a 235 R (carta actualizada por el local el 14 de mayo de 2024)."
   },
   {
    "label": "Post & Pepper, Stellenbosch: carta en Dineplan",
@@ -286,7 +286,7 @@
   },
   {
    "label": "Hussar Grill, Hermanus: carta en Dineplan",
-   "supports": "Carta actualizada por el local el 19 de enero de 2026. Ensalada de pollo cajún y maíz a 124 ZAR. Hamburguesa Hussar desde 155 ZAR. Carpaccio curado de lomo de gacela saltarina a 136 ZAR. Filete de caza de 250 g (el corte de hoy depende de la caza) a 260 ZAR. Solomillo de avestruz a la parrilla de 250 g por 260 ZAR. Boerewors tradicional a la llama por 85 ZAR."
+   "supports": "Carta actualizada por el local el 19 de enero de 2026. Ensalada de pollo cajún y maíz a 124 ZAR. Hamburguesa Hussar desde 155 ZAR. Carpaccio curado de lomo de springbok a 136 ZAR. Filete de caza de 250 g (el corte de hoy depende de la caza) a 260 ZAR. Solomillo de avestruz a la parrilla de 250 g por 260 ZAR. Boerewors tradicional a la llama por 85 ZAR."
   },
   {
    "label": "The Marine Hotel, Hermanus: carta en Dineplan",
@@ -330,11 +330,11 @@
   },
   {
    "label": "The Butcher Shop & Grill, Sandton: carta",
-   "supports": "Asador y carnicería en Nelson Mandela Square, Sandton, desde 1994. Puedes elegir el corte en el mostrador. La carta incluye carpaccio de gacela saltarina o kudú, izimbambo zemvu, curry de cordero con una base de curry malayo del Cabo, solomillo de avestruz y carne de caza del día. Los precios son orientativos e incluyen el IVA."
+   "supports": "Asador y carnicería en Nelson Mandela Square, Sandton, desde 1994. Puedes elegir el corte en el mostrador. La carta incluye carpaccio de springbok o kudú, izimbambo zemvu, curry de cordero con una base de curry malayo del Cabo, solomillo de avestruz y carne de caza del día. Los precios son orientativos e incluyen el IVA."
   },
   {
    "label": "The Butcher Shop & Grill, carta imprimible (PDF, junio de 2025)",
-   "supports": "Carpaccio de caza (lomo de gacela saltarina o kudú) a 150 R. Curry de cordero con hueso en una base de curry malayo del Cabo a 335 R. Izimbambo zemvu, plato sudafricano tradicional de costillas saladas de cordero a la parrilla, a 480 R. Solomillo de avestruz a 270 R y carne de caza del día a 280 R."
+   "supports": "Carpaccio de caza (lomo de springbok o kudú) a 150 R. Curry de cordero con hueso en una base de curry malayo del Cabo a 335 R. Izimbambo zemvu, plato sudafricano tradicional de costillas saladas de cordero a la parrilla, a 480 R. Solomillo de avestruz a 270 R y carne de caza del día a 280 R."
   },
   {
    "label": "The Fat Fish, Plettenberg Bay: carta de Plett, invierno de 2026",
