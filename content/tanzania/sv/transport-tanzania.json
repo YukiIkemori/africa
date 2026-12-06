@@ -5,7 +5,7 @@
  "name": "Så reser du runt i Tanzania",
  "province": "Tanzania",
  "title": "Res runt i Tanzania: flyg, färjan till Zanzibar och vägarna på safari",
- "description": "Välj rätt flygplats, jämför flyget och snabbfärjan till Zanzibar och läs vad det innebär att resa på väg eller med ett lätt flygplan till Serengeti.",
+ "description": "Välj rätt flygplats, jämför flyget och snabbfärjan till Zanzibar och läs vad det innebär att resa landvägen eller med ett lätt flygplan till Serengeti.",
  "searchIntent": "Välj mellan inrikesflyg i Tanzania, färjan från Dar es Salaam till Zanzibar och biltransfer på väg till safariparkerna, och se vilken flygplats du ska använda.",
  "intro": "En resa i Tanzania bygger vanligtvis på tre val: vilken flygplats du landar på, hur du tar dig till parkerna och hur du fortsätter till Zanzibar. För varje etapp finns ett billigare och ett snabbare alternativ. De små planen har dessutom en bagageregel som lätt överraskar resenärer.",
  "answer": "Flyg till Kilimanjaro (JRO), ungefär 56 km på väg från Arusha, och låt safariarrangören köra dig runt i en fyrhjulsdriven bil (4x4). Boka flyget till Zanzibar så snart sista safaridagen är bestämd. Direktflyget från Arusha tar 1 timme och 15 minuter. Fram till den 28 februari 2027 publicerar Flightlink bara sitt tur- och returpris, USD 319 per person, så ha det som budget för en enkelresa i februari. Från mars 2027 kostar en enkelbiljett från USD 175. Snabbfärjan kostar USD 35 enkel väg i billigaste klassen och passar bara om resan redan går via Dar es Salaam. Packa i en mjuk väska om du ska flyga in i någon av parkerna.",
@@ -53,7 +53,7 @@
    ]
   },
   {
-   "title": "Flyg in till parkerna",
+   "title": "Med flyg till parkerna",
    "paragraphs": [
     "Ett flyg ersätter en hel dag på vägen mellan Arusha och Serengeti, och det är det vanliga sättet att avsluta en safari på Zanzibar. Från luften ser du Riftdalens brant och det gröna höglandet runt kratern övergå i Serengetis öppna slätter. Seronera, den mest trafikerade landningsbanan, ligger mitt i parken. Kogatende i norr är utgångspunkten för att se hjordarna korsa Marafloden. Ndutu ligger i Ngorongoros naturskyddsområde och inte i nationalparken, så det är naturskyddsområdets avgift som gäller. Hjordarna håller till på de kortgräsbevuxna slätterna i söder runt Ndutu från ungefär december till mars, med flest kalvfödslar i februari. Landningsbanan vid Manyarasjön betjänar också Ngorongoro. Vår [Serengetiguide](tanzania/serengeti) visar vilka månader och därmed vilken landningsbana som passar varje område.",
     "I Flightlinks nuvarande tidtabell går direktflygen från Arusha till Seronera kl. 07:00, 10:00 och 13:00 och landar en timme senare. Tillbaka från Seronera går flygen kl. 08:30, 11:30 och 14:30, också på en timme. Det korta flyget från Arusha till landningsbanan vid Manyarasjön, som också betjänar Ngorongoro, tar 25 minuter. Det avgår kl. 07:00, 10:30 och 14:00 och går tillbaka kl. 13:00 och 16:30. Flygen till övriga landningsbanor i och runt Serengeti, bland andra Kogatende och Ndutu, lämnar Arusha kl. 07:00, 10:00 och 14:00 med ett stopp längs vägen. Ankomsttiden beror på landningsbanan och anges vid bokning. Om du avslutar resan på Zanzibar går flygen dit från Seronera via Arusha kl. 08:30, 11:30 och 14:30 och landar kl. 11:15, 14:15 och 18:15.",
@@ -113,11 +113,11 @@
   },
   {
    "q": "Kan jag ta tåget till Serengeti eller Zanzibar?",
-   "a": "Nej. SGR-tåget går inåt landet från Dar es Salaam via Morogoro till Dodoma och går varken till de norra parkerna eller till Zanzibar. Ta flyget eller åk på väg för båda resmålen."
+   "a": "Nej. SGR-tåget går inåt landet från Dar es Salaam via Morogoro till Dodoma och når varken de norra parkerna eller Zanzibar. Dit tar du dig med flyg eller landvägen."
   },
   {
    "q": "Hur lång tid tar det att åka från Arusha till Serengeti?",
-   "a": "På väg är det cirka 306 km till Seronera, en hel dag med djurskådning. Flightlinks direktflyg tar en timme och avgår från Arusha kl. 07:00, 10:00 och 13:00."
+   "a": "Landvägen är det cirka 306 km till Seronera, en hel dag med djurskådning. Flightlinks direktflyg tar en timme och avgår från Arusha kl. 07:00, 10:00 och 13:00."
   }
  ],
  "food": [],
