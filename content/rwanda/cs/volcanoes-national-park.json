@@ -11,7 +11,7 @@
  "answer": "Rezervujte si **tři noci** v Kinigi u kanceláře parku nebo ve městě Musanze, vzdáleném 13 km. Jeden den věnujte gorilám, další kočkodanům zlatým nebo pěší výpravě k hrobu Dian Fosseyové a jeden si nechte jako rezervu na déšť. Nejdřív si kupte povolení na gorily za **1 500 USD na osobu** u Rwanda Development Board (RDB) nebo licencované kanceláře. Pak rezervujte další výpravu. Kočkodani zlatí stojí **100 USD**, túra k hrobu Fosseyové **75 USD**. Výpravy za gorilami začínají instruktáží v 07.00 v Kinigi a sraz v 07.00 mají i ostatní aktivity parku. Přijeďte tedy předchozí odpoledne.",
  "duration": "3 noci (2 jen na gorily)",
  "base": "Kinigi u kanceláře parku pro lodge a nejčasnější start, město Musanze ve vzdálenosti 13 km pro levnější hotely, restaurace a autobus",
- "season": "Nejsušší období je v Musanze od června do srpna a nejvíc prší v dubnu (průměry WMO za roky 1961–1990). Od listopadu do května stojí povolení na gorily 1 050 USD se dvěma zaplacenými nocemi v Akageře, v Nyungwe nebo v obou parcích (nebo jednou v každém o po sobě jdoucích nocích) a jednou placenou aktivitou na místě.",
+ "season": "Nejsušší období je v Musanze od června do srpna a nejvíc prší v dubnu (průměry WMO za roky 1961–1990). Od listopadu do května stojí povolení na gorily 1 050 USD se dvěma zaplacenými nocemi v Akageře, v Nyungwe nebo v obou parcích (nebo jednou nocí v každém parku po sobě) a jednou placenou aktivitou na místě.",
  "stayText": "Přespěte u parku, abyste v Kinigi stihli začátek v 07.00. Lodge v oblasti {places} mají většinu jídel v ceně. Hotely ve městě jsou levnější a každé ráno vás čeká krátká jízda.",
  "keywords": [
   "Národní park sopek",
@@ -80,7 +80,7 @@
   {
    "title": "Kde přespat: lodge v Kinigi nebo město Musanze",
    "paragraphs": [
-    "V **Kinigi** jste pár minut od instruktáže v 07.00 a sopky máte před oknem. Lodge kolem Kinigi uvádějí ceny v amerických dolarech, obvykle včetně jídla. Níže jsou ceny z tabulek cestovní kanceláře African Spice Safaris. Mountain Gorilla View Lodge u úpatí Sabyinyo, asi 6 km neboli 10 minut od kanceláře parku, stojí v letech 2026–2027 asi 350 USD za noc pro dvě osoby s plnou penzí a DPH. Amakoro Songa Lodge s osmi chatami ve vesnici u Kinigi stojí podle ceníku African Spice Safaris pro rok 2026 pro dvě osoby s plnou penzí a nápoji podniku 1 850 USD do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027. Tabulka končí 5. ledna 2027. V roce 2026 lodge účtovala 1 850 USD od 16. února do 31. května a od 1. listopadu do 14. prosince a 2 420 USD v ostatních měsících.",
+    "V **Kinigi** jste pár minut od instruktáže v 07.00 a sopky máte před oknem. Lodge kolem Kinigi uvádějí ceny v amerických dolarech, obvykle včetně jídla. Níže jsou ceny z tabulek cestovní kanceláře African Spice Safaris. Mountain Gorilla View Lodge u úpatí Sabyinyo, asi 6 km neboli 10 minut od kanceláře parku, stojí v letech 2026–2027 asi 350 USD za noc pro dvě osoby s plnou penzí a DPH. Amakoro Songa Lodge s osmi chatami ve vesnici u Kinigi stojí podle ceníku African Spice Safaris pro rok 2026 pro dvě osoby s plnou penzí a vybranými nápoji 1 850 USD do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027. Tabulka končí 5. ledna 2027. V roce 2026 lodge účtovala 1 850 USD od 16. února do 31. května a od 1. listopadu do 14. prosince a 2 420 USD v ostatních měsících.",
     "**Město Musanze**, 13 km od kanceláře parku v nadmořské výšce 1 850 metrů, má restaurace, bankomaty, trh a autobusové nádraží. Tříhvězdičkový La Palme Hotel uvádí standardní dvoulůžkový pokoj za 90 USD (web hotelu, prosinec 2026). Na instruktáž musíte vyrazit z města nejpozději kolem 06.30 a večery strávíte ve městě místo v horách. Five Volcanoes Boutique Hotel leží mezi oběma možnostmi, na silnici z Musanze do Kinigi. Noc pro dva s plnou penzí stojí asi 850 USD v hlavní sezoně (1. ledna až 28. února, 1. června až 30. září, 16. až 31. prosince) a 600 USD mimo hlavní sezonu (1. března až 31. května, 1. října až 15. prosince) podle ceníku African Spice Safaris na rok 2026, který končí 31. prosince 2026. Náš [průvodce Musanze](rwanda/musanze) popisuje město, jeho jeskyně i jezera a [průvodce ubytováním](rwanda/where-to-stay-rwanda) porovnává výchozí místa ve Rwandě.",
     "Lodge si rezervujte jen tehdy, když už máte povolení potvrzené. Chcete-li využít slevu od listopadu do května, nejprve si zarezervujte a zaplaťte noci v Akageře nebo Nyungwe a jednu aktivitu v parku. Formulář RDB pro nákup zlevněného povolení vyžaduje doklad o zaplacení hotelu."
    ]
@@ -169,8 +169,8 @@
      "rate": "Přibližně 350 USD za noc pro dvě osoby s plnou penzí a 18% DPH (ceník African Spice Safaris, 2026–2027)"
     },
     {
-     "note": "Osm chat na pozemku o sedmi akrech mimo Kinigi, s výhledem na Muhaburu, Gahingu a Sabyinyo. Plná penze s nápoji podniku.",
-     "rate": "1 850 USD pro dvě osoby s plnou penzí a nápoji podniku do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027 (ceník African Spice Safaris pro rok 2026, který tímto dnem končí)"
+     "note": "Osm chat na pozemku o sedmi akrech mimo Kinigi, s výhledem na Muhaburu, Gahingu a Sabyinyo. Plná penze s vybranými nápoji.",
+     "rate": "1 850 USD pro dvě osoby s plnou penzí a vybranými nápoji do 14. prosince 2026 a 2 420 USD od 15. prosince 2026 do 5. ledna 2027 (ceník African Spice Safaris pro rok 2026, který tímto dnem končí)"
     }
    ]
   },
@@ -292,7 +292,7 @@
   },
   {
    "label": "African Spice Safaris · Ceny Amakoro Songa Lodge",
-   "supports": "Ceník dvoulůžkového pokoje s plnou penzí a vybranými nápoji (vína podniku, místní piva, nealkoholické nápoje), včetně daní: 2 420 USD od 6. ledna do 15. února 2026, od 1. června do 31. října 2026 a od 15. prosince 2026 do 5. ledna 2027. 1 850 USD od 16. února do 31. května 2026 a od 1. listopadu do 14. prosince 2026. Tabulka končí 5. ledna 2027. Osm chat na pozemku o sedmi akrech mimo Kinigi."
+   "supports": "Ceník dvoulůžkového pokoje s plnou penzí a vybranými nápoji (domácí vína, místní piva, nealkoholické nápoje), včetně daní: 2 420 USD od 6. ledna do 15. února 2026, od 1. června do 31. října 2026 a od 15. prosince 2026 do 5. ledna 2027. 1 850 USD od 16. února do 31. května 2026 a od 1. listopadu do 14. prosince 2026. Tabulka končí 5. ledna 2027. Osm chat na pozemku o sedmi akrech mimo Kinigi."
   },
   {
    "label": "African Spice Safaris · Ceny Five Volcanoes Boutique Hotel",
