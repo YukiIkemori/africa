@@ -288,3 +288,7 @@ mobis.mu and ntc.mu (proxy errors), MCB and SBM bank pages (script-rendered), th
 country list, the airport operator's site, mauritian-wildlife.org (no response), the Turf Club, the Mahébourg
 council page (403), Ordermanzer town listings (script-rendered), allAfrica and Nominatim to scripted checks (403),
 tourismauthority.mu to the link checker (406).
+
+## Stay22 hotel names in the body (6 December 2026, Claude)
+
+The stay guide now writes six hotels by their exact names so the generator links them (rules section 9): Shandrani Beachcomber Resort & Spa. English and the 14 overlays changed together; no fact changed. A separate reviewer agent read all 15 languages; its three article fixes (de, hu, pt) are applied.
