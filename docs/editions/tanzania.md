@@ -2,6 +2,9 @@
 
 ## Stage
 
+**translation-reviewed (2026-12-06).** All 21 guides reviewed in all 14 languages (`reviewed`, not `published`); the
+country stays `hidden`. See "Stage: translation-reviewed" at the end of this log. The English stage below is history.
+
 **english-reviewed (2026-12-05).** Independent acceptance (a Claude session that did not write, fix or score the
 edition) on `claude/project-thread-4akoe9`, from the writer's head `ed1f0f3` (draft PR #10, superseded by the
 acceptance PR; all its commits are included). All 21 guides `review.status: published` with fact, photo and offer
@@ -517,3 +520,68 @@ ngorongorocratertanzania.org (no response to the lint client; read 2 December), 
 removed), elewana.com (TLS error; elewanacollection.com read instead), US embassy Tanzania (403),
 Auswärtiges Amt tsetse page (no text). jaynevytours.com and tatotz.org answer 406 to the lint client only and open
 with a browser User-Agent.
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 21 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-06), an agent that
+did not translate. Branch `claude/tanzania-translation-review` from Codex's `codex/tanzania-translation` (draft PR #33,
+all its commits included), merged with `main`. Procedure: skill `africavela-review-translation` and the project's
+translation-check prompt. Codex's precheck seeds (29365, 88647, 61943, 71084, 45837) were not reused.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR in every language. (2) German full read (Codex's last
+sample had failed, 14/150 with 11 booking-critical). (3) First residual sample, seed 120612, the other 13 languages.
+(4) Full reads by fresh workers of the seven languages that failed (sv nl da no pt cs hu) and a native read-through of
+ro. (5) Cross-language round 1 for the languages that passed (de fr it es fi pl ro). (6) Cross-language round 2: every
+English sentence misread anywhere so far, reread in all 14 languages (two parts). (7) Final sample, seed 206127, all 14
+languages, each by a proofreader who had not fixed that language, plus 30 short strings (headings, captions, FAQ
+questions) per language. (8) sv resampled with seed 61207; fi (failed in round 7, never fully read) fully read in four
+groups, then sampled with seed 73519. (9) Cross-language round 3: the 163 English sentences with an error in rounds 7-8
+reread in all 14 languages (~190 fixes). Row-level results (before/after for every fix):
+`docs/runbooks/tanzania-translation-review/results-2026-12-06.json`. Patterns: [watchlist](tanzania-translation-watchlist.md).
+
+| Lang | Sample 120612 (errors / booking, of 150) | Full read (fixes, booking) | Sample 206127 | Resample | Cross r3 fixes (booking) | Strings changed vs PR #33 | Result |
+|---|---|---|---|---|---:|---:|---|
+| de | – (full read first) | 63 (~20) | 1 / 0 | – | 7 (2) | 117 | pass |
+| fr | 4 / 1 | – | 2 / 1 | – | 14 (4) | 124 | pass |
+| it | 1 / 1 | – | 2 / 0 | – | 15 (9) | 150 | pass |
+| es | 2 / 0 | – | 2 / 0 | – | 3 (1) | 75 | pass |
+| sv | 3 / 3 | ~120 (24) | 3 / 2 | 61207: 1 / 0 | 16 (4) | 250 | pass |
+| nl | 6 / 1 | ~110 (22) | 1 / 0 | – | 11 (5) | 182 | pass |
+| da | 8 / 0 | ~130 (29) | 1 / 0 | – | 17 (3) | 391 | pass |
+| no | 5 / 2 | ~170 (35) | 3 / 0 | – | 11 (1) | 278 | pass |
+| fi | 5 / 1 | ~140 (10), after 206127 | 6 / 1 | 73519: 0 / 0 | 9 (0) | 271 | pass |
+| pl | 4 / 0 | – | 1 / 0 | – | 33 (5; 13 register case only) | 156 | pass |
+| pt | 8 / 1 | ~170 (44) | 3 / 1 | – | 15 (4) | 352 | pass |
+| cs | 6 / 1 | ~330 (47) | 2 / 0 | – | 17 (2) | 452 | pass |
+| hu | 8 / 0 | ~380 (55) | 2 / 0 | – | 15 (5) | 602 | pass |
+| ro | 3 / 1 | read-through ~180 (11) | 0 / 0 | – | 9 (2) | 234 | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes. Short
+strings (30 per language) had 0-1 errors in every language. "Strings changed" counts overlay strings that differ from
+Codex's head (3,634 in all), including cross-round and sample fixes.
+
+**Main mistranslations** (all fixed in every language; full list in the watchlist): "before X" read as a time instead
+of "X not included"; park "entry" as immigration; "per person sharing" as a shared room; "each way" as one permit for
+the round trip; "VAT inclusive" attached to the rates instead of the USD 71 fee; "two nights at USD 57" as a total;
+the multiple-entry visa condition read as a duty for every traveller; minimum-booking conditions softened; "Kilimanjaro"
+(the airport) read as the mountain.
+
+**English issues reported, not changed** (for the English owner; the translations follow the facts):
+- `where-to-stay-tanzania.json#hotelBases[6].hotels[0].rate` "concession fee USD 59 per adult per night with VAT extra":
+  the USD 59 already includes VAT (USD 50 + 18%, as best-time and ngorongoro state). Suggested: "concession fee extra,
+  USD 59 per adult per night including VAT". Every language now says the 59 includes VAT and is added to the rate.
+- `serengeti.json#hotelBases[1].hotels[1].rate` "USD 890 in January-March 2026" after "December 2026": probably 2027
+  or "its 2026 rate".
+- `tanzania-10-days.json#sources[26].supports` "to 29 February 2026": not a date (hotelBases says 28 February).
+- `arusha.json` "foreign students USD 3": the source has USD 6 for college students and USD 3 for school pupils;
+  "students" is ambiguous (ro and others translate it as school pupils, which matches the source).
+- The earlier English questions above ("English source questions for separate review") still stand.
+
+**Smaller open points (style, not errors):** fi uses two standard names for the black rhino and calls the House of
+Wonders both "Ihmeiden talo" and "House of Wonders"; pl keeps "Old Fort" / "House of Wonders" in a few source notes
+and trip-cost strings; several languages keep the list-style child-fee fragment in arusha/tarangire `sources` because
+of the checker note in the watchlist.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order; Stay22 links for
+the Tanzania guides (separate thread).
