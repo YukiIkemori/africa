@@ -7,8 +7,8 @@
  "title": "Stranden van Zanzibar: Nungwi, Kendwa of Paje per getij en seizoen",
  "description": "Nungwi, Kendwa of Paje: kies je strand op basis van getij, wind en seizoen, met prijzen voor boten naar Mnemba, luchthaventransfers en vier nachten voor twee.",
  "searchIntent": "Kies Nungwi, Kendwa of Paje op basis van getij en seizoen, regel de luchthaventransfer en de tocht naar Mnemba en begroot vier nachten voor twee.",
- "intro": "Bij eb loopt de lagune van Paje leeg tot een bleke vlakte van geribbeld zand, met touwen vol zeewier die naar het rif lopen. Een paar uur later ligt er op hetzelfde strand ondiep turquoise water waarin je kunt zwemmen. Aan de noordkust van Zanzibar kun je bij Kendwa bij elk getij zwemmen, en bij Nungwi trekt de zee zich minder ver terug dan aan de oostkust. Dat ene verschil, het getij, bepaalt welk strand bij je reis past. Het seizoen en de wind geven de doorslag.",
- "answer": "Boek drie of vier nachten aan één strand. Kies Kendwa aan de noordkust om bij elk getij te zwemmen, of het naburige Nungwi, waar de zee minder ver wegtrekt. Kies Paje om te kitesurfen of voor een brede, rustige lagune. Boek eerst het strandhotel en kies er een met eigen beveiliging. Een transferbedrijf rekent een vast tarief van USD 45 per auto vanaf de luchthaven. Voor een dag op zee kost de dagtocht per dhow vanuit Nungwi naar het Mnemba-rif USD 110 per persoon inclusief USD 25 natuurheffing. De dhowtocht naar de Menaibaai, dichter bij Paje, kost USD 85 per persoon inclusief ophalen bij het hotel.",
+ "intro": "Bij eb loopt de lagune van Paje leeg tot een bleke vlakte van geribbeld zand, met touwen vol zeewier die naar het rif lopen. Een paar uur later ligt er op hetzelfde strand ondiep turquoise water waarin je kunt zwemmen. Aan de noordkust van Zanzibar kun je bij Kendwa bij elk getij zwemmen, en bij Nungwi trekt de zee zich minder ver terug dan aan de oostkust. Dat ene verschil, het getij, bepaalt welk strand bij je reis past. Het seizoen en de wind bepalen de rest.",
+ "answer": "Boek drie of vier nachten aan één strand. Kies Kendwa aan de noordkust om bij elk getij te zwemmen, of het naburige Nungwi, waar de zee minder ver wegtrekt. Kies Paje om te kitesurfen of voor een brede, rustige lagune. Boek eerst het strandhotel en kies er een met eigen beveiliging. Een transferbedrijf rekent een vast tarief van USD 45 per auto vanaf de luchthaven. Voor een dag op zee kost de dagtocht per dhow vanuit Nungwi naar het Mnemba-rif USD 110 per persoon inclusief de bijdrage van USD 25 voor het zeegebied. De dhowtocht naar de Menaibaai, dichter bij Paje, kost USD 85 per persoon inclusief ophalen bij het hotel.",
  "duration": "3 tot 4 nachten",
  "base": "Kendwa of Nungwi (noordkust), of Paje (oostkust)",
  "season": "De droogste strandmaanden zijn juni tot en met oktober en januari tot en met februari. De kitesurfscholen in Paje geven les van juni tot en met oktober en van eind december tot en met maart. Vermijd de lange regentijd van ongeveer half maart tot mei.",
@@ -136,7 +136,7 @@
    "name": "Pilau met rundvlees",
    "description": "Rijst bereid met kaneel, kardemom, komijn en kruidnagel, met mals rundvlees, aardappelen en tomatenchutney (TZS 27.000).",
    "whereToLook": "Het restaurant van Kendwa Rocks Beach Hotel aan Kendwa Beach.",
-   "mealPlan": "Lunch op het zand in Kendwa tussen een ochtendduik en de zonsondergang."
+   "mealPlan": "Lunch op het zand in Kendwa tussen het zwemmen in de ochtend en de zonsondergang."
   },
   {
    "name": "Gegrilde octopus",
@@ -148,7 +148,7 @@
    "name": "Samaki wa kupaka",
    "description": "Kort gegrilde vis, meestal rode snapper of koningsmakreel, die gaart in een kokosmelkcurry met kurkuma, knoflook en gember, met rijst of chapati.",
    "whereToLook": "Het café van Mr. Kahawa aan Paje Beach maakt het met vis van de boten uit Jambiani.",
-   "mealPlan": "Avondeten op een avond in Paje, nadat het vloed is geworden."
+   "mealPlan": "Avondeten op een avond in Paje, als het water weer is opgekomen."
   }
  ],
  "hotelBases": [
@@ -183,7 +183,7 @@
      "rate": "Vanaf USD 80 voor een tweepersoonskamer met tuinzicht en vanaf USD 145 voor een Deluxe Bungalow met plonsbad, met ontbijt in het laagseizoen (1 april tot en met 14 juni). Het hotel geeft prijzen per datum voor het hoogseizoen (10 januari tot en met 28 februari). Dit zijn de eigen vanafprijzen van het hotel."
     },
     {
-     "note": "Een volwaardig resort met 71 kamers in tuinvilla's bij het zwembad en het strand in Bwejuu, vier restaurants, drie bars en een spa, in plaats van een afgelegen villa.",
+     "note": "Een volwaardig resort met 71 kamers in tuinvilla's bij het zwembad en het strand in Bwejuu, met vier restaurants, drie bars en een spa, in plaats van een afgelegen villa.",
      "rate": "Circa USD 340 voor een tweepersoonskamer met halfpension van 1 november tot en met 22 december 2026. USD 884 van 23 december 2026 tot en met 8 januari 2027. USD 590 van 9 januari tot en met 15 maart 2027. USD 694 van 1 juli tot en met 31 augustus 2027. USD 590 van 1 september tot en met 31 oktober 2027 (Go2Africa, tarieven per persoon bij twee, verdubbeld)."
     }
    ]
@@ -196,7 +196,7 @@
   },
   {
    "label": "France Diplomatie, Tanzanie: conseils aux voyageurs (sécurité)",
-   "supports": "Nachtelijke inbraken in kamers en villa's en verkrachtingen of pogingen daartoe bij toeristen in Paje en Jambiani, soms met medewerking van hotelpersoneel. Doe kamers op slot en kies beveiligde hotels boven afgelegen villa's."
+   "supports": "Nachtelijke inbraken in kamers en villa's en verkrachtingen of pogingen daartoe van toeristen in Paje en Jambiani, soms met medewerking van hotelpersoneel. Doe kamers op slot en kies beveiligde hotels boven afgelegen villa's."
   },
   {
    "label": "Brits FCDO, Tanzania safety and security",
@@ -292,7 +292,7 @@
   },
   {
    "label": "Beachcomber, Zuri Zanzibar",
-   "supports": "De eigen pagina van het hotel: 56 privébungalows, suites en villa's aan een wit zandstrand met kruidentuin. Geen tarieven gepubliceerd."
+   "supports": "De eigen pagina van het hotel: 56 privébungalows, suites en villa's aan een wit zandstrand met een specerijentuin. Geen tarieven gepubliceerd."
   },
   {
    "label": "Zanzibar Revenue Authority, Infrastructure Tax",

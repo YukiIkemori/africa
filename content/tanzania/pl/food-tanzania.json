@@ -8,7 +8,7 @@
  "description": "Gdzie zjeść mishkaki w Aruszy, wali nyama w Karatu, pilau w Stone Town, dania z nocnych grilli Forodhani i świeże ryby na plażach Zanzibaru. Ceny posiłków.",
  "searchIntent": "Co zamówić w Tanzanii: ugali, nyama choma, mishkaki, chips mayai, pilau, urojo i curry z ośmiornicą. Gdzie ich spróbować od Aruszy po Zanzibar i ile kosztują.",
  "intro": "Jedzenie w Tanzanii zmienia się po drodze. Na kontynencie są kasza kukurydziana, warzywa liściaste i mięso powoli grillowane nad węglem drzewnym, od grilli i indyjskich curry w Aruszy po potrawki z bananów ludu Chagga pod Kilimandżaro. Na Zanzibarze królują goździki, kardamon i mleko kokosowe. Spróbuj pilau z lady w stołówce i curry z ośmiornicą, spędź poranek na plantacji przypraw i zajrzyj po zmroku do nadmorskiego ogrodu pełnego grilli.",
- "answer": "Na kontynencie zjedz grillowane mięso, a na Zanzibarze ryż z przyprawami i owoce morza. Pierwszego wieczoru w Aruszy, przed safari, zamów wołowe mishkaki w Kaka's Barbecue przy Navrat Street za 10 000 TZS. Na Zanzibarze przeznacz jeden wieczór w Stone Town na nocny targ Forodhani Gardens, a wieczorem przy plaży w Nungwi zjedz w Fish Market Local Restaurant grillowaną ośmiornicę z ryżem, frytkami i sałatką za 20 000 TZS.",
+ "answer": "Na kontynencie zjedz grillowane mięso, a na Zanzibarze ryż z przyprawami i owoce morza. Pierwszego wieczoru w Aruszy, przed safari, zamów wołowe mishkaki w Kaka's Barbecue przy Navrat Street za 10 000 TZS. Na Zanzibarze przeznacz jeden wieczór w Stone Town na nocny targ Forodhani Gardens, a w jeden z wieczorów pobytu na plaży w Nungwi zjedz w Fish Market Local Restaurant grillowaną ośmiornicę z ryżem, frytkami i sałatką za 20 000 TZS.",
  "duration": "Pierwsza kolacja w Aruszy, lunch w Karatu lub Moshi, lunch i wieczór w Stone Town oraz kolacje na plaży",
  "base": "Arusza, Karatu przy drodze do krateru, Moshi, Stone Town i plaże Zanzibaru",
  "season": "Każdy miesiąc.",
@@ -131,7 +131,7 @@
    "name": "Grillowana ośmiornica",
    "description": "Prosto grillowana ośmiornica podawana z ryżem, frytkami i sałatką. Karta zależy od tego, co rybacy przywiozą danego dnia na sąsiedni targ.",
    "whereToLook": "Fish Market Local Restaurant przy targu rybnym w Nungwi: 20 000 TZS.",
-   "mealPlan": "Kolacja wieczorem na plaży, z własnymi napojami."
+   "mealPlan": "Kolacja w jeden z wieczorów pobytu na plaży, z własnymi napojami."
   }
  ],
  "hotelBases": [],
@@ -150,7 +150,7 @@
   },
   {
    "label": "Kaka's Barbecue w Aruszy · Karta",
-   "supports": "Adres restauracji przy Navrat Street w centrum Aruszy. Grill węglowy, wołowe i drobiowe mishkaki, nyama choma i kuku choma (pół grillowanego kurczaka). Indyjskie dania: kurczak w sosie maślanym, paneer i naan. Otwarte od wtorku do niedzieli od 11:00 do 23:00, w poniedziałki nieczynne. Ceny w TSh: mishkaki wołowe 10 000, z kurczaka 12 000, pół grillowanego kurczaka 10 000, zwykłe frytki 3 000, karak chai 3 000, sok z mango i marakui 4 000."
+   "supports": "Adres restauracji przy Navrat Street w centrum Aruszy. Grill węglowy, wołowe i drobiowe mishkaki, nyama choma, kuku choma i pół grillowanego kurczaka. Indyjskie dania: kurczak w sosie maślanym, paneer i naan. Otwarte od wtorku do niedzieli od 11:00 do 23:00, w poniedziałki nieczynne. Ceny w TSh: mishkaki wołowe 10 000, z kurczaka 12 000, pół grillowanego kurczaka 10 000, zwykłe frytki 3 000, karak chai 3 000, sok z mango i marakui 4 000."
   },
   {
    "label": "Matador Network · Tradycyjne tanzańskie dania duszone",

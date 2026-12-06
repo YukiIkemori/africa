@@ -8,7 +8,7 @@
  "description": "Spis mishkaki i Arusha, wali nyama i Karatu, pilau i Stone Town, grillmad i Forodhani om aftenen og frisk fisk på Zanzibars strande. Se også priserne.",
  "searchIntent": "Se, hvad du skal bestille i Tanzania: ugali, nyama choma, mishkaki, chips mayai, pilau, urojo og blækspruttekarry, hvor du kan spise retterne fra Arusha til Zanzibar, og hvad de koster.",
  "intro": "Maden i Tanzania skifter med rejsen. På fastlandet får du majsgrød, bladgrønt og kød grillet langsomt over kul: først Arushas grillretter og indiske karryretter, så Chagga-folkets banangryderetter omkring Kilimanjaro. På Zanzibar tager nelliker, kardemomme og kokosmælk over: pilau fra en kantinedisk, blækspruttekarry, en formiddag på en krydderifarm og en park ved havet fuld af grillboder efter mørkets frembrud.",
- "answer": "Spis grillet kød på fastlandet og krydrede ris og skaldyr på Zanzibar. Første aften i Arusha, inden safari, kan du spise mishkaki med oksekød på Kaka's Barbecue på Navrat Street til TZS 10.000. På Zanzibar kan du bruge en aften i Stone Town på natmarkedet i Forodhani Gardens. En aften ved stranden i Nungwi kan du spise grillet blæksprutte med ris, pommes frites og salat hos Fish Market Local Restaurant til TZS 20.000.",
+ "answer": "Spis grillet kød på fastlandet og krydrede ris og skaldyr på Zanzibar. Første aften i Arusha, inden safari, kan du spise mishkaki med oksekød på Kaka's Barbecue på Navrat Street til TZS 10.000. På Zanzibar kan du bruge en aften i Stone Town på natmarkedet i Forodhani Gardens. En af aftenerne under strandopholdet i Nungwi kan du spise grillet blæksprutte med ris, pommes frites og salat hos Fish Market Local Restaurant til TZS 20.000.",
  "duration": "En første aftensmad i Arusha, frokost i Karatu eller Moshi, frokost og en aften i Stone Town og aftensmad ved stranden",
  "base": "Arusha, Karatu på vejen mod krateret, Moshi, Stone Town og Zanzibars strande",
  "season": "Alle måneder.",
@@ -40,7 +40,7 @@
    "paragraphs": [
     "I Karatu på vejen fra Lake Manyara til krateret ligger Lilac Café på hovedvejen ved siden af Exim Bank, med åbent dagligt fra 08:00 til 20:00. Til frokost kan du få wali nyama, ris med en gryderet af oksekød, med samosa eller chapati og frisk juice eller øl. Menukortet fra april 2025 angiver priserne TZS 12.000, TZS 2.000, TZS 8.000 og TZS 5.000.",
     "Tidligere på samme vej ligger Mto wa Mbu mellem kunstvandede bananfarme. Byens lokale turismevirksomhed arrangerer en traditionel landsbyfrokost, som tilberedes af lokale kvindegrupper og også kan serveres vegansk eller vegetarisk. Vores [guide til Tarangire og Lake Manyara](tanzania/tarangire-and-lake-manyara) forklarer, hvordan du bestiller.",
-    "På den private todagessafari, hvor vores [guide til Ngorongoro-krateret](tanzania/ngorongoro-crater) har prisen, spiser du madpakke på en picnicplads inde i Tarangire på dagen dér og aftensmad på lodgen. Frokosten på kraterbunden er en picnic ved vandet, fordi varm mad kun må serveres dér med tilladelse fra områdets ansvarlige for naturbeskyttelsen."
+    "På den private todagessafari, hvor vores [guide til Ngorongoro-krateret](tanzania/ngorongoro-crater) har prisen, spiser du på dagen i Tarangire madpakke på en picnicplads inde i parken og aftensmad på lodgen. Frokosten på kraterbunden er en picnic ved vandet, fordi varm mad kun må serveres dér med tilladelse fra områdets ansvarlige for naturbeskyttelsen."
    ]
   },
   {
@@ -146,7 +146,7 @@
   },
   {
    "label": "Mr. Kahawa · Café-restaurant, Paje",
-   "supports": "Restaurantens strandkøkken i Paje. De fleste morgener kommer fisken fra Jambiani med dhow (som regel rød snapper, kongemakrel eller blæksprutte). Blækspruttekarry af lokal pweza med kokosmælk, ingefær, hvidløg og chili. Kaffen er Arabica fra én farm, Utengule i det sydlige Tanzania."
+   "supports": "Restaurantens strandkøkken i Paje. De fleste morgener kommer fisken fra Jambiani med dhow (som regel rød snapper, kongemakrel eller blæksprutte). Blækspruttegryde af lokal pweza med kokosmælk, ingefær, hvidløg og chili. Kaffen er Arabica fra én farm, Utengule i det sydlige Tanzania."
   },
   {
    "label": "Kaka's Barbecue, Arusha · menu",
@@ -218,7 +218,7 @@
   },
   {
    "label": "National Geographic · Zanzibar, cradle of Swahili culture",
-   "supports": "Perserne bragte krydderidyrkning, indiske købmænd og omansk styre fulgte. Nellikeblad, kanelbark og muskatnød på besøg på en krydderifarm. Siger, at »vi laver mad som indere og spiser som arabere«. Lukmaan med ventilatorer i loftet, disk med pilau, karryretter, stegt fisk og samosaer samt et tårn af chapati. Biryani krydret med kanel og nellike."
+   "supports": "Perserne bragte krydderidyrkning, indiske købmænd og omansk styre fulgte. Nellikeblad, kanelbark og muskatnød på besøg på en krydderifarm. Udsagnet »vi laver mad som indere og spiser som arabere«. Lukmaan med ventilatorer i loftet, disk med pilau, karryretter, stegt fisk og samosaer samt et tårn af chapati. Biryani krydret med kanel og nellike."
   },
   {
    "label": "Zanzibar Commission for Tourism · Spice Farms Tour",

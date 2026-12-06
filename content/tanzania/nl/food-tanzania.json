@@ -5,10 +5,10 @@
  "name": "Wat eet je in Tanzania?",
  "province": "Tanzania",
  "title": "Eten in Tanzania: nyama choma, mishkaki, pilau en Forodhani",
- "description": "Waar je mishkaki eet in Arusha, wali nyama in Karatu, pilau en avondgrills in Stone Town en verse vis aan Zanzibar, en wat je voor een maaltijd betaalt.",
+ "description": "Waar je mishkaki eet in Arusha, wali nyama in Karatu, pilau in Stone Town, de avondgrills van Forodhani, verse vis aan de stranden van Zanzibar en wat eten kost.",
  "searchIntent": "Ontdek wat je in Tanzania bestelt: ugali, nyama choma, mishkaki, chips mayai, pilau, urojo en octopuscurry, waar je ze eet van Arusha tot Zanzibar en wat ze kosten.",
  "intro": "Het eten in Tanzania verandert onderweg. Op het vasteland eet je maïspap, bladgroente en langzaam boven houtskool gegrild vlees, met in Arusha ook Indiase curry's en rond de Kilimanjaro de bananenstoofpotten van de Chagga. Op Zanzibar draait het om kruidnagel, kardemom en kokosmelk. Eet pilau van een kantinebuffet en octopuscurry, bezoek 's ochtends een specerijenboerderij en ga na zonsondergang naar een park aan zee vol barbecues.",
- "answer": "Eet gegrild vlees op het vasteland en gekruide rijst, vis en zeevruchten op Zanzibar. Neem op je eerste avond in Arusha, vóór je safari, rundermishkaki bij Kaka's Barbecue aan Navrat Street voor TZS 10.000. Trek op Zanzibar één avond in Stone Town uit voor de avondmarkt in Forodhani Gardens. Eet op een strandavond in Nungwi gegrilde octopus met rijst, friet en salade bij Fish Market Local Restaurant voor TZS 20.000.",
+ "answer": "Eet gegrild vlees op het vasteland en gekruide rijst, vis en zeevruchten op Zanzibar. Neem op je eerste avond in Arusha, vóór je safari, rundermishkaki bij Kaka's Barbecue aan Navrat Street voor TZS 10.000. Trek op Zanzibar één avond in Stone Town uit voor de avondmarkt in Forodhani Gardens. Eet op een avond tijdens je strandverblijf in Nungwi gegrilde octopus met rijst, friet en salade bij Fish Market Local Restaurant voor TZS 20.000.",
  "duration": "Een eerste diner in Arusha, een lunch in Karatu of Moshi, een lunch en avond in Stone Town en diners aan het strand",
  "base": "Arusha, Karatu aan de weg naar de krater, Moshi, Stone Town en de stranden van Zanzibar",
  "season": "Elke maand.",
@@ -131,7 +131,7 @@
    "name": "Gegrilde octopus",
    "description": "Eenvoudig gegrilde octopus met rijst, friet en salade. De kaart volgt de dagelijkse vangst die vissers naar de markt ernaast brengen.",
    "whereToLook": "Fish Market Local Restaurant, naast de vismarkt in Nungwi: TZS 20.000.",
-   "mealPlan": "Diner tijdens een strandavond, met je eigen drank."
+   "mealPlan": "Diner op een avond tijdens je strandverblijf, met je eigen drank."
   }
  ],
  "hotelBases": [],
