@@ -1,0 +1,43 @@
+{
+ "title": "Reiseguider til Sør-Afrika: Cape Town, Garden Route og Kruger",
+ "description": "Planlegg Cape Town, vindistriktene, Garden Route, en Kruger-safari eller begge deler. Les om innreise, bilkjøring, kostnader, årstider og sikkerhet.",
+ "heading": "Sør-Afrika",
+ "intro": "De fleste førstegangsreiser til Sør-Afrika kombinerer to svært ulike steder: Cape Town med Table Mountain over byen og vindaler en time inn i landet, og bushen i Kruger i nordøst, der dagen begynner ved parkporten før soloppgang. En innenriksflyvning forbinder dem på omtrent to timer. Velg én av delene eller begge, og planlegg overnattingene, leiebilen og årstiden ut fra det.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Cape Town og Western Cape",
+   "intro": "Cape Town, vindalene ved Stellenbosch og Franschhoek, hvalsesongen i Hermanus og kjøreturen østover langs Garden Route til Knysna og Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger og Panorama Route",
+   "intro": "Johannesburg som utgangspunkt, Krugers leirer og private reservater og utsiktspunktene over kløften langs Panorama Route underveis."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban og KwaZulu-Natal",
+   "intro": "Durbans strandpromenade og indiske mat, og basaltveggene og turstiene i uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reisemål",
+   "title": "Hvilke steder kan du kombinere?",
+   "description": "Velg mellom Kapp-regionen, bushen rundt Kruger og fjellene i KwaZulu-Natal. Se hvilken base og kjøretur du trenger for hvert sted."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlegg reisen",
+   "title": "Før du bestemmer deg for reisen",
+   "description": "Finn ut av innreise, penger, årstid, bilkjøring og sikkerhet, og se hva en tidagers tur koster for to."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiseruter",
+   "title": "Følg ruten natt for natt",
+   "description": "Ti dager fra Cape Town langs Garden Route, eller fjorten med fly til Kruger."
+  }
+ ]
+}

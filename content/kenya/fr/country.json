@@ -1,0 +1,53 @@
+{
+ "title": "Guides du Kenya : le Maasai Mara, Amboseli, Nairobi et la côte",
+ "description": "Préparez un safari au Maasai Mara, à Amboseli ou en Laikipia, puis une halte à Diani ou Watamu. eTA, droits d’entrée dans les parcs, budget et saisons.",
+ "heading": "Kenya",
+ "intro": "Un premier voyage au Kenya commence généralement à Nairobi et se poursuit dans les plaines herbeuses du Maasai Mara, où la journée débute par un safari avant le lever du soleil. À Amboseli, les éléphants évoluent au pied du Kilimandjaro. Le Laikipia et le Samburu vous emmènent vers un nord plus sec. Un court vol vers l’est vous fait passer de la savane à l’océan Indien, à Diani ou Watamu. Choisissez d’abord vos parcs, puis composez votre itinéraire en fonction de la saison, des vols et des nuits sur place.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "La capitale est aussi la porte d’entrée du pays. À la lisière de la ville se trouvent un parc national, l’orphelinat des éléphants et le Giraffe Centre. Les vols de safari partent de l’aéroport de Wilson."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Le Maasai Mara et la vallée du Rift",
+   "intro": "Dans le Maasai Mara, découvrez les grandes plaines et les réserves privées. À Naivasha et à Hell’s Gate, vous attendent un lac d’eau douce et des randonnées dans les gorges."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Des marais, des plaines poussiéreuses et de grands troupeaux d’éléphants au pied du Kilimandjaro, près de la frontière tanzanienne."
+  },
+  {
+   "slug": "central",
+   "name": "Le Laikipia, Ol Pejeta et le Samburu",
+   "intro": "Les réserves privées du plateau du Laikipia s’étendent sous le mont Kenya. Plus au nord, les réserves arides longent la rivière Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "La côte",
+   "intro": "Des plages de sable blanc, des récifs coralliens et une cuisine swahilie à Diani, au sud de Mombasa, et à Watamu, au sud de Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Quels parcs et quelles plages associer ?",
+   "description": "Choisissez entre le Maasai Mara, Amboseli, le Laikipia et le Samburu, puis décidez si vous souhaitez terminer par quelques nuits sur la côte."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Ce qu’il faut prévoir avant de vous engager",
+   "description": "Renseignez-vous sur l’eTA, les droits d’entrée dans les parcs, les pluies et les déplacements, puis estimez le prix d’un safari et d’un séjour à la plage à deux."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Suivez votre itinéraire, nuit après nuit",
+   "description": "Sept jours de safari au départ de Nairobi, ou dix jours avec trois nuits à la plage à Diani."
+  }
+ ]
+}

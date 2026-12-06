@@ -1,0 +1,335 @@
+{
+ "lang": "fi",
+ "source": "transport-south-africa",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Liikkuminen Etelä-Afrikassa",
+ "province": "Etelä-Afrikka",
+ "title": "Etelä-Afrikan liikenne: lennot, vuokra-autot, kaukobussit ja Gautrain",
+ "description": "Lennä Kapkaupungin, Johannesburgin ja Krugerin välillä, aja Garden Routella vasemmalla ja katso Gautrainin, MyCiTin ja Greyhoundin bussien hinnat.",
+ "searchIntent": "Näin liikut Etelä-Afrikassa: kotimaan lennot Krugeriin, autonvuokraus ja liikennesäännöt, Greyhoundin bussit, Gautrain ja Kapkaupungin lentokenttäkuljetukset.",
+ "intro": "Etelä-Afrikka on liian suuri ylitettäväksi maanteitse lyhyellä lomalla. Greyhoundin bussi Johannesburgista Kapkaupunkiin kulkee 1 455 km. Useimmat ensikertalaiset lentävät alueiden välillä ja ajavat alueiden sisällä. Olennaista on valita lentoasema mahdollisimman läheltä Krugerin majapaikkaa, päättää vuokra-auton noutopaikka ja miettiä, miten pääset lentoasemalta ensimmäiseen majapaikkaasi.",
+ "answer": "Lennä alueiden välillä ja vuokraa auto kullakin alueella. Airlink lentää Kapkaupungista päivittäin Krugerin sisällä sijaitsevaan Skukuzaan noin 2 tunnissa ja 25 minuutissa. Ilmoitetut hinnat alkavat ZAR 3 216:sta henkilöltä. Varaa lento samalla kun varaat Krugerin yöt. Johannesburgista voit myös ajaa. Eteläisten porttien ulkopuolella sijaitseva Hazyview on noin 385 km:n ja noin 4 tunnin 40 minuutin ajomatkan päässä O.R. Tambosta. N4:n tietullit ovat ZAR 210 suuntaansa. Nouda Kapin alueella auto Kapkaupungista ja aja N2:ta. Pace Car Rentalin automaattivaihteinen auto maksaa alkaen ZAR 615 päivässä vähintään seitsemän päivän vuokralla. Johannesburgissa Gautrain O.R. Tambon lentoasemalta Sandtoniin maksaa ZAR 228.",
+ "duration": "Yksi tai kaksi kotimaan lentoa sekä vuokra-auto kullakin alueella",
+ "base": "Kapkaupunki (CPT), Johannesburg (JNB), Skukuza (SZK), Mbombela (MQP), Hoedspruit (HDS) ja George (GRJ)",
+ "season": "Varaa vuokra-auto ajoissa joulu–helmikuuksi, jolloin kysyntä ja päivähinnat ovat korkeimmillaan.",
+ "keywords": [
+  "liikkuminen Etelä-Afrikassa",
+  "Etelä-Afrikan kotimaan lennot",
+  "Krugerin lentoasema",
+  "autonvuokraus Etelä-Afrikassa",
+  "Gautrainin lentokenttäjuna",
+  "Greyhoundin kaukoliikenteen bussit Etelä-Afrikassa"
+ ],
+ "sections": [
+  {
+   "title": "Lennä alueiden välillä ja aja alueiden sisällä",
+   "paragraphs": [
+    "Kapkaupunki, Johannesburg, Durban ja Kruger ovat satojen kilometrien päässä toisistaan. Jokainen maantiematka niiden välillä vie vähintään päivän. Kotimaan lennolla matka hoituu aamupäivässä. Perillä vuokra-auto on helpoin tapa päästä viinitiloille, Garden Routen kaupunkeihin ja Krugerin leireihin. Bussi ei vie näissä paikoissa ovelle asti.",
+    "Taulukossa verrataan viittä useimpien matkailijoiden käyttämää kulkutapaa. Jokaisesta on yksi esimerkkimatka.",
+    "| Kulkutapa | Sopii parhaiten | Esimerkkimatka | Hinta |\n| --- | --- | --- | --- |\n| Kotimaan lento | Kapkaupungista Krugeriin, Johannesburgiin tai Durbaniin | Airlink Kapkaupunki–Skukuza, päivittäin 10.30–12.55 | Airlinkin ilmoittama Kapkaupunki–Skukuza alkaen ZAR 3 216 henkilöltä |\n| Vuokra-auto | Viinialueet, Garden Route ja omatoimisafari Krugerissa | Kapkaupunki–George, noin 430 km N2:ta | Pacen D-ryhmän automaattivaihteinen auto alkaen ZAR 615 päivässä vähintään 7 päiväksi, polttoaine lisäksi |\n| Autolla Krugeriin | Kun laskeudut Johannesburgiin ja yövyt eteläisten porttien lähellä | O.R. Tambo–Hazyview, noin 385 km N12-, N4- ja R40-teitä, noin 4 h 40 min ajoa | N4:n tietullit ZAR 210 ja polttoaine noin ZAR 610 suuntaansa, auto lisäksi |\n| Kaukoliikenteen bussi | Garden Routen kaupungit ilman autoa | Greyhound Kapkaupunki–George, noin 6 h 35 min | Greyhoundin ilmoittama keskihinta ZAR 470 |\n| Gautrain | O.R. Tambosta Sandtoniin, Rosebankiin tai Pretoriaan | Lentoasemalta Sandtoniin junalla | ZAR 228 yhteen suuntaan |",
+    "Jos matkasi yhdistää Kapin ja Krugerin, suunnittele niiden välille yksi lento ja vuokraa kaksi erillistä autoa pitkän ajomatkan sijaan. [10 päivän reitti](south-africa/south-africa-10-days) kiertää Kapin alueella autolla. [14 päivän reitillä](south-africa/south-africa-14-days) vietät neljä yötä Kapkaupungissa, neljä Knysnassa ja yhden Hermanusissa ja lennät sitten Airlinkillä Kapkaupungista Skukuzaan neljäksi yöksi Krugeriin."
+   ]
+  },
+  {
+   "title": "Kotimaan lennot ja oikea lentoasema Krugeriin",
+   "paragraphs": [
+    "Pääreitit yhdistävät Johannesburgin (JNB), Kapkaupungin (CPT) ja Durbanin (DUR). South African Airways myy lentoja väleille Johannesburg–Kapkaupunki, Johannesburg–Durban ja Kapkaupunki–Durban. LIFT lentää samojen kolmen kaupungin välillä päivittäin. FlySafair ja Airlink lentävät myös alla mainituille pienemmille lentoasemille. Hinnat vaihtelevat kysynnän mukaan. South African Airwaysin viimeaikaisia turistiluokan meno-paluuhintoja ovat esimerkiksi Johannesburg–Kapkaupunki alkaen ZAR 3 355 matkustusajalla 8. joulukuuta 2026 – 4. tammikuuta 2027 ja Johannesburg–Durban alkaen ZAR 1 794 uudenvuoden tienoilla.",
+    "Krugeria palvelee kolme lentoasemaa. Valitse niistä majapaikkaasi sopiva. Skukuza Airport (SZK) sijaitsee puistossa Skukuza Rest Campin vieressä. Airlinkin julkaisemassa aikataulussa on yksi päivittäinen lento Kapkaupungista (10.30, perillä 12.55) ja kaksi Johannesburgista (10.05 ja 13.05, kumpikin noin tunnin mittainen). Ilmoitetut hinnat alkavat Kapkaupungista ZAR 3 216:sta ja Johannesburgista ZAR 2 114:stä. Avis ja Budget vuokraavat autoja terminaalissa, Avis Point2Pointin bussi kulkee Skukuza Main Campiin, eikä yöksi voi pysäköidä. Majoituspaikan kuljetus on sovittava etukäteen.",
+    "Mbombelan ulkopuolella sijaitseva Kruger Mpumalanga International Airport (MQP) sopii puiston eteläpuoliskolle. Lentoaseman mukaan Airlink ja FlySafair lentävät Kapkaupunkiin, Durbaniin ja Johannesburgiin. Alueellisia reittejä on myös Livingstoneen, Vilanculosiin ja Victoria Fallsiin. Budgetilla, Europcarilla, First Car Rentalilla ja Tempestillä on palvelupisteet asemalla.",
+    "Hoedspruitin Eastgate Airport (HDS) palvelee Krugerin länsipuolen yksityisiä riistansuojelualueita, lentoaseman oman laskelman mukaan yli 70:tä majoituspaikkaa, sekä puiston Orpen Gatea. Airlink, Cemair ja FlySafair lentävät sinne reittilentoja. Sovi kuljetuksesta majapaikan kanssa varausta tehdessäsi.",
+    "George Airport (GRJ) on Garden Routen varrella Kapkaupungin ja Gqeberhan puolivälissä. Sinne lentävät Airlink, FlySafair ja Cemair. Valitse tämä lentoasema, jos ajat Garden Routen yhteen suuntaan ja lennät reitin itäpäästä eteenpäin."
+   ]
+  },
+  {
+   "title": "Autonvuokraus ja vasemmanpuoleinen liikenne",
+   "paragraphs": [
+    "Liikenne kulkee vasemmalla. Nopeusrajoitus on yleensä taajamissa 60 km/h, pienemmillä teillä 100 km/h ja valtateillä 120 km/h. Saat ajaa asuinmaasi varsinaisella ajokortilla, jos se on painettu englanniksi. Muun ajokortin kanssa tarvitset kansainvälisen ajokortin. Saksan mukaan se kelpaa vain yhdessä kansallisen ajokortin kanssa. Hanki kansainvälinen ajokortti kotimaassa, sillä Kanadan mukaan sitä ei voi saada Etelä-Afrikassa. Ota se mahdollisuuksien mukaan mukaan myös englanninkielisen ajokortin lisäksi. Kanada varoittaa, että vakuutus- ja vuokrausyhtiöt pyytävät sitä usein korvausta haettaessa. Britannian mukaan brittiläinen kuvallinen ajokortti kelpaa enintään 12 kuukautta, ja paperikortin lisäksi tarvitaan vuoden 1968 sopimuksen mukainen kansainvälinen ajokortti.",
+    "Pace Car Rentalin Kapkaupungin hinnat antavat käsityksen vuokrauskustannuksista. D-ryhmän automaattivaihteinen Toyota Starlet tai vastaava maksaa ZAR 735 päivässä tai vähintään seitsemäksi päiväksi ZAR 615 päivässä 17. marraskuuta – 9. joulukuuta 2026 ja vuonna 2027 11. tammikuuta – 15. huhtikuuta. Joulukuun 10. päivästä tammikuun 10. päivään sama auto maksaa ZAR 795 päivässä tai vähintään seitsemäksi päiväksi ZAR 665 päivässä. Huhtikuun 16. päivästä 2027 hinnat ovat ZAR 625 ja ZAR 535. Päivään sisältyy 200 km, lisäkilometri maksaa ZAR 4,60, ja palautettava vakuus on ZAR 5 000. Polttoaine maksetaan erikseen. Rannikolla lyijytön 95 maksaa 2. joulukuuta 2026 alkaen ZAR 25,85 litralta. Kapkaupungin ja Knysnan 473 km:n matkalla pieni auto, joka kuluttaa noin 6 litraa 100 km:llä, käyttää noin 28 litraa eli noin ZAR 730:n edestä.",
+    "Pace ja muut yhtiöt tarjoavat yhdensuuntaista vuokrausta. Voit esimerkiksi noutaa auton Kapkaupungissa ja palauttaa sen Garden Routen päässä Georgen lentoasemalla. Yhdensuuntaisen vuokrauksen lisämaksu ilmoitetaan varattaessa, joten vertaa sitä paluumatkan kustannuksiin. Pace vuokraa vain vähintään 23-vuotiaille. Vakuutus ei kata sorateitä, laseja, renkaita eikä vanteita, joten pysy Pacen autolla päällystetyillä teillä. Muillakin yhtiöillä on usein vähimmäisikä, ja ne voivat vaatia vuoden ajokokemuksen.",
+    "Huoltoasemilla saat palvelua. Työntekijä tankkaa auton ja pyydettäessä tarkistaa renkaat, öljyn ja veden tai puhdistaa tuulilasin. Noin ZAR 5:n juomaraha on tavallinen, ja useimmat asemat hyväksyvät yleisimmät luottokortit. Tietulliasemilla käyvät kortit ja käteinen. Garden Routella henkilöauton tulli Tsitsikamman tulliasemalla N2:lla Plettenberg Bayn itäpuolella on ZAR 73 suuntaansa.",
+    "Johannesburgin ja Krugerin välillä useimmat punnitsevat autoa ja lentoa. Hazyview eteläisten porttien ulkopuolella on noin 385 km:n päässä O.R. Tambosta. Aja R21:tä ja N12:ta eMalahlenin N4:lle, jatka N4:ää itään Mbombelaan ja sitten R40:tä pohjoiseen. Varaa ajoon noin 4 tuntia 40 minuuttia ja lisäksi tauot. N4 on maksullinen. Maaliskuun 1. päivästä 2026 alkaen henkilöauton tulli on Middelburgissa ZAR 84 ja Machadossa ZAR 126 eli yhteensä ZAR 210 suuntaansa. Sisämaassa lyijytön 93 maksaa 2. joulukuuta 2026 alkaen ZAR 26,35 litralta. Pieni auto, joka kuluttaa noin 6 litraa 100 km:llä, tarvitsee noin 23 litraa eli noin ZAR 610:n verran. Kahdelta hengeltä noin ZAR 820 tietulleihin ja polttoaineeseen on vähemmän kuin kaksi Airlinkin lippua Johannesburgista Skukuzaan, alkaen ZAR 2 114 henkilöltä, mutta ajo vie valtaosan päivästä. Aja, jos laskeudut O.R. Tamboon, yövyt Hazyview’ssa tai eteläisellä leirillä ja haluat joka tapauksessa auton puistoon. Lennä Skukuzaan, jos tulet Kapkaupungista tai olet Krugerissa vain kolme yötä.",
+    "Kanadan hallitus kehottaa välttämään ajamista pimeän tultua kaikkialla Etelä-Afrikassa. Suunnittele jokainen ajomatka niin, että se päättyy valoisaan aikaan, ja jätä vuokra-auto hotellille sen sijaan, että palauttaisit sen yöllä. Pysy Kapkaupungin lentoaseman lähellä N2- ja M3-teillä ja vältä R300:aa. Aja Airport Approach Roadia (N2:n liittymä 16). Britannian mukaan lentoasemalle ja sieltä pois ajaviin kohdistuneet väkivaltaiset hyökkäykset ovat lisääntyneet, myös vuokra-autoilla liikkuvia matkailijoita vastaan. Eteläisessä Krugerissa Britannian mukaan SANParks kehottaa välttämään Numbi Gatea matkailijaan kohdistuneen kuolemaan johtaneen hyökkäyksen jälkeen. Portille johtavalla R538-tiellä on ollut mielenosoituksia ja väkivaltaisia välikohtauksia. Varaa siis leiri, jonne pääset toisen portin kautta. Muut ajo-ohjeet löydät [terveys- ja turvallisuusoppaasta](south-africa/health-and-safety-south-africa)."
+   ]
+  },
+  {
+   "title": "Kaukoliikenteen bussit kaupunkien välillä",
+   "paragraphs": [
+    "Greyhoundin kaukoliikenteen bussit lähtevät Kapkaupungista, Johannesburgista, Pretoriasta ja Durbanista yli 180 pysäkille, kuten Georgeen, Knysnaan, Plettenberg Bayhin, Mossel Bayhin, Mbombelaan, Hazyview’hun ja Malalaneen Krugerin Malelane Gaten ulkopuolelle. Kapkaupungissa bussit lähtevät Old Marine Driven rautatieaseman Long Distance Bus Facilitysta ja Johannesburgissa Rissik Streetin Park Station City Transit Centrestä. Kapkaupungin ja Johannesburgin välillä on aamu-, keskipäivä- ja iltavuoroja. Rannikolla Greyhound myy lippuja Kapkaupungista Gqeberhaan ja East Londoniin. Greyhoundin reittisivuilla ilmoitetut keskiarvot ovat Kapkaupunki–George noin 6 h 35 min (keskihinta ZAR 470), Kapkaupunki–Plettenberg Bay noin 7 h 57 min (noin ZAR 500), Johannesburg–Mbombela (Nelspruit) noin 4 h 45 min (noin ZAR 580), Johannesburg–Durban noin 8 h 15 min ja Johannesburg–Kapkaupunki noin 20 h 36 min ja 1 455 km. South African Tourism mainitsee toisena kaukoliikenteen bussiyhtiönä Intercapen. Vertaa yhtiöitä omalla reitilläsi.",
+    "Lippuun sisältyy kaksi matkatavaraa, enintään 25 kg yhteensä. Greyhound pyytää matkustajia saapumaan pysäkille viimeistään 30 minuuttia ennen lähtöä. Jos perut yli 24 tuntia ennen lähtöä, saat hinnan takaisin vähennettynä ZAR 50:n maksulla. Kun lähtöön on enintään 24 tuntia, voit vain siirtää lipun ZAR 70:lla. Viimeisen tunnin aikana lippua ei voi muuttaa lainkaan.",
+    "Bussi sopii Garden Routelle ilman autoa, mutta kaukobusseissa ja terminaaleissa varastetaan matkatavaroita. Pidä laukkusi näkyvissä ja varaa kyyti pysäkiltä majapaikkaan ennen matkaa. Ranska kehottaa välttämään kävelyä Kapkaupungin rautatieaseman ympäristössä päivin ja öin. Bussit lähtevät sieltä. Ranska kehottaa myös välttämään bussi- ja rautatieasemia ja niiden ympäristöä kaikkialla klo 17.00 jälkeen. Valitse siis vuoro, joka saapuu sitä ennen. Johannesburgin bussit lähtevät Park Stationilta keskustan liikealueelta, jota Saksa kehottaa välttämään kaikkina vuorokaudenaikoina. Kanada kuvaa aseman ympäristöä vaaralliseksi. Lennä tai aja siis Johannesburgista.",
+    "Baz Bus on toinen tapa kulkea rannikkoa ilman autoa. Sen pikkubussi kulkee Kapkaupungin ja Port Elizabethin (Gqeberha) välillä, noutaa sinut hotellista tai hostellista ja vie seuraavaan. Valitse lähtö- ja päätepiste ja pysähdy välillä missä haluat omaan tahtiisi tai osta tietyksi määräksi päiviä voimassa oleva matkalippu, jolla voi kulkea kumpaankin suuntaan. Yhdensuuntainen hop on hop off -lippu Kapkaupungista Port Elizabethiin maksaa USD 199 tai tarjouksessa USD 119, ja kattaa kaikki 14 pysäkkiä. Matkaliput maksavat USD 219 8 päivältä, USD 259 14 ja USD 299 21 päivältä (tarjouksessa USD 139, USD 169 ja USD 199). Bussi lähtee Kapkaupungista klo 07.00. Loka–helmikuussa se kulkee päivittäin molempiin suuntiin. Maalis–syyskuussa Kapkaupungista Port Elizabethiin kulkee bussi vain maanantaisin, keskiviikkoisin, perjantaisin, lauantaisin ja sunnuntaisin. Port Elizabethista Kapkaupunkiin se kulkee maanantaisin, tiistaisin, torstaisin, lauantaisin ja sunnuntaisin.",
+    "Tavalliset kaukojunat eivät ole käytännöllinen liikennemuoto. Britannia pitää julkisia kaukojunia kulkutapoina, joissa varkauksien, väkivallan ja epäluotettavan liikenteen riski on suurempi. Kanada mainitsee turvallisina ja luotettavina vain Gautrainin, Blue Trainin, Rovos Railin ja Shosholoza Meylin kaukojunat ja kehottaa välttämään kaikkia muita junia. Blue Train ja Rovos Rail ovat Gautengin ja Kapkaupungin välisiä luksusjunia, joissa on makuuhyttejä, ravintolavaunuja ja Rovosilla myös maisemavaunu. Varaa ne yhdeksi tai kahdeksi lomayöksi elämyksenä. Blue Train ylittää Karoon yöllä ja saapuu aamulla Kapin viinialueiden halki. Molempien hinnat ja lähtöpäivät ovat yhtiöiden omilla sivuilla."
+   ]
+  },
+  {
+   "title": "Lentoasemalta ensimmäiseen majapaikkaan",
+   "paragraphs": [
+    "Johannesburgissa Gautrainin lentokenttäjuna kulkee O.R. Tambosta Marlboroon ja Sandtoniin. Sandtonissa voit vaihtaa Rosebankiin, Parkiin, Pretoriaan ja Hatfieldiin. Junat ja Gautrainin bussit kulkevat päivittäin klo 05.30–20.30, arkisin ruuhka-aikaan 10 minuutin välein ja muulloin 20 minuutin välein. Jos laskeudut myöhään illalla, tarvitset lentokenttähotellin tai varatun kuljetuksen. Syyskuun 1. päivästä 2026 alkaen kertalippu lentoasemalta maksaa Sandtoniin tai Marlboroon ZAR 228, Rosebankiin tai Parkiin ZAR 240 ja Pretoriaan tai Hatfieldiin ZAR 258. Näytä lähimaksukorttia sisään ja ulos kulkiessasi tai osta Gautrain-kortti ZAR 21:lla ja lataa sille vähintään ZAR 38. Lentoaseman juna-asemalla ei ole pysäköintiä.",
+    "Junat kuuluvat turvallisempiin kulkutapoihin, mutta älä kävele asemalle tai asemalta pimeän tultua. Sovi hotellin kuljetuksesta tai tilaa sovelluksella nouto Sandtonista tai Rosebankista. [Johannesburgin opas](south-africa/johannesburg) neuvoo, missä yöpyä asemien lähellä.",
+    "Kapkaupungin MyCiTi-lentokenttäbussi on toistaiseksi poissa käytöstä, joten varaa hotellin kuljetus tai sovelluskyyti (Uber tai Bolt) ennen lentoa. Kaupungissa MyCiTin matkustajat tarvitsevat myconnect-kortin (ZAR 40 asemakioskeista ja kaupoista. Busseissa ei käy käteinen). Matka maksaa ZAR 15,00–52,50 ja päivälippu ZAR 130. MyCiTi sopii keskustaan ja Atlantin rannikolle, mutta ei township-alueille.",
+    "Cape Town International luettelee hyväksytyt kuljetusyhtiöt: Uber ja Bolt sovellustensa kautta, kuljetusyhtiöt Citi Hopper ja Centurion Tours sekä ilman varausta kuljetuskioskeilta klo 05.00–keskiyö saatavat viralliset lentokenttätaksit. Älä ota kyytiä kuljettajalta, joka tulee tarjoamaan sitä terminaalissa. Saksa varoittaa saapumishallissa vääriä Uber-tunnuksia käyttävistä henkilöistä, jotka painostavat matkailijoita perumaan sovellusvarauksensa. Varaa ja maksa siis vain sovelluksessa.",
+    "Durbanin King Shaka International Airportilla neljä kuljetusyhtiötä (Airbus, Margate, Skyways ja Southern Shuttle) lähtee kansainvälisten saapuvien lentojen hallin ulkopuolelta. Seitsemän taksiyhtiötä palvelee saapumisterminaalissa. Kysy hotellilta, mitä yhtiötä se käyttää, tai tilaa kyyti sovelluksella. Varaa yksityinen kuljetus etukäteen, jos haluat kiinteän hinnan. East Coast Shuttle Services veloittaa yhdeltä tai kahdelta hengeltä Umhlangaan ZAR 450 ja rantakadulle ZAR 550. Kansainvälisiltä lennoilta saapuville tulee lisämaksu."
+   ]
+  },
+  {
+   "title": "Sovelluskyydit ja taksit kaupungeissa",
+   "paragraphs": [
+    "Illalla Kapkaupungissa, Johannesburgissa ja Durbanissa helpointa on tilata kyyti kansainvälisestä sovelluksesta. Bolt ei julkaise kiinteitä lentoasema- tai kaupunkihintoja. Sovellus näyttää kyydin hinnan ennen vahvistusta. Varaa vain sovelluksessa, tapaa kuljettaja merkityllä noutoalueella ja tarkista kuljettaja ja rekisterikilpi ennen kyytiin nousemista. Rikolliset ovat esiintyneet sovelluskyytien kuljettajina lentoasemilla. Sovi nouto taksitolppien ulkopuolelle, sillä tavallisten taksien ja sovelluskyytien kuljettajien välillä on ollut yhteenottoja.",
+    "Minibussitaksit ovat työmatkalaisten yhteisiä julkisia pikkubusseja kaupunkien ja township-alueiden välillä. Matkailijoita on ryöstetty kyydissä ja bussiasemilla, joten vältä niitä. Pyydä suurkaupunkien ulkopuolella hotellia tai ravintolaa tilaamaan luvallinen taksi kadulta pysäyttämisen sijaan."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mille lentoasemalle kannattaa lentää Krugeria varten?",
+   "a": "Valitse Skukuza (SZK) Skukuzaan ja lähileireille. Airlinkillä on yksi päivittäinen lento Kapkaupungista ja kaksi Johannesburgista. Valitse Kruger Mpumalanga International (MQP) Mbombelan lähellä eteläisille porteille ja Hoedspruit (HDS) länsipuolen yksityisille suojelualueille."
+  },
+  {
+   "q": "Kannattaako Johannesburgista Krugeriin ajaa vai lentää?",
+   "a": "Aja, jos laskeudut O.R. Tamboon ja majoitut Hazyview’ssa tai eteläisellä leirillä. Matka on noin 385 km eli noin 4 tuntia 40 minuuttia ajoa. N4:n tietullit ovat ZAR 210 ja pienen auton polttoaine noin ZAR 610 suuntaansa. Lennä Skukuzaan Airlinkillä alkaen ZAR 2 114, jos haluat säästää päivän ajolta tai lähdet Kapkaupungista."
+  },
+  {
+   "q": "Voinko ajaa Etelä-Afrikassa omalla ajokortillani?",
+   "a": "Kyllä, jos se on asuinmaasi varsinainen ajokortti ja painettu englanniksi. Muiden korttien kanssa tarvitaan kansainvälinen ajokortti. Se kannattaa ottaa joka tapauksessa mukaan, sillä vakuutus- ja vuokrausyhtiöt pyytävät sitä usein korvausta haettaessa."
+  },
+  {
+   "q": "Kulkeeko Johannesburgin ja Kapkaupungin välillä juna?",
+   "a": "Loman suunnitteluun sopivaa junaa ei oikein ole. Useimmat lentävät, ja Greyhoundin kaukobussi kestää noin 20 h 36 min. Luksusjunat Blue Train ja Rovos Rail kulkevat Gautengin ja Kapkaupungin välillä, ja matka niillä on itsessään elämys."
+  },
+  {
+   "q": "Kauanko Kapkaupungista Garden Routelle kestää ilman autoa?",
+   "a": "Greyhound ilmoittaa Kapkaupungista Georgeen noin 6 h 35 min ja Plettenberg Bayhin noin 7 h 57 min. Keskihinnat ovat ZAR 470 ja noin ZAR 500."
+  },
+  {
+   "q": "Mitä Gautrain maksaa O.R. Tambon lentoasemalta?",
+   "a": "Syyskuun 1. päivästä 2026 alkaen kertamatka maksaa Sandtoniin ZAR 228, Rosebankiin ZAR 240 ja Pretoriaan ZAR 258. Maksa lähimaksukortilla tai ZAR 21:n Gautrain-kortilla, jolle on ladattu vähintään ZAR 38. Junat kulkevat päivittäin 05.30–20.30."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Skukuza Airport · Airlinkin Skukuzan aikataulu",
+   "supports": "Airlink Kapkaupunki–Skukuza 4Z651 päivittäin 10.30–12.55, Skukuza–Kapkaupunki 11.45–14.35, Johannesburg–Skukuza päivittäin 10.05–11.05 ja 13.05–14.05 sekä paluulennot."
+  },
+  {
+   "label": "Skukuza Airport · Palvelut ja kuljetukset",
+   "supports": "Avisin ja Budgetin autonvuokraus, Avis Point2Pointin bussi Skukuza Main Campiin, ei yöpysäköintiä. Majoituspaikan kuljetukset sovittava etukäteen."
+  },
+  {
+   "label": "Department of Mineral and Petroleum Resources · Polttoainehinnat (marraskuun 2026 hinnanmuutoksen asiakirjat)",
+   "supports": "Polttoainehinnat 4. marraskuuta 2026 alkaen. Linkitetyn marraskuun 2026 hintaerittelyn mukaan lyijytön 95 maksaa rannikolla 2 937 senttiä litralta ja lyijytön 93 sisämaassa 2 987 senttiä. Ne ovat 2. joulukuuta 2026 tehdyn hinnanalennuksen lähtöhinnat."
+  },
+  {
+   "label": "Kruger Mpumalanga International Airport · Minne voin lentää?",
+   "supports": "Kohteet MQP:ltä: Kapkaupunki, Durban, Johannesburg, Livingstone, Vilanculos ja Victoria Falls."
+  },
+  {
+   "label": "Kruger Mpumalanga International Airport · Lentoyhtiöt",
+   "supports": "Airlink ja FlySafair palvelevat lentoasemaa."
+  },
+  {
+   "label": "Kruger Mpumalanga International Airport · Autonvuokraus",
+   "supports": "Lentoasemalla ovat Budget, Tempest, First Car Rental ja Europcar."
+  },
+  {
+   "label": "Eastgate Airport (Hoedspruit) · Lentotiedot",
+   "supports": "Airlinkin, Cemairin ja FlySafairin reittilennot. Lentoasemaa käyttävät tilauslentoyhtiöt."
+  },
+  {
+   "label": "Eastgate Airport (Hoedspruit) · Etusivu",
+   "supports": "Yhteys yksityisille riistansuojelualueille ja Krugeriin. Palvelee yli 70:tä majoituskohdetta. Sisään Orpen Gaten kautta."
+  },
+  {
+   "label": "Airports Company South Africa · Tietoa George Airportista",
+   "supports": "George on Garden Routen varrella Kapkaupungin ja Port Elizabethin puolivälissä."
+  },
+  {
+   "label": "Airports Company South Africa · George Airportin lentoyhtiöt",
+   "supports": "Airlink, FlySafair ja Cemair George Airportilla."
+  },
+  {
+   "label": "South African Airways · Lennot Etelä-Afrikkaan",
+   "supports": "SAA myy yhteyksiä Johannesburg–Kapkaupunki, Johannesburg–Durban ja Kapkaupunki–Durban. Hintasivu 1. joulukuuta 2026: JNB–CPT meno-paluu turistiluokassa alkaen ZAR 3 355 (8. joulukuuta 2026 – 4. tammikuuta 2027), JNB–DUR alkaen ZAR 1 794 (31. joulukuuta 2026 – 7. tammikuuta 2027). Hinnat merkitty tähdellä, nähty viimeksi enintään 1 päivä sitten."
+  },
+  {
+   "label": "LIFT · Etusivu",
+   "supports": "Päivittäiset lennot Johannesburgin, Kapkaupungin ja Durbanin välillä."
+  },
+  {
+   "label": "Pace Car Rental · Kapkaupungin autonvuokrahinnat",
+   "supports": "D-ryhmän automaattivaihteinen Toyota Starlet: ZAR 735 päivässä tai vähintään 7 päiväksi ZAR 615 (17. marraskuuta – 9. joulukuuta 2026 ja vuonna 2027 11. tammikuuta – 15. huhtikuuta), ZAR 795 / 665 (10. joulukuuta 2026 – 10. tammikuuta 2027), ZAR 625 / 535 16. huhtikuuta 2027 alkaen. 200 km päivässä, ZAR 4,60 lisäkilometriltä, ZAR 5 000:n vakuus. Vuokraajan oltava vähintään 23-vuotias. Vakuutus ei kata sorateitä, laseja, renkaita, vanteita eikä huolimattomuutta."
+  },
+  {
+   "label": "Pace Car Rental · Yhdensuuntainen autonvuokraus",
+   "supports": "Yhdensuuntaiset vuokraukset Pacen toimipisteiden välillä, muun muassa Kapkaupungin lentoaseman ja Georgen välillä."
+  },
+  {
+   "label": "South African Tourism · Etelä-Afrikassa autolla",
+   "supports": "Nopeusrajoitukset yleensä taajamissa 60 km/h, pienemmillä teillä 100 km/h ja valtateillä 120 km/h. Useimmilla huoltoasemilla käyvät yleisimmät luottokortit. Työntekijät tankkaavat auton ja pyynnöstä tarkistavat renkaat, öljyn ja veden sekä puhdistavat ikkunat. Noin ZAR 5:n juomaraha on tavallinen. Tulliasemilla käyvät luottokortit ja käteinen."
+  },
+  {
+   "label": "DIRCO (Etelä-Afrikan Pariisin-suurlähetystö) · Ajokortit",
+   "supports": "Ulkomaalaiset tarvitsevat asuinmaansa varsinaisen ajokortin. Englanninkielinen kortti kelpaa. Muulloin tarvitaan kansainvälinen ajokortti."
+  },
+  {
+   "label": "Britannian FCDO · Etelä-Afrikka: turvallisuus",
+   "supports": "Brittiläinen kuvallinen ajokortti kelpaa enintään 12 kuukautta, ja paperikortin kanssa tarvitaan vuoden 1968 sopimuksen mukainen kansainvälinen ajokortti. Kansainvälisesti tunnetut kyytisovellukset ovat turvallisempia kulkutapoja. Vuokraamoilla voi olla tiukempia vaatimuksia. Väkivaltarikollisuus ja kohdennetut hyökkäykset Kapkaupungin lentoasemalle ja sieltä pois ajettaessa ovat lisääntyneet myös vuokra-autoilla liikkuvia matkailijoita vastaan. Käytä M3- ja N2-teitä R300:n sijaan ja liittymää 16 Kapkaupungin lentoasemalta. SANParks kehottaa välttämään Numbi Gatea matkailijan kuolemaan johtaneen väkivaltaisen hyökkäyksen jälkeen. Portille johtavalla R538-tiellä on ollut mielenosoituksia ja väkivaltaisia välikohtauksia (FCDO:n oma tieto). Älä palauta vuokra-autoa yöllä. Julkisissa kaukojunissa ja kaukoliikenteen busseissa on suurempi varkauksien, väkivallan ja epäluotettavan liikenteen riski. Gautrain ja MyCiTi (keskusta ja Atlantin rannikko) kuuluvat turvallisempiin kulkutapoihin. Älä kävele Gautrain-asemille tai niiltä pois pimeän tultua. Älä käytä MyCiTiä township-alueille."
+  },
+  {
+   "label": "Kanadan hallitus · Etelä-Afrikan matkustusohjeet",
+   "supports": "Vasemmanpuoleinen liikenne. Jos ajat, vältä ajamista pimeän tultua. Kansainvälistä ajokorttia suositellaan vahvasti, eikä sitä voi hankkia Etelä-Afrikasta. Vakuutus- ja vuokrausyhtiöt vaativat sitä usein korvaushakemusten hyväksymiseksi. Vältä julkisia pikkubusseja (matkailijoita ryöstetty kyydissä ja bussiasemilla). Gautrain, Blue Train, Rovos Rail ja Shosholoza Meyl ovat turvallisia ja luotettavia. Vältä muita junia. Johannesburgin rautatieaseman ympäristö on vaarallinen. Käytä hotellin tai ravintolan valitsemaa luvallista taksia. Sovi sovelluskyydin nouto taksitolppien ulkopuolelle. Numbi Gate."
+  },
+  {
+   "label": "Auswärtiges Amt · Etelä-Afrikka: matkustus- ja turvallisuusohjeet",
+   "supports": "Vältä pitkiä ajomatkoja pimeän tultua. Vasemmanpuoleinen liikenne. Kansainvälinen ajokortti vaaditaan, ja se kelpaa vain kansallisen kortin kanssa (saksalaiset kuljettajat). Kapkaupungin lentoaseman saapumishallissa vääriä Uber-tunnuksia käyttävät henkilöt painostavat matkailijoita perumaan sovellusvarauksiaan. Vältä Johannesburgin, Pretorian, Gqeberhan ja Durbanin keskustojen liikealueita kaikkina vuorokaudenaikoina."
+  },
+  {
+   "label": "SANRAL · Tietullit 1. maaliskuuta 2026 alkaen",
+   "supports": "Tsitsikamman tulliasema (N2), luokka 1: ZAR 73,00 1. maaliskuuta 2026 alkaen."
+  },
+  {
+   "label": "TRAC N4 · Tulliasemat ja tietullit",
+   "supports": "N4-tullitiellä Tshwanen itäpuolelta Maputoon on kuusi päätien ja neljä ramppien tulliasemaa. Luokan 1 tietullit 1. maaliskuuta 2026 alkaen ovat päätien Middelburgissa ZAR 84,00 ja Machadossa ZAR 126,00. Luokassa 1 käyvät Visa ja Mastercard."
+  },
+  {
+   "label": "Greyhound · Reitit ja pysäkit",
+   "supports": "Reitit Kapkaupungista ja Johannesburgista. Pysäkkejä muun muassa Georgessa, Knysnassa, Plettenberg Bayssa, Mossel Bayssa, Mbombelassa, Hazyview’ssa ja Malalanessa."
+  },
+  {
+   "label": "Greyhound · Tietoa yhtiöstä",
+   "supports": "Yli 180 pysäkkiä eri puolilla maata."
+  },
+  {
+   "label": "Greyhound · Lipunmyyntipisteet",
+   "supports": "Kapkaupunki: Long Distance Bus Facility, Railway Station, 1 Old Marine Drive. Johannesburg: Park Station City Transit Centre, 96 Rissik St, Johannesburgin keskustan liikealue."
+  },
+  {
+   "label": "Greyhound · Kapkaupungista Georgeen",
+   "supports": "Kaukobussi Kapkaupunki–George noin 6 h 35 min, keskihinta ZAR 470. Reitit Länsi-Kapista: Kapkaupunki/Bellville–Johannesburg/Tshwane aamulla, keskipäivällä ja illalla sekä Kapkaupunki/Bellville–East London. Reittiluettelossa on Kapkaupunki–Port Elizabeth."
+  },
+  {
+   "label": "Greyhound · Kapkaupungista Plettenberg Bayhin",
+   "supports": "Kaukobussi Kapkaupunki–Plettenberg Bay noin 7 h 57 min, keskihinta noin ZAR 500."
+  },
+  {
+   "label": "Greyhound · Johannesburgista Nelspruitiin",
+   "supports": "Kaukobussi Johannesburg–Nelspruit noin 4 h 45 min, keskihinta noin ZAR 580. Palautusmaksu ZAR 50 ja uudelleenvarausmaksu ZAR 70."
+  },
+  {
+   "label": "Greyhound · Johannesburgista Durbaniin",
+   "supports": "Kaukobussi Johannesburg–Durban noin 8 h 15 min. Peruutusehdot."
+  },
+  {
+   "label": "Greyhound · Johannesburgista Kapkaupunkiin",
+   "supports": "Noin 20,6 tuntia ja 1 455 km."
+  },
+  {
+   "label": "Greyhound · Kapkaupungista Knysnaan",
+   "supports": "Kaksi matkatavaraa, enintään 25 kg yhteensä. Ole pysäkillä viimeistään 30 minuuttia ennen lähtöä."
+  },
+  {
+   "label": "Gautrain · Yleistä tietoa",
+   "supports": "Lentokenttäjuna yhdistää O.R. Tambon Marlboroon ja Sandtoniin. Lähijunalinja Rosebankiin, Parkiin, Pretoriaan ja Hatfieldiin. Junat ja bussit päivittäin 05.30–20.30, junat ruuhka-aikaan 10 minuutin välein ja muulloin 20 minuutin välein. Gautrain-kortti ZAR 21, vähimmäissaldo ZAR 38 tai lähimaksukortti. Ei pysäköintiä lentoaseman juna-asemalla."
+  },
+  {
+   "label": "Gautrain · Hinnat 1. syyskuuta 2026 alkaen",
+   "supports": "Kertaliput O.R. Tambosta: Sandton ja Marlboro ZAR 228, Rosebank ja Park ZAR 240, Pretoria ja Hatfield ZAR 258. Kortti ZAR 21, vähimmäissaldo ZAR 38."
+  },
+  {
+   "label": "France Diplomatie · Etelä-Afrikka: turvallisuus",
+   "supports": "Kapkaupunki: vältä kävelyä rautatieaseman lähellä päivin ja öin. Kaikkialla: vältä bussi- ja rautatieasemia ja niiden ympäristöä klo 17.00 jälkeen ja ole päivällä valppaana. Älä aja yöllä taajamien ulkopuolella."
+  },
+  {
+   "label": "MyCiTi · Lentokenttäpalvelut",
+   "supports": "Lentoaseman bussiyhteys on tilapäisesti keskeytetty."
+  },
+  {
+   "label": "Airports Company South Africa · Cape Town Internationalin joukkoliikenne",
+   "supports": "Hyväksytyt kuljetusyhtiöt: Uber, Bolt, Citi Hopper ja Centurion Tours sekä virallinen lentokenttätaksi ilman varausta (klo 5 aamulla – keskiyö). Älä ota vastaan pyytämättä tarjottuja kyytejä."
+  },
+  {
+   "label": "Airports Company South Africa · King Shaka Internationalin joukkoliikenne",
+   "supports": "Bussikuljetukset kansainvälisten saapuvien lentojen hallin ulkopuolelta: Airbus Shuttle, Margate Shuttle, Skyways Shuttle ja Southern Shuttle. Saapumisterminaalissa toimii seitsemän taksiyhtiötä."
+  },
+  {
+   "label": "MyCiTi · Hanki myconnect-kortti",
+   "supports": "Jokainen matkustaja tarvitsee myconnect-kortin (alle 4-vuotiaat ilmaiseksi). Kortti maksaa ZAR 40 MyCiTin asemakioskeissa ja osallistuvissa liikkeissä. Bussissa ei käy käteinen eikä ole vaihtorahaa."
+  },
+  {
+   "label": "Baz Bus · Matkaliput",
+   "supports": "Lähtöpisteet Kapkaupunki ja Port Elizabeth. Hop on hop off -lipuissa valitaan lähtö- ja päätepiste, ei aikarajaa. Yksi suunta Kapkaupunki–Port Elizabeth alkaen USD 199, tarjouksessa USD 119. Matkaliput kumpaankin suuntaan: 8 päivää USD 219 (tarjouksessa USD 139), 14 päivää USD 259 (169), 21 päivää USD 299 (199)."
+  },
+  {
+   "label": "Baz Bus · Kapkaupungista Knysnaan bussilla",
+   "supports": "Nouto ja kyydistäjättö hotelleilla ja hostelleilla jokaisella pysäkillä. Lähtö Kapkaupungista klo 07.00. Kaikki 14 pysäkkiä yhteen suuntaan Port Elizabethiin USD 119, aikaa matkaan 12 kuukautta. Loka–helmikuussa päivittäiset lähdöt kumpaankin suuntaan. Maalis–syyskuussa Kapkaupungista Port Elizabethiin (Baz Bus kutsuu suuntaa läntiseksi) kuljetaan vain maanantaisin, keskiviikkoisin, perjantaisin, lauantaisin ja sunnuntaisin."
+  },
+  {
+   "label": "South African Tourism · Etelä-Afrikassa bussilla",
+   "supports": "Mainitut bussiyhtiöt: Greyhound, Intercape ja Baz Bus (hop on hop off, ovelta ovelle)."
+  },
+  {
+   "label": "South African Tourism · Junamatkat",
+   "supports": "Blue Train ja Rovos Rail luksusjunamatkoina. Juna on suosittu välillä Johannesburg (Pretoria)–Kapkaupunki. Rovosin kuninkaalliset sviitit ja maisemavaunu. Ravintolavaunupalvelu. Blue Trainissa nukahdat Karoon kuun alla ja heräät Kapin viinitilojen maisemiin matkalla Kapkaupunkiin."
+  },
+  {
+   "label": "OpenStreetMap, maantie-etäisyydet (OSRM-reititys OSM-aineistolla)",
+   "supports": "Kapkaupungin keskustasta Georgeen noin 433 km N2:ta pitkin. O.R. Tambo–Hazyview noin 385 km (OSRM 384–387 km lähtöpisteestä riippuen), noin 4 h 40 min ajoa: R21, N12 eMalahlenin N4:lle, N4 itään Middelburgin ohi Machadodorpiin ja R40 Mbombelan kautta."
+  },
+  {
+   "label": "MyCiTi · Vuosittainen hinnanmuutos 1. heinäkuuta 2026",
+   "supports": "Heinäkuun 1. päivästä 2026 alkaen: myconnect-kortti ZAR 40, kertamatkat ZAR 15,00–52,50 (matkan pituuden ja ruuhka-ajan mukaan), päivälippu ZAR 130."
+  },
+  {
+   "label": "Airlink · Skukuza Airport",
+   "supports": "Airlinkin reittilennot Skukuzaan Johannesburgista ja Kapkaupungista. Aikataulu: 4Z651 Kapkaupunki–Skukuza päivittäin 10.30–12.55, 4Z861 ja 4Z865 Johannesburgista 10.05 ja 13.05. Lento Kapkaupungista alkaen ZAR 3 216 ja Johannesburgista alkaen ZAR 2 114 (ilmoitetut hinnat merkitty tähdellä)."
+  },
+  {
+   "label": "Department of Mineral and Petroleum Resources (gov.za) · Polttoainehintojen muutos 2. joulukuuta 2026 alkaen",
+   "supports": "Tiedote 1. joulukuuta 2026: 93- ja 95-bensiini halpenevat 352 senttiä litralta 2. joulukuuta 2026 alkaen (marraskuun hinnoista 95 rannikolla ZAR 29,37 ja 93 sisämaassa ZAR 29,87 päädytään hintoihin ZAR 25,85 ja ZAR 26,35 litralta)."
+  },
+  {
+   "label": "Bolt · Cape Town Airport (CPT)",
+   "supports": "Boltin hinnat lentoasemalle ja sieltä pois vaihtelevat liikenteen ja muiden tekijöiden mukaan. Sovellus näyttää hinnan ennen kyytiä."
+  },
+  {
+   "label": "East Coast Shuttle Services · Hinnat King Shaka International Airportilta",
+   "supports": "Yksityiset kuljetukset King Shaka International Airportilta: Umhlanga ZAR 450 ja North Beach–South Beach ZAR 550 sedanilla 1–2 matkustajalle. Kansainvälisten saapuvien lentojen lisämaksu ZAR 150–250."
+  },
+  {
+   "label": "Baz Bus · Port Elizabethista Kapkaupunkiin",
+   "supports": "Port Elizabethista Kapkaupunkiin: päivittäiset lähdöt loka–helmikuussa. Maalis–syyskuussa maanantaisin, tiistaisin, torstaisin, lauantaisin ja sunnuntaisin."
+  }
+ ],
+ "airport": {
+  "name": "O.R. Tambo International Airport"
+ },
+ "photos": {
+  "transport-south-africa-1": {
+   "alt": "Chapman's Peak Drive on louhittu Atlantin yläpuoliseen kallioon lähellä Kapkaupunkia",
+   "caption": "Chapman's Peak Drive Hout Bayn ja Noordhoekin välissä, yksi Kapin niemimaan reiteistä, joille pääset vuokra-autolla"
+  },
+  "transport-south-africa-7": {
+   "alt": "Ilmakuva Wildernessin pitkästä hiekkarannasta, jonka tuntumassa N2 kulkee hiekkadyynien ja laguunien välissä",
+   "caption": "N2 Wildernessin rannikolla, Garden Routen osuus Georgen ja Sedgefieldin välissä"
+  },
+  "transport-south-africa-3": {
+   "alt": "MyCiTi-bussi Civic Centren asemalla Kapkaupungin keskustassa",
+   "caption": "MyCiTi-bussi Civic Centren asemalla, lentoasemalinjan A01 keskustan päätepisteessä"
+  },
+  "transport-south-africa-4": {
+   "alt": "Gautrain-aseman sisäänkäynti Sandtonissa, Johannesburgissa",
+   "caption": "Gautrain-asema Sandtonissa, O.R. Tambon lentokenttäjunan ensimmäinen pysäkki"
+  },
+  "transport-south-africa-6": {
+   "alt": "Kullanvärinen ja valkoinen Gautrain-juna laiturilla O.R. Tambon lentoaseman juna-asemalla",
+   "caption": "Gautrain O.R. Tambo International Airportin asemalla, josta Sandtonin lentokenttälinja alkaa"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-02",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

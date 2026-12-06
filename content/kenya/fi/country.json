@@ -1,0 +1,53 @@
+{
+ "title": "Kenian matkaoppaat: Maasai Mara, Amboseli, Nairobi ja rannikko",
+ "description": "Suunnittele safari Maasai Marassa, Amboselissa tai Laikipiassa ja lisää Diani tai Watamu rannikolla. Selvitä eTA, puistomaksut, hinnat ja matkakaudet.",
+ "heading": "Kenia",
+ "intro": "Ensimmäinen Kenian-matka alkaa yleensä Nairobista ja jatkuu Maasai Maran ruohotasangoille, joilla päivä alkaa safariajelulla ennen auringonnousua. Amboselissa näet norsuja Kilimanjaron juurella ja Laikipiassa ja Samburussa kuivempaa pohjoista. Lyhyellä lennolla itään vaihdat savannin Intian valtamereen Dianissa tai Watamussa. Valitse ensin puistot ja sovita sitten matkakausi, lennot ja yöpymiset niiden ympärille.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Pääkaupunki ja portti Keniaan: kansallispuisto kaupungin laidalla, norsujen orpokoti ja Giraffe Centre sekä safarilentojen Wilson Airport."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara ja hautavajoama",
+   "intro": "Maasai Maran avoimet tasangot ja yksityiset suojelualueet sekä Naivashan makeavetinen järvi ja Hell’s Gaten rotkovaellukset."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Soita, pölyisiä tasankoja ja suuria norsulaumoja Kilimanjaron juurella lähellä Tansanian rajaa."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta ja Samburu",
+   "intro": "Laikipian ylätasangon suojelualueet Mount Kenyan juurella sekä pohjoisen kuivat suojelualueet Ewaso Ng’iro -joen varrella."
+  },
+  {
+   "slug": "coast",
+   "name": "Rannikko",
+   "intro": "Valkohiekkaisia rantoja, koralliriuttoja ja swahiliruokaa Dianissa Mombasan eteläpuolella ja Watamussa Malindin eteläpuolella."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Matkakohteet",
+   "title": "Mitkä puistot ja rannat voit yhdistää?",
+   "description": "Valitse Mara, Amboseli, Laikipia tai Samburu ja päätä, vietätkö matkan lopuksi muutaman yön rannikolla."
+  },
+  {
+   "slug": "planning",
+   "name": "Suunnittele matkasi",
+   "title": "Ennen kuin varaat matkan",
+   "description": "Selvitä eTA, puistomaksut, sadekaudet, liikkuminen sekä kahden hengen safari- ja rantamatkan kustannukset."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Matkareitit",
+   "title": "Seuraa reittiä yö yöltä",
+   "description": "Seitsemän päivää safarilla Nairobista tai kymmenen päivää, joista kolme yötä Dianin rannalla."
+  }
+ ]
+}

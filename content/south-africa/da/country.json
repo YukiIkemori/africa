@@ -1,0 +1,43 @@
+{
+ "title": "Rejseguider til Sydafrika: Cape Town, Garden Route og Kruger",
+ "description": "Planlæg Cape Town, vinområderne, Garden Route, en safari i Kruger eller begge dele. Læs om indrejse, bilkørsel, priser, årstider og sikkerhed.",
+ "heading": "Sydafrika",
+ "intro": "De fleste førstegangsrejser til Sydafrika kombinerer to vidt forskellige steder: Cape Town med Taffelbjerget over byen og vindalene en time inde i landet, og Krugers bush i nordøst, hvor dagen begynder ved parkens port før solopgang. En indenrigsflyvning forbinder dem på cirka to timer. Vælg den ene eller begge dele, og planlæg så overnatninger, lejebil og årstid ud fra det.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Cape Town og Western Cape",
+   "intro": "Cape Town, vindalene ved Stellenbosch og Franschhoek, hvalsæsonen i Hermanus og køreturen ad Garden Route østpå til Knysna og Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger og Panorama Route",
+   "intro": "Johannesburg som udgangspunkt, Krugers lejre og private reservater og udsigtspunkterne over kløften langs Panorama Route undervejs."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban og KwaZulu-Natal",
+   "intro": "Durbans strandpromenade og indiske mad samt basaltvæggene og vandrestierne i uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Rejsemål",
+   "title": "Hvilke steder kan du kombinere?",
+   "description": "Vælg mellem Kap-regionen, bushen omkring Kruger og bjergene i KwaZulu-Natal. Find den base og den køretur, hvert område kræver."
+  },
+  {
+   "slug": "planning",
+   "name": "Planlæg din rejse",
+   "title": "Inden du lægger dig fast på rejsen",
+   "description": "Få styr på indrejse, penge, årstid, bilkørsel og sikkerhed, og se, hvad en ti dages rejse koster for to."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Rejseruter",
+   "title": "Følg ruten nat for nat",
+   "description": "Ti dage fra Cape Town ad Garden Route eller fjorten med en flyvetur til Kruger."
+  }
+ ]
+}

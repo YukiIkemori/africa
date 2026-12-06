@@ -1,0 +1,2068 @@
+{
+ "seed": 82606,
+ "samples": {
+  "de": {
+   "lang": "de",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/de/maasai-mara.json",
+     "path": "sections[1].paragraphs[3]",
+     "en": "**Talek and the centre.** Talek Gate stands in open savannah on the Talek River, the stream that divides the eastern side of the reserve from the west, and a cluster of camps has grown up around it, with Talek village close by. In the migration months the herds cross the Talek as well as the Mara, and Nile crocodiles lie in both rivers. Basecamp sits on the riverbank here, next to the Basecamp Nature Forest and its Maasai beading centre, and its bird walk follows the Talek Trail along the water.",
+     "before": "am Talek, der in diesem Teil des Reservats Ost und West trennt",
+     "after": "am Talek, der den Osten des Reservats vom Westen trennt",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/de/samburu.json",
+     "path": "sections[5].paragraphs[2]",
+     "en": "West Gate Conservancy, about 400 km² along the river west of Samburu National Reserve, is the community land where the Samburu herd beside wildlife. Up to 500 Grevy's zebras live there, and Ewaso Lions works with young Samburu warriors in its Warrior Watch programme, who warn herders where lions are moving and help the rangers track wildlife. The conservancy is open only to guests of Sasaab Lodge, whose nightly rate includes its fees. In the Sera Community Conservancy, also in Samburu County, Saruni Rhino takes guests over 16 to track black rhinos on foot, one session a day; on its 2026 sheet a night costs USD 500 to 700 per person by season plus a USD 175 conservation fee, with a two-night minimum, and the camp is closed from 16 March to 31 May and in November.",
+     "before": "die Hirten warnen, wenn Löwen unterwegs sind",
+     "after": "die Hirten warnen, wo Löwen unterwegs sind",
+     "booking_critical": false,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 4,
+   "patterns": [
+    "small meaning shifts in descriptive clauses (added restriction 'in diesem Teil'; 'where' rendered as 'when')",
+    "not counted (style): currency placed on the upper bound of ranges ('250 bis USD 275', '10 bis USD 20'); normalised to 'USD 250 bis 275' in the sampled row and 4 other strings (festivals-and-events-kenya, solo-female-travel-kenya)"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "fr": {
+   "lang": "fr",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 1,
+   "booking_critical": 1,
+   "errors": [
+    {
+     "file": "content/kenya/fr/solo-female-travel-kenya.json",
+     "path": "sections[2].paragraphs[5]",
+     "en": "The camp asks for at least two nights",
+     "before": "Prévoyez au moins deux nuits.",
+     "after": "Le camp exige un séjour d’au moins deux nuits.",
+     "booking_critical": true,
+     "kind": "condition"
+    }
+   ],
+   "extra_fixes": 8,
+   "non_error_fixes": [
+    {
+     "file": "content/kenya/fr/kenya-7-days.json",
+     "path": "sections[8].paragraphs[3]",
+     "before": "Le tarif du vol vers chez vous dépend de votre point de départ.",
+     "after": "Le prix du vol international dépend de votre point de départ.",
+     "note": "clarity only; literal 'flight home' read as the flight back, while the paragraph prices a London–Nairobi return"
+    }
+   ],
+   "patterns": [
+    "camp minimum-stay requirement ('asks for at least two nights') softened to reader advice ('Prévoyez'); grep found no other instance",
+    "spelling variant 'kenyan' (8 strings, diani-beach and solo-female-travel-kenya) normalised to 'kényan' used in the other 177 strings (not counted as an error)",
+    "'airstrip transfers' rendered 'transferts liés à la piste/l’aérodrome' in several guides: awkward but correct, left"
+   ],
+   "english_issues": [
+    "kenya-7-days sections[8].paragraphs[3]: 'The flight home depends on where you start' uses 'flight home' for the outbound/return international flight; consider 'The international flight depends on where you start'"
+   ],
+   "verdict": "PASS"
+  },
+  "it": {
+   "lang": "it",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/it/first-trip-kenya.json",
+     "path": "sections[1].paragraphs[2]",
+     "en": "Choose Diani for the easy flight from Nairobi and the dolphin day, and Watamu for turtles, ruins and a smaller village. Three nights is enough for either after a safari. Our [Watamu guide](kenya/watamu) covers the marine park, Gede and the creek.",
+     "before": "Scegliete Diani per il comodo volo da Nairobi e la giornata con i delfini, e Watamu per le tartarughe marine, le rovine e il villaggio più piccolo. Dopo il safari bastano tre notti per entrambe le mete. La nostra [guida a Watamu](kenya/watamu) descrive il parco marino, Gede e l’insenatura.",
+     "after": "Scegliete Diani per il comodo volo da Nairobi e la giornata con i delfini, e Watamu per le tartarughe marine, le rovine e il villaggio più piccolo. Dopo il safari bastano tre notti per l’una o per l’altra. La nostra [guida a Watamu](kenya/watamu) descrive il parco marino, Gede e l’insenatura.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/it/best-time-kenya.json",
+     "path": "sections[1].paragraphs[1]",
+     "en": "October is the hinge between the seasons. In the Mara it is still one of the driest months, the last of the long dry season that began in June and the reason most safaris are booked for those months; in Nairobi and on the coast the first showers of the short rains arrive.",
+     "before": "Ottobre è il mese di passaggio tra le stagioni. Nel Mara è ancora tra i mesi più secchi, l’ultimo della lunga stagione secca iniziata in giugno, per cui la maggior parte dei safari si prenota in quei mesi. A Nairobi e sulla costa arrivano i primi rovesci delle piccole piogge.",
+     "after": "Ottobre è il mese di passaggio tra le stagioni. Nel Mara è ancora tra i mesi più secchi, l’ultimo della lunga stagione secca iniziata in giugno, ed è per questo che la maggior parte dei safari si prenota per quei mesi. A Nairobi e sulla costa arrivano i primi rovesci delle piccole piogge.",
+     "booking_critical": false,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 1,
+   "patterns": [
+    "'either' rendered as 'entrambe' (reads as both destinations in one stay)",
+    "'booked for those months' rendered as booking made during those months ('si prenota in quei mesi')",
+    "Non-counted clarity fixes: 'uscite ... escono entro le 18:00' -> 'lasciano il parco entro le 18:00' (nairobi sections[0].paragraphs[1]); 'per tratta con Ukunda o Mombasa' -> 'all’andata e uno al ritorno, da e per Ukunda o Mombasa' (where-to-stay faqs[4].a, plus hotelBases[5].hotels[2].rate as the extra fix)"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "es": {
+   "lang": "es",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 0,
+   "booking_critical": 0,
+   "errors": [],
+   "extra_fixes": 0,
+   "patterns": [
+    "No real errors found. Minor, not counted: entry-kenya faqs[4].a elides 'de fiebre amarilla' after 'riesgo de transmisión' (clear from the question); 'airstrip transfers/cars' rendered as 'traslados aeroportuarios' (laikipia sections[6].p2, diani sections[7].p3), no direction added; '10%' vs '10 %' spacing varies across guides."
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "sv": {
+   "lang": "sv",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 4,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/sv/money-kenya.json",
+     "path": "sections[5].paragraphs[2]",
+     "en": "The child rate covers ages 6 to 17, and children aged five and under enter the KWS parks free. A vehicle with fewer than six seats adds KES 600 a day and one with 6 to 12 seats KES 1,500. The fees are paid online through the eCitizen platform, and paying before the day avoids queues at the gate; the gates take no cash, generally a card, and M-Pesa when the card system fails. At the Samburu reserves the child rate covers ages 3 to 11 in Samburu and 3 to 17 in Buffalo Springs and Shaba, guests of lodges inside Samburu pay USD 90 an adult, and the gates take cash in dollars or shillings, a Visa or Mastercard card or M-Pesa. Samburu and Isiolo counties, which run these reserves, have no fee table online, so these are the rates a safari operator's guide, samburureserve.com, lists; confirm them with your lodge.",
+     "before": "Barnpriset gäller från 6 till 17 år. Barn till och med fem år kommer in gratis i KWS-parkerna. Ett fordon med färre än sex säten kostar KES 600 extra per dag, ett fordon med 6 till 12 säten KES 1 500. Betala avgifterna på nätet via eCitizen. Om du betalar före besöksdagen slipper du köa vid grinden. Grinden tar inte kontanter, vanligen kort och M-Pesa när kortsystemet inte fungerar. I Samburu gäller barnpriset från 3 till 11 år, och i Buffalo Springs och Shaba från 3 till 17 år. Gäster vid lodger inne i Samburu betalar USD 90 per vuxen. Grinden tar kontanta dollar eller shilling, Visa eller Mastercard eller M-Pesa. Samburu och Isiolo, de län som sköter reservaten, har ingen avgiftstabell på nätet. Priserna kommer från safariarrangörens guide på samburureserve.com. Be ditt boende bekräfta dem.",
+     "after": "Barnpriset gäller från 6 till 17 år. Barn till och med fem år kommer in gratis i KWS-parkerna. Ett fordon med färre än sex säten kostar KES 600 extra per dag, ett fordon med 6 till 12 säten KES 1 500. Betala avgifterna på nätet via eCitizen. Om du betalar före besöksdagen slipper du köa vid grinden. Grindarna tar inte emot kontanter utan i regel kort, och M-Pesa när kortsystemet inte fungerar. I Samburu gäller barnpriset från 3 till 11 år, och i Buffalo Springs och Shaba från 3 till 17 år. Gäster vid lodger inne i Samburu betalar USD 90 per vuxen. Grinden tar kontanta dollar eller shilling, Visa eller Mastercard eller M-Pesa. Samburu och Isiolo, de län som sköter reservaten, har ingen avgiftstabell på nätet. Priserna kommer från safariarrangörens guide på samburureserve.com. Be ditt boende bekräfta dem.",
+     "booking_critical": false,
+     "kind": "grammar"
+    },
+    {
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "path": "faqs[4].a",
+     "en": "Almanara. Its rate is full board with water, soft drinks, beer and house wine, and one airport transfer each way from Ukunda or Mombasa, at USD 350 per person sharing, or USD 700 a night for two, on the rate African Spice Safaris, a Kenyan tour operator, lists.",
+     "before": "Almanara. Priset omfattar helpension med vatten, läsk, öl och husets vin samt en flygplatstransfer i vardera riktningen för Ukunda eller Mombasa. Den kenyanska researrangören African Spice Safaris anger USD 350 per person vid delat boende, alltså USD 700 per natt för två.",
+     "after": "Almanara. Priset omfattar helpension med vatten, läsk, öl och husets vin samt en flygplatstransfer åt vardera hållet, från Ukunda eller Mombasa. Den kenyanska researrangören African Spice Safaris anger USD 350 per person vid delat boende, alltså USD 700 per natt för två.",
+     "booking_critical": false,
+     "kind": "grammar"
+    },
+    {
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[1]",
+     "en": "A conservancy is private land leased from Maasai landowners beside the reserve, where a few camps share the ground. Mara North covers more than 29,000 hectares and is run by 12 tourism partners with more than 1,000 landowners; it allows no more than five vehicles at a sighting, keeps the others 100 metres back and gives each 10 minutes, and night drives run in set areas with red filters until 22:00. Naboisho has eight camps and no more than 150 beds, and its camps offer guided walks, bush meals and night drives. Each conservancy charges a fee per adult for every night: USD 130 in both Mara North and Naboisho in 2026, rising to USD 150 in Mara North in 2027. The reserve fee above is added only on a day you drive into the reserve.",
+     "before": "Ett naturskyddsområde här består av privat mark intill reservatet som arrenderas av masajiska markägare och delas av några få läger. Mara North omfattar mer än 29 000 hektar och drivs av 12 turismpartner tillsammans med över 1 000 markägare. Högst fem fordon får stanna vid en djurobservation. Övriga väntar 100 meter bort och varje fordon får 10 minuter. Nattsafari körs i särskilda områden med röda filter fram till 22:00. Naboisho har åtta läger och högst 150 bäddar. Lägren erbjuder guidade vandringar, måltider ute i bushen och nattsafari. Varje område tar ut en avgift per vuxen och natt: USD 130 i både Mara North och Naboisho år 2026. År 2027 stiger avgiften i Mara North till USD 150. Reservatsavgiften ovan läggs bara till de dagar du kör in i reservatet.",
+     "after": "Ett naturskyddsområde här består av privat mark intill reservatet som arrenderas från masajiska markägare och delas av några få läger. Mara North omfattar mer än 29 000 hektar och drivs av 12 turismpartner tillsammans med över 1 000 markägare. Högst fem fordon får stanna vid en djurobservation. Övriga väntar 100 meter bort och varje fordon får 10 minuter. Nattsafari körs i särskilda områden med röda filter fram till 22:00. Naboisho har åtta läger och högst 150 bäddar. Lägren erbjuder guidade vandringar, måltider ute i bushen och nattsafari. Varje område tar ut en avgift per vuxen och natt: USD 130 i både Mara North och Naboisho år 2026. År 2027 stiger avgiften i Mara North till USD 150. Reservatsavgiften ovan läggs bara till de dagar du kör in i reservatet.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/sv/solo-female-travel-kenya.json",
+     "path": "sections[2].paragraphs[5]",
+     "en": "Flying in keeps you with one camp's guides for the whole stay. Kicheche Mara North is a tented camp above a stream in the Mara North Conservancy, about 73,000 acres bordering the reserve, leased from over 1,000 Maasai landowners; guests pay the conservancy fee instead of the reserve fee. Mombasa Air Safari, AirKenya and Safarilink all fly from Wilson to the Mara North airstrip, 30 minutes from camp, and the camp's transfer from the strip is in its rate. The camp asks for at least two nights, and it is closed from 1 April, reopening on 23 May 2027. Our [Maasai Mara guide](kenya/maasai-mara) compares camps and seasons, and the [safari guide](kenya/safari-kenya) explains the reserve fee, on Narok County's 2025/26 schedule USD 200 per adult a day from July to December and USD 100 from January to June.",
+     "before": "Om du flyger in följer du samma lägers guider under hela vistelsen. Kicheche Mara North är ett tältläger ovanför en bäck i Mara North Conservancy, ett privat reservat på cirka 73 000 acre som gränsar till nationalreservatet och arrenderas av fler än 1 000 massajiska markägare. Gäster betalar avgiften för det privata reservatet i stället för nationalreservatets avgift. Mombasa Air Safari, AirKenya och Safarilink flyger från Wilson till Mara Norths flygfält, 30 minuter från lägret. Lägrets transfer från flygfältet ingår i priset. Minst två nätter krävs. Lägret stänger från 1 april och öppnar igen 23 maj 2027. Vår [guide till Maasai Mara](kenya/maasai-mara) jämför läger och säsonger, och [safariguiden](kenya/safari-kenya) förklarar reservatsavgiften, som enligt Narok Countys prislista 2025/26 är USD 200 per vuxen och dag från juli till december och USD 100 från januari till juni.",
+     "after": "Om du flyger in följer du samma lägers guider under hela vistelsen. Kicheche Mara North är ett tältläger ovanför en bäck i Mara North Conservancy, ett privat reservat på cirka 73 000 acre som gränsar till nationalreservatet och arrenderas från fler än 1 000 massajiska markägare. Gäster betalar avgiften för det privata reservatet i stället för nationalreservatets avgift. Mombasa Air Safari, AirKenya och Safarilink flyger från Wilson till Mara Norths flygfält, 30 minuter från lägret. Lägrets transfer från flygfältet ingår i priset. Minst två nätter krävs. Lägret stänger från 1 april och öppnar igen 23 maj 2027. Vår [guide till Maasai Mara](kenya/maasai-mara) jämför läger och säsonger, och [safariguiden](kenya/safari-kenya) förklarar reservatsavgiften, som enligt Narok Countys prislista 2025/26 är USD 200 per vuxen och dag från juli till december och USD 100 från januari till juni.",
+     "booking_critical": false,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 4,
+   "patterns": [
+    "'leased from landowners' rendered as 'arrenderas av markägare' (passive agent = landowners as lessees); fixed to 'arrenderas från' in all sv guides and source notes",
+    "'one airport transfer each way from Ukunda or Mombasa' rendered with the wrong preposition 'för Ukunda'; fixed to 'från' (also in where-to-stay hotel rate)",
+    "compressed list 'take no cash, generally a card, and M-Pesa when the card system fails' garbled into an ambiguous sentence (money-kenya)"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "nl": {
+   "lang": "nl",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 1,
+   "errors": [
+    {
+     "file": "content/kenya/nl/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].paragraphs[0]",
+     "en": "Beyond Ol Pejeta, the way into each is a night at one of its lodges, ...",
+     "before": "Ook buiten Ol Pejeta kom je elk gebied binnen door een nacht te boeken bij een lodge.",
+     "after": "Behalve in Ol Pejeta kom je in elk gebied binnen door een nacht te boeken bij een van de lodges daar.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/nl/transport-kenya.json",
+     "path": "sections[0].paragraphs[1]",
+     "en": "USD 190 plus USD 20 by air; KES 390 in Economy to Emali",
+     "before": "USD 190 plus USD 20 per vliegtuig, KES 390 in economyklasse naar Emali",
+     "after": "USD 190 plus USD 20 met het vliegtuig, KES 390 in economyklasse naar Emali",
+     "booking_critical": true,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 0,
+   "patterns": [
+    "'Beyond X' (= apart from X) rendered as 'Ook buiten X' (= X too), reversing the exception: Ol Pejeta can be visited on a day entry",
+    "'by air' rendered 'per vliegtuig' inside a fare cell where neighbouring 'per auto' means per vehicle, so the surcharge reads as charged per aircraft (other 'per vliegtuig' uses in nl are correct 'by plane' or genuine per-plane charter prices)"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "da": {
+   "lang": "da",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 3,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/da/nairobi.json",
+     "path": "description",
+     "en": "Two nights in Nairobi: a dawn drive with rhinos, the Sheldrick elephant nursery, the Giraffe Centre, downtown and Karura, where to sleep and the airport ride.",
+     "before": "To nætter i Nairobi: safari ved daggry med næsehorn, Sheldricks elefantcenter, Giraffe Centre, centrum og Karura, hvor du kan bo, og kørsel ved lufthavnen.",
+     "after": "To nætter i Nairobi: safari ved daggry med næsehorn, Sheldricks elefantcenter, Giraffe Centre, centrum og Karura, hvor du kan bo, og kørslen til og fra lufthavnen.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/da/safari-kenya.json",
+     "path": "sections[10].paragraphs[1]",
+     "en": "Germany asks for special caution in Samburu and where Laikipia, Meru and Isiolo meet and reports violent clashes over grazing and land, with attacks on farms and lodges, in Laikipia and neighbouring counties; France advises against the remote parts of Isiolo County except for compelling reasons and reports a curfew from 18:00 to 06:00 in parts of Laikipia and Samburu counties, where it advises limiting travel; so in the north stay at an established conservancy or lodge and be there well before 18:00. The [Samburu guide](kenya/samburu) and the [Laikipia guide](kenya/laikipia-and-ol-pejeta) set out what this changes for each stay.",
+     "before": "Tyskland beder om særlig forsigtighed i Samburu og hvor Laikipia, Meru og Isiolo mødes, og melder om voldelige sammenstød om græsning og jord, med angreb på gårde og lodger, i Laikipia og naboamterne. Frankrig fraråder rejser til de afsides dele af Isiolo amt, undtagen af tvingende grunde, og melder om udgangsforbud fra 18:00 til 06:00 i dele af Laikipia og Samburu amter, hvor myndighederne råder til at begrænse rejser. Bo derfor i et veletableret privat reservat eller på en veletableret lodge mod nord, og kom i god tid før 18:00. [Guiden til Samburu](kenya/samburu) og [guiden til Laikipia](kenya/laikipia-and-ol-pejeta) viser, hvad det betyder for hvert ophold.",
+     "after": "Tyskland beder om særlig forsigtighed i Samburu og hvor Laikipia, Meru og Isiolo mødes, og melder om voldelige sammenstød om græsning og jord, med angreb på gårde og lodger, i Laikipia og naboamterne. Frankrig fraråder rejser til de afsides dele af Isiolo amt, undtagen af tvingende grunde, og melder om udgangsforbud fra 18:00 til 06:00 i dele af Laikipia og Samburu amter, hvor Frankrig råder til at begrænse rejser. Bo derfor i et veletableret privat reservat eller på en veletableret lodge mod nord, og kom i god tid før 18:00. [Guiden til Samburu](kenya/samburu) og [guiden til Laikipia](kenya/laikipia-and-ol-pejeta) viser, hvad det betyder for hvert ophold.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/da/nairobi.json",
+     "path": "sections[0].paragraphs[1]",
+     "en": "The Main Gate on Langata Road suits Karen, Kilimani and Westlands, and the Mbagathi (Workshop) Gate on Magadi Road is the one the nursery uses. Masaimara.co.ke, a licensed tour operator based at Sekenani by the Maasai Mara, collects guests at 05:30 for the 06:00 gate opening and has its afternoon drives out by 18:00, when the park closes. Lions and servals are most active in the first hour or two after the gates open, the open roof is cold until about 08:00, and by mid-morning most animals have moved into the shade, so take the early slot. The operator's private half-day drive in a Land Cruiser with a pop-up roof lasts four to five hours and costs from USD 225 per person for two on its 2027 price list, park and vehicle fees included; the same drive ending at the elephant nursery, with the Trust's donation included, costs USD 245.",
+     "before": "Main Gate på Langata Road passer godt til Karen, Kilimani og Westlands, mens elefantcentret bruger Mbagathi Gate (Workshop Gate) på Magadi Road. Masaimara.co.ke er en autoriseret rejsearrangør med base ved Sekenani nær Maasai Mara. Den henter gæster kl. 05:30, så de når portens åbning kl. 06:00, og dens eftermiddagsture er ude senest kl. 18:00, når parken lukker. Løver og servaler er mest aktive den første time eller to, efter at portene åbner. Det er koldt med åbent tag indtil omkring kl. 08:00, og midt på formiddagen er de fleste dyr gået ind i skyggen, så vælg den tidlige tur. Arrangørens private halvdagstur i en Land Cruiser med hævetag varer fire til fem timer og koster fra USD 225 pr. person, ved to deltagere, ifølge prislisten for 2027. Parkentré og køretøjsgebyr er inkluderet. Samme tur med stop ved elefantcentret til sidst koster USD 245, inklusive donationen til fonden.",
+     "after": "Main Gate på Langata Road passer godt til Karen, Kilimani og Westlands, mens elefantcentret bruger Mbagathi Gate (Workshop Gate) på Magadi Road. Masaimara.co.ke er en autoriseret rejsearrangør med base ved Sekenani nær Maasai Mara. Den henter gæster kl. 05:30, så de når portens åbning kl. 06:00, og dens eftermiddagsture er ude af parken senest kl. 18:00, når parken lukker. Løver og servaler er mest aktive den første time eller to, efter at portene åbner. Det er koldt med åbent tag indtil omkring kl. 08:00, og midt på formiddagen er de fleste dyr gået ind i skyggen, så vælg den tidlige tur. Arrangørens private halvdagstur i en Land Cruiser med hævetag varer fire til fem timer og koster fra USD 225 pr. person, ved to deltagere, ifølge prislisten for 2027. Parkentré og køretøjsgebyr er inkluderet. Samme tur med stop ved elefantcentret til sidst koster USD 245, inklusive donationen til fonden.",
+     "booking_critical": false,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 0,
+   "patterns": [
+    "source attribution blurred: 'where it [France] advises' rendered as 'myndighederne' (unspecified authorities)",
+    "terse English phrases rendered too literally: 'the airport ride' -> 'kørsel ved lufthavnen', 'drives out by 18:00' -> 'er ude senest' (out of the park lost)",
+    "non-counted polish: 'riders' generalised to 'Gæster' for the Hell's Gate cycling fee; 'til hver til frokost'; comma in gate-payment sentence"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "no": {
+   "lang": "no",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 1,
+   "errors": [
+    {
+     "file": "content/kenya/no/nairobi.json",
+     "path": "description",
+     "en": "Two nights in Nairobi: a dawn drive with rhinos, the Sheldrick elephant nursery, the Giraffe Centre, downtown and Karura, where to sleep and the airport ride.",
+     "before": "To netter i Nairobi: safari med neshorn ved daggry, Sheldrick-elefantsenteret, Giraffe Centre, sentrum og Karura, hvor du kan bo og transport fra flyplassen.",
+     "after": "To netter i Nairobi: safari med neshorn ved daggry, Sheldrick-elefantsenteret, Giraffe Centre, sentrum og Karura, hvor du kan bo og flyplasstransport.",
+     "booking_critical": true,
+     "kind": "direction"
+    },
+    {
+     "file": "content/kenya/no/first-trip-kenya.json",
+     "path": "sections[3].paragraphs[2]",
+     "en": "If the elephant nursery is on your list, book it as soon as your Nairobi day is fixed: visits are by advance booking only, by email to the trust's Nairobi office giving each adult's name and each child's name and age, for dates up to three months ahead, and places are limited each day.",
+     "before": "Vil du se elefantsenteret, bestill så snart datoen i Nairobi er fastlagt. Du kan bare komme med forhåndsbestilling. Skriv til fondets kontor i Nairobi med navnet på hver voksen og navn og alder på hvert barn. Du kan bestille inntil tre måneder i forveien, og det er begrenset med plasser hver dag.",
+     "after": "Vil du se elefantsenteret, bestill så snart datoen i Nairobi er fastlagt. Du kan bare komme med forhåndsbestilling. Send e-post til fondets kontor i Nairobi med navnet på hver voksen og navn og alder på hvert barn. Du kan bestille inntil tre måneder i forveien, og det er begrenset med plasser hver dag.",
+     "booking_critical": false,
+     "kind": "omission"
+    }
+   ],
+   "extra_fixes": 1,
+   "patterns": [
+    "direction added to a neutral 'airport ride' (fra flyplassen); other airport phrases in no checked against English and correct",
+    "booking channel 'by email' rendered as plain 'Skriv til' (the other nursery strings say e-post)",
+    "clarity fixes not counted: 'drives out by 18:00' -> 'ute av parken' (also in nairobi sources[34]), 'wider Laikipia area', 'airstrip transfers', 'camp's transfer' in safari table"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "fi": {
+   "lang": "fi",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 1,
+   "booking_critical": 1,
+   "errors": [
+    {
+     "file": "content/kenya/fi/festivals-and-events-kenya.json",
+     "path": "sections[1].paragraphs[3]",
+     "en": "A private transfer from Jomo Kenyatta International Airport to the lake takes about 2 hours 30 minutes and starts at about USD 140 a car each way on Transfeero, a transfer-booking site.",
+     "before": "... maksaa kuljetusvaraussivusto Transfeerolla noin USD 140 autolta suuntaansa.",
+     "after": "... maksaa kuljetusvaraussivusto Transfeerolla alkaen noin USD 140 autolta suuntaansa.",
+     "booking_critical": true,
+     "kind": "omission"
+    }
+   ],
+   "extra_fixes": 0,
+   "patterns": [
+    "starting-price marker 'from/starts at' dropped once (Transfeero transfer); scanned all fi strings whose English has 'starts at'/'from USD|KES|GBP': the other hits keep alkaen/-sta, no further fixes"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "pl": {
+   "lang": "pl",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 1,
+   "errors": [
+    {
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "path": "hotelBases[0].hotels[2].note",
+     "en": "with its own JKIA and Wilson transfers",
+     "before": "własnymi transferami z JKIA i Wilson",
+     "after": "własnymi transferami między hotelem a lotniskami JKIA i Wilson",
+     "booking_critical": true,
+     "kind": "direction"
+    },
+    {
+     "file": "content/kenya/pl/kenya-trip-cost.json",
+     "path": "sections[6].paragraphs[1]",
+     "en": "USD 700, all meals and house drinks",
+     "before": "USD 700, wszystkie posiłki i napoje domu",
+     "after": "USD 700, wszystkie posiłki i napoje domowe",
+     "booking_critical": false,
+     "kind": "language"
+    }
+   ],
+   "extra_fixes": 1,
+   "patterns": [
+    "direction added to a direction-neutral 'JKIA and Wilson transfers' (z = from only)",
+    "calque 'napoje domu' for 'house drinks' (Polish: napoje domowe), also in kenya-trip-cost hotelBases[4].hotels[2].note"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "pt": {
+   "lang": "pt",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 0,
+   "booking_critical": 0,
+   "errors": [],
+   "extra_fixes": 0,
+   "patterns": [
+    "No real errors in the sample; all numbers, times, dates, per-person/for-two and transfer directions match the English. Register is consistently você (no tu forms found in content/kenya/pt). Style only, not counted: Maasai Mara alternates between 'o Mara' (107x) and 'a Mara' (150x) across guides; gerenuk is 'gerenuk' in samburu but 'gerenúquia' in safari-kenya."
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "cs": {
+   "lang": "cs",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 3,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/cs/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[1].rate",
+     "en": "USD 300 per person per night sharing, 1 to 19 December 2026 (USD 500 from 20 December 2026 to 2 January 2027): full board with water, tea and coffee, shared day game drives and airstrip transfers; reserve fee extra for every night.",
+     "before": "300 USD na osobu a noc při společném ubytování od 1. do 19. prosince 2026 (500 USD od 20. prosince 2026 do 2. ledna 2027). Plná penze s vodou, čajem a kávou, sdílená denní safari a letištní transfery. Poplatek za rezervaci zvlášť za každou noc.",
+     "after": "300 USD na osobu a noc při společném ubytování od 1. do 19. prosince 2026 (500 USD od 20. prosince 2026 do 2. ledna 2027). Plná penze s vodou, čajem a kávou, sdílená denní safari a letištní transfery. Vstupné do rezervace se platí zvlášť za každou noc.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/cs/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[0].rate",
+     "en": "USD 200 per night for a double tent, full board with tea, coffee and taxes, in December, January, February and July to September 2026 (USD 180 in the other months); camp vehicle USD 230 a day; reserve fee extra.",
+     "before": "200 USD za noc ve stanu pro dva s plnou penzí včetně čaje, kávy a daní v prosinci, lednu, únoru a od července do září 2026 (180 USD v ostatních měsících). Vůz kempu stojí 230 USD denně. Poplatek za rezervaci zvlášť.",
+     "after": "200 USD za noc ve stanu pro dva s plnou penzí včetně čaje, kávy a daní v prosinci, lednu, únoru a od července do září 2026 (180 USD v ostatních měsících). Vůz kempu stojí 230 USD denně. Vstupné do rezervace se platí zvlášť.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/cs/kenya-10-days.json",
+     "path": "sections[0].bullets[0]",
+     "en": "**Day 1 — Nairobi to Amboseli:** Leave Nairobi at 08:00 and drive about 220 km to the lodge for lunch, then take the first game drive in the afternoon, with Kilimanjaro behind the elephants when the cloud lifts.",
+     "before": "**Den 1 — Nairobi až Amboseli:** Odjeďte z Nairobi v 08:00 a ujeďte asi 220 km na oběd v lodži. Odpoledne vyjeďte na první safari. Jakmile se zvednou mraky, za slony uvidíte Kilimandžáro.",
+     "after": "**Den 1 — Z Nairobi do Amboseli:** Odjeďte z Nairobi v 08:00 a ujeďte asi 220 km na oběd v lodži. Odpoledne vyjeďte na první safari. Jakmile se zvednou mraky, za slony uvidíte Kilimandžáro.",
+     "booking_critical": false,
+     "kind": "grammar"
+    }
+   ],
+   "extra_fixes": 9,
+   "patterns": [
+    "'reserve fee' rendered as 'poplatek za rezervaci', which reads in Czech as a booking fee; now 'vstupné do rezervace' (sample rows 41, 125, plus row 70 and 9 strings in where-to-stay-kenya and amboseli)",
+    "'Nairobi to Amboseli' day heading rendered as 'Nairobi až Amboseli' (kenya-10-days day 1 only)",
+    "minor non-counted polish: dropped 'conservancy' fee name (laikipia row 85), Ol Pejeta gate called 'rezervace' (transport row 132), unidiomatic 'dává cenu' (where-to-stay row 28)"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "hu": {
+   "lang": "hu",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/hu/first-trip-kenya.json",
+     "path": "faqs[3].a",
+     "en": "a four-day road safari costs USD 1,240 per person with the reserve fees and a private vehicle",
+     "before": "a rezervátumi belépőkkel és saját autóval",
+     "after": "a rezervátumi belépőkkel és privát járművel",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/hu/health-and-safety-kenya.json",
+     "path": "sections[4].paragraphs[2]",
+     "en": "For snorkelling or diving, use a reputable company",
+     "before": "Könnyűbúvárkodáshoz vagy palackos merüléshez",
+     "after": "Sznorkelezéshez vagy búvárkodáshoz",
+     "booking_critical": false,
+     "kind": "meaning"
+    }
+   ],
+   "extra_fixes": 0,
+   "patterns": [
+    "'private vehicle' rendered as 'saját autó' (= your own car); elsewhere correctly 'privát jármű/autó'",
+    "'snorkelling' rendered as 'könnyűbúvárkodás' (= scuba), duplicating 'diving'; elsewhere 'sznorkelezés'"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  },
+  "ro": {
+   "lang": "ro",
+   "seed": 82606,
+   "rows": 150,
+   "real_errors": 2,
+   "booking_critical": 0,
+   "errors": [
+    {
+     "file": "content/kenya/ro/food-kenya.json",
+     "path": "sections[1].paragraphs[0]",
+     "en": "many office workers lunch for less on street snacks",
+     "before": "Mulți angajați de la birouri dau mai puțin pe gustări de la vânzătorii ambulanți.",
+     "after": "Mulți angajați de la birouri cheltuiesc mai puțin la prânz și mănâncă gustări de la vânzătorii ambulanți.",
+     "booking_critical": false,
+     "kind": "meaning"
+    },
+    {
+     "file": "content/kenya/ro/laikipia-and-ol-pejeta.json",
+     "path": "food[2].description",
+     "en": "the flaky pan-fried flatbread",
+     "before": "lipia în straturi frăgezite, coaptă în tigaie",
+     "after": "lipia foietată coaptă în tigaie",
+     "booking_critical": false,
+     "kind": "language"
+    }
+   ],
+   "extra_fixes": 0,
+   "patterns": [
+    "isolated word choice / compressed comparative; no repeating pattern; traps (transfer direction, before/by cutoffs, per person vs for two, single entry, required vs recommended, own government's advice, return = round trip) all rendered correctly in the sample"
+   ],
+   "english_issues": [],
+   "verdict": "PASS"
+  }
+ },
+ "cross": {
+  "de": {
+   "lang": "de",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[1]",
+     "file": "content/kenya/de/best-time-kenya.json",
+     "why": "meaning: 'deshalb' unanchored; now says the dry season is why most safaris are booked for those months",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/de/first-trip-kenya.json",
+     "why": "meaning: 'an beiden Orten drei Nächte' read as three nights at both; now three nights at whichever you choose",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[5].paragraphs[2]",
+     "file": "content/kenya/de/money-kenya.json",
+     "why": "grammar: singular 'wird' with 'Karten' after 'sondern'; split into card / M-Pesa fallback sentence",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[10].paragraphs[1]",
+     "file": "content/kenya/de/safari-kenya.json",
+     "why": "addition: 'privaten' narrowed 'established conservancy' (northern conservancies are largely community land)",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[5]",
+     "file": "content/kenya/de/solo-female-travel-kenya.json",
+     "why": "direction: 'von ... Landeigentümern gepachtet' made the Maasai the tenants; now the landowners lease it out",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[0].paragraphs[1]",
+     "file": "content/kenya/de/transport-kenya.json",
+     "why": "meaning: 'USD 20 per Flug' read as 'per flight'; now 'by plane ... by train' (same as nl note)",
+     "booking_critical": true
+    },
+    {
+     "path": "faqs[4].a",
+     "file": "content/kenya/de/where-to-stay-kenya.json",
+     "why": "direction: 'Rückfahrt ab Ukunda' wrong for the return leg; now each way between hotel and Ukunda/Mombasa airport",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/de/where-to-stay-kenya.json",
+     "why": "direction: Land 'von Maasai-Grundeigentümern gepachtet' made them tenants; now they lease it out",
+     "booking_critical": false
+    }
+   ]
+  },
+  "fr": {
+   "lang": "fr",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[0]",
+     "file": "content/kenya/fr/food-kenya.json",
+     "why": "meaning: 'car il commence à se défaire' (because) for 'or it starts to fall apart'; now 'sinon'; 'le chou' -> 'les légumes verts' for greens",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/fr/laikipia-and-ol-pejeta.json",
+     "why": "meaning: 'Au-delà d'Ol Pejeta' reads spatially; now 'En dehors d'Ol Pejeta' (except Ol Pejeta, as nl note)",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[10].paragraphs[1]",
+     "file": "content/kenya/fr/safari-kenya.json",
+     "why": "addition: 'réserve privée' narrowed 'established conservancy' (northern conservancies are largely community land)",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[5]",
+     "file": "content/kenya/fr/solo-female-travel-kenya.json",
+     "why": "direction: 'louée à ... propriétaires' reads as leased to the owners; now 'louée auprès de'",
+     "booking_critical": false
+    },
+    {
+     "path": "faqs[4].a",
+     "file": "content/kenya/fr/where-to-stay-kenya.json",
+     "why": "direction: transfer 'pour Ukunda ou Mombasa' (to); now each way between hotel and the airport",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/fr/where-to-stay-kenya.json",
+     "why": "direction: 'transferts pour le JKIA et Wilson' (to only); now 'depuis et vers' (as pl note)",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/fr/where-to-stay-kenya.json",
+     "why": "direction: 'loué à des propriétaires maasai' reads as leased to them; now 'loué auprès de'",
+     "booking_critical": false
+    }
+   ]
+  },
+  "it": {
+   "lang": "it",
+   "fixed": [
+    {
+     "file": "content/kenya/it/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].paragraphs[0]",
+     "why": "meaning: 'Oltre Ol Pejeta' read as 'beyond/besides'; EN means 'apart from Ol Pejeta' -> 'Ol Pejeta a parte'",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[0].hotels[2].note",
+     "why": "direction: 'trasferimenti per il JKIA e Wilson' implied to the airports only -> 'da e per'",
+     "booking_critical": false
+    }
+   ]
+  },
+  "es": {
+   "lang": "es",
+   "fixed": [
+    {
+     "file": "content/kenya/es/kenya-10-days.json",
+     "path": "sections[0].bullets[0]",
+     "why": "grammar: 'Cuando levanten las nubes' (no subject) -> 'Cuando se levantan las nubes'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].paragraphs[0]",
+     "why": "meaning: 'Fuera de Ol Pejeta' read as 'outside Ol Pejeta'; EN means 'apart from Ol Pejeta' -> 'Salvo Ol Pejeta'",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/es/maasai-mara.json",
+     "path": "sections[1].paragraphs[3]",
+     "why": "omission: the Talek divides the east of the reserve from the west; 'de la reserva' was missing",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/where-to-stay-kenya.json",
+     "path": "hotelBases[0].hotels[2].note",
+     "why": "direction: 'traslados para el JKIA y Wilson' implied to the airports only -> 'desde y hacia'",
+     "booking_critical": false
+    }
+   ]
+  },
+  "sv": {
+   "lang": "sv",
+   "fixed": [
+    {
+     "path": "faqs[3].a",
+     "file": "content/kenya/sv/first-trip-kenya.json",
+     "why": "'each way' was rendered as the calque 'varje väg'; now 'åt vardera hållet'",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/sv/first-trip-kenya.json",
+     "why": "'Tre nätter räcker på båda' read as three nights for both places together; now three nights for whichever one you choose",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/sv/laikipia-and-ol-pejeta.json",
+     "why": "'Utanför Ol Pejeta' (outside) for 'Beyond' (apart from); now 'Bortsett från Ol Pejeta'",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[5].paragraphs[2]",
+     "file": "content/kenya/sv/money-kenya.json",
+     "why": "'safariarrangörens guide' implied a known operator; now 'en safariarrangörs guide' as in English",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "why": "'transfer vid JKIA och Wilson' unclear direction; now 'till och från'",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[3].hotels[1].rate",
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "why": "'transfer vid landningsbanan' unclear; now 'till och från landningsbanan' (included in rate)",
+     "booking_critical": true
+    }
+   ]
+  },
+  "nl": {
+   "lang": "nl",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/nl/first-trip-kenya.json",
+     "why": "'drie nachten op beide plekken' read as three nights for both together; now enough for whichever of the two you choose",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/nl/where-to-stay-kenya.json",
+     "why": "'transfers voor JKIA en Wilson' unclear direction; now 'van en naar'",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[3].hotels[1].rate",
+     "file": "content/kenya/nl/where-to-stay-kenya.json",
+     "why": "'transfers bij de landingsbaan' unclear; now 'van en naar de landingsbaan' (included in rate)",
+     "booking_critical": true
+    }
+   ]
+  },
+  "da": {
+   "lang": "da",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[3]",
+     "file": "content/kenya/da/festivals-and-events-kenya.json",
+     "why": "language: \"lige af motorvejen\" is not Danish for \"just off the highway\"",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/da/first-trip-kenya.json",
+     "why": "meaning: \"på begge steder\" suggested staying at both; EN means either one",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[3].paragraphs[2]",
+     "file": "content/kenya/da/first-trip-kenya.json",
+     "why": "omission: booking is by email, not just \"write\"",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[0].bullets[0]",
+     "file": "content/kenya/da/kenya-10-days.json",
+     "why": "grammar: elliptical \"Kør ... og ca. 220 km til lodgen til frokost\"",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/da/laikipia-and-ol-pejeta.json",
+     "why": "meaning: \"Beyond Ol Pejeta\" = apart from Ol Pejeta, not geographically outside it",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[5].paragraphs[2]",
+     "file": "content/kenya/da/samburu.json",
+     "why": "condition: minimum stay was stated as a fact, not a requirement",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[5]",
+     "file": "content/kenya/da/solo-female-travel-kenya.json",
+     "why": "direction: \"forpagtes af\" made the landowners the lessees; EN says leased from them",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/da/where-to-stay-kenya.json",
+     "why": "direction: \"lejet af masaier\" made the Maasai the tenants; EN says leased from Maasai landowners",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/da/where-to-stay-kenya.json",
+     "why": "consistency: time format 22:00 as elsewhere in the edition",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/da/where-to-stay-kenya.json",
+     "why": "direction: \"ved\" did not say the transfers run between hotel and airports",
+     "booking_critical": false
+    }
+   ]
+  },
+  "no": {
+   "lang": "no",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/no/first-trip-kenya.json",
+     "why": "meaning: \"begge steder\" suggested staying at both; EN means either one",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/no/laikipia-and-ol-pejeta.json",
+     "why": "meaning: \"Beyond Ol Pejeta\" = apart from Ol Pejeta, not geographically outside it",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/no/where-to-stay-kenya.json",
+     "why": "direction: \"for JKIA og Wilson\" did not say the transfers run between hotel and airports",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/no/where-to-stay-kenya.json",
+     "why": "consistency: time format 22:00 as elsewhere in the edition",
+     "booking_critical": false
+    }
+   ]
+  },
+  "fi": {
+   "lang": "fi",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/fi/first-trip-kenya.json",
+     "why": "\"kummassakin\" read as three nights in both places; EN means either one",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/fi/laikipia-and-ol-pejeta.json",
+     "why": "\"Ol Pejetan ulkopuolella\" (outside) -> \"lukuun ottamatta\" (apart from)",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[0].paragraphs[1]",
+     "file": "content/kenya/fi/transport-kenya.json",
+     "why": "omission: Rift Valley views \"on the way\" (matkan varrella) restored",
+     "booking_critical": false
+    },
+    {
+     "path": "faqs[4].a",
+     "file": "content/kenya/fi/where-to-stay-kenya.json",
+     "why": "transfer \"each way ... from the airport\" contradiction; now between hotel and Ukunda/Mombasa airport",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[3].hotels[1].rate",
+     "file": "content/kenya/fi/where-to-stay-kenya.json",
+     "why": "\"kiitoratakuljetukset\" (runway transfers) -> transfers to the airstrip and back",
+     "booking_critical": false
+    }
+   ]
+  },
+  "pl": {
+   "lang": "pl",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/pl/first-trip-kenya.json",
+     "why": "\"W obu miejscach\" read as three nights in both places; EN means either one",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[1].paragraphs[0]",
+     "file": "content/kenya/pl/food-kenya.json",
+     "why": "lost \"lunch for less\" (said buy cheaper snacks); also \"greens\" rendered as bare \"liście\"",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/pl/laikipia-and-ol-pejeta.json",
+     "why": "\"Poza Ol Pejeta\" ambiguous (outside/besides) -> \"Z wyjątkiem\"",
+     "booking_critical": false
+    },
+    {
+     "path": "faqs[4].a",
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "why": "transfer \"each way from the airport\" -> between hotel and Ukunda/Mombasa airport",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[3].hotels[1].rate",
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "why": "\"transfery przy lądowisku\" -> to and from the airstrip",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "why": "grammar: \"zarówno ..., jak i\"",
+     "booking_critical": false
+    }
+   ]
+  },
+  "pt": {
+   "lang": "pt",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[1]",
+     "file": "content/kenya/pt/best-time-kenya.json",
+     "why": "'reservada nesses meses' read as booked during those months; now 'para esses meses' (booked for them)",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/pt/laikipia-and-ol-pejeta.json",
+     "why": "'Fora de Ol Pejeta' could mean geographically outside; now 'À exceção de Ol Pejeta'",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[2].paragraphs[5]",
+     "file": "content/kenya/pt/solo-female-travel-kenya.json",
+     "why": "'arrendados a ... proprietários' reads as leased TO the landowners; now the landowners lease the land out",
+     "booking_critical": false
+    },
+    {
+     "path": "hotelBases[0].hotels[2].note",
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "why": "transfers 'para' JKIA/Wilson implied one direction only; now 'de e para'",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[3].hotels[0].rate",
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "why": "'Taxa da reserva' in a rate line reads as booking fee; now 'Taxa de entrada na reserva'",
+     "booking_critical": true
+    },
+    {
+     "path": "hotelBases[3].hotels[1].rate",
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "why": "same booking-fee ambiguity; now 'Taxa de entrada na reserva', per night",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[2].paragraphs[1]",
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "why": "land 'arrendados a proprietários' (leased to) direction reversed; 'taxa da reserva' made 'taxa de entrada na reserva'",
+     "booking_critical": true
+    }
+   ]
+  },
+  "cs": {
+   "lang": "cs",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/cs/first-trip-kenya.json",
+     "why": "'na obou místech tři noci' implied three nights at both; now three nights at either",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/cs/laikipia-and-ol-pejeta.json",
+     "why": "'Mimo Ol Pejeta' ambiguous (outside); now 'Kromě Ol Pejeta'; 'its lodges' restored, airstrip not airport",
+     "booking_critical": false
+    }
+   ]
+  },
+  "hu": {
+   "lang": "hu",
+   "fixed": [
+    {
+     "path": "sections[1].paragraphs[2]",
+     "file": "content/kenya/hu/first-trip-kenya.json",
+     "why": "'mindkét helyre elég' could read as three nights covering both places; now 'enough for either'",
+     "booking_critical": false
+    },
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/hu/laikipia-and-ol-pejeta.json",
+     "why": "'Ol Pejetán túl' read as geographically beyond (EN: except Ol Pejeta); clause coordination made the lodge 'book' the conservancy fee; airstrip not airport",
+     "booking_critical": true
+    },
+    {
+     "path": "sections[5].paragraphs[2]",
+     "file": "content/kenya/hu/money-kenya.json",
+     "why": "omission: Samburu/Isiolo have no fee table online (not 'no fee table')",
+     "booking_critical": false
+    },
+    {
+     "path": "faqs[4].a",
+     "file": "content/kenya/hu/where-to-stay-kenya.json",
+     "why": "transfer 'with Ukunda or Mombasa airport' was garbled; now one transfer each way between Ukunda or Mombasa airport and the hotel",
+     "booking_critical": true
+    }
+   ]
+  },
+  "ro": {
+   "lang": "ro",
+   "fixed": [
+    {
+     "path": "sections[9].paragraphs[0]",
+     "file": "content/kenya/ro/laikipia-and-ol-pejeta.json",
+     "why": "'Dincolo de Ol Pejeta' read as geographically beyond (EN: except Ol Pejeta); conservancy fee now 'included in or on top of the rate'",
+     "booking_critical": true
+    }
+   ]
+  }
+ },
+ "pattern": {
+  "de": {
+   "lang": "de",
+   "fixed": [
+    {
+     "file": "content/kenya/de/festivals-and-events-kenya.json",
+     "path": "sections[3].paragraphs[3]",
+     "pattern": "beyond",
+     "why": "'about 70 km beyond Nanyuki' (further on past Nanyuki) had become a plain distance from Nanyuki",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/kenya-7-days.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "the Triangle's reserve (entry) fee was dropped; the 100 USD read as an unnamed surcharge",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/de/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "'Beyond Ol Pejeta' = apart from Ol Pejeta, not 'around Ol Pejeta'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].paragraphs[0]",
+     "pattern": "beyond",
+     "why": "'Beyond Ol Pejeta' = except Ol Pejeta (which takes day visitors), translated as 'outside Ol Pejeta'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/maasai-mara.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'the reserve costs' made the entry fee read as the price of the reserve itself; now the reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/de/safari-kenya.json",
+     "path": "sections[5].paragraphs[0]",
+     "pattern": "lease",
+     "why": "landowners were made the tenants; they lease the land out",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/transport-kenya.json",
+     "path": "sections[4].paragraphs[3]",
+     "pattern": "other (meaning)",
+     "why": "'er' made the same train return; the 12:36 stop is the Inter-County from Mombasa",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[3]",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "'reserve fund' (financial reserve) rendered as a fund of the nature reserve",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/where-to-stay-kenya.json",
+     "path": "faqs[1].a",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "'reserve fund' (financial reserve) rendered as a fund of the nature reserve",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/de/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[2].rate",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "'reserve fund' (financial reserve) rendered as a fund of the nature reserve",
+     "booking_critical": false
+    }
+   ]
+  },
+  "fr": {
+   "lang": "fr",
+   "fixed": [
+    {
+     "file": "content/kenya/fr/kenya-10-days.json",
+     "path": "sections[9].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transferts à la piste' made the two airstrip cars one-way (to); now between airstrip and hotel",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/kenya-7-days.json",
+     "path": "sections[1].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transferts à la piste' read as to the airstrip only; now between airstrip and lodge",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/kenya-trip-cost.json",
+     "path": "hotelBases[4].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transfert à Ukunda' read as a transfer to Ukunda; now neutral between airport and hotel",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "title 'Au-delà' (further than) vs 'apart from Ol Pejeta'; aligned with the already fixed paragraph",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fr/maasai-mara.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "lease",
+     "why": "'louées à des propriétaires' made the landowners the tenants; now 'louées auprès de'; 'private' restored",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fr/maasai-mara.json",
+     "path": "sections[7].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "airstrip runs/transfers rendered 'à la piste' (to only); now both directions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/maasai-mara.json",
+     "path": "hotelBases[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transferts à la piste' (to only); now both directions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/safari-kenya.json",
+     "path": "sections[5].paragraphs[0]",
+     "pattern": "lease",
+     "why": "'louées à des propriétaires' made the landowners the tenants; now 'louées auprès de'; 'private' restored",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fr/samburu.json",
+     "path": "answer",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transferts à la piste' (to only) in the budget total; now both directions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/samburu.json",
+     "path": "sections[11].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "Ashnil and Soroi transfers rendered as to the strip only; now both directions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/samburu.json",
+     "path": "sections[12].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transferts à la piste' (to only); now both directions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/where-to-stay-kenya.json",
+     "path": "hotelBases[5].hotels[2].rate",
+     "pattern": "each way",
+     "why": "'pour Ukunda ou Mombasa' read as to the airport; now each way between hotel and airport (as faqs[4] fix)",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fr/where-to-stay-kenya.json",
+     "path": "airport.onward",
+     "pattern": "airport/airstrip transfer",
+     "why": "'transfert pour le JKIA' (to only); now both directions",
+     "booking_critical": true
+    }
+   ]
+  },
+  "it": {
+   "lang": "it",
+   "fixed": [
+    {
+     "file": "content/kenya/it/amboseli.json",
+     "path": "sections[6].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "\"per la pista\" gave only the outbound transfer; package covers both ways",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/amboseli.json",
+     "path": "sections[6].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in package inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/amboseli.json",
+     "path": "sections[6].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in package inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/amboseli.json",
+     "path": "hotelBases[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in package inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/kenya-7-days.json",
+     "path": "sections[1].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "\"alla pista\" = to the airstrip only",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/kenya-trip-cost.json",
+     "path": "hotelBases[4].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "\"per Ukunda\" = to Ukunda only; rate includes both ways",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "\"Oltre Ol Pejeta\" read as geographic; English means apart from Ol Pejeta",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/it/maasai-mara.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "lease",
+     "why": "\"affittati da proprietari\" was ambiguous (owners as tenants); landowners lease the land out",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/it/maasai-mara.json",
+     "path": "sections[7].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "\"alla pista\" = outbound only in cost table",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/samburu.json",
+     "path": "answer",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in all-in budget",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/samburu.json",
+     "path": "sections[11].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfers in package inclusions (Ashnil, Soroi)",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/samburu.json",
+     "path": "sections[12].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "sections[4].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfers in Serena and Kicheche inclusions (2x)",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "sections[5].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfers in table inclusions (3x)",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[0].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in package inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "one-direction transfer in rate inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/it/where-to-stay-kenya.json",
+     "path": "airport.onward",
+     "pattern": "airport/airstrip transfer",
+     "why": "\"per il JKIA\" = to the airport only; English neutral",
+     "booking_critical": false
+    }
+   ]
+  },
+  "es": {
+   "lang": "es",
+   "fixed": [
+    {
+     "file": "content/kenya/es/diani-beach.json",
+     "path": "sections[1].paragraphs[2]",
+     "pattern": "reserve fee",
+     "why": "'La tasa de la reserva' readable as a booking fee; EN 'reserve fee' = marine reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/es/laikipia-and-ol-pejeta.json",
+     "path": "sections[6].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'traslados aeroportuarios de Kamok' read as transfers from Kamok only; EN neutral 'Kamok airstrip transfers'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/maasai-mara.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "lease",
+     "why": "'arrendados a propietarios masáis' made the Maasai the tenants; EN: landowners lease the land out",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/safari-kenya.json",
+     "path": "sections[5].paragraphs[0]",
+     "pattern": "lease",
+     "why": "'arrendados a propietarios masáis' made the Maasai the tenants; EN: leased from Maasai landowners",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/solo-female-travel-kenya.json",
+     "path": "sections[2].paragraphs[5]",
+     "pattern": "lease",
+     "why": "'arrendadas a ... propietarios' made the landowners the tenants; EN: leased from over 1,000 Maasai landowners",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[1]",
+     "pattern": "lease",
+     "why": "'arrendado a propietarios masáis' made the landowners the tenants; EN: leased from Maasai landowners",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/es/nairobi.json",
+     "path": "hotelBases[1].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "added 'desde' to a neutral 'JKIA transfer'/'Wilson' price",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/es/where-to-stay-kenya.json",
+     "path": "airport.onward",
+     "pattern": "airport/airstrip transfer",
+     "why": "'traslado para el JKIA' read as a ride to the airport; EN neutral 'JKIA transfer' (context: arrival ride)",
+     "booking_critical": false
+    }
+   ]
+  },
+  "sv": {
+   "lang": "sv",
+   "fixed": [
+    {
+     "file": "content/kenya/sv/diani-beach.json",
+     "path": "sections[4].paragraphs[2]",
+     "pattern": "other",
+     "why": "Fare sentence had no subject (ungrammatical, unclear what costs what).",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/sv/laikipia-and-ol-pejeta.json",
+     "path": "sections[1].paragraphs[1]",
+     "pattern": "other",
+     "why": "Opening hours were given for the conservancy (Reservatet) instead of the chimpanzee sanctuary.",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/sv/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "'Beyond Ol Pejeta' = apart from Ol Pejeta; 'Utanför' read as outside it.",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/sv/maasai-mara.json",
+     "path": "sections[9].paragraphs[0]",
+     "pattern": "either",
+     "why": "'at either end' = at one end or the other; SV said at both ends.",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/sv/nairobi.json",
+     "path": "hotelBases[1].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "English 'a JKIA transfer' is neutral; SV added 'from' only.",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/sv/samburu.json",
+     "path": "sections[12].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "Transfer priced both ways in the budget; SV made it 'from Kalama' only.",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "path": "faqs[4].a",
+     "pattern": "each way",
+     "why": "'one transfer each way from Ukunda or Mombasa' read as transfers from the airport only; now one each direction between hotel and airport.",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/sv/where-to-stay-kenya.json",
+     "path": "hotelBases[5].hotels[2].rate",
+     "pattern": "each way",
+     "why": "'one transfer each way from Ukunda or Mombasa' read as transfers from the airport only; now one each direction between hotel and airport.",
+     "booking_critical": true
+    }
+   ]
+  },
+  "nl": {
+   "lang": "nl",
+   "fixed": [
+    {
+     "file": "content/kenya/nl/kenya-7-days.json",
+     "path": "sections[3].paragraphs[4]",
+     "pattern": "reserve fee",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/nl/laikipia-and-ol-pejeta.json",
+     "path": "sections[1].paragraphs[1]",
+     "pattern": "either",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/lake-naivasha-and-hells-gate.json",
+     "path": "sections[2].paragraphs[3]",
+     "pattern": "beyond",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/safari-kenya.json",
+     "path": "sections[1].paragraphs[5]",
+     "pattern": "airport/airstrip transfer",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/safari-kenya.json",
+     "path": "sections[8].paragraphs[2]",
+     "pattern": "each way",
+     "why": "applied by the earlier worker (pattern-nl.out.prev.json); rechecked against the English, correct now",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/money-kenya.json",
+     "path": "sections[5].paragraphs[4]",
+     "pattern": "beyond",
+     "why": "geographic 'beyond the Mara River' was 'aan de andere kant van de Mara' (reads as the reserve); now 'aan de overkant van de Mararivier'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/nl/safari-kenya.json",
+     "path": "sections[0].paragraphs[1]",
+     "pattern": "other (conservancy vs reserve)",
+     "why": "'a conservancy airstrip' was 'een landingsbaan in het reservaat' (the national reserve); now 'in het particuliere reservaat'",
+     "booking_critical": true
+    }
+   ]
+  },
+  "da": {
+   "lang": "da",
+   "fixed": [
+    {
+     "file": "content/kenya/da/best-time-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'koster Mara USD 200 pr. dag' dropped the fee and read as the cost of the Mara itself; now 'entréen til Mara-reservatet'",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/da/kenya-trip-cost.json",
+     "path": "sections[4].paragraphs[0]",
+     "pattern": "other (timetable)",
+     "why": "Safarilink times read as two landing times ('landing kl. 10:55 og kl. 14:00', 'landing kl. 12:35 og kl. 15:45'); 14:00 and 15:45 are departures, now bracketed",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/da/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "'Uden for Ol Pejeta' (outside) -> 'Ud over Ol Pejeta' (apart from)",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/da/maasai-mara.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "lease",
+     "why": "'jord, der er lejet af maasai-jordejere' made the landowners the tenants; now the landowners lease the land out ('lejer ud'); 'private land' restored",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/da/where-to-stay-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'koster reservatet' dropped the fee (and the next sentence's 'denne entré' had no antecedent); now 'koster entréen til reservatet'",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/da/where-to-stay-kenya.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "other (safety condition)",
+     "why": "word order read as 'only walk the beach after dark'; now 'after dark, walk the beach only within your hotel's grounds'",
+     "booking_critical": false
+    }
+   ]
+  },
+  "no": {
+   "lang": "no",
+   "fixed": [
+    {
+     "file": "content/kenya/no/money-kenya.json",
+     "path": "sections[5].paragraphs[4]",
+     "pattern": "reserve fee",
+     "why": "'no 10:00 allowance' was rendered as 'ingen frist kl. 10:00' (no deadline); now says the Conservancy makes no exception for leaving before 10:00, so the departure morning is a fee day",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/no/festivals-and-events-kenya.json",
+     "path": "sections[3].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'with your lodge's transfer' read as a direction ('transport fra lodgen'); now 'lodgens egen transport'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/no/transport-kenya.json",
+     "path": "sections[7].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'never queues for the ferry' rendered as 'must never queue'; now 'slipper derfor å stå i fergekø'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/no/best-time-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "earlier worker's fix left '2025/26, USD 200' adjacent, a translation_check currency ERROR; reordered so the schedule year is not read as a USD value (meaning unchanged)",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/no/best-time-kenya.json",
+     "path": "answer",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    },
+    {
+     "file": "content/kenya/no/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    },
+    {
+     "file": "content/kenya/no/solo-female-travel-kenya.json",
+     "path": "sections[2].paragraphs[5]",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    },
+    {
+     "file": "content/kenya/no/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[3]",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    },
+    {
+     "file": "content/kenya/no/where-to-stay-kenya.json",
+     "path": "faqs[1].a",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    },
+    {
+     "file": "content/kenya/no/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[2].rate",
+     "pattern": "see earlier worker",
+     "why": "applied by the earlier, cut-off worker (pattern-no.out.prev.json); verified present in the current file",
+     "booking_critical": null
+    }
+   ]
+  },
+  "fi": {
+   "lang": "fi",
+   "fixed": [
+    {
+     "file": "content/kenya/fi/best-time-kenya.json",
+     "path": "sections[5].paragraphs[1]",
+     "pattern": "reserve fee",
+     "why": "(earlier worker) table header now says the reserve ENTRY fee (pääsymaksu)",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/fi/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "(earlier worker) 'Beyond Ol Pejeta' = apart from Ol Pejeta, not geographically past it",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fi/samburu.json",
+     "path": "sections[12].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "said 'transfer from a point about 40 km from Kalama'; now: ask Ashnil the transfer price from Kalama strip, which is about 40 km away",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fi/samburu.json",
+     "path": "sections[12].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'saves on the Kalama transfers' -> flying to Samburu Buffalo removes the Kalama transfers entirely",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fi/watamu.json",
+     "path": "sections[9].paragraphs[2]",
+     "pattern": "each way / airport transfer",
+     "why": "'car at Malindi airport' -> car between Malindi airport and the hotel, USD 40 each way",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fi/transport-kenya.json",
+     "path": "sections[7].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "bypass said to run 'from the direction of' Moi airport; Miritini lies beside the SGR terminus on the way to the airport",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/fi/where-to-stay-kenya.json",
+     "path": "hotelBases[5].hotels[2].rate",
+     "pattern": "each way",
+     "why": "'via Ukunda or Mombasa' -> one transfer each way between the hotel and Ukunda or Mombasa airport",
+     "booking_critical": true
+    }
+   ]
+  },
+  "pl": {
+   "lang": "pl",
+   "fixed": [
+    {
+     "file": "content/kenya/pl/kenya-7-days.json",
+     "path": "sections[8].paragraphs[2]",
+     "pattern": "each way",
+     "why": "'about USD 140 for each road leg to and from the lake' read as 140 per round trip ('każdy odcinek do jeziora i z powrotem'); now 140 for each of the two road legs, to and from the lake",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pl/samburu.json",
+     "path": "sections[12].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'Soroi Larsens Camp's Kalama rate' was given a direction ('stawka ... do Kalama'); now neutral camp–Kalama airstrip transfer",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[3]",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "Ol Seki's conservancy 'reserve-fund fee' rendered 'fundusz rezerwatu' (fund of the reserve, suggests a reserve charge); now 'fundusz rezerwowy' as in maasai-mara",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "path": "faqs[1].a",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "Naboisho's reserve fund 'fundusz rezerwatu' -> 'fundusz rezerwowy'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[2].rate",
+     "pattern": "reserve fee (reserve fund)",
+     "why": "reserve fund 'fundusz rezerwatu' -> 'fundusz rezerwowy'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pl/where-to-stay-kenya.json",
+     "path": "airport.onward",
+     "pattern": "airport/airstrip transfer",
+     "why": "'its own JKIA transfer' had 'from JKIA' added; now neutral JKIA–hotel transfer",
+     "booking_critical": false
+    }
+   ]
+  },
+  "pt": {
+   "lang": "pt",
+   "fixed": [
+    {
+     "file": "content/kenya/pt/best-time-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'a reserva do Mara custa' read as a booking price; made it the reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/festivals-and-events-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/festivals-and-events-kenya.json",
+     "path": "sections[0].paragraphs[1]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/festivals-and-events-kenya.json",
+     "path": "sections[6].paragraphs[4]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/festivals-and-events-kenya.json",
+     "path": "faqs[7].a",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/kenya-10-days.json",
+     "path": "sections[9].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'viagens de carro no aeródromo' (rides at the airstrip) made the neutral airstrip-hotel run",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pt/kenya-7-days.json",
+     "path": "sections[8].paragraphs[2]",
+     "pattern": "each way",
+     "why": "'por trajeto de ida e de volta' could read as USD 140 for the round trip; it is per leg, one each direction",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "'Beyond Ol Pejeta' = apart from Ol Pejeta (as the paragraph says), not geographically further",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pt/maasai-mara.json",
+     "path": "sections[3].paragraphs[2]",
+     "pattern": "lease",
+     "why": "Known item: 'arrendados a proprietários' made the landowners the tenants; landowners lease the land out",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pt/safari-kenya.json",
+     "path": "sections[1].paragraphs[2]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/safari-kenya.json",
+     "path": "sections[5].paragraphs[0]",
+     "pattern": "lease",
+     "why": "'arrendam terras a proprietários' is ambiguous/reversed; landowners lease the land out to the conservancies",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pt/safari-kenya.json",
+     "path": "sections[5].paragraphs[0]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/safari-kenya.json",
+     "path": "sections[9].bullets[0]",
+     "pattern": "reserve fee",
+     "why": "'paga-se a reserva' read as paying the booking; it is the reserve entry fee for every night",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/samburu.json",
+     "path": "sections[12].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'Para Kalama' added a 'to' direction; English says from Kalama",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/pt/solo-female-travel-kenya.json",
+     "path": "sections[2].paragraphs[5]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "answer",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "season",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "sections[0].paragraphs[1]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "sections[2].paragraphs[3]",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee (3 table cells); reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "faqs[0].a",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "faqs[1].a",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "hotelBases[3].note",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/pt/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[2].rate",
+     "pattern": "reserve fee",
+     "why": "'taxa da reserva' reads as a booking fee; reserve entry fee",
+     "booking_critical": true
+    }
+   ]
+  },
+  "cs": {
+   "lang": "cs",
+   "fixed": [
+    {
+     "file": "content/kenya/cs/samburu.json",
+     "path": "sections[11].paragraphs[0]",
+     "pattern": "other (ground package)",
+     "why": "Soroi Larsens 'ground package' was rendered 'Místní balíček' (local package); changed to 'Balíček bez letu' so it is clear the USD 1,550 rate excludes flights, consistent with the Amboseli rows.",
+     "booking_critical": true
+    }
+   ]
+  },
+  "hu": {
+   "lang": "hu",
+   "fixed": [
+    {
+     "file": "content/kenya/hu/kenya-10-days.json",
+     "path": "sections[9].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'two airstrip cars at about USD 20' read as USD 20 for both rides; made it USD 20 each",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/hu/laikipia-and-ol-pejeta.json",
+     "path": "sections[7].paragraphs[0]",
+     "pattern": "other (garbled cost row)",
+     "why": "Driver-guide car row had stray '(1)'/'(2,' markers; restated as half day on day 1 and full day on day 2, KES 63,000 in total",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/hu/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "Title 'Ol Pejetán túl' (further than Ol Pejeta) changed to 'Nemcsak Ol Pejeta' (besides Ol Pejeta), matching the paragraph's 'kivételével'",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/hu/solo-female-travel-kenya.json",
+     "path": "faqs[1].a",
+     "pattern": "other (condition)",
+     "why": "Tips read as included with the entries; now entries included and USD 45-105 tips on top",
+     "booking_critical": true
+    }
+   ]
+  },
+  "ro": {
+   "lang": "ro",
+   "fixed": [
+    {
+     "file": "content/kenya/ro/amboseli.json",
+     "path": "sections[6].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'airstrip transfers' (both ways) rendered as transfers to the airstrip only",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/amboseli.json",
+     "path": "sections[6].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/amboseli.json",
+     "path": "sections[6].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/amboseli.json",
+     "path": "hotelBases[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/best-time-kenya.json",
+     "path": "sections[1].paragraphs[1]",
+     "pattern": "booked for",
+     "why": "'booked for those months' rendered as bookings concentrated in that period (when booked) instead of trips taking place in those months",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/ro/kenya-10-days.json",
+     "path": "sections[9].paragraphs[2]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'two airstrip cars' given a 'to the airstrip' direction; per-car price made explicit",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/kenya-7-days.json",
+     "path": "sections[1].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'from' added to neutral airstrip transfers in the package inclusions",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/laikipia-and-ol-pejeta.json",
+     "path": "sections[9].title",
+     "pattern": "beyond",
+     "why": "title 'Beyond Ol Pejeta' means apart from Ol Pejeta (the paragraph below says so), not geographically past it",
+     "booking_critical": false
+    },
+    {
+     "file": "content/kenya/ro/maasai-mara.json",
+     "path": "sections[7].paragraphs[1]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'airstrip runs' given a 'to' direction only",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/maasai-mara.json",
+     "path": "hotelBases[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/samburu.json",
+     "path": "answer",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the budget",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/samburu.json",
+     "path": "sections[11].paragraphs[0]",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the package",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/samburu.json",
+     "path": "sections[12].paragraphs[3]",
+     "pattern": "airport/airstrip transfer",
+     "why": "'the Kalama transfers' (both ways, budgeted both ways) rendered as transfers from Kalama only",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[3].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[0].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[4].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[1].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the package",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[2].note",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers",
+     "booking_critical": true
+    },
+    {
+     "file": "content/kenya/ro/where-to-stay-kenya.json",
+     "path": "hotelBases[6].hotels[2].rate",
+     "pattern": "airport/airstrip transfer",
+     "why": "direction 'to' added to neutral airstrip transfers in the rate",
+     "booking_critical": true
+    }
+   ]
+  }
+ }
+}

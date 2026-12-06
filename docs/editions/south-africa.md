@@ -269,3 +269,338 @@ Three findings, all accepted:
   from the rest camp, not a continuation of the suspension-bridge walk. SANParks stays blocked, so no length or time
   beyond South African Tourism's 3 km is given.
 Translations start from the merge commit of this follow-up instead of `150c3aa`.
+
+## Stage: translated (German) — 2026-12-03
+
+- Reviewed English baseline on `main`: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`.
+- Translation branch: `codex/south-africa-translation`. Draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- German translation commit: `9d83150`.
+- German (`de`): all 22 guides and the country page, 4,282 stable IDs. The country description is 157
+  characters. All 22 overlays are stamped `translated`. German labels were added to the three area
+  maps and the airport labels on the ten-day route map.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 116 WARNING**. The
+  warnings are 62 number-form candidates (including repeated years at range boundaries, written-out
+  quantities and unit or time formatting), 46 negation or limitation candidates, and eight English-word
+  candidates. `translation_qa.py`: short 0, register 0, other-language 4 (two cited English titles
+  and two German strings classified as another language), identical across languages 0 in the German run.
+- Booking and safety terminology checked for German: advisory scope, admission tickets, shared-room
+  prices per person, return fares, booking priority, decimals, times, deadlines, nights, airport-transfer
+  direction, daylight travel, walking in parks and malaria seasons and areas.
+- Local build and validation passed: 150 pages, 0 indexable, and 22 German overlays. South Africa
+  remains hidden and the publication policy is unchanged.
+- English copy queries for a later source update: the yellow-fever age in the entry body and source 8;
+  the Gautrain sequence vs the transport photo 4 caption; the six to nine vs seven to nine Wine Tram
+  stops; the Hermanus cliff path at about 12 km vs 11 km; the Drakensberg source notes on the Sani tour
+  child rate, ladder lengths and Game Pass walk duration; the Robberg fee in the costs photo 4 caption
+  vs its table; and Kruger's 31 November date in source 33 and 47 km vs 46 km for Skukuza–Lower Sabie.
+  The translations follow the source where these figures differ.
+- Next language in delivery order: French (`fr`). Independent translation precheck and review are pending.
+
+## Stage: translated (French) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- French (`fr`): all 22 guides and the country page, 4,282 stable IDs. The country description is 158
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include French labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 62 WARNING**. The warnings
+  comprise 39 numeric-form candidates, 17 negation or limitation candidates, and six English-word
+  candidates. `translation_qa.py`: short 0, register 0, other-language 1 (the English title of a cited
+  government page), identical across languages 0 in the French run.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priorities,
+  decimal amounts, times, deadlines and nights, neutral airport-transfer wording, and the restrictions
+  on night travel and park walking and the applicable malaria districts and seasons.
+- Local build and validation passed: 172 pages, 0 indexable, 22 German overlays and 22 French overlays.
+  The country remains hidden. The source queries above also apply to the French translation.
+- Next language in delivery order: Italian (`it`). Independent translation precheck and review are pending.
+
+## Stage: translated (Italian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Italian (`it`): all 22 guides and the country page, 4,282 stable IDs. The country description is 167
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include Italian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 74 WARNING**. The warnings
+  comprise 42 numeric-form candidates, 28 negation or limitation candidates, and four English-word
+  candidates. `translation_qa.py`: short 0, register 0, other-language 10 (Italian text classified as
+  Spanish or Portuguese), identical across languages 0 in the Italian run.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, the restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 194 pages, 0 indexable, and 22 overlays each in German, French
+  and Italian. The country remains hidden. The source queries above also apply to the Italian translation.
+- Next language in delivery order: Spanish (`es`). Independent translation precheck and review are pending.
+
+## Stage: translated (Spanish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Spanish (`es`): all 22 guides and the country page, 4,282 stable IDs. The country description is 161
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include Spanish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 55 WARNING**. The warnings
+  comprise 35 numeric-form candidates, 16 negation or limitation candidates, and four English-word
+  candidates. `translation_qa.py`: short 0, register 21, other-language 0, identical across languages 0
+  in the Spanish run. The register candidates were checked in context and reflect nouns or
+  third-person and subjunctive forms in sentences that use the informal singular for the reader.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 216 pages, 0 indexable, and 22 overlays each in German, French,
+  Italian and Spanish. The country remains hidden. The source queries above also apply to Spanish.
+- Next language in delivery order: Swedish (`sv`). Independent translation precheck and review are pending.
+
+## Stage: translated (Swedish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Swedish (`sv`): all 22 guides and the country page, 4,282 stable IDs. The country description is 150
+  characters, the 22 overlays are stamped `translated`, and the three area maps and ten-day route
+  map include Swedish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 32 WARNING**. The warnings
+  comprise eight numeric-form candidates, 20 negation or limitation candidates, and four English-word
+  candidates. `translation_qa.py`: short 0, register 4, other-language 0, identical across languages 0 in
+  the Swedish run. The register candidates refer to groups of two within consistently singular address.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 238 pages, 0 indexable, and 22 overlays per each of the five
+  translated languages. The country remains hidden. The English source queries above also apply to Swedish.
+- Next language in delivery order: Dutch (`nl`). Independent translation precheck and review are pending.
+
+## Stage: translated (Dutch) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Dutch (`nl`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  162 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Dutch labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 36 WARNING**.
+  Warning candidates: 4 English words, 26 negation or limitation, 6 numeric forms. `translation_qa.py`: short 0, register 6,
+  other-language 12, identical across languages 0 in the Dutch run. The six register candidates are speed units ending in /u. The 12 language candidates are Dutch entries with proper names, short table labels or Dutch words classified as other languages.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 260 pages, 0 indexable, and 22 overlays for each of the
+  6 translated languages. The country remains hidden. The source queries above also apply to Dutch.
+- Next language in delivery order: Danish (`da`). Independent translation precheck and review are pending.
+
+## Stage: translated (Danish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Danish (`da`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  142 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Danish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 32 WARNING**.
+  Warning candidates: 5 English words, 16 negation or limitation, 11 numeric forms. `translation_qa.py`: short 0, register 158,
+  other-language 0, identical across languages 0 in the Danish run. The register scan primarily flags the sentence-initial preposition I. Actual plural pronouns refer to pairs of travelers, with du for individual address.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 282 pages, 0 indexable, and 22 overlays for each of the
+  7 translated languages. The country remains hidden. The source queries above also apply to Danish.
+- Next language in delivery order: Norwegian (`no`). Independent translation precheck and review are pending.
+
+## Stage: translated (Norwegian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Norwegian (`no`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  148 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Norwegian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 28 WARNING**.
+  Warning candidates: 6 English words, 15 negation or limitation, 7 numeric forms. `translation_qa.py`: short 0, register 8,
+  other-language 0, identical across languages 0 in the Norwegian run. The Bokmål register candidates are third-person possessives or specifically address a pair. Individual readers are addressed as du.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 304 pages, 0 indexable, and 22 overlays for each of the
+  8 translated languages. The country remains hidden. The source queries above also apply to Norwegian.
+- Next language in delivery order: Finnish (`fi`). Independent translation precheck and review are pending.
+
+## Stage: translated (Finnish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Finnish (`fi`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  158 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Finnish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 63 WARNING**.
+  Warning candidates: 5 English words, 32 negation or limitation, 26 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 0, identical across languages 0 in the Finnish run. The Finnish register and language scans found zero candidates.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 326 pages, 0 indexable, and 22 overlays for each of the
+  9 translated languages. The country remains hidden. The source queries above also apply to Finnish.
+- Next language in delivery order: Polish (`pl`). Independent translation precheck and review are pending.
+
+## Stage: translated (Polish) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Polish (`pl`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Polish labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 44 WARNING**.
+  Warning candidates: 5 English words, 19 negation or limitation, 20 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 1, identical across languages 0 in the Polish run. Checked all 19 limitation flags against the source, including township-only visits, post-dark conditions and reduced entry. Numeric notices reflect local forms, repeated shared years and enumerated locations. The language candidate is a Polish budget table with establishment names. Verified priority booking, entry passes, per-person sharing rates, round trips, arrival deadlines, transfers and malaria conditions.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 348 pages, 0 indexable, and 22 overlays for each of the
+  10 translated languages. The country remains hidden. The source queries above also apply to Polish.
+- Next language in delivery order: Portuguese (`pt`). Independent translation precheck and review are pending.
+
+## Stage: translated (Portuguese) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Portuguese (`pt`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  151 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Portuguese labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 67 WARNING**.
+  Warning candidates: 5 English words, 19 negation or limitation, 43 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 7, identical across languages 0 in the Portuguese run. Compared all 19 limitation flags against the source. Other-language candidates are Portuguese with proper names, tariff codes or street addresses. European Portuguese and third-person address passed the forbidden-form search. English source query: the Drakensberg Sani Pass FAQ gives six months for all, while its body attributes 90 days after arrival to UK guidance and six months to Germany and Canada. The translation preserves the qualifications and both values.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 370 pages, 0 indexable, and 22 overlays for each of the
+  11 translated languages. The country remains hidden. The source queries above also apply to Portuguese.
+- Next language in delivery order: Czech (`cs`). Independent translation precheck and review are pending.
+
+## Stage: translated (Czech) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Czech (`cs`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Czech labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 178 WARNING**.
+  Warning candidates: 4 English words, 125 negation or limitation, 49 numeric forms. `translation_qa.py`: short 0, register 0,
+  other-language 1, identical across languages 0 in the Czech run. Checked the Czech wording for advisory scope, park walking and exits from vehicles, night restrictions, malaria districts and seasons, round-trip fares, priority booking, arrival deadlines, admission tickets and room sharing. Limitation and number-form candidates include inflected Czech wording, written-out quantities and repeated years. The sole other-language flag is a Czech accommodation source with tariff dates.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 392 pages, 0 indexable, and 22 overlays for each of the
+  12 translated languages. The country remains hidden. The source queries above also apply to Czech.
+- Next language in delivery order: Hungarian (`hu`). Independent translation precheck and review are pending.
+
+## Stage: translated (Hungarian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Hungarian (`hu`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  146 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Hungarian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 46 WARNING**.
+  Warning candidates: 4 English words, 30 negation or limitation, 12 numeric forms. `translation_qa.py`: short 0, register 289,
+  other-language 0, identical across languages 0 in the Hungarian run. The Hungarian register scan candidates are proper names, codes and ordinary words with matching endings. Rephrased informal cross-references as formal address before the final run. Verified two-person and double-bed labels, per-person sharing, return fares, priority booking, neutral airport transfers, post-dark restrictions and regional and seasonal malaria advice.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 414 pages, 0 indexable, and 22 overlays for each of the
+  13 translated languages. The country remains hidden. The source queries above also apply to Hungarian.
+- Next language in delivery order: Romanian (`ro`). Independent translation precheck and review are pending.
+
+## Stage: translated (Romanian) — 2026-12-03
+
+- English baseline: `bac272bc5df49e6fbcf80101e11cc0415ce542d2`. Branch:
+  `codex/south-africa-translation`, draft [PR #19](https://github.com/YukiIkemori/africa/pull/19) into `main`.
+- Romanian (`ro`): all 22 guides and the country page, 4,282 stable IDs. The country description is
+  153 characters, all 22 overlays are stamped `translated`, and the three area maps and
+  ten-day route map include Romanian labels.
+- `translation_numbers.py`: 0 changes. `translation_check.py`: **0 ERROR, 39 WARNING**.
+  Warning candidates: 4 English words, 15 negation or limitation, 20 numeric forms. `translation_qa.py`: short 0, register 10,
+  other-language 9, identical across languages 0 in the Romanian run. The remaining register candidates are third-person descriptions. Other-language candidates include an official page title kept in the source language, plus Romanian text with proper names, addresses and timetable data. English source query: the 14-day guide, source 46, labels the Featherbed Eco Experience as including lunch but its supporting note quotes R1,200 for the option without lunch. Both source statements are preserved in the translation.
+- Confirmed advisory scope, admission tickets, shared-room rates, return fares, booking priority,
+  decimal amounts, times, deadlines and nights, airport-transfer direction, restrictions on night
+  travel and park walking, and the applicable malaria districts and seasons.
+- Local build and validation passed: 436 pages, 0 indexable, and 22 overlays for each of the
+  14 translated languages. The country remains hidden. The source queries above also apply to Romanian.
+- All 14 translations have been applied. Independent translation precheck and review are pending.
+
+## Cross-language checks — 2026-12-03
+
+- Checked all 14 languages across 22 guides and the country page, with 59,948 stable IDs in total. All
+  308 guide overlays are stamped `translated`, and country descriptions are 142–167 characters.
+- The source comparison covered advisory scope, admission passes, shared-room rates, return fares,
+  booking priority, decimal values, arrival deadlines, description nights, transfer direction,
+  night driving and walking restrictions, and malaria areas and seasons. Hungarian double rooms
+  use two-person or double-bed wording where applicable.
+- Clarified two French airport-transfer references, corrected agreement in the Portuguese Garden
+  Route description, and restored an official page title in the Romanian entry guide.
+- Re-ran `translation_numbers.py`, `translation_check.py`, and `translation_qa.py` across all
+  languages. The final totals are **0 ERROR and 872 WARNING**, with zero number changes and zero
+  short strings. The five identical strings across languages are appropriate shared wording.
+- The final site build passed with 436 pages and 0 indexable. English guide files and
+  `site/country-policy.json` match the English baseline. The country remains hidden.
+- Independent translation precheck and review are pending.
+
+## Stage: translation-reviewed — 2026-12-06
+
+Reviewer: Claude (AfricaVela project, Yuki's request of 2026-12-06), an agent that did not translate. Branch
+`claude/south-africa-translation-review` from Codex's `codex/south-africa-translation` (draft PR #19), with `main` merged.
+Procedure: skill `africavela-review-translation` (3b residual sample) and Yuki's translation-check prompt
+(`10-translation-check-prompt.md`). The country stays `hidden`; all 308 guide overlays are now `reviewed` (not published).
+Watchlist of misreadings: [south-africa-translation-watchlist.md](south-africa-translation-watchlist.md).
+
+### Rounds
+
+1. Mechanical checks (`translation_check`, `translation_numbers`, `translation_qa`): 0 errors in every language.
+2. First residual sample, seed **61205** (150 long strings per language), fixes in every language; then a
+   cross-language pass on the misread English sentences (2026-12-05). Per-language error counts of this round were
+   not written down before the session stopped, so the languages that were read in full are treated as failed.
+3. Full independent read of every string: de, es, pt (full read and sample fixes), then a native read-through of
+   cs, hu and ro.
+4. Second residual sample, seed **90417**, drawn by fresh workers that had not fixed the language, in **all 14
+   languages** (not only the failed ones): 150 long strings (`translation_sample.py`) plus 40 random short items
+   (headings, captions, labels) and a scan of the 194 strings whose English holds a known risky phrase ("before" in
+   a price, airport transfer, return, overnight, says to / urges, your own government's advice, twin / double).
+5. Cross-language pass on every misread English sentence found in round 4 (about 40 sentences, 115 strings per
+   language), all 14 languages, with a grep of each wrong term across the whole language.
+
+### Results (acceptance: at most 5 of 150 long strings with a real error and at most 1 booking-critical)
+
+| Lang | Rounds 2–3 strings changed | Sample 90417: errors / 150 | booking-critical | short items / 40 | risky-phrase errors | Round 4 + 5 strings changed | Result |
+|---|---:|---:|---:|---:|---:|---:|---|
+| de | ~90 (full read) | 1 | 1 | 0 | 1 | 1 + 11 | pass |
+| fr | ~56 | 4 | 0 | 0 | 0 | 11 + 16 | pass |
+| it | ~34 | 4 | 1 | 0 | 6 | 8 + 21 | pass |
+| es | ~127 (full read) | 2 | 0 | 0 | 0 | 18 + 31 | pass |
+| sv | ~27 | 3 | 1 | 0 | 0 | 13 + 34 | pass |
+| nl | ~44 | 3 | 0 | 2 | 7 | 12 + 21 | pass |
+| da | ~47 | 2 | 0 | 1 | 0 | 3 + 33 | pass |
+| no | ~52 | 3 | 0 | 1 | 0 | 16 + 39 | pass |
+| fi | ~38 | 3 | 0 | 3 | 1 | 45 + 23 | pass |
+| pl | ~41 | 4 | 1 | 0 | 2 | 12 + 33 | pass |
+| pt | ~188 (full read) | 0 | 0 | 0 | 0 | 1 + 40 | pass |
+| cs | ~197 (full read) | 2 | 1 | 0 | 0 | 5 + 33 | pass |
+| hu | ~213 (full read) | 3 | 1 | 1 | 1 | 27 + 20 | pass |
+| ro | ~155 (full read) | 2 | 1 | 1 | 2 | 4 + 14 | pass |
+
+"Strings changed" are changed JSON lines from `git diff --numstat` (about one per string), including name and
+consistency fixes. pt has no tu forms (você throughout). Every `country.json` description is 142–167 characters; the
+health-and-safety meta descriptions were shortened to 170 or fewer where they had dropped items or ran over (ro 176).
+
+### Main misreadings fixed (details in the watchlist)
+
+- "before X" after a price (= X not included) translated as a time word: kruger levies "before transfers and tips",
+  cape-winelands "ZAR 665 each before lunch", 14-days and trip-cost "before a car, meals and drives", 10-days "before
+  the flight", food "before drinks and tip", health "before the doctor's fee" (de nl it hu ro da fi sv pt fr no).
+- "self-catering" translated as "no meals / room only" instead of "with a kitchen" (fr pl fi ro it cs pt nl).
+- A private lodge's "ranger" (the safari guide) translated as a park warden or guard (fr sv fi pl hu da it ro de pt no).
+- "car guards" translated as parking wardens (fi pl hu da sv no it nl fr).
+- first-trip answer "After the long-haul flight, book the Kruger nights": the order of bookings, not after flying.
+- "asks for bookings" strengthened to "requires"; "must leave by sunset" and "must file / must show" weakened.
+- entry "an extension of up to 90 days" read as a 90-day deadline (pl); "for the December holiday secure the camp" read
+  as "before the holiday" (pl, hu); "holiday" narrowed to school holidays (it, pl, hu, sv, cs).
+- johannesburg "the central business district in Germany's warning" (apposition) and "around the Monday closures".
+- springbok named as another antelope or inconsistently between guides (hu, fi, da, sv, no, pt, cs).
+
+### Checks at handover
+
+See the build line in the PR. Open items: none for the translations. English source queries from the translated
+stages (Featherbed lunch option, 14-days source 46) stay with the English owner.
