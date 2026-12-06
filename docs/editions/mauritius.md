@@ -2,9 +2,63 @@
 
 ## Stage
 
-**translated (2026-12-05).** All 20 guides and the country top are translated into 14 languages. Each guide overlay has status `translated`. Mauritius remains `hidden` in `site/country-policy.json`.
+**translation-reviewed (2026-12-06).** All 20 guides and the country top are reviewed in 14 languages; every guide overlay has status `reviewed` (not `published`). Mauritius remains `hidden` in `site/country-policy.json`. Review below ("Translation review"); the earlier translated-stage notes follow it.
 
 The English edition was accepted on 2026-12-05. Its 20 guides and registry entries retain their existing `published` status, and their `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` dates are 2026-12-05. See the original [PR #9](https://github.com/YukiIkemori/africa/pull/9) and the independent English review below.
+
+## Translation review (2026-12-06, independent reviewer)
+
+Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.
+Branch `claude/mauritius-translation-review` from Codex's `codex/mauritius-translation` (draft PR #32), with `main` merged.
+Rules: skill `africavela-review-translation` 3b (150 long strings per language; pass = at most 5 rows with a real error
+and at most 1 booking-critical) and the project brief `10-translation-check-prompt.md`. Sources notes were not re-read.
+
+Steps:
+1. Mechanical: `translation_check.py mauritius` 0 ERROR (1,071 warnings, the translator's documented set); `translation_qa.py`
+   short 0 in every language, register and other-language candidates unchanged from the translator's list; pt has no tu forms;
+   every description at most 170 characters.
+2. Sample 1, seed **30127**: 150 long strings + 30 short items per language, plus a watch packet of 212 strings per language
+   with the risky phrases from the South Africa and Kenya watchlists (not counted in the acceptance figure).
+3. Cross-language check 1: the 37 English phrases misread in sample 1 (127 strings) in all 14 languages.
+4. Full independent read of every string (5 guide groups per language): pt and fi (failed sample 1); cs, hu and ro as the
+   native read-through the brief asks for after a pass.
+5. Cross-language check 2: 85 further English phrases found in steps 3-4 (121 strings) in all 14 languages, plus term clean-ups.
+6. Sample 2, seed **81206**, with new workers: pt and fi (failed sample 1) and cs, hu and ro (more than 100 strings changed after
+   sample 1). The other nine languages changed in 24-70 strings after their pass and keep the sample-1 result.
+
+| Lang | Sample 30127: real / booking (short /30) | Watch errors | Cross 1 / Cross 2 fixed | Full read fixed | Sample 81206: real / booking | Result |
+|---|---|---:|---|---:|---|---|
+| de | 2 / 1 (0) | 4 | 12 / 27 | - | - | pass |
+| fr | 2 / 0 (2) | 2 | 6 / 18 | - | - | pass |
+| it | 1 / 1 (0) | 5 | 8 / 32 | - | - | pass |
+| es | 3 / 1 (0) | 7 | 11 / 36 | - | - | pass |
+| sv | 2 / 0 (1) | 10 | 8 / 62 | - | - | pass |
+| nl | 3 / 0 (0) | 11 | 13 / 22 | - | - | pass |
+| da | 3 / 1 (0) | 11 | 17 / 29 | - | - | pass |
+| no | 4 / 0 (1, booking) | 3 | 19 / 41 | - | - | pass |
+| fi | 4 / **2** (0) | 10 | 27 / 12 | 108 | 1 / 0 | fail, then pass |
+| pl | 4 / 0 (0) | 1 | 19 / 17 | - | - | pass |
+| pt | 3 / **2** (0) | 9 | 15 / 21 | 40 | 1 / 0 | fail, then pass |
+| cs | 3 / 1 (2) | 5 | 20 / 16 | 181 (read-through) | 1 / 0 | pass |
+| hu | 2 / 1 (0) | 1 | 16 / 31 | 149 (read-through) | 2 / 0 | pass |
+| ro | 4 / 1 (0) | 8 | 20 / 25 | 143 (read-through) | 1 / 0 | pass |
+
+Notes: no counted 0 booking rows in sample 1 because Norwegian "før X" after a price reads as "excluding"; all 12 such
+strings were rewritten to "uten X" anyway (counting them would have made no 6/2, a fail). pt also unified the country name
+(Maurícias -> Maurícia, 47 strings). Several languages unified Flat Island to Île Plate and fixed species and term names.
+Misread patterns: `docs/editions/mauritius-translation-watchlist.md`.
+
+### English points for the English owner (the English was not changed)
+
+- `health-and-safety-mauritius#sections[5].paragraphs[2]` says Mauritius "asks for" a yellow-fever certificate; `entry-mauritius`
+  says the ministry "requires" it. Each translation follows its own English.
+- `transport-mauritius#sections[2].paragraphs[1]`: "EUR 15 each way to deliver or collect the car at the airport and EUR 10 each way
+  at a hotel, free for a hire of more than 10 days" can be read as waiving both fees; the translations waive only the hotel fee.
+- `le-morne#intro`: "on the other the open ocean breaks on it": "it" can be the reef or the peninsula; languages differ.
+- `mauritius-trip-cost#sections[3].paragraphs[3]`: "MUR 21,300 less with the 10%" is ambiguous about what includes the 10%.
+- Checker false positives that force stiff wording: "Days 2 and 3, EUR 72" (belle-mare), "on Day 2, and MUR 325" and
+  "Days 1 and 3" (mauritius-7-days), "route 82 and MUR 82" (grand-baie): `translation_currency.py` reads the day or route
+  numbers as amounts; "MUR 2 million" must keep "MUR" before the number in cs, hu and ro.
 
 ## Translation
 
