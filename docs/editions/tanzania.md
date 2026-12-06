@@ -537,8 +537,8 @@ English sentence misread anywhere so far, reread in all 14 languages (two parts)
 languages, each by a proofreader who had not fixed that language, plus 30 short strings (headings, captions, FAQ
 questions) per language. (8) sv resampled with seed 61207; fi (failed in round 7, never fully read) fully read in four
 groups, then sampled with seed 73519. (9) Cross-language round 3: the 163 English sentences with an error in rounds 7-8
-reread in all 14 languages (~190 fixes). Row-level results (before/after for every fix):
-`docs/runbooks/tanzania-translation-review/results-2026-12-06.json`. Patterns: [watchlist](tanzania-translation-watchlist.md).
+reread in all 14 languages (~190 fixes). Row-level worker reports stay in the git-ignored `.work/qa/tanzania/`
+(AGENTS.md evidence limits). Patterns: [watchlist](tanzania-translation-watchlist.md).
 
 | Lang | Sample 120612 (errors / booking, of 150) | Full read (fixes, booking) | Sample 206127 | Resample | Cross r3 fixes (booking) | Strings changed vs PR #33 | Result |
 |---|---|---|---|---|---:|---:|---|
@@ -567,7 +567,7 @@ the round trip; "VAT inclusive" attached to the rates instead of the USD 71 fee;
 the multiple-entry visa condition read as a duty for every traveller; minimum-booking conditions softened; "Kilimanjaro"
 (the airport) read as the mountain.
 
-**English issues reported, not changed** (for the English owner; the translations follow the facts):
+**English issues reported in the review** (the first four were settled the same day; see the next subsection):
 - `where-to-stay-tanzania.json#hotelBases[6].hotels[0].rate` "concession fee USD 59 per adult per night with VAT extra":
   the USD 59 already includes VAT (USD 50 + 18%, as best-time and ngorongoro state). Suggested: "concession fee extra,
   USD 59 per adult per night including VAT". Every language now says the 59 includes VAT and is added to the rate.
@@ -577,6 +577,22 @@ the multiple-entry visa condition read as a duty for every traveller; minimum-bo
 - `arusha.json` "foreign students USD 3": the source has USD 6 for college students and USD 3 for school pupils;
   "students" is ambiguous (ro and others translate it as school pupils, which matches the source).
 - The earlier English questions above ("English source questions for separate review") still stand.
+
+### English points settled after the review (2026-12-06)
+
+Fixed in the English and all 14 translations (guides' `modifiedAt` and overlays' `sourceModifiedAt` 2026-12-06, sources'
+`checkedOn` 2026-12-06), then checked by a separate agent against the sources (all confirmed; one pl string fixed):
+- `where-to-stay-tanzania#hotelBases[6].hotels[0].rate`: "concession fee extra, USD 59 per adult per night including VAT".
+  Source (African Spice Safaris, Ndutu Safari Lodge): "Concession fees for adults, per person per night, including Value
+  Added Tax – 59 US Dollars", listed under the exclusions. Already right in most languages; fi, es, pt made explicit.
+- `serengeti#hotelBases[0].hotels[1]`, `[1].hotels[0]`, `[1].hotels[1]` rates: the January-March price is "its 2026 rate for
+  those months" (Kati Kati USD 430, Ndutu Safari Lodge USD 700, Lake Ndutu Luxury Tented Lodge USD 890). The operator's
+  tables give only 1 January-31 March 2026 and December 2026 bands, so the year is not changed to 2027.
+- Baobab Tented Camp (`where-to-stay#sources[9]`, `tanzania-10-days#sources[26]`, `tanzania-7-days#sources[16]`,
+  `tarangire-and-lake-manyara#sources[16]`): "6 January to the end of February 2026, which the table prints as 29 February"
+  (the table reads "6th Jan 2026 | 29th Feb 2026"; the next band starts 1 March).
+- `arusha#sections[2].paragraphs[1]`: "foreign adults and foreign college students pay USD 6 ... other foreign students USD 3"
+  (National Museums of Tanzania fees: "Foreign Adults/Foreign College Students ... USD 6.00"; "Foreign Students ... USD 3.00").
 
 **Smaller open points (style, not errors):** fi uses two standard names for the black rhino and calls the House of
 Wonders both "Ihmeiden talo" and "House of Wonders"; pl keeps "Old Fort" / "House of Wonders" in a few source notes

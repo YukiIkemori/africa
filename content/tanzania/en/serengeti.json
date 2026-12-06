@@ -174,7 +174,7 @@
     "best-time-tanzania"
   ],
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-05",
+  "modifiedAt": "2026-12-06",
   "sources": [
     {
       "label": "Frankfurt Zoological Society, Serengeti National Park",
@@ -258,7 +258,7 @@
       "label": "African Spice Safaris, Kati Kati Tented Camp rates",
       "url": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
       "supports": "This mobile camp's central Serengeti location, ten tents and a family tent at ground level with porches and bucket showers, closure in April, and full-board double rates (USD 430 from January to March and June to October 2026 and from 16 December 2026; USD 390 from 1 November to 15 December 2026); rates exclude taxes and the special camping (conservation) fee of USD 71 per adult per night, VAT inclusive; picnic lunch USD 15 per person.",
-      "checkedOn": "2026-12-05"
+      "checkedOn": "2026-12-06"
     },
     {
       "label": "African Spice Safaris, Dunia Camp rates",
@@ -342,13 +342,13 @@
       "label": "African Spice Safaris, Ndutu Safari Lodge rates",
       "url": "https://africanspicesafaris.com/tour/ndutu-safari-lodge-ngorongoro-crater/",
       "supports": "This lodge's rates: Ndutu Safari Lodge under giant acacias by Lake Ndutu in the Ngorongoro Conservation Area, USD 700 double full board January-March and from 16 December, USD 520 from 1 April to 15 December 2026, concession fee extra.",
-      "checkedOn": "2026-12-01"
+      "checkedOn": "2026-12-06"
     },
     {
       "label": "African Spice Safaris, Lake Ndutu Luxury Tented Lodge rates",
       "url": "https://africanspicesafaris.com/tour/lake-ndutu-luxury-tented-lodge-ngorongoro-tanzania/",
       "supports": "This lodge's rates: Lake Ndutu Luxury Tented Lodge at Ndutu in the Ngorongoro Conservation Area, about 5 km from the Ndutu airstrip, USD 890 double full board January-March and December, USD 560 April-November.",
-      "checkedOn": "2026-12-02"
+      "checkedOn": "2026-12-06"
     },
     {
       "label": "African Spice Safaris, Lake Masek Tented Camp rates",
@@ -520,7 +520,7 @@
       "2026-12-05 fix round 3: (blind r3 8.4) 1 fixed: Kogatende August 2027 flights re-priced from Flightlink's March 2027-May 2028 sheet (PDF re-read today): Arusha-Kogatende from USD 125, Kogatende-Arusha (via Fort Ikoma) from USD 275 = 400 pp, 800 for two (was 830); ground total unchanged 6,019.20; 6,019.20 + 800 = 6,819.20 -> from USD 6,820 (was 6,850), pp 3,409.60 -> 3,410 (was 3,420); cost table, flight row and total row changed; one sentence says the August column uses the latest published TANAPA rates (park fee valid to 14 March 2027, concession published for July-September 2026). Ndutu February 2027 stays on the agent sheet (valid to 28 February 2027): 6,940. 2 fixed in part: section 8 now one table, one row per route with the to-February-2027 agent fare and the 2027-28 published low/high starting fares; Kogatende direct times from March 2027 (07:00, 10:30, 14:15) added. Coastal: its Serengeti page gives one timetable for all ten strips and names no strip per departure, so the guide names the strips served and says the landing time depends on the strip; arrival times dropped. Per-departure strip open (not published). 3 partly fixed: Maasai Mara added as a fact (Flightlink 2027-28 routes Kogatende-Mara via Arusha and Wilson, 08:20-15:15, from USD 650); open: Retima hippo pool and a Seronera visitor-centre description (TANAPA attractions API for Serengeti re-read today: Great Migration, carnivores, rock paintings, Gong Rock, Ikoma sites; no Retima or visitor centre; TANAPA brochure 2020 neither), Serengeti gate hours and the no-driving-after-dark rule (TANAPA's visitor pages render client-side and give no hours; Wikivoyage cites 19:00-06:00 but is not official), a rule-level statement that tourists cannot cross the border by road (no official page found). Ndutu off-road driving NOT added: the NCAA's own rules page says 'Keep to authorized roads and tracks. No off-road driving', which contradicts the suggested reason. 4 fixed: 'start at about USD 1,050' dropped from the western-corridor base note and the section 4 rates removed. 5 fixed: 'priced in the cost table', 'next sheet prints' and every 'its 2026 rate for those/the same months' removed; hotel box rates now dated plainly, sources named without 'agent's rate table'; section 4 and 6 hotel rates moved out (section 6 keeps only Nasikia's game package, which the budgets use). Other guides: transport-tanzania and safari-tanzania should use the same 2027-28 Kogatende fares (from USD 125 out, from USD 275 back) if they price an August 2027 fly-in.",
       "2026-12-05 sweep 3: (item 4) S10 Ndutu fee now 'USD 59 at a lodge or permanent tented camp, USD 70.80 at a mobile camp on a special campsite' (ngorongorocratertanzania.org rates page re-read today and added to sources: concession USD 50 + 18% VAT for lodges and tented camps, special campsite USD 60 + VAT; Nasikia 2027 PDF re-read: its mobile Ndutu camp lists 70.80). S12 table row relabelled 'Conservation Area fee for a mobile camp on a special campsite'; the camp is Nasikia's mobile camp, so the 70.80 figure and every total stay (Ndutu column USD 6,110 / 6,940 unchanged). (item 7) Osupuko hotel-box rate dated as its 2026 January-March and June-October rate (African Spice page re-read today: USD 320 1 Jan-31 Mar and 1 Jun-31 Oct 2026, 260 Apr-May and 1 Nov-15 Dec 2026, 320 16 Dec 2026-5 Jan 2027)."
     ],
-    "factCheckedOn": "2026-12-05",
+    "factCheckedOn": "2026-12-06",
     "photosApprovedOn": "2026-12-05",
     "offersCheckedOn": "2026-12-05"
   },
@@ -553,7 +553,7 @@
           "address": "Central Serengeti National Park, Tanzania",
           "band": "mid",
           "note": "A mobile tented camp in the central Serengeti, open all year except April.",
-          "rate": "USD 390 double, full board, 1-15 December 2026; USD 430 from 16 December 2026, and USD 430 in January-March 2026; park fees, taxes and a special camping fee of USD 71 per adult per night extra (African Spice Safaris)."
+          "rate": "USD 390 double, full board, 1-15 December 2026; USD 430 from 16 December 2026 and in January-March, its 2026 rate for those months; park fees, taxes and a special camping fee of USD 71 per adult per night extra (African Spice Safaris)."
         },
         {
           "name": "Dunia Camp",
@@ -574,14 +574,14 @@
           "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
           "band": "budget",
           "note": "A lodge under giant acacias looking over Lake Ndutu.",
-          "rate": "USD 520 double, full board, to 15 December 2026; USD 700 from 16 December 2026, and USD 700 in January-March 2026; concession fee per person per night extra (African Spice Safaris)."
+          "rate": "USD 520 double, full board, to 15 December 2026; USD 700 from 16 December 2026 and in January-March, its 2026 rate for those months; concession fee per person per night extra (African Spice Safaris)."
         },
         {
           "name": "Lake Ndutu Luxury Tented Lodge",
           "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
           "band": "mid",
           "note": "A tented lodge at Ndutu about 5 km from the airstrip, priced for the calving months.",
-          "rate": "USD 890 double, full board, December 2026, and USD 890 in January-March 2026 (African Spice Safaris)."
+          "rate": "USD 890 double, full board, December 2026 and January-March, its 2026 rate for those months (African Spice Safaris)."
         },
         {
           "name": "Lake Masek Tented Camp",

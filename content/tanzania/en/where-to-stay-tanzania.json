@@ -28,7 +28,7 @@
     "mode": "gateway"
   },
   "publishedAt": "2026-12-01",
-  "modifiedAt": "2026-12-05",
+  "modifiedAt": "2026-12-06",
   "sections": [
     {
       "title": "Choose a base for each stop",
@@ -349,7 +349,7 @@
           "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
           "band": "budget",
           "note": "A lodge under giant acacias looking over Lake Ndutu, inside the conservation area.",
-          "rate": "USD 520 double, full board, to 15 December 2026 and April-November; USD 700 from 16 December and January-March, its 2026 rate for those months; VAT and levies included; concession fee USD 59 per adult per night with VAT extra (African Spice Safaris, agent's rate table)."
+          "rate": "USD 520 double, full board, to 15 December 2026 and April-November; USD 700 from 16 December and January-March, its 2026 rate for those months; VAT and levies included; concession fee extra, USD 59 per adult per night including VAT (African Spice Safaris, agent's rate table)."
         },
         {
           "name": "Lake Ndutu Luxury Tented Lodge",
@@ -512,8 +512,8 @@
     {
       "label": "Baobab Tented Camp · rates (African Spice Safaris)",
       "url": "https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/",
-      "supports": "Baobab Tented Camp's 10 tents inside Tarangire at Kwa Kuchinia, river views, solar power, and its 2026 full-board rates by season (USD 420 for 6 January-29 February, USD 370 for 1 March-30 June and 1 November-21 December, USD 490 for 22 December 2026-5 January 2027).",
-      "checkedOn": "2026-12-05"
+      "supports": "Baobab Tented Camp's 10 tents inside Tarangire at Kwa Kuchinia, river views, solar power, and its 2026 full-board rates by season (USD 420 for 6 January to the end of February, which the table prints as 29 February, USD 370 for 1 March-30 June and 1 November-21 December, USD 490 for 22 December 2026-5 January 2027).",
+      "checkedOn": "2026-12-06"
     },
     {
       "label": "Serengeti Osupuko Camp · rates (African Spice Safaris)",
@@ -537,7 +537,7 @@
       "label": "Ndutu Safari Lodge · rates (African Spice Safaris)",
       "url": "https://africanspicesafaris.com/tour/ndutu-safari-lodge-ngorongoro-crater/",
       "supports": "Ndutu Safari Lodge's position under giant acacias by Lake Ndutu in the Ngorongoro Conservation Area, its full-board double rates including service charge, tourism development levy and VAT (USD 520 for 1 April-15 December 2026, USD 700 for 1 January-31 March and 16-31 December 2026) and its concession fee of USD 59 per adult per night including VAT.",
-      "checkedOn": "2026-12-05"
+      "checkedOn": "2026-12-06"
     },
     {
       "label": "Lake Ndutu Luxury Tented Lodge · rates (African Spice Safaris)",
@@ -893,7 +893,7 @@
       "2026-12-05 fix round 3: (1) [bc] fixed: answer box gives both fees per adult and the all-in February night for two at Kati Kati, Seronera (430 + VAT 77.40 + park 2 x 67 + special camping 2 x 71 = 783.40, about USD 780) and at Ndutu Safari Lodge (700 incl. VAT and levies + area fee 2 x 70.80 + concession 2 x 59 = 959.60, about USD 960). The lodge concession is USD 59 (ASS Ndutu Safari Lodge page, VAT incl.; ngorongorocratertanzania.org: USD 50 VAT-exclusive for lodges and tented camps), not the USD 70.80 special-campsite fee the scorer suggested; both are now defined in the rate-layers section. (2) [bc] partly fixed: Amaan replaced by The Z Hotel, Nungwi (Go2Africa, dated: 295 Feb 2027, 300 Aug 2027) as the mid-range Nungwi rate; Langi Langi from-rate dated 'as listed in December 2026' (its page gives no season); open: Seconda Stella's high-season and Paje by Night's rates exist only in their booking engines (Cloudbeds JS, no readable rate), one plain gap clause in the east-coast section. (3) [bc] fixed: rim budget pick is now Ngorongoro Tortilis Camp (ASS: 550 Feb/Aug 2026, VAT and bed levy included, as ngorongoro-crater); Ngorongoro Safari Lodge kept as a prose note; Simba public campsite USD 30 + VAT about USD 35.40 added; 'park/area fee' vs 'camping or concession fee' defined once in the rate-layers section; worked Ndutu night added. (4) fixed: hotel prose cut to February and August prices, full date bands left in hotelBases; tide rule stated once (Nungwi section), removed from answer, table cells, titles, box notes and FAQ; agents'-table sentence in [0] cut; Serengeti concession now 'the latest rate TANAPA has published'. Osupuko Camp: USD 320 dated as its 2026 January-March/June-October rate, also charged 16 December 2026-5 January 2027 (no later rate). Treetops: Randilen WMA fees USD 55 per adult per night (Nimali Tarangire 2026 PDF), as tarangire-and-lake-manyara. (5) fixed: Matemwe folded into the renamed east-coast section; 'ten bases' now true; staySection 12 -> 11. (6) fixed: Moshi line (Brubru, kilimanjaro link) plus Dar es Salaam line naming Dar es Salaam Serena Hotel (Ohio Street, Serena's page; about USD 310 B&B through 2027, Go2Africa) with the transport link. (7) fixed: Arusha box Outpost Lodge USD 78 budget (own page), Ahadi mid, Arusha Coffee Lodge upper, as the arusha guide; Kahawa House dropped (source removed); table Arusha row 78 to 788. (8) fixed: JRO-Arusha Jaynevy USD 60 per person or KIA shuttle TZS 10,000 (about USD 4) in the Arusha section; GoZanzibar USD 20 Stone Town car in the Stone Town section. Totals: no guide total quoted elsewhere changed; Ndutu all-in night new (about USD 960).",
       "2026-12-05 sweep 3: (item 7) Osupuko USD 320 dated in the body as its 2026 rate for January-March and June-October, also charged 16 December 2026-5 January 2027 (African Spice page re-read today). Items 4 and 10 already in the agreed wording here (lodge/tented camp USD 59, special campsite 70.80, Simba USD 30 per adult plus 18% VAT, about USD 35.40)."
     ],
-    "factCheckedOn": "2026-12-05",
+    "factCheckedOn": "2026-12-06",
     "photosApprovedOn": "2026-12-05",
     "offersCheckedOn": "2026-12-05"
   },
