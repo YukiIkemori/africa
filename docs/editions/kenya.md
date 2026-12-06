@@ -363,3 +363,13 @@ earlier list above still stands.
 PR #34 merged into `main` as `65822aefef0fdff9116c3ab4cf050139ed9b12fd` after one green CI run. Codex's draft PR #21
 was closed as superseded (all its commits are in #34). Kenya stays `hidden`; overlays are `reviewed`, ready for
 `africavela-publish`.
+
+### Hotel names in the stay guide (2026-12-06)
+
+`where-to-stay-kenya` named only 8 of its 21 hotels by their exact names in the body, so 13 were not Stay22 links
+(rules section 9). Karen and Westlands now each end with one sentence naming their three picks, Kilimani names The
+Monarch Hotel, and the first mentions of Elewana Sand River Masai Mara, Hemingways Ol Seki Mara, PrideInn Hotel Diani
+Beach, Southern Palms Beach Resort, Almanara Luxury Boutique Hotel & Villas and The Stables, Ol Pejeta use the full
+names, in English and all 14 overlays (`sourceModifiedAt` 2026-12-06). No fact changed. An independent reviewer
+checked the 14 languages and fixed wording in de, it, es, pl, cs and ro and the sentence order in nl, da, no, pl, pt,
+cs and ro. Result: 21 of 21 hotels linked in every language.
