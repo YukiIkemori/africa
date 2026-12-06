@@ -615,4 +615,4 @@ picks, and four hotels already described are written by their exact names (Sabi 
 Bridge House, Thendele Camp, The Cavern Drakensberg Resort and Spa). The same sentences were written into all 14
 overlays by Claude (no fact or number changed; `sourceModifiedAt` moved to 2026-12-06, status kept `reviewed`).
 `translation_check.py` adds only the expected "English words: The" warning for the Knysna hotel names.
-Open: a second agent should read the 12 added sentences and 8 name fixes per language at the next translation pass.
+A separate reviewer agent read the added sentences and name fixes in all 14 languages against the English on 6 December 2026; its fixes (de, cs comma; nl, da "Resort ... resort"; ro "tabăra Thendele Camp"; it connectors) are applied.
