@@ -2,7 +2,10 @@
 
 ## Stage
 
-**translated（2026-12-05）**。英語の全19ガイドと `country.json` を14言語に翻訳済み。ブランチ `codex/rwanda-translation`、翻訳最終コミット `6c6ae8d`、[ドラフト PR #26](https://github.com/YukiIkemori/africa/pull/26)。英語の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。ルワンダは `hidden`、`liveLanguages` は `en`。
+**translation-reviewed (2026-12-06).** All 19 guides reviewed in all 14 languages (`translation_check.py --mark reviewed`;
+not `published`). Rwanda stays `hidden`. Details in "Stage: translation-reviewed" below.
+
+Before that: **translated（2026-12-05）**。英語の全19ガイドと `country.json` を14言語に翻訳済み。ブランチ `codex/rwanda-translation`、翻訳最終コミット `6c6ae8d`、[ドラフト PR #26](https://github.com/YukiIkemori/africa/pull/26)。英語の起点は PR #24 のマージ `0456a56a26d1e07712017098bc46bc2e559fdc8a`。ルワンダは `hidden`、`liveLanguages` は `en`。
 
 ### 英語版の履歴
 
@@ -281,3 +284,57 @@ ro の WARNING は時刻書式と年またぎ料金の開始年の明示3件、�
 - Musanze の洞窟には07:00集合と午後の立ち寄り案が併記され、午後枠の時刻・条件が不明。Volcanoes の出典欄には Dian Fossey の家が見える説明と墓地のみ現存する説明が併記されている。
 - 9日間ガイドの費用表で、食事・ビザを指す “The last line” の後に予備費と合計の行がある。
 - アカゲラの Karenge で同行ガイドが泊まる場合の宿泊・食事代は、公園の料金表で 20,000 RWF、公園 FAQ で 30,000 RWF。英語ガイドに併記されている両額を保持した。
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 19 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-05/06), an agent
+that did not translate. Branch `claude/rwanda-translation-review` from Codex's `codex/rwanda-translation` (draft PR #26),
+merged with `main`. Procedure: skill `africavela-review-translation` and the project's translation-check prompt.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR, `translation_qa` short 0 (register hits in hu and da are
+false positives of the suffix and "I" patterns); pt has no tu forms; country.json descriptions all within 170 characters.
+(2) First sample, seed 61205, and fixes (counts not recorded). (3) Cross-language fixes. (4) Full reads of de fr it and a
+native read-through of cs hu ro; no fi pl pt got sample fixes (scope not recorded). The session stopped at a usage limit.
+(5) Fresh residual sample, seed 48317, every language: 150 long strings plus 30 short ones (headings, captions, labels,
+country.json), each by a proofreader who had not fixed that language. (6) The 22 sentences with an error in (5) reread in
+all 14 languages. (7) sv and pl, which failed (5), fully reread by fresh workers in eight guide groups each. (8) The patterns
+the full reads found (121 English strings) reread in all 14 languages. (9) sv and pl sampled again with seed 27604; nl and
+cs, which had the most pattern fixes, sampled again as a check. Row-level results:
+`docs/runbooks/rwanda-translation-review/results-2026-12-06.json`.
+
+| Lang | Sample 48317: errors / booking (of 150), short (of 30) | Cross fixes (booking) | Full read (booking) | Pattern fixes (booking) | Sample 27604 | Result |
+|---|---|---|---|---|---|---|
+| de | 4 / 0, 0 | 5 (4) | – | 6 (2) | – | pass |
+| fr | 1 / 0, 0 | 4 (4) | – | 6 (5) | – | pass |
+| it | 1 / 0, 0 | 10 (6) | – | 3 (0) | – | pass |
+| es | 2 / 0, 0 | 6 (5) | – | 13 (4) | – | pass |
+| sv | 5 / **2**, 0 | – | 66 (12) | 29 (4) | 2 / 0, 0 | pass after full read |
+| nl | 1 / 0, 0 | 5 (2) | – | 24 (15) | 3 / 1, 0 | pass |
+| da | 3 / 0, 0 | 14 (4) | – | 15 (4) | – | pass |
+| no | 3 / 1, 0 | 2 (1) | – | 34 (6) | – | pass |
+| fi | 4 / 1, 0 | 4 (3) | – | 12 (5) | – | pass |
+| pl | 5 / **2**, 0 | – | 126 (23) | 77 (7) | 0 / 0, 0 | pass after full read |
+| pt | 4 / 0, 0 | 14 (6) | – | 10 (6) | – | pass |
+| cs | 3 / 0, 0 | 10 (3) | – | 22 (14) | 1 / 0, 0 | pass |
+| hu | 4 / 1, 1 | 13 (6) | – | 13 (3) | – | pass |
+| ro | 2 / 0, 0 | 5 (2) | – | 4 (2) | – | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes.
+Sample fixes also went to every string of the same language with the same wrong term (grep). After the last samples, the
+entry-rwanda meta description was tightened in hu and ro ("what other passports pay at Kigali airport" had become "what
+you pay in Kigali").
+
+**Main mistranslations** (all fixed in every language; full list in the [watchlist](rwanda-translation-watchlist.md)):
+RDB's permit transfer service (a date change) read as a transfer to another person; Day 4's "the city" (Kigali) read as
+Musanze; a per-night rate read as a two-night total; cancellation tiers read as surcharges; "inside the southern gate"
+dropped; "and/or" collapsed to "or" in the low-season permit condition; "all in" as "in total"; "return flight" as the
+flight back; "does not recommend" strengthened.
+
+**English issues reported, not changed:** the cancellation tiers ("cancelling costs 25% more than 45 days ahead") are
+easy to misread; best-time and rwanda-9-days could say "a 25% fee if you cancel more than 45 days ahead".
+
+**Left as style (not errors):** mixed "USD 90" / "90 USD" order in some languages (the currency check needs adjacent
+pairs), "07:00" vs "07.00" time formats (fi, no), English source labels, several names for the German Foreign Office.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
