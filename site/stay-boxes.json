@@ -3,13 +3,12 @@
  "events": {
   "south-africa/festivals-and-events-south-africa": [
    {
-    "row": "south-africa-cycle-tour"
+    "row": "south-africa-cycle-tour",
+    "nightsBefore": 1,
+    "nights": 2
    },
    {
     "row": "south-africa-cape-town-jazz"
-   },
-   {
-    "row": "south-africa-cape-town-carnival"
    },
    {
     "row": "south-africa-kknk"
@@ -38,18 +37,16 @@
     "row": "kenya-safari-rally"
    },
    {
-    "row": "kenya-lewa-safari-marathon"
-   },
-   {
-    "row": "kenya-rhino-charge"
-   },
-   {
-    "row": "kenya-nairobi-marathon"
+    "row": "kenya-nairobi-marathon",
+    "nightsBefore": 2,
+    "nights": 2
    }
   ],
   "tanzania/festivals-and-events-tanzania": [
    {
-    "row": "tanzania-kilimanjaro-marathon"
+    "row": "tanzania-kilimanjaro-marathon",
+    "nightsBefore": 2,
+    "nights": 2
    },
    {
     "row": "tanzania-sauti-za-busara"
@@ -76,16 +73,13 @@
     "row": "mauritius-thaipoosam-cavadee"
    },
    {
-    "row": "mauritius-abolition-of-slavery"
-   },
-   {
     "row": "mauritius-spring-festival"
    },
    {
-    "row": "mauritius-maha-shivaratree"
-   },
-   {
-    "row": "mauritius-ganesh-chaturthi"
+    "row": "mauritius-maha-shivaratree",
+    "where": "mauritius/chamarel-and-black-river-gorges",
+    "nightsBefore": 3,
+    "nights": 2
    }
   ]
  },
