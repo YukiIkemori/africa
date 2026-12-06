@@ -5,7 +5,7 @@
  "name": "Dél-afrikai ételek",
  "province": "Dél-Afrika",
  "title": "Dél-afrikai ételek: braai, fokföldi maláj bobotie, bunny chow és bor",
- "description": "Braai, vándorantilop és strucc, fokföldi maláj bobotie, helyi halak és osztriga, bunny chow és kota. Mennyibe kerül egy étkezés, és mely fokföldi borokat kóstolja meg?",
+ "description": "Braai, szökőantilop és strucc, fokföldi maláj bobotie, helyi halak és osztriga, bunny chow és kota. Mennyibe kerül egy étkezés, és mely fokföldi borokat kóstolja meg?",
  "searchIntent": "Ismerje meg a dél-afrikai konyhát indulás előtt: braai, vadhús, fokföldi maláj ételek, tengeri fogások a fokvidéken, bunny chow és más utcai ételek, az étkezések árai, rooibos és a megkóstolandó borok.",
  "intro": "A dél-afrikai ételeket néhány különböző asztalnál lehet a legjobban megismerni. A braai alkalmával a húst nyílt tűzön sütik, és mindenki köré gyűlik. Fokváros Bo-Kaap negyedében a fokföldi maláj konyha fűszerekkel, aszalt gyümölccsel és lassú főzéssel készíti a bobotie-t és a bredie-t. A parton a snoek, a hekk és az osztriga egyenesen a hajókról érkezik, Durbanben pedig kivájt kenyércipóba töltik a curryt. Ha az útra biltongot visz, desszertnek malva puddingot, mellé pedig egy pohár pinotage-t vagy chenin blanc-t rendel, máris megkóstolta annak javát, ami első útján a tányérjára kerülhet.",
  "answer": "Kóstoljon fokföldi maláj ételt Bo-Kaapban, egy fokvidéki kikötőben halat sült krumplival, Durbanben bunny chow-t, a braai grilljéről boerewors kolbászt, a borvidéken pedig pinotage-t vagy chenin blanc-t. Először a fokvárosi Bo-Kaap Kombuisba foglaljon, mert a hely előzetes foglalást kér. A bobotie ott 195 ZAR. Fokvárosban egy átlagos éttermi ebéd a takarékos kategóriában körülbelül 110 ZAR, a felső kategóriában 280 ZAR körüli összeget jelent. A durbani Kebabish negyed cipós birkahúsos bunny chow-ja 135 ZAR, a Stellenbosch melletti Spier vezetett kóstolója pedig fejenként 105 ZAR.",
@@ -29,10 +29,10 @@
    ]
   },
   {
-   "title": "Vándorantilop, strucc és karooi bárány",
+   "title": "Szökőantilop, strucc és karooi bárány",
    "paragraphs": [
-    "A steakéttermek és a borbirtokok éttermei a marhahús mellett vadat is grilleznek. Az első útba érdemes beiktatni egy vadhúsos vacsorát. A hermanusi The Hussar Grill 250 g-os struccfilét és 250 g-os vadsteaket kínál, egyenként 260 ZAR-ért. A steakként kínált húsrész a vadászattól függ. Az előételek között pácolt vándorantilop-carpaccio is van 136 ZAR-ért. Stellenboschban az Oude Werf 240 ZAR-ért grillez vándorantilop-steaket fűszeres céklával.",
-    "Johannesburgban a sandtoni Nelson Mandela Square-en található The Butcher Shop & Grillbe üljön be vadhúsos vagy bárányos vacsorára. A húsrészt a hentespultnál választhatja ki. A struccfilé 270 ZAR, a nap vadhúsfogása 280 ZAR, a vándorantilopból vagy kuduból készült carpaccio 150 ZAR. A bárányfogások között van fokföldi maláj curryalapban készült báránycurry (335 ZAR) és izimbambo zemvu, vagyis grillezett, sózott bárányborda (480 ZAR).",
+    "A steakéttermek és a borbirtokok éttermei a marhahús mellett vadat is grilleznek. Az első útba érdemes beiktatni egy vadhúsos vacsorát. A hermanusi The Hussar Grill 250 g-os struccfilét és 250 g-os vadsteaket kínál, egyenként 260 ZAR-ért. A steakként kínált húsrész a vadászattól függ. Az előételek között pácolt szökőantilop-carpaccio is van 136 ZAR-ért. Stellenboschban az Oude Werf 240 ZAR-ért grillez szökőantilop-steaket fűszeres céklával.",
+    "Johannesburgban a sandtoni Nelson Mandela Square-en található The Butcher Shop & Grillbe üljön be vadhúsos vagy bárányos vacsorára. A húsrészt a hentespultnál választhatja ki. A struccfilé 270 ZAR, a nap vadhúsfogása 280 ZAR, a szökőantilopból vagy kuduból készült carpaccio 150 ZAR. A bárányfogások között van fokföldi maláj curryalapban készült báránycurry (335 ZAR) és izimbambo zemvu, vagyis grillezett, sózott bárányborda (480 ZAR).",
     "A száraz belső fennsíkról származó karooi bárányt a származási helye szerint tüntetik fel az étlapokon. A Spier nyárson sült báránya mellett a plettenberg bayi The Fat Fish illatos, fűszeres karooi bárány-bredie-t készít római köményes jeera rizzsel és sambal köretekkel (265 ZAR)."
    ]
   },
@@ -90,7 +90,7 @@
    "a": "Fokföldi maláj étel: mazsolás, fűszeres darált hús tojáskrém alatt sütve, rizzsel tálalva. A fokvárosi Bo-Kaap Kombuis étlapján 195 ZAR."
   },
   {
-   "q": "Hol kóstolhatok vándorantilopot vagy struccot?",
+   "q": "Hol kóstolhatok szökőantilopot vagy struccot?",
    "a": "Steakétteremben. A hermanusi Hussar Grill 260 ZAR-ért kínál struccfilét, illetve vadsteaket is. A The Butcher Shop & Grill a sandtoni Nelson Mandela Square-en 270 ZAR-ért kínál struccfilét."
   },
   {
@@ -242,7 +242,7 @@
   },
   {
    "label": "Oude Werf, Stellenbosch · Étlap a Dineplanon",
-   "supports": "Szendvicsek 95 R, burgerek 140 R, főételek legfeljebb 265 R. Grillezett vándorantilop-steak fűszeres céklával, sült polentával és fokföldi hagymasalátával 240 R. Struccnyak-potjie paradicsomos bredie-vel 235 R. Az étlapot a hely 2024. május 14-én frissítette utoljára."
+   "supports": "Szendvicsek 95 R, burgerek 140 R, főételek legfeljebb 265 R. Grillezett szökőantilop-steak fűszeres céklával, sült polentával és fokföldi hagymasalátával 240 R. Struccnyak-potjie paradicsomos bredie-vel 235 R. Az étlapot a hely 2024. május 14-én frissítette utoljára."
   },
   {
    "label": "Post & Pepper, Stellenbosch · Étlap a Dineplanon",
@@ -286,7 +286,7 @@
   },
   {
    "label": "Hussar Grill, Hermanus · Étlap a Dineplanon",
-   "supports": "Az étlapot a hely 2026. január 19-én frissítette. Cajun csirkés-kukoricás saláta 124 ZAR, Hussar burger 155 ZAR-tól, pácolt vándorantilop-gerinc carpaccio 136 ZAR, 250 g-os vadsteak 260 ZAR (az aznapi húsrész a vadászattól függ), 250 g-os grillezett struccfilé 260 ZAR, láng fölött grillezett, hagyományos boerewors 85 ZAR."
+   "supports": "Az étlapot a hely 2026. január 19-én frissítette. Cajun csirkés-kukoricás saláta 124 ZAR, Hussar burger 155 ZAR-tól, pácolt szökőantilop-gerinc carpaccio 136 ZAR, 250 g-os vadsteak 260 ZAR (az aznapi húsrész a vadászattól függ), 250 g-os grillezett struccfilé 260 ZAR, láng fölött grillezett, hagyományos boerewors 85 ZAR."
   },
   {
    "label": "The Marine Hotel, Hermanus · Étlap a Dineplanon",
@@ -330,11 +330,11 @@
   },
   {
    "label": "The Butcher Shop & Grill, Sandton · Étlap",
-   "supports": "Steakétterem és hentesüzlet a sandtoni Nelson Mandela Square-en 1994 óta. A vendégek a hentespultnál választhatják ki a húsrészt. Az étlapon vándorantilop- vagy kuducarpaccio, izimbambo zemvu, fokföldi maláj alapú báránycurry, struccfilé és a nap vadhúsfogása szerepel. Az árak tájékoztató jellegűek és tartalmazzák az áfát."
+   "supports": "Steakétterem és hentesüzlet a sandtoni Nelson Mandela Square-en 1994 óta. A vendégek a hentespultnál választhatják ki a húsrészt. Az étlapon szökőantilop- vagy kuducarpaccio, izimbambo zemvu, fokföldi maláj alapú báránycurry, struccfilé és a nap vadhúsfogása szerepel. Az árak tájékoztató jellegűek és tartalmazzák az áfát."
   },
   {
    "label": "The Butcher Shop & Grill · Nyomtatható étlap (PDF, 2025. június)",
-   "supports": "Vadcarpaccio vándorantilop vagy kudu gerincéből 150 R. Csontos bárány fokföldi maláj curryalapban 335 R. Izimbambo zemvu, hagyományos dél-afrikai étel grillezett sózott báránybordából, 480 R. Struccfilé 270 R, a nap vadhúsfogása 280 R."
+   "supports": "Vadcarpaccio szökőantilop vagy kudu gerincéből 150 R. Csontos bárány fokföldi maláj curryalapban 335 R. Izimbambo zemvu, hagyományos dél-afrikai étel grillezett sózott báránybordából, 480 R. Struccfilé 270 R, a nap vadhúsfogása 280 R."
   },
   {
    "label": "The Fat Fish, Plettenberg Bay · Plett étlap, 2026 tele",
