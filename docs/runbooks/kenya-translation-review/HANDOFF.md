@@ -42,3 +42,12 @@ Yuki の指示でアフリカベラは一時停止（ラタムベラを優先）
 4. 14言語 `--mark reviewed`（スキル africavela-review-translation 4 の手順。published にはしない）。
 5. ビルド・validate（`--origin https://africavela.com`）、PR（#21 の内容を含む）を draft で作成→ready→CI 通過でマージ、#21 を「置き換え済み」で閉じる。
 6. 日本語で報告。
+
+## 2026-12-06 12:10 UTC 更新（再び一時停止、Yuki の指示）
+済み: de の出典注、it/pt/ro の再抽出（乱数 91206: it 0、pt 4（予約1）、ro 0 で合格）、pt の誤り4文の全言語横断（11か所）、
+cs/hu の「4人予約で催行」、hu のチェッカーエラー。translation_check は全14言語 0 ERROR。
+ウォッチリスト `docs/editions/kenya-translation-watchlist.md` と編集ログ（Stage: translation-reviewed）を記入。
+14言語すべて `--mark reviewed` 済み。
+
+残り: ビルド・validate（`--origin https://africavela.com`）、単体テスト、PR（#21 の内容を含む）を draft で作成→ready→CI 通過でマージ、
+編集ログにマージコミットを記入、#21 を「置き換え済み」で閉じる、日本語で報告。国は hidden のまま。

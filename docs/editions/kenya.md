@@ -311,3 +311,49 @@ separate follow-up stages.
   The following source note and the body say at least three days.
 
 The English source files retain their accepted revision.
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 22 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-05/06), an agent
+that did not translate. Branch `claude/kenya-translation-review` from Codex's `codex/kenya-translation` (draft PR #21),
+merged with `main`. Procedure: skill `africavela-review-translation` and the project's translation-check prompt.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR, `translation_qa` short 0 (register and other-language
+hits are the known false positives listed above). (2) First sample, seed 61205, all 14 languages, fixes. (3) Cross-language
+fixes of the sentences that failed. (4) Full reads of de es no fi pl and a native read-through of cs hu ro (counts of
+round 2 were not recorded; these languages are treated as having failed it). (5) Fresh residual sample, seed 82606, every
+language, each by a proofreader who had not fixed that language. (6) The 24 English sentences with an error in (5) reread
+in all 14 languages (~70 fixes). (7) Pattern sweep: 178 English strings carrying a repeated error pattern, reread in all
+14 languages (~150 fixes; see the [watchlist](kenya-translation-watchlist.md)). (8) it, pt and ro, which had about 20
+booking-critical pattern fixes each, sampled again with seed 91206; the pt findings reread in the other 13 languages
+(11 fixes). Row-level results (before/after for every fix): `docs/runbooks/kenya-translation-review/results-2026-12-06.json`.
+
+| Lang | Sample 82606: errors / booking-critical (of 150) | Cross fixes | Pattern fixes (booking) | Sample 91206 | Result |
+|---|---|---:|---|---|---|
+| de | 2 / 0 | 8 | 10 (2) | – | pass |
+| fr | 1 / 1 | 7 | 13 (10) | – | pass |
+| it | 2 / 0 | 2 | 23 (20) | 0 / 0 | pass |
+| es | 0 / 0 | 4 | 8 (2) | – | pass |
+| sv | 4 / 0 | 6 | 8 (3) | – | pass |
+| nl | 2 / 1 | 3 | 8 (2) | – | pass |
+| da | 3 / 0 | 10 | 6 (3) | – | pass |
+| no | 2 / 1 | 4 | 10 (1) | – | pass |
+| fi | 1 / 1 | 5 | 7 (2) | – | pass |
+| pl | 2 / 1 | 6 | 6 (0) | – | pass |
+| pt | 0 / 0 | 7 | 23 (18) | 4 / 1 | pass |
+| cs | 3 / 0 | 2 | 1 (1) + 10 by an interrupted worker | – | pass |
+| hu | 2 / 0 | 4 | 4 (2) | – | pass |
+| ro | 2 / 0 | 1 | 21 (19) | 0 / 0 | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes.
+
+**Main mistranslations** (all fixed in every language): "Beyond Ol Pejeta" read as "outside Ol Pejeta"; land "leased
+from" Maasai landowners turned round; "either" read as "both"; directions added to neutral airport and airstrip
+transfers; "reserve fee" as a booking fee (cs, pt) and "reserve fund" as the reserve's fund (de, pl); camp and
+night-drive minimums ("asks for two nights", "runs once four have booked") softened; "starts at" dropped (fi).
+
+**English issues reported, not changed:** kenya-7-days calls the international round trip "the flight home"; the
+earlier list above still stands.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
