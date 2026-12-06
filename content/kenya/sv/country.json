@@ -1,0 +1,53 @@
+{
+ "title": "Reseguider till Kenya: Maasai Mara, Amboseli, Nairobi och kusten",
+ "description": "Planera en safari i Maasai Mara, Amboseli eller Laikipia och lägg till Diani eller Watamu vid kusten. Läs om eTA, parkavgifter, kostnader och säsonger.",
+ "heading": "Kenya",
+ "intro": "En första resa till Kenya börjar oftast i Nairobi och fortsätter till gräsmarkerna i Maasai Mara, där dagen börjar med en safaritur före soluppgången. I Amboseli ser du elefanter nedanför Kilimanjaro, medan Laikipia och Samburu tar dig till det torrare norr. En kort flygresa österut tar dig från savannen till Indiska oceanen, till Diani eller Watamu. Välj parkerna först och planera sedan årstid, flyg och övernattningar utifrån dem.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Huvudstaden är porten till resten av landet. I stadens utkant ligger en nationalpark, barnhemmet för elefanter och Giraffe Centre. Safariflygen går från Wilsons flygplats."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara och Riftdalen",
+   "intro": "Öppna slätter och privata naturreservat i Maasai Mara, sötvattensjön vid Naivasha och vandringar i ravinen i Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Våtmarker, dammiga slätter och stora elefanthjordar vid foten av Kilimanjaro, nära gränsen till Tanzania."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta och Samburu",
+   "intro": "Privata naturreservat på Laikipiaplatån nedanför Mount Kenya och torra reservat i norr längs floden Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "Kusten",
+   "intro": "Vita sandstränder, korallrev och swahilimat i Diani söder om Mombasa och i Watamu söder om Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vilka parker och stränder passar ihop?",
+   "description": "Välj mellan Mara, Amboseli, Laikipia och Samburu och bestäm om du vill avsluta med några nätter vid kusten."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera resan",
+   "title": "Det här behöver du veta innan du bokar",
+   "description": "Ta reda på hur eTA, parkavgifter, regnperioder och transporter fungerar och vad en resa för två med safari och strand kostar."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resrutter",
+   "title": "Följ resrutten natt för natt",
+   "description": "Sju dagars safari från Nairobi eller tio dagar med tre nätter på stranden i Diani."
+  }
+ ]
+}

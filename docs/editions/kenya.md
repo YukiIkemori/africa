@@ -122,3 +122,244 @@ the Mara conservancies row names three upper-band camps; no conservancy camp pub
 
 PR #18 merged into `main` as `ce6d4f86e0c433e183d589bb25b19a3a445f5706` after one green CI run. The writer's draft
 PR #14 was closed as superseded (all its commits are in #18). **Translations of the 22 guides start from `ce6d4f8`.**
+
+## Translation progress — 2026-12-02
+
+**Stage for completed languages:** `translated`. Branch `codex/kenya-translation`, draft PR
+[#21](https://github.com/YukiIkemori/africa/pull/21). German translation commit: `baf0a1c`.
+Started from fetched `origin/main` at `bedba28d4100d3cb667656194d4a2ef5a83f9872` (PR #20),
+which includes the accepted English edition from PR #18, `ce6d4f86e0c433e183d589bb25b19a3a445f5706`.
+German, French, Italian, Spanish, Swedish, Dutch, Danish, Norwegian Bokmål, Finnish,
+Polish, European Portuguese, Czech, Hungarian and Romanian are complete.
+Independent translation precheck and review follow the full translation. Kenya remains hidden.
+
+| Language | Guides | Country slots | Number patches remaining | ERROR | WARNING | QA short / register / other language |
+|---|---:|---:|---:|---:|---:|---:|
+| de | 22/22 | 23/23 | 0 | 0 | 55 | 0 / 0 / 5 |
+| fr | 22/22 | 23/23 | 0 | 0 | 13 | 0 / 0 / 4 |
+| it | 22/22 | 23/23 | 0 | 0 | 31 | 0 / 4 / 10 |
+| es | 22/22 | 23/23 | 0 | 0 | 17 | 0 / 61 / 2 |
+| sv | 22/22 | 23/23 | 0 | 0 | 22 | 0 / 0 / 2 |
+| nl | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 4 / 13 |
+| da | 22/22 | 23/23 | 0 | 0 | 38 | 0 / 123 / 3 |
+| no | 22/22 | 23/23 | 0 | 0 | 39 | 0 / 7 / 3 |
+| fi | 22/22 | 23/23 | 0 | 0 | 60 | 0 / 0 / 2 |
+| pl | 22/22 | 23/23 | 0 | 0 | 59 | 0 / 0 / 2 |
+| pt | 22/22 | 23/23 | 0 | 0 | 49 | 0 / 0 / 18 |
+| cs | 22/22 | 23/23 | 0 | 0 | 112 | 0 / 5 / 3 |
+| hu | 22/22 | 23/23 | 0 | 0 | 64 | 0 / 554 / 2 |
+| ro | 22/22 | 23/23 | 0 | 0 | 61 | 0 / 12 / 16 |
+
+The ten-item sweep is complete across all 14 languages. The final run returned 0 errors,
+658 warnings as itemised above, 0 short strings and 0 number patches. All 14 country
+descriptions are within 170 characters.
+
+German: all 4,211 stable IDs applied. The country description is 157 characters and the three
+section descriptions are 154, 138 and 82. The 55 checker warnings comprise 28 numeric
+representations of quantities or times written out in English, 23 translated negations or
+restrictions flagged by the checker, and four hits on the article `The` in hospital names.
+Of the five other-language candidates, two are quoted English source page titles, one contains the
+official name The Stables, and two are German railway timetable descriptions. Cross-language
+duplicates: 0 in the German run. Local build and validation passed with 172 pages and 0 indexable.
+
+French: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 141, 161 and 92. The 13 checker warnings comprise five centuries
+expressed in Roman numerals in Watamu, four translated negations or restrictions (entry,
+transport, first trip and trip cost), and four hits on `The` in official hospital names.
+Two of the other-language candidates are quoted English page titles. The other two are French
+rainfall summaries for Voi and Narok. The joint German and French QA found 0 cross-language
+duplicates. Local build and validation passed with 194 pages and 0 indexable.
+
+Italian: all 4,211 stable IDs applied. The country description is 147 characters and the three
+section descriptions are 121, 152 and 93. The 31 checker warnings comprise 16 translated
+negations or restrictions, 11 numeric candidates (written-out centuries, repeated explicit date
+years, and `IVA` interpreted as the Roman numeral IV), and four hits on `The` in official hospital
+names. Register candidates are three third-person verb forms and the pronoun `Lei` referring
+to Karen Blixen. The ten other-language candidates are Italian prose or official English names
+and source titles. The joint German, French and Italian QA found 0 cross-language duplicates.
+Local build and validation passed with 216 pages and 0 indexable.
+
+Spanish: all 4,211 stable IDs applied. The country description is 155 characters and the three
+section descriptions are 119, 131 and 84. The 17 checker warnings comprise ten numeric flags
+(Roman-numeral centuries and `IVA` interpreted as IV), three preserved restrictions or negations,
+and four hits on `The` in hospital names. All 61 register candidates were checked in context:
+they are nouns, names or subjunctives. Both other-language candidates are quoted source page
+titles. Joint QA found 0 cross-language duplicates. Local build and validation passed with
+238 pages and 0 indexable.
+
+Swedish: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 107, 125 and 82. The 22 checker warnings comprise 13 preserved negations
+or restrictions, five century expressions, and four hits on `The` in official hospital names.
+Both other-language candidates are quoted English source titles. Joint QA found 0 cross-language
+duplicates. Local build and validation passed with 260 pages and 0 indexable.
+
+Dutch: all 4,211 stable IDs applied. The country description is 140 characters and the three
+section descriptions are 115, 124 and 93. The 38 checker warnings cover 34 preserved negations
+or restrictions and four hits on `The` in official hospital names. The four register candidates
+are uses of `u` in the speed unit `km/u`. The 13 other-language candidates are Dutch prose or
+quoted English source titles. Joint QA found 0 cross-language duplicates. Local build and
+validation passed with 282 pages and 0 indexable.
+
+Danish: all 4,211 stable IDs applied. The country description is 140 characters and the three
+section descriptions are 110, 109 and 79. The 38 checker warnings cover 24 preserved negations
+or restrictions, nine numeric flags (five century expressions, three explicit years in date
+ranges and a fee written numerically), and five hits on English words in official names.
+The 123 register flags are occurrences of capitalized `I` used as a preposition. Other-language
+flags cover two quoted English titles and a Danish train timetable. Joint QA flagged two identical
+Swedish and Danish strings, the Southern Palms pool caption and the Amaica location and price,
+which read naturally in both languages. Local build and validation passed with 304 pages and
+0 indexable.
+
+Norwegian Bokmål: all 4,211 stable IDs applied. The country description is 157 characters
+and the three section descriptions are 105, 104 and 77. The 39 checker warnings cover 24
+preserved negations or restrictions, ten numeric flags (six century expressions, three explicit
+years in date ranges and a fee written numerically), and five hits on English words in official
+names. The seven register candidates use `deres` as a third-person possessive. The three
+other-language candidates are two quoted English titles and a Norwegian source note about tips.
+Joint QA flagged one shared caption with Swedish, for Karen Blixen Coffee Garden, in addition
+to the two previous Danish flags. Local build and validation passed with 326 pages and 0 indexable.
+
+Finnish: all 4,211 stable IDs applied. The country description is 150 characters and the three
+section descriptions are 103, 106 and 93. The 60 checker warnings cover 39 preserved negations
+or restrictions, 16 numeric flags (ten repetitions of a year within a date range or sequence
+and six century expressions), and five hits on English words in official names. Both
+other-language candidates are quoted English titles. Joint QA found the same three shared
+Scandinavian strings. Local build and validation passed with 348 pages and 0 indexable.
+
+Polish: all 4,211 stable IDs applied. The country description is 137 characters and the three
+section descriptions are 108, 105 and 80. The 59 checker warnings cover 33 preserved negations
+or restrictions, 21 numeric flags (Roman-numeral centuries, decade formatting and repeated
+years in date ranges), and five hits on English words in official names. Both other-language
+candidates are quoted English source titles. Joint QA found the same three shared Scandinavian
+strings. Local build and validation passed with 370 pages and 0 indexable.
+
+European Portuguese: all 4,211 stable IDs applied. The country description is 156 characters
+and the three section descriptions are 113, 123 and 82. The 49 checker warnings cover seven
+preserved negations or restrictions, 37 numeric flags (Roman-numeral centuries, repeated years,
+a quantity written numerically, and `IVA` or `VIH` parsed as Roman numerals), and five hits on
+English words in official names. The 18 other-language candidates are European Portuguese
+text or quoted English source titles. The search for the disallowed second-person register and
+Brazilian forms had zero hits. Joint QA retained the same three shared Scandinavian strings.
+Local build and validation passed with 392 pages and 0 indexable.
+
+Czech: all 4,211 stable IDs applied. The country description is 151 characters and the three
+section descriptions are 116, 100 and 77. The 112 checker warnings cover 87 preserved negations
+or restrictions, 20 numeric flags (century and decade patterns and repeated years), and five hits
+on English words in official names. The five register flags are third-person or demonstrative
+pronouns. The other-language candidates are two quoted English titles and a Czech driving-distance
+source note. Joint QA had the same three shared Scandinavian strings. Local build and validation
+passed with 414 pages and 0 indexable.
+
+Hungarian: all 4,211 stable IDs applied. The country description is 168 characters and the three
+section descriptions are 119, 124 and 79. The 64 checker warnings cover 31 preserved negations or
+restrictions, 28 numeric flags (written-out quantities, centuries and date patterns), and five hits
+on English words in official names. The register scan flagged 554 candidates, including abbreviations
+such as USD, English names and third-person verbs. A direct search for informal address and for
+`kétágyas` had zero hits after fixes. Both other-language candidates are quoted English source titles.
+Local build and validation passed with 436 pages and 0 indexable.
+
+Romanian: all 4,211 stable IDs applied. The country description is 157 characters and the three
+section descriptions are 113, 128 and 79. The 61 checker warnings cover 38 negations or restrictions,
+17 numeric flags (centuries, repeated years and repeated numbers such as 24-hour notation) and six
+hits on English words in source titles or official names. The 12 register hits are substrings within
+Romanian words and phrases; the 16 other-language hits are Romanian text or quoted English source
+titles. Local build and validation passed with 458 pages and 0 indexable.
+
+### Cross-language sweep
+
+Source and translated strings were matched by stable ID and searched for the ten translation
+traps. The sweep covered advisory-zone wording, explicit admission tickets and permits,
+per-person and two-person rates, round-trip fares, booking order, decimals and clock times,
+inclusive cutoffs, nights in descriptions, KES and USD formatting, airport transfer direction,
+negations and conditions for night travel, park walking and malaria, and Hungarian double rooms.
+
+Corrections clarified that Nairobi's after-dark advice specifies how to travel. They also restored
+night-time scope in Dutch, removed an unnecessary two-person limit from shared adult rates,
+clarified neutral airport transfers, corrected the wording of a Norwegian permit extension and a
+Finnish inclusive distance, and restored the German itinerary description's overland segment.
+Thousands grouping was aligned with the repository's locale conventions. Hungarian double-room
+wording was searched for `kétágyas` and `két-ágyas`; neither occurred. A separate comparison of
+scheduled times and decimal values found no missing values. All Markdown tables kept their shape.
+
+The final site build and validation passed with 458 pages and 0 indexable. The English and
+country-policy files match the starting revision. The joint QA duplicate scan still reports three
+valid shared Scandinavian captions or location strings. Translation precheck and review remain
+separate follow-up stages.
+
+### English source issues found while translating
+
+- `entry-kenya`: the introduction says every visitor needs an approved eTA, while the answer and
+  exemption section limit that requirement to visitors who are not exempt. The first-trip FAQ
+  repeats the broad requirement.
+- `best-time-kenya`, `maasai-mara` and `safari-kenya`: the English refers to Nairobi as an area of very low
+  malaria risk. `health-and-safety-kenya` distinguishes central Nairobi from the UK advice for the
+  whole city.
+- `solo-female-travel-kenya`: the answer puts Diani and Watamu before a morning flight from
+  Ukunda. The Watamu option in the body uses a Malindi flight arriving in Nairobi at 19:15 and adds
+  a night. The same guide's blanket 72-hour window for emergency contraception warrants a source
+  check in the English follow-up.
+- `kenya-trip-cost`: the Kisite source note gives both USD 120 and KES 8,000. Those amounts
+  do not convert at the exchange rate used in the budget. The body budgets in USD.
+- `kenya-7-days`: the Narok fee source notes differ on whether age eight is free. The official
+  schedule annotation and the main paragraph include age eight.
+- `kenya-10-days`: the text describes the 14:00 Ukunda–Wilson flight as seasonal in January–March.
+  Source note 18 lists three high-season windows.
+- `samburu`: the Ashnil tent count is 19 in the text and operator source and 30 in the reseller
+  source note. The Sabache source note lists both 2.5 hours to the summit and a three-hour ascent.
+
+- `laikipia-and-ol-pejeta`: one Ngare Ndare source note calls for booking at least two days ahead.
+  The following source note and the body say at least three days.
+
+The English source files retain their accepted revision.
+
+## Stage: translation-reviewed — 2026-12-06
+
+**Status: all 22 guides reviewed in all 14 languages** (`translation_check.py --mark reviewed`; not `published`).
+The country stays `hidden`. Reviewer: Claude (Yuki's instruction in the AfricaVela project, 2026-12-05/06), an agent
+that did not translate. Branch `claude/kenya-translation-review` from Codex's `codex/kenya-translation` (draft PR #21),
+merged with `main`. Procedure: skill `africavela-review-translation` and the project's translation-check prompt.
+
+**Rounds.** (1) Mechanical checks: `translation_check` 0 ERROR, `translation_qa` short 0 (register and other-language
+hits are the known false positives listed above). (2) First sample, seed 61205, all 14 languages, fixes. (3) Cross-language
+fixes of the sentences that failed. (4) Full reads of de es no fi pl and a native read-through of cs hu ro (counts of
+round 2 were not recorded; these languages are treated as having failed it). (5) Fresh residual sample, seed 82606, every
+language, each by a proofreader who had not fixed that language. (6) The 24 English sentences with an error in (5) reread
+in all 14 languages (~70 fixes). (7) Pattern sweep: 178 English strings carrying a repeated error pattern, reread in all
+14 languages (~150 fixes; see the [watchlist](kenya-translation-watchlist.md)). (8) it, pt and ro, which had about 20
+booking-critical pattern fixes each, sampled again with seed 91206; the pt findings reread in the other 13 languages
+(11 fixes). Row-level results (before/after for every fix): `docs/runbooks/kenya-translation-review/results-2026-12-06.json`.
+
+| Lang | Sample 82606: errors / booking-critical (of 150) | Cross fixes | Pattern fixes (booking) | Sample 91206 | Result |
+|---|---|---:|---|---|---|
+| de | 2 / 0 | 8 | 10 (2) | – | pass |
+| fr | 1 / 1 | 7 | 13 (10) | – | pass |
+| it | 2 / 0 | 2 | 23 (20) | 0 / 0 | pass |
+| es | 0 / 0 | 4 | 8 (2) | – | pass |
+| sv | 4 / 0 | 6 | 8 (3) | – | pass |
+| nl | 2 / 1 | 3 | 8 (2) | – | pass |
+| da | 3 / 0 | 10 | 6 (3) | – | pass |
+| no | 2 / 1 | 4 | 10 (1) | – | pass |
+| fi | 1 / 1 | 5 | 7 (2) | – | pass |
+| pl | 2 / 1 | 6 | 6 (0) | – | pass |
+| pt | 0 / 0 | 7 | 23 (18) | 4 / 1 | pass |
+| cs | 3 / 0 | 2 | 1 (1) + 10 by an interrupted worker | – | pass |
+| hu | 2 / 0 | 4 | 4 (2) | – | pass |
+| ro | 2 / 0 | 1 | 21 (19) | 0 / 0 | pass |
+
+Acceptance: at most 5 of 150 rows with a real error and at most 1 booking-critical, counted before the fixes.
+
+**Main mistranslations** (all fixed in every language): "Beyond Ol Pejeta" read as "outside Ol Pejeta"; land "leased
+from" Maasai landowners turned round; "either" read as "both"; directions added to neutral airport and airstrip
+transfers; "reserve fee" as a booking fee (cs, pt) and "reserve fund" as the reserve's fund (de, pl); camp and
+night-drive minimums ("asks for two nights", "runs once four have booked") softened; "starts at" dropped (fi).
+
+**English issues reported, not changed:** kenya-7-days calls the international round trip "the flight home"; the
+earlier list above still stands.
+
+**Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
+
+### Merge (2026-12-06)
+
+PR #34 merged into `main` as `65822aefef0fdff9116c3ab4cf050139ed9b12fd` after one green CI run. Codex's draft PR #21
+was closed as superseded (all its commits are in #34). Kenya stays `hidden`; overlays are `reviewed`, ready for
+`africavela-publish`.

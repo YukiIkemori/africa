@@ -1,0 +1,38 @@
+{
+ "title": "Tanzania travel guides: the Serengeti, Ngorongoro, Kilimanjaro and Zanzibar | AfricaVela",
+ "heading": "Tanzania",
+ "description": "Choose a northern-circuit safari, a Kilimanjaro climb or Zanzibar's old town and beaches, with guides to entry, park fees, costs and safety.",
+ "intro": "Most first trips to Tanzania start in Arusha, a morning's drive from the parks of the northern circuit: Tarangire's baobabs, the floor of the Ngorongoro Crater and the plains of the Serengeti. A short flight then takes you to Zanzibar, where Stone Town's carved doors and the reef-sheltered beaches of the east and north coasts turn a safari into a longer trip. The guides follow the nights, the park fees and the season.",
+ "regions": [
+  {
+   "slug": "north",
+   "name": "Northern Tanzania",
+   "intro": "Start in Arusha for the Tarangire, Lake Manyara, Ngorongoro and Serengeti parks, or for a Kilimanjaro climb."
+  },
+  {
+   "slug": "zanzibar",
+   "name": "Zanzibar",
+   "intro": "Give Stone Town a night or two, then choose a beach on the north or east coast by tide and season."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Choose the parks and the islands",
+   "description": "Find the park, the climb or the beach that suits the nights you have."
+  },
+  {
+   "slug": "planning",
+   "name": "Plan your trip",
+   "title": "Before you book",
+   "description": "Visas, park fees, safari operators, seasons, health, money and costs."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineraries",
+   "title": "Seven or ten days",
+   "description": "Six nights on the northern circuit, or add Stone Town and a Zanzibar beach."
+  }
+ ]
+}

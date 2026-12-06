@@ -1,0 +1,43 @@
+{
+ "title": "Průvodci po Jihoafrické republice: Kapské Město, Garden Route a Kruger",
+ "description": "Naplánujte Kapské Město, vinařské oblasti a Garden Route, safari v Krugeru, nebo obojí. Rady ke vstupu do země, řízení, cenám, sezóně a bezpečnosti.",
+ "heading": "Jihoafrická republika",
+ "intro": "Většina prvních cest do Jihoafrické republiky spojuje dvě velmi odlišná místa: Kapské Město, nad nímž se tyčí Stolová hora a hodinu jízdy do vnitrozemí leží vinařská údolí, a buš Krugerova parku na severovýchodě, kde den začíná u brány parku před východem slunce. Vnitrostátní let je spojí zhruba za dvě hodiny. Vyberte si jednu část, nebo obě, a podle toho si naplánujte noclehy, pronájem auta a termín cesty.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Kapské Město a Západní Kapsko",
+   "intro": "Kapské Město, vinařská údolí u Stellenbosche a Franschhoeku, sezóna velryb v Hermanusu a cesta autem po Garden Route na východ do Knysny a Tsitsikammy."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, Kruger a Panorama Route",
+   "intro": "Johannesburg jako výchozí bod, kempy a soukromé rezervace Krugerova parku a cestou vyhlídky na kaňon podél Panorama Route."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban a KwaZulu-Natal",
+   "intro": "Pobřežní promenáda a indická kuchyně v Durbanu a čedičové stěny a turistické stezky pohoří uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Cíle cest",
+   "title": "Která místa spojit",
+   "description": "Vyberte si mezi Kapskem, buší kolem Krugerova parku a horami v KwaZulu-Natal. Zjistěte, kde se ubytovat a kolik jízdy každá oblast vyžaduje."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Co si ujasnit, než se pro cestu rozhodnete",
+   "description": "Zjistěte, jak je to se vstupem do země, penězi, sezónou, řízením a bezpečností a kolik stojí desetidenní cesta pro dva."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Naplánujte si trasu noc po noci",
+   "description": "Deset dní z Kapského Města po Garden Route, nebo čtrnáct s letem do Krugerova parku."
+  }
+ ]
+}

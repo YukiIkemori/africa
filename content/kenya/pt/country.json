@@ -1,0 +1,53 @@
+{
+ "title": "Guias do Quénia: Maasai Mara, Amboseli, Nairóbi e a costa",
+ "description": "Planeie um safari no Maasai Mara, em Amboseli ou em Laikipia. Junte Diani ou Watamu, na costa, e veja a eTA, as entradas nos parques, os custos e as épocas.",
+ "heading": "Quénia",
+ "intro": "Uma primeira viagem ao Quénia costuma começar em Nairóbi e seguir para as planícies do Maasai Mara, onde o dia começa com um safari antes do nascer do sol. Em Amboseli há elefantes no sopé do Kilimanjaro. Laikipia e Samburu mostram um norte mais seco. Um voo curto para leste troca a savana pelo oceano Índico em Diani ou Watamu. Escolha primeiro os parques e depois ajuste a época, os voos e as noites.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairóbi",
+   "intro": "A capital e a porta de entrada: um parque nacional nos arredores, o orfanato de elefantes e o Giraffe Centre, além do Aeroporto de Wilson para os voos de safari."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara e o Vale do Rift",
+   "intro": "As planícies abertas e as reservas privadas do Maasai Mara, o lago de água doce de Naivasha e os percursos a pé nas gargantas de Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Pântanos, planícies poeirentas e grandes manadas de elefantes no sopé do Kilimanjaro, perto da fronteira com a Tanzânia."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta e Samburu",
+   "intro": "As reservas do planalto de Laikipia abaixo do monte Quénia e as reservas secas do norte junto ao rio Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "A costa",
+   "intro": "Praias de areia branca, recifes de coral e cozinha suaíli em Diani, a sul de Mombaça, e em Watamu, a sul de Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Que parques e praias pode combinar?",
+   "description": "Escolha entre Mara, Amboseli, Laikipia e Samburu e decida se quer ficar algumas noites na costa no fim da viagem."
+  },
+  {
+   "slug": "planning",
+   "name": "Planeie a viagem",
+   "title": "Antes de reservar a viagem",
+   "description": "Veja a eTA, as entradas nos parques, as chuvas, os transportes e o custo de uma viagem de safari e praia para duas pessoas."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerários",
+   "title": "Siga o itinerário noite a noite",
+   "description": "Sete dias de safari a partir de Nairóbi, ou dez com três noites de praia em Diani."
+  }
+ ]
+}

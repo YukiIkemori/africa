@@ -1,0 +1,724 @@
+{
+ "lang": "sv",
+ "source": "where-to-stay-south-africa",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Var ska du bo i Sydafrika?",
+ "province": "Sydafrika",
+ "title": "Var ska du bo i Sydafrika? Kapstaden, vinlandet, Kruger och fler resmål",
+ "description": "Kapstaden, vinlandet, Hermanus, Knysna, Kruger, Graskop, Drakensberg, Durban och Johannesburg: 44 namngivna boenden med priser för angivna datum.",
+ "searchIntent": "Välj var du ska bo i Kapstaden, vinlandet, Hermanus, Knysna, Kruger, Graskop, Durban, Drakensberg eller Johannesburg och jämför 44 namngivna boenden med priser för angivna datum.",
+ "intro": "I Kapstaden räcker samma rumsbudget till ett viktorianskt pensionat nedanför Taffelberget, ett hotell med havsutsikt på strandpromenaden i Sea Point eller ett litet rum nära hamnen vid Waterfront. Kring Kruger väljer du mellan ett övernattningsläger som SANParks driver inne i parken, en lodge i jordbruksbygden utanför portarna och en lodge med all inclusive, där safariturerna ingår i priset. Börja med hur du vill tillbringa dagarna och välj sedan var du ska bo.",
+ "answer": "Ge **Kapstaden** fyra nätter i Gardens eller Sea Point, **vinlandet** två på Dorp Street i Stellenbosch, **Hermanus** en eller två vid den gamla hamnen, **Knysna** tre eller fyra och **Kruger** tre eller fyra i ett övernattningsläger hos SANParks, till exempel Skukuza. Boka lägren först. Under sommarlovet, från terminsslutet den 9 december 2026 till skolstarten den 13 januari 2027, blir de och boendena längs kusten fullbokade. Rum för två i Gardens kostar från ZAR 1 400 per natt. En bungalow i Skukuza kostar omkring ZAR 2 220 enligt ett bokningsombuds riktpris, plus omkring ZAR 692 i parkavgift per vuxen internationell besökare och dag.",
+ "duration": "En till fyra nätter på varje plats: fyra i Kapstaden, två i vinlandet och tre eller fyra i Kruger",
+ "base": "Femton ställen att bo på i Kapstaden, vinlandet, Hermanus, Knysna, Kruger, Graskop, Drakensberg, Durban och Johannesburg",
+ "season": "Under skolloven blir Krugers övernattningsläger och boendena längs Garden Route och kusten fullbokade. Sommarlovet pågår från terminsslutet den 9 december 2026 till skolstarten den 13 januari 2027. Boka de datumen först.",
+ "stayText": "Jämför boendena i {places}.",
+ "keywords": [
+  "var ska man bo i Sydafrika",
+  "var ska man bo i Kapstaden",
+  "Stellenbosch eller Franschhoek",
+  "var ska man bo i Hermanus",
+  "övernattningsläger i Kruger",
+  "var ska man bo nära Kruger",
+  "boende i Graskop",
+  "Umhlanga eller Durbans strandpromenad",
+  "Sandton eller Rosebank"
+ ],
+ "sections": [
+  {
+   "title": "Femton ställen att bo på i korthet",
+   "paragraphs": [
+    "Varje plats nedan passar ett visst slags resdag. Sista kolumnen visar det billigaste och det dyraste av de rekommenderade boendena på varje plats, utifrån lägsta ordinarie pris i början av december 2026 per rum och natt för två personer. Priserna är hämtade från hotellets egen prissida eller bokningssajten SA-Venues.com. På varje hotellrad framgår om frukost eller alla måltider ingår. Nätter under skolloven kan kosta mer. Om en lodge publicerar sitt lovpris anges det på raden för det boendet.",
+    "Så länge kan du stanna: fyra nätter räcker för Kapstaden, två passar för Stellenbosch eller Franschhoek, en eller två för Hermanus, tre eller fyra för Knysna och Garden Route och tre eller fyra för Kruger, med en natt i Graskop för Panorama Route. I Drakensberg behöver du två nätter för en del av bergskedjan eller fyra för båda, och i Durban och Johannesburg en eller två nätter vardera. Våra resrutter på [10 dagar](south-africa/south-africa-10-days) och [14 dagar](south-africa/south-africa-14-days) kombinerar de här platserna.",
+    "| Var du bor | Passar bäst för | Så tar du dig runt | Våra tips, per rum för två |\n|---|---|---|---|\n| City Bowl i Kapstaden (Gardens) | Restauranger, Kloof Street och linbanan till Taffelberget | Appbil och korta bilresor | ZAR 1 400 till ZAR 6 900 |\n| Atlantkusten (Sea Point) | Strandpromenaden, solnedgångar och stränder | Strandpromenaden till fots, appbil | ZAR 1 800 till ZAR 5 312 |\n| V&A Waterfront | Färjan till Robben Island, hamnen och butiker | Till fots inom Waterfront | ZAR 2 186 till ZAR 10 180 |\n| Stellenbosch | Historisk stadskärna och vingårdar | Till fots på dagen, bil på kvällen och chaufför för provningar | ZAR 2 100 till ZAR 6 700 |\n| Franschhoek | Restauranger och dalens vingårdar | Till fots i byn | ZAR 3 500 till ZAR 16 000 |\n| Hermanus | Valar från klippstigen, juni till november | Till fots i staden, egen bil | ZAR 1 850 till ZAR 11 413 |\n| Knysna | Lagunen och dagar längs Garden Route | Egen bil | ZAR 2 220 till ZAR 5 702 |\n| Kruger: SANParks övernattningsläger (Skukuza, Lower Sabie, Satara) | Safari med egen bil inifrån parken | Egen bil | Cirka ZAR 1 008 till ZAR 3 103 per boende (ombudets riktpriser), plus parkavgiften |\n| Kruger: Hazyview | Safariturer över dagen genom de södra portarna | Egen bil | ZAR 2 050 till ZAR 7 200, plus parkavgiften |\n| Kruger: lodger med all inclusive | Guidade safariturer och alla måltider inkluderade | Lodgens fordon | ZAR 11 100 till ZAR 59 200 |\n| Graskop | God's Window och Panorama Route, en natt före eller efter Kruger | Egen bil | ZAR 1 450 till ZAR 2 645 |\n| Norra Drakensberg (Royal Natal, Sentinel) | Amfiteatern och Sentinels kedjestegar | Egen bil | ZAR 1 360 till ZAR 4 280 |\n| Centrala Drakensberg (Cathedral Peak, Champagne Valley) | Klippmålningar, stigar längs bergssidorna och hotell med måltider | Egen bil | ZAR 2 420 till ZAR 5 030 |\n| Durban: Umhlanga | Byn, fyren och Bronze Beach nära flygplatsen | Appbil eller egen bil | ZAR 1 900 till ZAR 8 065 |\n| Johannesburg: Rosebank, Sandton eller flygplatsen | En natt eller två efter ett långt flyg | Gautrain eller appbil | ZAR 1 000 till ZAR 5 560 |",
+    "Reseråden från tre länder påverkar var du bör bo. Kanada uppmanar besökare att inte gå till fots på natten och att undvika bilkörning och stadskärnor efter mörkrets inbrott. Tyskland avråder från de centrala affärsdistrikten i Johannesburg, Pretoria, Gqeberha och Durban oavsett tid på dygnet. Frankrike pekar också ut Long Street i Kapstaden och vinlandet kring Stellenbosch efter mörkrets inbrott. Vid Durbans strandstråk uppmanar Frankrike till försiktighet dygnet runt och nämner Point Road, Victoria Embankment, gatorna omkring köpcentret Wheel och hamnen. Frankrike avråder också från att köra på vägarna nära portarna Phabeni och Numbi i Kruger efter mörkrets inbrott, på grund av angrepp med falska polisbilar. Ta därför en förbokad eller appbokad bil tillbaka till hotellet efter mörkrets inbrott var du än bor, även om det är nära. Kring Kruger ska du avsluta alla dagens körningar innan det blir mörkt. Ditt eget lands reseråd kan omfatta fler områden eller situationer, så läs även dem. Vår [guide till hälsa och säkerhet](south-africa/health-and-safety-south-africa) tar upp övriga råd."
+   ]
+  },
+  {
+   "title": "Kapstaden: City Bowl, Sea Point eller Waterfront",
+   "paragraphs": [
+    "**City Bowl** är stadens amfiteater av gator nedanför Taffelberget. I Gardens och Oranjezicht har viktorianska och edvardianska hus blivit pensionat, en kort resa från restaurangerna vid Kloof Street och vägen till linbanans nedre station. Det passar dig som vill äta ute varje kväll och ge dig upp på berget tidigt.",
+    "**Atlantkusten** börjar i Sea Point, där en stenlagd strandpromenad följer klipporna och lockar löpare, familjer och den som vill promenera i solnedgången. Clifton och Camps Bay ligger längre söderut. Sea Point har störst prisspridning, från rum med självhushåll ett kvarter upp från stranden till små hotell strax intill Beach Road.",
+    "**V&A Waterfront** är en hamn i drift som har utvecklats till ett område med hotell, restauranger och butiker. Härifrån avgår färjan till Robben Island. Inom Waterfront går du överallt till fots. Området har stadens högsta priser. För ett lägre pris inom gångavstånd finns små hotell i De Waterkant, på sluttningen mellan Waterfront och centrum. [Guiden till Kapstaden](south-africa/cape-town) tar upp sevärdheterna och vägen till flygplatsen."
+   ]
+  },
+  {
+   "title": "Stellenbosch eller Franschhoek",
+   "paragraphs": [
+    "**Stellenbosch** är en universitetsstad med ekkantade gator och vitkalkade hus i kapholländsk stil. Dorp Street är den historiska kärnan, med vingårdar åt alla håll. Bo i den gamla stadskärnan på eller nära Dorp Street för att kunna gå till museer, gallerier och kaféer på dagen. Till gårdarna längs R44 och i Helderberg behöver du bil eller chaufför. Boka en chaufför eller en organiserad tur på provningsdagarna så att du slipper köra själv.",
+    "**Franschhoek** är mindre. Här ligger restauranger och gallerier längs en enda bygata längst in i en dal omgiven av berg, med vingårdar utspridda längs huvudvägen. Det är dyrare än Stellenbosch i varje prisklass, och även de billigaste rummen är sviter på pensionat. Ett rum på en vingård utanför någon av orterna ger dig vinrankorna alldeles utanför dörren, men du måste ta bilen till varje restaurang. Vår [guide till Kapområdets vinland](south-africa/cape-winelands) jämför de två orterna både som dagsutflykter och som baser."
+   ]
+  },
+  {
+   "title": "Hermanus och Knysna",
+   "paragraphs": [
+    "**Hermanus**, omkring 120 km från centrala Kapstaden, är orten vid Walker Bay dit du åker för att se valar. Sydkapare kommer nära klippstigen från juni till november. Bo i centrum nära den gamla hamnen och Marine Drive så att du kan gå ut på stigen tidigt på morgonen och gå till båtarna vid New Harbour. Priserna nedan gäller i början av december, efter säsongen, när nästan alla valar har gett sig av och båtarna i stället kör turer med fokus på det marina djurlivet. Vid Grotto Beach, drygt 2 km sand fram till Klein Rivers lagun, finns badvakter från december till februari. Vår [guide till Hermanus](south-africa/hermanus) tar upp utsiktsplatserna och båtturerna.",
+    "Längs Garden Route ligger **Knysna** vid en bred lagun bakom de två sandstensklipporna som utgör Knysna Heads. Lagunen är en 21 km² stor flodmynning och ett marint reservat där Knysnas sjöhäst lever och där stadens ostron först började odlas på 1940-talet. Restaurangerna längs lagunen serverar ostronen, och båtturerna sträcker sig från vattenskidåkning uppför Knysnafloden till solnedgångskryssningar. Bo i centrum, nära restaurangerna, eller vid lagunen i The Point om du vill ha vattnet intill dig. Använd Knysna som bas för Plettenberg Bay, 32 km österut, och Tsitsikammakusten. [Guiden till Garden Route](south-africa/garden-route) tar upp körningen och stoppen."
+   ]
+  },
+  {
+   "title": "Kruger och Graskop: övernattningsläger, lodge i Hazyview, all inclusive eller bergsbranten",
+   "paragraphs": [
+    "Med **SANParks övernattningsläger** är du redan inne i Kruger när lägrens portar öppnar. Tre passar för ett första besök: **Skukuza** vid Sabiefloden, 13 km från Paul Kruger Gate, **Lower Sabie** 32 km från Crocodile Bridge Gate, vid en del av Sabie som för vatten och lockar djur året runt, och **Satara** 48 km från Orpen Gate på de öppna slätterna i centrala Kruger, kända för lejon och stora buffelhjordar. Boendena har självhushåll, från enkla stugor och safaritält till bungalower och gäststugor. Du behöver egen bil. En bungalow för två kostar cirka ZAR 2 220 per natt i Skukuza, ZAR 2 225 i Lower Sabie och ZAR 2 312 i Satara. I Skukuza kostar ett safaritält cirka ZAR 1 008 och en bungalow vid floden cirka ZAR 3 103. Det är riktpriser för 2026/27 per boende från bokningsombudet Siyabona Africa. SANParks bekräftar priset när du bokar och lägger till en avgift på 1 % till lokalsamhället. Naturvårdsavgiften tillkommer med omkring ZAR 692 per vuxen internationell besökare och dag i parken.",
+    "Boka övernattningslägren hos SANParks på nätet eller genom deras bokningskontor. De populära lägren blir fullbokade tidigt. Om du reser under ledigheten i december bör du därför säkra lägret före flyget och bilen. Enligt porttiderna som lokala guider och arrangörer publicerar öppnar infartsportarna 05:30 från oktober till mars och 06:00 från april till september. Från november till januari öppnar lägrens portar 04:30, en timme innan dagsbesökarna får komma in. Alla portar stänger 18:30 från november till februari, 17:30 från maj till juli och 18:00 övriga månader. Alla måste ha passerat tillbaka genom en port senast då.",
+    "**Hazyview**, i jordbruksbygden utanför de södra portarna, har lodger och pensionat där ett rum med frukost kostar ungefär som en bungalow i ett övernattningsläger (ZAR 2 050 för budgetalternativet), med stadens butiker och restauranger nära. Varje dag kör du in genom Phabeni Gate, 13 km bort, eller Paul Kruger Gate, 42 km från Hazyview och 13 km från Skukuza. Du betalar samma naturvårdsavgift för varje dag i parken. SANParks tillämpar en daglig kvot för dagsbesökare året runt. Den fylls oftast under långhelger och skollov. När den är full kommer bara besökare som förbokat på nätet in. Övernattande gäster påverkas inte. Förbokning kostade ZAR 59 per vuxen under jul- och nyårsperioden 2025. Storbritanniens regering uppger att SANParks avråder från Numbi Gate efter en dödlig attack mot en turist och att protester och våldsincidenter förekommit på R538, vägen till porten. Frankrikes varning ovan om falska poliser gäller Phabeni och Numbi efter mörkrets inbrott. Var därför tillbaka i Hazyview innan det blir mörkt. Brittiska NaTHNaC bedömer risken för malaria i Hazyview som låg och rekommenderar att du undviker myggbett. Amerikanska CDC rekommenderar tabletter året runt för distriktet Ehlanzeni, där Hazyview ligger.",
+    "**Lodger med all inclusive** ordnar måltider och guidade safariturer i öppna fordon, så du behöver ingen bil när du väl har kommit fram. I Sabi Sand vid Krugers sydvästra gräns, där det inte finns något stängsel, är Sabi Sabis Bush Lodge det klassiska valet och ett av få som tar emot små barn. Kruger Shalati i Skukuza har rum på och intill den gamla järnvägsbron över Sabiefloden. I Olifants West Nature Reserve nära Hoedspruit är Nambu Camp det billigaste alternativet. Alla tre ligger i malariaområden. För Kruger och de privata reservat som har en gemensam gräns utan stängsel, bland annat Sabi Sand och Olifants West, rekommenderar brittiska NaTHNaC tabletter från september till maj. Själva staden Hoedspruit klassas som lågriskområde. Amerikanska CDC rekommenderar tabletter för alla tre områdena året runt. Om du reser med familjen, boka tid på en resemedicinsk mottagning fyra till sex veckor i förväg och läs vår [guide till hälsa och säkerhet](south-africa/health-and-safety-south-africa). Vår [guide till Kruger](south-africa/kruger-national-park) tar upp portarna, avgifterna och flygplatserna.",
+    "**Graskop**, en gammal guldgrävarstad bland tallplanteringar omkring 1 400 m upp på bergsbranten, är basen för Panorama Route. God's Window ligger 9 km bort och Paul Kruger Gate 81 km bort, så orten passar för en natt före eller efter parken. Graskop är känt för sina pannkaksrestauranger. Hissen vid Graskop Gorge går 51 m ner i ravinen till gångbroarna genom skogen. Bergsbranten ligger utanför det brittiska riskområdet för malaria, men inom distriktet där amerikanska CDC rekommenderar tabletter. Vår [guide till Panorama Route](south-africa/panorama-route) beskriver rundan för en dag."
+   ]
+  },
+  {
+   "title": "Durban, Drakensberg och Johannesburg",
+   "paragraphs": [
+    "Norr om Durban är **Umhlanga** stället att boka. Orten är uppbyggd kring en rödvit fyr, omkring 19 km från King Shakas flygplats. Byn går lätt att upptäcka till fots och har restauranger, en strandpromenad längs klipporna och Bronze Beach. Det är enklast att stanna här en eller två nätter vid kusten innan du åker till Drakensberg eller St Lucia.",
+    "Om du hellre vill bo en natt vid Durbans Golden Mile, cirka 34 km från flygplatsen, välj änden vid North Beach intill Suncoast och längst från hamnen och Point Road. Håll dig på strandpromenaden. Gatorna bakom leder in i det centrala affärsdistrikt som Tyskland avråder från att besöka oavsett tid på dygnet. **Blue Waters Hotel** på 175 Snell Parade vetter mot stranden: ZAR 4 494 per natt för två med frukost (Deluxe North Sea Facing King, början av december 2026). [Guiden till Durban](south-africa/durban) tar upp stränderna och uShaka.",
+    "I **Drakensberg** finns två baser. Välj efter vandringen du vill göra. I **norra Drakensberg** har Ezemvelos läger Thendele i Royal Natal stugor med självhushåll och direkt utsikt över Amfiteaterns klippvägg. Det finns få stugor, så boka dem först. Witsieshoek Mountain Lodge på Fristatens sida är basen för kedjestegarna vid Sentinel. The Cavern ligger i ett privat reservat som gränsar till Amfiteatern. Alla måltider ingår och anläggningen erbjuder guidade vandringar. I **centrala Drakensberg**, omkring 250 km från King Shakas flygplats, finns klippmålningar och stigar längs bergssidorna vid Cathedral Peak och Champagne Valley längs R600. Du kan bo på en familjedriven gård, en semesteranläggning nedanför Champagne Castle eller ett bergshotell. Vår [guide till Drakensberg](south-africa/drakensberg) tar upp vandringar och vägar.",
+    "I **Johannesburg** kan du bo nära en Gautrain-station. **Sandton** är affärsdistriktet med kontorstorn, hotell och köpcentrum kring Nelson Mandela Square. Flygplatståget går direkt dit från O.R. Tambo för ZAR 228 enkel väg. **Rosebank** ligger ett stopp bort efter byte i Sandton (ZAR 240 från flygplatsen). Det är ett mindre område med hotell, köpcentrum och restauranger nära stationen. Tågen går dagligen från 05:30 till 20:30. Om du landar senare har Premier Hotel OR Tambo, 1,2 km från flygplatsen i Rhodesfield, flygplatstransfer med skyttelbuss. Vår [guide till Johannesburg](south-africa/johannesburg) tar upp museerna och ankomsten."
+   ]
+  },
+  {
+   "title": "Rekommenderade boenden, område för område",
+   "paragraphs": [
+    "Listorna nedan går från Kapstaden till Johannesburg. I varje område kommer budgetalternativet först, följt av mellanklass och högre prisklass. I Johannesburg finns dessutom ett flygplatshotell för sena ankomster. På varje rad står vilka måltider som ingår. Krugers övernattningsläger bokas genom SANParks eller ett ombud, så det området har ingen hotellista."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Var ska jag bo i Kapstaden vid ett första besök?",
+   "a": "I City Bowl (Gardens) om du vill ha restauranger och berget nära, i Sea Point för strandpromenaden och solnedgångarna eller vid V&A Waterfront för färjan till Robben Island. Inom Waterfront finns butiker och restauranger."
+  },
+  {
+   "q": "Är Stellenbosch eller Franschhoek bäst som bas?",
+   "a": "Stellenbosch är större och billigare, med fler rum i den historiska stadskärnan. Franschhoek är en mindre och dyrare by med många restauranger. Boka chaufför eller en organiserad tur för provningsdagarna på båda orterna."
+  },
+  {
+   "q": "Ska jag bo inne i Kruger eller utanför?",
+   "a": "Ett övernattningsläger hos SANParks, som Skukuza, Lower Sabie eller Satara, gör att du är inne i parken i gryningen och kan köra själv för att se djur. En bungalow med självhushåll kostar från cirka ZAR 2 220 per natt enligt bokningsombudet Siyabona Africas riktpris, plus parkavgiften. På Kruger Shalati i Skukuza ingår dessutom måltider och guidade safariturer. Utanför parken kostar ett rum med frukost i Hazyview ungefär lika mycket som en bungalow, men du behöver köra genom portarna varje dag och betala samma parkavgift för varje dag i parken. På lodger i Sabi Sand, till exempel Sabi Sabi, ingår allt utom reservatets naturvårdsavgift."
+  },
+  {
+   "q": "Vad kostar ett rum för två?",
+   "a": "Våra förslag börjar på ZAR 1 000 per natt för ett rum med självhushåll i Rosebank och ZAR 1 400 för ett rum på ett pensionat i Gardens. Det dyraste hotellet i Franschhoek kostar ZAR 16 000. Lodger med all inclusive i Kruger kostar från ZAR 11 100 till ZAR 59 200 för två, med måltider och safariturer."
+  },
+  {
+   "q": "Var ska jag bo i Hermanus och Durban?",
+   "a": "Bo nära den gamla hamnen och Marine Drive i Hermanus för att lätt komma till klippstigen och valskådningsbåtarna. I Durban passar Umhlanga, omkring 19 km från King Shakas flygplats, med en by vid fyren som går att upptäcka till fots. Vill du hellre bo en natt vid Golden Mile, cirka 34 km från flygplatsen, välj änden vid North Beach och håll dig på strandpromenaden, borta från det centrala affärsdistriktet bakom den."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Kapstaden · City Bowl (Gardens och Oranjezicht)",
+   "note": "Pensionat nedanför Taffelberget, en kort resa från restaurangerna vid Kloof Street.",
+   "hotels": [
+    {
+     "note": "Ett viktorianskt stadshus från 1895 på en lugn sidogata bakom Mount Nelson. Det tar tio minuter att gå till centrum genom Company's Garden.",
+     "rate": "ZAR 1 400 per rum och natt för två, utan måltider (Budget Double Downstairs, pris i början av december 2026)."
+    },
+    {
+     "note": "Sju rum i en restaurerad 1800-talsbyggnad med en trädgård med fruktträd och fransk frukost.",
+     "rate": "ZAR 2 960 per rum och natt för två med frukost (Garden Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett hus från 1903 med pool i Oranjezicht, högt upp på sluttningen med utsikt över bergen.",
+     "rate": "ZAR 6 900 per rum och natt för två med frukost (Luxury Room, från 1 september till 19 december 2026). ZAR 8 000 från 20 december 2026 till 10 januari 2027."
+    }
+   ]
+  },
+  {
+   "name": "Kapstaden · Atlantkusten (Sea Point)",
+   "note": "Strandpromenaden längs klipporna, med Clifton och Camps Bay längre söderut.",
+   "hotels": [
+    {
+     "note": "Luftkonditionerade rum med pentry vid foten av Lion's Head, några kvarter upp från strandpromenaden, för dig som lagar en del av maten själv.",
+     "rate": "ZAR 1 800 per rum och natt för två med självhushåll (Queen Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett större hotell vid foten av Signal Hill med strandpromenaden precis utanför, en terrass för en drink i solnedgången och vissa rum med utsikt mot Atlanten.",
+     "rate": "ZAR 2 820 per rum och natt för två, utan måltider (Standard Queen, pris i början av december 2026)."
+    },
+    {
+     "note": "Sju rum med king size-säng, fem med balkong, i en hundra år gammal byggnad i kapholländsk stil strax intill Beach Road, ett stenkast från strandpromenaden.",
+     "rate": "ZAR 5 312 per rum och natt för två med frukost (Deluxe Room, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Kapstaden · V&A Waterfront och De Waterkant",
+   "note": "Hamnen, butikerna och färjan till Robben Island ligger på gångavstånd.",
+   "hotels": [
+    {
+     "note": "Tretton rum kring två gårdar i hus från 1800-talet, med takbar och pool, i De Waterkant på gångavstånd från Waterfront. Inga barn under 13 år.",
+     "rate": "ZAR 2 186 per rum och natt för två, utan måltider (pris i början av december 2026)."
+    },
+    {
+     "note": "Rum med queen size-säng eller två enkelsängar och frukost i restaurangen Quarterdeck, i Waterfront på gångavstånd från hamnen och färjan.",
+     "rate": "ZAR 4 740 per rum och natt för två med frukost (Standard Queen Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett femstjärnigt hotell med 32 rum och tre sviter, en foajé med tre våningars takhöjd och en pool på gården med utsikt över Taffelberget.",
+     "rate": "ZAR 10 180 per rum och natt för två med frukost (Deluxe Room, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Stellenbosch",
+   "note": "En historisk stadskärna som du kan upptäcka till fots, med ekkantade gator och vingårdar åt alla håll.",
+   "hotels": [
+    {
+     "note": "Luftkonditionerade rum i gamla stadskärnan nära Dorp Street, vissa med balkong. Frukost serveras i pensionatets eget kafé.",
+     "rate": "ZAR 2 100 per rum och natt för två med frukost (Twin Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Individuellt inredda studior med treglasfönster på historiska Dorp Street mitt i gamla stadskärnan.",
+     "rate": "ZAR 2 660 per rum och natt för två med frukost (Standard Studio, pris i början av december 2026)."
+    },
+    {
+     "note": "Tolv rum och pool på Dorp Street i stadens äldsta del, en kort promenad från museerna och gallerierna.",
+     "rate": "ZAR 6 700 per rum och natt för två med frukost (Northern Double Room at Pool, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Franschhoek",
+   "note": "En by med restauranger längst in i en dal omgiven av berg.",
+   "hotels": [
+    {
+     "note": "Två sviter och en stuga vid huvudvägen, på kort gångavstånd från byn. De billigaste boendena i Franschhoek börjar på en högre nivå än på andra håll.",
+     "rate": "ZAR 3 500 per rum och natt för två med frukost (La Cotte Suite, pris i början av december 2026)."
+    },
+    {
+     "note": "Åtta rum med badrum i marmor, egna ingångar och uteplatser i ett restaurerat hus i kolonial stil vid huvudgatan, så att du kan gå till restaurangerna och vinspårvagnens hållplatser.",
+     "rate": "ZAR 4 320 per rum och natt för två med frukost (Pool Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Sviter i huvudbyggnaden i kapholländsk stil och i kulturhistoriska stugor kring uppvärmda pooler, en promenad från byns restauranger. Ett boende för ett särskilt tillfälle.",
+     "rate": "ZAR 16 000 per rum och natt för två med frukost (sviten Twyfeling, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Hermanus · Gamla hamnen och Marine Drive",
+   "note": "Klippstigen, gamla hamnen och valskådningsbåtarna ligger på gångavstånd.",
+   "hotels": [
+    {
+     "note": "Hotell på Marine Drive med rum som vetter mot havet. Budgetrummen ligger i annexet och har ingen utsikt.",
+     "rate": "ZAR 1 850 per rum och natt för två med frukost (Annexure Budget Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Pensionat med trädgård och pool, 50 m från Walker Bay och en kort promenad från den gamla hamnen och klippstigen.",
+     "rate": "ZAR 3 010 per rum och natt för två med frukost (Middle Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Vid klippstigen ovanför Walker Bay. Under valsäsongen kan du ofta se valar från rummen med havsutsikt.",
+     "rate": "ZAR 11 413 per rum och natt för två med frukost (Double Room, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Knysna",
+   "note": "Lagunorten mitt på Garden Route.",
+   "hotels": [
+    {
+     "note": "Ett fyrstjärnigt hotell i centrum med king size-sängar i standardrummen och egen bar och restaurang på bottenvåningen.",
+     "rate": "ZAR 2 220 per rum och natt för två med frukost (Standard Double Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Åtta rum i markplan med egna ingångar och verandor kring en poolterrass med utsikt över Knysna Heads och golfbanan.",
+     "rate": "ZAR 2 900 per rum och natt för två med frukost (King/Twin Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett herrgårdshotell med tre acres trädgård vid lagunen, utsikt över Knysna Heads och en kostnadsfri kryssning på lagunen från den egna bryggan.",
+     "rate": "ZAR 5 702 per rum och natt för två med frukost (Standard Double, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Kruger · SANParks övernattningsläger (Skukuza, Lower Sabie, Satara)",
+   "note": "Enkla stugor, safaritält, bungalower och gäststugor med självhushåll inne i parken. Bungalower kostar omkring ZAR 2 220 till ZAR 2 312 per natt (bokningsombudet Siyabona Africas riktpriser för 2026/27) och bokas hos SANParks."
+  },
+  {
+   "name": "Kruger · Hazyview, utanför de södra portarna",
+   "note": "Lodger i jordbruksbygden utanför Phabeni Gate och Paul Kruger Gate. Kör in i parken på dagen.",
+   "hotels": [
+    {
+     "note": "Sviter med king size-säng i byggnader i pastellfärger kring subtropiska trädgårdar och en pool. Alla sviter har egen sittplats utomhus. Läget vid huvudvägen gör det enkelt att komma iväg tidigt genom de södra portarna.",
+     "rate": "ZAR 2 050 per rum och natt för två med frukost (pris i början av december 2026)."
+    },
+    {
+     "note": "Rum vid en innergård och stugor intill Sabiefloden i utkanten av staden. Vissa stugor har utsikt över floden.",
+     "rate": "ZAR 4 600 per rum och natt för två med frukost (Hotel Courtyard Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Fem stugor med vedeldade kaminer i skogen på sluttningarna i Sabieflodens dal. På huvudterrassen finns en infinitypool, och efter en dag i parken ingår middag.",
+     "rate": "ZAR 7 200 per rum och natt för två med middag och frukost (Luxury Chalet, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Kruger · Lodger med all inclusive (Sabi Sand, Skukuza, Olifants West)",
+   "note": "Måltider och guidade safariturer ingår. Du behöver ingen bil när du väl är framme.",
+   "hotels": [
+    {
+     "note": "Familjeägt läger på en kulle i Olifants West Nature Reserve, en del av Greater Kruger cirka 16 km från Hoedspruit, utan stängsel mot parken. Lägret ser ut över ett vattenhål och en torr flodfåra. Måltider och guidade safariturer ingår.",
+     "rate": "ZAR 11 100 per rum och natt för två (ZAR 5 550 per person när två delar rum, ordinarie pris 2026) med alla måltider och guidade safariturer. Drycker, lägrets naturvårdsavgift på ZAR 310 per person och natt från den andra natten och inträdesavgifterna för Olifants West (ZAR 450 per person och ZAR 120 per fordon) tillkommer."
+    },
+    {
+     "note": "Sviter intill tåget på den gamla Selatibron över Sabiefloden i Skukuza inne i parken.",
+     "rate": "ZAR 18 300 per rum och natt för två i början av december (ZAR 9 150 per vuxen när två delar rum, eller ZAR 8 745 vid minst tre nätter). Från 16 december 2026 till 10 januari 2027 är priset ZAR 9 700 per vuxen, eller ZAR 9 300 vid minst tre nätter. Alla måltider, husets drycker, safariturer och transfer vid Skukuza flygplats ingår. Parkavgifter och en avgift på 1 % tillkommer."
+    },
+    {
+     "note": "Sabi Sabis första lodge, utan stängsel mot Kruger, med 21 sviter, två pooler, en utsiktsterrass för att se djur och en boma. Det är en av få lyxlodger som tar emot barn under 13 år, med aktivitetscenter och pool för barn.",
+     "rate": "ZAR 59 200 per rum och natt för två (ZAR 29 600 per person när två delar rum, 1 mars 2026 till 28 februari 2027), med safariturer med fordon och till fots, måltider och de flesta drycker. Reservatets naturvårdsavgift (Sabie Game Reserve, ZAR 450 per person och natt) tillkommer. Vid ankomster från 20 december till 5 januari betalar du 15 % mer."
+    }
+   ]
+  },
+  {
+   "name": "Graskop · Panorama Route",
+   "note": "Orten vid bergsbranten, 9 km från God's Window och 81 km från Paul Kruger Gate.",
+   "hotels": [
+    {
+     "note": "Hotellrum och stugor 50 m från vattenfallen i Graskop Gorge, med pool och utsikt över låglandet.",
+     "rate": "ZAR 1 450 per rum och natt för två med frukost (Double Bed Hotel Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Fem rum med eget badrum i ett hus i viktoriansk stil i en lugn, trädbevuxen del av byn, lämpliga för par.",
+     "rate": "ZAR 1 850 per rum och natt för två med frukost (Martin Garden Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett hotell från 1970-talet som blivit konsthotell, med 23 Artist Rooms inredda av sydafrikanska konstnärer, trädgårdssviter med uteplats och trerättersmiddag om du bokar den.",
+     "rate": "ZAR 2 645 per rum och natt för två med frukost, eller ZAR 3 405 med middag (Double Garden Room, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Durban · Umhlanga",
+   "note": "Byn vid fyren, 19 km från King Shakas flygplats, där du når restaurangerna, strandpromenaden och Bronze Beach till fots.",
+   "hotels": [
+    {
+     "note": "Fem individuellt inredda sviter med daglig städning på en bostadsgata nära stranden, köpcentrumen Gateway och La Lucia och M4.",
+     "rate": "ZAR 1 900 per rum och natt för två med frukost (Standard Queen Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Sviter med frukost en promenad från Umhlangas restauranger och butiker, omkring fem minuter från stranden.",
+     "rate": "ZAR 2 200 per rum och natt för två med frukost (Emerald Deluxe Suite, pris i början av december 2026)."
+    },
+    {
+     "note": "Det pampiga hotellet intill fyren, känt för sin currybuffé.",
+     "rate": "ZAR 8 065 per rum och natt för två med frukost (Classic Room, pris i början av december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Drakensberg · Norra delen (Royal Natal och Sentinel)",
+   "note": "Amfiteatern och Sentinel: Thendele i Royal Natal, Witsieshoek på Fristatens sida och The Cavern i ett privat reservat. Bil behövs.",
+   "hotels": [
+    {
+     "note": "Ezemvelos stugor med självhushåll i Royal Natal vetter mot Amfiteaterns klippvägg. Ta med mat från Bergville, cirka 30 km bort.",
+     "rate": "ZAR 1 360 per stuga och natt för två i det nedre lägret och ZAR 1 600 i det övre, med självhushåll (stuga med två bäddar, vardagar i början av december 2026). ZAR 1 700 och ZAR 1 920 på en helgdag som 16 december."
+    },
+    {
+     "note": "En lodge som ägs av lokalsamhället på 2 200 m höjd. Bara här finns boende vid foten av Sentinel Peak.",
+     "rate": "ZAR 2 770 per rum och natt för två med frukost (Bungalow Standard, ZAR 1 385 per person när två delar boende, mars 2026 till februari 2027). Inträde och vandringsavgifter tillkommer."
+    },
+    {
+     "note": "En semesteranläggning i en avskild dal i ett privat reservat intill Amfiteatern, med rum i trädgårdarna, samtliga måltider inkluderade och guidade vandringar.",
+     "rate": "ZAR 4 280 per rum och natt för två med helpension (Standard Room, ZAR 2 140 per person när två delar rum, priset gäller till 10 december 2026)."
+    }
+   ]
+  },
+  {
+   "name": "Drakensberg · Centrala delen (Cathedral Peak och Champagne Valley)",
+   "note": "Klippmålningar och stigar längs bergssidorna nedanför Cathedral Peak och Champagne Castle, omkring 250 km från King Shakas flygplats. Bil behövs.",
+   "hotels": [
+    {
+     "note": "En familjedriven gård med boende sedan 1996 vid foten av Champagne Castle och Cathkin Peak, där Ardmore Ceramics startade. Här finns rondavels med halmtak, pooler med utsikt över bergen och en egen restaurang. Porten vid Monk's Cowl ligger cirka 20 minuter bort med bil.",
+     "rate": "ZAR 2 420 per rum och natt för två med frukost (Thatched Garden Facing Rondawel, pris i början av december 2026)."
+    },
+    {
+     "note": "En semesteranläggning med 152 rum nedanför Champagne Castle och Cathkin Peak, med rum som vetter mot bergen eller trädgården, middagsbufféer och en sportbar.",
+     "rate": "ZAR 4 630 per rum och natt för två med middag och frukost (Mountain Facing Double/Twin Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Rum med halmtak i dalen vid Cathedral Peak, med vandringsleder som börjar vid dörren.",
+     "rate": "ZAR 5 030 per rum och natt för två med helpension och förmiddags- och eftermiddagste (standardrum, ZAR 2 515 per person när två delar rum, hotellets ordinarie lågsäsongspris från 1 november 2026 till 31 oktober 2027). Från 18 december 2026 till 2 januari 2027 kostar det ZAR 2 715 per person, vid minst tre nätter. Turistavgift och naturvårdsavgift till KZN tillkommer."
+    }
+   ]
+  },
+  {
+   "name": "Johannesburg · Rosebank, Sandton och flygplatsen",
+   "note": "Vid Gautrain-linjen från O.R. Tambo eller intill flygplatsen om du landar sent.",
+   "hotels": [
+    {
+     "note": "Lägenheter med självhushåll i byggnaden One Rosebank, nära Gautrain-stationen i Rosebank.",
+     "rate": "ZAR 1 000 per rum och natt för två med självhushåll (Deluxe Double Apartment, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett hotell med 318 rum, uppvärmd pool och kostnadsfri skyttelbuss till Gautrain-stationen och köpcentret i Rosebank.",
+     "rate": "ZAR 1 927 per rum och natt för två med frukost (Standard Room, pris i början av december 2026)."
+    },
+    {
+     "note": "Sviter med ett till tre sovrum och kök vid Nelson Mandela Square, med pool och spa, på gångavstånd från Gautrain-stationen i Sandton.",
+     "rate": "ZAR 5 560 per rum och natt för två med frukost (One-Bedroom Luxury Apartment, pris i början av december 2026)."
+    },
+    {
+     "note": "Ett hotell med 275 rum och skyttelbuss 1,2 km från flygplatsen, praktiskt om du landar sent eller ska vidare med ett tidigt flyg.",
+     "rate": "ZAR 1 900 per rum och natt för två, utan måltider (Standard Twin, pris i början av december 2026)."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "SA-Venues.com · Priser för The Cape Colonial",
+   "supports": "13 Union Street, Gardens. Budget Double Downstairs för R1 400 per rum för två, utan måltider (tisdag 1 december 2026). Startsidan: ett viktorianskt parhus från 1895 på en lugn sidogata i Gardens bakom Mount Nelson Hotel, 10 minuters promenad till centrum genom Company's Garden."
+  },
+  {
+   "label": "SA-Venues.com · Priser för La Grenadine Petit Hotel",
+   "supports": "15 Park Road, Gardens. Garden Room för R2 960 per rum för två, med frukost (fredag 4 december 2026). Sju rum i en restaurerad 1800-talsbyggnad."
+  },
+  {
+   "label": "Four Rosmead · Priser",
+   "supports": "Per rum och natt med frukost: Deluxe R7 400 och Luxury R6 900 från 1 september till 19 december 2026, R8 500 respektive R8 000 från 20 december 2026 till 10 januari 2027. Högst två gäster per rum."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Leeuwenzee Guest House",
+   "supports": "199 High Level Road, Sea Point. Queen Room för R1 800 per rum för två, självhushåll (tisdag 1 december 2026). Startsidan: vid foten av Lion's Head, med luftkonditionerade rum och boenden med pentry."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Premier Hotel Cape Town",
+   "supports": "1 Marais Road, Sea Point. Standard Queen för R2 820 för två, utan måltider (tisdag 1 december 2026). Startsidan: strandpromenaden i Sea Point precis utanför, vid foten av Signal Hill, med havsutsikt och terrass för en drink."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Hotel on the Promenade",
+   "supports": "11 Arthur's Road, Sea Point. Deluxe Room för R5 312 för två med frukost (tisdag 1 december 2026). Startsidan: en 100 år gammal kulturhistorisk byggnad i kapholländsk stil. Sju rum, varav fem med balkong, alla med en king size-säng."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Grey Hotel",
+   "supports": "49 Napier Street, De Waterkant. Room 1 för R2 186 för två, utan måltider (tisdag 1 december 2026), nära V&A Waterfront. Startsidan: kulturhistoriska hus från 1800-talet, tretton rum kring två gårdar och takbaren Pink Parrot med pool. Inga barn under 13 år."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The PortsWood Hotel",
+   "supports": "PortsWood Square, PortsWood Road, V&A Waterfront. Standard Queen Room för R4 740 för två med frukost (tisdag 1 december 2026). Startsidan: rum med queen size-säng eller två enkelsängar. Frukost i restaurangen Quarterdeck."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Queen Victoria Hotel",
+   "supports": "5 Portswood Road, V&A Waterfront. Deluxe Room för R10 180 för två med frukost (tisdag 1 december 2026). Startsidan: fem stjärnor, 32 rum och tre sviter, foajé med tre våningars takhöjd och pool på gården med utsikt över Taffelberget."
+  },
+  {
+   "label": "SA-Venues.com · Priser för 107 Dorpstraat Boutique Hotel",
+   "supports": "107 Dorp Street, Stellenbosch. Standard Studio för R2 660 för två med frukost (fredag 4 december 2026). Startsidan: individuellt inredda rum med ljuddämpande treglasfönster."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Eendracht Hotel",
+   "supports": "161 Dorp Street, centrala Stellenbosch. Northern Double Room at Pool för R6 700 för två med frukost (tisdag 1 december 2026). Startsidan: i den äldsta delen av Stellenbosch på gångavstånd från museer och konstgallerier. 12 rum, vissa med bubbelbadkar."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Auberge Daniella",
+   "supports": "Luxury La Cotte Suite för R3 500 för två med frukost, onsdag 2 december 2026. Adress: 5 Main Road, Franschhoek."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Ashbourne House",
+   "supports": "47 Huguenot Street, Franschhoek. Pool Room för R4 320 för två med frukost (söndag 6 december 2026). Startsidan: restaurerat hus i kolonial stil i byns historiska centrum. Åtta rum, alla med eget badrum i marmor, egen ingång och egen uteplats."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Akademie Street Boutique Hotel",
+   "supports": "5 Akademie Street, Franschhoek. Rummet Twyfeling för R16 000 för två med frukost (torsdag 3 december 2026). Sviter i huvudbyggnaden i kapholländsk stil och i stugor, med uppvärmda pooler. Startsidan: en promenad till byns centrum och restauranger."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Little Pilgrims Boutique Hotel",
+   "supports": "R40 Main Road, Hazyview. Luxury Double/Twin Room för R2 050 för två med frukost (tisdag 1 december 2026). Startsidan: sviter i byggnader i milda färger ut mot subtropiska trädgårdar med en bar i paviljongstil och pool. King size-sängar och egen sittplats utomhus."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Hippo Hollow Country Estate",
+   "supports": "R40, Hazyview. Hotel Courtyard Room för R4 600 för två med frukost (tisdag 1 december 2026). Startsidan: vid Sabiefloden, med Hotel Courtyard Rooms, River Chalets och Thatched Garden Chalets som har utsikt över trädgårdarna eller floden."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Tanamera Lodge",
+   "supports": "Portion 8, Farm Vergenoeg, Sabie Road, Hazyview. Luxury Chalet with River View för R7 200 för två med middag och frukost (tisdag 1 december 2026). Startsidan: i skogen på sluttningarna i Sabieflodens dal. Fem Luxury Chalets med vedeldade kaminer och en infinitypool på huvudterrassen."
+  },
+  {
+   "label": "Sun Destinations (ägare) · Nambu Camp",
+   "supports": "Familjeägd lodge på en kulle i Olifants West Nature Reserve, med fri passage till Kruger, 16,2 km utanför Hoedspruit. Helpension R5 550 per person och natt när två delar boende (1 januari till 31 december 2026). Två guidade safariturer om dagen. Utsikt över en torr flodfåra och ett vattenhål."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Greens Guest House",
+   "supports": "44 Howard Street, Knysna. King/Twin Room för R2 900 för två med frukost (tisdag 1 december 2026). Startsidan: envåningshus med åtta rum i markplan med eget badrum, egna ingångar och verandor. Poolterrass med utsikt över Knysna Heads och golfbanan."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The St James of Knysna",
+   "supports": "The Point, Eastford, Knysna. Standard Double Garden Facing för R5 702 för två med frukost (tisdag 1 december 2026). Startsidan: herrgårdshotell vid Knysnas lagun med utsikt mot Knysna Heads, tre acres trädgård och en kostnadsfri kryssning på lagunen från den privata bryggan."
+  },
+  {
+   "label": "Visit Knysna · Knysna",
+   "supports": "Knysnas lagun är egentligen en flodmynning och ett marint reservat på 21 km² som öppnar sig mot Indiska oceanen. Naturlig livsmiljö för Knysnas sjöhäst. Knysnas ostron odlades först på 1940-talet. Restauranger vid lagunen och båtturer från vattenskidåkning och turer uppför Knysnafloden till solnedgångskryssningar."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Athule Inn Rosebank",
+   "supports": "37 Cradock Avenue, byggnaden One Rosebank, Rosebank. Deluxe Double Apartment för R1 000 för två, självhushåll (tisdag 1 december 2026)."
+  },
+  {
+   "label": "SA-Venues.com · Priser för DaVinci Suites",
+   "supports": "Hörnet av Maude och 5th Street, Sandton, vid Nelson Mandela Square. One-Bedroom Luxury Apartment för R5 560 för två med frukost (tisdag 1 december 2026). Startsidan: sviter med ett, två eller tre sovrum, alla med kök. Gym, pool och spa."
+  },
+  {
+   "label": "France Diplomatie · Afrique du Sud : sécurité",
+   "supports": "Kapstaden: undvik att förflytta dig ensam efter mörkrets inbrott överallt i staden, särskilt kring Long Street. Vinlandet kring Stellenbosch: gå inte ut efter mörkrets inbrott. Durban: var försiktig vid strandstråket dygnet runt. Undvik Victoria Embankment, gångtunnlarna vid Workshop, Point Road, området omedelbart kring köpcentret Wheel och hamnen. Var ytterst uppmärksam nära portarna Phabeni och Numbi i Kruger på grund av angrepp med falska polisbilar. Undvik att köra där från mörkrets inbrott."
+  },
+  {
+   "label": "Brittiska FCDO · Reseråd för Sydafrika: trygghet och säkerhet",
+   "supports": "SANParks avråder från Numbi Gate efter en våldsam attack där en turist dödades. Protester och våldsincidenter på R538 fram till porten."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Windsor Hotel",
+   "supports": "Annexure Budget Room (utan utsikt) för R1 850 för två med frukost, tisdag 1 december 2026. Adress: 49 Marine Drive, Hermanus."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Auberge Burgundy",
+   "supports": "Middle Room för R3 010 för två med frukost, torsdag 3 december 2026 (första lediga natten). Adress: 16 Harbour Road, Hermanus. Startsidan: trädgård och pool, Walker Bay 50 m från dörren."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Marine Hermanus",
+   "supports": "Double Room för R11 413 för två med frukost, tisdag 1 december 2026. Adress: Marine Drive, Hermanus. Startsidan: vid klippstigen med utsikt över Walker Bay. Ofta går det att se valar direkt från rummen med havsutsikt."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Chartwell Guest House",
+   "supports": "Standard Queen Room för R1 900 för två med frukost, tisdag 1 december 2026. Adress: 88 Chartwell Drive, Umhlanga Rocks. Startsidan: fem individuellt inredda sviter, nära Gateway, La Lucia Mall, stranden och M4."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Hamptons Guest House",
+   "supports": "Emerald (Deluxe Suite) för R2 200 för två med frukost, måndag 7 december 2026 (första lediga natten). Adress: 13 Stanley Grace Crescent, Umhlanga Rocks. Startsidan: gångavstånd till restauranger och butiker, fem minuter till stranden och frukost ingår för alla rum."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Oyster Box",
+   "supports": "Classic Room för R8 065 för två med frukost, tisdag 1 december 2026. Adress: 2 Lighthouse Road, Umhlanga Rocks."
+  },
+  {
+   "label": "Kruger Shalati · Priser för Bridge House",
+   "supports": "Bridge House med dubbel- eller enkelsängar, internationellt ordinarie pris per vuxen och natt när två delar rum. Från 1 november till 15 december 2026: R9 150 (standard) eller R8 745 (längre vistelse, minst tre nätter). Från 16 december 2026 till 10 januari 2027: R9 700 (standard) eller R9 300 (längre vistelse, minst tre nätter). I priset ingår alla måltider, alkoholfria drycker, husets viner, lokal sprit och öl, två safariturer om dagen och transfer på väg tur och retur från Skukuza flygplats. Avgiften på 1 % till lokalsamhället och inträdesavgifterna till Kruger tillkommer."
+  },
+  {
+   "label": "Sabi Sabi · Priser",
+   "supports": "Bush Lodge Luxury Suite för R29 600 per person och natt när två delar rum, från 1 mars 2026 till 28 februari 2027. I priserna ingår safariturer med fordon, safari till fots, måltider och drycker. Naturvårdsavgift för Sabie Game Reserve (SGR): R450 per person och natt. Högsäsongstillägg på 15 % över jul för ankomster från 20 december till 5 januari. Dricks tillkommer. Bush Lodges sida: verksamhetens första lodge, med 21 lyxsviter, två pooler, terrass för att se vilda djur, en boma utomhus och barnpool. En av få lyxlodger som tar emot barn under 13 år, med aktivitetscenter för barn."
+  },
+  {
+   "label": "ATTA · SANParks höjer naturvårdsavgifterna för internationella besökare från november",
+   "supports": "Enligt resepressen är Krugers naturvårdsavgift R692 per internationell vuxen och dag från 1 november 2026 till 31 oktober 2027 (tidigare R602)."
+  },
+  {
+   "label": "South African Tourism · Vandring i Hermanus",
+   "supports": "Hermanus ligger cirka 120 km från Kapstaden. Klippstigar längs kusten. Valar kan ses från juni till november."
+  },
+  {
+   "label": "South African Tourism · Bevarande av sydkapare",
+   "supports": "De första valarna kommer varje år i juni och juli. Augusti och september är högsäsong. När december börjar har nästan alla försvunnit."
+  },
+  {
+   "label": "Hermanus Whale Cruises · Valskådningsturer",
+   "supports": "Tvåtimmarsturer från New Harbour. Valskådning från 1 juni till 30 november och turer med fokus på det marina djurlivet från 1 december till 31 maj."
+  },
+  {
+   "label": "South African Tourism · Grotto Beach",
+   "supports": "Drygt 2 km från Voëlklip till Klein Rivers lagun. Badvakter från december till februari."
+  },
+  {
+   "label": "OpenStreetMap, vägavstånd (OSRM-ruttberäkning med OSM-data)",
+   "supports": "Vägavstånd: Paul Kruger Gate till Skukuza 13 km, Crocodile Bridge Gate till Lower Sabie 32 km, Orpen Gate till Satara 48 km, Hazyview till Phabeni Gate 13 km, Paul Kruger Gate till Hazyview 42 km (som i guiden till Kruger). King Shakas flygplats till Umhlanga 19 km och till North Beach 34 km. Graskop till God's Window 9 km och till Paul Kruger Gate 81 km (som i guiderna till Durban och Panorama Route). Knysna till Plettenberg Bay 32 km (som i guiden till Garden Route)."
+  },
+  {
+   "label": "South African Tourism · Doppa tårna vid Golden Mile: Durbans stränder",
+   "supports": "Umhlanga Rocks med sin by, sin fyr och Bronze Beach."
+  },
+  {
+   "label": "South African Tourism · Restaurangerna du inte bör missa i Durban",
+   "supports": "Currybuffén på The Oyster Box Hotel i Umhlanga, bokad i god tid."
+  },
+  {
+   "label": "Witsieshoek Mountain Lodge · Priser och bokning",
+   "supports": "Priser med frukost per person när två delar boende från mars 2026 till februari 2027: Bungalow Standard R1 385. Avgifter för inträde, vandring och aktiviteter tillkommer."
+  },
+  {
+   "label": "Witsieshoek Mountain Lodge · Drakensberg",
+   "supports": "Lodge som ägs av lokalsamhället på 2 200 m höjd. Bara här finns boende vid foten av Sentinel Peak."
+  },
+  {
+   "label": "Cathedral Peak Hotel · Ordinarie priser från 1 november 2026 till 31 oktober 2027",
+   "supports": "Standardrum för R2 515 per person och dag när två delar rum utanför högsäsongen. Under högsäsong (18 december 2026 till 2 januari 2027, 19 till 21 och 26 till 28 mars, 6 till 8 augusti samt 23 till 25 september 2027, minst 3 nätter) kostar det R2 715. Priser per person och dag med alla måltider, förmiddags- och eftermiddagste samt 15 % moms. Turistavgift och avgift till KZN Conservation Services tillkommer."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Champagne Sports Resort",
+   "supports": "Mountain Facing Double/Twin Room för R4 630 för två med middag och frukost, tisdag 1 december 2026. Adress: R600 Central, centrala Drakensberg. Startsidan: 152 hotellrum med utsikt mot bergen eller trädgården, bufféer och baren Cathkin Arms med storbildsskärm för sport."
+  },
+  {
+   "label": "SA-Venues.com · Priser för De Oude Meul",
+   "supports": "10A Mill Street, Stellenbosch. Twin Room för R2 100 för två med frukost (söndag 6 december 2026, första lediga natten). Startsidan: i centrala historiska Stellenbosch på gångavstånd från de flesta restaurangerna. Luftkonditionerade rum med balkong och frukost i kaféet på bottenvåningen."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Rex Hotel",
+   "supports": "8 Gray Street, Knysna. Standard Double Room för R2 220 för två med frukost (tisdag 1 december 2026). King size-säng. Startsidan: 4-stjärnigt hotell med O Bar & Eatery."
+  },
+  {
+   "label": "Siyabona Africa (bokningsombud för Kruger) · Priser för Skukuza Rest Camp",
+   "supports": "Från 1 november 2026 till 31 oktober 2027, självhushåll per boende: safaritält från R1 008, bungalow från R2 220, bungalow vid floden från R3 103 och gäststugan Elsie Clarke från R3 973. Priserna är bara riktpriser och kan ändras."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro · Sydafrika",
+   "supports": "Riskområden och säsonger för malaria: det låglänta nordöstra området, inklusive Kruger National Park. Viss risk hela året. Smittan sprids vanligen från september till maj, då malariamedel rekommenderas. Risken är mycket låg från juni till augusti. Boka helst tid hos vårdpersonal fyra till sex veckor före resan."
+  },
+  {
+   "label": "Siyabona Africa (bokningsombud för Kruger) · Priser för Lower Sabie Rest Camp",
+   "supports": "Från 1 november 2026 till 31 oktober 2027, självhushåll per boende: enkel stuga från R607 och bungalow från R2 225. Priserna är bara riktpriser och kan ändras."
+  },
+  {
+   "label": "Siyabona Africa (bokningsombud för Kruger) · Priser för Satara Rest Camp",
+   "supports": "Från 1 november 2026 till 31 oktober 2027, självhushåll per boende: bungalow från R2 312 och gäststuga från R3 980. Priserna är bara riktpriser och kan ändras."
+  },
+  {
+   "label": "Hello Marloth (besöksguide till Marloth Park) · Marloth Park eller inne i Kruger",
+   "supports": "Lägrens priser är riktpriser för 2026/27. Det pris SANParks anger när du bokar på nätet eller via deras bokningstelefon är det som gäller. Populära läger blir fullbokade tidigt (Lower Sabie var fullbokat båda långhelgerna i april 2026). Lägrens portar öppnar 04:30 från november till januari, en timme före infartsportarna."
+  },
+  {
+   "label": "Hello Marloth (besöksguide till Marloth Park) · Portarnas öppettider i Kruger",
+   "supports": "Infartsportarna öppnar 05:30 från oktober till mars och 06:00 från april till september. Lägrens portar öppnar 04:30 från november till januari. Alla portar stänger 18:30 från november till februari, 17:30 från maj till juli och 18:00 övriga månader. Alla måste ha passerat tillbaka genom en port senast vid stängning."
+  },
+  {
+   "label": "Kurt Safari · Inträdesavgifter och portarnas öppettider i Kruger National Park 2026/27",
+   "supports": "Arrangörens webbplats: naturvårdsavgift på R692 per internationell vuxen och dag från 1 november 2026 (tidigare R602). SANParks lägger på 1 % till en fond för lokalsamhället på bokningar av boende och aktiviteter."
+  },
+  {
+   "label": "SAnews (Sydafrikas statliga nyhetsbyrå) · Kruger National Park inför kvoter vid portarna (18 december 2025)",
+   "supports": "Kvoter för dagsbesökare. När kvoten har nåtts kommer bara förbokade besökare in. Förbokning på sanparks.org med en avgift på R59 per vuxen som inte återbetalas (jul- och nyårshelgerna 2025/26). Kvoten gäller inte övernattande gäster."
+  },
+  {
+   "label": "Southern Courier (Citizen-gruppen) · Lower Sabie Rest Camp, en diamant bland lyxiga pärlor",
+   "supports": "Lower Sabie ligger vid Sabiefloden, som rinner hela året och lockar djur året om. Enkla stugor, safaritält, bungalower och camping."
+  },
+  {
+   "label": "Capricorn Review (Citizen-gruppen) · Därför är Satara Rest Camp ett populärt safarival",
+   "supports": "Satara omges av öppna slätter och är känt för lejon och stora buffelhjordar."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Ardmore Guest Farm",
+   "supports": "Thatched Garden Facing Rondawel för R2 420 för två med frukost (ordinarie pris, onsdag 2 december 2026). Startsidan: familjedriven gård i Champagne Valley som har tagit emot gäster sedan 1996, vid foten av Champagne Castle och Cathkin Peak. Här startade Ardmore Ceramics. Stugor och rondavels med halmtak, pooler med utsikt över bergen och à la carte-restaurang. Porten vid Monk's Cowl ligger cirka 20 minuter bort med bil. Kartsidan: Ardmore Farm D275, Champagne Valley."
+  },
+  {
+   "label": "SA-Venues.com · Priser för The Cavern Drakensberg Resort and Spa",
+   "supports": "Standard Double/Twin Rooms för R4 280 för två med helpension (ordinarie pris, onsdag 2 december 2026). Startsidan: i en avskild dal i ett privat naturreservat i norra Drakensberg, intill Amfiteatern i världsarvsområdet. Rum i trädgårdarna, alla måltider och guidade vandringar. Kartsidan: District Road D119, Bergville."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Southern Sun Rosebank",
+   "supports": "Standard Room för R1 927 för två med frukost (onsdag 2 december 2026). Startsidan: 318 rum, uppvärmd pool och kostnadsfri skyttelbuss till Gautrain-stationen i Rosebank och Rosebank Mall. Kartsidan: hörnet av Tyrwhitt och Sturdee Avenues, Rosebank."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Blue Waters Hotel",
+   "supports": "Deluxe North Sea Facing King för R4 494 för två med frukost (onsdag 2 december 2026, första lediga natten), med balkong. Startsidan: stranden på andra sidan gatan, pool och Suncoast Casino 250 m bort. Kartsidan: 175 Snell Parade."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Mogodi Lodge",
+   "supports": "Double Bed Hotel Rooms för R1 450 för två med frukost (tisdag 1 december 2026). Startsidan: femtio meter från vattenfallen i Graskop Gorge, med utsikt över låglandet, pool och Mtitsi-stugor. Kartsidan: Kowyns Pass Road, Graskop."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Westlodge at Graskop",
+   "supports": "Martin Garden Room för R1 850 för två med frukost (onsdag 2 december 2026, första lediga natten). Startsidan: hus i viktoriansk stil i lugna, trädbevuxna omgivningar med fem sovrum med eget badrum. Kartsidan: 12 Hugenote Street, Graskop."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Graskop Hotel",
+   "supports": "Double Garden Room för R2 645 för två med frukost och R3 405 för två med middag och frukost (tisdag 1 december 2026). Startsidan: hotell från 1970-talet som blivit ett litet konsthotell, med 23 Artist Rooms inredda med verk av samtida sydafrikanska konstnärer och 15 Garden Suites med uteplats. Trerättersmiddag vid förbokning. Kartsidan: 3 Hoof Street."
+  },
+  {
+   "label": "South African Tourism · Graskop",
+   "supports": "Graskop grundades som ett guldgrävarläger på 1880-talet. Tall- och eukalyptusplanteringar."
+  },
+  {
+   "label": "Graskops turistwebbplats · Graskop och Graskop Gorge Lift",
+   "supports": "Hissen går 51 m ner till gångbroar i skogen. Startsidan: Graskop ligger omkring 1 400 m över havet och är känt för sina pannkaksställen."
+  },
+  {
+   "label": "South African Tourism · Lär känna Durban, Sydafrikas nöjesstad",
+   "supports": "Stenlagd strandpromenad längs Golden Mile som används tidigt på morgonen och sent på eftermiddagen. Moses Mabhida Stadium. uShaka Marine World nära hamnen."
+  },
+  {
+   "label": "Sydafrikas regering · Skolkalender",
+   "supports": "Termin 4 år 2026 slutar den 9 december för eleverna. Termin 1 år 2027 börjar den 13 januari."
+  },
+  {
+   "label": "Gautrain · Allmän information",
+   "supports": "Flygplatslinjen förbinder Sandton och Marlboro med O.R. Tambo. Pendeltåget går bland annat via Park, Rosebank, Sandton, Pretoria Central och Hatfield. Bussar och tåg går dagligen från 05:30 till 20:30."
+  },
+  {
+   "label": "Gautrain · Priser från 1 september 2026",
+   "supports": "Enkelbiljetter från O.R. Tambo: R228 till Sandton och Marlboro och R240 till Rosebank och Park."
+  },
+  {
+   "label": "Ezemvelo KZN Wildlife · Boka boende",
+   "supports": "Bokningsbara läger i Drakensberg: Thendele, Mahai och Rugged Glen (Royal Natal National Park), Didima (Cathedral Peak), Monk's Cowl, Giant's Castle, Injisuthi och Kamberg. Central bokning (+27 33) 845-1000. Sökning efter lediga platser för två vuxna och en natt: Thendele-stuga med 2 bäddar R1 360 i nedre lägret och R1 600 i övre lägret den 10 december 2026 och 9 mars 2027 (övre lägret R1 600 den 8 december 2026 och 9 februari 2027). R1 700 och R1 920 den 16 december 2026."
+  },
+  {
+   "label": "Ezemvelo KZN Wildlife · Royal Natal",
+   "supports": "Stugor med självhushåll och utsikt över Amfiteatern i Thendele. Ta med egen mat. Bergville ligger omkring 30 km bort."
+  },
+  {
+   "label": "SA-Venues.com · Priser för Premier Hotel OR Tambo",
+   "supports": "Standard Twin för R1 900 för två, utan måltider (tisdag 1 december 2026). Startsidan: 275 rum, skyttelbuss och flygplatstransfer, O.R. Tambos internationella flygplats 1,2 km bort. Kartsidan: 73 Gladiator Street, Rhodesfield."
+  },
+  {
+   "label": "Auswärtiges Amt · Südafrika: Reise- und Sicherheitshinweise",
+   "supports": "Avrådan från besök i de centrala affärsdistrikten (CBD) i Johannesburg, Pretoria, Port Elizabeth (Gqeberha) och Durban oavsett tid på dygnet. Kör inte mellan orter efter mörkrets inbrott (sidan daterad 2 december 2026)."
+  },
+  {
+   "label": "Kanadas regering · Reseråd för Sydafrika",
+   "supports": "Iaktta stor försiktighet. Var ytterst försiktig i stadskärnor och undvik dem efter mörkrets inbrott. Undvik alla onödiga resor och undvik att köra efter mörkrets inbrott. Gå inte till fots på natten. Undvik att använda Numbi Gate till Kruger."
+  },
+  {
+   "label": "Amerikanska CDC · Resenärers hälsa i Sydafrika",
+   "supports": "Receptbelagda läkemedel mot malaria rekommenderas för Kruger National Park, distriktet Ehlanzeni (Mpumalanga), Mopani och Vhembe (Limpopo) samt uMkhanyakude (KwaZulu-Natal), utan angiven säsongsbegränsning."
+  },
+  {
+   "label": "Nambu Camp · Ordinarie priser 2026 (PDF)",
+   "supports": "Lyxstuga för R5 550 per person och natt när två delar boende, från 1 januari till 31 december 2026. Helpension med alla måltider, safariturer, te och kaffe. Drycker, Nambus naturvårdsavgift på R310 per person och natt från den andra natten, Olifants Wests inträdesavgift på R120 per fordon och en naturvårdsavgift på R450 per person och inträde tillkommer."
+  },
+  {
+   "label": "The Cavern · Boendepriser och taxa",
+   "supports": "Boendet debiteras per dag och person, inklusive alla måltider, te och dagliga guidade vandringar. Prislistan för 2026 gäller till 10 december 2026. Standard Room för R2 140 per person när två delar rum, med helpension (2027: R2 260)."
+  },
+  {
+   "label": "SAnews (Sydafrikas statliga nyhetsbyrå) · Dagsbesökare i Kruger National Park påminns om kvoterna vid portarna",
+   "supports": "SANParks: kvoten för dagsbesökare gäller året runt och nås oftast under långhelger och skollov. När kvoten är nådd kommer bara förbokade dagsbesökare in. Övernattande gäster påverkas inte."
+  }
+ ],
+ "airport": {
+  "name": "O.R. Tambos internationella flygplats",
+  "onward": "Om du landar efter sista Gautrain (20:30) har Premier Hotel OR Tambo, 1,2 km från flygplatsen, en skyttelbuss. För en första natt i staden tar du Gautrain till Sandton eller Rosebank."
+ },
+ "photos": {
+  "where-to-stay-south-africa-1": {
+   "alt": "Bogserbåtar förtöjda i hamnen vid V&A Waterfront med Taffelberget i bakgrunden",
+   "caption": "Hamnen vid V&A Waterfront i Kapstaden med Taffelberget i bakgrunden"
+  },
+  "where-to-stay-south-africa-2": {
+   "alt": "Gamla ekar skuggar vitkalkade hus på Dorp Street i Stellenbosch",
+   "caption": "Ekkantade Dorp Street i Stellenbosch, där flera av stadens pensionat ligger"
+  },
+  "where-to-stay-south-africa-3": {
+   "alt": "Vingårdar på botten av Franschhoekdalen nedanför branta berg",
+   "caption": "Franschhoekdalen, omgiven av berg och vingårdar"
+  },
+  "where-to-stay-south-africa-4": {
+   "alt": "Runda stugor med halmtak i Skukuza Rest Camp i Kruger National Park",
+   "caption": "Rondavels med halmtak i Skukuza Rest Camp i Kruger National Park"
+  },
+  "where-to-stay-south-africa-5": {
+   "alt": "Båtar på den lugna Knysnalagunen nära Thesen Island",
+   "caption": "Knysnalagunen nära Thesen Island längs Garden Route"
+  },
+  "where-to-stay-south-africa-7": {
+   "alt": "Promenerande längs strandpromenaden i Sea Point vid den klippiga kusten, med flerbostadshus och Lion's Head i bakgrunden",
+   "caption": "Strandpromenaden i Sea Point, kantad av flerbostadshus nedanför Lion's Head"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-02",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

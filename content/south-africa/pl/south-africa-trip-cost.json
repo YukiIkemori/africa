@@ -1,0 +1,402 @@
+{
+ "lang": "pl",
+ "source": "south-africa-trip-cost",
+ "sourceModifiedAt": "2026-12-02",
+ "name": "Ile kosztuje dziesięć dni w RPA",
+ "province": "Republika Południowej Afryki",
+ "title": "Koszt podróży do RPA: dziesięć dni z Kapsztadu do Knysny dla dwojga",
+ "description": "Trzy pełne budżety dla dwojga w jednym pokoju na 10 dni autem przez Kapsztad, Stellenbosch i Knysnę: noclegi, posiłki, auto, paliwo, bilety, karta SIM i lot z Londynu.",
+ "searchIntent": "Ile kosztuje dziesięć dni w RPA dla dwojga? Zobacz pełne koszty w trzech wariantach cenowych na trasie przez Kapsztad, Stellenbosch i Knysnę, z lotem z Londynu.",
+ "intro": "Budżety dotyczą jednej konkretnej podróży: naszej dziesięciodniowej trasy wynajętym autem z czterema nocami w Kapsztadzie, dwiema w Stellenbosch i trzema w Knysnie, dla dwóch osób dzielących pokój. Każdy wariant obejmuje noclegi i wszystkie posiłki, samochód z paliwem i opłatami drogowymi, przewidziane w planie atrakcje i degustacje, kartę SIM dla każdej osoby oraz 10% na napiwki i drobne wydatki. Tylko lot do RPA jest osobną pozycją.",
+ "answer": "Na **dziesięć dni i dziewięć nocy** licz około **21 000 ZAR na osobę w wariancie oszczędnym, 29 400 ZAR w średnim i 49 600 ZAR w droższym**, przy dwóch osobach dzielących pokój. Para w średnim wariancie wydaje około **58 800 ZAR**. W cenie są pokoje, wszystkie posiłki i napoje, wynajęty samochód z paliwem i opłatami drogowymi, atrakcje (kolejka na Górę Stołową w obie strony przez internet kosztuje 475 ZAR, wstęp do Cape Point 595 ZAR), karta SIM dla każdej osoby i 10% na napiwki. Lot z Londynu w obie strony na początku grudnia kosztuje dodatkowo około 25 300–37 500 ZAR na osobę. Trasę znajdziesz w przewodniku [RPA w 10 dni](south-africa/south-africa-10-days).",
+ "duration": "10 dni, dziewięć nocy w hotelach",
+ "base": "Kapsztad, Stellenbosch i Knysna",
+ "season": "Ceny z początku grudnia 2026, poza szczytem od 10 grudnia do 10 stycznia",
+ "stayText": "Porównaj pokoje na trzech przystankach z budżetu w sekcji {places}.",
+ "keywords": [
+  "Koszt podróży do RPA",
+  "RPA, budżet na 10 dni",
+  "ile kosztuje podróż do RPA"
+ ],
+ "sections": [
+  {
+   "title": "Łączne koszty dziesięciu dni",
+   "paragraphs": [
+    "| Wariant | Na osobę (ZAR) | Za dwie osoby (ZAR) |\n|---|---:|---:|\n| Oszczędny | 21 000 | 42 000 |\n| Średni | 29 400 | 58 800 |\n| Droższy | 49 600 | 99 200 |",
+    "Wyliczenie dotyczy dwóch dorosłych dzielących pokój dwuosobowy przez dziewięć nocy: cztery w Kapsztadzie, dwie w Stellenbosch i trzy w Knysnie. W dniu 10 wracasz samochodem do Kapsztadu, zgodnie z planem podróży. Ceny pokoi dotyczą początku grudnia 2026 roku, a stawki za samochód obowiązują do 9 grudnia 2026 i ponownie od 11 stycznia do 15 kwietnia 2027. Kwoty pasują więc do typowej podróży latem poza Bożym Narodzeniem i Nowym Rokiem. Wszystkie ceny podano w randach południowoafrykańskich (ZAR) według stawek opublikowanych na początku grudnia 2026 przez hotel, restaurację lub organizatora w mieście, w którym płacisz. Sumy zaokrąglono do 100 ZAR na osobę.",
+    "| Za dwie osoby (ZAR) | Oszczędny | Średni | Droższy |\n|---|---:|---:|---:|\n| Pokoje · dziewięć nocy | 16 460 | 25 860 | 51 750 |\n| Jedzenie i napoje · dziesięć dni | 8 440 | 12 220 | 20 190 |\n| Transport · auto, paliwo, opłaty drogowe | 7 450 | 8 850 | 11 410 |\n| Atrakcje i degustacje | 5 290 | 5 920 | 5 960 |\n| Karty SIM | 600 | 600 | 900 |\n| 10% na napiwki i drobne wydatki | 3 820 | 5 340 | 9 020 |\n| **Razem** | **42 000** | **58 800** | **99 200** |"
+   ]
+  },
+  {
+   "title": "Pokoje: po jednym hotelu w każdym mieście i wariancie",
+   "paragraphs": [
+    "| Pokój dla dwóch osób za noc (ZAR) | Oszczędny | Średni | Droższy |\n|---|---:|---:|---:|\n| Kapsztad × 4 | 1 400 | 2 960 | 5 312 |\n| Stellenbosch × 2 | 2 100 | 2 660 | 6 700 |\n| Knysna × 3 | 2 220 | 2 900 | 5 702 |\n| Dziewięć nocy | 16 460 | 25 860 | 51 750 |",
+    "Hotele średniego wariantu są takie same jak w naszym planie. W Kapsztadzie La Grenadine Petit Hotel przy 15 Park Road w Gardens liczy 2 960 ZAR za Garden Room ze śniadaniem. W Stellenbosch 107 Dorpstraat Boutique Hotel przy 107 Dorp Street liczy 2 660 ZAR za Standard Studio ze śniadaniem. W Knysnie The Greens Guest House przy 44 Howard Street liczy 2 900 ZAR za pokój King/Twin ze śniadaniem.",
+    "W oszczędnym wariancie The Cape Colonial przy 13 Union Street w Gardens oferuje Budget Double Downstairs za 1 400 ZAR bez śniadania. De Oude Meul przy 10A Mill Street w centrum Stellenbosch kosztuje 2 100 ZAR ze śniadaniem, a The Rex Hotel przy 8 Gray Street w Knysnie 2 220 ZAR ze śniadaniem. W droższym wariancie Hotel on the Promenade przy 11 Arthur's Road w Sea Point liczy 5 312 ZAR za Deluxe Room z łóżkiem typu king size i śniadaniem. Eendracht Hotel przy 161 Dorp Street w Stellenbosch kosztuje 6 700 ZAR ze śniadaniem, a The St James of Knysna nad laguną w The Point 5 702 ZAR ze śniadaniem. Ceny są za pokój dla dwóch osób za noc na początku grudnia 2026. Tańsze opcje w Stellenbosch i Knysnie są w centrum i pokrywają się z naszym [przewodnikiem po noclegach](south-africa/where-to-stay-south-africa). De Oude Meul leży w starym centrum Stellenbosch, skąd po zmroku do restauracji jest krótki przejazd, a The Rex Hotel w centrum Knysny.",
+    "Na Boże Narodzenie i Nowy Rok część stawek rośnie. Od połowy grudnia do 10 stycznia The Greens liczy 3 600 ZAR zamiast 2 900 ZAR i wymaga co najmniej dwóch nocy. Hotel on the Promenade liczy 7 703 ZAR zamiast 5 312 ZAR. To około 24% i 45% więcej. La Grenadine utrzymuje 2 960 ZAR, ale większość nocy w tym okresie została już sprzedana."
+   ]
+  },
+  {
+   "title": "Jedzenie: lunch i kolacja w każdym mieście",
+   "paragraphs": [
+    "| Jeden posiłek lub dzień na osobę (ZAR) | Oszczędny | Średni | Droższy |\n|---|---:|---:|---:|\n| Lunch w Kapsztadzie × 4 | 110 | 165 | 280 |\n| Kolacja w Kapsztadzie × 5 | 160 | 320 | 540 |\n| Lunch w Stellenbosch × 1 | 95 | 140 | 240 |\n| Kolacja w Stellenbosch × 2 | 140 | 240 | 430 |\n| Lunch we Franschhoek × 1 | 155 | 195 | 285 |\n| Lunch w Hermanus × 1 | 124 | 155 | 255 |\n| Lunch w Knysnie × 2 | 165 | 195 | 260 |\n| Kolacja w Knysnie × 3 | 195 | 295 | 520 |\n| Lunch w Plettenberg Bay × 1 | 145 | 195 | 285 |\n| Napoje, dzień w Kapsztadzie × 4 | 90 | 170 | 260 |\n| Napoje, dzień w regionie winiarskim × 2 | 90 | 90 | 90 |\n| Napoje, dzień w Knysnie × 3 | 72 | 134 | 269 |\n| Napoje, dzień w Robberg × 1 | 72 | 147 | 242 |",
+    "Śniadanie jest w cenie we wszystkich hotelach z wyjątkiem The Cape Colonial. Wariant oszczędny dolicza więc cztery śniadania w Kapsztadzie po około 110 ZAR, według ceny zestawu śniadaniowego w Our Local przy Kloof Street (98–140 ZAR). Lunche i kolacje obliczono według tego, gdzie jesteś na trasie: Kapsztad w dniach 1–4 i kolacja na lotnisku w dniu 10, Stellenbosch w dniach 5–6 z lunchem we Franschhoek, lunch w Hermanus i trzy kolacje w Knysnie w drodze na wschód, lunch w Plettenberg Bay w dniu zwiedzania Robberg oraz lunch w drodze w dniu 10 według cen z Knysny. Kolację na lotnisku w Kapsztadzie przed wieczornym lotem do domu policzono według kapsztadzkich cen kolacji. Dziennie wychodzi około 420 ZAR na osobę w wariancie oszczędnym, 610 ZAR w średnim i 1 010 ZAR w droższym.",
+    "W Kapsztadzie tosty w Our Local kosztują 98–140 ZAR, a fish and chips 165 ZAR. Małe dania w Tannin przy Bree Street kosztują 75–185 ZAR, a ryba kob 160 ZAR. Jedno danie wystarczy na oszczędną kolację, dwa na kolację w średnim wariancie. W Pigalle przystawka kosztuje 120–160 ZAR, a ryba 390 ZAR. Podczas dnia na półwyspie danie główne na lunch w Cape Point Vineyards w Noordhoek kosztuje 255–385 ZAR. W Stellenbosch Oude Werf oferuje kanapki po 95 ZAR, burgery po 140 ZAR i dania główne do 265 ZAR, a w Post & Pepper dania kosztują 180–245 ZAR. We Franschhoek dania główne w The French Connection Bistro kosztują 155–285 ZAR.",
+    "W Hermanus The Hussar Grill ma sałatkę z kurczakiem za 124 ZAR i burgery od 155 ZAR. W The Marine Hotel dania główne kosztują 185–385 ZAR. W Knysnie Drydock w Knysna Quays podaje burgera z frytkami za 165 ZAR oraz grillowanego morszczuka z połowu na linkę z frytkami za 195 ZAR. W Knysna Oyster Company ryba z połowu na linkę kosztuje 295 ZAR, kingklip 325 ZAR, a przystawka z ostryg Rockefeller 195 ZAR. W Plettenberg Bay The Fat Fish ma gęstą zupę z golonki i małży za 145 ZAR, fish and chips w cieście piwnym za 195 ZAR i grillowanego morszczuka z kremem z kalmarów za 285 ZAR.",
+    "Na napoje licz dwie kawy na osobę dziennie, w średnim wariancie dodatkowo kieliszek wina, a w droższym kieliszek wina i kieliszek musującego Cap Classique. W Kapsztadzie Mulino przy 22 Bree Street liczy 45 ZAR za cappuccino, 80 ZAR za kieliszek domowego białego wina i 90 ZAR za kieliszek Cap Classique. W Stellenbosch cappuccino lub flat white w SCHOON przy Church Street kosztuje 45 ZAR. W dwa dni w regionie winiarskim wino jest w degustacji w Neethlingshof lub Plaisir, wliczonej w atrakcje. W Knysnie cappuccino w Oak Leaf w Belvidere kosztuje 36 ZAR. W Drydock kieliszek Leopard's Leap Sauvignon Blanc kosztuje 62 ZAR, a Pongracz Brut 135 ZAR. W dniu zwiedzania Robberg kawa jest w Knysnie, a wino do lunchu w The Fat Fish kosztuje 75 ZAR za kieliszek First Sighting Sauvignon Blanc lub 95 ZAR za Mulderbosch Brut."
+   ]
+  },
+  {
+   "title": "Transport: samochód, paliwo i opłaty drogowe",
+   "paragraphs": [
+    "W Kapsztadzie ceny Pace Car Rental przy wynajmie na co najmniej siedem dni obejmują ochronę od kolizji i kradzieży oraz 200 km dziennie. Ochrona nie obejmuje dróg szutrowych, szyb, opon ani felg. Na dziesięć dni w oszczędnym wariancie wybierasz Suzuki Swift z ręczną skrzynią za 475 ZAR dziennie (4 750 ZAR), w średnim Toyotę Starlet lub podobny automat z grupy D za 615 ZAR (6 150 ZAR), a w droższym automat Mitsubishi ASX lub Toyota Urban Cruiser za 830 ZAR (8 300 ZAR). Od 10 grudnia do 10 stycznia stawki są wyższe. Automat z grupy D kosztuje wtedy ZAR 665 za dzień.",
+    "Trasa liczy około 1 600 km drogami. Przyjmij 6 l na 100 km (7 l dla większego auta). W kalkulacji jest benzyna bezołowiowa 95. Od 2 grudnia 2026 na wybrzeżu kosztuje 25,85 ZAR za litr. Paliwo wychodzi około 2 480 ZAR albo 2 900 ZAR w droższym wariancie. Dolicz 68 ZAR za Chapman's Peak Drive i 73 ZAR za auto w każdą stronę na bramce Tsitsikamma w dniu wyjazdu do Storms River. Razem 214 ZAR opłat drogowych. Sumy dla dwóch osób to około 7 450, 8 850 i 11 410 ZAR. W dniu we Franschhoek auto zostaje przy hotelu, a obie osoby mogą degustować. Przejazd ze Stellenbosch do tramwaju winiarskiego i z powrotem, transportem Wine Tram albo przez Uber lub Bolt, kosztuje osobno. Wine Tram podaje cenę przejazdu tylko przy rezerwacji, a aplikacje tylko w chwili przejazdu."
+   ]
+  },
+  {
+   "title": "Atrakcje i degustacje",
+   "paragraphs": [
+    "| Za dwie osoby (ZAR) | Oszczędny | Średni | Droższy |\n|---|---:|---:|---:|\n| Kolejka na Górę Stołową, bilety w obie strony online | 950 | 950 | 950 |\n| Wstęp do Cape Point | 1 190 | 1 190 | 1 190 |\n| Kolej linowo-terenowa Flying Dutchman w obie strony | – | 250 | 250 |\n| Boulders (około 282 ZAR od osoby, 2026/27) | 564 | 564 | 564 |\n| Kirstenbosch | 540 | 540 | 540 |\n| Degustacja w Neethlingshof, jedna osoba | 90 | 90 | 130 |\n| Franschhoek Wine Tram | 740 | 740 | 740 |\n| Degustacja Wine Tram w Plaisir, dla dwóch osób | 210 | 210 | 210 |\n| Bilety jednodniowe do Babylonstoren | – | 380 | 380 |\n| Zezwolenia na wstęp do Robberg | 160 | 160 | 160 |\n| Opłata na ochronę przyrody w Storms River Mouth | 844 | 844 | 844 |\n| **Za dwie osoby** | **5 288** | **5 918** | **5 958** |",
+    "Każdy wariant obejmuje kupiony online bilet na kolejkę na Górę Stołową, zwykły wstęp do Cape Point, pingwiny w Boulders (około 282 ZAR za zagranicznego dorosłego w sezonie 2026/27), Kirstenbosch, Franschhoek Wine Tram z degustacją czterech win w Plaisir dla obu osób (po 105 ZAR), zezwolenie na wstęp do Robberg i opłatę SANParks na ochronę przyrody w Storms River Mouth. Według Gecko Tours ta opłata wynosi 422 ZAR za zagranicznego dorosłego w sezonie 2026/27. Degustacja w Neethlingshof w dniu 5 jest liczona tylko dla pasażera, bo kierowca nie degustuje. W średnim wariancie dochodzi kolej linowo-terenowa Flying Dutchman do starej latarni w Cape Point i jednodniowy bilet do ogrodu Babylonstoren za 190 ZAR. Ogród leży na tej samej pomarańczowej linii tramwaju co Plaisir. Droższy wariant obejmuje te same dwie atrakcje i degustację Short Story w Neethlingshof za 130 ZAR.",
+    "Jeśli w dniu 4 zamienisz Kirstenbosch na Robben Island, dolicz 330 ZAR na osobę. Dorośli z zagranicy płacą 600 ZAR za prom i zwiedzanie więzienia. Promy odpływają z Nelson Mandela Gateway o 09.00, 11.00, 13.00 i 15.00, jeśli pozwala pogoda. Zarezerwuj na stronie Robben Island Museum, gdy tylko ustalisz daty."
+   ]
+  },
+  {
+   "title": "Karta SIM i 10% na dodatkowe wydatki",
+   "paragraphs": [
+    "Pakiet Travel Bundle Vodacomu dla odwiedzających jest dostępny w jego punktach na lotniskach: 299 ZAR za 3 GB lub 449 ZAR za 5 GB, ważny przez 30 dni. W wariancie oszczędnym i średnim przyjmujemy po 3 GB na osobę (600 ZAR za dwie), w droższym po 5 GB (900 ZAR).",
+    "Dodatkowe 10% ponad pozostałe wydatki to napiwki dla kelnerów i osób pilnujących samochodów, parkowanie, przejazd na kolację i z powrotem w Stellenbosch oraz przekąski i lody po drodze. To dla dwóch osób około 3 820 ZAR w wariancie oszczędnym, 5 340 ZAR w średnim i 9 020 ZAR w droższym."
+   ]
+  },
+  {
+   "title": "Zakończenie trasy na lotnisku George",
+   "paragraphs": [
+    "Kończąc na lotnisku George, 71 km od Knysny, oszczędzasz około 400 km jazdy w dniu 10, czyli około 620 ZAR na paliwie. Dochodzą dwie pozycje poza budżetem: opłata Pace za wynajem w jedną stronę i zwrot auta w George, podawana przy rezerwacji, oraz krajowy lot z George do Kapsztadu lub Johannesburga na połączenie do domu. Sumy powyżej, tak jak plan podróży, zakładają powrót samochodem. Wybierz George tylko wtedy, gdy lot krajowy pasuje do połączenia powrotnego."
+   ]
+  },
+  {
+   "title": "Przedłużenie podróży o Krugera",
+   "paragraphs": [
+    "Do Parku Narodowego Krugera trzeba dolecieć, więc wydatki dochodzą do podanych sum. Airlink lata z Kapsztadu na lotnisko Skukuza w parku. Ogłaszane ceny z Kapsztadu zaczynają się od 3 216 ZAR za osobę, tu policzonych w każdą stronę. Opłata na ochronę przyrody wynosi około 692 ZAR od zagranicznego dorosłego za każdy dzień w parku. Trzy noce oznaczają cztery dni w parku:",
+    "| Trzy noce w Krugerze za dwie osoby (ZAR) | Obóz Skukuza | Kruger Shalati Bridge House |\n|---|---:|---:|\n| Airlink Kapsztad–Skukuza w obie strony, od | 12 860 | 12 860 |\n| Opłata na ochronę przyrody, cztery dni | 5 536 | 5 536 |\n| Trzy noce z opłatą 1% na rzecz lokalnej społeczności | 6 730 | 53 000 |\n| **Razem, od** | **25 130** | **71 400** |",
+    "W Skukuza Rest Camp bungalow z własną kuchnią kosztuje około 2 220 ZAR za noc za cały obiekt. To stawka orientacyjna pośrednika rezerwacji Siyabona Africa. Posiłki, przejazdy z przewodnikiem i samochód do jazdy po parku są dodatkowe. Bridge House w Kruger Shalati nad Sabie w Skukuzie kosztuje 8 745 ZAR za dorosłego za noc przy dwóch osobach w pokoju i pobycie od trzech nocy do 15 grudnia 2026. Cena obejmuje wszystkie posiłki, napoje podawane przez obiekt, dwa safari dziennie i transfer lotniskowy. [Plan na 14 dni](south-africa/south-africa-14-days) dodaje cztery noce w Krugerze po pobycie w regionie Przylądka, a [przewodnik po Krugerze](south-africa/kruger-national-park) porównuje obozy, przejazdy z przewodnikiem i prywatne obiekty. W Krugerze występuje malaria. Brytyjskie NaTHNaC zaleca tabletki od września do maja, a amerykańskie CDC przez cały rok."
+   ]
+  },
+  {
+   "title": "Jeden dzień w średnim wariancie: Półwysep Przylądkowy",
+   "paragraphs": [
+    "| Dzień 3 dla dwóch osób, średni wariant (ZAR) | |\n|---|---:|\n| Pokój w La Grenadine ze śniadaniem | 2 960 |\n| Lunch i kolacja w cenach z Kapsztadu | 970 |\n| Dwie kawy i kieliszek wina na osobę | 340 |\n| Wynajem auta na dzień | 615 |\n| Paliwo na pętlę 140 km | 220 |\n| Opłata na Chapman's Peak | 68 |\n| Wstęp do Cape Point i kolej linowo-terenowa | 1 440 |\n| Boulders (około) | 564 |\n| 10% na napiwki i dodatkowe koszty | 718 |\n| **Razem za dzień** | **około 7 900** |",
+    "Dzień na półwyspie jest najdroższy, bo obejmuje trzy płatne atrakcje. To około 7 900 ZAR za dwie osoby wobec średniej 5 880 ZAR dziennie w średnim wariancie. Lunch i kolacja to posiłki w średnim wariancie w Kapsztadzie podane wyżej (165 i 320 ZAR na osobę), do tego napoje w Mulino. Paliwo policzono na pętli około 140 km przy spalaniu 6 l na 100 km i cenie 25,85 ZAR za litr. Dni w Stellenbosch i Knysnie z jedną degustacją lub spacerem wypadają dużo poniżej średniej."
+   ]
+  },
+  {
+   "title": "Lot z Londynu i kwota w euro",
+   "paragraphs": [
+    "Kalendarz cen Virgin Atlantic pokazuje loty w klasie ekonomicznej w obie strony między Londynem Heathrow a Kapsztadem za 1 117–1 658 GBP z wylotem między 2 a 9 grudnia 2026, czyli w terminach przyjętych dla pokoi. To około 25 300–37 500 ZAR na osobę po kursach Europejskiego Banku Centralnego z 1 grudnia 2026 (18,9137 ZAR i 0,83543 GBP za euro). Od stycznia do marca najniższe ceny miesięczne przewoźnika spadają do 770–812 GBP.",
+    "Z lotem na początku grudnia dziesięć dni kosztuje około 46 300–58 500 ZAR na osobę w wariancie oszczędnym, 54 700–66 900 ZAR w średnim i 74 900–87 100 ZAR w droższym. Średni wariant na miejscu, 29 400 ZAR na osobę, to około 1 550 EUR lub 1 300 GBP."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Ile kosztuje dziesięć dni w RPA?",
+   "a": "Około 21 000 ZAR na osobę w oszczędnym wariancie, 29 400 ZAR w średnim i 49 600 ZAR w droższym, jeśli dwie osoby dzielą pokój. Cena obejmuje pokoje, wszystkie posiłki, samochód z paliwem i opłatami drogowymi, atrakcje, opłaty parkowe, kartę SIM i 10% na napiwki. Lot do RPA nie jest wliczony."
+  },
+  {
+   "q": "Ile nocy obejmuje suma?",
+   "a": "Dziewięć: cztery w Kapsztadzie, dwie w Stellenbosch i trzy w Knysnie. W dniu 10 jedziesz z powrotem do Kapsztadu."
+  },
+  {
+   "q": "Ile kosztuje dodatkowo lot?",
+   "a": "Lot Virgin Atlantic w klasie ekonomicznej w obie strony między Londynem Heathrow a Kapsztadem kosztuje 1 117–1 658 GBP na osobę przy wylocie między 2 a 9 grudnia 2026, czyli około 25 300–37 500 ZAR. Od stycznia do marca najniższe ceny miesięczne to 770–812 GBP."
+  },
+  {
+   "q": "Czy budżet uwzględnia powrót samochodem do Kapsztadu?",
+   "a": "Tak. Sumy obejmują dziesięć dni wynajmu, paliwo na około 1 600 km i opłaty drogowe. Trasa kończy się w dniu 10 po przejechaniu 473 km z Knysny na lotnisko w Kapsztadzie, zgodnie z planem. Lot do RPA jest osobną pozycją."
+  },
+  {
+   "q": "Ile kosztuje przedłużenie podróży o Krugera?",
+   "a": "Trzy noce w Krugerze, loty Airlink z Kapsztadu i cztery dni opłat na ochronę przyrody kosztują dla dwóch osób około 25 130 ZAR z bungalowem z własną kuchnią w Skukuza Rest Camp, przed doliczeniem posiłków i safari, albo około 71 400 ZAR w Bridge House w Kruger Shalati z posiłkami, napojami i dwoma safari dziennie. Obie kwoty dochodzą do budżetu na dziesięć dni."
+  },
+  {
+   "q": "Ile to w euro?",
+   "a": "Średni wariant na miejscu kosztuje 29 400 ZAR na osobę, czyli około 1 550 EUR po kursie Europejskiego Banku Centralnego z 1 grudnia 2026."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Kapsztad",
+   "note": "Cztery noce pod Górą Stołową w Gardens lub, w droższym wariancie, przy promenadzie w Sea Point. Pierwszy przystanek na trasie."
+  },
+  {
+   "name": "Stellenbosch",
+   "note": "Dwie noce na starym mieście, z dniem we Franschhoek pomiędzy."
+  },
+  {
+   "name": "Knysna",
+   "note": "Trzy noce nad laguną przed powrotem w dniu 10."
+  }
+ ],
+ "sources": [
+  {
+   "label": "SA-Venues.com, The Cape Colonial: ceny",
+   "supports": "Budget Double Downstairs 1 400 ZAR za noc dla dwóch osób, sam pokój, początek grudnia 2026. 13 Union Street, Gardens."
+  },
+  {
+   "label": "SA-Venues.com, La Grenadine Petit Hotel: ceny",
+   "supports": "Garden Room dla dwóch osób ze śniadaniem na początku grudnia 2026. Na kilka wolnych nocy od połowy grudnia do stycznia ta sama cena 2 960 ZAR. Adres: 15 Park Road, Gardens."
+  },
+  {
+   "label": "SA-Venues.com, Hotel on the Promenade: ceny",
+   "supports": "Deluxe Room (łóżko king size) 5 312 ZAR za noc dla dwóch osób ze śniadaniem w dniach 1–7 grudnia 2026 i 7 703 ZAR za noc od 17 grudnia 2026 do 10 stycznia 2027. 11 Arthur's Road, Sea Point."
+  },
+  {
+   "label": "SA-Venues.com, De Oude Meul: ceny",
+   "supports": "Twin lub Double Room 2 100 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026. 10A Mill Street, Stellenbosch."
+  },
+  {
+   "label": "SA-Venues.com, 107 Dorpstraat Boutique Hotel: ceny",
+   "supports": "Standard Studio 2 660 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026. Adres: 107 Dorp Street."
+  },
+  {
+   "label": "SA-Venues.com, Eendracht Hotel: ceny",
+   "supports": "Northern Double Room at Pool 6 700 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026. 161 Dorp Street, Stellenbosch."
+  },
+  {
+   "label": "SA-Venues.com, The Rex Hotel: ceny",
+   "supports": "Standard Double Room 2 220 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026. 8 Gray Street, Knysna."
+  },
+  {
+   "label": "SA-Venues.com, The Greens Guest House: ceny",
+   "supports": "King/Twin Room 2 900 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026 oraz 3 600 ZAR za noc przy minimum dwóch nocach od 15 grudnia 2026 do 10 stycznia 2027. Adres: 44 Howard Street, Knysna."
+  },
+  {
+   "label": "SA-Venues.com, The St James of Knysna: ceny",
+   "supports": "Standard Double Garden Facing 5 702 ZAR za noc dla dwóch osób ze śniadaniem na początku grudnia 2026. The Point, Knysna."
+  },
+  {
+   "label": "Our Local, Kloof Street, Kapsztad: menu w Dineplan",
+   "supports": "Śniadania 98–140 ZAR, tosty 98–140 ZAR i fish and chips 165 ZAR."
+  },
+  {
+   "label": "Tannin, Bree Street, Kapsztad: menu w Dineplan",
+   "supports": "Dania 75–185 ZAR, ryba kob 160 ZAR."
+  },
+  {
+   "label": "Pigalle, Kapsztad: menu w Dineplan",
+   "supports": "Przystawki 120–160 ZAR, ryba 390 ZAR."
+  },
+  {
+   "label": "Cape Point Vineyards, Noordhoek: menu w Dineplan",
+   "supports": "Dania główne 255–385 ZAR."
+  },
+  {
+   "label": "Oude Werf, Stellenbosch: menu w Dineplan",
+   "supports": "Kanapki 95 ZAR, burgery 140 ZAR, dania główne do 265 ZAR."
+  },
+  {
+   "label": "Post & Pepper, Stellenbosch: menu w Dineplan",
+   "supports": "Dania 180–245 ZAR."
+  },
+  {
+   "label": "The French Connection Bistro, Franschhoek: menu w Dineplan",
+   "supports": "Dania główne 155–285 ZAR."
+  },
+  {
+   "label": "Hussar Grill, Hermanus: menu w Dineplan",
+   "supports": "Sałatka z kurczakiem 124 ZAR, burgery od 155 ZAR."
+  },
+  {
+   "label": "The Marine Hotel, Hermanus: menu w Dineplan",
+   "supports": "Dania główne 185–385 ZAR."
+  },
+  {
+   "label": "Drydock, Knysna: menu lunchowe i kolacyjne, listopad 2026",
+   "supports": "Burger Drydock z frytkami 165 ZAR. Świeży morszczuk z połowu na linkę, grillowany i podawany z frytkami, 195 ZAR. Shop 1, Knysna Quays, Waterfront Drive (drydock.co.za)."
+  },
+  {
+   "label": "Knysna Oyster Company, Knysna: menu w Dineplan",
+   "supports": "Ryba z połowu na linkę 295 ZAR, kingklip 325 ZAR, ostrygi Rockefeller 195 ZAR i kalmary 260 ZAR."
+  },
+  {
+   "label": "The Fat Fish, Plettenberg Bay: menu Plett, zima 2026",
+   "supports": "Gęsta zupa z golonki i małży 145 ZAR, fish and chips w cieście piwnym 195 ZAR, grillowany morszczuk z kremem z kalmarów 285 ZAR."
+  },
+  {
+   "label": "Mulino, 22 Bree Street, Kapsztad: menu",
+   "supports": "Cappuccino 45 ZAR. Na kieliszki: domowe białe (Springfield Life from Stone) 80 ZAR, domowe czerwone 85 ZAR, Springfield Garuzis Cap Classique 90 ZAR."
+  },
+  {
+   "label": "SCHOON, Church Street Café, Stellenbosch: menu letnie 2026",
+   "supports": "Flat white lub cappuccino 45 ZAR. Link do menu kawiarni przy 4 Church Street, Stellenbosch (schoon.co.za)."
+  },
+  {
+   "label": "Oak Leaf, Knysna: kawiarnia",
+   "supports": "Cappuccino 36 ZAR (duże 42 ZAR). Belvidere Estate, Knysna."
+  },
+  {
+   "label": "Drydock, Knysna: wina i napoje, listopad 2026",
+   "supports": "Na kieliszki: Leopard's Leap Sauvignon Blanc 62 ZAR, Pongracz Brut 135 ZAR."
+  },
+  {
+   "label": "The Fat Fish, Plettenberg Bay: karta win (grudzień 2024)",
+   "supports": "Kieliszek First Sighting Sauvignon Blanc 75 ZAR, Mulderbosch Brut 95 ZAR."
+  },
+  {
+   "label": "Pace Car Rental, ceny wynajmu w Kapsztadzie",
+   "supports": "Stawki dzienne i przy wynajmie na co najmniej 7 dni dla grup B, D i N od 17 listopada do 9 grudnia 2026 i od 11 stycznia 2027 do 15 kwietnia tego samego roku. Wyższe stawki od 10 grudnia do 10 stycznia. Super Cover, ochrona od kradzieży i 200 km dziennie w cenie. Opłata za dodatkowy kilometr i kaucje. Ubezpieczenie nie obejmuje dróg szutrowych, szyb, opon ani felg."
+  },
+  {
+   "label": "Pace Car Rental, wynajem w jedną stronę",
+   "supports": "Wynajem z oddaniem auta w innym oddziale, m.in. na lotnisku w Kapsztadzie lub w George. Opłata za wynajem w jedną stronę jest podawana przy rezerwacji."
+  },
+  {
+   "label": "Department of Mineral and Petroleum Resources (gov.za), zmiana cen paliwa od 2 grudnia 2026",
+   "supports": "Komunikat z 1 grudnia 2026: benzyna 93 i 95 tanieje o 352 centy za litr od 2 grudnia 2026. Według listopadowych cen benzyna bezołowiowa 95 kosztowała na wybrzeżu 2 937 centów za litr. Nowa cena detaliczna na wybrzeżu to 25,85 ZAR za litr benzyny bezołowiowej 95."
+  },
+  {
+   "label": "Chapman's Peak Drive, standardowe opłaty drogowe",
+   "supports": "Lekki pojazd 68 ZAR za przejazd."
+  },
+  {
+   "label": "SANRAL, opłaty drogowe od 1 marca 2026",
+   "supports": "Punkt poboru opłat Tsitsikamma (N2), lekki pojazd klasy 1 za 73,00 R od 1 marca 2026."
+  },
+  {
+   "label": "OpenStreetMap, odległości drogowe (trasy OSRM na danych OSM)",
+   "supports": "Trasy OSRM na danych OpenStreetMap: około 1 533 km w całej dziesięciodniowej trasie. Knysna–Cape Town International 473 km (5 godz. 43 min). Knysna–lotnisko George 71 km (1 godz. 08 min). Pętla na półwyspie 142 km (2 godz. 42 min)."
+  },
+  {
+   "label": "Table Mountain Aerial Cableway, ceny biletów",
+   "supports": "Bilet dla dorosłego w obie strony 475 ZAR przez internet lub 530 ZAR w kasie, w jedną stronę 300 ZAR przez internet. Ważne od 1 lipca 2026 do 30 czerwca 2027."
+  },
+  {
+   "label": "Cape Point Partnership, Cape Point",
+   "supports": "Za wstęp przez bramę na Przylądku Dobrej Nadziei odpowiada SANParks. Standardowy wstęp dla dorosłego 595 ZAR. Kolej Flying Dutchman dla dorosłego w obie strony 125 ZAR. Wyjedź najpóźniej o zachodzie słońca."
+  },
+  {
+   "label": "The Rio Times (doniesienie prasowe), opłaty w Krugerze i Cape Point od 1 listopada 2026",
+   "supports": "Doniesienie o cenniku SANParks na sezon 2026/27: Boulders 282 ZAR, Kruger 692 ZAR od zagranicznego dorosłego dziennie od 1 listopada 2026."
+  },
+  {
+   "label": "SANBI, informacje dla odwiedzających Kirstenbosch",
+   "supports": "Wstęp dla zagranicznego dorosłego 270 ZAR. Otwarte 08.00–19.00 od września do marca i 08.00–18.00 od kwietnia do sierpnia. Bilety online."
+  },
+  {
+   "label": "Neethlingshof, atrakcje",
+   "supports": "Degustacja pięciu win Estate Range 90 ZAR, degustacja Short Story 130 ZAR. Sala degustacyjna otwarta od poniedziałku do piątku 09.00–17.00, w weekendy 10.00–16.00."
+  },
+  {
+   "label": "Franschhoek Wine Tram",
+   "supports": "Bilet z możliwością wsiadania i wysiadania na różnych przystankach 370 ZAR za osobę. Degustacje w winnicach płatne osobno."
+  },
+  {
+   "label": "Plaisir Tasting Room: menu w Dineplan",
+   "supports": "Degustacja czterech win z winnicy we Franschhoek Wine Tram 105 R (menu zaktualizowane przez lokal 13 października 2026)."
+  },
+  {
+   "label": "CapeNature, Robberg Nature Reserve",
+   "supports": "Pętle Gap, Witsand i Point o długości 2,1, 5,5 i 9,2 km. Kolonia fok."
+  },
+  {
+   "label": "Vodacom, warunki Travel Bundle",
+   "supports": "Pakiet Travel Bundle dla odwiedzających w punktach Vodacomu na lotniskach: 299 ZAR za 3 GB, 449 ZAR za 5 GB, ważny przez 30 dni."
+  },
+  {
+   "label": "Virgin Atlantic, loty z Londynu do Kapsztadu",
+   "supports": "Loty w obie strony w klasie ekonomicznej Londyn Heathrow–Kapsztad od GBP 951 (grudzień 2026). W tej samej walucie od 810 (styczeń 2027), 770 (luty) i 812 (marzec). Kalendarz cen dla wylotów 2–9 grudnia 2026 od GBP 1 117 do 1 658."
+  },
+  {
+   "label": "Europejski Bank Centralny, kurs referencyjny randa",
+   "supports": "18,9137 ZAR za euro 1 grudnia 2026."
+  },
+  {
+   "label": "Europejski Bank Centralny, kurs referencyjny funta",
+   "supports": "0,83543 GBP za euro 1 grudnia 2026."
+  },
+  {
+   "label": "Babylonstoren, informacje dla odwiedzających",
+   "supports": "Bilet jednodniowy 190 R za dorosłego, kupowany w kasie tego samego dnia. Osoby poniżej 18 lat wchodzą bezpłatnie z płacącym dorosłym."
+  },
+  {
+   "label": "Franschhoek Wine Tram, linie z możliwością wsiadania i wysiadania na różnych przystankach",
+   "supports": "Plaisir i Babylonstoren to przystanki linii pomarańczowej. Linie startują z terminalu we Franschhoek lub Groot Drakenstein."
+  },
+  {
+   "label": "Cape Town ETC, ceny biletów na Robben Island (12 września 2026)",
+   "supports": "Doniesienie o aktualnych stawkach Robben Island Museum: zagraniczni dorośli 600 R, dzieci poniżej 18 lat 310 R, dorośli z RPA 400 R. Odjazdy o 09.00, 11.00, 13.00 i 15.00 w zależności od pogody. Wycieczka z Nelson Mandela Gateway trwa około 3,5 godziny."
+  },
+  {
+   "label": "Franschhoek Wine Tram, najczęstsze pytania",
+   "supports": "Terminale i bezpłatny parking. Po wycieczce autobusy odwożą na Franschhoek Terminal."
+  },
+  {
+   "label": "Gecko Tours (organizator wycieczek w Plettenberg Bay), opłata za wstęp do Parku Narodowego Tsitsikamma (23 października 2026)",
+   "supports": "Informacja o dziennych opłatach SANParks na ochronę przyrody w sezonie 2026/27 od 1 listopada 2026: Storms River Mouth 422 R od dorosłego z innych krajów, 85 R od dorosłego z RPA i 179 R od dorosłego z kraju SADC. W obozie nie ma bankomatu, weź kartę."
+  },
+  {
+   "label": "Cape Times (IOL), dzieci z RPA w wieku do 15 lat włącznie mogą zwiedzać Robben Island bezpłatnie, 13 października 2026",
+   "supports": "Rezerwacje online na www.robben-island.org.za. Codzienne godziny zwiedzania."
+  },
+  {
+   "label": "Airlink, lotnisko Skukuza",
+   "supports": "Loty do Skukuzy od 2 114 ZAR z Johannesburga i od 3 216 ZAR z Kapsztadu (ceny początkowe oznaczono gwiazdką)."
+  },
+  {
+   "label": "Siyabona Africa (pośrednik rezerwacji), ceny Skukuza Rest Camp",
+   "supports": "Od 1 listopada 2026 do 31 października 2027, z własną kuchnią, za obiekt: namiot safari od 1 008 R i bungalow od 2 220 R. Ceny są tylko orientacyjne i mogą się zmienić."
+  },
+  {
+   "label": "Kruger Shalati, zakwaterowanie i ceny Bridge House",
+   "supports": "Apartamenty Bridge House obok mostu nad rzeką Sabie. Stawka dla gości zagranicznych przy dłuższym pobycie (co najmniej 3 noce) od 1 listopada do 15 grudnia 2026 wynosi 8 745 R od dorosłego za noc przy dwóch osobach w pokoju. W cenie wszystkie posiłki, wina podawane przez obiekt, lokalne alkohole i piwa, dwa safari dziennie i transfer lotniskowy przy Skukuza Airport. Poza ceną opłata 1% na rzecz lokalnej społeczności i wstęp do Krugera."
+  },
+  {
+   "label": "Kurt Safari, opłaty za wstęp i godziny otwarcia bram Krugera 2026/27",
+   "supports": "Opłata na ochronę przyrody od 1 listopada 2026 wynosi 692 R od zagranicznego dorosłego za dzień. SANParks dolicza 1% na fundusz lokalnych społeczności do rezerwacji noclegów i atrakcji."
+  },
+  {
+   "label": "CapeNature, opłaty w Robberg Nature Reserve",
+   "supports": "Wizyta jednodniowa 80 R od dorosłego i 60 R od dziecka (stawki na 2026)."
+  },
+  {
+   "label": "Bolt, lotnisko w Kapsztadzie (CPT)",
+   "supports": "Ceny zależą od natężenia ruchu i innych czynników. Aplikacja pokazuje koszt przed przejazdem."
+  },
+  {
+   "label": "NaTHNaC TravelHealthPro, RPA",
+   "supports": "Obszary i pory roku z ryzykiem malarii: tabletki (atowakwon/proguanil, doksycyklina lub meflochina) od września do maja na nisko położonych terenach Mpumalanga i Limpopo przy granicach z Mozambikiem, Eswatini i Zimbabwe, w tym w Krugerze. Na tych terenach od czerwca do sierpnia ryzyko jest bardzo niskie. Niskie ryzyko na krańcach północno-wschodnich KwaZulu-Natal i na wskazanych terenach Mpumalanga i Limpopo. Gdzie indziej brak ryzyka. Zalecenia na wypadek gorączki. Szczepienia zalecane większości podróżnych (WZW A, tężec, dur brzuszny) i niektórym (WZW B, wścieklizna, cholera). Wścieklizna u zwierząt domowych. Gorączka afrykańska po ukąszeniu kleszcza należy do chorób odkleszczowych południowej Afryki. Ochrona przed słońcem. Wizyta u specjalisty najlepiej cztery do sześciu tygodni przed podróżą. Terminy rozpoczęcia i zakończenia profilaktyki: atowakwon/proguanil 1–2 dni przed i 7 dni po, doksycyklina 1–2 dni przed i 4 tygodnie po, meflochina 2–3 tygodnie przed i 4 tygodnie po."
+  },
+  {
+   "label": "Amerykańskie CDC, zdrowie podróżnych w RPA",
+   "supports": "Profilaktyczne leki na receptę przeciw malarii zalecane w Parku Narodowym Krugera, dystrykcie uMkhanyakude (KwaZulu-Natal), dystryktach Mopani i Vhembe (Limpopo) i dystrykcie Ehlanzeni (Mpumalanga), bez wskazanego ograniczenia sezonowego. W King Cetshwayo i Zululand (KwaZulu-Natal) oraz w Capricorn, Greater Sekhukhune i Waterberg (Limpopo) zaleca się wyłącznie ochronę przed ukąszeniami."
+  }
+ ],
+ "airport": {
+  "name": "Międzynarodowe lotnisko w Kapsztadzie"
+ },
+ "photos": {
+  "south-africa-trip-cost-4": {
+   "alt": "Drewniana kładka z poręczami schodzi między piaskowcowymi skałami do morza w Robberg",
+   "caption": "Kładka na brzeg w Robberg Nature Reserve, 75 ZAR od dorosłego"
+  },
+  "south-africa-trip-cost-2": {
+   "alt": "Zielony tramwaj o otwartych bokach na pojedynczym torze wśród winnic i gór pod Franschhoek",
+   "caption": "Franschhoek Wine Tram, 370 ZAR od osoby na dzień z dowolnym wsiadaniem i wysiadaniem na przystankach"
+  },
+  "south-africa-trip-cost-3": {
+   "alt": "Zielono-biały wagon kolejki na torze wśród roślinności fynbos w Cape Point",
+   "caption": "Kolej linowo-terenowa Flying Dutchman w Cape Point, 125 ZAR w obie strony"
+  },
+  "south-africa-trip-cost-1": {
+   "alt": "Prosta aleja wysokich sosen prowadzi do winnicy Neethlingshof pod Stellenbosch",
+   "caption": "Aleja sosnowa w Neethlingshof, gdzie degustacja pięciu win kosztuje 90 ZAR"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-02",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

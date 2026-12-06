@@ -1,0 +1,53 @@
+{
+ "title": "Przewodniki po Kenii: Maasai Mara, Amboseli, Nairobi i wybrzeże",
+ "description": "Zaplanuj safari w Maasai Mara, Amboseli lub Laikipii, dodaj Diani albo Watamu na wybrzeżu i sprawdź eTA, opłaty parkowe, koszty i sezony.",
+ "heading": "Kenia",
+ "intro": "Pierwsza podróż po Kenii zwykle zaczyna się w Nairobi i prowadzi na trawiaste równiny Maasai Mara, gdzie dzień zaczynasz od safari przed wschodem słońca. Amboseli to słonie u stóp Kilimandżaro, a Laikipia i Samburu to suchsza północ. Krótki lot na wschód przeniesie cię z sawanny nad Ocean Indyjski w Diani lub Watamu. Najpierw wybierz parki, a potem dopasuj do nich sezon, loty i noclegi.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Stolica i punkt wypadowy: park narodowy na skraju miasta, sierociniec dla słoni, Giraffe Centre i lotnisko Wilson obsługujące loty na safari."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara i Wielki Rów Wschodni",
+   "intro": "Otwarte równiny i prywatne rezerwaty Maasai Mara oraz słodkowodne jezioro Naivasha i piesze trasy przez wąwóz Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Bagna, pyliste równiny i wielkie stada słoni u stóp Kilimandżaro, blisko granicy z Tanzanią."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta i Samburu",
+   "intro": "Rezerwaty przyrody na płaskowyżu Laikipia u stóp góry Kenia i suche rezerwaty na północy nad rzeką Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "Wybrzeże",
+   "intro": "Białe plaże, rafy koralowe i kuchnia suahili w Diani na południe od Mombasy i w Watamu na południe od Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Miejsca",
+   "title": "Które parki i plaże połączyć?",
+   "description": "Wybierz między Marą, Amboseli, Laikipią i Samburu i zdecyduj, czy na koniec spędzisz kilka nocy na wybrzeżu."
+  },
+  {
+   "slug": "planning",
+   "name": "Zaplanuj podróż",
+   "title": "Zanim zarezerwujesz podróż",
+   "description": "Sprawdź eTA, opłaty parkowe, pory deszczowe, dojazdy i koszty safari oraz wypoczynku na plaży dla dwojga."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Trasy",
+   "title": "Śledź trasę noc po nocy",
+   "description": "Siedem dni na safari z Nairobi albo dziesięć z trzema nocami przy plaży w Diani."
+  }
+ ]
+}

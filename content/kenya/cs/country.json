@@ -1,0 +1,53 @@
+{
+ "title": "Průvodci Keňou: Maasai Mara, Amboseli, Nairobi a pobřeží",
+ "description": "Naplánujte safari v Maasai Maře, Amboseli či Laikipii. Přidejte Diani nebo Watamu na pobřeží a zjistěte, jak je to s eTA, vstupným, náklady a sezónami.",
+ "heading": "Keňa",
+ "intro": "První cesta do Keni zpravidla začíná v Nairobi a pokračuje na travnaté pláně Maasai Mary, kde den odstartuje vyjížďka za zvěří ještě před východem slunce. Amboseli přidá slony pod Kilimandžárem, Laikipia a Samburu sušší sever. Po krátkém letu na východ vyměníte savanu za Indický oceán v Diani nebo Watamu. Nejdřív vyberte parky a podle nich naplánujte sezonu, lety a noclehy.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Hlavní město a vstupní brána: národní park na okraji města, sloní sirotčinec, Giraffe Centre a letiště Wilson, odkud se létá na safari."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara a Velká příkopová propadlina",
+   "intro": "Otevřené pláně a soukromé rezervace Maasai Mary, sladkovodní jezero Naivasha a pěší trasy soutěskou Hell’s Gate."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Mokřady, prašné pláně a velká stáda slonů pod Kilimandžárem, kousek od hranic s Tanzanií."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta a Samburu",
+   "intro": "Rezervace na náhorní plošině Laikipia pod horou Keňa a suché rezervace na severu podél řeky Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "Pobřeží",
+   "intro": "Bílé písečné pláže, korálové útesy a svahilská kuchyně v Diani jižně od Mombasy a ve Watamu jižně od Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinace",
+   "title": "Které parky a pláže spojit?",
+   "description": "Vyberte si mezi Marou, Amboseli, Laikipií a Samburu a rozhodněte se, zda cestu zakončíte několika nocemi na pobřeží."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Než si cestu zarezervujete",
+   "description": "Zjistěte, jak je to s eTA, vstupným, dešti a dopravou a kolik stojí safari s pobytem u moře pro dva."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Sledujte trasu noc po noci",
+   "description": "Sedm dní na safari z Nairobi nebo deset dní se třemi nocemi na pláži v Diani."
+  }
+ ]
+}

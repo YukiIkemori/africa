@@ -1,0 +1,53 @@
+{
+ "title": "Kenia-Reiseführer: Maasai Mara, Amboseli, Nairobi und die Küste",
+ "description": "Planen Sie Ihre Safari in der Maasai Mara, in Amboseli oder Laikipia und Strandtage in Diani oder Watamu. Infos zu eTA, Parkgebühren, Kosten und Reisezeiten.",
+ "heading": "Kenia",
+ "intro": "Die erste Kenia-Reise beginnt meist in Nairobi und führt in die Graslandschaft der Maasai Mara. Dort geht es schon vor Sonnenaufgang auf Pirschfahrt. In Amboseli ziehen Elefanten vor der Kulisse des Kilimandscharo vorbei, Laikipia und Samburu führen in den trockeneren Norden. Ein kurzer Flug nach Osten bringt Sie aus der Savanne an den Indischen Ozean, nach Diani oder Watamu. Wählen Sie zuerst die Parks aus und stimmen Sie dann Reisezeit, Flüge und Übernachtungen darauf ab.",
+ "regions": [
+  {
+   "slug": "nairobi",
+   "name": "Nairobi",
+   "intro": "Die Hauptstadt ist der Ausgangspunkt der Reise. Am Stadtrand liegen ein Nationalpark, das Elefantenwaisenhaus und das Giraffe Centre. Die Safariflüge starten am Flughafen Wilson."
+  },
+  {
+   "slug": "rift-valley",
+   "name": "Maasai Mara und Ostafrikanischer Graben",
+   "intro": "In der Maasai Mara erwarten Sie offene Ebenen und private Schutzgebiete. Bei Naivasha und Hell’s Gate können Sie einen Süßwassersee und Wanderungen durch die Schlucht einplanen."
+  },
+  {
+   "slug": "south",
+   "name": "Amboseli",
+   "intro": "Sümpfe, staubige Ebenen und große Elefantenherden am Fuß des Kilimandscharo, nahe der Grenze zu Tansania."
+  },
+  {
+   "slug": "central",
+   "name": "Laikipia, Ol Pejeta und Samburu",
+   "intro": "Auf dem Laikipia-Plateau unterhalb des Mount Kenya liegen private Schutzgebiete. Weiter nördlich erstrecken sich die trockenen Reservate am Ewaso Ng’iro."
+  },
+  {
+   "slug": "coast",
+   "name": "Die Küste",
+   "intro": "Weiße Sandstrände, Korallenriffe und Swahili-Küche finden Sie in Diani südlich von Mombasa und in Watamu südlich von Malindi."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Reiseziele",
+   "title": "Welche Parks und Strände sich verbinden lassen",
+   "description": "Wählen Sie zwischen Maasai Mara, Amboseli, Laikipia und Samburu und entscheiden Sie, ob Sie zum Abschluss ein paar Nächte an der Küste verbringen möchten."
+  },
+  {
+   "slug": "planning",
+   "name": "Reiseplanung",
+   "title": "Was Sie vor der Buchung klären sollten",
+   "description": "Was Sie zur eTA, zu Parkgebühren, Regenzeiten und Verkehr vor Ort wissen sollten und was eine Safari mit Strandaufenthalt zu zweit kostet."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Reiserouten",
+   "title": "Die Route mit allen Übernachtungen",
+   "description": "Sieben Tage Safari ab Nairobi oder zehn Tage mit drei Nächten am Strand von Diani."
+  }
+ ]
+}

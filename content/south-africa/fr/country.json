@@ -1,0 +1,43 @@
+{
+ "title": "Afrique du Sud : guides de voyage au Cap, sur la Garden Route et au Kruger",
+ "description": "Préparez votre séjour au Cap, dans les vignobles et sur la Garden Route, un safari au Kruger ou les deux : entrée, conduite, budget, saisons et sécurité.",
+ "heading": "Afrique du Sud",
+ "intro": "La plupart des premiers voyages en Afrique du Sud réunissent deux endroits très différents : Le Cap, dominé par la montagne de la Table et à une heure de route des vallées viticoles, et le bush du Kruger, au nord-est, où la journée commence aux portes du parc avant le lever du soleil. Un vol intérieur les relie en environ deux heures. Choisissez l'une de ces étapes ou les deux, puis adaptez le nombre de nuits, la location de voiture et la saison à ce choix.",
+ "regions": [
+  {
+   "slug": "western-cape",
+   "name": "Le Cap et le Cap-Occidental",
+   "intro": "Le Cap, les vallées viticoles de Stellenbosch et de Franschhoek, la saison des baleines à Hermanus et la Garden Route vers l'est jusqu'à Knysna et Tsitsikamma."
+  },
+  {
+   "slug": "northeast",
+   "name": "Johannesburg, le Kruger et la Route panoramique",
+   "intro": "Johannesburg comme porte d'entrée, les camps et les réserves privées du Kruger, et en chemin les belvédères du canyon sur la Route panoramique."
+  },
+  {
+   "slug": "kwazulu-natal",
+   "name": "Durban et le KwaZulu-Natal",
+   "intro": "Le front de mer et la cuisine indienne de Durban, puis les parois de basalte et les sentiers de randonnée de l'uKhahlamba-Drakensberg."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Quelles destinations associer",
+   "description": "Choisissez entre Le Cap et sa région, le bush autour du Kruger et les montagnes du KwaZulu-Natal, en tenant compte du point de chute et du trajet nécessaires pour chacun."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Avant de réserver votre voyage",
+   "description": "Renseignez-vous sur les formalités d'entrée, l'argent, la saison, la conduite et la sécurité, ainsi que sur le coût d'un voyage de dix jours à deux."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Suivez l'itinéraire nuit après nuit",
+   "description": "Dix jours depuis Le Cap le long de la Garden Route, ou quatorze avec un vol pour le Kruger."
+  }
+ ]
+}
