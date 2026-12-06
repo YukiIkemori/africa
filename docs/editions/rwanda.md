@@ -338,3 +338,9 @@ easy to misread; best-time and rwanda-9-days could say "a 25% fee if you cancel 
 pairs), "07:00" vs "07.00" time formats (fi, no), English source labels, several names for the German Foreign Office.
 
 **Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order.
+
+### Merge (2026-12-06)
+
+PR #37 merged into `main` as `89f537a738ab4e814d4277cc35db16a7d75cf949` after one green CI run. Codex's draft PR #26
+was closed as superseded (all its commits are in #37). Rwanda stays `hidden`; overlays are `reviewed`, ready for
+`africavela-publish`.
