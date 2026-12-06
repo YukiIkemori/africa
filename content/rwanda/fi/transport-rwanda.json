@@ -1,0 +1,313 @@
+{
+ "lang": "fi",
+ "source": "transport-rwanda",
+ "sourceModifiedAt": "2026-12-03",
+ "name": "Liikkuminen Ruandassa",
+ "province": "Ruanda",
+ "title": "Liikkuminen Ruandassa: kuljettajaoppaat, vuokra-autot, bussit ja lentoasema",
+ "description": "4x4-auto kuljettajaoppaalla, vuokra-auto tai kaukoliikenteen bussi Kigaliin, gorilloille, Akageraan ja Nyungween: matkat, hinnat, ajosäännöt ja taksit.",
+ "searchIntent": "Näin liikut Ruandassa: 4x4-auton ja kuljettajaoppaan hinnat, itse ajamisen säännöt ja vuokrahinnat, bussit Kigalista Musanzeen ja Huyeen, lentoasemataksit, moottoripyörätaksit, helikopterikuljetukset ja ajoajat puistoihin.",
+ "intro": "Ruandassa ei ole rautatietä, joten gorilloille, Akageraan ja Nyungween matkustetaan maanteitse. Jos sinulla on vähän aikaa, voit vuokrata helikopterin. Tiet ovat hyviä ja matkat lyhyitä. Gorilla-alueen puistotoimisto Kinigissä on noin 105 km:n päässä Kigalin keskustasta, ja Ruzizi Tented Lodge Ihemajärvellä Akagerassa noin 109 km:n päässä. Matkasi kannalta ratkaisee, kuka ajaa. Kuljettajaopas ja 4x4-auto sopivat puistoihin. Vuokra-auto maksaa vähemmän, mutta silloin sinun pitää hoitaa aikaiset lähdöt ja puistojen ajourat itse. Julkiset bussit pysähtyvät taajamiin.",
+ "answer": "Palkkaa puistoihin kuljettajaopas ja 4x4-auto luvan saaneelta matkanjärjestäjältä, noin **350 USD päivässä** (Visit Rwandan vuoden 2024 pakettihinnat). Itse ajaminen maksaa vähemmän: Rwanda Car Rentalin RAV4 Kigalissa maksaa alkaen 60 USD päivässä, mutta tarvitset kansainvälisen ajokortin ja sinun pitää ajaa valoisaan aikaan. Ritco ajaa Kigalin Nyabugogon asemalta Musanzeen (**3 821 RWF**) ja Ritco ja Horizon Express Huyeen (5 068 RWF). Bussit pysähtyvät taajamiin, joten puistojen sisällä tarvitset oman ajoneuvon. Lentoaseman taksitolpalta taksi maksaa noin **9 200 RWF** 12 km:n matkalle keskustaan RURAn vuoden 2019 taksalla. Voit myös varata kuljetuksen noin 60 USD:lla ajoneuvolta (Visit Rwandan vuoden 2024 pakettihinta).",
+ "duration": "Puoli päivää gorilloille tai Akageraan, suurin osa päivästä Nyungween",
+ "base": "Kigalin kansainvälinen lentoasema (KGL) ja Nyabugogon linja-autoasema Kigalissa",
+ "season": "Helmikuusta toukokuuhun ja syyskuusta joulukuuhun sateet voivat aiheuttaa teitä vaurioittavia maanvyöryjä. Kuukauden viimeisenä lauantaina useimmat palvelut keskeytyvät klo 07:00–11:00.",
+ "keywords": [
+  "liikkuminen Ruandassa",
+  "Ruanda kuljettajaopas hinta",
+  "itse ajaminen Ruandassa",
+  "Kigali Musanze bussi",
+  "Kigalin lentoasema keskustaan",
+  "autonvuokraus Ruanda"
+ ],
+ "sections": [
+  {
+   "title": "Kuka ajaa? Vaihtoehdot rinnakkain",
+   "paragraphs": [
+    "Puistot ratkaisevat valinnan. Volcanoesin kansallispuisto odottaa sinua Kinigin toimistolla klo 07:00, ja Akagerassa liikut omalla tai puiston ajoneuvolla. Taulukossa vertaillaan neljää tapaa liikkua.",
+    "| Vaihtoehto | Sopii parhaiten | Esimerkki | Hinta |\n| --- | --- | --- | --- |\n| Kuljettajaopas ja 4x4-auto | Koko kierros, ensi kertaa matkustavat | Kigalista Kinigiin, Akageraan ja Nyungween | Noin 350 USD päivässä (Visit Rwandan vuoden 2024 pakettihinnat) |\n| Vuokra-auto, itse ajaen | Varmat kuljettajat, safariajot Akagerassa | Toyota RAV4 tai Land Cruiser Kigalista | Alkaen 60 USD päivässä (RAV4) tai 100 USD (Land Cruiser) Rwanda Car Rentalilta, polttoaine lisäksi |\n| Kaukoliikenteen bussi | Taajamat: Musanze, Huye, Kayonza | Nyabugogosta Musanzeen | 3 821 RWF (säännelty hinta) |\n| Tilaushelikopteri | Lyhyt matka, kun aikaa on vähän | Kigalista Akageraan 25 minuutissa | 3 360 USD yhteen suuntaan, tulivuorille meno-paluu 7 500 USD ja Nyungween meno-paluu 11 400 USD (vuoden 2024 pakettihinnat) |",
+    "Useimmat yhdistelevät näitä vaihtoehtoja: puistoissa kuljettajaopas, Kigalissa taksi tai kävely. [Ensimmäisen matkan opas](rwanda/first-trip-rwanda) kertoo, miten yöt sijoittuvat viiden ja yhdeksän päivän matkoilla."
+   ]
+  },
+  {
+   "title": "Kigalin kansainvälinen lentoasema ja matka kaupunkiin",
+   "paragraphs": [
+    "Kigalin kansainvälinen lentoasema (KGL) on kansallisen lentoyhtiön RwandAirin tukikohta. Se lentää Lontooseen ja Brysseliin Airbus A330 -koneilla sekä Dohaan, ja sillä on yhteislentosopimus Qatar Airwaysin kanssa. Lentoasema sijaitsee noin 12 km:n ajomatkan päässä keskustasta itään ja 13 km:n päässä Kigalin kansanmurhan muistokeskuksesta.",
+    "Rwanda Airports Company ilmoittaa kaksi lentoasemataksipalvelua, jotka molemmat ovat saapuvien matkustajien uloskäynnin taksitolpilla kaikkina vuorokaudenaikoina: ATAKin taivaansiniset autot ja Volkswagenin liikkumispalvelun Moven autot. RURAn vuoden 2019 taksitaksa perustuu matkaan: 1 500 RWF ensimmäiseltä kilometriltä ja 700 RWF jokaiselta seuraavalta 30 km:iin asti. Keskustan 12 km:n matka maksaa siis noin 9 200 RWF sekä 1 500 RWF jokaista 15 minuutin odotusta kohti ensimmäisen 15 minuutin jälkeen. Etukäteen varattu yksityinen kuljetus lentoasemalta hotelliin maksaa noin **60 USD ajoneuvolta** yhteen suuntaan (Visit Rwandan vuoden 2024 pakettihinnat). Älä kuvaa lentoasemaa.",
+    "Kuukauden viimeisenä lauantaina useimmat palvelut sulkeutuvat klo 07:00–11:00 valtakunnallisen yhteisötyön aamun eli Umugandan vuoksi. Jos lentosi saapuu sinä aamuna, varaa nouto ennakkoon taksin varaan jäämisen sijasta. Älä suunnittele lähtöä Kigalista puistoihin ennen myöhäistä aamupäivää."
+   ]
+  },
+  {
+   "title": "Matkat ja ajoajat puistoihin",
+   "paragraphs": [
+    "Matkat ovat lyhyitä ja päätiet Kigalista kaupunkeihin hyvässä kunnossa, mutta maanvyöryt voivat vaurioittaa niitä sadekausilla.",
+    "| Reitti | Matka | Ajoaika |\n| --- | --- | --- |\n| Kigalin keskustasta Musanzeen | noin 92 km (noin 90 km Nyabugogon linja-autoasemalta) | noin 90 minuuttia ajoa |\n| Musanzesta puiston toimistolle Kinigiin | 13 km | noin 20 minuuttia ajoa |\n| Kigalin keskustasta puiston toimistolle Kinigiin | noin 105 km | varaa noin 2 tuntia 30 minuuttia |\n| Kigalin lentoasemalta puiston toimistolle Kinigiin | noin 117 km | varaa noin 3 tuntia |\n| Kigalin keskustasta Akageran Ruzizi Tented Lodgeen (Ihemajärvi, noin 6 km eteläportin sisäpuolella) | noin 109 km | 2 tuntia – 2 tuntia 30 minuuttia |\n| Kigalista Nyungwen Uwinkan vierailukeskukseen Muhangan ja Huyen kautta | noin 213 km | 5–6 tuntia |\n| Akageran Ruzizi Tented Lodgesta Kinigiin Kigalin kautta | noin 216 km | noin 4 tuntia 30 minuuttia – 5 tuntia ajoa; noin 6 tuntia 30 minuuttia ovelta ovelle lounastauolla |\n| Kinigistä Nyungwen Munazi Lodgeen Kigalin ja Huyen kautta | noin 310 km | noin 7 tuntia 30 minuuttia – 8 tuntia 30 minuuttia ajoa; varaa pysähdyksineen noin 10 tuntia 30 minuuttia ovelta ovelle |",
+    "Lyhyillä osuuksilla ilmoitetaan ajoaika. Varaa vaellusta varten ne kaksi ja puoli tuntia, jotka Visit Rwandan vuoden 2024 paketit laskevat Kigalista Kinigiin. Lentoasemalta lisää 12 km kaupungin halki eli noin 20 minuuttia.",
+    "Saavu Nyungween idästä Muhangan ja Huyen kautta ja yövy puiston itäpuolella Uwinkassa, Kitabissa tai Munazi Lodgessa Pinduran risteyksen lähellä Kivujärven rantatien sijasta. Kigalin ja Rusizin maantie kulkee metsän halki, ja Munazi Lodge on 1,2 km:n päässä maantiestä kaksiuraista ajouraa ylös Pinduran risteyksestä. Simpanssien jäljitys Nyungwessa alkaa varhain klo 05:30, ja Saksa neuvoo ajamaan sisämaassa vain valoisaan aikaan, joten [yhdeksän päivän reittimme](rwanda/rwanda-9-days) käyttää puiston päiväretkiä. Britannia kehottaa välttämään kaikkea muuta kuin välttämätöntä matkustamista Rusizin alueen osiin, jotka ovat enintään 10 km:n päässä Kongon demokraattisen tasavallan rajasta, mukaan lukien Kivujärven saaret ja Kamemben lentoasema. Kanada kehottaa erityiseen varovaisuuteen NR11- ja NR2-teiden ja rajan välisellä alueella, myös Gisenyissä. Saksa kehottaa välttämään tarpeetonta matkustamista Kongon demokraattisen tasavallan vastaisille raja-alueille. Jos haluat viettää aikaa järven äärellä, suuntaa Kivujärven sijasta Musanzen lähellä oleville Burera- ja Ruhondojärville tai Akageran Ihemajärvelle.",
+    "Tie Akagerasta tulivuorille kulkee Kigalin kautta. Siksi siihen kuluu kokonainen matkapäivä eikä pelkkä aamu. Tulivuorilta Nyungween on noin 310 km takaisin Kigalin kautta ja edelleen Huyen kautta, kierroksen pisin osuus. Yhdeksän päivän reitillä varataan kummallekin ajomatkalle oma päivä: Ruzizista lähdet noin klo 09:30 ja saavut Kinigiin viimeistään noin klo 16:00. Kinigistä lähdet klo 06:00 ja saavut Munaziin viimeistään noin klo 16:30."
+   ]
+  },
+  {
+   "title": "Kuljettajaoppaat ja 4x4-autot",
+   "paragraphs": [
+    "Kuljettajaopas ajaa sinua koko matkan matkanjärjestäjän 4x4-autolla (viisi tai seitsemän paikkaa) ja opastaa matkan varrella. Varaa luvan saaneelta matkanjärjestäjältä tai matkaoppaalta. Samat matkanjärjestäjät voivat hankkia gorillalupasi.",
+    "4x4-auto kuljettajaoppaan kanssa maksaa noin 350 USD päivässä (Visit Rwandan vuoden 2024 pakettihinnat, katso taulukko). Varaa monipäiväisellä matkalla lisäksi noin 40 USD päivässä kuljettajan päivärahaan ja majoitukseen, jonka Rwanda Car Rental veloittaa kuljettajistaan. Yhdeksän päivän reitillä 8 × USD 350 ja 8 × USD 40 tekevät noin 3 120 USD, jonka kaikki autossa matkustavat jakavat. Auto kuljettajalla ilman opastusta maksaa vähemmän Rwanda Car Rentalissa Remerassa: alla olevaan vuokrahintaan lisätään 40 USD:n päiväraha ja majoitus. Neliovinen Toyota RAV4 maksaa alkaen noin 100 USD päivässä ja Land Cruiser TZ noin 140 USD, polttoaine lisäksi.",
+    "Anna juomaraha käteisellä oman harkintasi mukaan. Suuntaa-antava summa ammattioppaalle tai kuljettajalle on noin 10 USD päivässä."
+   ]
+  },
+  {
+   "title": "Auton vuokraaminen ja itse ajaminen",
+   "paragraphs": [
+    "Itse ajaminen sopii Akageraan, jossa voit liikkua omalla ajoneuvolla ja ottaa halutessasi mukaan puisto-oppaan (25 USD puolelta päivältä, 40 USD koko päivältä). Kansainvälinen vierailija maksaa pääsystä 100 USD päivältä tai yöltä. Autosta maksetaan 10 USD, jos se on rekisteröity Ruandassa, ja 40 USD, jos se on rekisteröity ulkomailla. Remerassa lentoaseman tien varrella toimivan Rwanda Car Rentalin neliovinen Toyota RAV4 maksaa 60 USD päivässä hiljaisella kaudella ja 65 USD vilkkaalla kaudella, ja Land Cruiser TZ 100 USD. Hintaan sisältyvät kattava vakuutus, vapaat kilometrit ja 24 tunnin tiepalvelu. Akagera vaatii 4x4-auton tai korkean maavaran ja suosittelee 4x4-autoa sadekaudella. Varaa siis Land Cruiser sateiden ajaksi. Polttoaine maksaa erikseen. RURAn 4. huhtikuuta 2026 voimaan tulleet enimmäishinnat pumpulla ovat bensiinille 2 303 RWF litralta ja dieselille 2 205 RWF litralta.",
+    "Tarvitset kansainvälisen ajokortin kansallisen ajokorttisi rinnalle. Brittiläiset kuljettajat tarvitsevat vuoden 1949 version, jonka voi ostaa vain Britanniassa. Liikennevakuutus on pakollinen. Päätiet ovat hyviä, mutta useimmat muut tiet ovat päällystämättömiä ja heikosti valaistuja ja niillä liikkuu karjaa. Aja taajamien ulkopuolella siis vain päivällä.",
+    "Varaudu tiesulkuihin. Pysähdy jokaisella tarkastuspisteellä, vaikka se näyttäisi tyhjältä, näytä asiakirjasi ja anna poliisin tarkastaa auto, jos se pyytää. Pääteillä on nopeusvalvontakameroita. Virallisilla saattueilla on etuajo-oikeus kaikkiin muihin, myös jalankulkijoihin, nähden. Siirry oikeaan tienreunaan ja odota, että koko saattue on ohittanut. Rattijuopumus johtaa suuriin sakkoihin, ajokieltoon ja vankeuteen."
+   ]
+  },
+  {
+   "title": "Bussit taajamien välillä",
+   "paragraphs": [
+    "Kaukoliikenteen busseja ja minibusseja lähtee Kigalin päälinja-autoasemalta Nyabugogosta kaikkiin maakuntiin. Ritcolla on suorat vuorot Nyabugogosta Musanzeen, Huyeen ja Kitabiin sekä Huyesta Kitabiin. Horizon Express palvelee eteläistä maakuntaa Kigalista, lähtöjä on päivittäin klo 04:30–22:20. Rwanda Utilities Regulatory Authority (RURA) määrittää hinnat. Ritcon paikat voi varata sovelluksessa tai puhelimitse, ja yli 60 prosenttia kaukoliikenteen bussiyhtiöistä hyväksyy Tap&Go-kortin.",
+    "| Reitti | Säännelty hinta (6. huhtikuuta 2026 alkaen) |\n| --- | --- |\n| Nyabugogosta Musanzeen | 3 821 RWF |\n| Musanzesta Kinigiin | 436 RWF |\n| Nyabugogosta Kayonzaan | 3 129 RWF |\n| Nyabugogosta Huyeen | 5 068 RWF |\n| Huyesta Kitabiin | 2 495 RWF |\n| Huyesta Pinduraan | 3 901 RWF |",
+    "Bussi vie taajamiin mutta ei puistoihin. Gorilloille matkusta bussilla Musanzeen, noin 90 km Nyabugogosta. Ajomatka kestää noin 90 minuuttia. Jos jatkat päivää ennen Kinigiin yöpymään, viimeisen 13 km:n säännelty hinta Musanzesta on 436 RWF. Retkipäivänä bussista ei ole apua. Ilmoittaudu Kinigissä klo 07:00 ja aja ohjeistuksen jälkeen ajoneuvolla polun alkuun. Vuokraa ajoneuvo Musanzesta aamupäiväksi. Hinnastoa ei ole julkaistu, joten sovi hinta ennen lähtöä, myös odotus retken aikana. Akageran suuntaan Nyabugogon bussit ajavat Kayonzaan (3 129 RWF) ja edelleen Kabarondoon, 24 km:n päähän eteläportista. Vastaanotto on 3 km syvemmällä puistossa. Kabarondosta satunnaiset minibussit kulkevat vain viimeiseen taajamaan ennen porttia. Moottoripyörätaksit pääsevät portille, mutta eivät saa ajaa puistoon. Ilman omia kyytejä ainoa tapa päästä sisään on puiston safariajo, joka noutaa sinut sisäänkäynniltä (200 USD ajoneuvolta puolelta päivältä). Huyen bussit kulkevat Kitabiin, ja RURA määrittää hinnan Munazi Lodgen lähellä olevaan Pinduran risteykseen. Puiston vierailukeskukset ovat hajallaan päätien varrella, joten ajoneuvo on käytännöllisin tapa päästä poluille. Käytä vain luvan saaneita bussiyhtiöitä, sovi matkan hinta ennen minibussiin nousemista ja vältä julkista liikennettä yöllä."
+   ]
+  },
+  {
+   "title": "Kigalissa: bussit, taksit ja moottoripyörätaksit",
+   "paragraphs": [
+    "Kigalin kaupunkibusseissa ei käy käteinen. Maksa Tap&Go-älykortilla. Hinta määräytyy matkan mukaan, 237 RWF:sta enintään 2 km:n matkalla 504 RWF:iin 10 km:n matkalla. Tap&Go-palvelua ylläpitävällä AC Mobilitylla on yli 1 000 rekisteröityä asiamiestä, ja sovelluksella voi ladata kortin. Kigalissa ja suuremmissa taajamissa on takseja, joilla on sama matkaperusteinen taksa kuin lentoasemalta ajettaessa: 5 km:n kyyti maksaa noin 4 300 RWF. Kigalissa on kuun ensimmäisenä ja kolmantena sunnuntaina autoton aamu klo 07:00–10:00, joten huomioi se sunnuntaiaamun taksissa tai lentoasemakuljetuksessa.",
+    "Moottoripyörätaksi kuljettaa yhtä matkustajaa, ja niitä on joka kaupungissa. Niille sattuu kuitenkin paljon onnettomuuksia, eikä matkavakuutus välttämättä kata niitä. Ota tavallinen taksi päivällä ja yöllä, ja varaa se illalla hotellisi kautta."
+   ]
+  },
+  {
+   "title": "Helikopterit ja kotimaanlennot",
+   "paragraphs": [
+    "Lyhyellä matkalla Akagera Aviation tarjoaa tilaushelikopterin Akageraan, Volcanoesiin ja Nyungween. Akageraan lennät noin 25 minuutissa, tulivuorille 30 minuutissa ja Nyungween 45 minuutissa. Taulukon hinnat koskevat julkaistujen pakettien helikopteriosuuksia: 3 360 USD Akageran päiväretkeltä, jolla lennetään menomatka ja palataan maanteitse, 7 500 USD meno-paluulta tulivuorille ja 11 400 USD kaksipäiväiseltä Nyungwen matkalta, jolla lennetään kumpaankin suuntaan. Kamemben lentoasemalle on reittilentoja, mutta se sijaitsee yllä kuvatulla Britannian matkustusvaroitusalueella Kongon demokraattisen tasavallan rajalla. Siksi puistoihin kuljetaan maanteitse tai helikopterilla."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Miten pääsen Kigalin lentoasemalta kaupunkiin?",
+   "a": "Ota lentoasemataksi saapuvien matkustajien uloskäynnin ulkopuoliselta taksitolpalta mihin aikaan tahansa. RURAn vuoden 2019 taksalla 12 km:n matka keskustaan maksaa noin 9 200 RWF. Etukäteen varattu yksityiskuljetus maksaa noin 60 USD ajoneuvolta (Visit Rwandan vuoden 2024 pakettihinta)."
+  },
+  {
+   "q": "Mitä kuljettajaopas maksaa Ruandassa?",
+   "a": "Noin 350 USD päivässä (Visit Rwandan vuoden 2024 pakettihinnat) 4x4-autosta kuljettajaoppaan kanssa, lisäksi noin 40 USD päivässä kuljettajan päivärahaan ja majoitukseen monipäiväisellä matkalla (Rwanda Car Rentalin hinta)."
+  },
+  {
+   "q": "Voinko mennä katsomaan gorilloja bussilla?",
+   "a": "Kyllä Musanzeen asti: bussi Nyabugogosta maksaa 3 821 RWF, ja noin 90 km:n matkaan menee noin 90 minuuttia. Retkipäivänä tarvitset ajoneuvon Musanzesta, koska Kinigin klo 07:00 ohjeistuksen jälkeen ajetaan vielä polun alkuun."
+  },
+  {
+   "q": "Saanko ajaa itse Ruandassa?",
+   "a": "Kyllä, kansainvälisellä ajokortilla ja kansallisella ajokortillasi, kun sinulla on liikennevakuutus. Pysähdy jokaiselle tiesululle ja väistä virallisia saattueita."
+  },
+  {
+   "q": "Ovatko moottoripyörätaksit turvallisia Ruandassa?",
+   "a": "Ne ovat yleisiä mutta onnettomuusalttiita, eikä matkavakuutus välttämättä kata niitä. Tavallinen taksi on turvallisempi valinta päivällä ja yöllä."
+  },
+  {
+   "q": "Kuinka kauan ajomatka Kigalista Nyungween kestää?",
+   "a": "Noin 213 km Uwinkan vierailukeskukseen, viidestä kuuteen tuntia autolla Muhangan ja Huyen kautta."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Visit Rwanda · Getting around",
+   "supports": "Hyvin päällystetyt tiet suurten kaupunkien välillä, auto on käytännöllisin; matkanjärjestäjät järjestävät autoja kuljettajineen, toimistot vuokraavat autoja ja 4x4-autoja; takseja suuremmissa kaupungeissa; matkavakuutus ei välttämättä kata moottoripyörätakseja; ei rautatietä, jaetut minibussit ovat suosituin julkinen kulkuväline; Kigalin busseissa Tap&Go-älykortti; Akagera Aviation tarjoaa helikopterikuljetuksia."
+  },
+  {
+   "label": "Visit Rwanda · Priced packages (PDF, maaliskuu 2024)",
+   "supports": "4x4 (5 ja 7 paikkaa) kuljettajan kanssa 350 USD; lentoasema–hotelli-kuljetus 60 USD ajoneuvolta yhteen suuntaan; maantieajo Kigali–Akagera ja Kigali–Volcanoes 2 tuntia 30 minuuttia, Kigali–Nyungwe 6 tuntia; gorillapäivä: ohjeistus päätoimistolla ja sitten ajo polun alkuun klo 07:10–07:20; helikopterikuljetukset: Akageran päiväretki 3 360 USD (noin 25 minuuttia menolento, paluu maanteitse), Volcanoes meno-paluu 7 500 USD (30 minuuttia), kahden päivän Nyungwe 11 400 USD (45 minuuttia, helikopteri kumpaankin suuntaan)."
+  },
+  {
+   "label": "Visit Rwanda · RwandAir",
+   "supports": "RwandAirin tukikohta Kigalin kansainvälisellä lentoasemalla; Lontoon ja Brysselin lennot Airbus A330:lla; Doha uusimpia reittejä; yhteislentosopimus Qatar Airwaysin kanssa; myös Kamembessa on reittilentoja."
+  },
+  {
+   "label": "Visit Rwanda · Gorilla tracking",
+   "supports": "Varaa luvan saaneilta matkanjärjestäjiltä tai matkaoppailta. Vieraat kokoontuvat Kinigin päätoimistolla klo 07:00."
+  },
+  {
+   "label": "Visit Rwanda · Primate tracking",
+   "supports": "Simpanssien jäljitys Nyungwessa alkaa varhain, klo 5.30."
+  },
+  {
+   "label": "Visit Rwanda · Money",
+   "supports": "Juomaraha oman harkinnan mukaan käteisenä; suuntaa-antava summa 10 USD päivässä ammattioppaille ja kuljettajille."
+  },
+  {
+   "label": "Rwanda Airports Company · Airport transport",
+   "supports": "Lentoasematakseja on saatavilla 24/7 saapuvien matkustajien uloskäynnin taksitolpilla: ATAK (taivaansiniset taksit) ja Volkswagen Mobility Solutions (Move)."
+  },
+  {
+   "label": "Rwanda Development Board · Mountain gorilla tracking",
+   "supports": "Musanze on 90 minuutin ajomatkan päässä Kigalista. Musanzeen pääsee yksityisautolla tai julkisella minibussilla, ja kaupungista voi vuokrata auton Kinigiin. Ohjeistus klo 07:00 RDB:n toimistolla Kinigissä."
+  },
+  {
+   "label": "Akageran kansallispuisto · Etusivu",
+   "supports": "Akagera on kahden tunnin ajomatkan (110 km) päässä Kigalista Tansanian rajalla, Ihemajärvi etelässä; 4x4-autoa suositellaan sadekaudella."
+  },
+  {
+   "label": "Akagera Management Company · Pricing 2026–2027 (PDF)",
+   "supports": "Kansainvälisten vieraiden pääsylippu 100 USD päiväksi tai yöksi; sisäänpääsymaksu toimii myös ajolupana; Ruandassa tai Itä-Afrikan yhteisössä rekisteröity auto 10 USD ja ulkomailla rekisteröity 40 USD; opas oman ajoneuvon safariajoon 25 USD puoleksi päiväksi ja 40 USD koko päiväksi. Puiston järjestämä safariajo 200 USD ajoneuvolta puolelta päivältä (enintään 7 henkilöä)."
+  },
+  {
+   "label": "Nyungwen kansallispuisto · Usein kysytyt kysymykset (PDF)",
+   "supports": "Kigalista Uwinkan vierailukeskukseen on 213 km, viiden tai kuuden tunnin ajomatka."
+  },
+  {
+   "label": "OSRM · Kigalin keskustasta Musanzen linja-autoasemalle",
+   "supports": "Noin 92 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Kigalin lentoasemalta Kigalin keskustaan",
+   "supports": "Noin 12 km maanteitse ja 17 minuuttia ajoa (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Kigalin keskustasta Akageran Ruzizi Tented Lodgeen",
+   "supports": "Noin 109 km maanteitse (108,7 OpenStreetMapin tietojen mukaan)."
+  },
+  {
+   "label": "OSRM · Kigalin lentoasemalta Kigalin kansanmurhan muistokeskukseen",
+   "supports": "Noin 14 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Akageran Ruzizi Tented Lodgesta Kinigiin",
+   "supports": "Noin 216 km maanteitse Kigalin kautta (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "RURA · Kaukoliikenteen julkisen liikenteen taksa 6. huhtikuuta 2026 alkaen (PDF)",
+   "supports": "Nyabugogo–Musanze 3 821 RWF; Musanze–Kinigi 436 RWF; Nyabugogo–Kayonza 3 129 RWF; Nyabugogo–Huye 5 068 RWF; Huye–Kitabi 2 495 RWF; Huye–Pindura 3 901 RWF."
+  },
+  {
+   "label": "Ritco · Routes",
+   "supports": "Suorat vuorot Nyabugogosta Musanzeen, Huyeen ja Kitabiin ja Huyesta Kitabiin. Paikat varataan RITCO-sovelluksessa tai puhelimitse."
+  },
+  {
+   "label": "Horizon Express · Etusivu",
+   "supports": "Kigalista eteläiseen maakuntaan lähtöjä klo 04:30–22:20 maanantaista sunnuntaihin; Kigali–Huye 5 068 RWF."
+  },
+  {
+   "label": "AC Mobility · Tap&Go",
+   "supports": "Käteisetön Tap&Go-maksujärjestelmä Kigalin julkisessa liikenteessä ja yli 60 prosentilla kaukoliikenteen bussiyhtiöistä; yli 1 000 rekisteröityä asiamiestä; Tap&Go-sovelluksella ladataan kortin saldoa."
+  },
+  {
+   "label": "Rwanda Car Rental · Rates",
+   "supports": "Toyota RAV4, 4 ovea (4 matkustajaa) 60 USD hiljaisella kaudella ja 65 USD vilkkaalla kaudella; Toyota Land Cruiser TZ (5 matkustajaa) 100 USD molemmilla kausilla; kuljettajan päiväraha ja majoitus 40 USD lisää; sisältää kattavan autovakuutuksen ja vapaat kilometrit; tiepalvelu 24/7."
+  },
+  {
+   "label": "Rwanda Car Rental · Etusivu",
+   "supports": "Toimisto Kigalin lentoasematiellä (KN 5) Remerassa."
+  },
+  {
+   "label": "Akagera Aviation · Etusivu",
+   "supports": "Ruandasta tilaushelikoptereita Akageran, Nyungwen ja Volcanoesin kansallispuistoihin."
+  },
+  {
+   "label": "UK FCDO · Rwanda safety and security",
+   "supports": "Vuoden 1949 kansainvälinen ajokortti ja Britannian ajokortti, kansainvälinen ajokortti saatavilla vain Britanniassa; hyvät tiet Kigalista suuriin kaupunkeihin, mutta sateiden maanvyöryt voivat vaurioittaa niitä; tiet kaupunkien ulkopuolella valaisemattomia pimeällä; kimppatakseilla ja moottoripyörätakseilla suuri onnettomuusriski; Umuganda kuun viimeisenä lauantaina, useimmat palvelut kiinni klo 07:00–11:00; sadekaudet helmikuusta toukokuuhun ja syyskuusta joulukuuhun; Kigalin autottomat aamut klo 07:00–10:00 kuun ensimmäisenä ja kolmantena sunnuntaina."
+  },
+  {
+   "label": "UK FCDO · Rwanda warnings and insurance",
+   "supports": "Kehottaa välttämään kaikkea muuta kuin välttämätöntä matkustamista Rusizin alueen osiin enintään 10 km:n päässä Kongon demokraattisen tasavallan rajasta, mukaan lukien Ruandan saaret Kivujärvessä ja Kamemben lentoasema."
+  },
+  {
+   "label": "Kanadan hallitus · Ruandan matkustustiedote",
+   "supports": "Päätiet hyviä, muut tiet enimmäkseen päällystämättömiä, huono valaistus ja irrallaan liikkuvaa karjaa; nopeuskameroita kaikilla pääteillä; tiesulut yleisiä, asiakirja- ja ajoneuvotarkastuksia, älä ohita tarkastuspistettä pysähtymättä; kysy tiepalvelusta autonvuokrauksen yhteydessä; kansainvälinen ajokortti ja liikennevakuutus pakollisia; käytä vain luvan saaneita bussi- ja taksiyhtiöitä, vahvista hinta ennakkoon, älä käytä julkista liikennettä yöllä. Erityistä varovaisuutta teiden NR11 ja NR2 ja Kongon demokraattisen tasavallan rajan välissä, myös Gisenyissä, ja enintään 10 km:n päässä maarajasta Rusizin alueella."
+  },
+  {
+   "label": "Auswärtiges Amt · Ruanda: Reise- und Sicherheitshinweise",
+   "supports": "Aja sisämaassa vain valoisaan aikaan; viralliset saattueet ovat etusijalla kaikkiin muihin tienkäyttäjiin nähden, joiden on pysähdyttävä oikeaan reunaan, kunnes saattue on kulkenut ohi; kansainvälinen ajokortti kelpaa vain kansallisen ajokortin kanssa; rattijuopumus johtaa suuriin sakkoihin, ajokieltoon ja vankeuteen; Kigalin lentoasemaa ei saa kuvata; tarpeetonta matkustamista Kongon demokraattisen tasavallan vastaisille raja-alueille kehotetaan välttämään."
+  },
+  {
+   "label": "France Diplomatie · Rwanda, sécurité",
+   "supports": "Suosi tavallista taksia moottoripyörätaksin sijaan päivällä ja yöllä. Vältä yöajoa Kigalin ulkopuolella."
+  },
+  {
+   "label": "Visit Rwanda · Musanze",
+   "supports": "Musanze on käytännöllinen tukikohta gorillojen jäljitykseen, Kinigin päätoimisto on 13 km:n päässä."
+  },
+  {
+   "label": "OSRM · Kigalin lentoasemalta Volcanoesin kansallispuiston päätoimistolle",
+   "supports": "Noin 117 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Kigalin keskustasta Volcanoesin kansallispuiston päätoimistolle",
+   "supports": "Noin 105 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "RURA · Taxi cab fares (julkinen tiedote)",
+   "supports": "Taksitaksat 15. kesäkuuta 2019 alkaen RURAn taksasivulla: 1 500 RWF ensimmäiseltä kilometriltä; 700 RWF kilometriltä 1–30 km:n matkalla; 500 RWF kilometriltä 30 km:n jälkeen; 15 minuuttia ilmaista odotusta, sitten 1 500 RWF jokaiselta 15 minuutilta."
+  },
+  {
+   "label": "RURA · Pump prices and public transport tariffs (tiedote 3. huhtikuuta 2026)",
+   "supports": "4. huhtikuuta 2026 alkaen vähittäismyynnin enimmäishinnat arvonlisäveroineen: bensiini 2 303 RWF litralta, diesel 2 205 RWF litralta."
+  },
+  {
+   "label": "Munazi Lodge (Nyungwen kansallispuisto)",
+   "supports": "Munazi Lodge sijaitsee 1,2 km:n päässä Kigalin ja Rusizin maantiestä lähellä Pinduraa; puistoon pääsee kaksiraiteista ajouraa pitkin Pinduran risteyksestä."
+  },
+  {
+   "label": "OSRM · Musanzen linja-autoasemalta Volcanoesin kansallispuiston päätoimistolle",
+   "supports": "Noin 16 minuuttia ajoa (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Volcanoesin kansallispuiston päätoimistolta Huyeen",
+   "supports": "Noin 220 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "OSRM · Huyesta Nyungwen Uwinkan vierailukeskukseen",
+   "supports": "Noin 91 km maanteitse (OpenStreetMapin tiedot)."
+  },
+  {
+   "label": "Akageran kansallispuisto · Usein kysytyt kysymykset (PDF, heinäkuu 2026)",
+   "supports": "Noin 110 km ja 2–2,5 tuntia Kigalista Rwamaganan, Kayonzan ja Kabarondon kautta; Kabarondosta portille 24 km, vastaanotto vielä 3 km pidemmälle; bussit Kigalista Kabarondoon; satunnaiset minibussit vain viimeiseen taajamaan ennen puiston sisäänkäyntiä; moottoripyörätaksit kiellettyjä puistossa; ilman ajoneuvoa ainoa vaihtoehto on puiston järjestämä safariajo, joka noutaa sisäänkäynniltä; itse ajava tarvitsee 4x4-auton tai korkean maavaran."
+  },
+  {
+   "label": "RURA · City of Kigali public transport tariff, huhtikuu 2026 (PDF)",
+   "supports": "Matkaperusteiset kaupunkibussin hinnat: 237 RWF 1–2 km:n matkalle, 504 RWF 10 km:n matkalle."
+  },
+  {
+   "label": "Nyungwen kansallispuisto · Uwinka",
+   "supports": "Uwinkaan pääsee Huyen kautta 5 tunnissa autolla tai Kamembesta 1,5 tunnissa autolla."
+  },
+  {
+   "label": "Nyungwen kansallispuisto · Day visitors",
+   "supports": "Vierailukeskukset sijaitsevat hajallaan puiston päätien varrella ja ovat auki klo 7–17."
+  },
+  {
+   "label": "OSRM · Nyabugogon linja-autoasemalta Musanzen linja-autoasemalle",
+   "supports": "Noin 92 km maanteitse (92,0 OpenStreetMapin tiedoissa); Nyabugogo sijaitsee koordinaateissa 30,0445 ja −1,9392."
+  }
+ ],
+ "airport": {
+  "name": "Kigalin kansainvälinen lentoasema"
+ },
+ "photos": {
+  "transport-rwanda-1": {
+   "alt": "Busseja rivissä Kigalin Nyabugogon linja-autoasemalla",
+   "caption": "Nyabugogo, Kigalin tärkein linja-autoasema, jolta bussit lähtevät Musanzeen, Huyeen ja Kayonzaan"
+  },
+  "transport-rwanda-2": {
+   "alt": "Nyabugogon linja-autoasema Kigalissa",
+   "caption": "Kigalin Nyabugogon linja-autoasema"
+  },
+  "transport-rwanda-3": {
+   "alt": "Moottoripyörätaksin kuljettaja Kigalin kadulla",
+   "caption": "Moottoripyörätaksit kuljettavat yhtä matkustajaa ja ovat yleisiä kaikissa Ruandan kaupungeissa"
+  },
+  "transport-rwanda-5": {
+   "alt": "Leveä puiden reunustama tie, keskikaista, katuvaloja ja muutama auto valoisan taivaan alla Kigalin Kacyirussa",
+   "caption": "Leveä puiden reunustama tie Kigalin Kacyirun kaupunginosassa"
+  }
+ },
+ "review": {
+  "status": "reviewed",
+  "translatedAt": "2026-12-05",
+  "translator": "ChatGPT (Codex)",
+  "reviewedAt": "2026-12-06"
+ }
+}

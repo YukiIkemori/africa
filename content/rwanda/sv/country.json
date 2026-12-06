@@ -1,0 +1,48 @@
+{
+ "title": "Reseguider till Rwanda: gorillor, Kigali, Nyungwe och Akagera",
+ "description": "Planera en gorillavandring i Volcanoes nationalpark, en natt eller två i Kigali, schimpanser i Nyungwe och savannsafari i Akagera. Tillstånd, inresa, pris och säkerhet.",
+ "heading": "Rwanda",
+ "intro": "De flesta resor till Rwanda kretsar kring en timme med en familj bergsgorillor på Virungavulkanernas sluttningar. Tillståndet för att få vara med kostar mer än resten av många semesterresor. Resan börjar i Kigali, två till tre timmars bilfärd därifrån. Minnesplatsen för folkmordet förtjänar en förmiddag utan brådska. Lägg till Nyungwes regnskog i sydväst eller Akageras sjöar och slätter i öster, så kan gorillatillståndet kosta mindre under lågsäsong. Välj vandringen först och planera sedan övernattningarna, förarguiden och årstiden utifrån den.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Här anländer du i huvudstaden. Besök minnesplatsen för folkmordet, marknaderna och hantverksateljéerna och tillbringa första och sista natten nära flygplatsen."
+  },
+  {
+   "slug": "north",
+   "name": "Volcanoes nationalpark och Musanze",
+   "intro": "Från parkens kontor i Kinigi utgår vandringarna till gorillorna och guldmarkattorna. Här finns också Dian Fosseys grav och lodger mellan staden Musanze och skogsbrynet."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Bergsregnskogen i sydväst når du via Huye. Här kan du spåra schimpanser, gå på en gångbro genom trädkronorna och vandra längs skogsstigar."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Rwandas savannpark vid gränsen till Tanzania. Här finns sjöar, båtturer och safari med egen bil eller parkens fordon."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Resmål",
+   "title": "Vilka platser passar ihop?",
+   "description": "Välj mellan gorillorna i norr, Nyungwes skog och Akageras savann. Börja och avsluta resan i Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Planera resan",
+   "title": "Innan du bestämmer dig för resan",
+   "description": "Ta reda på vad som gäller för gorillatillstånd, inresa och pengar, välj årstid och förarguide och räkna ut vad tio dagar kostar för två."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Resrutter",
+   "title": "Följ rutten natt för natt",
+   "description": "Fem dagar för Kigali och gorillorna, eller nio med Akagera och Nyungwe."
+  }
+ ]
+}

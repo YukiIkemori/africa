@@ -1,0 +1,48 @@
+{
+ "title": "Ghiduri de călătorie în Rwanda: gorile, Kigali, Nyungwe și Akagera",
+ "description": "Drumeție la gorile în Parcul Național al Vulcanilor, 1–2 nopți la Kigali, cimpanzei în Nyungwe, safari în savana din Akagera. Permise, intrare, costuri și siguranță.",
+ "heading": "Rwanda",
+ "intro": "În majoritatea călătoriilor în Rwanda, atracția principală este o oră alături de o familie de gorile de munte pe pantele vulcanilor Virunga. Permisul costă adesea mai mult decât restul vacanței. Călătoria începe la Kigali, la două-trei ore de mers cu mașina de vulcani. Rezervați o dimineață fără grabă pentru Memorialul Genocidului. Dacă adăugați pădurea tropicală Nyungwe din sud-vest sau lacurile și câmpiile din Akagera, în est, permisul pentru gorile poate costa mai puțin în extrasezon. Alegeți mai întâi drumeția, apoi stabiliți nopțile, șoferul-ghid și perioada în funcție de ea.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Capitala și orașul de sosire: Memorialul Genocidului, piețe și ateliere de artizanat, cu prima și ultima noapte aproape de aeroport."
+  },
+  {
+   "slug": "north",
+   "name": "Parcul Național al Vulcanilor și Musanze",
+   "intro": "Drumeții la gorile și la maimuțe aurii care pornesc de la biroul parcului din Kinigi, mormântul lui Dian Fossey și cazare între orașul Musanze și marginea pădurii."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Pădure tropicală montană în sud-vest, accesibilă dinspre Huye: observarea cimpanzeilor, pasarela printre coronamente și trasee în pădure."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Parcul de savană al Rwandei, la granița cu Tanzania, cu lacuri, plimbări cu barca și safari cu mașina dumneavoastră sau a parcului."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Ce locuri să combinați",
+   "description": "Alegeți dintre gorilele din nord, pădurea Nyungwe și savana din Akagera. Începeți și încheiați călătoria la Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Înainte de a face rezervările",
+   "description": "Verificați permisul pentru gorile, condițiile de intrare, banii, sezonul, angajarea unui șofer-ghid și costul a zece zile pentru două persoane."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "Urmați traseul noapte de noapte",
+   "description": "Cinci zile pentru Kigali și gorile, sau nouă dacă includeți Akagera și Nyungwe."
+  }
+ ]
+}
