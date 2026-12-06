@@ -1,0 +1,48 @@
+{
+ "title": "Guides du Rwanda : gorilles, Kigali, Nyungwe et Akagera",
+ "description": "Trek aux gorilles au parc des Volcans, 1 ou 2 nuits à Kigali, chimpanzés à Nyungwe, safari en savane à Akagera. Infos sur les permis, l’entrée, les coûts et la sécurité.",
+ "heading": "Rwanda",
+ "intro": "La plupart des voyages au Rwanda s’organisent autour d’une heure auprès d’une famille de gorilles de montagne sur les pentes des volcans des Virunga. Le permis coûte plus cher que le reste de bien des séjours. Le voyage débute à Kigali, à deux ou trois heures de route, où le Mémorial du génocide mérite une matinée sans vous presser. Ajoutez la forêt tropicale de Nyungwe, au sud-ouest, ou les lacs et plaines d’Akagera, à l’est, et le permis pour les gorilles pourra vous coûter moins cher en basse saison. Choisissez d’abord le trek, puis organisez les nuits, le chauffeur-guide et la saison en conséquence.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "La capitale et la ville d’arrivée : le Mémorial du génocide, des marchés et des ateliers d’artisanat, ainsi qu’une première et une dernière nuit près de l’aéroport."
+  },
+  {
+   "slug": "north",
+   "name": "Parc national des Volcans et Musanze",
+   "intro": "Des treks pour voir les gorilles et les singes dorés au départ du bureau du parc à Kinigi, la tombe de Dian Fossey et des lodges entre la ville de Musanze et la lisière de la forêt."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Une forêt tropicale de montagne dans le sud-ouest, accessible depuis Huye : observation des chimpanzés, passerelle dans la canopée et sentiers forestiers."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Le parc de savane du Rwanda, à la frontière tanzanienne, avec des lacs, des sorties en bateau et des safaris à bord de votre véhicule ou d’un véhicule du parc."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinations",
+   "title": "Quels lieux combiner",
+   "description": "Choisissez entre les gorilles du nord, la forêt de Nyungwe et la savane d’Akagera, avec Kigali au départ et à la fin du voyage."
+  },
+  {
+   "slug": "planning",
+   "name": "Préparer votre voyage",
+   "title": "Avant de réserver votre voyage",
+   "description": "Renseignez-vous sur le permis pour les gorilles, l’entrée, l’argent, la saison, le chauffeur-guide et le coût de dix jours à deux."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinéraires",
+   "title": "Suivez l’itinéraire nuit après nuit",
+   "description": "Cinq jours pour Kigali et les gorilles, ou neuf en passant aussi par Akagera et Nyungwe."
+  }
+ ]
+}

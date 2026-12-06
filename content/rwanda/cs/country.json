@@ -1,0 +1,48 @@
+{
+ "title": "Průvodci Rwandou: gorily, Kigali, Nyungwe a Akagera",
+ "description": "Výprava za gorilami v Národním parku sopek, 1–2 noci v Kigali, šimpanzi v Nyungwe a safari na savaně v Akageře. Povolení, vstup, náklady a bezpečnost.",
+ "heading": "Rwanda",
+ "intro": "Většina cest do Rwandy se točí kolem jediné hodiny s rodinou goril horských na svazích sopek Virunga. Povolení stojí víc než zbytek nejedné dovolené. Cesta začíná v Kigali, dvě až tři hodiny jízdy od sopek. Na návštěvu Památníku genocidy si nechte celé dopoledne bez spěchu. Přidáte-li deštný les Nyungwe na jihozápadě nebo jezera a pláně Akagery na východě, můžete mimo hlavní sezonu za povolení ke gorilám zaplatit méně. Nejprve vyberte výpravu a podle ní naplánujte noclehy, řidiče s průvodcovskými službami i roční dobu.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "Hlavní město a místo příletu. Památník genocidy, trhy, řemeslné dílny a první i poslední noc u letiště."
+  },
+  {
+   "slug": "north",
+   "name": "Národní park sopek a Musanze",
+   "intro": "Výpravy za gorilami a kočkodany zlatými od správy parku v Kinigi, hrob Dian Fosseyové a ubytování mezi městem Musanze a okrajem lesa."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Horský deštný les na jihozápadě, kam se jede přes Huye. Pozorování šimpanzů, lávka v korunách stromů a lesní stezky."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Rwandský park se savanou na hranici s Tanzanií. Jezera, plavby a safari vlastním či parkovým vozem."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Cíle cest",
+   "title": "Která místa spojit",
+   "description": "Vyberte si gorily na severu, les Nyungwe nebo savanu v Akageře. Cestu začněte i zakončete v Kigali."
+  },
+  {
+   "slug": "planning",
+   "name": "Naplánujte si cestu",
+   "title": "Než si cestu závazně objednáte",
+   "description": "Zjistěte, jak vyřídit povolení ke gorilám a vstup do země, jak platit, kdy jet, jak zařídit řidiče s průvodcovskými službami a kolik stojí deset dní pro dva."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itineráře",
+   "title": "Itineráře po jednotlivých nocích",
+   "description": "Pět dní na Kigali a gorily, nebo devět dní s Akagerou a Nyungwe."
+  }
+ ]
+}

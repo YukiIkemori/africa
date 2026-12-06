@@ -1,0 +1,48 @@
+{
+ "title": "Guide del Ruanda: gorilla, Kigali, Nyungwe e Akagera",
+ "description": "Trekking con i gorilla al Parco dei Vulcani, 1–2 notti a Kigali, scimpanzé a Nyungwe e safari in savana ad Akagera. Guide a permessi, ingresso, costi e sicurezza.",
+ "heading": "Ruanda",
+ "intro": "La maggior parte dei viaggi in Ruanda ruota attorno a un’ora con una famiglia di gorilla di montagna sulle pendici dei vulcani dei Virunga. Il permesso costa più di tutto il resto di molte vacanze. Il viaggio comincia a Kigali, a due o tre ore di auto, dove al Memoriale del genocidio vale la pena dedicare una mattinata senza fretta. Se aggiungete la foresta pluviale di Nyungwe, a sud-ovest, o i laghi e le pianure di Akagera, a est, il permesso per i gorilla può costare meno in bassa stagione. Scegliete prima il trekking e organizzate di conseguenza i pernottamenti, l’autista-guida e il periodo.",
+ "regions": [
+  {
+   "slug": "kigali",
+   "name": "Kigali",
+   "intro": "La capitale e la città d’arrivo: il Memoriale del genocidio, mercati e laboratori artigiani, con la prima e l’ultima notte vicino all’aeroporto."
+  },
+  {
+   "slug": "north",
+   "name": "Parco nazionale dei Vulcani e Musanze",
+   "intro": "Trekking per osservare gorilla e cercopitechi dorati con partenza dall’ufficio del parco a Kinigi, la tomba di Dian Fossey e lodge tra la città di Musanze e il margine della foresta."
+  },
+  {
+   "slug": "west",
+   "name": "Nyungwe",
+   "intro": "Foresta pluviale montana nel sud-ovest, raggiungibile da Huye: osservazione degli scimpanzé, passerella tra le chiome e sentieri nel bosco."
+  },
+  {
+   "slug": "east",
+   "name": "Akagera",
+   "intro": "Il parco di savana del Ruanda al confine con la Tanzania, con laghi, escursioni in barca e safari a bordo del vostro veicolo o di quello del parco."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinazioni",
+   "title": "Quali località abbinare",
+   "description": "Scegliete tra i gorilla del nord, la foresta di Nyungwe e la savana di Akagera, con Kigali all’inizio e alla fine del viaggio."
+  },
+  {
+   "slug": "planning",
+   "name": "Pianificate il viaggio",
+   "title": "Prima di prenotare il viaggio",
+   "description": "Informatevi sul permesso per i gorilla, l’ingresso, il denaro, il periodo, l’autista-guida e il costo di dieci giorni in due."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerari",
+   "title": "Seguite l’itinerario notte per notte",
+   "description": "Cinque giorni per Kigali e i gorilla, oppure nove includendo Akagera e Nyungwe."
+  }
+ ]
+}

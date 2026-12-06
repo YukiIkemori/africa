@@ -1,0 +1,48 @@
+{
+ "title": "Ghiduri de călătorie în Namibia: Sossusvlei, Swakopmund și Etosha cu mașina",
+ "description": "Planificați un circuit cu mașina de la Windhoek la Sossusvlei, Swakopmund și Etosha: intrarea în țară, închirierea mașinii, taxe de parc, costuri, sezoane și siguranță.",
+ "heading": "Namibia",
+ "intro": "Majoritatea celor care vizitează Namibia pentru prima dată călătoresc cu mașina. Din Windhoek, un circuit de aproximativ 1 750 km coboară spre sud-vest, la dunele roșii din Sossusvlei, apoi merge spre vest, în orașul răcoros Swakopmund de pe Atlantic, și spre nord, la adăpătorile din Etosha. Majoritatea drumurilor sunt de pietriș. Zece zile este minimul obișnuit pentru acest circuit. Cu două săptămâni la dispoziție puteți adăuga gravurile rupestre și elefanții deșertului din Damaraland. Alegeți mai întâi traseul și mașina, apoi rezervați în funcție de ele cazarea și taberele din parcuri.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek și centrul țării",
+   "intro": "Windhoek, capitala și orașul de sosire, cu Aeroportul Internațional Hosea Kutako (WDH) la circa 40 km spre est și punctele de închiriere auto."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei și sudul",
+   "intro": "Dunele roșii și depresiunile albe de argilă din Sossusvlei și Deadvlei, în parcul Namib-Naukluft, și canionul râului Fish, în sudul îndepărtat."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund și coasta",
+   "intro": "Străzile din epoca germană și activitățile în deșert din Swakopmund, laguna Walvis Bay cu flamingi și foci și Coasta Scheletelor la nord."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha și Damaraland",
+   "intro": "Depresiunea sărată și adăpătorile iluminate din Etosha, gravurile rupestre de la Twyfelfontein și elefanții adaptați la deșert din Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinații",
+   "title": "Ce locuri puteți lega într-un itinerar",
+   "description": "Alegeți între dunele Namibului, coasta de la Swakopmund și fauna din Etosha. Aflați pentru fiecare unde să vă cazați și cât aveți de condus."
+  },
+  {
+   "slug": "planning",
+   "name": "Planificați călătoria",
+   "title": "Înainte de a vă hotărî",
+   "description": "Aflați cum obțineți viza și închiriați mașina, cum plătiți, care e sezonul potrivit, cum conduceți în siguranță pe pietriș și cât costă zece zile pentru două persoane."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerare",
+   "title": "Urmați traseul, noapte de noapte",
+   "description": "Zece zile pe circuitul clasic cu mașina sau paisprezece cu Damaraland și ambele laturi ale parcului Etosha."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Namibia en coche: guías de Sossusvlei, Swakopmund y Etosha",
+ "description": "Organiza una ruta en coche desde Windhoek hasta las dunas de Sossusvlei, Swakopmund y Etosha. Entrada, alquiler, tarifas de parques, costes, temporadas y seguridad.",
+ "heading": "Namibia",
+ "intro": "La mayoría de los primeros viajes a Namibia se hacen por carretera. Un circuito de unos 1.750 km sale de Windhoek hacia las dunas rojas de Sossusvlei al suroeste, la fresca ciudad atlántica de Swakopmund al oeste y las pozas de Etosha al norte, principalmente por pistas de grava. Lo habitual es necesitar al menos diez días. Con dos semanas puedes añadir los grabados rupestres y los elefantes del desierto de Damaraland. Decide primero el itinerario y el coche y, a partir de ahí, reserva los alojamientos y los campamentos de los parques.",
+ "regions": [
+  {
+   "slug": "central",
+   "name": "Windhoek y el centro",
+   "intro": "Windhoek, la capital y ciudad de llegada, con el aeropuerto internacional Hosea Kutako (WDH) a unos 40 km al este y las oficinas de alquiler de coches."
+  },
+  {
+   "slug": "south",
+   "name": "Sossusvlei y el sur",
+   "intro": "Las dunas rojas y las depresiones de arcilla blanca de Sossusvlei y Deadvlei, en el parque de Namib-Naukluft, y el cañón del río Fish, en el extremo sur."
+  },
+  {
+   "slug": "coast",
+   "name": "Swakopmund y la costa",
+   "intro": "Las calles de la época alemana y las actividades en el desierto de Swakopmund, la laguna de Walvis Bay con flamencos y lobos marinos y la costa de los Esqueletos al norte."
+  },
+  {
+   "slug": "north",
+   "name": "Etosha y Damaraland",
+   "intro": "La salina y las pozas iluminadas de Etosha, los grabados rupestres de Twyfelfontein y los elefantes adaptados al desierto de Damaraland."
+  }
+ ],
+ "sections": [
+  {
+   "slug": "destinations",
+   "name": "Destinos",
+   "title": "Qué lugares combinar",
+   "description": "Elige entre las dunas del Namib, la costa de Swakopmund y la fauna de Etosha, según el alojamiento y el trayecto que necesites para cada parada."
+  },
+  {
+   "slug": "planning",
+   "name": "Planifica tu viaje",
+   "title": "Qué resolver antes de reservar",
+   "description": "Infórmate sobre el visado, el coche de alquiler, el dinero, la temporada y la seguridad en pistas de grava, y calcula cuánto cuestan diez días para dos."
+  },
+  {
+   "slug": "itineraries",
+   "name": "Itinerarios",
+   "title": "Sigue la ruta noche a noche",
+   "description": "Diez días en el circuito clásico en coche o catorce con Damaraland y los dos lados de Etosha."
+  }
+ ]
+}
