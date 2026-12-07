@@ -1,0 +1,40 @@
+{
+ "stops": [
+  {"id": "cape-town", "guide": "south-africa/cape-town", "name": "Cape Town", "at": [18.41043, -33.92875], "label": "w", "nights": 2},
+  {"id": "cederberg", "name": "Cederberg", "at": [19.07931, -32.07075], "label": "e", "nights": 2},
+  {"id": "orange-river", "name": "Orange River", "at": [17.55666, -28.68626], "label": "w", "nights": 1},
+  {"id": "hobas", "guide": "fish-river-canyon", "name": "Fish River Canyon", "at": [17.71596, -27.61891], "label": "e", "nights": 1},
+  {"id": "aus", "name": "Aus", "at": [16.24397, -26.65289], "label": "s", "nights": 1},
+  {"id": "sesriem", "guide": "sossusvlei", "name": "Sesriem", "at": [15.80263, -24.4835], "label": "e", "nights": 2},
+  {"id": "swakopmund", "guide": "swakopmund", "name": "Swakopmund", "at": [14.52806, -22.67526], "label": "w", "nights": 3},
+  {"id": "windhoek", "guide": "windhoek", "name": "Windhoek", "at": [17.09235, -22.574], "label": "n", "nights": 1}
+ ],
+ "via": [
+  {"id": "cpt", "name": "Cape Town airport", "at": [18.597, -33.97], "label": "e"},
+  {"id": "clanwilliam", "name": "Clanwilliam", "at": [18.89104, -32.17855], "label": "w"},
+  {"id": "springbok", "name": "Springbok", "at": [17.8831, -29.66609], "label": "e"},
+  {"id": "vioolsdrif", "name": "Vioolsdrif", "at": [17.62558, -28.77079], "label": "e"},
+  {"id": "garub", "name": "Garub", "at": [15.94868, -26.59494], "label": "w"},
+  {"id": "deadvlei", "name": "Deadvlei", "at": [15.2925, -24.7593], "label": "s"},
+  {"id": "solitaire", "name": "Solitaire", "at": [16.00632, -23.89365], "label": "e"},
+  {"id": "walvis-bay", "name": "Walvis Bay", "at": [14.50711, -22.95576], "label": "w"},
+  {"id": "sandwich-harbour", "name": "Sandwich Harbour", "at": [14.47467, -23.39092], "label": "w"},
+  {"id": "wdh", "name": "Windhoek airport", "at": [17.47205, -22.4822], "label": "e"}
+ ],
+ "legs": [
+  {"mode": "road", "path": ["cpt", "cape-town"]},
+  {"mode": "road", "path": ["cape-town", "cpt", [18.54, -33.71], [18.72, -33.46], [18.69, -33.09], [18.99, -32.6], "clanwilliam", "cederberg"]},
+  {"mode": "road", "path": ["cederberg", "clanwilliam", [18.61, -31.86], [18.73, -31.62], [18.7, -31.45], [18.28, -31.06], [17.94, -30.52], "springbok", [17.74, -29.26], [17.86, -29.09], "vioolsdrif", "orange-river"]},
+  {"mode": "road", "path": ["orange-river", [17.39, -28.33], [17.45, -28.2], [17.6, -28.16], [17.57, -27.97], [17.68, -27.93], "hobas"]},
+  {"mode": "road", "path": ["hobas", [17.95, -27.48], [17.87, -27.06], [17.93, -26.78], [17.34, -26.8], [16.78, -26.62], "aus"]},
+  {"mode": "road", "path": ["aus", "garub"], "daytrip": true},
+  {"mode": "road", "path": ["aus", [16.45, -26.53], [16.61, -26.11], [16.79, -25.92], [16.5, -25.84], [16.33, -25.64], [16.32, -25.46], [16.42, -25.38], [16.17, -25.31], [16.09, -25.04], [15.81, -24.68], "sesriem"]},
+  {"mode": "road", "path": ["sesriem", [15.58, -24.7], "deadvlei"], "daytrip": true},
+  {"mode": "road", "path": ["sesriem", [15.91, -24.45], [15.88, -24.28], "solitaire", [15.76, -23.49], [15.85, -23.3], [15.47, -23.31], [14.92, -23.02], "walvis-bay", "swakopmund"]},
+  {"mode": "road", "path": ["swakopmund", "walvis-bay", "sandwich-harbour"], "daytrip": true},
+  {"mode": "road", "path": ["swakopmund", [15.04, -22.39], [15.32, -21.99], [16.45, -21.89], [16.89, -21.97], "windhoek"]},
+  {"mode": "road", "path": ["windhoek", "wdh"]}
+ ],
+ "legend": "se",
+ "bbox": [12.6, -34.4, 20.2, -21.7]
+}
