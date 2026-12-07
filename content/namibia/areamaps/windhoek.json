@@ -1,0 +1,14 @@
+{
+  "city": "windhoek", "bbox": [17.0391, -22.618, 17.1111, -22.5181], "afterSection": 5, "legend": "sw",
+  "areas": [
+    {"id": "centre", "name": "The centre", "color": "a", "names": {"de": "Das Zentrum", "fr": "Le centre", "it": "Il centro", "es": "El centro", "sv": "Centrum", "nl": "Het centrum", "da": "Centrum", "no": "Sentrum", "fi": "Keskusta", "pl": "Centrum", "pt": "O centro", "cs": "Centrum", "hu": "A belváros", "ro": "Centrul"}, "shape": [[17.09012, -22.57471], [17.08658, -22.57489], [17.08343, -22.5734], [17.0805, -22.56813], [17.08215, -22.56363], [17.08867, -22.56029], [17.09367, -22.56183], [17.09599, -22.5662], [17.0941, -22.57156]], "labelAt": [17.08825, -22.56085]},
+    {"id": "katutura", "name": "Katutura", "color": "b", "shape": [[17.05412, -22.53542], [17.04929, -22.53727], [17.04446, -22.53542], [17.04246, -22.53096], [17.04446, -22.5265], [17.04929, -22.52465], [17.05412, -22.5265], [17.05612, -22.53096]], "labelAt": [17.04824, -22.53678]}
+  ],
+  "points": [
+    {"id": "christuskirche", "name": "Christuskirche", "at": [17.08732, -22.56775], "kind": "sight", "area": "centre", "osm": "way/903001192", "label": "w"},
+    {"id": "museum", "name": "Independence Memorial Museum", "at": [17.088, -22.56872], "kind": "sight", "area": "centre", "osm": "way/311181729", "label": "s"},
+    {"id": "tintenpalast", "name": "Tintenpalast", "at": [17.08917, -22.56658], "kind": "sight", "area": "centre", "osm": "way/116564329", "label": "e"},
+    {"id": "single-quarters", "name": "Single Quarters", "at": [17.04929, -22.53096], "kind": "sight", "area": "katutura", "osm": "way/484799027", "label": "e"},
+    {"id": "eros", "name": "Eros Airport", "at": [17.0798, -22.60507], "kind": "airport", "osm": "way/87539034", "label": "e"}
+  ]
+}

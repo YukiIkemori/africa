@@ -1,0 +1,167 @@
+{
+  "country": "south-africa",
+  "slug": "johannesburg",
+  "city": "johannesburg",
+  "cc": "za",
+  "bbox": [
+    27.9987,
+    -26.2572,
+    28.0667,
+    -26.0876
+  ],
+  "afterSection": 1,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "sandton",
+      "name": "Sandton",
+      "color": "a",
+      "members": [
+        "mandela-square",
+        "sandton-station"
+      ],
+      "labelAt": [
+        28.04527,
+        -26.11553
+      ]
+    },
+    {
+      "id": "rosebank",
+      "name": "Rosebank",
+      "color": "b",
+      "members": [
+        "rosebank-station",
+        "rosebank-mall"
+      ],
+      "labelAt": [
+        28.03345,
+        -26.15611
+      ]
+    },
+    {
+      "id": "braamfontein",
+      "name": "Constitution Hill",
+      "color": "c",
+      "members": [
+        "constitution-hill",
+        "park-station"
+      ],
+      "labelAt": [
+        28.03389,
+        -26.20447
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "mandela-square",
+      "name": "Nelson Mandela Square",
+      "kind": "sight",
+      "osm": "way/223648937",
+      "at": [
+        28.05461,
+        -26.10727
+      ],
+      "label": "w"
+    },
+    {
+      "id": "sandton-station",
+      "name": "Sandton station",
+      "kind": "station",
+      "osm": "way/787960880",
+      "at": [
+        28.05686,
+        -26.1079
+      ],
+      "names": {
+        "de": "Bahnhof Sandton",
+        "fr": "Gare de Sandton",
+        "it": "Stazione di Sandton",
+        "es": "Estación de Sandton",
+        "sv": "Sandtons station",
+        "nl": "Station Sandton",
+        "da": "Sandton station",
+        "no": "Sandton stasjon",
+        "fi": "Sandtonin asema",
+        "pl": "Stacja Sandton",
+        "pt": "Estação de Sandton",
+        "cs": "Stanice Sandton",
+        "hu": "Sandtoni állomás",
+        "ro": "Stația Sandton"
+      },
+      "label": "e"
+    },
+    {
+      "id": "rosebank-station",
+      "name": "Rosebank station",
+      "kind": "station",
+      "osm": "node/6983544369",
+      "at": [
+        28.0438,
+        -26.14451
+      ],
+      "names": {
+        "de": "Bahnhof Rosebank",
+        "fr": "Gare de Rosebank",
+        "it": "Stazione di Rosebank",
+        "es": "Estación de Rosebank",
+        "sv": "Rosebanks station",
+        "nl": "Station Rosebank",
+        "da": "Rosebank station",
+        "no": "Rosebank stasjon",
+        "fi": "Rosebankin asema",
+        "pl": "Stacja Rosebank",
+        "pt": "Estação de Rosebank",
+        "cs": "Stanice Rosebank",
+        "hu": "Rosebanki állomás",
+        "ro": "Stația Rosebank"
+      },
+      "label": "n"
+    },
+    {
+      "id": "rosebank-mall",
+      "name": "Rosebank Mall",
+      "kind": "sight",
+      "osm": "way/140180089",
+      "at": [
+        28.04107,
+        -26.1466
+      ],
+      "label": "e"
+    },
+    {
+      "id": "constitution-hill",
+      "name": "Constitution Hill",
+      "kind": "sight",
+      "osm": "way/26352789",
+      "at": [
+        28.04254,
+        -26.18859
+      ],
+      "label": "e"
+    },
+    {
+      "id": "park-station",
+      "name": "Park Station",
+      "kind": "station",
+      "osm": "node/6983463551",
+      "at": [
+        28.04163,
+        -26.19554
+      ],
+      "label": "e"
+    },
+    {
+      "id": "apartheid-museum",
+      "name": "Apartheid Museum",
+      "kind": "sight",
+      "osm": "way/122486194",
+      "at": [
+        28.00847,
+        -26.23754
+      ],
+      "label": "e"
+    }
+  ],
+  "radius": 1400
+}

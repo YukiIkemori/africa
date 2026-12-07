@@ -1,0 +1,16 @@
+{
+  "city": "swakopmund", "bbox": [14.4587, -23.019, 14.6698, -22.6339], "afterSection": 8, "legend": "sw",
+  "areas": [
+    {"id": "swakopmund", "name": "Central Swakopmund", "color": "a", "names": {"de": "Zentrum von Swakopmund", "fr": "Centre de Swakopmund", "it": "Centro di Swakopmund", "es": "Centro de Swakopmund", "sv": "Centrala Swakopmund", "nl": "Centrum van Swakopmund", "da": "Swakopmunds centrum", "no": "Sentrum av Swakopmund", "fi": "Swakopmundin keskusta", "pl": "Centrum Swakopmundu", "pt": "Centro de Swakopmund", "cs": "Centrum Swakopmundu", "hu": "Swakopmund belvárosa", "ro": "Centrul orașului Swakopmund"}, "shape": [[14.53317, -22.68733], [14.52237, -22.69399], [14.51861, -22.67439], [14.522, -22.67304], [14.52417, -22.66145], [14.53313, -22.6657], [14.53803, -22.67538]], "labelAt": [14.52384, -22.69274]},
+    {"id": "walvis-bay", "name": "Walvis Bay", "color": "b", "shape": [[14.49256, -22.98599], [14.48213, -22.98981], [14.4714, -22.9852], [14.4868, -22.96808], [14.47915, -22.95961], [14.48264, -22.95651], [14.47953, -22.95345], [14.48168, -22.9448], [14.48852, -22.94696], [14.48615, -22.95451], [14.49465, -22.95065], [14.49683, -22.95488], [14.497, -22.97649]], "labelAt": [14.47829, -22.98808]}
+  ],
+  "points": [
+    {"id": "mole", "name": "The Mole", "at": [14.52029, -22.67439], "kind": "sight", "area": "swakopmund", "names": {"de": "Die Mole", "fr": "Le Mole", "it": "Il Mole", "es": "El Mole", "sv": "Mole", "nl": "De Mole", "da": "Mole", "no": "Mole", "fi": "Mole", "pl": "Mole", "pt": "O Mole", "cs": "Mole", "hu": "A Mole", "ro": "Mole"}, "osm": "node/3847398092", "label": "w"},
+    {"id": "swakop-museum", "name": "Swakopmund Museum", "at": [14.52338, -22.67579], "kind": "sight", "area": "swakopmund", "osm": "node/973766541", "label": "ne"},
+    {"id": "jetty", "name": "Jetty", "at": [14.52038, -22.68072], "kind": "sight", "area": "swakopmund", "names": {"de": "Seebrücke", "fr": "Jetée", "it": "Pontile", "es": "Muelle", "sv": "Piren", "nl": "Pier", "da": "Molen", "no": "Brygga", "fi": "Laituri", "pl": "Molo", "pt": "Píer", "cs": "Molo", "hu": "Móló", "ro": "Debarcaderul"}, "osm": "node/4174207795", "label": "e"},
+    {"id": "walvis-waterfront", "name": "Walvis Bay Waterfront", "at": [14.48262, -22.95819], "kind": "port", "area": "walvis-bay", "osm": "node/8998580047", "label": "e"},
+    {"id": "lagoon", "name": "Lagoon Promenade", "at": [14.48234, -22.9763], "kind": "sight", "area": "walvis-bay", "osm": "way/373444502", "label": "e"},
+    {"id": "dune-7", "name": "Dune 7", "at": [14.59465, -22.96965], "kind": "sight", "osm": "node/175280027", "label": "e"},
+    {"id": "wvb", "name": "Walvis Bay Airport", "at": [14.64617, -22.97847], "kind": "airport", "osm": "way/88288343", "label": "w"}
+  ]
+}
