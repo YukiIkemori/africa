@@ -650,3 +650,25 @@ Branch `claude/project-thread-knahy5`.
   Downstairs (read 1 December) showed sold out 7–13 December; the Budget Double is ZAR 1,550 with a two-night minimum.
   Four Rosmead's shared note says "for mountain views", on none of its pages. transport-south-africa's "a trip costs
   ZAR 15" should read "from ZAR 15". Re-read all three at the next South Africa edit.
+
+## City stay guide where-to-stay-cape-town: translations and publication (2026-12-07)
+
+Stage: **public** (all 15 languages). English `review.status` and registry `published`; area map moved from
+`docs/research/area-maps/held/` to `content/south-africa/areamaps/where-to-stay-cape-town.json`.
+
+- Translation: 14 languages by Claude (Sonnet) workers, one per language, from the reviewed English merged in PR #55
+  (commit 42267336). Number formats by `translation_numbers.py` (the Bank of Tanzania rate line in the Zanzibar sources
+  keeps the English style: the checker rejects a grouped number with a 3-4 digit decimal).
+- Precheck (separate Sonnet workers): full fidelity review of every string in each language (about 180 fixes over the
+  three guides, mostly grammar and calques); cross-language check of 17 misread sentences (40 fixes, 10 booking-critical:
+  pt "one way" as "per trip"); residual sample seed 41207 (150 rows per language over the three guides, 50 per guide):
+  all 14 passed (0-5 rows, 0 booking-critical).
+- Review (fresh Sonnet workers): acceptance sample seed 90731 (the 34 long strings not in the precheck sample, all
+  medium strings and source notes to 150 rows; the three guides have only about 184 long strings). 12 languages passed
+  (0-3 rows, at most 1 booking-critical). da failed (one repeated phrase: "natten til den 14." for the night of
+  14 December, 7 rate lines) and cs failed (6/150, weekday abbreviations "po"/"ne" read as after/not, self-catering as
+  room only). Both had a second full review by new workers (da 8 fixes, cs 31 fixes) and a final sample with seed 55123:
+  da 2/150, cs 0/150, both 0 booking-critical. The date wording was then checked in the other 12 languages (no had the
+  same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
+- Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
+  decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
