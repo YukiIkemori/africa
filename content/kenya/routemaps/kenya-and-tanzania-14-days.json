@@ -1,0 +1,302 @@
+{
+  "stops": [
+    {
+      "id": "nairobi",
+      "at": [
+        36.8088297,
+        -1.3222748
+      ],
+      "guide": "nairobi",
+      "name": "Nairobi",
+      "nights": [
+        1,
+        1
+      ],
+      "label": "n"
+    },
+    {
+      "id": "maasai-mara",
+      "at": [
+        35.0250372,
+        -1.4015973
+      ],
+      "guide": "maasai-mara",
+      "name": "Maasai Mara",
+      "nights": 3,
+      "label": "w"
+    },
+    {
+      "id": "tarangire",
+      "at": [
+        35.95531,
+        -3.86749
+      ],
+      "guide": "tanzania/tarangire-and-lake-manyara",
+      "name": "Tarangire",
+      "nights": 1,
+      "label": "s"
+    },
+    {
+      "id": "serengeti",
+      "at": [
+        34.81909,
+        -2.44672
+      ],
+      "guide": "tanzania/serengeti",
+      "name": "Serengeti",
+      "nights": 2,
+      "label": "w"
+    },
+    {
+      "id": "ngorongoro",
+      "at": [
+        35.59525,
+        -3.33867
+      ],
+      "guide": "tanzania/ngorongoro-crater",
+      "name": "Ngorongoro",
+      "nights": 1,
+      "label": "sw"
+    },
+    {
+      "id": "stone-town",
+      "at": [
+        39.18718,
+        -6.16186
+      ],
+      "guide": "tanzania/zanzibar-stone-town",
+      "name": "Stone Town",
+      "nights": 1,
+      "label": "w"
+    },
+    {
+      "id": "nungwi",
+      "at": [
+        39.2992,
+        -5.72723
+      ],
+      "guide": "tanzania/zanzibar-beaches",
+      "name": "Nungwi",
+      "nights": 3,
+      "label": "e"
+    }
+  ],
+  "via": [
+    {
+      "id": "jkia",
+      "at": [
+        36.9288569,
+        -1.3169486
+      ],
+      "name": "Nairobi JKIA",
+      "label": "e"
+    },
+    {
+      "id": "ark",
+      "at": [
+        36.6335,
+        -3.3677
+      ],
+      "name": "Arusha Airport",
+      "label": "e"
+    },
+    {
+      "id": "olduvai",
+      "at": [
+        35.35235,
+        -2.99618
+      ],
+      "name": "Olduvai Gorge",
+      "label": "e"
+    },
+    {
+      "id": "crater",
+      "at": [
+        35.57881,
+        -3.17663
+      ],
+      "name": "Ngorongoro Crater",
+      "label": "e",
+      "guide": "tanzania/ngorongoro-crater",
+      "indexGuide": false
+    },
+    {
+      "id": "gol",
+      "at": [
+        35.09093,
+        -2.76799
+      ],
+      "name": "Gol kopjes",
+      "label": "ne"
+    }
+  ],
+  "legs": [
+    {
+      "mode": "road",
+      "path": [
+        "jkia",
+        "nairobi"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "nairobi",
+        "maasai-mara"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "maasai-mara",
+        "nairobi"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "nairobi",
+        "ark"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "ark",
+        [
+          36.102,
+          -3.55
+        ],
+        [
+          35.971,
+          -3.738
+        ],
+        "tarangire"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "tarangire",
+        [
+          35.971,
+          -3.738
+        ],
+        [
+          36.102,
+          -3.55
+        ],
+        [
+          35.856,
+          -3.377
+        ],
+        [
+          35.673,
+          -3.339
+        ],
+        [
+          35.592,
+          -3.299
+        ],
+        [
+          35.5,
+          -3.2
+        ],
+        [
+          35.42,
+          -3.08
+        ],
+        [
+          35.3,
+          -2.98
+        ],
+        [
+          34.998,
+          -2.833
+        ],
+        "serengeti"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "serengeti",
+        "gol"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "serengeti",
+        [
+          34.998,
+          -2.833
+        ],
+        "olduvai",
+        [
+          35.42,
+          -3.08
+        ],
+        [
+          35.5,
+          -3.2
+        ],
+        [
+          35.592,
+          -3.299
+        ],
+        "ngorongoro"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "ngorongoro",
+        "crater"
+      ],
+      "daytrip": true
+    },
+    {
+      "mode": "road",
+      "path": [
+        "ngorongoro",
+        [
+          35.673,
+          -3.339
+        ],
+        [
+          35.856,
+          -3.377
+        ],
+        [
+          36.102,
+          -3.55
+        ],
+        "ark"
+      ]
+    },
+    {
+      "mode": "flight",
+      "path": [
+        "ark",
+        "stone-town"
+      ]
+    },
+    {
+      "mode": "road",
+      "path": [
+        "stone-town",
+        "nungwi"
+      ]
+    }
+  ],
+  "legend": "sw",
+  "width": 700,
+  "bbox": [
+    34.3,
+    -6.6,
+    39.9,
+    -0.9
+  ]
+}
