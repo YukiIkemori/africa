@@ -1,0 +1,267 @@
+{
+  "country": "kenya",
+  "slug": "where-to-stay-nairobi",
+  "city": "nairobi-wide",
+  "cc": "ke",
+  "bbox": [
+    36.672,
+    -1.3915,
+    36.9502,
+    -1.243
+  ],
+  "afterSection": 0,
+  "legend": "sw",
+  "radius": 1300,
+  "areas": [
+    {
+      "id": "karen",
+      "name": "Karen and Lang'ata",
+      "color": "a",
+      "members": [
+        "giraffe-centre",
+        "blixen",
+        "sheldrick"
+      ],
+      "names": {
+        "de": "Karen und Lang'ata",
+        "fr": "Karen et Lang'ata",
+        "it": "Karen e Lang'ata",
+        "es": "Karen y Lang'ata",
+        "sv": "Karen och Lang'ata",
+        "nl": "Karen en Lang'ata",
+        "da": "Karen og Lang'ata",
+        "no": "Karen og Lang'ata",
+        "fi": "Karen ja Lang'ata",
+        "pl": "Karen i Lang'ata",
+        "pt": "Karen e Lang'ata",
+        "cs": "Karen a Lang'ata",
+        "hu": "Karen és Lang'ata",
+        "ro": "Karen și Lang'ata"
+      }
+    },
+    {
+      "id": "westlands",
+      "name": "Westlands",
+      "color": "b",
+      "members": [
+        "sarit",
+        "westgate"
+      ],
+      "labelAt": [
+        36.8015,
+        -1.2465
+      ],
+      "fixed": true
+    },
+    {
+      "id": "upper-hill",
+      "name": "Upper Hill and Wilson",
+      "color": "c",
+      "members": [
+        "britam",
+        "wilson"
+      ],
+      "labelAt": [
+        36.775,
+        -1.334
+      ],
+      "fixed": true,
+      "names": {
+        "de": "Upper Hill und Wilson",
+        "fr": "Upper Hill et Wilson",
+        "it": "Upper Hill e Wilson",
+        "es": "Upper Hill y Wilson",
+        "sv": "Upper Hill och Wilson",
+        "nl": "Upper Hill en Wilson",
+        "da": "Upper Hill og Wilson",
+        "no": "Upper Hill og Wilson",
+        "fi": "Upper Hill ja Wilson",
+        "pl": "Upper Hill i Wilson",
+        "pt": "Upper Hill e Wilson",
+        "cs": "Upper Hill a Wilson",
+        "hu": "Upper Hill és Wilson",
+        "ro": "Upper Hill și Wilson"
+      }
+    },
+    {
+      "id": "kilimani",
+      "name": "Kilimani and the city centre",
+      "color": "d",
+      "members": [
+        "yaya",
+        "kicc"
+      ],
+      "names": {
+        "de": "Kilimani und das Stadtzentrum",
+        "fr": "Kilimani et le centre-ville",
+        "it": "Kilimani e il centro città",
+        "es": "Kilimani y el centro",
+        "sv": "Kilimani och stadskärnan",
+        "nl": "Kilimani en het stadscentrum",
+        "da": "Kilimani og bymidten",
+        "no": "Kilimani og sentrum",
+        "fi": "Kilimani ja keskusta",
+        "pl": "Kilimani i centrum miasta",
+        "pt": "Kilimani e o centro da cidade",
+        "cs": "Kilimani a centrum města",
+        "hu": "Kilimani és a belváros",
+        "ro": "Kilimani și centrul orașului"
+      }
+    },
+    {
+      "id": "mombasa-road",
+      "name": "Mombasa Road and JKIA",
+      "color": "e",
+      "members": [
+        "terminus",
+        "jkia"
+      ],
+      "names": {
+        "de": "Mombasa Road und JKIA",
+        "fr": "Mombasa Road et JKIA",
+        "it": "Mombasa Road e JKIA",
+        "es": "Mombasa Road y JKIA",
+        "sv": "Mombasa Road och JKIA",
+        "nl": "Mombasa Road en JKIA",
+        "da": "Mombasa Road og JKIA",
+        "no": "Mombasa Road og JKIA",
+        "fi": "Mombasa Road ja JKIA",
+        "pl": "Mombasa Road i JKIA",
+        "pt": "Mombasa Road e JKIA",
+        "cs": "Mombasa Road a JKIA",
+        "hu": "Mombasa Road és JKIA",
+        "ro": "Mombasa Road și JKIA"
+      }
+    }
+  ],
+  "points": [
+    {
+      "id": "giraffe-centre",
+      "name": "Giraffe Centre",
+      "kind": "sight",
+      "osm": "way/87639183",
+      "at": [
+        36.74459,
+        -1.37656
+      ]
+    },
+    {
+      "id": "blixen",
+      "name": "Karen Blixen Museum",
+      "kind": "sight",
+      "osm": "way/509224486",
+      "at": [
+        36.71251,
+        -1.35197
+      ],
+      "label": "s",
+      "fixed": true
+    },
+    {
+      "id": "sheldrick",
+      "name": "Elephant nursery",
+      "kind": "sight",
+      "osm": "node/3325510601",
+      "at": [
+        36.77305,
+        -1.37778
+      ],
+      "names": {
+        "de": "Elefantenwaisenhaus",
+        "fr": "Orphelinat des éléphants",
+        "it": "Orfanotrofio degli elefanti",
+        "es": "Orfanato de elefantes",
+        "sv": "Elefantbarnhemmet",
+        "nl": "Olifantenweeshuis",
+        "da": "Elefantbørnehjemmet",
+        "no": "Elefantbarnehjemmet",
+        "fi": "Norsuorpokoti",
+        "pl": "Sierociniec słoni",
+        "pt": "Orfanato de elefantes",
+        "cs": "Sloní sirotčinec",
+        "hu": "Elefántárvaház",
+        "ro": "Orfelinatul de elefanți"
+      }
+    },
+    {
+      "id": "sarit",
+      "name": "Sarit Centre",
+      "kind": "sight",
+      "osm": "relation/19282875",
+      "at": [
+        36.80142,
+        -1.26076
+      ]
+    },
+    {
+      "id": "westgate",
+      "name": "Westgate",
+      "kind": "sight",
+      "osm": "way/238852394",
+      "at": [
+        36.80317,
+        -1.25667
+      ]
+    },
+    {
+      "id": "britam",
+      "name": "Britam Tower",
+      "kind": "sight",
+      "osm": "way/1413935255",
+      "at": [
+        36.81322,
+        -1.30001
+      ]
+    },
+    {
+      "id": "wilson",
+      "name": "Wilson Airport",
+      "kind": "airport",
+      "osm": "way/305663625",
+      "at": [
+        36.81125,
+        -1.32412
+      ]
+    },
+    {
+      "id": "yaya",
+      "name": "Yaya Centre",
+      "kind": "sight",
+      "osm": "way/26772773",
+      "at": [
+        36.78775,
+        -1.29307
+      ]
+    },
+    {
+      "id": "kicc",
+      "name": "KICC",
+      "kind": "sight",
+      "osm": "way/1577485374",
+      "at": [
+        36.82343,
+        -1.28853
+      ]
+    },
+    {
+      "id": "terminus",
+      "name": "Nairobi Terminus (SGR)",
+      "kind": "station",
+      "osm": "node/13596656751",
+      "at": [
+        36.89807,
+        -1.35536
+      ]
+    },
+    {
+      "id": "jkia",
+      "name": "JKIA",
+      "kind": "airport",
+      "osm": "relation/11951583",
+      "at": [
+        36.92886,
+        -1.31695
+      ]
+    }
+  ]
+}

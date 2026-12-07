@@ -1,0 +1,269 @@
+{
+  "country": "south-africa",
+  "slug": "where-to-stay-cape-town",
+  "city": "cape-town-wide",
+  "cc": "za",
+  "bbox": [
+    18.3698,
+    -33.9587,
+    18.4342,
+    -33.8957
+  ],
+  "afterSection": 0,
+  "legend": "sw",
+  "radius": 650,
+  "areas": [
+    {
+      "id": "gardens",
+      "name": "Gardens and Oranjezicht",
+      "color": "a",
+      "members": [
+        "company-garden",
+        "oranjezicht-farm"
+      ],
+      "names": {
+        "de": "Gardens und Oranjezicht",
+        "fr": "Gardens et Oranjezicht",
+        "it": "Gardens e Oranjezicht",
+        "es": "Gardens y Oranjezicht",
+        "sv": "Gardens och Oranjezicht",
+        "nl": "Gardens en Oranjezicht",
+        "da": "Gardens og Oranjezicht",
+        "no": "Gardens og Oranjezicht",
+        "fi": "Gardens ja Oranjezicht",
+        "pl": "Gardens i Oranjezicht",
+        "pt": "Gardens e Oranjezicht",
+        "cs": "Gardens a Oranjezicht",
+        "hu": "Gardens és Oranjezicht",
+        "ro": "Gardens și Oranjezicht"
+      }
+    },
+    {
+      "id": "waterfront",
+      "name": "V&A Waterfront and De Waterkant",
+      "color": "b",
+      "members": [
+        "zeitz",
+        "mandela-gateway",
+        "de-waterkant"
+      ],
+      "names": {
+        "de": "V&A Waterfront und De Waterkant",
+        "fr": "V&A Waterfront et De Waterkant",
+        "it": "V&A Waterfront e De Waterkant",
+        "es": "V&A Waterfront y De Waterkant",
+        "sv": "V&A Waterfront och De Waterkant",
+        "nl": "V&A Waterfront en De Waterkant",
+        "da": "V&A Waterfront og De Waterkant",
+        "no": "V&A Waterfront og De Waterkant",
+        "fi": "V&A Waterfront ja De Waterkant",
+        "pl": "V&A Waterfront i De Waterkant",
+        "pt": "V&A Waterfront e De Waterkant",
+        "cs": "V&A Waterfront a De Waterkant",
+        "hu": "V&A Waterfront és De Waterkant",
+        "ro": "V&A Waterfront și De Waterkant"
+      }
+    },
+    {
+      "id": "green-point",
+      "name": "Green Point",
+      "color": "c",
+      "members": [
+        "green-point-park",
+        "stadium"
+      ]
+    },
+    {
+      "id": "sea-point",
+      "name": "Sea Point",
+      "color": "d",
+      "members": [
+        "sea-point-pavilion"
+      ]
+    },
+    {
+      "id": "camps-bay",
+      "name": "Camps Bay",
+      "color": "e",
+      "members": [
+        "camps-bay-beach"
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "company-garden",
+      "name": "Company's Garden",
+      "kind": "sight",
+      "osm": "way/8035472",
+      "at": [
+        18.41733,
+        -33.92722
+      ]
+    },
+    {
+      "id": "oranjezicht-farm",
+      "name": "Oranjezicht City Farm",
+      "kind": "sight",
+      "osm": "way/42307005",
+      "at": [
+        18.41483,
+        -33.94222
+      ]
+    },
+    {
+      "id": "zeitz",
+      "name": "Zeitz MOCAA",
+      "kind": "sight",
+      "osm": "way/36852808",
+      "at": [
+        18.423,
+        -33.9084
+      ]
+    },
+    {
+      "id": "mandela-gateway",
+      "name": "Robben Island ferry",
+      "kind": "port",
+      "osm": "way/158441582",
+      "at": [
+        18.42252,
+        -33.90645
+      ],
+      "names": {
+        "de": "Fähre nach Robben Island",
+        "fr": "Ferry pour Robben Island",
+        "it": "Traghetto per Robben Island",
+        "es": "Ferri a Robben Island",
+        "sv": "Färjan till Robben Island",
+        "nl": "Veerboot naar Robben Island",
+        "da": "Færgen til Robben Island",
+        "no": "Fergen til Robben Island",
+        "fi": "Robben Islandin lautta",
+        "pl": "Prom na Robben Island",
+        "pt": "Ferry para Robben Island",
+        "cs": "Trajekt na Robben Island",
+        "hu": "Komp Robben Islandre",
+        "ro": "Feribotul spre Robben Island"
+      }
+    },
+    {
+      "id": "de-waterkant",
+      "name": "De Waterkant",
+      "kind": "sight",
+      "osm": "relation/11347571",
+      "at": [
+        18.41982,
+        -33.91508
+      ]
+    },
+    {
+      "id": "green-point-park",
+      "name": "Green Point Park",
+      "kind": "sight",
+      "osm": "way/44948367",
+      "at": [
+        18.40129,
+        -33.9046
+      ]
+    },
+    {
+      "id": "stadium",
+      "name": "Cape Town Stadium",
+      "kind": "sight",
+      "osm": "way/626140250",
+      "at": [
+        18.41115,
+        -33.90346
+      ],
+      "names": {
+        "de": "Stadion Kapstadt",
+        "fr": "Stade du Cap",
+        "it": "Stadio di Città del Capo",
+        "es": "Estadio de Ciudad del Cabo",
+        "sv": "Kapstadens stadion",
+        "nl": "Stadion van Kaapstad",
+        "da": "Cape Town Stadium",
+        "no": "Cape Town Stadium",
+        "fi": "Kapkaupungin stadion",
+        "pl": "Stadion w Kapsztadzie",
+        "pt": "Estádio da Cidade do Cabo",
+        "cs": "Stadion Kapské Město",
+        "hu": "Fokvárosi stadion",
+        "ro": "Stadionul Cape Town"
+      }
+    },
+    {
+      "id": "sea-point-pavilion",
+      "name": "Sea Point Pavilion",
+      "kind": "sight",
+      "osm": "way/192936475",
+      "at": [
+        18.38457,
+        -33.91837
+      ]
+    },
+    {
+      "id": "camps-bay-beach",
+      "name": "Camps Bay Beach",
+      "kind": "sight",
+      "osm": "way/5087973",
+      "at": [
+        18.37772,
+        -33.95091
+      ]
+    },
+    {
+      "id": "cableway",
+      "name": "Cableway lower station",
+      "kind": "station",
+      "osm": "way/28198399",
+      "at": [
+        18.40321,
+        -33.94839
+      ],
+      "names": {
+        "de": "Talstation der Seilbahn",
+        "fr": "Station inférieure du téléphérique",
+        "it": "Stazione a valle della funivia",
+        "es": "Estación inferior del teleférico",
+        "sv": "Linbanans dalstation",
+        "nl": "Dalstation van de kabelbaan",
+        "da": "Svævebanens dalstation",
+        "no": "Taubanens nedre stasjon",
+        "fi": "Köysiradan ala-asema",
+        "pl": "Dolna stacja kolejki linowej",
+        "pt": "Estação inferior do teleférico",
+        "cs": "Dolní stanice lanovky",
+        "hu": "A felvonó alsó állomása",
+        "ro": "Stația de jos a telecabinei"
+      }
+    },
+    {
+      "id": "cape-town-station",
+      "name": "Cape Town station",
+      "kind": "station",
+      "osm": "node/288676470",
+      "at": [
+        18.42635,
+        -33.92242
+      ],
+      "names": {
+        "de": "Bahnhof Kapstadt",
+        "fr": "Gare du Cap",
+        "it": "Stazione di Città del Capo",
+        "es": "Estación de Ciudad del Cabo",
+        "sv": "Kapstadens station",
+        "nl": "Station Kaapstad",
+        "da": "Cape Town station",
+        "no": "Cape Town stasjon",
+        "fi": "Kapkaupungin asema",
+        "pl": "Dworzec w Kapsztadzie",
+        "pt": "Estação da Cidade do Cabo",
+        "cs": "Nádraží Kapské Město",
+        "hu": "Fokvárosi pályaudvar",
+        "ro": "Gara Cape Town"
+      }
+    }
+  ]
+}

@@ -625,3 +625,28 @@ site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launc
 Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
 `site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
 checks: see the PR "AfricaVela: publish all six countries".
+
+## City stay guide: where-to-stay-cape-town (English reviewed, 2026-12-07)
+
+Yuki's request (2026-12-07, project thread "アフリカベラに都市別の宿ガイドを足す"): city stay guides for Cape Town,
+Zanzibar and Nairobi on the AsiaVela model, with Stay22 boxes, English first, then acceptance; translations later.
+Branch `claude/project-thread-knahy5`.
+
+- Stage: **english-reviewed**. `review.status` and registry status are `reviewed`, not `published`: the country is
+  public, so a published English-only guide would go live alone. The guide is not built until its 14 translations
+  are reviewed; then the publisher sets `published` for all 15 languages together.
+- Writer, eight blind-score rounds (fresh scorer each round, `briefs/editor.md`): 7.0 -> 7.5 -> 8.0 -> 7.5-8.0,
+  plateaued; closed by the stop rule (review skill 2b). One set of hotel picks per district: districts shared
+  with `where-to-stay-south-africa` reuse its three hotels word for word.
+- Precheck and review by separate agents: claims ledger `docs/precheck/south-africa/english-claims.json` (this slug), notes
+  `docs/precheck/south-africa/city-stay-cape-town.md`. Review recheck of 20 random ok claims: see the guide's review.notes.
+  Pages were read with WebFetch (the session's proxy blocked curl), quotes saved under .work (not committed).
+- Photos: Commons, approved by the area-maps thread; hero checked by the reviewer. Area map built from OSM and
+  held in `docs/research/area-maps/held/south-africa--where-to-stay-cape-town.json` (validate.py only accepts maps of published
+  guides): move it to `content/south-africa/areamaps/` at publication.
+- At publication also: add a `site/stay-picks.json` entry if the destination guide should show these picks, and
+  consider linking the guide from the destination guide's `related`.
+- Open (shared with where-to-stay-south-africa and south-africa-trip-cost): The Cape Colonial's ZAR 1,400 Budget Double
+  Downstairs (read 1 December) showed sold out 7–13 December; the Budget Double is ZAR 1,550 with a two-night minimum.
+  Four Rosmead's shared note says "for mountain views", on none of its pages. transport-south-africa's "a trip costs
+  ZAR 15" should read "from ZAR 15". Re-read all three at the next South Africa edit.
