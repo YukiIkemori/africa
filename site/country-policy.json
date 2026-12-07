@@ -1,15 +1,29 @@
 {
   "countries": {
-    "south-africa": "hidden",
-    "kenya": "hidden",
-    "tanzania": "hidden",
-    "namibia": "hidden",
-    "rwanda": "hidden",
-    "mauritius": "hidden"
+    "south-africa": "public",
+    "kenya": "public",
+    "tanzania": "public",
+    "namibia": "public",
+    "rwanda": "public",
+    "mauritius": "public"
   },
   "countriesNote": "hidden until an edition is reviewed and published (skill africavela-publish). Order and slugs follow SLUGS in generate.py; slugs never change after launch.",
   "liveLanguages": [
-    "en"
+    "en",
+    "de",
+    "fr",
+    "it",
+    "es",
+    "sv",
+    "nl",
+    "da",
+    "no",
+    "fi",
+    "pl",
+    "pt",
+    "cs",
+    "hu",
+    "ro"
   ],
   "liveLanguagesNote": "Languages whose pages are indexed. Set at launch (LatamVela went English first, then added the other 14 once translations were reviewed). Pages in a language not listed here are built noindex and stay out of hreflang and the sitemaps.",
   "homeHero": "south-africa",

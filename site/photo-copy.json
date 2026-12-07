@@ -1,62 +1,167 @@
 {
   "en": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Table Mountain above the Atlantic · Cape Town, South Africa",
+      "kenya": "Wildebeest and gazelles on the open grassland · Maasai Mara, Kenya",
+      "tanzania": "Zebras under a flat-topped acacia · Serengeti, Tanzania",
+      "namibia": "Dead camelthorn trees on the clay pan · Deadvlei, Namibia",
+      "rwanda": "A mountain gorilla mother and baby · Volcanoes National Park, Rwanda",
+      "mauritius": "Le Morne Brabant above the lagoon · Le Morne, Mauritius"
+    },
     "changes": "Resized and converted to WebP; displayed with responsive crops."
   },
   "de": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Der Tafelberg über dem Atlantik · Kapstadt, Südafrika",
+      "kenya": "Gnus und Gazellen im offenen Grasland · Maasai Mara, Kenia",
+      "tanzania": "Zebras unter einer Schirmakazie · Serengeti, Tansania",
+      "namibia": "Abgestorbene Kameldornbäume auf der Tonpfanne · Deadvlei, Namibia",
+      "rwanda": "Berggorilla-Mutter mit Jungtier · Volcanoes-Nationalpark, Ruanda",
+      "mauritius": "Der Le Morne Brabant über der Lagune · Le Morne, Mauritius"
+    },
     "changes": "Größe angepasst und in WebP umgewandelt; bei der Anzeige je nach Bildschirmgröße zugeschnitten."
   },
   "sv": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Taffelberget ovanför Atlanten · Kapstaden, Sydafrika",
+      "kenya": "Gnuer och gaseller på den öppna savannen · Maasai Mara, Kenya",
+      "tanzania": "Zebror under en paraplyakacia · Serengeti, Tanzania",
+      "namibia": "Döda kameltornsträd på lerpannan · Deadvlei, Namibia",
+      "rwanda": "En bergsgorillamamma med unge · Volcanoes nationalpark, Rwanda",
+      "mauritius": "Le Morne Brabant ovanför lagunen · Le Morne, Mauritius"
+    },
     "changes": "Storleken ändrad och bilden konverterad till WebP; beskärningen anpassas vid visning."
   },
   "fr": {
-    "captions": {},
+    "captions": {
+      "south-africa": "La montagne de la Table au-dessus de l’Atlantique · Le Cap, Afrique du Sud",
+      "kenya": "Gnous et gazelles dans la savane ouverte · Maasai Mara, Kenya",
+      "tanzania": "Zèbres sous un acacia parasol · Serengeti, Tanzanie",
+      "namibia": "Acacias morts sur la cuvette d’argile · Deadvlei, Namibie",
+      "rwanda": "Une mère gorille des montagnes et son petit · parc national des Volcans, Rwanda",
+      "mauritius": "Le Morne Brabant au-dessus du lagon · Le Morne, Maurice"
+    },
     "changes": "Redimensionnée et convertie en WebP ; recadrage adapté à l’affichage."
   },
   "it": {
-    "captions": {},
+    "captions": {
+      "south-africa": "La Montagna della Tavola sopra l’Atlantico · Città del Capo, Sudafrica",
+      "kenya": "Gnu e gazzelle nella prateria aperta · Maasai Mara, Kenya",
+      "tanzania": "Zebre sotto un’acacia a ombrello · Serengeti, Tanzania",
+      "namibia": "Acacie morte sulla conca d’argilla · Deadvlei, Namibia",
+      "rwanda": "Una madre gorilla di montagna con il piccolo · Parco nazionale dei Vulcani, Ruanda",
+      "mauritius": "Il Le Morne Brabant sopra la laguna · Le Morne, Mauritius"
+    },
     "changes": "Immagine ridimensionata e convertita in WebP; ritaglio adattato alla visualizzazione."
   },
   "es": {
-    "captions": {},
+    "captions": {
+      "south-africa": "La montaña de la Mesa sobre el Atlántico · Ciudad del Cabo, Sudáfrica",
+      "kenya": "Ñus y gacelas en la pradera abierta · Maasai Mara, Kenia",
+      "tanzania": "Cebras bajo una acacia de copa plana · Serengeti, Tanzania",
+      "namibia": "Acacias muertas sobre la hondonada de arcilla · Deadvlei, Namibia",
+      "rwanda": "Una madre gorila de montaña con su cría · Parque Nacional de los Volcanes, Ruanda",
+      "mauritius": "El Le Morne Brabant sobre la laguna · Le Morne, Mauricio"
+    },
     "changes": "Tamaño modificado y conversión a WebP; el recorte se adapta a la pantalla."
   },
   "pt": {
-    "captions": {},
+    "captions": {
+      "south-africa": "A Montanha da Mesa sobre o Atlântico · Cidade do Cabo, África do Sul",
+      "kenya": "Gnus e gazelas na savana aberta · Maasai Mara, Quénia",
+      "tanzania": "Zebras debaixo de uma acácia de copa plana · Serengeti, Tanzânia",
+      "namibia": "Acácias mortas sobre a bacia de argila · Deadvlei, Namíbia",
+      "rwanda": "Uma mãe gorila-das-montanhas com a cria · Parque Nacional dos Vulcões, Ruanda",
+      "mauritius": "O Le Morne Brabant sobre a lagoa · Le Morne, Maurícia"
+    },
     "changes": "Imagem redimensionada e convertida para WebP; recorte adaptado à apresentação."
   },
   "nl": {
-    "captions": {},
+    "captions": {
+      "south-africa": "De Tafelberg boven de Atlantische Oceaan · Kaapstad, Zuid-Afrika",
+      "kenya": "Gnoes en gazellen op de open grasvlakte · Maasai Mara, Kenia",
+      "tanzania": "Zebra’s onder een schermacacia · Serengeti, Tanzania",
+      "namibia": "Dode kameeldoornbomen op de kleipan · Deadvlei, Namibië",
+      "rwanda": "Een berggorillamoeder met jong · Nationaal park Volcanoes, Rwanda",
+      "mauritius": "Le Morne Brabant boven de lagune · Le Morne, Mauritius"
+    },
     "changes": "Formaat aangepast en omgezet naar WebP; de uitsnede past zich aan de schermgrootte aan."
   },
   "da": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Taffelbjerget over Atlanterhavet · Cape Town, Sydafrika",
+      "kenya": "Gnuer og gazeller på den åbne græsslette · Maasai Mara, Kenya",
+      "tanzania": "Zebraer under en paraplyakacie · Serengeti, Tanzania",
+      "namibia": "Døde kameltorntræer på lerpanden · Deadvlei, Namibia",
+      "rwanda": "En bjerggorillamor med sin unge · Volcanoes Nationalpark, Rwanda",
+      "mauritius": "Le Morne Brabant over lagunen · Le Morne, Mauritius"
+    },
     "changes": "Størrelsen er ændret og billedet konverteret til WebP; beskæringen tilpasses visningen."
   },
   "no": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Table Mountain over Atlanterhavet · Cape Town, Sør-Afrika",
+      "kenya": "Gnuer og gaseller på den åpne gressletten · Maasai Mara, Kenya",
+      "tanzania": "Sebraer under en paraplyakasie · Serengeti, Tanzania",
+      "namibia": "Døde kameltorntrær på leirpannen · Deadvlei, Namibia",
+      "rwanda": "En fjellgorillamor med unge · Volcanoes nasjonalpark, Rwanda",
+      "mauritius": "Le Morne Brabant over lagunen · Le Morne, Mauritius"
+    },
     "changes": "Størrelsen endret og bildet konvertert til WebP; beskjæringen tilpasses visningen."
   },
   "fi": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Pöytävuori Atlantin yllä · Kapkaupunki, Etelä-Afrikka",
+      "kenya": "Gnuita ja gaselleja avoimella ruohotasangolla · Maasai Mara, Kenia",
+      "tanzania": "Seeproja sateenvarjoakaasian alla · Serengeti, Tansania",
+      "namibia": "Kuolleita kamelinpiikkiakaasioita savipohjalla · Deadvlei, Namibia",
+      "rwanda": "Vuorigorillaemo ja poikanen · Volcanoesin kansallispuisto, Ruanda",
+      "mauritius": "Le Morne Brabant laguunin yllä · Le Morne, Mauritius"
+    },
     "changes": "Kokoa muutettu ja kuva muunnettu WebP-muotoon; rajaus mukautuu näyttökokoon."
   },
   "pl": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Góra Stołowa nad Atlantykiem · Kapsztad, RPA",
+      "kenya": "Gnu i gazele na otwartej sawannie · Maasai Mara, Kenia",
+      "tanzania": "Zebry pod parasolowatą akacją · Serengeti, Tanzania",
+      "namibia": "Martwe akacje na glinianej niecce · Deadvlei, Namibia",
+      "rwanda": "Samica goryla górskiego z młodym · Park Narodowy Wulkanów, Rwanda",
+      "mauritius": "Le Morne Brabant nad laguną · Le Morne, Mauritius"
+    },
     "changes": "Zmieniono rozmiar i przekonwertowano do WebP; kadr dostosowuje się do rozmiaru ekranu."
   },
   "cs": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Stolová hora nad Atlantikem · Kapské Město, Jihoafrická republika",
+      "kenya": "Pakoně a gazely na otevřené travnaté pláni · Maasai Mara, Keňa",
+      "tanzania": "Zebry pod deštníkovitou akácií · Serengeti, Tanzanie",
+      "namibia": "Odumřelé akácie na jílové pánvi · Deadvlei, Namibie",
+      "rwanda": "Samice gorily horské s mládětem · Národní park sopek, Rwanda",
+      "mauritius": "Le Morne Brabant nad lagunou · Le Morne, Mauricius"
+    },
     "changes": "Úprava velikosti a převod do WebP; ořez se přizpůsobuje velikosti obrazovky."
   },
   "hu": {
-    "captions": {},
+    "captions": {
+      "south-africa": "A Tábla-hegy az Atlanti-óceán felett · Fokváros, Dél-afrikai Köztársaság",
+      "kenya": "Gnúk és gazellák a nyílt füves síkságon · Maasai Mara, Kenya",
+      "tanzania": "Zebrák egy ernyőakácia alatt · Serengeti, Tanzánia",
+      "namibia": "Elhalt akáciák az agyagos mélyedésben · Deadvlei, Namíbia",
+      "rwanda": "Hegyi gorilla anya a kicsinyével · Vulkánok Nemzeti Park, Ruanda",
+      "mauritius": "A Le Morne Brabant a lagúna felett · Le Morne, Mauritius"
+    },
     "changes": "Átméretezve és WebP formátumba konvertálva; megjelenítéskor a képernyőmérethez igazított képkivágással."
   },
   "ro": {
-    "captions": {},
+    "captions": {
+      "south-africa": "Muntele Table deasupra Atlanticului · Cape Town, Africa de Sud",
+      "kenya": "Gnu și gazele pe pajiștea deschisă · Maasai Mara, Kenya",
+      "tanzania": "Zebre sub un salcâm cu coroană plată · Serengeti, Tanzania",
+      "namibia": "Salcâmi morți pe depresiunea de argilă · Deadvlei, Namibia",
+      "rwanda": "O mamă gorilă de munte cu puiul ei · Parcul Național al Vulcanilor, Rwanda",
+      "mauritius": "Le Morne Brabant deasupra lagunei · Le Morne, Mauritius"
+    },
     "changes": "Imagine redimensionată și convertită în WebP; decupare adaptată afișării."
   }
 }

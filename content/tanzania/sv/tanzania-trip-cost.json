@@ -8,7 +8,7 @@
  "description": "Tre totalbudgetar för två personer i Tanzania i nio nätter i februari. En femdagarssafari, flyget till Zanzibar och stranden, med alla måltider och transporter.",
  "searchIntent": "Räkna ut vad tio dagar i Tanzania kostar för två på tre nivåer, med safaripaket, flyg till Zanzibar, rum, måltider och transporter inräknade, och se vad du behöver boka först.",
  "intro": "Under nio nätter reser du från Arusha via Tarangires baobabträd, Serengetis slätter och Ngorongorokratern till gränderna i Stone Town och stränderna vid Zanzibars norra spets. Safaripaketet är den största utgiften på alla nivåer. I den högsta prisklassen står strandhotellet för det största prispåslaget.",
- "answer": "Planera för **tio dagar och nio nätter**. Börja med en natt i Arusha och ett femdagars safaripaket genom Tarangire, Serengeti och Ngorongorokratern. Flyg sedan till Zanzibar för ett besök i Stone Town och tre nätter vid nordkustens stränder. Dag 10 flyger du tillbaka till Arusha för att flyga hem från Kilimanjaro. Boka safariarrangören först, sedan flyget Arusha–Zanzibar tur och retur. För två som delar rum i februari 2027 kostar allt utom utrikesflyget ungefär **USD 5 660 på budgetnivå, USD 8 540 i mellanklass eller USD 15 250 på komfortnivå**. Femdagarssafarin kostar från USD 1 080 per person, och Flightlinks flyg Arusha–Zanzibar tur och retur kostar USD 319 per person.",
+ "answer": "Planera för **tio dagar och nio nätter**. Börja med en natt i Arusha och ett femdagars safaripaket genom Tarangire, Serengeti och Ngorongorokratern. Flyg sedan till Zanzibar för ett besök i Stone Town och tre nätter vid nordkustens stränder. Dag 10 flyger du tillbaka till Arusha för att flyga hem från Kilimanjaro. Boka safariarrangören först, sedan flyget Arusha–Zanzibar tur och retur. För två som delar rum i februari 2027 kostar allt utom utrikesflyget ungefär **USD 5 660 på budgetnivå, USD 8 540 i mellanklass (USD 4 270 per person) eller USD 15 250 på komfortnivå**. Femdagarssafarin kostar från USD 1 080 per person, och Flightlinks flyg Arusha–Zanzibar tur och retur kostar USD 319 per person.",
  "duration": "10 dagar, nio nätter",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi och Kendwa",
  "season": "Februari 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

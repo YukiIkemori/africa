@@ -616,3 +616,12 @@ Bridge House, Thendele Camp, The Cavern Drakensberg Resort and Spa). The same se
 overlays by Claude (no fact or number changed; `sourceModifiedAt` moved to 2026-12-06, status kept `reviewed`).
 `translation_check.py` adds only the expected "English words: The" warning for the Knysna hotel names.
 A separate reviewer agent read the added sentences and name fixes in all 14 languages against the English on 6 December 2026; its fixes (de, cs comma; nl, da "Resort ... resort"; ro "tabăra Thendele Camp"; it connectors) are applied.
+
+## Stage: public — 2026-12-07
+
+Published at Yuki's request (2026-12-07, AfricaVela project): all six countries together, in all 15 languages.
+Country `public` in `site/country-policy.json`, every reviewed overlay marked `published`, `liveLanguages` all 15,
+site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launch; `build-report.json` keeps its own).
+Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
+`site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
+checks: see the PR "AfricaVela: publish all six countries".

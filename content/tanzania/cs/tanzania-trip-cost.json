@@ -8,7 +8,7 @@
  "description": "Tři celkové rozpočty na devět únorových nocí v Tanzanii pro dva. Počítají s pětidenním safari, letem na Zanzibar, plážovým pobytem, všemi jídly a přejezdy.",
  "searchIntent": "Zjistěte cenu desetidenní cesty do Tanzanie pro dva ve třech úrovních. Počítáme balíček safari, let na Zanzibar, pokoje, jídlo a přejezdy. Zjistíte i, co rezervovat nejdřív.",
  "intro": "Devět nocí vás zavede z Arushy mezi baobaby v Tarangire, na pláně Serengeti a do kráteru Ngorongoro, pak do starých uliček Stone Townu a na pláže na severním cípu Zanzibaru. Balíček safari je největší položka v každé úrovni. U nejdražšího rozpočtu záleží nejvíc na výběru hotelu na pláži.",
- "answer": "Naplánujte **deset dnů a devět nocí**: noc v Arushe, pětidenní safari po Tarangire, Serengeti a kráteru Ngorongoro, pak let na Zanzibar do Stone Townu a na tři noci na plážích severního pobřeží. 10. den se vraťte letecky do Arushy na odlet domů z letiště Kilimandžáro. Nejdřív rezervujte pořadatele safari a pak zpáteční let Arusha–Zanzibar. Pro dva v jednom pokoji v únoru 2027 vyjde vše na místě přibližně na **5 660 USD v úsporné variantě, 8 540 USD ve střední nebo 15 250 USD v komfortní**. Pětidenní safari stojí od 1 080 USD na osobu a zpáteční tarif Flightlink mezi Arushou a Zanzibarem je 319 USD na osobu.",
+ "answer": "Naplánujte **deset dnů a devět nocí**: noc v Arushe, pětidenní safari po Tarangire, Serengeti a kráteru Ngorongoro, pak let na Zanzibar do Stone Townu a na tři noci na plážích severního pobřeží. 10. den se vraťte letecky do Arushy na odlet domů z letiště Kilimandžáro. Nejdřív rezervujte pořadatele safari a pak zpáteční let Arusha–Zanzibar. Pro dva v jednom pokoji v únoru 2027 vyjde vše na místě přibližně na **5 660 USD v úsporné variantě, 8 540 USD ve střední (4 270 USD na osobu) nebo 15 250 USD v komfortní**. Pětidenní safari stojí od 1 080 USD na osobu a zpáteční tarif Flightlink mezi Arushou a Zanzibarem je 319 USD na osobu.",
  "duration": "10 dnů, devět nocí",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi a Kendwa",
  "season": "Únor 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

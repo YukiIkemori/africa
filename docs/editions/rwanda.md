@@ -344,3 +344,12 @@ pairs), "07:00" vs "07.00" time formats (fi, no), English source labels, several
 PR #37 merged into `main` as `89f537a738ab4e814d4277cc35db16a7d75cf949` after one green CI run. Codex's draft PR #26
 was closed as superseded (all its commits are in #37). Rwanda stays `hidden`; overlays are `reviewed`, ready for
 `africavela-publish`.
+
+## Stage: public — 2026-12-07
+
+Published at Yuki's request (2026-12-07, AfricaVela project): all six countries together, in all 15 languages.
+Country `public` in `site/country-policy.json`, every reviewed overlay marked `published`, `liveLanguages` all 15,
+site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launch; `build-report.json` keeps its own).
+Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
+`site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
+checks: see the PR "AfricaVela: publish all six countries".

@@ -8,7 +8,7 @@
  "description": "Trei bugete complete pentru două persoane, nouă nopți în Tanzania în februarie: safari de cinci zile, zbor spre Zanzibar și plajă, cu toate mesele și transferurile.",
  "searchIntent": "Aflați cât costă zece zile în Tanzania pentru două persoane, la trei niveluri de buget, cu pachetul de safari, zborul spre Zanzibar, cazarea, mesele și transferurile, și ce să rezervați întâi.",
  "intro": "În nouă nopți ajungeți din Arusha printre baobabii din Tarangire, pe câmpiile Serengeti și în craterul Ngorongoro, apoi pe străduțele vechi din Stone Town și pe plajele din nordul Zanzibarului. Pachetul de safari este cea mai mare cheltuială la toate nivelurile, iar hotelul de plajă face cea mai mare diferență la nivelul superior.",
- "answer": "Planificați **zece zile și nouă nopți**: o noapte în Arusha, un pachet de safari de cinci zile prin Tarangire, Serengeti și craterul Ngorongoro, apoi zborul spre Zanzibar pentru Stone Town și trei nopți pe plajele coastei nordice, iar în ziua 10 zborul înapoi la Arusha pentru zborul spre casă de la aeroportul Kilimanjaro. Rezervați întâi operatorul de safari, apoi zborul dus-întors Arusha–Zanzibar. Pentru doi în aceeași cameră în februarie 2027, toate cheltuielile la destinație ajung la aproximativ **5.660 USD la buget economic, 8.540 USD la nivel mediu sau 15.250 USD pentru confort**. Pachetul de safari de cinci zile costă de la 1.080 USD pe persoană, iar tariful Flightlink dus-întors Arusha–Zanzibar este de 319 USD pe persoană.",
+ "answer": "Planificați **zece zile și nouă nopți**: o noapte în Arusha, un pachet de safari de cinci zile prin Tarangire, Serengeti și craterul Ngorongoro, apoi zborul spre Zanzibar pentru Stone Town și trei nopți pe plajele coastei nordice, iar în ziua 10 zborul înapoi la Arusha pentru zborul spre casă de la aeroportul Kilimanjaro. Rezervați întâi operatorul de safari, apoi zborul dus-întors Arusha–Zanzibar. Pentru doi în aceeași cameră în februarie 2027, toate cheltuielile la destinație ajung la aproximativ **5.660 USD la buget economic, 8.540 USD la nivel mediu (4.270 USD de persoană) sau 15.250 USD pentru confort**. Pachetul de safari de cinci zile costă de la 1.080 USD pe persoană, iar tariful Flightlink dus-întors Arusha–Zanzibar este de 319 USD pe persoană.",
  "duration": "10 zile, nouă nopți",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi și Kendwa",
  "season": "Februarie 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

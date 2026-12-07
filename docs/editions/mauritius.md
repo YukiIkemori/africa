@@ -292,3 +292,12 @@ tourismauthority.mu to the link checker (406).
 ## Stay22 hotel names in the body (6 December 2026, Claude)
 
 The stay guide now writes six hotels by their exact names so the generator links them (rules section 9): Shandrani Beachcomber Resort & Spa. English and the 14 overlays changed together; no fact changed. A separate reviewer agent read all 15 languages; its three article fixes (de, hu, pt) are applied.
+
+## Stage: public — 2026-12-07
+
+Published at Yuki's request (2026-12-07, AfricaVela project): all six countries together, in all 15 languages.
+Country `public` in `site/country-policy.json`, every reviewed overlay marked `published`, `liveLanguages` all 15,
+site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launch; `build-report.json` keeps its own).
+Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
+`site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
+checks: see the PR "AfricaVela: publish all six countries".

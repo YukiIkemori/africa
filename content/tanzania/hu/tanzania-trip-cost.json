@@ -8,7 +8,7 @@
  "description": "Három teljes költségvetés két fő februári, kilenc éjszakás tanzániai útjára: ötnapos szafari, repülő Zanzibárra, tengerpart, étkezések és transzferek.",
  "searchIntent": "Számolja ki, mennyibe kerül tíz nap Tanzániában két főre három árszinten: szafaricsomag, zanzibári repülő, szobák, étkezések és transzferek, a foglalás sorrendjével együtt.",
  "intro": "Kilenc éjszaka alatt Arushából Tarangire majomkenyérfái, a Serengeti síkságai és a Ngorongoro-kráter érintésével juthat el Stone Town ódon sikátoraiba és Zanzibár északi csücskének strandjaira. A szafaricsomag minden szinten a legnagyobb tétel. A felső kategóriában a tengerparti szálloda ára változtat a legtöbbet a végösszegen.",
- "answer": "Tervezzen **tíz napot és kilenc éjszakát**: egy éjszaka Arushában, ötnapos szafari Tarangirében, a Serengetiben és a Ngorongoro-kráternél, majd repülő Zanzibárra Stone Townért és három éjszakáért az északi part strandjain. A 10. napon repüljön vissza Arushába a kilimandzsárói repülőtérről induló hazajárathoz. Először a szafariszervezőt, utána az Arusha–Zanzibár oda-vissza repülőt foglalja le. Két főnek közös szobában, 2027 februárjában a teljes helyi költség körülbelül **5 660 USD takarékosan, 8 540 USD középkategóriában vagy 15 250 USD kényelmesen**. Az ötnapos szafari fejenként 1 080 USD-től indul, a Flightlink Arusha–Zanzibár oda-vissza viteldíja 319 USD fejenként.",
+ "answer": "Tervezzen **tíz napot és kilenc éjszakát**: egy éjszaka Arushában, ötnapos szafari Tarangirében, a Serengetiben és a Ngorongoro-kráternél, majd repülő Zanzibárra Stone Townért és három éjszakáért az északi part strandjain. A 10. napon repüljön vissza Arushába a kilimandzsárói repülőtérről induló hazajárathoz. Először a szafariszervezőt, utána az Arusha–Zanzibár oda-vissza repülőt foglalja le. Két főnek közös szobában, 2027 februárjában a teljes helyi költség körülbelül **5 660 USD takarékosan, 8 540 USD középkategóriában (fejenként 4 270 USD) vagy 15 250 USD kényelmesen**. Az ötnapos szafari fejenként 1 080 USD-től indul, a Flightlink Arusha–Zanzibár oda-vissza viteldíja 319 USD fejenként.",
  "duration": "10 nap, kilenc éjszaka",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi és Kendwa",
  "season": "2027. február",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

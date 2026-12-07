@@ -373,3 +373,12 @@ Beach, Southern Palms Beach Resort, Almanara Luxury Boutique Hotel & Villas and 
 names, in English and all 14 overlays (`sourceModifiedAt` 2026-12-06). No fact changed. An independent reviewer
 checked the 14 languages and fixed wording in de, it, es, pl, cs and ro and the sentence order in nl, da, no, pl, pt,
 cs and ro. Result: 21 of 21 hotels linked in every language.
+
+## Stage: public — 2026-12-07
+
+Published at Yuki's request (2026-12-07, AfricaVela project): all six countries together, in all 15 languages.
+Country `public` in `site/country-policy.json`, every reviewed overlay marked `published`, `liveLanguages` all 15,
+site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launch; `build-report.json` keeps its own).
+Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
+`site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
+checks: see the PR "AfricaVela: publish all six countries".
