@@ -5,12 +5,12 @@
  "name": "Unde să vă cazați în Nairobi",
  "province": "Nairobi",
  "title": "Unde să vă cazați în Nairobi: Karen, Westlands și alte trei zone comparate",
- "description": "Ce zonă din Nairobi să alegeți: Karen pentru prima vizită, Westlands pentru seara în oraș, Upper Hill pentru zbor în zori, centrul pentru muzee, Mombasa Road pentru JKIA.",
+ "description": "Ce zonă din Nairobi: Karen pentru prima vizită, Westlands pentru seara în oraș, Upper Hill pentru zbor în zori, centrul pentru muzee, Mombasa Road pentru zboruri târzii",
  "searchIntent": "alegeți un cartier din Nairobi și apoi un hotel: ce zonă se potrivește pentru prima călătorie, pentru o noapte între două zboruri, pentru un zbor safari în zori de la Wilson, pentru muzee sau pentru o sosire târzie la JKIA, cât de sigură este fiecare zonă după lăsarea întunericului și cât costă camerele",
  "intro": "Nairobi este un oraș pe care îl traversați cu mașina, iar locul unde dormiți hotărăște cât din șederea scurtă se duce pe trafic. Parcul național, creșa de elefanți și girafele se află în partea verde din sud-vest; restaurantele sunt grupate în Westlands, în nord-vest; zborurile safari pleacă de pe Aeroportul Wilson; iar zborurile de lung curier și trenul spre coastă folosesc JKIA și Syokimau, pe Mombasa Road. Acest ghid compară cinci zone după cui i se potrivesc, după drumul până la aeroporturi, după serile petrecute acolo și după prețul unei camere, cu câte trei hoteluri în fiecare. Pentru obiectivele turistice propriu-zise, folosiți [ghidul nostru despre Nairobi](kenya/nairobi).",
  "answer": "Rezervați **două nopți în Karen**, lângă Parcul Național Nairobi, creșa de elefanți Sheldrick și Giraffe Centre. Rezervați mai întâi creșa, prin e-mail către Sheldrick Wildlife Trust sau prin operatorul dumneavoastră, cu până la trei luni înainte. Pe cont propriu plătiți taxa de parc, **USD 80** pentru fiecare adult nerezident, și o donație de **USD 20**; o zi cu ghid le include pe amândouă. Două nopți pentru doi, cu o zi cu ghid, mese, ambele transferuri la aeroport și două eTA, costă aproximativ **USD 1.270**, la care se adaugă asigurarea medicală de călătorie obligatorie a Keniei. Pentru o singură noapte, cu cina în oraș, alegeți Westlands.",
  "duration": "Două nopți la prima călătorie, o singură bază pentru ambele",
- "base": "Karen și Lang'ata pentru prima călătorie; Westlands pentru o noapte cu cina în oraș; Upper Hill sau aerodromul Wilson pentru un zbor safari în zori; Kilimani și centrul orașului pentru muzee ziua; Mombasa Road și JKIA pentru o aterizare târzie, un zbor matinal sau tren",
+ "base": "Karen și Lang'ata pentru prima călătorie; Westlands pentru o noapte cu cina în oraș; Upper Hill sau aerodromul Wilson pentru un zbor safari în zori; Kilimani și centrul orașului pentru muzee ziua; Mombasa Road și JKIA pentru o aterizare târzie, un zbor matinal sau trenul",
  "season": "Oricând în cursul anului; în sezonul ploios contează mai mult un drum scurt până la obiective și la aeroport, pentru că traficul încetinește.",
  "cta": "Alegeți mai întâi zona, apoi comparați hotelurile de acolo după drumul până la aeroportul pe care îl veți folosi și după obiectivele pentru care ați venit.",
  "stayText": "Alegeți mai întâi zona, apoi comparați cele trei hoteluri de acolo după drumul până la aeroportul pe care îl veți folosi; fiecare tarif include cazarea și micul dejun, pentru două persoane.",
@@ -378,7 +378,7 @@
   },
   {
    "label": "Kenya Railways · Madaraka Express FAQ",
-   "supports": "Ajungeți în gară cu cel mult 60 de minute înainte de plecare; porțile peroanelor se închid cu 10 minute înainte de plecare."
+   "supports": "Ajungeți în gară cu cel puțin 60 de minute înainte de plecare; porțile peroanelor se închid cu 10 minute înainte de plecare."
   },
   {
    "label": "Kenya Railways · Madaraka Express schedule and fares",
