@@ -1,5 +1,5 @@
 {
- "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money, payment and solo female travel guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'.",
+ "_about": "Generated Stay22 boxes on practical guides (Yuki, 3 November 2026; affiliate clicks are the site's one KPI). 'events': festival and event guides get a 'rooms for the festival dates' box right after the short answer. Each item names a row of calendar.json; 'where' overrides the row's place with a guide ('country/slug', whose first hotel base is searched) or a town (searched as 'town, country'). Confirmed day-precise dates are passed to Stay22 as check-in on the first day and up to two nights; an item's 'nightsBefore' (nights before the first day) and 'nights' override that when the guide says to arrive earlier (affiliate-fit audit, November 2026). 'arrival': entry, first-trip, best-time, money, payment and solo female travel guides get a 'rooms for your first nights' box after their first section, from the first two hotel bases of the country's gateway guide. 'hold': guides in the title test (judged 9-10 November) get neither box until 'until'. 'solo': women's solo travel guides (solo-female-travel-<country>) get a 'hotels for travelling alone' box after the section on rooms ('after', 0-based): three picks from the country's where-to-stay guide ('guide'), each 'B' (hotel base B, counted without bases that have an officialBookingUrl) or 'B.H' (hotel H of district B), in the base the solo guide itself suggests (AsiaVela's solo box, Yuki 29 November 2026; added to AfricaVela 7 December 2026).",
  "events": {
   "south-africa/festivals-and-events-south-africa": [
    {
@@ -90,6 +90,14 @@
   "namibia": "namibia/windhoek",
   "rwanda": "rwanda/kigali",
   "mauritius": "mauritius/blue-bay-and-mahebourg"
+ },
+ "solo": {
+  "south-africa": {"guide": "south-africa/where-to-stay-south-africa", "picks": ["0.0", "0.1", "0.2"], "after": 3},
+  "kenya": {"guide": "kenya/where-to-stay-kenya", "picks": ["0.0", "0.1", "0.2"], "after": 6},
+  "tanzania": {"guide": "tanzania/where-to-stay-tanzania", "picks": ["8.0", "8.1", "8.2"], "after": 4},
+  "namibia": {"guide": "namibia/where-to-stay-namibia", "picks": ["0.0", "0.1", "0.2"], "after": 2},
+  "rwanda": {"guide": "rwanda/where-to-stay-rwanda", "picks": ["1.0", "1.1", "1.2"], "after": 3},
+  "mauritius": {"guide": "mauritius/where-to-stay-mauritius", "picks": ["1.0", "1.1", "1.2"], "after": 2}
  },
  "placeNames": {
   "_about": "Short place shown in the boxes instead of a guide's title: a literal name, or 'country' for the country's name in the page language."
