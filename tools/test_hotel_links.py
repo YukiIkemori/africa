@@ -73,7 +73,11 @@ class StayPicks(unittest.TestCase):
         for key, v in generate.STAY_PICKS.items():
             country, slug = key.split('/')
             dest = json.loads((ROOT / 'content' / country / 'en' / f'{slug}.json').read_text())
-            self.assertEqual(dest.get('kind', 'destination'), 'destination', key)
+            planning = dest.get('kind') == 'planning'   # the safari, gorilla and self-drive exceptions (Yuki, 7 December 2026)
+            self.assertIn(dest.get('kind', 'destination'), ('destination', 'planning'), key)
+            if planning:
+                self.assertNotIn('hotels', v, key)
+                self.assertLess(v['after'], len(dest['sections']), key)
             if 'hotels' in v:   # hotels picked for the destination's own district: name, street address, source, check date
                 self.assertLess(v['base'], len(dest['hotelBases']), key)
                 self.assertRegex(v['checkedOn'], r'^\d{4}-\d{2}-\d{2}$', key)
@@ -85,7 +89,7 @@ class StayPicks(unittest.TestCase):
             self.assertTrue(gs.startswith('where-to-stay') or gs.endswith('-trip-cost'), key)
             stay = json.loads((ROOT / 'content' / gc / 'en' / f'{gs}.json').read_text())
             names = {b['name'] for b in stay['hotelBases'] if b.get('hotels') and not b.get('officialBookingUrl')}
-            self.assertTrue(1 <= len(v['bases']) <= 2, key)
+            self.assertTrue(1 <= len(v['bases']) <= (3 if planning else 2), key)
             for b in v['bases']:
                 self.assertIn(b, names, key)
 

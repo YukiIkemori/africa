@@ -1,0 +1,172 @@
+{
+  "country": "south-africa",
+  "slug": "durban",
+  "city": "durban",
+  "cc": "za",
+  "bbox": [
+    30.9929,
+    -29.8887,
+    31.1019,
+    -29.7037
+  ],
+  "afterSection": 5,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "umhlanga",
+      "name": "Umhlanga",
+      "color": "a",
+      "members": [
+        "umhlanga-lighthouse",
+        "sharks-board"
+      ],
+      "labelAt": [
+        31.06715,
+        -29.73345
+      ]
+    },
+    {
+      "id": "north-beach",
+      "name": "North Beach and the Golden Mile",
+      "color": "b",
+      "members": [
+        "suncoast",
+        "moses-mabhida"
+      ],
+      "names": {
+        "de": "North Beach und die Golden Mile",
+        "fr": "North Beach et le Golden Mile",
+        "it": "North Beach e il Golden Mile",
+        "es": "North Beach y la Golden Mile",
+        "sv": "North Beach och Golden Mile",
+        "nl": "North Beach en de Golden Mile",
+        "da": "North Beach og Golden Mile",
+        "no": "North Beach og Golden Mile",
+        "fi": "North Beach ja Golden Mile",
+        "pl": "North Beach i Golden Mile",
+        "pt": "North Beach e a Golden Mile",
+        "cs": "North Beach a Golden Mile",
+        "hu": "North Beach és a Golden Mile",
+        "ro": "North Beach și Golden Mile"
+      },
+      "labelAt": [
+        31.02822,
+        -29.82017
+      ]
+    },
+    {
+      "id": "point",
+      "name": "uShaka and the Point",
+      "color": "c",
+      "members": [
+        "ushaka"
+      ],
+      "names": {
+        "de": "uShaka und der Point",
+        "fr": "uShaka et le Point",
+        "it": "uShaka e il Point",
+        "es": "uShaka y el Point",
+        "sv": "uShaka och Point",
+        "nl": "uShaka en de Point",
+        "da": "uShaka og Point",
+        "no": "uShaka og Point",
+        "fi": "uShaka ja Point",
+        "pl": "uShaka i Point",
+        "pt": "uShaka e o Point",
+        "cs": "uShaka a Point",
+        "hu": "uShaka és a Point",
+        "ro": "uShaka și Point"
+      },
+      "labelAt": [
+        31.04318,
+        -29.85866
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "umhlanga-lighthouse",
+      "name": "Umhlanga Rocks lighthouse",
+      "kind": "sight",
+      "osm": "node/1295700135",
+      "at": [
+        31.08813,
+        -29.72856
+      ],
+      "names": {
+        "de": "Leuchtturm von Umhlanga Rocks",
+        "fr": "Phare d’Umhlanga Rocks",
+        "it": "Faro di Umhlanga Rocks",
+        "es": "Faro de Umhlanga Rocks",
+        "sv": "Fyren i Umhlanga Rocks",
+        "nl": "Vuurtoren van Umhlanga Rocks",
+        "da": "Fyrtårnet i Umhlanga Rocks",
+        "no": "Fyret i Umhlanga Rocks",
+        "fi": "Umhlanga Rocksin majakka",
+        "pl": "Latarnia morska Umhlanga Rocks",
+        "pt": "Farol de Umhlanga Rocks",
+        "cs": "Maják Umhlanga Rocks",
+        "hu": "Umhlanga Rocks-i világítótorony",
+        "ro": "Farul Umhlanga Rocks"
+      },
+      "label": "w"
+    },
+    {
+      "id": "sharks-board",
+      "name": "Sharks Board",
+      "kind": "sight",
+      "osm": "node/4753145864",
+      "at": [
+        31.0723,
+        -29.72479
+      ],
+      "label": "e"
+    },
+    {
+      "id": "suncoast",
+      "name": "Suncoast",
+      "kind": "sight",
+      "osm": "way/43924256",
+      "at": [
+        31.03426,
+        -29.83572
+      ],
+      "label": "e"
+    },
+    {
+      "id": "moses-mabhida",
+      "name": "Moses Mabhida Stadium",
+      "kind": "sight",
+      "osm": "relation/318673",
+      "at": [
+        31.03137,
+        -29.82902
+      ],
+      "label": "e"
+    },
+    {
+      "id": "ushaka",
+      "name": "uShaka Marine World",
+      "kind": "sight",
+      "osm": "way/93059100",
+      "at": [
+        31.04605,
+        -29.86753
+      ],
+      "label": "e"
+    },
+    {
+      "id": "botanic",
+      "name": "Durban Botanic Gardens",
+      "kind": "sight",
+      "osm": "way/1168490191",
+      "at": [
+        31.00665,
+        -29.84691
+      ],
+      "label": "e"
+    }
+  ],
+  "radius": 1100,
+  "landPad": 0.1
+}

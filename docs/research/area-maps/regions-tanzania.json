@@ -1,0 +1,268 @@
+{
+  "scale": "country",
+  "country": "tanzania",
+  "cc": "tz",
+  "bbox": [
+    29.2,
+    -11.9,
+    40.6,
+    -0.9
+  ],
+  "pad": 0.03,
+  "simplify": 0.02,
+  "pages": {
+    "first-trip-tanzania": 0,
+    "best-time-tanzania": 0,
+    "where-to-stay-tanzania": 0
+  },
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "north",
+      "name": "Arusha and the northern parks",
+      "color": "a",
+      "provinces": [
+        "TZ-01",
+        "TZ-26",
+        "TZ-13",
+        "TZ-30"
+      ],
+      "names": {
+        "de": "Arusha und die Nationalparks im Norden",
+        "fr": "Arusha et les parcs du Nord",
+        "it": "Arusha e i parchi del nord",
+        "es": "Arusha y los parques del norte",
+        "sv": "Arusha och parkerna i norr",
+        "nl": "Arusha en de parken in het noorden",
+        "da": "Arusha og parkerne i nord",
+        "no": "Arusha og parkene i nord",
+        "fi": "Arusha ja pohjoisen kansallispuistot",
+        "pl": "Arusza i parki na północy",
+        "pt": "Arusha e os parques do norte",
+        "cs": "Arusha a parky na severu",
+        "hu": "Arusha és az északi parkok",
+        "ro": "Arusha și parcurile din nord"
+      },
+      "labelAt": [
+        32.89843,
+        -1.16643
+      ]
+    },
+    {
+      "id": "kilimanjaro",
+      "name": "Kilimanjaro and Moshi",
+      "color": "b",
+      "provinces": [
+        "TZ-09"
+      ],
+      "names": {
+        "de": "Kilimandscharo und Moshi",
+        "fr": "Kilimandjaro et Moshi",
+        "it": "Kilimangiaro e Moshi",
+        "es": "Kilimanjaro y Moshi",
+        "sv": "Kilimanjaro och Moshi",
+        "nl": "Kilimanjaro en Moshi",
+        "da": "Kilimanjaro og Moshi",
+        "no": "Kilimanjaro og Moshi",
+        "fi": "Kilimanjaro ja Moshi",
+        "pl": "Kilimandżaro i Moshi",
+        "pt": "Kilimanjaro e Moshi",
+        "cs": "Kilimandžáro a Moshi",
+        "hu": "Kilimandzsáró és Moshi",
+        "ro": "Kilimanjaro și Moshi"
+      },
+      "labelAt": [
+        38.26522,
+        -4.29075
+      ]
+    },
+    {
+      "id": "zanzibar",
+      "name": "Zanzibar",
+      "color": "c",
+      "provinces": [
+        "TZ-07",
+        "TZ-11",
+        "TZ-15"
+      ],
+      "names": {
+        "de": "Sansibar",
+        "fr": "Zanzibar",
+        "it": "Zanzibar",
+        "es": "Zanzíbar",
+        "sv": "Zanzibar",
+        "nl": "Zanzibar",
+        "da": "Zanzibar",
+        "no": "Zanzibar",
+        "fi": "Sansibar",
+        "pl": "Zanzibar",
+        "pt": "Zanzibar",
+        "cs": "Zanzibar",
+        "hu": "Zanzibár",
+        "ro": "Zanzibar"
+      },
+      "labelAt": [
+        40.05,
+        -5.55
+      ],
+      "fixed": true
+    },
+    {
+      "id": "south",
+      "name": "Nyerere and Ruaha",
+      "color": "d",
+      "provinces": [
+        "TZ-16",
+        "TZ-04"
+      ],
+      "names": {
+        "de": "Nyerere und Ruaha",
+        "fr": "Nyerere et Ruaha",
+        "it": "Nyerere e Ruaha",
+        "es": "Nyerere y Ruaha",
+        "sv": "Nyerere och Ruaha",
+        "nl": "Nyerere en Ruaha",
+        "da": "Nyerere og Ruaha",
+        "no": "Nyerere og Ruaha",
+        "fi": "Nyerere ja Ruaha",
+        "pl": "Nyerere i Ruaha",
+        "pt": "Nyerere e Ruaha",
+        "cs": "Nyerere a Ruaha",
+        "hu": "Nyerere és Ruaha",
+        "ro": "Nyerere și Ruaha"
+      },
+      "labelAt": [
+        36.89775,
+        -7.55431
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "arusha",
+      "name": "Arusha",
+      "kind": "city",
+      "osm": "node/255603098",
+      "at": [
+        36.68808,
+        -3.36968
+      ],
+      "label": "n"
+    },
+    {
+      "id": "jro",
+      "name": "Kilimanjaro airport (JRO)",
+      "kind": "airport",
+      "osm": "way/43271388",
+      "at": [
+        37.07629,
+        -3.42808
+      ],
+      "label": "sw",
+      "names": {
+        "de": "Flughafen Kilimandscharo (JRO)",
+        "fr": "Aéroport du Kilimandjaro (JRO)",
+        "it": "Aeroporto del Kilimangiaro (JRO)",
+        "es": "Aeropuerto del Kilimanjaro (JRO)",
+        "sv": "Kilimanjaros flygplats (JRO)",
+        "nl": "Luchthaven Kilimanjaro (JRO)",
+        "da": "Kilimanjaro lufthavn (JRO)",
+        "no": "Kilimanjaro lufthavn (JRO)",
+        "fi": "Kilimanjaron lentoasema (JRO)",
+        "pl": "Lotnisko Kilimandżaro (JRO)",
+        "pt": "Aeroporto do Kilimanjaro (JRO)",
+        "cs": "Letiště Kilimandžáro (JRO)",
+        "hu": "Kilimandzsárói repülőtér (JRO)",
+        "ro": "Aeroportul Kilimanjaro (JRO)"
+      }
+    },
+    {
+      "id": "moshi",
+      "name": "Moshi",
+      "kind": "city",
+      "osm": "node/255602805",
+      "at": [
+        37.34352,
+        -3.34865
+      ],
+      "label": "e"
+    },
+    {
+      "id": "tarangire",
+      "name": "Tarangire",
+      "kind": "city",
+      "osm": "relation/13531399",
+      "at": [
+        36.08568,
+        -4.12485
+      ],
+      "label": "w"
+    },
+    {
+      "id": "ngorongoro",
+      "name": "Ngorongoro",
+      "kind": "city",
+      "osm": "way/43196959",
+      "at": [
+        35.57881,
+        -3.17663
+      ],
+      "label": "w"
+    },
+    {
+      "id": "seronera",
+      "name": "Serengeti (Seronera)",
+      "kind": "city",
+      "osm": "node/6018361935",
+      "at": [
+        34.81909,
+        -2.44672
+      ],
+      "label": "e"
+    },
+    {
+      "id": "stone-town",
+      "name": "Stone Town",
+      "kind": "gateway",
+      "osm": "node/27252361",
+      "at": [
+        39.19001,
+        -6.16266
+      ],
+      "label": "e"
+    },
+    {
+      "id": "dar-es-salaam",
+      "name": "Dar es Salaam",
+      "kind": "gateway",
+      "osm": "node/273092525",
+      "at": [
+        39.28484,
+        -6.81756
+      ],
+      "label": "w"
+    },
+    {
+      "id": "nyerere",
+      "name": "Nyerere",
+      "kind": "city",
+      "osm": "relation/14784881",
+      "at": [
+        37.1437,
+        -8.86614
+      ],
+      "label": "e"
+    },
+    {
+      "id": "ruaha",
+      "name": "Ruaha",
+      "kind": "city",
+      "osm": "relation/16672766",
+      "at": [
+        34.37301,
+        -7.80165
+      ],
+      "label": "e"
+    }
+  ]
+}

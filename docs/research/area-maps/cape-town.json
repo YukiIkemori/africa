@@ -1,0 +1,206 @@
+{
+  "country": "south-africa",
+  "slug": "cape-town",
+  "city": "cape-town",
+  "cc": "za",
+  "bbox": [
+    18.3756,
+    -33.9574,
+    18.4354,
+    -33.8974
+  ],
+  "afterSection": 5,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "city-bowl",
+      "name": "City Bowl",
+      "color": "a",
+      "members": [
+        "company-garden",
+        "district-six"
+      ],
+      "labelAt": [
+        18.42054,
+        -33.93233
+      ]
+    },
+    {
+      "id": "bo-kaap",
+      "name": "Bo-Kaap",
+      "color": "b",
+      "members": [
+        "bo-kaap-museum"
+      ],
+      "labelAt": [
+        18.41571,
+        -33.91679
+      ]
+    },
+    {
+      "id": "waterfront",
+      "name": "V&A Waterfront",
+      "color": "c",
+      "members": [
+        "zeitz",
+        "mandela-gateway"
+      ],
+      "labelAt": [
+        18.42181,
+        -33.9129
+      ]
+    },
+    {
+      "id": "sea-point",
+      "name": "Sea Point",
+      "color": "d",
+      "members": [
+        "sea-point-pavilion"
+      ],
+      "labelAt": [
+        18.38649,
+        -33.9228
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "cableway",
+      "name": "Cableway lower station",
+      "kind": "station",
+      "osm": "way/28198399",
+      "at": [
+        18.40321,
+        -33.94839
+      ],
+      "names": {
+        "de": "Talstation der Seilbahn",
+        "fr": "Station inférieure du téléphérique",
+        "it": "Stazione a valle della funivia",
+        "es": "Estación inferior del teleférico",
+        "sv": "Linbanans dalstation",
+        "nl": "Dalstation van de kabelbaan",
+        "da": "Svævebanens dalstation",
+        "no": "Taubanens nedre stasjon",
+        "fi": "Köysiradan ala-asema",
+        "pl": "Dolna stacja kolejki linowej",
+        "pt": "Estação inferior do teleférico",
+        "cs": "Dolní stanice lanovky",
+        "hu": "A felvonó alsó állomása",
+        "ro": "Stația de jos a telecabinei"
+      },
+      "label": "e"
+    },
+    {
+      "id": "company-garden",
+      "name": "Company's Garden",
+      "kind": "sight",
+      "osm": "way/8035472",
+      "at": [
+        18.41733,
+        -33.92722
+      ],
+      "label": "w"
+    },
+    {
+      "id": "district-six",
+      "name": "District Six Museum",
+      "kind": "sight",
+      "osm": "way/250299433",
+      "at": [
+        18.42375,
+        -33.92782
+      ],
+      "label": "s"
+    },
+    {
+      "id": "bo-kaap-museum",
+      "name": "Bo-Kaap Museum",
+      "kind": "sight",
+      "osm": "way/428530536",
+      "at": [
+        18.41491,
+        -33.92142
+      ],
+      "label": "w"
+    },
+    {
+      "id": "zeitz",
+      "name": "Zeitz MOCAA",
+      "kind": "sight",
+      "osm": "way/36852808",
+      "at": [
+        18.423,
+        -33.9084
+      ],
+      "label": "e"
+    },
+    {
+      "id": "mandela-gateway",
+      "name": "Robben Island ferry",
+      "kind": "port",
+      "osm": "way/158441582",
+      "at": [
+        18.42252,
+        -33.90645
+      ],
+      "names": {
+        "de": "Fähre nach Robben Island",
+        "fr": "Ferry pour Robben Island",
+        "it": "Traghetto per Robben Island",
+        "es": "Ferri a Robben Island",
+        "sv": "Färjan till Robben Island",
+        "nl": "Veerboot naar Robben Island",
+        "da": "Færgen til Robben Island",
+        "no": "Fergen til Robben Island",
+        "fi": "Robben Islandin lautta",
+        "pl": "Prom na Robben Island",
+        "pt": "Ferry para Robben Island",
+        "cs": "Trajekt na Robben Island",
+        "hu": "Komp Robben Islandre",
+        "ro": "Feribotul spre Robben Island"
+      },
+      "label": "w"
+    },
+    {
+      "id": "sea-point-pavilion",
+      "name": "Sea Point Pavilion",
+      "kind": "sight",
+      "osm": "way/192936475",
+      "at": [
+        18.38457,
+        -33.91837
+      ],
+      "label": "e"
+    },
+    {
+      "id": "cape-town-station",
+      "name": "Cape Town station",
+      "kind": "station",
+      "osm": "node/288676470",
+      "at": [
+        18.42635,
+        -33.92242
+      ],
+      "names": {
+        "de": "Bahnhof Kapstadt",
+        "fr": "Gare du Cap",
+        "it": "Stazione di Città del Capo",
+        "es": "Estación de Ciudad del Cabo",
+        "sv": "Kapstadens station",
+        "nl": "Station Kaapstad",
+        "da": "Cape Town station",
+        "no": "Cape Town stasjon",
+        "fi": "Kapkaupungin asema",
+        "pl": "Dworzec w Kapsztadzie",
+        "pt": "Estação da Cidade do Cabo",
+        "cs": "Nádraží Kapské Město",
+        "hu": "Fokvárosi pályaudvar",
+        "ro": "Gara Cape Town"
+      },
+      "label": "s",
+      "fixed": true
+    }
+  ],
+  "radius": 550
+}

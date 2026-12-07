@@ -508,7 +508,7 @@ def stay_picks(lang, country, a):
     instead of showing the wrong town. `translated` is False when that guide has no translation in `lang`: then only
     names, bands and buttons are shown, no English notes."""
     out = []
-    if a.get('kind', 'destination') == 'destination':
+    if a.get('kind', 'destination') in ('destination', 'planning'):   # planning: the booking guides Yuki made an exception for (safari, gorilla trekking, self-drive; 7 December 2026)
         entry = STAY_PICKS.get(f'{country}/{a["slug"]}')
         own = [b for b in a.get('hotelBases', []) if not b.get('officialBookingUrl')]
         if entry and 'hotels' in entry and entry['base'] < len(own):   # hotels picked for this destination's own district
@@ -1893,6 +1893,23 @@ def article_page(lang, data, a):
         if counts[best] >= 2 and best != stay_at:
             district_at.setdefault(best, []).append((kb, b))
 
+    def planning_picks():
+        """Yuki, 7 December 2026: a practical guide listed in stay-picks.json (safari, gorilla trekking, self-drive) gets the
+        stay guide's named hotels for the places it sends the reader, after the section in the entry's `after`, with a link to
+        that guide; the hotels are also linked where the body names them."""
+        bands, rows, links = u['hotelBands'], [], []
+        for b, base_i, g, translated in picked:
+            btns = ''.join(hotel_button(lang, country, a['slug'], h, base_i + j, f'{e(bands.get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗')
+                           for j, h in enumerate(b['hotels']))
+            rows.append(f'<p class="answer-booking-title"><strong>{e(b["name"])}</strong></p><div class="booking-actions">{btns}</div>')
+            link = text(f'[{g["name"]}]({g["_country"]}/{g["slug"]})', lang) if translated and g else ''
+            if '<a ' in link and link not in links:
+                links.append(link)
+        return (f'<aside class="booking-box" id="accommodation" data-pagefind-ignore><p class="kicker">{e(u["advertising"])} · Stay22</p><h2>{e(u["hotelTitle"])}</h2>'
+                + ''.join(rows) + (f'<p class="small stay-picks-source">{" · ".join(links)}</p>' if links else '') + f'<p class="small">{e(u["hotelCheck"])}</p></aside>')
+
+    planning_at = min(STAY_PICKS[f'{country}/{a["slug"]}'].get('after', n - 1), n - 1) if a.get('kind') == 'planning' and picked else -1
+
     def district_picks(kb, b):
         bands = u['hotelBands']
         btns = ''.join(hotel_button(lang, country, a['slug'], h, kb * 10 + j, f'{e(bands.get(h.get("band"), u["hotelButton"]))}{colon(lang)} {e(h["name"])} ↗', 'section')
@@ -1924,6 +1941,8 @@ def article_page(lang, data, a):
         parts.extend(figure(country, p, lang=lang) for p in slots.get(k, []))
         if k == STAY_BOXES.get('solo', {}).get(country, {}).get('after', -1) and (box := solo_stays_box(lang, country, a)):   # women's solo travel guides
             parts.append(box)
+        if k == planning_at:
+            parts.append(planning_picks())
         if k == 0 and (box := first_nights_box(lang, country, a)):   # entry, first-trip, best-time, money and payment guides (stay-boxes.json)
             parts.append(box)
         if k == min(a.get('staySection', 0), n - 1) and a.get('hotelBases'):   # after the section about where to sleep; practical guides (entry, SIM, money...) carry no hotel box
