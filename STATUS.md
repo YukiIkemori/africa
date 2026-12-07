@@ -1,6 +1,6 @@
 # AfricaVela status
 
-Updated 2026-12-01. Steps follow LatamVela's set-up (`YukiIkemori/latamvela`, `STATUS.md` and its first PR) and
+Updated 2026-12-07. Steps follow LatamVela's set-up (`YukiIkemori/latamvela`, `STATUS.md` and its first PR) and
 MenaVela's build guide ("menavela 構築説明書（AsiaVela方式）"). [Yuki] / [dots] marks work that needs an account;
 dots receives requests through the relay.
 
@@ -44,7 +44,17 @@ dots receives requests through the relay.
       (reports in the PR). The pages appear when a country is public. Festival-date Stay22 boxes use the dated rows.
 - [ ] [Yuki] Ruleset on `main`: PR required, 0 approvals, required check `check`, no force push or deletion.
 
-## Launch day (when the first country is published)
+## Launch (2026-12-07)
+
+All six countries went public together in all 15 languages at Yuki's request (2026-12-07): `liveLanguages` lists
+all 15, the site-wide noindex header is gone, front photos and share images are in, the English eyebrow says "in 15
+languages", and the festival calendar (127 rows), entry-rules table, theme hubs, sitemaps (index plus one per
+language), hreflang, robots.txt and llms.txt are built from the public countries. The cross-site footer block was
+removed from every site on 2026-12-02, so the sister sites need no change.
+
+Still open: Search Console (domain + 15 prefixes), Bing and sitemap submission through dots.
+
+## Launch day checklist (kept for reference)
 
 - Sister sites: add `('africavela', 'africavela.com', 'Africa', <AfricaVela's live languages>)` to `SISTER_SITES` in
   `site/generate.py` of `YukiIkemori/mononippon` (`asiavela/`), `YukiIkemori/menavela` and `YukiIkemori/latamvela`.
@@ -77,12 +87,12 @@ dots receives requests through the relay.
 
 | Country | Stage | Log |
 |---|---|---|
-| South Africa | English reviewed 2026-12-02 (22 guides, country hidden); translation next | `docs/editions/south-africa.md` |
-| Kenya | Research and English: second Claude account | `docs/editions/kenya.md` |
-| Tanzania | English reviewed 2026-12-05 (21 guides, country hidden); translation next | `docs/editions/tanzania.md` |
-| Namibia | Research and English: second Claude account | `docs/editions/namibia.md` |
-| Rwanda | Research and English: second Claude account | `docs/editions/rwanda.md` |
-| Mauritius | Research and English: second Claude account | `docs/editions/mauritius.md` |
+| South Africa | Public 2026-12-07 (22 guides, 15 languages) | `docs/editions/south-africa.md` |
+| Kenya | Public 2026-12-07 (22 guides, 15 languages) | `docs/editions/kenya.md` |
+| Tanzania | Public 2026-12-07 (21 guides, 15 languages) | `docs/editions/tanzania.md` |
+| Namibia | Public 2026-12-07 (20 guides, 15 languages) | `docs/editions/namibia.md` |
+| Rwanda | Public 2026-12-07 (19 guides, 15 languages) | `docs/editions/rwanda.md` |
+| Mauritius | Public 2026-12-07 (20 guides, 15 languages) | `docs/editions/mauritius.md` |
 
 Per country, besides the guides: `country.json`, `registry.json`, official-sources and entry-table rows,
 ministry pages in `site/readers.json`, country photo and licence, `make_og.py`, calendar rows.

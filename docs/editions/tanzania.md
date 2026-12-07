@@ -601,3 +601,16 @@ of the checker note in the watchlist.
 
 **Next:** publication with skill `africavela-publish` when Yuki decides AfricaVela's launch order; Stay22 links for
 the Tanzania guides (separate thread).
+
+## Stage: public — 2026-12-07
+
+Published at Yuki's request (2026-12-07, AfricaVela project): all six countries together, in all 15 languages.
+Country `public` in `site/country-policy.json`, every reviewed overlay marked `published`, `liveLanguages` all 15,
+site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launch; `build-report.json` keeps its own).
+Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
+`site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
+checks: see the PR "AfricaVela: publish all six countries".
+
+Launch fix: `theme_data.py` (run only for public countries) found that `costSummary.midPerPerson` 4,270 was not in
+the short answer of `tanzania-trip-cost` (the answer gave totals for two). The answer now adds "(USD 4,270 per
+person)" after the mid-range total, in English and the same parenthesis in all 14 overlays; no figure changed.

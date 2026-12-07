@@ -8,7 +8,7 @@
  "description": "Drei Gesamtbudgets für neun Nächte in Tansania im Februar für zwei Personen: eine fünftägige Safari, Flug nach Sansibar und Strand, mit allen Mahlzeiten und Transfers.",
  "searchIntent": "Berechnen Sie, was zehn Tage in Tansania für zwei in drei Kategorien kosten, mit Safaripaket, Flug nach Sansibar, Zimmern, Mahlzeiten und Transfers. Erfahren Sie auch, was Sie zuerst buchen sollten.",
  "intro": "Neun Nächte führen von Arusha über Tarangires Affenbrotbäume, die Serengeti-Ebenen und den Ngorongoro-Krater in die alten Gassen von Stone Town und an die Strände an Sansibars Nordspitze. Das Safaripaket ist in jeder Kategorie der größte Posten. In der höchsten Kategorie macht das Strandhotel den größten Preisunterschied aus.",
- "answer": "Planen Sie **zehn Tage und neun Nächte**: eine Nacht in Arusha, ein fünftägiges Safaripaket für Tarangire, Serengeti und Ngorongoro-Krater, danach den Flug nach Sansibar für Stone Town und drei Nächte an den Stränden der Nordküste. An Tag 10 fliegen Sie nach Arusha zurück, um vom Flughafen Kilimandscharo nach Hause zu fliegen. Buchen Sie zuerst den Safariveranstalter, dann Hin- und Rückflug Arusha–Sansibar. Im Februar 2027 kostet die Reise vor Ort für zwei Personen im selben Zimmer insgesamt etwa **5.660 USD in der Budgetklasse, 8.540 USD in der Mittelklasse oder 15.250 USD in der Komfortklasse**. Das fünftägige Safaripaket kostet ab 1.080 USD pro Person, der Hin- und Rückflug Arusha–Sansibar mit Flightlink 319 USD pro Person.",
+ "answer": "Planen Sie **zehn Tage und neun Nächte**: eine Nacht in Arusha, ein fünftägiges Safaripaket für Tarangire, Serengeti und Ngorongoro-Krater, danach den Flug nach Sansibar für Stone Town und drei Nächte an den Stränden der Nordküste. An Tag 10 fliegen Sie nach Arusha zurück, um vom Flughafen Kilimandscharo nach Hause zu fliegen. Buchen Sie zuerst den Safariveranstalter, dann Hin- und Rückflug Arusha–Sansibar. Im Februar 2027 kostet die Reise vor Ort für zwei Personen im selben Zimmer insgesamt etwa **5.660 USD in der Budgetklasse, 8.540 USD in der Mittelklasse (4.270 USD pro Person) oder 15.250 USD in der Komfortklasse**. Das fünftägige Safaripaket kostet ab 1.080 USD pro Person, der Hin- und Rückflug Arusha–Sansibar mit Flightlink 319 USD pro Person.",
  "duration": "10 Tage, neun Nächte",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi und Kendwa",
  "season": "Februar 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

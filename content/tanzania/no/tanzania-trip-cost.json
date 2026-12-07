@@ -8,7 +8,7 @@
  "description": "Tre totalbudsjetter for to i Tanzania i ni netter i februar, med fem dagers safari, fly til Zanzibar, strandopphold, alle måltider og all transport.",
  "searchIntent": "Regn ut hva ti dager i Tanzania for to koster på tre prisnivåer, med safaripakke, fly til Zanzibar, rom, måltider og transport, og se hva du bør bestille først.",
  "intro": "På ni netter går reisen fra Arusha via baobabtrærne i Tarangire, Serengeti-slettene og Ngorongoro-krateret til de gamle smugene i Stone Town og strendene lengst nord på Zanzibar. Safaripakken er den største budsjettposten på alle nivåer. Strandhotellet utgjør den største prisforskjellen i øvre prisklasse.",
- "answer": "Planlegg **ti dager og ni netter**. Sov én natt i Arusha, ta en femdagers safaripakke gjennom Tarangire, Serengeti og Ngorongoro-krateret, og fly så til Zanzibar for Stone Town og tre netter ved strendene på nordkysten. På dag 10 flyr du tilbake til Arusha for å reise hjem fra Kilimanjaro. Bestill safariarrangøren først, så flyet Arusha–Zanzibar tur-retur. For to som deler rom i februar 2027, koster alt utenom utenlandsflyet omtrent **USD 5 660 på budsjett, USD 8 540 i mellomklassen eller USD 15 250 i komfortklassen**. Femdagers safaripakke koster fra USD 1 080 per person, og Flightlinks tur-retur-pris mellom Arusha og Zanzibar er USD 319 per person.",
+ "answer": "Planlegg **ti dager og ni netter**. Sov én natt i Arusha, ta en femdagers safaripakke gjennom Tarangire, Serengeti og Ngorongoro-krateret, og fly så til Zanzibar for Stone Town og tre netter ved strendene på nordkysten. På dag 10 flyr du tilbake til Arusha for å reise hjem fra Kilimanjaro. Bestill safariarrangøren først, så flyet Arusha–Zanzibar tur-retur. For to som deler rom i februar 2027, koster alt utenom utenlandsflyet omtrent **USD 5 660 på budsjett, USD 8 540 i mellomklassen (USD 4 270 per person) eller USD 15 250 i komfortklassen**. Femdagers safaripakke koster fra USD 1 080 per person, og Flightlinks tur-retur-pris mellom Arusha og Zanzibar er USD 319 per person.",
  "duration": "10 dager, ni netter",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi og Kendwa",
  "season": "Februar 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

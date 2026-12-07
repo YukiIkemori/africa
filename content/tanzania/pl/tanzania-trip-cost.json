@@ -8,7 +8,7 @@
  "description": "Trzy pełne budżety na dziewięć nocy w Tanzanii w lutym dla dwóch osób: pięciodniowe safari, lot na Zanzibar i plaża, ze wszystkimi posiłkami i przejazdami.",
  "searchIntent": "Oblicz koszt dziesięciu dni w Tanzanii dla dwóch osób w trzech standardach. Uwzględnij pakiet safari, lot na Zanzibar, noclegi, posiłki, przejazdy i kolejność rezerwacji.",
  "intro": "Dziewięć nocy prowadzi z Aruszy przez baobaby Tarangire, równiny Serengeti i krater Ngorongoro aż do uliczek Stone Town i plaż na północnym krańcu Zanzibaru. Największy wydatek na każdym poziomie to pakiet safari. W najwyższym standardzie na różnicę najbardziej wpływa hotel przy plaży.",
- "answer": "Zaplanuj **dziesięć dni i dziewięć nocy**: noc w Aruszy, pięciodniowe safari przez Tarangire, Serengeti i krater Ngorongoro, potem lot na Zanzibar, Stone Town i trzy noce przy plażach północnego wybrzeża. Dnia 10 wróć samolotem do Aruszy na lot do domu z Kilimandżaro. Najpierw zarezerwuj safari u organizatora, potem lot Arusza–Zanzibar w obie strony. Dla dwóch osób w jednym pokoju w lutym 2027 roku wszystkie wydatki na miejscu wynoszą około **5 660 USD w wariancie oszczędnym, 8 540 USD w średnim albo 15 250 USD w komfortowym**. Pięciodniowe safari kosztuje od 1 080 USD za osobę. Bilet Flightlink Arusza–Zanzibar w obie strony kosztuje 319 USD za osobę.",
+ "answer": "Zaplanuj **dziesięć dni i dziewięć nocy**: noc w Aruszy, pięciodniowe safari przez Tarangire, Serengeti i krater Ngorongoro, potem lot na Zanzibar, Stone Town i trzy noce przy plażach północnego wybrzeża. Dnia 10 wróć samolotem do Aruszy na lot do domu z Kilimandżaro. Najpierw zarezerwuj safari u organizatora, potem lot Arusza–Zanzibar w obie strony. Dla dwóch osób w jednym pokoju w lutym 2027 roku wszystkie wydatki na miejscu wynoszą około **5 660 USD w wariancie oszczędnym, 8 540 USD w średnim (4 270 USD na osobę) albo 15 250 USD w komfortowym**. Pięciodniowe safari kosztuje od 1 080 USD za osobę. Bilet Flightlink Arusza–Zanzibar w obie strony kosztuje 319 USD za osobę.",
  "duration": "10 dni, dziewięć nocy",
  "base": "Arusza, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi i Kendwa",
  "season": "Luty 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

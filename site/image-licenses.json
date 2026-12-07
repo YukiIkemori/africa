@@ -1,1 +1,62 @@
-{}
+{
+  "south-africa": {
+    "file": "photos/south-africa/cape-town-1.webp",
+    "caption": "Table Mountain above the Atlantic · Cape Town, South Africa",
+    "place": "Cape Town",
+    "author": "namastesouthafrica.com",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_mountain_and_the_ocean_cape_town.JPG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  },
+  "kenya": {
+    "file": "photos/kenya/first-trip-kenya-1.webp",
+    "caption": "Wildebeest and gazelles on the open grassland · Maasai Mara, Kenya",
+    "place": "Maasai Mara",
+    "author": "Daniel Case",
+    "source": "https://commons.wikimedia.org/wiki/File:Wildebeest_and_Thomson_gazelle_in_Maasai_Mara,_Kenya.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  },
+  "tanzania": {
+    "file": "photos/tanzania/serengeti-1.webp",
+    "caption": "Zebras under a flat-topped acacia · Serengeti, Tanzania",
+    "place": "Serengeti",
+    "author": "Richard Mortel from Riyadh, Saudi Arabia",
+    "source": "https://commons.wikimedia.org/wiki/File:Serengeti_landscape_(2)_(28014235724).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  },
+  "namibia": {
+    "file": "photos/namibia/sossusvlei-1.webp",
+    "caption": "Dead camelthorn trees on the clay pan · Deadvlei, Namibia",
+    "place": "Deadvlei",
+    "author": "Giles Laurent",
+    "source": "https://commons.wikimedia.org/wiki/File:054e_Dead_camel_thorn_tree_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  },
+  "rwanda": {
+    "file": "photos/rwanda/gorilla-trekking-rwanda-2.webp",
+    "caption": "A mountain gorilla mother and baby · Volcanoes National Park, Rwanda",
+    "place": "Volcanoes National Park",
+    "author": "Carine06 from UK",
+    "source": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_mountain_gorillas._Volcanoes_National_Park,_Rwanda_(8159409698).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  },
+  "mauritius": {
+    "file": "photos/mauritius/where-to-stay-mauritius-3.webp",
+    "caption": "Le Morne Brabant above the lagoon · Le Morne, Mauritius",
+    "place": "Le Morne",
+    "author": "LisanneD",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Morne_Brabant.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized and converted to WebP; displayed with responsive crops."
+  }
+}

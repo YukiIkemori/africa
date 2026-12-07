@@ -8,7 +8,7 @@
  "description": "Tre alt-inklusive budgetter til ni nætter i Tanzania i februar for to, med en femdagessafari, fly til Zanzibar, strandophold, alle måltider og al transport.",
  "searchIntent": "Beregn prisen på ti dage i Tanzania for to i tre prisklasser med safaripakke, fly til Zanzibar, værelser, måltider og kørsel. Se, hvad du skal bestille først.",
  "intro": "Ni nætter bringer dig fra Arusha gennem Tarangires baobabland, Serengetis sletter og Ngorongoro-krateret til Stone Towns gamle gyder og strandene på spidsen af Zanzibar. Safaripakken er den største post i alle prisklasser, og strandhotellet giver det største udsving i den højeste.",
- "answer": "Planlæg **ti dage og ni nætter**: én nat i Arusha, fem dages safari som pakke gennem Tarangire, Serengeti og Ngorongoro-krateret, så fly til Zanzibar med Stone Town og tre nætter ved strandene på nordkysten og på dag 10 fly tilbage til Arusha for at flyve hjem fra Kilimanjaro. Bestil først safariarrangøren og dernæst flyet tur-retur mellem Arusha og Zanzibar. For to på samme værelse i februar 2027 koster alt på landjorden ca. **USD 5.660 på et lavt budget, USD 8.540 i mellemklassen eller USD 15.250 i komfortklassen**. Safaripakken på fem dage fås fra USD 1.080 pr. person, og Flightlinks returpris mellem Arusha og Zanzibar er USD 319 pr. person.",
+ "answer": "Planlæg **ti dage og ni nætter**: én nat i Arusha, fem dages safari som pakke gennem Tarangire, Serengeti og Ngorongoro-krateret, så fly til Zanzibar med Stone Town og tre nætter ved strandene på nordkysten og på dag 10 fly tilbage til Arusha for at flyve hjem fra Kilimanjaro. Bestil først safariarrangøren og dernæst flyet tur-retur mellem Arusha og Zanzibar. For to på samme værelse i februar 2027 koster alt på landjorden ca. **USD 5.660 på et lavt budget, USD 8.540 i mellemklassen (USD 4.270 pr. person) eller USD 15.250 i komfortklassen**. Safaripakken på fem dage fås fra USD 1.080 pr. person, og Flightlinks returpris mellem Arusha og Zanzibar er USD 319 pr. person.",
  "duration": "10 dage, ni nætter",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi og Kendwa",
  "season": "Februar 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

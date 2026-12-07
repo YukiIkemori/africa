@@ -8,7 +8,7 @@
  "description": "Kolme kokonaisbudjettia kahdelle yhdeksäksi helmikuun yöksi Tansaniassa. Viiden päivän safari, lento Sansibarille ja rantaloma aterioineen ja kyyteineen.",
  "searchIntent": "Laske kymmenen päivän Tansanian-matkan kustannukset kahdelle kolmella hintatasolla. Mukana safaripaketti, Sansibarin lento, huoneet, ateriat ja kuljetukset. Katso myös, mitä varaat ensin.",
  "intro": "Yhdeksässä yössä ehdit Arushasta Tarangiren apinanleipäpuiden, Serengetin tasankojen ja Ngorongoron kraatterin kautta Stone Townin vanhoille kujille ja Sansibarin pohjoiskärjen rannoille. Safaripaketti on suurin kuluerä kaikilla hintatasoilla. Kalleimmassa vaihtoehdossa suurimman hintaeron tekee rantahotelli.",
- "answer": "Varaa **kymmenen päivää ja yhdeksän yötä**: yö Arushassa, viiden päivän safaripaketti Tarangiren, Serengetin ja Ngorongoron kraatterin kautta, lento Sansibarille Stone Towniin ja kolme yötä pohjoisrannikon rannoilla. Lennä päivänä 10 takaisin Arushaan ja Kilimanjarolta kotiin. Varaa ensin safarimatkan järjestäjä ja sitten Arushan ja Sansibarin menopaluu. Kun kaksi jakaa huoneen helmikuussa 2027, kaikki kulut kohteessa ovat **noin USD 5 660 edullisella, USD 8 540 keskihintaisella tai USD 15 250 mukavuuspainotteisella matkalla**. Viiden päivän safaripaketti maksaa alkaen USD 1 080 henkilöltä ja Flightlinkin Arusha–Sansibar-menopaluu USD 319 henkilöltä.",
+ "answer": "Varaa **kymmenen päivää ja yhdeksän yötä**: yö Arushassa, viiden päivän safaripaketti Tarangiren, Serengetin ja Ngorongoron kraatterin kautta, lento Sansibarille Stone Towniin ja kolme yötä pohjoisrannikon rannoilla. Lennä päivänä 10 takaisin Arushaan ja Kilimanjarolta kotiin. Varaa ensin safarimatkan järjestäjä ja sitten Arushan ja Sansibarin menopaluu. Kun kaksi jakaa huoneen helmikuussa 2027, kaikki kulut kohteessa ovat **noin USD 5 660 edullisella, USD 8 540 (USD 4 270 henkeä kohden) keskihintaisella tai USD 15 250 mukavuuspainotteisella matkalla**. Viiden päivän safaripaketti maksaa alkaen USD 1 080 henkilöltä ja Flightlinkin Arusha–Sansibar-menopaluu USD 319 henkilöltä.",
  "duration": "10 päivää, yhdeksän yötä",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi ja Kendwa",
  "season": "Helmikuu 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }

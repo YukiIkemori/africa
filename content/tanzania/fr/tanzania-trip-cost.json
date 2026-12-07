@@ -8,7 +8,7 @@
  "description": "Trois budgets tout compris pour neuf nuits en Tanzanie à deux en février : safari de cinq jours, vol vers Zanzibar, plage, repas et transferts.",
  "searchIntent": "Calculez le coût de dix jours en Tanzanie pour deux, à trois niveaux de budget. Comptez le safari à forfait, le vol vers Zanzibar, les chambres, les repas et les transferts et voyez quoi réserver en premier.",
  "intro": "En neuf nuits, vous allez d’Arusha aux baobabs du Tarangire, aux plaines du Serengeti et au cratère du Ngorongoro, puis aux ruelles de Stone Town et aux plages à la pointe nord de Zanzibar. Le forfait safari est le premier poste dans chaque budget et l’hôtel de plage explique l’essentiel du surcoût du haut de gamme.",
- "answer": "Prévoyez **dix jours et neuf nuits** : une nuit à Arusha, un safari de cinq jours à forfait dans le Tarangire, le Serengeti et le cratère du Ngorongoro, puis un vol vers Zanzibar pour Stone Town et trois nuits sur les plages du nord. Le jour 10, reprenez l’avion pour Arusha avant de rentrer depuis le Kilimandjaro. Réservez d’abord l’organisateur du safari, puis l’aller-retour Arusha–Zanzibar. Pour deux personnes dans la même chambre en février 2027, le séjour sur place revient à environ **5 660 USD en formule économique, 8 540 USD en milieu de gamme ou 15 250 USD en formule confort**. Le forfait safari de cinq jours coûte dès 1 080 USD par personne et Flightlink affiche 319 USD par personne pour l’aller-retour Arusha–Zanzibar.",
+ "answer": "Prévoyez **dix jours et neuf nuits** : une nuit à Arusha, un safari de cinq jours à forfait dans le Tarangire, le Serengeti et le cratère du Ngorongoro, puis un vol vers Zanzibar pour Stone Town et trois nuits sur les plages du nord. Le jour 10, reprenez l’avion pour Arusha avant de rentrer depuis le Kilimandjaro. Réservez d’abord l’organisateur du safari, puis l’aller-retour Arusha–Zanzibar. Pour deux personnes dans la même chambre en février 2027, le séjour sur place revient à environ **5 660 USD en formule économique, 8 540 USD en milieu de gamme (4 270 USD par personne) ou 15 250 USD en formule confort**. Le forfait safari de cinq jours coûte dès 1 080 USD par personne et Flightlink affiche 319 USD par personne pour l’aller-retour Arusha–Zanzibar.",
  "duration": "10 jours, neuf nuits",
  "base": "Arusha, Tarangire, Serengeti, Ngorongoro, Stone Town, Nungwi et Kendwa",
  "season": "Février 2027",
@@ -399,9 +399,10 @@
   }
  },
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "translatedAt": "2026-12-05",
   "translator": "ChatGPT (Codex)",
-  "reviewedAt": "2026-12-06"
+  "reviewedAt": "2026-12-06",
+  "publishedAt": "2026-12-07"
  }
 }
