@@ -1,0 +1,183 @@
+{
+  "country": "tanzania",
+  "slug": "arusha",
+  "city": "arusha",
+  "cc": "tz",
+  "bbox": [
+    36.5938,
+    -3.43,
+    36.8901,
+    -3.32
+  ],
+  "afterSection": 1,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "central",
+      "name": "Central Arusha",
+      "color": "a",
+      "members": [
+        "natural-history"
+      ],
+      "radius": 1300,
+      "names": {
+        "de": "Zentrum von Arusha",
+        "fr": "Centre d’Arusha",
+        "it": "Centro di Arusha",
+        "es": "Centro de Arusha",
+        "sv": "Centrala Arusha",
+        "nl": "Centrum van Arusha",
+        "da": "Arushas centrum",
+        "no": "Sentrum av Arusha",
+        "fi": "Arushan keskusta",
+        "pl": "Centrum Aruszy",
+        "pt": "Centro de Arusha",
+        "cs": "Centrum Arushy",
+        "hu": "Arusha belvárosa",
+        "ro": "Centrul orașului Arusha"
+      },
+      "labelAt": [
+        36.69,
+        -3.392
+      ],
+      "fixed": true
+    },
+    {
+      "id": "coffee",
+      "name": "The coffee estates",
+      "color": "b",
+      "members": [
+        "ark"
+      ],
+      "radius": 2200,
+      "names": {
+        "de": "Die Kaffeefarmen",
+        "fr": "Les plantations de café",
+        "it": "Le piantagioni di caffè",
+        "es": "Las fincas de café",
+        "sv": "Kaffegårdarna",
+        "nl": "De koffieplantages",
+        "da": "Kaffegårdene",
+        "no": "Kaffegårdene",
+        "fi": "Kahvitilat",
+        "pl": "Plantacje kawy",
+        "pt": "As fazendas de café",
+        "cs": "Kávové plantáže",
+        "hu": "Kávéültetvények",
+        "ro": "Plantațiile de cafea"
+      },
+      "labelAt": [
+        36.62267,
+        -3.38239
+      ]
+    },
+    {
+      "id": "usa-river",
+      "name": "Usa River",
+      "color": "c",
+      "members": [
+        "usa-river-town"
+      ],
+      "radius": 2600,
+      "labelAt": [
+        36.86183,
+        -3.39302
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "natural-history",
+      "name": "Natural History Museum",
+      "kind": "sight",
+      "osm": "way/311760603",
+      "at": [
+        36.69618,
+        -3.36959
+      ],
+      "names": {
+        "de": "Naturkundemuseum",
+        "fr": "Musée d’histoire naturelle",
+        "it": "Museo di storia naturale",
+        "es": "Museo de Historia Natural",
+        "sv": "Naturhistoriska museet",
+        "nl": "Natuurhistorisch museum",
+        "da": "Naturhistorisk museum",
+        "no": "Naturhistorisk museum",
+        "fi": "Luonnonhistoriallinen museo",
+        "pl": "Muzeum Historii Naturalnej",
+        "pt": "Museu de História Natural",
+        "cs": "Přírodovědné muzeum",
+        "hu": "Természettudományi múzeum",
+        "ro": "Muzeul de Istorie Naturală"
+      },
+      "label": "e"
+    },
+    {
+      "id": "ark",
+      "name": "Arusha Airport",
+      "kind": "airport",
+      "osm": "relation/17501534",
+      "at": [
+        36.62572,
+        -3.36684
+      ],
+      "names": {
+        "de": "Flughafen Arusha",
+        "fr": "Aéroport d’Arusha",
+        "it": "Aeroporto di Arusha",
+        "es": "Aeropuerto de Arusha",
+        "sv": "Arushas flygplats",
+        "nl": "Luchthaven Arusha",
+        "da": "Arusha lufthavn",
+        "no": "Arusha lufthavn",
+        "fi": "Arushan lentoasema",
+        "pl": "Lotnisko Arusza",
+        "pt": "Aeroporto de Arusha",
+        "cs": "Letiště Arusha",
+        "hu": "Arushai repülőtér",
+        "ro": "Aeroportul Arusha"
+      },
+      "label": "n"
+    },
+    {
+      "id": "usa-river-town",
+      "name": "Usa River",
+      "kind": "sight",
+      "osm": "node/282575938",
+      "at": [
+        36.85822,
+        -3.3714
+      ],
+      "label": "e"
+    },
+    {
+      "id": "duluti",
+      "name": "Lake Duluti",
+      "kind": "sight",
+      "osm": "relation/445514",
+      "at": [
+        36.78894,
+        -3.38681
+      ],
+      "names": {
+        "de": "Duluti-See",
+        "fr": "Lac Duluti",
+        "it": "Lago Duluti",
+        "es": "Lago Duluti",
+        "sv": "Dulutisjön",
+        "nl": "Dulutimeer",
+        "da": "Duluti-søen",
+        "no": "Dulutisjøen",
+        "fi": "Dulutijärvi",
+        "pl": "Jezioro Duluti",
+        "pt": "Lago Duluti",
+        "cs": "Jezero Duluti",
+        "hu": "Duluti-tó",
+        "ro": "Lacul Duluti"
+      },
+      "label": "s"
+    }
+  ],
+  "radius": 1300
+}

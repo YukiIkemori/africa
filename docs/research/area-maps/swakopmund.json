@@ -1,0 +1,172 @@
+{
+  "country": "namibia",
+  "slug": "swakopmund",
+  "city": "swakopmund",
+  "cc": "na",
+  "bbox": [
+    14.4587,
+    -23.019,
+    14.6698,
+    -22.6339
+  ],
+  "afterSection": 8,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "swakopmund",
+      "name": "Central Swakopmund",
+      "color": "a",
+      "members": [
+        "mole",
+        "swakop-museum",
+        "jetty"
+      ],
+      "names": {
+        "de": "Zentrum von Swakopmund",
+        "fr": "Centre de Swakopmund",
+        "it": "Centro di Swakopmund",
+        "es": "Centro de Swakopmund",
+        "sv": "Centrala Swakopmund",
+        "nl": "Centrum van Swakopmund",
+        "da": "Swakopmunds centrum",
+        "no": "Sentrum av Swakopmund",
+        "fi": "Swakopmundin keskusta",
+        "pl": "Centrum Swakopmundu",
+        "pt": "Centro de Swakopmund",
+        "cs": "Centrum Swakopmundu",
+        "hu": "Swakopmund belvárosa",
+        "ro": "Centrul orașului Swakopmund"
+      },
+      "labelAt": [
+        14.52384,
+        -22.69274
+      ]
+    },
+    {
+      "id": "walvis-bay",
+      "name": "Walvis Bay",
+      "color": "b",
+      "members": [
+        "walvis-waterfront",
+        "lagoon"
+      ],
+      "labelAt": [
+        14.47829,
+        -22.98808
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "mole",
+      "name": "The Mole",
+      "kind": "sight",
+      "osm": "node/3847398092",
+      "at": [
+        14.52029,
+        -22.67439
+      ],
+      "names": {
+        "de": "Die Mole",
+        "fr": "Le Mole",
+        "it": "Il Mole",
+        "es": "El Mole",
+        "sv": "Mole",
+        "nl": "De Mole",
+        "da": "Mole",
+        "no": "Mole",
+        "fi": "Mole",
+        "pl": "Mole",
+        "pt": "O Mole",
+        "cs": "Mole",
+        "hu": "A Mole",
+        "ro": "Mole"
+      },
+      "label": "w"
+    },
+    {
+      "id": "swakop-museum",
+      "name": "Swakopmund Museum",
+      "kind": "sight",
+      "osm": "node/973766541",
+      "at": [
+        14.52338,
+        -22.67579
+      ],
+      "label": "ne"
+    },
+    {
+      "id": "jetty",
+      "name": "Jetty",
+      "kind": "sight",
+      "osm": "node/4174207795",
+      "at": [
+        14.52038,
+        -22.68072
+      ],
+      "names": {
+        "de": "Seebrücke",
+        "fr": "Jetée",
+        "it": "Pontile",
+        "es": "Muelle",
+        "sv": "Piren",
+        "nl": "Pier",
+        "da": "Molen",
+        "no": "Brygga",
+        "fi": "Laituri",
+        "pl": "Molo",
+        "pt": "Píer",
+        "cs": "Molo",
+        "hu": "Móló",
+        "ro": "Debarcaderul"
+      },
+      "label": "e"
+    },
+    {
+      "id": "walvis-waterfront",
+      "name": "Walvis Bay Waterfront",
+      "kind": "port",
+      "osm": "node/8998580047",
+      "at": [
+        14.48262,
+        -22.95819
+      ],
+      "label": "e"
+    },
+    {
+      "id": "lagoon",
+      "name": "Lagoon Promenade",
+      "kind": "sight",
+      "osm": "way/373444502",
+      "at": [
+        14.48234,
+        -22.9763
+      ],
+      "label": "e"
+    },
+    {
+      "id": "dune-7",
+      "name": "Dune 7",
+      "kind": "sight",
+      "osm": "node/175280027",
+      "at": [
+        14.59465,
+        -22.96965
+      ],
+      "label": "e"
+    },
+    {
+      "id": "wvb",
+      "name": "Walvis Bay Airport",
+      "kind": "airport",
+      "osm": "way/88288343",
+      "at": [
+        14.64617,
+        -22.97847
+      ],
+      "label": "w"
+    }
+  ],
+  "radius": 1500,
+  "landPad": 0.1
+}
