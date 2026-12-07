@@ -57,9 +57,11 @@ women's solo travel stay box (`stay-boxes.json` `solo`, ported from AsiaVela), c
 guides that had none, the heritage theme hub (7 guides) plus Serengeti and the Garden Route in the nature hub (theme
 `match.also`), and Mexican, Brazilian, Argentine, Chilean and Colombian passports in the entry table
 (`docs/research/entry-americas-2026-12.md`). The new copy (solo box text, entry-table headings, the `zaeta` note) was
-written by one agent in 15 languages: include it in the independent language check. Still to do from the comparison:
-the /africa/ hub and twelve month guides, area maps for Tanzania, Namibia, Mauritius and the big cities, city stay
-guides, multi-country itineraries.
+written by one agent in 15 languages: include it in the independent language check. Later the same day: Stay22 hotels in the four booking-led practical guides (safari Kenya and
+Tanzania, gorilla trekking, self-drive Namibia; Yuki's exception, `stay-picks.json` with `after`), and the region maps of
+Namibia and Mauritius (first trip, best time, where to stay). Still to do from the comparison: the /africa/ hub and twelve
+month guides, the Tanzania region map and city area maps (need OpenStreetMap, which this cloud environment cannot reach:
+Nominatim, Overpass and api.openstreetmap.org are refused by the proxy), city stay guides, multi-country itineraries.
 
 Still open: Search Console (domain + 15 prefixes), Bing and sitemap submission through dots.
 
