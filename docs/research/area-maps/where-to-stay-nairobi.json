@@ -1,0 +1,131 @@
+{
+ "country": "kenya",
+ "slug": "where-to-stay-nairobi",
+ "city": "nairobi",
+ "cc": "ke",
+ "bbox": [
+  36.68,
+  -1.4,
+  36.96,
+  -1.23
+ ],
+ "afterSection": 0,
+ "legend": "se",
+ "radius": 900,
+ "areas": [
+  {
+   "id": "karen",
+   "name": "Karen and Lang'ata",
+   "color": "a",
+   "members": [
+    "giraffe-centre",
+    "blixen",
+    "main-gate"
+   ]
+  },
+  {
+   "id": "westlands",
+   "name": "Westlands",
+   "color": "b",
+   "members": [
+    "sarit",
+    "westgate"
+   ]
+  },
+  {
+   "id": "upperhill",
+   "name": "Upper Hill",
+   "color": "c",
+   "members": [
+    "wilson"
+   ]
+  },
+  {
+   "id": "centre",
+   "name": "The city centre",
+   "color": "d",
+   "members": [
+    "kicc",
+    "gallery",
+    "museum"
+   ]
+  },
+  {
+   "id": "mombasa-road",
+   "name": "Mombasa Road and JKIA",
+   "color": "e",
+   "members": [
+    "jkia",
+    "terminus"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "id": "giraffe-centre",
+   "q": "Giraffe Centre, Nairobi",
+   "kind": "sight",
+   "name": "Giraffe Centre"
+  },
+  {
+   "id": "blixen",
+   "q": "Karen Blixen Museum, Nairobi",
+   "kind": "sight",
+   "name": "Karen Blixen Museum"
+  },
+  {
+   "id": "main-gate",
+   "q": "Nairobi National Park Main Gate, Langata Road",
+   "kind": "sight",
+   "name": "Nairobi National Park, Main Gate"
+  },
+  {
+   "id": "sarit",
+   "q": "Sarit Centre, Westlands, Nairobi",
+   "kind": "sight",
+   "name": "Sarit Centre"
+  },
+  {
+   "id": "westgate",
+   "q": "Westgate Shopping Mall, Westlands, Nairobi",
+   "kind": "sight",
+   "name": "Westgate"
+  },
+  {
+   "id": "wilson",
+   "q": "Wilson Airport, Nairobi",
+   "kind": "airport",
+   "name": "Wilson Airport"
+  },
+  {
+   "id": "kicc",
+   "q": "Kenyatta International Convention Centre",
+   "kind": "sight",
+   "name": "KICC"
+  },
+  {
+   "id": "gallery",
+   "q": "Nairobi Gallery",
+   "kind": "sight",
+   "name": "Nairobi Gallery"
+  },
+  {
+   "id": "museum",
+   "q": "Nairobi National Museum",
+   "kind": "sight",
+   "name": "Nairobi National Museum"
+  },
+  {
+   "id": "jkia",
+   "q": "Jomo Kenyatta International Airport",
+   "kind": "airport",
+   "name": "JKIA"
+  },
+  {
+   "id": "terminus",
+   "q": "Nairobi Terminus, Syokimau",
+   "kind": "station",
+   "name": "Nairobi Terminus (SGR)"
+  }
+ ]
+}

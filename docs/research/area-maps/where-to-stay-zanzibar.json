@@ -1,0 +1,27 @@
+{
+  "country": "tanzania", "slug": "where-to-stay-zanzibar", "city": "zanzibar",
+  "bbox": [39.15, -6.5, 39.62, -5.7], "afterSection": 0, "legend": "sw",
+  "areas": [
+    {"id": "stonetown", "name": "Stone Town", "color": "a", "points": ["forodhani", "malindi"], "radius": 900},
+    {"id": "nungwi", "name": "Nungwi", "color": "b", "points": ["nungwi", "mnarani"], "radius": 1500},
+    {"id": "kendwa", "name": "Kendwa", "color": "c", "points": ["kendwa"], "radius": 1500},
+    {"id": "matemwe", "name": "Matemwe and Kiwengwa", "color": "d", "points": ["matemwe", "kiwengwa"], "radius": 1800},
+    {"id": "paje", "name": "Paje and Jambiani", "color": "e", "points": ["paje", "jambiani"], "radius": 1800},
+    {"id": "michamvi", "name": "Michamvi peninsula", "color": "f", "points": ["michamvi", "pingwe"], "radius": 1500}
+  ],
+  "points": [
+    {"id": "znz", "name": "Zanzibar airport (ZNZ)", "kind": "airport", "q": "Abeid Amani Karume International Airport"},
+    {"id": "malindi", "name": "Malindi ferry terminal", "kind": "port", "q": "Malindi ferry terminal, Zanzibar"},
+    {"id": "forodhani", "name": "Forodhani Gardens", "kind": "sight", "q": "Forodhani Gardens, Zanzibar"},
+    {"id": "nungwi", "name": "Nungwi", "kind": "sight", "q": "Nungwi, Zanzibar"},
+    {"id": "mnarani", "name": "Mnarani turtle pond", "kind": "sight", "q": "Mnarani Marine Turtles Conservation Pond, Nungwi"},
+    {"id": "kendwa", "name": "Kendwa", "kind": "sight", "q": "Kendwa, Zanzibar"},
+    {"id": "matemwe", "name": "Matemwe", "kind": "sight", "q": "Matemwe, Zanzibar"},
+    {"id": "kiwengwa", "name": "Kiwengwa", "kind": "sight", "q": "Kiwengwa, Zanzibar"},
+    {"id": "paje", "name": "Paje", "kind": "sight", "q": "Paje, Zanzibar"},
+    {"id": "jambiani", "name": "Jambiani", "kind": "sight", "q": "Jambiani, Zanzibar"},
+    {"id": "michamvi", "name": "Michamvi Kae", "kind": "sight", "q": "Michamvi Kae, Zanzibar"},
+    {"id": "pingwe", "name": "The Rock", "kind": "sight", "q": "The Rock Restaurant, Pingwe, Zanzibar"}
+  ],
+  "note": "Not built: OSM hosts unreachable from this session. Before building, fetch the background with tools/city_geo.py fetch zanzibar 39.15 -6.5 39.62 -5.7 and build; check every Nominatim match; area names need the 14 'names' translations at translation time."
+}
