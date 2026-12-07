@@ -1,27 +1,360 @@
 {
-  "country": "tanzania", "slug": "where-to-stay-zanzibar", "city": "zanzibar",
-  "bbox": [39.15, -6.5, 39.62, -5.7], "afterSection": 0, "legend": "sw",
+  "country": "tanzania",
+  "slug": "where-to-stay-zanzibar",
+  "city": "zanzibar",
+  "cc": "tz",
+  "bbox": [
+    39.1562,
+    -6.3735,
+    39.5794,
+    -5.6757
+  ],
+  "afterSection": 0,
+  "legend": "sw",
+  "radius": 1800,
   "areas": [
-    {"id": "stonetown", "name": "Stone Town", "color": "a", "points": ["forodhani", "malindi"], "radius": 900},
-    {"id": "nungwi", "name": "Nungwi", "color": "b", "points": ["nungwi", "mnarani"], "radius": 1500},
-    {"id": "kendwa", "name": "Kendwa", "color": "c", "points": ["kendwa"], "radius": 1500},
-    {"id": "matemwe", "name": "Matemwe and Kiwengwa", "color": "d", "points": ["matemwe", "kiwengwa"], "radius": 1800},
-    {"id": "paje", "name": "Paje and Jambiani", "color": "e", "points": ["paje", "jambiani"], "radius": 1800},
-    {"id": "michamvi", "name": "Michamvi peninsula", "color": "f", "points": ["michamvi", "pingwe"], "radius": 1500}
+    {
+      "id": "stone-town",
+      "name": "Stone Town",
+      "color": "a",
+      "members": [
+        "forodhani",
+        "malindi"
+      ],
+      "names": {
+        "de": "Stone Town",
+        "fr": "Stone Town",
+        "it": "Stone Town",
+        "es": "Stone Town",
+        "sv": "Stone Town",
+        "nl": "Stone Town",
+        "da": "Stone Town",
+        "no": "Stone Town",
+        "fi": "Stone Town",
+        "pl": "Stone Town",
+        "pt": "Stone Town",
+        "cs": "Stone Town",
+        "hu": "Stone Town",
+        "ro": "Stone Town"
+      },
+      "labelAt": [
+        39.2033,
+        -6.13995
+      ]
+    },
+    {
+      "id": "nungwi",
+      "name": "Nungwi",
+      "color": "b",
+      "members": [
+        "nungwi-lighthouse"
+      ],
+      "labelAt": [
+        39.335,
+        -5.705
+      ],
+      "fixed": true
+    },
+    {
+      "id": "kendwa",
+      "name": "Kendwa",
+      "color": "c",
+      "members": [
+        "kendwa-beach"
+      ],
+      "labelAt": [
+        39.25,
+        -5.775
+      ],
+      "fixed": true
+    },
+    {
+      "id": "matemwe",
+      "name": "Matemwe and Kiwengwa",
+      "color": "d",
+      "members": [
+        "matemwe-village",
+        "kiwengwa"
+      ],
+      "names": {
+        "de": "Matemwe und Kiwengwa",
+        "fr": "Matemwe et Kiwengwa",
+        "it": "Matemwe e Kiwengwa",
+        "es": "Matemwe y Kiwengwa",
+        "sv": "Matemwe och Kiwengwa",
+        "nl": "Matemwe en Kiwengwa",
+        "da": "Matemwe og Kiwengwa",
+        "no": "Matemwe og Kiwengwa",
+        "fi": "Matemwe ja Kiwengwa",
+        "pl": "Matemwe i Kiwengwa",
+        "pt": "Matemwe e Kiwengwa",
+        "cs": "Matemwe a Kiwengwa",
+        "hu": "Matemwe és Kiwengwa",
+        "ro": "Matemwe și Kiwengwa"
+      },
+      "labelAt": [
+        39.34476,
+        -5.9209
+      ]
+    },
+    {
+      "id": "paje",
+      "name": "Paje, Jambiani and Bwejuu",
+      "color": "e",
+      "members": [
+        "paje-village",
+        "jambiani",
+        "bwejuu"
+      ],
+      "names": {
+        "de": "Paje, Jambiani und Bwejuu",
+        "fr": "Paje, Jambiani et Bwejuu",
+        "it": "Paje, Jambiani e Bwejuu",
+        "es": "Paje, Jambiani y Bwejuu",
+        "sv": "Paje, Jambiani och Bwejuu",
+        "nl": "Paje, Jambiani en Bwejuu",
+        "da": "Paje, Jambiani og Bwejuu",
+        "no": "Paje, Jambiani og Bwejuu",
+        "fi": "Paje, Jambiani ja Bwejuu",
+        "pl": "Paje, Jambiani i Bwejuu",
+        "pt": "Paje, Jambiani e Bwejuu",
+        "cs": "Paje, Jambiani a Bwejuu",
+        "hu": "Paje, Jambiani és Bwejuu",
+        "ro": "Paje, Jambiani și Bwejuu"
+      },
+      "labelAt": [
+        39.52717,
+        -6.29741
+      ]
+    },
+    {
+      "id": "michamvi",
+      "name": "Michamvi peninsula",
+      "color": "f",
+      "members": [
+        "michamvi-village",
+        "pingwe"
+      ],
+      "names": {
+        "de": "Michamvi-Halbinsel",
+        "fr": "Péninsule de Michamvi",
+        "it": "Penisola di Michamvi",
+        "es": "Península de Michamvi",
+        "sv": "Michamvihalvön",
+        "nl": "Michamvi-schiereiland",
+        "da": "Michamvi-halvøen",
+        "no": "Michamvi-halvøya",
+        "fi": "Michamvin niemimaa",
+        "pl": "Półwysep Michamvi",
+        "pt": "Península de Michamvi",
+        "cs": "Poloostrov Michamvi",
+        "hu": "Michamvi-félsziget",
+        "ro": "Peninsula Michamvi"
+      },
+      "labelAt": [
+        39.515,
+        -6.095
+      ],
+      "fixed": true
+    }
   ],
   "points": [
-    {"id": "znz", "name": "Zanzibar airport (ZNZ)", "kind": "airport", "q": "Abeid Amani Karume International Airport"},
-    {"id": "malindi", "name": "Malindi ferry terminal", "kind": "port", "q": "Malindi ferry terminal, Zanzibar"},
-    {"id": "forodhani", "name": "Forodhani Gardens", "kind": "sight", "q": "Forodhani Gardens, Zanzibar"},
-    {"id": "nungwi", "name": "Nungwi", "kind": "sight", "q": "Nungwi, Zanzibar"},
-    {"id": "mnarani", "name": "Mnarani turtle pond", "kind": "sight", "q": "Mnarani Marine Turtles Conservation Pond, Nungwi"},
-    {"id": "kendwa", "name": "Kendwa", "kind": "sight", "q": "Kendwa, Zanzibar"},
-    {"id": "matemwe", "name": "Matemwe", "kind": "sight", "q": "Matemwe, Zanzibar"},
-    {"id": "kiwengwa", "name": "Kiwengwa", "kind": "sight", "q": "Kiwengwa, Zanzibar"},
-    {"id": "paje", "name": "Paje", "kind": "sight", "q": "Paje, Zanzibar"},
-    {"id": "jambiani", "name": "Jambiani", "kind": "sight", "q": "Jambiani, Zanzibar"},
-    {"id": "michamvi", "name": "Michamvi Kae", "kind": "sight", "q": "Michamvi Kae, Zanzibar"},
-    {"id": "pingwe", "name": "The Rock", "kind": "sight", "q": "The Rock Restaurant, Pingwe, Zanzibar"}
+    {
+      "id": "forodhani",
+      "name": "Forodhani Gardens",
+      "kind": "sight",
+      "osm": "way/1380038636",
+      "at": [
+        39.18887,
+        -6.16055
+      ],
+      "label": "s"
+    },
+    {
+      "id": "malindi",
+      "name": "Ferry port (Malindi)",
+      "kind": "port",
+      "osm": "node/4241069792",
+      "at": [
+        39.19412,
+        -6.15699
+      ],
+      "names": {
+        "de": "Fährhafen (Malindi)",
+        "fr": "Port des ferries (Malindi)",
+        "it": "Porto dei traghetti (Malindi)",
+        "es": "Puerto de ferris (Malindi)",
+        "sv": "Färjeterminalen (Malindi)",
+        "nl": "Veerhaven (Malindi)",
+        "da": "Færgehavnen (Malindi)",
+        "no": "Fergehavna (Malindi)",
+        "fi": "Lauttasatama (Malindi)",
+        "pl": "Port promowy (Malindi)",
+        "pt": "Porto dos ferries (Malindi)",
+        "cs": "Přístav trajektů (Malindi)",
+        "hu": "Komphajó-kikötő (Malindi)",
+        "ro": "Portul feriboturilor (Malindi)"
+      },
+      "label": "e"
+    },
+    {
+      "id": "nungwi-lighthouse",
+      "name": "Nungwi lighthouse",
+      "kind": "sight",
+      "osm": "node/8420174617",
+      "at": [
+        39.30331,
+        -5.72231
+      ],
+      "names": {
+        "de": "Leuchtturm von Nungwi",
+        "fr": "Phare de Nungwi",
+        "it": "Faro di Nungwi",
+        "es": "Faro de Nungwi",
+        "sv": "Fyren i Nungwi",
+        "nl": "Vuurtoren van Nungwi",
+        "da": "Fyrtårnet i Nungwi",
+        "no": "Fyret i Nungwi",
+        "fi": "Nungwin majakka",
+        "pl": "Latarnia morska w Nungwi",
+        "pt": "Farol de Nungwi",
+        "cs": "Maják Nungwi",
+        "hu": "Nungwi világítótorony",
+        "ro": "Farul Nungwi"
+      },
+      "label": "e"
+    },
+    {
+      "id": "kendwa-beach",
+      "name": "Kendwa beach",
+      "kind": "sight",
+      "osm": "node/8866174817",
+      "at": [
+        39.28674,
+        -5.7538
+      ],
+      "names": {
+        "de": "Strand von Kendwa",
+        "fr": "Plage de Kendwa",
+        "it": "Spiaggia di Kendwa",
+        "es": "Playa de Kendwa",
+        "sv": "Kendwastranden",
+        "nl": "Strand van Kendwa",
+        "da": "Kendwa-stranden",
+        "no": "Kendwa-stranden",
+        "fi": "Kendwan ranta",
+        "pl": "Plaża Kendwa",
+        "pt": "Praia de Kendwa",
+        "cs": "Pláž Kendwa",
+        "hu": "Kendwai strand",
+        "ro": "Plaja Kendwa"
+      },
+      "label": "e"
+    },
+    {
+      "id": "matemwe-village",
+      "name": "Matemwe",
+      "kind": "sight",
+      "osm": "node/14436373539",
+      "at": [
+        39.35069,
+        -5.87437
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kiwengwa",
+      "name": "Kiwengwa",
+      "kind": "sight",
+      "osm": "node/31553371",
+      "at": [
+        39.37608,
+        -5.9901
+      ],
+      "label": "e"
+    },
+    {
+      "id": "paje-village",
+      "name": "Paje",
+      "kind": "sight",
+      "osm": "way/244322980",
+      "at": [
+        39.53407,
+        -6.26675
+      ],
+      "label": "e"
+    },
+    {
+      "id": "jambiani",
+      "name": "Jambiani",
+      "kind": "sight",
+      "osm": "node/468430644",
+      "at": [
+        39.54679,
+        -6.32189
+      ],
+      "label": "e"
+    },
+    {
+      "id": "bwejuu",
+      "name": "Bwejuu",
+      "kind": "sight",
+      "osm": "node/1314057945",
+      "at": [
+        39.53231,
+        -6.23724
+      ],
+      "label": "e"
+    },
+    {
+      "id": "michamvi-village",
+      "name": "Michamvi",
+      "kind": "sight",
+      "osm": "way/246311963",
+      "at": [
+        39.49552,
+        -6.14453
+      ],
+      "label": "w"
+    },
+    {
+      "id": "pingwe",
+      "name": "Pingwe",
+      "kind": "sight",
+      "osm": "node/3232758753",
+      "at": [
+        39.51659,
+        -6.14998
+      ],
+      "label": "e"
+    },
+    {
+      "id": "znz",
+      "name": "Zanzibar airport (ZNZ)",
+      "kind": "airport",
+      "osm": "way/135702614",
+      "at": [
+        39.22409,
+        -6.22412
+      ],
+      "names": {
+        "de": "Flughafen Sansibar (ZNZ)",
+        "fr": "Aéroport de Zanzibar (ZNZ)",
+        "it": "Aeroporto di Zanzibar (ZNZ)",
+        "es": "Aeropuerto de Zanzíbar (ZNZ)",
+        "sv": "Zanzibars flygplats (ZNZ)",
+        "nl": "Luchthaven Zanzibar (ZNZ)",
+        "da": "Zanzibar lufthavn (ZNZ)",
+        "no": "Zanzibar lufthavn (ZNZ)",
+        "fi": "Sansibarin lentoasema (ZNZ)",
+        "pl": "Lotnisko Zanzibar (ZNZ)",
+        "pt": "Aeroporto de Zanzibar (ZNZ)",
+        "cs": "Letiště Zanzibar (ZNZ)",
+        "hu": "Zanzibári repülőtér (ZNZ)",
+        "ro": "Aeroportul Zanzibar (ZNZ)"
+      },
+      "label": "e"
+    }
   ],
-  "note": "Not built: OSM hosts unreachable from this session. Before building, fetch the background with tools/city_geo.py fetch zanzibar 39.15 -6.5 39.62 -5.7 and build; check every Nominatim match; area names need the 14 'names' translations at translation time."
+  "landPad": 0.15
 }
