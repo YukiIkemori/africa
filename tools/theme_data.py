@@ -12,6 +12,8 @@ from urllib.parse import urlparse
 
 def theme_match(t, a):
     m = t['match']
+    if a['slug'] in m.get('also', ()):   # destinations whose stay profile is another theme's but that belong here too (e.g. Stone Town: a city and a World Heritage old town)
+        return True
     return ((not m.get('slugs') or a['slug'] in m['slugs']) and (not m.get('prefix') or a['slug'].startswith(m['prefix'])) and (not m.get('suffix') or a['slug'].endswith(m['suffix']))
             and (not m.get('kind') or a.get('kind', 'destination') in ((m['kind'], m['kind'] + 's') if m['kind'] == 'destination' else (m['kind'],)))
             and (not m.get('profile') or a.get('stayProfile') in m['profile']))

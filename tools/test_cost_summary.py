@@ -21,6 +21,12 @@ class CostSummaryTests(unittest.TestCase):
         self.assertTrue(theme_match(theme, guide()))
         self.assertFalse(theme_match(theme, {'slug': 'budget-japan'}))
 
+    def test_theme_also_adds_named_destinations(self):
+        theme = {'match': {'also': ['stone-town'], 'kind': 'destination', 'profile': ['heritage']}}
+        self.assertTrue(theme_match(theme, {'slug': 'stone-town', 'kind': 'destination', 'stayProfile': 'city'}))
+        self.assertTrue(theme_match(theme, {'slug': 'old-town', 'kind': 'destination', 'stayProfile': 'heritage'}))
+        self.assertFalse(theme_match(theme, {'slug': 'harbour', 'kind': 'destination', 'stayProfile': 'city'}))
+
     def test_local_units_per_euro_and_guide_duration(self):
         self.assertEqual(cost_summary_errors(guide()), [])
         self.assertEqual(cost_row('sample', guide())['eurDay'], 80)

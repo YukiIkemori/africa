@@ -52,6 +52,15 @@ languages", and the festival calendar (127 rows), entry-rules table, theme hubs,
 language), hreflang, robots.txt and llms.txt are built from the public countries. The cross-site footer block was
 removed from every site on 2026-12-02, so the sister sites need no change.
 
+Gap fixes against AsiaVela (2026-12-07): festival Event markup for 15 calendar rows (`site/event-markup.json`), the
+women's solo travel stay box (`stay-boxes.json` `solo`, ported from AsiaVela), coordinates on the 54 country-wide
+guides that had none, the heritage theme hub (7 guides) plus Serengeti and the Garden Route in the nature hub (theme
+`match.also`), and Mexican, Brazilian, Argentine, Chilean and Colombian passports in the entry table
+(`docs/research/entry-americas-2026-12.md`). The new copy (solo box text, entry-table headings, the `zaeta` note) was
+written by one agent in 15 languages: include it in the independent language check. Still to do from the comparison:
+the /africa/ hub and twelve month guides, area maps for Tanzania, Namibia, Mauritius and the big cities, city stay
+guides, multi-country itineraries.
+
 Still open: Search Console (domain + 15 prefixes), Bing and sitemap submission through dots.
 
 ## Launch day checklist (kept for reference)
