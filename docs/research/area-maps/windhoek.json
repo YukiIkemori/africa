@@ -1,0 +1,116 @@
+{
+  "country": "namibia",
+  "slug": "windhoek",
+  "city": "windhoek",
+  "cc": "na",
+  "bbox": [
+    17.0391,
+    -22.618,
+    17.1111,
+    -22.5181
+  ],
+  "afterSection": 5,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "centre",
+      "name": "The centre",
+      "color": "a",
+      "members": [
+        "christuskirche",
+        "museum",
+        "tintenpalast"
+      ],
+      "names": {
+        "de": "Das Zentrum",
+        "fr": "Le centre",
+        "it": "Il centro",
+        "es": "El centro",
+        "sv": "Centrum",
+        "nl": "Het centrum",
+        "da": "Centrum",
+        "no": "Sentrum",
+        "fi": "Keskusta",
+        "pl": "Centrum",
+        "pt": "O centro",
+        "cs": "Centrum",
+        "hu": "A belváros",
+        "ro": "Centrul"
+      },
+      "labelAt": [
+        17.08825,
+        -22.56085
+      ]
+    },
+    {
+      "id": "katutura",
+      "name": "Katutura",
+      "color": "b",
+      "members": [
+        "single-quarters"
+      ],
+      "labelAt": [
+        17.04824,
+        -22.53678
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "christuskirche",
+      "name": "Christuskirche",
+      "kind": "sight",
+      "osm": "way/903001192",
+      "at": [
+        17.08732,
+        -22.56775
+      ],
+      "label": "w"
+    },
+    {
+      "id": "museum",
+      "name": "Independence Memorial Museum",
+      "kind": "sight",
+      "osm": "way/311181729",
+      "at": [
+        17.088,
+        -22.56872
+      ],
+      "label": "s"
+    },
+    {
+      "id": "tintenpalast",
+      "name": "Tintenpalast",
+      "kind": "sight",
+      "osm": "way/116564329",
+      "at": [
+        17.08917,
+        -22.56658
+      ],
+      "label": "e"
+    },
+    {
+      "id": "single-quarters",
+      "name": "Single Quarters",
+      "kind": "sight",
+      "osm": "way/484799027",
+      "at": [
+        17.04929,
+        -22.53096
+      ],
+      "label": "e"
+    },
+    {
+      "id": "eros",
+      "name": "Eros Airport",
+      "kind": "airport",
+      "osm": "way/87539034",
+      "at": [
+        17.0798,
+        -22.60507
+      ],
+      "label": "e"
+    }
+  ],
+  "radius": 700
+}

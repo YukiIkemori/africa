@@ -1,0 +1,18 @@
+{
+  "city": "nairobi", "bbox": [36.6952, -1.3975, 36.8407, -1.2268], "afterSection": 5, "legend": "sw",
+  "areas": [
+    {"id": "westlands", "name": "Westlands", "color": "a", "shape": [[36.82853, -1.27375], [36.80843, -1.28575], [36.78982, -1.26769], [36.7879, -1.26096], [36.78962, -1.25418], [36.79773, -1.24776], [36.808, -1.24896], [36.82443, -1.26425]], "labelAt": [36.80822, -1.24922]},
+    {"id": "kilimani", "name": "Kilimani and the centre", "color": "b", "names": {"de": "Kilimani und das Zentrum", "fr": "Kilimani et le centre", "it": "Kilimani e il centro", "es": "Kilimani y el centro", "sv": "Kilimani och centrum", "nl": "Kilimani en het centrum", "da": "Kilimani og centrum", "no": "Kilimani og sentrum", "fi": "Kilimani ja keskusta", "pl": "Kilimani i centrum", "pt": "Kilimani e o centro", "cs": "Kilimani a centrum", "hu": "Kilimani és a belváros", "ro": "Kilimani și centrul"}, "shape": [[36.77948, -1.30376], [36.77524, -1.29819], [36.77436, -1.29125], [36.77706, -1.2848], [36.78263, -1.28056], [36.79702, -1.27827], [36.80537, -1.28952], [36.82872, -1.2761], [36.83594, -1.28341], [36.8359, -1.29376], [36.82855, -1.30104], [36.78946, -1.30648]], "labelAt": [36.81462, -1.30297]},
+    {"id": "karen", "name": "Karen", "color": "c", "shape": [[36.69911, -1.35374], [36.70002, -1.3468], [36.70428, -1.34125], [36.71074, -1.33857], [36.71768, -1.33948], [36.75531, -1.36833], [36.75799, -1.37479], [36.75708, -1.38173], [36.74977, -1.38904], [36.73942, -1.38905], [36.70429, -1.36269]], "labelAt": [36.71496, -1.36769]}
+  ],
+  "points": [
+    {"id": "sarit", "name": "Sarit Centre", "at": [36.80142, -1.26076], "kind": "sight", "area": "westlands", "osm": "relation/19282875", "label": "e"},
+    {"id": "national-museum", "name": "Nairobi National Museum", "at": [36.81501, -1.27395], "kind": "sight", "area": "westlands", "osm": "way/95122002", "label": "w"},
+    {"id": "kicc", "name": "KICC", "at": [36.82343, -1.28853], "kind": "sight", "area": "kilimani", "osm": "way/1577485374", "label": "e"},
+    {"id": "yaya", "name": "Yaya Centre", "at": [36.78775, -1.29307], "kind": "sight", "area": "kilimani", "osm": "way/26772773", "label": "e"},
+    {"id": "giraffe-centre", "name": "Giraffe Centre", "at": [36.74459, -1.37656], "kind": "sight", "area": "karen", "osm": "way/87639183", "label": "w"},
+    {"id": "blixen", "name": "Karen Blixen Museum", "at": [36.71251, -1.35197], "kind": "sight", "area": "karen", "osm": "way/509224486", "label": "e"},
+    {"id": "wilson", "name": "Wilson Airport", "at": [36.81125, -1.32412], "kind": "airport", "osm": "way/305663625", "label": "e"},
+    {"id": "sheldrick", "name": "Elephant nursery", "at": [36.77305, -1.37778], "kind": "sight", "names": {"de": "Elefantenwaisenhaus", "fr": "Orphelinat des éléphants", "it": "Orfanotrofio degli elefanti", "es": "Orfanato de elefantes", "sv": "Elefantbarnhemmet", "nl": "Olifantenweeshuis", "da": "Elefantbørnehjemmet", "no": "Elefantbarnehjemmet", "fi": "Norsuorpokoti", "pl": "Sierociniec słoni", "pt": "Orfanato de elefantes", "cs": "Sloní sirotčinec", "hu": "Elefántárvaház", "ro": "Orfelinatul de elefanți"}, "osm": "node/3325510601", "label": "e"}
+  ]
+}

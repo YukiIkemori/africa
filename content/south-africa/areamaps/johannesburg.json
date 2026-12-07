@@ -1,0 +1,17 @@
+{
+  "city": "johannesburg", "bbox": [27.9987, -26.2572, 28.0667, -26.0876], "afterSection": 1, "legend": "sw",
+  "areas": [
+    {"id": "sandton", "name": "Sandton", "color": "a", "shape": [[28.06503, -26.11803], [28.05629, -26.1205], [28.04428, -26.11582], [28.04057, -26.10676], [28.04508, -26.098], [28.05518, -26.09467], [28.06503, -26.09773]], "labelAt": [28.04527, -26.11553]},
+    {"id": "rosebank", "name": "Rosebank", "color": "b", "shape": [[28.03996, -26.15917], [28.0331, -26.15699], [28.02838, -26.15202], [28.02783, -26.14238], [28.03776, -26.13312], [28.0485, -26.13262], [28.05649, -26.13909], [28.05704, -26.14873], [28.05019, -26.1562]], "labelAt": [28.03345, -26.15611]},
+    {"id": "braamfontein", "name": "Constitution Hill", "color": "c", "shape": [[28.05034, -26.20544], [28.03999, -26.20807], [28.03323, -26.20565], [28.02872, -26.20053], [28.02948, -26.18393], [28.03698, -26.17701], [28.04774, -26.17687], [28.05545, -26.1836], [28.05559, -26.19701]], "labelAt": [28.03389, -26.20447]}
+  ],
+  "points": [
+    {"id": "mandela-square", "name": "Nelson Mandela Square", "at": [28.05461, -26.10727], "kind": "sight", "area": "sandton", "osm": "way/223648937", "label": "w"},
+    {"id": "sandton-station", "name": "Sandton station", "at": [28.05686, -26.1079], "kind": "station", "area": "sandton", "names": {"de": "Bahnhof Sandton", "fr": "Gare de Sandton", "it": "Stazione di Sandton", "es": "Estación de Sandton", "sv": "Sandtons station", "nl": "Station Sandton", "da": "Sandton station", "no": "Sandton stasjon", "fi": "Sandtonin asema", "pl": "Stacja Sandton", "pt": "Estação de Sandton", "cs": "Stanice Sandton", "hu": "Sandtoni állomás", "ro": "Stația Sandton"}, "osm": "way/787960880", "label": "e"},
+    {"id": "rosebank-station", "name": "Rosebank station", "at": [28.0438, -26.14451], "kind": "station", "area": "rosebank", "names": {"de": "Bahnhof Rosebank", "fr": "Gare de Rosebank", "it": "Stazione di Rosebank", "es": "Estación de Rosebank", "sv": "Rosebanks station", "nl": "Station Rosebank", "da": "Rosebank station", "no": "Rosebank stasjon", "fi": "Rosebankin asema", "pl": "Stacja Rosebank", "pt": "Estação de Rosebank", "cs": "Stanice Rosebank", "hu": "Rosebanki állomás", "ro": "Stația Rosebank"}, "osm": "node/6983544369", "label": "n"},
+    {"id": "rosebank-mall", "name": "Rosebank Mall", "at": [28.04107, -26.1466], "kind": "sight", "area": "rosebank", "osm": "way/140180089", "label": "e"},
+    {"id": "constitution-hill", "name": "Constitution Hill", "at": [28.04254, -26.18859], "kind": "sight", "area": "braamfontein", "osm": "way/26352789", "label": "e"},
+    {"id": "park-station", "name": "Park Station", "at": [28.04163, -26.19554], "kind": "station", "area": "braamfontein", "osm": "node/6983463551", "label": "e"},
+    {"id": "apartheid-museum", "name": "Apartheid Museum", "at": [28.00847, -26.23754], "kind": "sight", "osm": "way/122486194", "label": "e"}
+  ]
+}

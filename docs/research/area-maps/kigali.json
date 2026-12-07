@@ -1,0 +1,210 @@
+{
+  "country": "rwanda",
+  "slug": "kigali",
+  "city": "kigali",
+  "cc": "rw",
+  "bbox": [
+    30.039,
+    -1.9768,
+    30.1523,
+    -1.9233
+  ],
+  "afterSection": 7,
+  "legend": "sw",
+  "areas": [
+    {
+      "id": "kiyovu",
+      "name": "Kiyovu and the centre",
+      "color": "a",
+      "members": [
+        "kandt-house",
+        "mille-collines"
+      ],
+      "names": {
+        "de": "Kiyovu und das Zentrum",
+        "fr": "Kiyovu et le centre",
+        "it": "Kiyovu e il centro",
+        "es": "Kiyovu y el centro",
+        "sv": "Kiyovu och centrum",
+        "nl": "Kiyovu en het centrum",
+        "da": "Kiyovu og centrum",
+        "no": "Kiyovu og sentrum",
+        "fi": "Kiyovu ja keskusta",
+        "pl": "Kiyovu i centrum",
+        "pt": "Kiyovu e o centro",
+        "cs": "Kiyovu a centrum",
+        "hu": "Kiyovu és a belváros",
+        "ro": "Kiyovu și centrul"
+      },
+      "labelAt": [
+        30.06142,
+        -1.953
+      ]
+    },
+    {
+      "id": "kimihurura",
+      "name": "Kimihurura and Remera",
+      "color": "b",
+      "members": [
+        "convention-centre",
+        "kimironko"
+      ],
+      "names": {
+        "de": "Kimihurura und Remera",
+        "fr": "Kimihurura et Remera",
+        "it": "Kimihurura e Remera",
+        "es": "Kimihurura y Remera",
+        "sv": "Kimihurura och Remera",
+        "nl": "Kimihurura en Remera",
+        "da": "Kimihurura og Remera",
+        "no": "Kimihurura og Remera",
+        "fi": "Kimihurura ja Remera",
+        "pl": "Kimihurura i Remera",
+        "pt": "Kimihurura e Remera",
+        "cs": "Kimihurura a Remera",
+        "hu": "Kimihurura és Remera",
+        "ro": "Kimihurura și Remera"
+      },
+      "labelAt": [
+        30.10285,
+        -1.94593
+      ]
+    },
+    {
+      "id": "gisozi",
+      "name": "Gisozi",
+      "color": "c",
+      "members": [
+        "memorial"
+      ],
+      "labelAt": [
+        30.05776,
+        -1.93889
+      ]
+    },
+    {
+      "id": "nyamirambo",
+      "name": "Nyamirambo",
+      "color": "d",
+      "members": [
+        "womens-centre"
+      ],
+      "labelAt": [
+        30.06151,
+        -1.95873
+      ]
+    }
+  ],
+  "points": [
+    {
+      "id": "kandt-house",
+      "name": "Kandt House",
+      "kind": "sight",
+      "osm": "way/173293813",
+      "at": [
+        30.05322,
+        -1.94663
+      ],
+      "label": "w"
+    },
+    {
+      "id": "mille-collines",
+      "name": "Hôtel des Mille Collines",
+      "kind": "sight",
+      "osm": "way/106280233",
+      "at": [
+        30.06211,
+        -1.94705
+      ],
+      "label": "n"
+    },
+    {
+      "id": "convention-centre",
+      "name": "Kigali Convention Centre",
+      "kind": "sight",
+      "osm": "way/436905503",
+      "at": [
+        30.09378,
+        -1.95529
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kimironko",
+      "name": "Kimironko market",
+      "kind": "sight",
+      "osm": "way/106506354",
+      "at": [
+        30.12629,
+        -1.94977
+      ],
+      "names": {
+        "de": "Kimironko-Markt",
+        "fr": "Marché de Kimironko",
+        "it": "Mercato di Kimironko",
+        "es": "Mercado de Kimironko",
+        "sv": "Kimironkos marknad",
+        "nl": "Kimironko-markt",
+        "da": "Kimironko-markedet",
+        "no": "Kimironko-markedet",
+        "fi": "Kimironkon tori",
+        "pl": "Targ Kimironko",
+        "pt": "Mercado de Kimironko",
+        "cs": "Tržnice Kimironko",
+        "hu": "Kimironkói piac",
+        "ro": "Piața Kimironko"
+      },
+      "label": "w"
+    },
+    {
+      "id": "memorial",
+      "name": "Kigali Genocide Memorial",
+      "kind": "sight",
+      "osm": "way/1568909085",
+      "at": [
+        30.06026,
+        -1.9317
+      ],
+      "label": "e"
+    },
+    {
+      "id": "womens-centre",
+      "name": "Nyamirambo Women's Centre",
+      "kind": "sight",
+      "osm": "node/4440589892",
+      "at": [
+        30.06276,
+        -1.96488
+      ],
+      "label": "e"
+    },
+    {
+      "id": "kgl",
+      "name": "Kigali airport",
+      "kind": "airport",
+      "osm": "relation/8278957",
+      "at": [
+        30.13807,
+        -1.96836
+      ],
+      "names": {
+        "de": "Flughafen Kigali",
+        "fr": "Aéroport de Kigali",
+        "it": "Aeroporto di Kigali",
+        "es": "Aeropuerto de Kigali",
+        "sv": "Kigalis flygplats",
+        "nl": "Luchthaven Kigali",
+        "da": "Kigali lufthavn",
+        "no": "Kigali lufthavn",
+        "fi": "Kigalin lentoasema",
+        "pl": "Lotnisko w Kigali",
+        "pt": "Aeroporto de Kigali",
+        "cs": "Letiště Kigali",
+        "hu": "Kigali repülőtér",
+        "ro": "Aeroportul Kigali"
+      },
+      "label": "w"
+    }
+  ],
+  "radius": 900
+}
