@@ -45,7 +45,5 @@ Open items:
 - South Africa publishes no hours for Vioolsdrif (Namibia lists Noordoewer as 24 hours); Deadvlei shuttle about NAD 260
   is a press-report fare; Kolmanskop has no official ticket price online.
 - Kenya's compulsory travel-insurance premium is unpublished (outside the totals).
-- Found in other guides (not edited here, to keep their translations): the Central Bank of Kenya bulletin PDF behind
-  KES 129.96 returns 404 in about 16 Kenya/Tanzania guides (current page: centralbank.go.ke/exchange-rates/);
-  money-kenya also cites a dead CBK bureaux PDF; tanzania-10-days adds no VAT to Kati Kati and Ngorongoro Farm House
-  although both rate tables exclude taxes.
+- Found in other guides and fixed on 2026-12-07 (`docs/editions/translation-sweep-2026-12-07.md`): the dead Central Bank
+  of Kenya bulletin and bureaux PDFs, and the Farm House VAT in tanzania-10-days.
