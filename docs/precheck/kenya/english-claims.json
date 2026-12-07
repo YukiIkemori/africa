@@ -178,6 +178,17 @@
    "note": "USD 80: Legal Notice 160 of 2025 (pages/ln160-2025.txt); USD 20 adult donation on the same SWT page."
   },
   {
+   "id": "where-to-stay-nairobi:181961245a7f",
+   "slug": "where-to-stay-nairobi",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Be at the Mbagathi Gate by 10:30: the visit runs strictly from 11:00 to noon.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.sheldrickwildlifetrust.org/nursery-visit",
+   "evidence": "We encourage guests to arrive at or before 10:30am on their booked date ... The public visit takes place strictly between 11am and 12 noon.",
+   "note": "Added in the review (7 Dec 2026)."
+  },
+  {
    "id": "where-to-stay-nairobi:d5035f2becb7",
    "slug": "where-to-stay-nairobi",
    "path": "sections[1].paragraphs[2]",
@@ -343,15 +354,15 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-nairobi:d94e555ea1be",
+   "id": "where-to-stay-nairobi:77c2beee3f48",
    "slug": "where-to-stay-nairobi",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "**Getting there:** a private car from JKIA costs about USD 27, tolls included, mostly on the Expressway.",
+   "sentence": "**Getting there:** a private car from JKIA costs about USD 27, tolls included, partly on the Expressway.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Jomo-Kenyatta-Airport-to-Westlands",
-   "evidence": "Sedan Car 3pax \"USD 27.49\"; Prices Include \"Taxes and Tolls\"",
-   "note": "'Mostly on the Expressway' is the route the UK advises ('use the Mombasa Road or the Nairobi Expressway'); the transfer page does not name the route. Stored copy of 24 Oct 2026."
+   "evidence": "Sedan Car 3pax \"USD 27.49\"; \"Taxes and Tolls\"",
+   "note": "Route wording 'partly on the Expressway' matches the comparison table (lead, review 2026-12-07); UK advice names Mombasa Road or the Expressway. pages/ats-transfers.txt"
   },
   {
    "id": "where-to-stay-nairobi:751afcb0a716",
@@ -464,15 +475,15 @@
    "note": "KES 15,000 B&B for two, 'All rates are inclusive of taxes.'; USD 115 = 15,000 / 129.96."
   },
   {
-   "id": "where-to-stay-nairobi:8709538d1523",
+   "id": "where-to-stay-nairobi:3b98d80b3e9b",
    "slug": "where-to-stay-nairobi",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "**Sarova Stanley**, on the corner of Kimathi Street and Kenyatta Avenue, is the old corner hotel with the Thorn Tree Café and its message board on the pavement, at USD 200 in a Stanley Room.",
+   "sentence": "**Sarova Stanley**, on the corner of Kimathi Street and Kenyatta Avenue, is the old corner hotel with the Thorn Tree Café and its famous message board, at USD 200 in a Stanley Room.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://africanspicesafaris.com/tour/sarova-stanley-hotel-nairobi/",
-   "evidence": "Corner of Kimathi Street and Kenyatta Avenue; most famous for its message board located at the center of the restaurant; Twin Room (2 Guests) 200 US Dollars",
-   "note": "'On the pavement' is the guide's description of the café; the board is in the restaurant per the page."
+   "evidence": "Corner of Kimathi Street and Kenyatta Avenue ... most famous for its message board located at the center of the restaurant ... Twin Room (2 Guests) 200 US Dollars",
+   "note": "Rewritten in the review (7 Dec 2026): 'on the pavement' dropped."
   },
   {
    "id": "where-to-stay-nairobi:3b25f881fee5",
@@ -1179,6 +1190,17 @@
    "source": "https://airportstaxitransfers.com/transportation/taxibookings/Transfer-from-Nairobi-Jomo-Kenyatta-Airport-to-Nairobi",
    "evidence": "Sedan Car 3pax \"USD 18.26\"; Prices Include \"Taxes and Tolls\"",
    "note": "'From about USD 20' to the centre is now USD 18.26: changed to about USD 18. transport-kenya says 'from USD 20' (reported)."
+  },
+  {
+   "id": "where-to-stay-nairobi:8709538d1523",
+   "slug": "where-to-stay-nairobi",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "**Sarova Stanley**, on the corner of Kimathi Street and Kenyatta Avenue, is the old corner hotel with the Thorn Tree Café and its message board on the pavement, at USD 200 in a Stanley Room.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://africanspicesafaris.com/tour/sarova-stanley-hotel-nairobi/",
+   "evidence": "most famous for its message board located at the center of the restaurant",
+   "note": "Review 2026-12-07: the cited page puts the message board \"at the center of the restaurant\", not on the pavement; rewritten to \"its famous message board\"."
   }
  ],
  "updated": "2026-12-07"

@@ -614,3 +614,27 @@ checks: see the PR "AfricaVela: publish all six countries".
 Launch fix: `theme_data.py` (run only for public countries) found that `costSummary.midPerPerson` 4,270 was not in
 the short answer of `tanzania-trip-cost` (the answer gave totals for two). The answer now adds "(USD 4,270 per
 person)" after the mid-range total, in English and the same parenthesis in all 14 overlays; no figure changed.
+
+## City stay guide: where-to-stay-zanzibar (English reviewed, 2026-12-07)
+
+Yuki's request (2026-12-07, project thread "アフリカベラに都市別の宿ガイドを足す"): city stay guides for Cape Town,
+Zanzibar and Nairobi on the AsiaVela model, with Stay22 boxes, English first, then acceptance; translations later.
+Branch `claude/project-thread-knahy5`.
+
+- Stage: **english-reviewed**. `review.status` and registry status are `reviewed`, not `published`: the country is
+  public, so a published English-only guide would go live alone. The guide is not built until its 14 translations
+  are reviewed; then the publisher sets `published` for all 15 languages together.
+- Writer, eight blind-score rounds (fresh scorer each round, `briefs/editor.md`): 7.0 -> 7.5 -> 8.0 -> 7.5-8.0,
+  plateaued; closed by the stop rule (review skill 2b). One set of hotel picks per district: districts shared
+  with `where-to-stay-tanzania` reuse its three hotels word for word.
+- Precheck and review by separate agents: claims ledger `docs/precheck/tanzania/english-claims.json` (this slug), notes
+  `docs/precheck/tanzania/city-stay-zanzibar.md`. Review recheck of 20 random ok claims: see the guide's review.notes.
+  Pages were read with WebFetch (the session's proxy blocked curl), quotes saved under .work (not committed).
+- Photos: Commons, approved by the area-maps thread; hero checked by the reviewer. Area map built from OSM and
+  held in `docs/research/area-maps/held/tanzania--where-to-stay-zanzibar.json` (validate.py only accepts maps of published
+  guides): move it to `content/tanzania/areamaps/` at publication.
+- At publication also: add a `site/stay-picks.json` entry if the destination guide should show these picks, and
+  consider linking the guide from the destination guide's `related`.
+- Open: Go2Africa season prices (Zanzibar Palace, Serena, The Z Hotel, Zuri, Breezes; shared with
+  where-to-stay-tanzania) now load by script and could not be re-read; Zuri's direct reservations resume 15 January
+  2027; Seconda Stella's shared note says "bungalows with private plunge pools" (only the Deluxe Bungalow has one).

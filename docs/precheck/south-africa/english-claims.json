@@ -145,15 +145,15 @@
    "note": "Government Avenue \"runs the length of the garden ... flanked by ancient (and exotic) oaks\" (same page). Iziko SA Museum: \"There are also stone tools made by people 120 000 years ago\"; \"The collections now range from fossils, which are almost 700-million years old to insects and fish caught last week.\" National Gallery: \"historical, modern and contemporary South African, African and international artworks\"; \"Location: Government Avenue, Company’s Garden\"."
   },
   {
-   "id": "where-to-stay-cape-town:2261901ab9da",
+   "id": "where-to-stay-cape-town:6bd20b26548a",
    "slug": "where-to-stay-cape-town",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Both museums are open daily from 09:00 to 17:00 (08:30 to 16:00 on winter weekends) and charge international adults ZAR 100.",
+   "sentence": "Both museums are open daily except Christmas Day and Workers' Day (1 May), from 09:00 to 17:00 (08:30 to 16:00 on winter weekends) and charge international adults ZAR 100.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.iziko.org.za/museums/south-african-national-gallery/",
-   "evidence": "\"Open between 09h00 – 17h00\" \"Monday to Sunday\" \"Winter Weekend Hours:\" \"Saturdays: 08h30 – 16h00\" \"Sundays: 08h30 – 16h00\" \"Adults: R100\"",
-   "note": "Same hours and \"Adults: R100\" on the South African Museum page (pages/iziko-sam.txt); the fee table is the international one."
+   "evidence": "\"Open between 09h00 – 17h00\" \"Monday to Sunday\" \"Saturdays: 08h30 – 16h00\" \"Sundays: 08h30 – 16h00\" \"Adults: R100\" \"Closed on Christmas Day and Workers' Day\"",
+   "note": "Reviewer WebFetch 2026-12-07; same hours, fee and closures on the South African Museum page (.work/review/south-africa/pages/iziko.txt)."
   },
   {
    "id": "where-to-stay-cape-town:786368db9b0f",
@@ -1190,6 +1190,17 @@
    "source": "",
    "evidence": "",
    "note": "Holiday rates start on 17 Dec (Hotel on the Promenade, read by the writer 2026-12-01) and 20 Dec (Four Rosmead \"20 December 2026 to 10 January 2027\"), not with the school holiday on 9 Dec: dates added."
+  },
+  {
+   "id": "where-to-stay-cape-town:2261901ab9da",
+   "slug": "where-to-stay-cape-town",
+   "path": "sections[1].paragraphs[0]",
+   "sentence": "Both museums are open daily from 09:00 to 17:00 (08:30 to 16:00 on winter weekends) and charge international adults ZAR 100.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.iziko.org.za/museums/south-african-national-gallery/",
+   "evidence": "\"Open between 09h00 – 17h00\" \"Monday to Sunday\" \"Winter Weekend Hours:\" \"Saturdays: 08h30 – 16h00\" \"Sundays: 08h30 – 16h00\" \"Adults: R100\"",
+   "note": "Reviewer 2026-12-07: 'open daily' omitted the closures; both Iziko pages: 'Closed on Christmas Day and Workers' Day'. Rewritten."
   }
  ],
  "updated": "2026-12-07"

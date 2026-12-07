@@ -365,15 +365,15 @@
    "note": "no room prices on its pages (pajebynight-home.txt: \"Book Now\" only)"
   },
   {
-   "id": "where-to-stay-zanzibar:e302f77ed31a",
+   "id": "where-to-stay-zanzibar:cd9932af43b7",
    "slug": "where-to-stay-zanzibar",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "**Seconda Stella**, a palm-garden hotel in Jambiani about a ten-minute walk from the beach, has two shared pools and bungalows with their own plunge pool; a garden double with breakfast costs from USD 80 from April to mid-June and more the rest of the year.",
+   "sentence": "**Seconda Stella**, a palm-garden hotel in Jambiani about a ten-minute walk from the beach, has two shared pools, and its Deluxe Bungalows have their own plunge pool; a garden double with breakfast costs from USD 80 from April to mid-June and more the rest of the year.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://secondastellazanzibar.com/accommodation.html",
-   "evidence": "Seconda Stella sits in a palm garden about a ten-minute walk from Jambiani Beach. || two shared pools || The Deluxe Bungalow has its own private outdoor plunge pool. || Double Room: \"from $80 / night · breakfast included\" || \"Low season Apr 1 – Jun 14\" || rise through mid, high and ultra-high season.",
-   "note": ""
+   "evidence": "two shared pools || The Deluxe Bungalow has its own private outdoor plunge pool. || Double Room: from $80 per night, with breakfast included || Low season Apr 1 – Jun 14",
+   "note": "reviewer re-read via WebFetch 2026-12-07; Jambiani Beach is about a ten-minute walk away"
   },
   {
    "id": "where-to-stay-zanzibar:881aca4f1d40",
@@ -563,15 +563,15 @@
    "note": ""
   },
   {
-   "id": "where-to-stay-zanzibar:5bda0003c7e3",
+   "id": "where-to-stay-zanzibar:122d25a8d828",
    "slug": "where-to-stay-zanzibar",
    "path": "sections[8].paragraphs[3]",
-   "sentence": "The days out are GoZanzibar's shared Stone Town walk (USD 25 per person, entry fees included) and Spanish Dancer Divers' Mnemba dhow (USD 110 per person), and data is a seven-day eSIM at USD 36 each.",
+   "sentence": "The days out are GoZanzibar's small-group Stone Town walk (USD 25 per person, entry fees included) and Spanish Dancer Divers' Mnemba dhow (USD 110 per person), and data is a seven-day eSIM at USD 36 each.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://gozanzibartransfers.com/tours/stone-town-tour",
-   "evidence": "\"Book This Tour $25per person\" || \"Entry fees\" || Small groups",
-   "note": "Mnemba dhow USD 110: spanishdancer.txt; eSIM: airalo.txt \"7 days UnlimitedGB $36.00 USD\""
+   "evidence": "$25per person || Small groups || Entry fees",
+   "note": "reviewer re-read via WebFetch 2026-12-07; Mnemba dhow USD 110 per person (divinginzanzibar.com/snorkel-mnemba); Airalo 7 days UnlimitedGB $36.00 USD"
   },
   {
    "id": "where-to-stay-zanzibar:10395e74e765",
@@ -1124,6 +1124,28 @@
    "source": "https://gozanzibartransfers.com/routes",
    "evidence": "\"Stone Town↔Nungwi/Kendwa\" – Alphard \"$45\" / \"75-100 min\" || \"Stone Town↔Paje/Jambiani\" – Alphard \"$45\" / \"60-85 min\"",
    "note": "'any beach area': the routes and taxi pages give Stone Town fares only to Nungwi, Kendwa, Paje and Jambiani; now names those four (found in the self-sample, seed 71207)"
+  },
+  {
+   "id": "where-to-stay-zanzibar:e302f77ed31a",
+   "slug": "where-to-stay-zanzibar",
+   "path": "sections[5].paragraphs[1]",
+   "sentence": "**Seconda Stella**, a palm-garden hotel in Jambiani about a ten-minute walk from the beach, has two shared pools and bungalows with their own plunge pool; a garden double with breakfast costs from USD 80 from April to mid-June and more the rest of the year.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://secondastellazanzibar.com/accommodation.html",
+   "evidence": "The Deluxe Bungalow has its own private outdoor plunge pool.",
+   "note": "reviewer 2026-12-07: only the Deluxe Bungalows have a plunge pool; sentence narrowed"
+  },
+  {
+   "id": "where-to-stay-zanzibar:5bda0003c7e3",
+   "slug": "where-to-stay-zanzibar",
+   "path": "sections[8].paragraphs[3]",
+   "sentence": "The days out are GoZanzibar's shared Stone Town walk (USD 25 per person, entry fees included) and Spanish Dancer Divers' Mnemba dhow (USD 110 per person), and data is a seven-day eSIM at USD 36 each.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://gozanzibartransfers.com/tours/stone-town-tour",
+   "evidence": "Small groups",
+   "note": "reviewer 2026-12-07: the page does not say shared; now small-group"
   }
  ],
  "updated": "2026-12-07"
