@@ -672,3 +672,32 @@ Stage: **public** (all 15 languages). English `review.status` and registry `publ
   same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
 - Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
   decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
+
+## Family guide (2026-12-08)
+
+Stage: **english-drafted**. Branch `family-south-africa` (local worktree, from `origin/main` 33e51ca). Writer: Claude
+(subagent, Yuki's family-guide request of 8 December 2026). Not built: `family-south-africa` is `drafted` in the
+registry and in `review.status`, with no `factCheckedOn`.
+
+- New guide `content/south-africa/en/family-south-africa.json` ("South Africa with children", `kind: planning`):
+  children's papers (Home Affairs 2019 waiver for foreign children; full papers for South African, dual-national and
+  unaccompanied children; SARS declaration per child; yellow fever from age one), malaria and malaria-free reserves
+  (Pilanesberg, Madikwe, Addo against Kruger), SANParks age rules (drives 6+, walks 12+), Kruger child fee
+  (ZAR 345, ages 2-11), Sabi Sabi Bush Lodge's children's policy, the car-seat law (under 3, since 1 May 2015), family
+  rooms, Cape Town days (Boulders, Two Oceans Aquarium, cableway, Kirstenbosch with a family cost table), beaches and
+  uShaka, a one-week and a two-week family route. 8 sections, 6 FAQs, 43 sources, 6 photos (`family-south-africa-1`
+  to `-6`, Commons, all new).
+- Stay22: `site/stay-picks.json` entry `south-africa/family-south-africa` -> `where-to-stay-south-africa`, bases
+  "Cape Town · Atlantic Seaboard (Sea Point)", "Kruger · Hazyview, outside the southern gates",
+  "Kruger · all-inclusive lodges (Sabi Sand, Skukuza, Olifants West)", `after` 4 (Family rooms); `_note` extended.
+- Checks: article_check only the expected `factCheckedOn` error; edition_lint 0 errors (no warning on this guide);
+  unit tests pass; build and validate as on origin/main.
+
+Open items for the precheck:
+- sanparks.org is 403: the drive (6+) and walk (12+) ages rest on Hello Marloth and places.co.za (SANParks's own FAQ
+  seen only as a search snippet). Boulders and Addo fees rest on a press report of the 2026/27 rate card; Kruger's
+  child fee on Kurt Safari's fee page.
+- No official Pilanesberg or Madikwe fee page found; no fees or lodges named there.
+- Hippo Hollow's SA-Venues listing describes family River Chalets but shows adults-only occupancy lines; only the
+  layout is stated.
+- No blind editor score was run for this guide (orchestrated batch; the precheck should score it).
