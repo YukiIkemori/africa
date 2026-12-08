@@ -314,3 +314,20 @@ site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launc
 Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
 `site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
 checks: see the PR "AfricaVela: publish all six countries".
+
+## Family guide (2026-12-08)
+
+Stage: `english-drafted` for `family-namibia` only (registry and review status `drafted`; not built until published).
+Written by Claude (writer) at Yuki's request of 8 December 2026 (one family guide per country), branch `family-namibia`.
+
+- `content/namibia/en/family-namibia.json` ("Namibia with children", `kind: planning`): children's papers and visa fees by
+  age, malaria (malaria-free dunes-and-coast week; Etosha May to October after a clinic visit), heat and seal rabies,
+  child seats and family cars, family rooms and child rates (NWR, Gondwana, Desert Quiver Camp, Sossusvlei Lodge,
+  Alte Brücke, The Delight), Sossusvlei, Swakopmund and Etosha with children, age limits on guided activities, a
+  one-week and a two-week plan with a "what the children add" table. 40 sources, 5 new photos (`family-namibia-1` to `-5`).
+- `site/stay-picks.json`: `namibia/family-namibia` -> where-to-stay-namibia, bases Sesriem / Swakopmund town centre /
+  Etosha NWR camps, `after` 3 (the rooms section).
+- Open items for the precheck: no Namibian legal rule on child car seats was found (rental prices only); the Swakopmund
+  aquarium is left out (status unconfirmed); sandboarding age limit not given (Alter Action pages empty); NWR "min 2"
+  and the half-price child rate applied to the per-person-sharing rate (see `review.notes`). `article_check` reports
+  only "published without review.factCheckedOn", which the reviewer sets.

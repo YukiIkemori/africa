@@ -1,5 +1,5 @@
 {
-  "_note": "Yuki, 6 December 2026 (ported from LatamVela #91 and #93): a destination guide also shows the named hotels that the country's where-to-stay guide picked for the same place, with Stay22 buttons, after its own stay box, and the first district's hotels become its Quick picks. Key: country/destination slug. Value: the slug of a guide with named hotels (a where-to-stay or trip-cost guide; country/slug for another country's) and the English names of its hotelBases districts (at most two). Read by site/generate.py; tools/test_hotel_links.py checks every entry resolves. An entry may instead carry `base` (the index of the destination's own hotelBases district) and `hotels`: named hotels picked for that district alone, each with `name`, street `address`, `band` and `source` (the booking-site page that gave the address and the price used for the band, read on `checkedOn`). These show name, band and a Stay22 button only, so they need no translation and state no price. Exception (Yuki, 7 December 2026): four practical guides that lead straight to a booking (safari-kenya, safari-tanzania, gorilla-trekking-rwanda, self-drive-namibia) carry entries too, with up to three districts and `after` (0-based section after which the box stands); their body mentions of those hotels become links. No other practical guide gets hotels.",
+  "_note": "Yuki, 6 December 2026 (ported from LatamVela #91 and #93): a destination guide also shows the named hotels that the country's where-to-stay guide picked for the same place, with Stay22 buttons, after its own stay box, and the first district's hotels become its Quick picks. Key: country/destination slug. Value: the slug of a guide with named hotels (a where-to-stay or trip-cost guide; country/slug for another country's) and the English names of its hotelBases districts (at most two). Read by site/generate.py; tools/test_hotel_links.py checks every entry resolves. An entry may instead carry `base` (the index of the destination's own hotelBases district) and `hotels`: named hotels picked for that district alone, each with `name`, street `address`, `band` and `source` (the booking-site page that gave the address and the price used for the band, read on `checkedOn`). These show name, band and a Stay22 button only, so they need no translation and state no price. Exception (Yuki, 7 December 2026): four practical guides that lead straight to a booking (safari-kenya, safari-tanzania, gorilla-trekking-rwanda, self-drive-namibia) carry entries too, with up to three districts and `after` (0-based section after which the box stands); their body mentions of those hotels become links. No other practical guide gets hotels. Family guides (family-<country>) carry entries too (Yuki, 8 December 2026).",
   "kenya/diani-beach": {
     "guide": "where-to-stay-kenya",
     "bases": [
@@ -270,5 +270,14 @@
       "Etosha: NWR camps inside the park"
     ],
     "after": 4
+  },
+  "namibia/family-namibia": {
+    "guide": "where-to-stay-namibia",
+    "bases": [
+      "Sossusvlei: Sesriem, at the park gate",
+      "Swakopmund town centre",
+      "Etosha: NWR camps inside the park"
+    ],
+    "after": 3
   }
 }
