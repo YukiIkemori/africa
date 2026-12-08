@@ -43,7 +43,7 @@
   {
    "title": "Passaporte, morada e o limite de 30 dias",
    "paragraphs": [
-    "Todos os SIM na Maurícia são registados ao abrigo do Information and Communication Technologies (Registration of SIM) Regulations 2023. Um turista entrega ao operador a página de dados de um passaporte (ou de outro documento de viagem válido) e um comprovativo de morada na Maurícia. Ao balcão, o operador tira-lhe uma fotografia a cores e compara-a com a fotografia do passaporte; online, a mesma verificação faz-se com uma selfie e um teste de presença. Nenhum SIM pode ser vendido a menores de 18 anos, e o SIM é desligado no dia seguinte ao da expiração do seu visto ou da sua autorização de entrada.",
+    "Todos os SIM na Maurícia são registados ao abrigo do Information and Communication Technologies (Registration of SIM) Regulations 2023. Um turista entrega ao operador a página de dados de um passaporte (ou de outro documento de viagem válido) e um comprovativo de morada na Maurícia. Ao balcão, o operador tira-lhe uma fotografia a cores e compara-a com a fotografia do passaporte; online, a mesma verificação faz-se com uma selfie e um teste de prova de vida. Nenhum SIM pode ser vendido a menores de 18 anos, e o SIM é desligado no dia seguinte ao da expiração do seu visto ou da sua autorização de entrada.",
     "Na prática, a morada é o seu alojamento. A CHiLi indica a confirmação da reserva de hotel como comprovativo de morada; se ficar em casa de um residente mauriciano, pede uma carta do anfitrião com o comprovativo de morada do próprio anfitrião. A my.t pede apenas um passaporte válido e uma morada de estadia, e a reserva online da Emtel pede o passaporte e os dados da sua viagem. Tenha a confirmação da reserva no telemóvel ou em papel quando chegar ao balcão.",
     "Os três planos turísticos duram 30 dias. A my.t diz que o seu SIM turístico só é válido por 30 dias, e que o visitante que fique mais tempo deve ir a uma loja my.t ou ligar para o 8900, gratuito a partir de um telefone mauriciano."
    ]
@@ -60,7 +60,7 @@
    "title": "Chamadas, carregamentos e um SIM perdido",
    "paragraphs": [
     "Cada plano inclui MUR 200 de saldo para chamadas, e as aplicações de mensagens como o WhatsApp funcionam com os dados ilimitados. Na my.t, uma chamada para um taxista ou um operador de barcos de outra rede custa algumas rupias por minuto.",
-    "| Operador | Tarifa de chamadas locais | Carregar saldo | Saldo |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 por minuto para telemóveis my.t, MUR 3,60 para outras redes, sem IVA | Online, lojas my.t, retalhistas locais e supermercados | *122# |\n| Emtel | Não publicada para o plano turístico | Online, aplicação blink, retalhistas autorizados, aplicações bancárias e caixas automáticas | Não publicado |\n| CHiLi | Ilimitadas para números CHiLi; outras tarifas não publicadas | Online, cartões de raspar, showrooms CHiLi, aplicações bancárias | Não publicado |",
+    "| Operador | Tarifa de chamadas locais | Carregar saldo | Saldo |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 por minuto para telemóveis my.t, MUR 3,60 para outras redes, sem IVA | Online, lojas my.t, retalhistas locais e supermercados | *122# |\n| Emtel | Não publicada para o plano turístico | Online, aplicação blink, retalhistas autorizados, aplicações bancárias e caixas automáticas | Não publicado |\n| CHiLi | Ilimitadas para números CHiLi; outras tarifas não publicadas | Online, cartões de carregamento, showrooms CHiLi, aplicações bancárias | Não publicado |",
     "Um SIM turístico da my.t perdido ou danificado é substituído em qualquer loja my.t por MUR 100.",
     "Nenhum destes planos é uma carteira de pagamentos para visitantes. Pague com cartão ou em rupias, como explica o nosso [guia de dinheiro da Maurícia](mauritius/money-mauritius)."
    ]
@@ -133,7 +133,7 @@
   },
   {
    "label": "Governo da Maurícia (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 de 2023",
-   "supports": "Proibida a venda de um SIM a uma criança (menor de 18 anos) ou de um SIM pré-ativado; um turista apresenta os dados pessoais de um passaporte ou de outro documento de viagem válido e um comprovativo de morada na Maurícia; presencialmente, o operador tira uma fotografia a cores e verifica-a com a fotografia do passaporte; online, deteção de presença e verificação de imagem; o SIM de um turista é desativado no dia seguinte ao da expiração ou do cancelamento do visto ou da autorização de entrada; em vigor desde 31 de outubro de 2023."
+   "supports": "Proibida a venda de um SIM a uma criança (menor de 18 anos) ou de um SIM pré-ativado; um turista apresenta os dados pessoais de um passaporte ou de outro documento de viagem válido e um comprovativo de morada na Maurícia; presencialmente, o operador tira uma fotografia a cores e verifica-a com a fotografia do passaporte; online, deteção de prova de vida e verificação de imagem; o SIM de um turista é desativado no dia seguinte ao da expiração ou do cancelamento do visto ou da autorização de entrada; em vigor desde 31 de outubro de 2023."
   },
   {
    "label": "Airports of Mauritius · Serviços e instalações",
@@ -141,7 +141,7 @@
   },
   {
    "label": "CHiLi · Carregamento pré-pago",
-   "supports": "Carregamento por cartão de raspar, em showrooms CHiLi, online com cartão de crédito ou de débito, através de aplicações bancárias e por carregamento via SMS (MCB, SBM)."
+   "supports": "Carregamento por cartão de carregamento, em showrooms CHiLi, online com cartão de crédito ou de débito, através de aplicações bancárias e por carregamento via SMS (MCB, SBM)."
   }
  ],
  "airport": {

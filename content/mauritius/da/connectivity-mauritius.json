@@ -43,7 +43,7 @@
   {
    "title": "Pas, adresse og grænsen på 30 dage",
    "paragraphs": [
-    "Hvert SIM på Mauritius registreres efter Information and Communication Technologies (Registration of SIM) Regulations 2023. En turist giver udbyderen pasoplysningssiden fra et pas (eller et andet gyldigt rejsedokument) og dokumentation for en adresse på Mauritius. Ved en skranke tager udbyderen et farvefoto af dig og sammenholder det med pasfotoet; online foretages den samme kontrol med en selfie og en levende-test (liveness). Intet SIM må sælges til nogen under 18, og SIM-kortet lukkes dagen efter, at dit visum eller din indrejsetilladelse udløber.",
+    "Hvert SIM på Mauritius registreres efter Information and Communication Technologies (Registration of SIM) Regulations 2023. En turist giver udbyderen pasoplysningssiden fra et pas (eller et andet gyldigt rejsedokument) og dokumentation for en adresse på Mauritius. Ved en skranke tager udbyderen et farvefoto af dig og sammenholder det med pasfotoet; online foretages den samme kontrol med en selfie og en kontrol af, at der er en levende person til stede (liveness-test). Intet SIM må sælges til nogen under 18, og SIM-kortet lukkes dagen efter, at dit visum eller din indrejsetilladelse udløber.",
     "I praksis er adressen dit overnatningssted. CHiLi opfører en hotelbookingbekræftelse som dokumentation for adresse; hvis du bor hos en mauritisk fastboende, beder selskabet om et brev fra din vært med værtens egen dokumentation for adresse. my.t beder kun om et gyldigt pas og en opholdsadresse, og Emtels onlinebooking om passet og dine rejseoplysninger. Hav bookingbekræftelsen på telefonen eller på papir, når du når skranken.",
     "Alle tre turistplaner varer 30 dage. my.t oplyser, at selskabets turist-SIM kun er gyldigt i 30 dage, og at en besøgende, der bliver længere, skal besøge en my.t-butik eller ringe til 8900, gratis fra en mauritisk telefon."
    ]
@@ -60,7 +60,7 @@
    "title": "Opkald, optankning og et mistet SIM",
    "paragraphs": [
     "Hver plan indeholder MUR 200 i taletid, og beskedapps som WhatsApp kører på de ubegrænsede data. Hos my.t koster et opkald til en taxachauffør eller en bådudbyder på et andet net nogle få rupee i minuttet.",
-    "| Udbyder | Takst for lokale opkald | Optankning | Saldo |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 i minuttet til my.t-mobiler, MUR 3,60 til andre net, ekskl. moms | Online, my.t-butikker, lokale forhandlere og supermarkeder | *122# |\n| Emtel | Ikke offentliggjort for turistplanen | Online, appen blink, autoriserede forhandlere, bankapps og hæveautomater | Ikke offentliggjort |\n| CHiLi | Ubegrænset til CHiLi-numre; øvrige takster ikke offentliggjort | Online, skrabekort, CHiLi-showrooms, bankapps | Ikke offentliggjort |",
+    "| Udbyder | Takst for lokale opkald | Optankning | Saldo |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 i minuttet til my.t-mobiler, MUR 3,60 til andre net, ekskl. moms | Online, my.t-butikker, lokale forhandlere og supermarkeder | *122# |\n| Emtel | Ikke offentliggjort for turistplanen | Online, appen blink, autoriserede forhandlere, bankapps og hæveautomater | Ikke offentliggjort |\n| CHiLi | Ubegrænset til CHiLi-numre; øvrige takster ikke offentliggjort | Online, optankningskort (skrabekort), CHiLi-showrooms, bankapps | Ikke offentliggjort |",
     "Et mistet eller beskadiget my.t-turist-SIM erstattes i enhver my.t-butik for MUR 100.",
     "Ingen af disse planer er en betalingspengepung for besøgende. Betal med kort eller i rupee, som vores [pengeguide til Mauritius](mauritius/money-mauritius) forklarer."
    ]
@@ -133,7 +133,7 @@
   },
   {
    "label": "Government of Mauritius (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "supports": "Intet salg af SIM til et barn (under 18) eller af et forhåndsaktiveret SIM; en turist afleverer personoplysningerne fra et pas eller et andet gyldigt rejsedokument og dokumentation for adresse på Mauritius; personligt tager udbyderen et farvefoto og sammenholder det med pasfotoet; online liveness-kontrol og billedkontrol; en turists SIM deaktiveres dagen efter udløbet eller annulleringen af visummet eller indrejsetilladelsen; i kraft fra 31. oktober 2023."
+   "supports": "Intet salg af SIM til et barn (under 18) eller af et forhåndsaktiveret SIM; en turist afleverer personoplysningerne fra et pas eller et andet gyldigt rejsedokument og dokumentation for adresse på Mauritius; personligt tager udbyderen et farvefoto og sammenholder det med pasfotoet; online kontrol af, at der er en levende person til stede (liveness), og billedkontrol; en turists SIM deaktiveres dagen efter udløbet eller annulleringen af visummet eller indrejsetilladelsen; i kraft fra 31. oktober 2023."
   },
   {
    "label": "Airports of Mauritius · Tjenester og faciliteter",
@@ -141,7 +141,7 @@
   },
   {
    "label": "CHiLi · Optankning af taletidskort",
-   "supports": "Optankning med skrabekort, i CHiLi-showrooms, online med kredit- eller betalingskort, via bankapps og med SMS-optankning (MCB, SBM)."
+   "supports": "Optankning med optankningskort (skrabekort), i CHiLi-showrooms, online med kredit- eller betalingskort, via bankapps og med SMS-optankning (MCB, SBM)."
   }
  ],
  "airport": {

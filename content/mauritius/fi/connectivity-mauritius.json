@@ -60,7 +60,7 @@
    "title": "Puhelut, lisälataus ja kadonnut SIM",
    "paragraphs": [
     "Jokaiseen pakettiin kuuluu 200 MUR:n puhelusaldo, ja viestisovellukset, kuten WhatsApp, toimivat rajoittamattomalla datalla. My.t:llä puhelu toisen verkon taksinkuljettajalle tai venetoimijalle maksaa muutaman rupian minuutilta.",
-    "| Operaattori | Paikallispuhelun hinta | Lisälataus | Saldo |\n| --- | --- | --- | --- |\n| my.t | 1,20 MUR minuutilta my.t:n matkapuhelimiin, 3,60 MUR muihin verkkoihin, ilman arvonlisäveroa | Verkossa, my.t:n myymälöissä, paikallisilla jälleenmyyjillä ja supermarketeissa | *122# |\n| Emtel | Ei julkaistu matkailijapaketille | Verkossa, blink-sovelluksessa, valtuutetuilla jälleenmyyjillä, pankkisovelluksissa ja pankkiautomaateissa | Ei julkaistu |\n| CHiLi | Rajoittamattomat puhelut CHiLin numeroihin; muita hintoja ei ole julkaistu | Verkossa, raaputuskorteilla, CHiLin myymälöissä, pankkisovelluksissa | Ei julkaistu |",
+    "| Operaattori | Paikallispuhelun hinta | Lisälataus | Saldo |\n| --- | --- | --- | --- |\n| my.t | 1,20 MUR minuutilta my.t:n matkapuhelimiin, 3,60 MUR muihin verkkoihin, ilman arvonlisäveroa | Verkossa, my.t:n myymälöissä, paikallisilla jälleenmyyjillä ja supermarketeissa | *122# |\n| Emtel | Ei julkaistu matkailijapaketille | Verkossa, blink-sovelluksessa, valtuutetuilla jälleenmyyjillä, pankkisovelluksissa ja pankkiautomaateissa | Ei julkaistu |\n| CHiLi | Rajoittamattomat puhelut CHiLin numeroihin; muita hintoja ei ole julkaistu | Verkossa, latauskorteilla (raaputuskortit), CHiLin myymälöissä, pankkisovelluksissa | Ei julkaistu |",
     "Kadonnut tai vaurioitunut my.t:n matkailija-SIM korvataan missä tahansa my.t:n myymälässä 100 MUR:lla.",
     "Mikään näistä paketeista ei ole vierailijalle maksulompakko. Maksa kortilla tai rupioilla, kuten [Mauritiuksen rahaoppaamme](mauritius/money-mauritius) selittää."
    ]
@@ -141,7 +141,7 @@
   },
   {
    "label": "CHiLi · Prepaid-lataus",
-   "supports": "Lataus raaputuskortilla, CHiLin myymälöissä, verkossa luotto- tai pankkikortilla, pankkisovellusten kautta ja tekstiviestilatauksella (MCB, SBM)."
+   "supports": "Lataus latauskortilla (raaputuskortti), CHiLin myymälöissä, verkossa luotto- tai pankkikortilla, pankkisovellusten kautta ja tekstiviestilatauksella (MCB, SBM)."
   }
  ],
  "airport": {

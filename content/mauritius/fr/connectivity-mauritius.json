@@ -43,7 +43,7 @@
   {
    "title": "Passeport, adresse et limite de 30 jours",
    "paragraphs": [
-    "Chaque SIM à Maurice est enregistrée en vertu du règlement de 2023 sur les technologies de l’information et de la communication (enregistrement des SIM) (Information and Communication Technologies (Registration of SIM) Regulations 2023). Un touriste remet à l’opérateur la page d’identité d’un passeport (ou d’un autre titre de voyage valide) et un justificatif d’adresse à Maurice. À un comptoir, l’opérateur prend une photographie en couleur de vous et la compare à la photo du passeport ; en ligne, le même contrôle se fait avec un selfie et un test de présence réelle. Aucune SIM ne peut être vendue à une personne de moins de 18 ans, et la SIM est désactivée le lendemain de l’expiration de votre visa ou de votre permis d’entrée.",
+    "Chaque SIM à Maurice est enregistrée en vertu du règlement de 2023 sur les technologies de l’information et de la communication (enregistrement des SIM) (Information and Communication Technologies (Registration of SIM) Regulations 2023). Un touriste remet à l’opérateur la page d’identité d’un passeport (ou d’un autre titre de voyage valide) et un justificatif d’adresse à Maurice. À un comptoir, l’opérateur prend une photographie en couleur de vous et la compare à la photo du passeport ; en ligne, le même contrôle se fait avec un selfie et un test de détection du vivant. Aucune SIM ne peut être vendue à une personne de moins de 18 ans, et la SIM est désactivée le lendemain de l’expiration de votre visa ou de votre permis d’entrée.",
     "En pratique, l’adresse est votre hébergement. CHiLi accepte une confirmation de réservation d’hôtel comme justificatif d’adresse ; si vous logez chez un résident mauricien, il demande une lettre de votre hôte avec le propre justificatif d’adresse de celui-ci. my.t ne demande qu’un passeport valide et une adresse de séjour, et la réservation en ligne d’Emtel le passeport et les détails de votre voyage. Ayez la confirmation de réservation sur votre téléphone ou sur papier en arrivant au comptoir.",
     "Les trois forfaits touristes durent 30 jours. my.t indique que sa SIM touriste n’est valable que 30 jours, et qu’un visiteur qui reste plus longtemps doit se rendre dans une boutique my.t ou appeler le 8900, gratuit depuis un téléphone mauricien."
    ]
@@ -60,7 +60,7 @@
    "title": "Appels, recharges et SIM perdue",
    "paragraphs": [
     "Chaque forfait comprend MUR 200 de crédit d’appel, et les messageries comme WhatsApp fonctionnent avec les données illimitées. Chez my.t, un appel à un chauffeur de taxi ou à un exploitant de bateau sur un autre réseau coûte quelques roupies la minute.",
-    "| Opérateur | Tarif des appels locaux | Recharge | Solde |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 la minute vers les mobiles my.t, MUR 3,60 vers les autres réseaux, hors TVA | En ligne, boutiques my.t, revendeurs locaux et supermarchés | *122# |\n| Emtel | Non publié pour le forfait touriste | En ligne, application blink, revendeurs agréés, applications bancaires et distributeurs | Non publié |\n| CHiLi | Illimité vers les numéros CHiLi ; autres tarifs non publiés | En ligne, cartes à gratter, showrooms CHiLi, applications bancaires | Non publié |",
+    "| Opérateur | Tarif des appels locaux | Recharge | Solde |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 la minute vers les mobiles my.t, MUR 3,60 vers les autres réseaux, hors TVA | En ligne, boutiques my.t, revendeurs locaux et supermarchés | *122# |\n| Emtel | Non publié pour le forfait touriste | En ligne, application blink, revendeurs agréés, applications bancaires et distributeurs | Non publié |\n| CHiLi | Illimité vers les numéros CHiLi ; autres tarifs non publiés | En ligne, cartes prépayées à gratter, showrooms CHiLi, applications bancaires | Non publié |",
     "Une SIM touriste my.t perdue ou endommagée est remplacée dans n’importe quelle boutique my.t pour MUR 100.",
     "Aucun de ces forfaits n’est un portefeuille de paiement pour les visiteurs. Payez par carte ou en roupies, comme l’explique notre [guide de l’argent à Maurice](mauritius/money-mauritius)."
    ]
@@ -133,7 +133,7 @@
   },
   {
    "label": "Gouvernement de Maurice (ICTA) · Règlement 2023 sur les TIC (enregistrement des SIM), GN 93 de 2023",
-   "supports": "Aucune vente d’une SIM à un enfant (moins de 18 ans) ni d’une SIM préactivée ; un touriste remet les données personnelles d’un passeport ou d’un autre titre de voyage valide et un justificatif d’adresse à Maurice ; en personne, l’opérateur prend une photographie en couleur et la vérifie avec la photo du passeport ; en ligne, détection de présence réelle et contrôle de l’image ; la SIM d’un touriste est désactivée le jour suivant l’expiration ou l’annulation du visa ou du permis d’entrée ; en vigueur à partir du 31 octobre 2023."
+   "supports": "Aucune vente d’une SIM à un enfant (moins de 18 ans) ni d’une SIM préactivée ; un touriste remet les données personnelles d’un passeport ou d’un autre titre de voyage valide et un justificatif d’adresse à Maurice ; en personne, l’opérateur prend une photographie en couleur et la vérifie avec la photo du passeport ; en ligne, détection du vivant et contrôle de l’image ; la SIM d’un touriste est désactivée le jour suivant l’expiration ou l’annulation du visa ou du permis d’entrée ; en vigueur à partir du 31 octobre 2023."
   },
   {
    "label": "Airports of Mauritius · Services et équipements",
@@ -141,7 +141,7 @@
   },
   {
    "label": "CHiLi · Recharge prépayée",
-   "supports": "Recharge par carte à gratter, dans les showrooms CHiLi, en ligne avec une carte de crédit ou de débit, par les applications bancaires et par recharge SMS (MCB, SBM)."
+   "supports": "Recharge par carte prépayée à gratter, dans les showrooms CHiLi, en ligne avec une carte de crédit ou de débit, par les applications bancaires et par recharge SMS (MCB, SBM)."
   }
  ],
  "airport": {

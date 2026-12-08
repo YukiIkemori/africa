@@ -60,7 +60,7 @@
    "title": "Hívások, feltöltés és elveszett SIM",
    "paragraphs": [
     "Minden csomag MUR 200 hívókeretet tartalmaz, az üzenetküldő alkalmazások, például a WhatsApp pedig a korlátlan adaton futnak. A my.t-n egy másik hálózaton lévő taxis vagy hajós hívása percenként néhány rúpiába kerül.",
-    "| Szolgáltató | Helyi hívás díja | Feltöltés | Egyenleg |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 percenként my.t mobilokra, MUR 3,60 más hálózatokba, áfa nélkül | Online, my.t boltokban, helyi kiskereskedőknél és szupermarketekben | *122# |\n| Emtel | A turistacsomaghoz nem közölt | Online, a blink alkalmazásban, hivatalos kiskereskedőknél, banki alkalmazásokban és ATM-eknél | Nem közölt |\n| CHiLi | Korlátlan CHiLi számokra; a többi díj nem közölt | Online, kaparós kártyákkal, CHiLi bemutatótermekben, banki alkalmazásokban | Nem közölt |",
+    "| Szolgáltató | Helyi hívás díja | Feltöltés | Egyenleg |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 percenként my.t mobilokra, MUR 3,60 más hálózatokba, áfa nélkül | Online, my.t boltokban, helyi kiskereskedőknél és szupermarketekben | *122# |\n| Emtel | A turistacsomaghoz nem közölt | Online, a blink alkalmazásban, hivatalos kiskereskedőknél, banki alkalmazásokban és ATM-eknél | Nem közölt |\n| CHiLi | Korlátlan CHiLi számokra; a többi díj nem közölt | Online, kaparós feltöltőkártyákkal, CHiLi bemutatótermekben, banki alkalmazásokban | Nem közölt |",
     "Az elveszett vagy megsérült my.t turista-SIM-et bármelyik my.t boltban MUR 100-ért cserélik.",
     "Ezek a csomagok egyike sem fizetési tárca a látogatóknak. Fizessen kártyával vagy rúpiával, ahogy a [mauritiusi pénzügyi útmutatónk](mauritius/money-mauritius) elmagyarázza."
    ]
@@ -141,7 +141,7 @@
   },
   {
    "label": "CHiLi · Előre fizetett feltöltés",
-   "supports": "Feltöltés kaparós kártyával, CHiLi bemutatótermekben, online hitel- vagy bankkártyával, banki alkalmazásokon keresztül és SMS-feltöltéssel (MCB, SBM)."
+   "supports": "Feltöltés kaparós feltöltőkártyával, CHiLi bemutatótermekben, online hitel- vagy bankkártyával, banki alkalmazásokon keresztül és SMS-feltöltéssel (MCB, SBM)."
   }
  ],
  "airport": {
