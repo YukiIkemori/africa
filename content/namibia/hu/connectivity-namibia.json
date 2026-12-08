@@ -32,7 +32,7 @@
   {
    "title": "Az MTC, a Paratus és a TN Mobile csomagjai összehasonlítva",
    "paragraphs": [
-    "Ezek azok az előre fizetett csomagok, amelyeket az egyes szolgáltatók a weboldalukon közölnek, és amelyek egy- és négyhetes utakra valók; az utolsó oszlop megmondja, melyik milyen útra való.",
+    "Ezek azok az előre fizetett csomagok, amelyeket az egyes szolgáltatók a weboldalukon közölnek, és amelyek egy és négy hét közötti utakra valók; az utolsó oszlop megmondja, melyik milyen útra való.",
     "| Hálózat és csomag | Ár | Adat | Hívások | Érvényesség | Kinek való |\n| --- | ---: | --- | --- | --- | --- |\n| MTC Giga 10 GB | NAD 159 | 10 GB | Használat szerint fizetve | 30 nap | A legtöbb önvezetős útra |\n| MTC Giga 20 GB | NAD 299 | 20 GB | Használat szerint fizetve | 30 nap | Sok adatot használóknak |\n| MTC Leisure (turistacsomag, csak a repülőtéren) | NAD 401,35 | 10 GB | Ingyenes airtime hívásokra és SMS-ekre | 14 nap | Lodge-okba telefonálóknak |\n| MTC Premium (turistacsomag, csak a repülőtéren) | NAD 757,85 | 20 GB | Ingyenes airtime hívásokra és SMS-ekre | 30 nap | Hívásokra hosszabb úton |\n| Paratus Shap Uncapped, 7 nap | NAD 215 | Korlátlan, 10 Mbit/s | Nincs | 7 nap | A városokra épülő utakra |\n| Paratus Shap Uncapped, 14 nap | NAD 380 | Korlátlan, 10 Mbit/s | Nincs | 14 nap | A városokra épülő utakra |\n| Paratus Shap Uncapped + All-in 150 | NAD 250 | Korlátlan, 10 Mbit/s | 150 perc, 150 SMS | 7 nap | A városokra épülő, hívásokkal tervezett utakra |\n| TN Mobile Jiva Explore | NAD 99 | 30 GB | 300 perc, 300 SMS | 14 nap | A legjobb ár-érték arány, ha eléri a Teleshopot |\n| TN Mobile 31 Day Jiva | NAD 185 | 50 GB | 1000 perc, 400 SMS | 31 nap | Hosszabb utakra egy Teleshop közelében |",
     "A Paratus az előre fizetett lakossági csomagokra nem számít fel áfát, ezért a közölt ár az, amit fizet. A Telecom Namibia a Jiva árait áfa nélkül közli, ezért ahol áfa van, azt adja hozzá. Az MTC Giga árai a polcárak, a turistacsomagjainak árai pedig tartalmazzák az áfát.",
     "Az **MTC** Giga csomagokat 1,5 GB-tól NAD 25-ért 50 GB-ig NAD 699-ért árul, mindet 30 napos érvényességgel. Többet is vehet belőlük, és megvehetők a *682# tárcsázásával, a 147-re küldött SMS-sel, az MTC weboldalán vagy az MTC alkalmazásban. A fel nem használt adat átvihető, ha ugyanazt a csomagot veszi meg újra, vagy 10 GB-os vagy nagyobb csomagot. Az MTC eSIM-jét a boltjaiban árulják: a munkatársak ellenőrzik a személyazonosságát, és QR-kódot adnak, amelyet be kell olvasnia. Csak a repülőtéri boltjában az MTC két turistacsomagot is árul, ingyenes airtime-mal helyi és nemzetközi hívásokra és SMS-ekre: a Leisure 10 GB 14 napra, a Premium 20 GB 30 napra, amelyeket egy MTC SIM-en a *148# vagy a *682# tárcsázásával kell aktiválni. Drágábbak, mint ugyanennyi adat Giga csomagban, ezért csak akkor érdemes őket választani, ha telefonálni fog.",
@@ -44,7 +44,7 @@
    "title": "A SIM regisztrálása útlevéllel",
    "paragraphs": [
     "Namíbiában 2023. január 1. óta kötelező a SIM regisztrálása, a namíbiaiaknak és a külföldieknek is a tartózkodásuk idejére, és az új SIM-et használat előtt regisztrálni kell. A szabályozó hatóság, a CRAN felsorolja, mire van szüksége a szolgáltatónak: a nevére, a szokásos tartózkodási helyének címére és az útlevelére. A CRAN 2023 májusa óta azt közölte a szolgáltatókkal, hogy a biometrikus adatok a regisztrációhoz nem kötelezők.",
-    "A boltban vásárolni a legegyszerűbb: a munkatársak, amíg vár, az útlevele alapján regisztrálják a SIM-et. Ha máshol vesz SIM-et, az MTC lehetővé teszi, hogy a külföldi ügyfelek online regisztráljanak az útlevél fényképével és egy rövid életjelenség-ellenőrzéssel, és azt közli, hogy a SIM ezután pár órán belül aktív. A Paratus online regisztrálja a SIM-jét az útlevél szkennelésével és a kártyán a vonalkód alatt nyomtatott 19 számjegyű ICCID-számmal; az ellenőrző linkhez e-mail-cím kell, és azt közli, hogy az aktiválás a megerősítés után 10 percet vesz igénybe. A SIM tartókártyáját a számával együtt őrizze meg hazarepüléséig."
+    "A boltban vásárolni a legegyszerűbb: a munkatársak, amíg vár, az útlevele alapján regisztrálják a SIM-et. Ha máshol vesz SIM-et, az MTC lehetővé teszi, hogy a külföldi ügyfelek online regisztráljanak az útlevél fényképével és egy rövid élőalany-ellenőrzéssel, és azt közli, hogy a SIM ezután pár órán belül aktív. A Paratus online regisztrálja a SIM-jét az útlevél szkennelésével és a kártyán a vonalkód alatt nyomtatott 19 számjegyű ICCID-számmal; az ellenőrző linkhez e-mail-cím kell, és azt közli, hogy az aktiválás a megerősítés után 10 percet vesz igénybe. A SIM tartókártyáját a számával együtt őrizze meg hazarepüléséig."
    ]
   },
   {
@@ -108,7 +108,7 @@
   },
   {
    "label": "MTC · Online SIM-regisztráció",
-   "supports": "Online regisztráció személyes adatokkal, személyi igazolvány vagy útlevél fényképével és életjelenség-ellenőrzéssel; érvényes namíbiai személyi igazolvány vagy útlevél szükséges; külföldi ügyfeleknek is elérhető; a SIM sikeres regisztráció után néhány órán belül aktív."
+   "supports": "Online regisztráció személyes adatokkal, személyi igazolvány vagy útlevél fényképével és élőalany-ellenőrzéssel; érvényes namíbiai személyi igazolvány vagy útlevél szükséges; külföldi ügyfeleknek is elérhető; a SIM sikeres regisztráció után néhány órán belül aktív."
   },
   {
    "label": "MTC · eSIM",
