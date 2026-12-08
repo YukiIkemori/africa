@@ -353,3 +353,20 @@ site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launc
 Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
 `site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
 checks: see the PR "AfricaVela: publish all six countries".
+
+## SIM/eSIM guide connectivity-rwanda: English, translations and publication (2026-12-08)
+
+Stage: **public** (all 15 languages), with the five other countries' SIM guides in one PR. Model: AsiaVela's
+`connectivity-thailand`. The generator now shows the Stay22 "rooms for your first nights" box on connectivity guides
+(`FIRST_NIGHTS_RE`), as on entry, money and first-trip guides.
+
+- English: written by one Claude agent from operators' and regulators' pages read on 2026-12-08; independent fact and
+  photo check by another (fixes recorded in `review.notes`); one blind editorial score (7/10, 12 findings as the
+  contract); one editing pass; closed by checklist (PASS, every critical finding fixed). No re-score.
+- Translation: 14 languages by Claude (Sonnet) workers, one per language; full fidelity review of every string by
+  separate workers (Rwanda Starter Pack wording, the most common error, fixed everywhere); cross-language check of 17
+  misread sentences (Kilimanjaro airport vs mountain, safari operator vs mobile operator, scratch/recharge cards,
+  liveness check, recharge vouchers, ordinary residence, pay-as-you-go); acceptance sample seed 61847 (150 rows per
+  language over the six SIM guides): all 14 passed (0-4 rows, at most 1 serious); cs, hu, ro read through once more.
+- Rate line in the Rwanda sources keeps "1,478.695" in most languages (the checker refuses a grouped 3-digit decimal).
+- Open: first-trip-rwanda says "buy a local SIM on arrival"; MTN lists an Airport Connect Shop with no hours, so the new guide names MTN Kimironko as the fallback. Airtel Rwanda is behind a bot wall: MTN prices only.

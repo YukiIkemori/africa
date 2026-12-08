@@ -1,0 +1,234 @@
+{
+ "lang": "fi",
+ "source": "connectivity-namibia",
+ "sourceModifiedAt": "2026-12-08",
+ "name": "eSIM, SIM ja Wi-Fi Namibiassa",
+ "province": "Namibia",
+ "title": "eSIM, SIM ja Wi-Fi Namibiassa: MTC, Paratus, kuuluvuus tiellä",
+ "description": "Minkä namibialaisen SIMin tai eSIMin ostat: MTC:n, Paratuksen ja TN Mobilen datahinnat, passirekisteröinti, lentoaseman myymälä sekä kuuluvuus sorateillä ja puistoissa.",
+ "searchIntent": "Namibian SIM-kortti, Namibian eSIM matkailijalle, MTC Namibian datapaketin hinta, Paratus SIM Namibia, TN Mobile Namibia, SIM-kortin rekisteröinti Namibiassa passilla, Hosea Kutakon lentoaseman SIM, matkapuhelinkuuluvuus Namibiassa Etosha Sossusvlei, Wi-Fi Namibian lodgeissa, satelliittipuhelin Namibia",
+ "intro": "Namibia on suuri ja autio maa, ja puhelinverkko seuraa kaupunkeja ja päälteitä. Paikallinen SIM on halpa ja pitää kartat, viestit ja lodge-varaukset toiminnassa Windhoekin, rannikon ja Etoshan välillä, mutta se ei anna signaalia kaikkialle. Prepaid-dataa myyvät kolme verkkoa: MTC, jolla on myymälöitä lentoasemallä ja Windhoekin ostoskeskuksissa; Paratus, jonka verkko kattaa lähinnä kaupungit ja pääkäytävät; sekä Telecom Namibian TN Mobile. Tässä oppaassa vertaillaan niiden paketteja, selitetään jokaiselta SIMiltä vaadittu passirekisteröinti, kerrotaan, mistä ostaa saapuessa, ja mitä tehdä siellä, missä signaali loppuu.",
+ "answer": "Useimmille matkoille osta **MTC**:n SIM tai eSIM sen myymälästä Hosea Kutakon lentoasemaltä, joka on auki päivittäin kello 4.00 ja 22.00 välillä, ja lisää Giga-datapaketti: **10 Gt maksaa 159 NAD** 30 päiväksi, eli **318 NAD kahdelle**. TN Mobilen Jiva Explore (30 Gt 14 päiväksi, 99 NAD) on edullisempi, jos satut jonkin Telecom Namibian Teleshopin kohdalle, ja Paratuksen rajoittamattomat paketit (380 NAD 14 päiväksi) sopivat matkalle, joka pysyy kaupungeissa. Jokainen SIM täytyy rekisteröidä nimelläsi, kotiosoitteellasi ja passillasi ennen käyttöä. Signaali on epäluotettava syrjäisillä sorateillä, joten lataa offline-kartat ennen kuin lähdet Windhoekista.",
+ "duration": "Osta ja rekisteröi SIM saapuessasi lentoasemallä tai Windhoekin ostoskeskuksessa ensimmäisenä aamuna",
+ "base": "Operaattorilukitsematon puhelin, passi ja offline-kartat koko reitiltä",
+ "season": "Mihin vuodenaikaan tahansa; 30 päivän paketti kattaa useimmat matkat",
+ "cta": "Hae SIM lentoasemaltä ja suunnittele ajomatka [Namibian liikenneoppaamme](namibia/transport-namibia) avulla.",
+ "keywords": [
+  "Namibian SIM-kortti",
+  "Namibian eSIM",
+  "MTC Namibian datapaketti",
+  "Paratus Namibian SIM",
+  "SIM-kortin rekisteröinti Namibiassa",
+  "matkapuhelinkuuluvuus Namibiassa"
+ ],
+ "sections": [
+  {
+   "title": "Paikallinen SIM, roaming kotiliittymällä vai matka-eSIM",
+   "paragraphs": [
+    "Verkkoon pääsyyn on kolme tapaa. **Paikallinen prepaid-SIM tai eSIM** namibialaiselta operaattorilta antaa namibialaisen numeron ja halvimman datan. **Roaming** kotimaisella SIM-kortilla säilyttää oman numerosi hintaan, jonka kotioperaattorisi veloittaa Namibiassa; tarkista se ennen laskeutumista. **Pelkkää dataa sisältävän matka-eSIMin** kansainväliseltä jälleenmyyjältä voi asentaa ennen lentoa, mutta se ei anna namibialaista numeroa puheluihin lodgeille, autovuokraamolle tai matkanjärjestäjälle.",
+    "Omalla autolla matkustavalle paikallinen SIM on käytännöllinen valinta: se on halpa, lodge tai vuokraamo voi soittaa sinulle, ja sitä voi ladata lisää missä tahansa kaupungissa. Jos puhelimeesi mahtuu kaksi SIM-korttia, pidä kotimaan SIM toisessa paikassa pankin viestejä varten. Jos haluat eSIMin, tarkista ennen jonottamista, että puhelimesi tukee sitä: MTC kertoo, että *#06# näyttää eSIM-valmiissa puhelimissa 32-numeroisen EID:n. MTC myöntää eSIMinsä vain myymälöissään henkilöllisyyden tarkistuksen jälkeen, joten sitä ei voi ottaa käyttöön ennen lentoa; Paratuksen eSIM (alk. 100 NAD) ostetaan verkossa ja se toimii heti, sen kaupunkikuuluvuuden puitteissa."
+   ]
+  },
+  {
+   "title": "MTC:n, Paratuksen ja TN Mobilen paketit vertailussa",
+   "paragraphs": [
+    "Nämä ovat prepaid-paketit, jotka kukin operaattori ilmoittaa verkkosivullaan ja jotka sopivat yhden–neljän viikon matkalle; viimeinen sarake kertoo, millaiselle matkalle kukin sopii.",
+    "| Verkko ja paketti | Hinta | Data | Puhelut | Voimassa | Sopii |\n| --- | ---: | --- | --- | --- | --- |\n| MTC Giga 10 Gt | 159 NAD | 10 Gt | Käytön mukaan | 30 päivää | Useimmille omalla autolla tehtäville matkoille |\n| MTC Giga 20 Gt | 299 NAD | 20 Gt | Käytön mukaan | 30 päivää | Runsaasti dataa käyttäville |\n| MTC Leisure (matkailijapaketti, vain lentoasemallä) | 401,35 NAD | 10 Gt | Ilmainen puhelinsaldo puheluihin ja tekstiviesteihin | 14 päivää | Puheluihin lodgeille |\n| MTC Premium (matkailijapaketti, vain lentoasemallä) | 757,85 NAD | 20 Gt | Ilmainen puhelinsaldo puheluihin ja tekstiviesteihin | 30 päivää | Puheluihin pidemmällä matkalla |\n| Paratus Shap Uncapped, 7 päivää | 215 NAD | Rajoittamaton 10 Mbit/s | Ei lainkaan | 7 päivää | Kaupunkeihin keskittyville matkoille |\n| Paratus Shap Uncapped, 14 päivää | 380 NAD | Rajoittamaton 10 Mbit/s | Ei lainkaan | 14 päivää | Kaupunkeihin keskittyville matkoille |\n| Paratus Shap Uncapped + All-in 150 | 250 NAD | Rajoittamaton 10 Mbit/s | 150 minuuttia, 150 tekstiviestiä | 7 päivää | Kaupunkeihin keskittyville matkoille, joilla soitetaan |\n| TN Mobile Jiva Explore | 99 NAD | 30 Gt | 300 minuuttia, 300 tekstiviestiä | 14 päivää | Paras hinta, jos pääset Teleshopiin |\n| TN Mobile 31 Day Jiva | 185 NAD | 50 Gt | 1 000 minuuttia, 400 tekstiviestiä | 31 päivää | Pidemmille matkoille Teleshopin lähellä |",
+    "Paratus ei veloita arvonlisäveroa kotitalouksien prepaid-paketeista, joten sen ilmoittama hinta on se, minkä maksat. Telecom Namibia ilmoittaa Jiva-hintansa ilman arvonlisäveroa, joten lisää arvonlisävero siellä, missä sitä sovelletaan. MTC:n Giga-hinnat ovat hyllyhintoja, ja sen matkailijapakettien hinnat sisältävät arvonlisäveron.",
+    "**MTC** myy Giga-paketteja 1,5 Gt:stä hintaan 25 NAD aina 50 Gt:hen hintaan 699 NAD, kaikki voimassa 30 päivää. Voit ostaa useita, ja ne ostetaan valitsemalla *682#, tekstiviestillä numeroon 147, MTC:n verkkosivulla tai MTC-sovelluksessa. Käyttämätön data siirtyy eteenpäin, kun ostat saman paketin uudelleen tai vähintään 10 Gt:n paketin. MTC:n eSIM myydään sen myymälöissä: henkilökunta tarkistaa henkilöllisyytesi ja antaa QR-koodin skannattavaksi. Vain lentoasemamyymälässään MTC myy myös kaksi matkailijapakettia, joissa on ilmaista puhelinsaldoa paikallisiin ja kansainvälisiin puheluihin ja tekstiviesteihin: Leisure, 10 Gt 14 päiväksi, ja Premium, 20 Gt 30 päiväksi, jotka aktivoidaan MTC:n SIMille valitsemalla *148# tai *682#. Ne maksavat enemmän kuin sama data Giga-paketeissa, joten ne sopivat sinulle vain, jos aiot soittaa puheluja.",
+    "**Paratus** myy aikaperusteista rajoittamatonta dataa nopeudella 10 Mbit/s: 35 NAD vuorokaudelta, 215 NAD 7 päivältä ja 380 NAD 14 päivältä, tai 595 NAD 30 päivältä nopeudella 15 Mbit/s, ja yhteyden jakaminen hotspotina on sallittu. Sen PayGO-SIM-pakettiin kuuluu 15 Gt dataa ensimmäisellä ostolla, ja sen eSIM maksaa alkaen 100 NAD, ostetaan verkossa ja aktivoituu heti. Paratus kertoo, että vain tietyillä VoLTE-puhelimilla voi soittaa sen verkossa, joten tarkista sen tuettujen laitteiden luettelo, ennen kuin luotat siihen puheluissa.",
+    "**TN Mobile**, Telecom Namibian verkko, antaa eniten dataa rahalla: Jiva Explore on 30 Gt, 300 minuuttia ja 300 tekstiviestiä 14 päiväksi, ja jokaisella Jiva-paketilla on oma USSD-tilauskoodinsa. Pyydä TN Mobilen SIM Teleshopista, Telecom Namibian omasta myymälästä: sellainen on Hosea Kutakon lentoasemallä (aukioloaikoja ei ole julkaistu) ja Windhoekissa Maerua Mallissa, The Grove Mallissa, Wernhil Parkissa, Klein Windhoekissa ja Independence Avenuella. Se rekisteröidään passillasi tiskillä kuten mikä tahansa SIM, ja TN Mobilen latauskortteja eli vouchereita myydään Teleshopeissa ja TN Mobilen jakelijoilla. MTC on silti useimmille vierailijoille yksinkertaisempi valinta: sen lentoasemamyymälän aukioloajat on julkaistu, kello 4.00 ja 22.00 välillä, se myöntää eSIMejä ja myy matkailijapaketteja puheluineen, ja sen paketit voi ostaa USSD-koodilla, tekstiviestillä, verkkosivulla tai sovelluksella."
+   ]
+  },
+  {
+   "title": "SIM-kortin rekisteröinti passillasi",
+   "paragraphs": [
+    "SIM-kortin rekisteröinti on ollut Namibiassa pakollista 1. tammikuuta 2023 alkaen, namibialaisille ja ulkomaalaisille oleskelun ajaksi, ja uusi SIM täytyy rekisteröidä ennen käyttöä. Sääntelyviranomainen CRAN luettelee, mitä operaattori tarvitsee: nimesi, tavanomaisen asuinpaikkasi osoitteen ja passisi. Toukokuusta 2023 lähtien CRAN on kertonut operaattoreille, että biometristen tietojen antaminen ei ole rekisteröinnin edellytys.",
+    "Helpointa on ostaa myymälässä: henkilökunta rekisteröi SIMin passiasi vastaan odottaessasi. Jos ostat SIMin muualta, MTC antaa ulkomaisten asiakkaiden rekisteröityä verkossa passin valokuvalla ja lyhyellä elävyystarkistuksella ja kertoo, että SIMin pitäisi sen jälkeen olla aktiivinen muutaman tunnin kuluessa. Paratus rekisteröi SIMinsä verkossa passin skannauksella ja kortin viivakoodin alla painetulla 19-numeroisella ICCID-numerolla; tarvitset sähköpostiosoitteen vahvistuslinkkiä varten, ja sen mukaan aktivointi kestää 10 minuuttia vahvistuksen jälkeen. Säilytä SIMin korttialusta numeroineen, kunnes lennät kotiin."
+   ]
+  },
+  {
+   "title": "Mistä ostaa: Hosea Kutakon lentoasema ja Windhoek",
+   "paragraphs": [
+    "MTC:llä on myymälä Hosea Kutako Internationalin lentoasemallä, auki maanantaista sunnuntaihin kello 4.00 ja 22.00 välillä, joten voit olla verkossa, ennen kuin haet vuokra-auton ja ajat 45 kilometriä Windhoekiin. Windhoekissa MTC ilmoittaa myymälät Maerua Mallin ja The Grove Mallin ylemmissä kerroksissa sekä Wernhil Parkissa, ja kaikki ovat hyödyllisiä, jos laskeudut myöhään ja ostat SIMin ensimmäisenä aamuna. [Rahaoppaamme](namibia/money-namibia) käsittelee lentoaseman rahanvaihtopisteen ja ensimmäisen käteisnoston.",
+    "Osta MTC:n puhelinsaldoa myymälästä SIMin oston yhteydessä. Sen jälkeen MTC:n verkkosivu myy puhelinsaldoa ja paketteja luottokortilla, MyMTC-sovellus näyttää saldosi ja ostaa paketteja, ja MTC:n lataus-voucherit ovat arvoltaan 5–295 NAD. Paratuksen puhelinsaldoa myydään pääketjujen huoltoasemilla ja supermarketeissa sekä sen sovelluksessa, ja TN Mobilen vouchereita Teleshopeissa. Lataa riittävästi ennen pitkää taukoa kaupunkien välillä, sillä syrjäinen huoltoasema voi olla viimeinen myymälä moneen tuntiin."
+   ]
+  },
+  {
+   "title": "Kuuluvuus sorateillä, autiomaassa ja puistoissa",
+   "paragraphs": [
+    "Verkko seuraa ihmisiä, ja Namibiassa heitä on vähän kaupunkien ulkopuolella. Kuuluvuus on hyvä kaupungeissa ja päällystettyjen pääteiden varrella, mutta voi olla epäluotettava niiden välisillä syrjäisillä alueilla, kuten Sossusvleille johtavilla sorateillä ja Damaralandin halki.",
+    "Paratuksen kesäkuun 2026 kuuluvuuskartta luettelee 80 jo päälle kytkettyä yhteisöä, joihin kuuluu yli 50 suurta kaupunkia, muun muassa Windhoek, Swakopmund, Walvis Bay, Outjo, Tsumeb, Otjiwarongo, Maltahöhe, Keetmanshoop ja Lüderitz; Sesriem ja Etoshan leirit eivät ole sen luettelossa. MTC ei julkaise kuuluvuuskarttaa.",
+    "Lataa ennen Windhoekista lähtöä offline-kartat koko reitiltä ja tallenna jokaisen lodgen puhelinnumero ja varausviite. Satelliittiverkko kattaa koko maan, mutta matkapuhelinverkko ei, joten pääteiden ulkopuolella Ranskan matkustusohje neuvoo ottamaan mukaan satelliittipuhelimen ja Tracks4Africa-karttoja sisältävän GPS:n sekä kertomaan jollekulle reittisi; esimerkiksi Namib Trails vuokraa satelliittipuhelimen hintaan 150 NAD päivässä ja Tracks4Africa-GPS:n hintaan 75 NAD päivässä. [Omatoimimatkailuoppaamme](namibia/self-drive-namibia) käsittelee loput varusteet ja liikennesäännöt ja [terveys- ja turvallisuusoppaamme](namibia/health-and-safety-namibia) hätänumerot."
+   ]
+  },
+  {
+   "title": "Wi-Fi lodgeissa ja kaupungeissa",
+   "paragraphs": [
+    "Monissa lodgeissa on Wi-Fi, usein vain vieraiden tiloissa, kuten vastaanotossa, ravintolassa ja oleskelutilassa. Gondwana Collection, joka ylläpitää lodgeja eri puolilla maata, kertoo, että useimmissa sen lodgeista on Wi-Fi vieraiden tiloissa ja joissakin huoneissa ja että yhteys syrjäisillä alueilla voi olla hitaampi kuin kaupungeissa. Jos sinun täytyy tehdä töitä, valitse lodge, joka ilmoittaa Wi-Fin huoneissa.",
+    "Käytä pankkiasioihin mobiilidataa tuntemattoman hotspotin sijaan, ja jaa yhden puhelimen dataa tabletille vain paketilla, joka sen sallii: Paratuksen rajoittamattomat prepaid-paketit ilmoittavat, että hotspot-käyttö on sallittu."
+   ]
+  },
+  {
+   "title": "Mitä verkossa pysyminen maksaa kahdelle",
+   "paragraphs": [
+    "Kahdelle matkailijalle kymmenen–neljäntoista päivän omatoimikierroksella kaksi MTC:n SIMiä, joissa kummassakin on 10 Gt:n Giga-paketti, maksavat paketteina 318 NAD, mikä riittää kartoille, viesteille ja lodge-sähköposteille; runsaasti dataa käyttävät voivat valita 20 Gt:n paketin hintaan 299 NAD kappale (598 NAD kahdelle). Jos aiot soittaa lodgeihin, kaksi Leisure-pakettia maksaa 802,70 NAD 14 päivältä. Paratuksella kaksi 14 päivän rajoittamatonta pakettia maksaa 760 NAD, mutta ne kannattavat vain, jos reittisi pysyy enimmäkseen sen kartalla olevissa kaupungeissa. Kaikkiin näihin lisätään SIM-kortit, joita MTC myy myymälöissään (hintaa ei ole julkaistu).",
+    "Lisää 150 NAD päivässä, jos vuokraat satelliittipuhelimen reitille pääteiden ulkopuolella. [Kymmenen päivän kustannusoppaamme](namibia/namibia-trip-cost) asettaa SIMit matkan muiden kustannusten rinnalle."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Tarvitsenko passin SIM-kortin ostamiseen Namibiassa?",
+   "a": "Kyllä. Jokainen SIM täytyy rekisteröidä ennen käyttöä nimelläsi, kotiosoitteellasi ja passillasi sääntelyviranomaisen CRAN:n sääntöjen mukaisesti. Myymälän henkilökunta rekisteröi sen puolestasi, tai voit rekisteröidä MTC:n ja Paratuksen SIMit verkossa passin valokuvalla tai skannauksella."
+  },
+  {
+   "q": "Voinko ostaa SIMin Windhoekin lentoasemaltä?",
+   "a": "Kyllä. MTC:llä on myymälä Hosea Kutako Internationalin lentoasemallä, auki joka päivä kello 4.00 ja 22.00 välillä. Se myy SIM-kortteja ja eSIMejä; rekisteröidy siellä passillasi ja lisää datapaketti, ennen kuin haet auton."
+  },
+  {
+   "q": "Onko Sossusvleilla ja Etoshassa matkapuhelinsignaalia?",
+   "a": "Älä luota siihen: kuuluvuus voi olla epäluotettava syrjäisillä sorateillä Sesriemiin ja Sossusvleille sekä Etoshan leirien välillä, eikä Paratuksen kuuluvuusluettelossa ole Sesriemiä tai Etoshan leirejä. Käytä lodgen tai leirin Wi-Fiä, jos sellainen on, ja vuokraa satelliittipuhelin auton mukana, jos ajat pääteiden ulkopuolelle."
+  },
+  {
+   "q": "Mikä verkko on paras: MTC, Paratus vai TN Mobile?",
+   "a": "MTC sopii useimmille omalla autolla tehtäville matkoille: sen lentoasemamyymälä on auki kello 4.00 ja 22.00 välillä ja myy SIMejä, eSIMejä ja 10 Gt:n paketin hintaan 159 NAD. TN Mobile antaa enemmän dataa halvemmalla (30 Gt 14 päiväksi, 99 NAD), jos pääset Teleshopiin, ja Paratuksen rajoittamattomat paketit sopivat matkalle, joka pysyy sen kartalla olevissa kaupungeissa, ja puhelut vain tietyillä VoLTE-puhelimilla."
+  },
+  {
+   "q": "Voinko käyttää eSIMiä Namibiassa?",
+   "a": "Kyllä. MTC myy paikallisia eSIMejä myymälöissään, joissa henkilökunta tarkistaa henkilöllisyytesi ja antaa QR-koodin; Paratus myy eSIMejä verkossa alkaen 100 NAD. Myös kansainväliseltä jälleenmyyjältä ostettu pelkkää dataa sisältävä matka-eSIM toimii, mutta se ei anna namibialaista numeroa."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "MTC · Giga-datapaketit (prepaid)",
+   "supports": "Data voimassa 30 päivää; hinnat 1,5 Gt 25 NAD, 4 Gt 65 NAD, 10 Gt 159 NAD, 20 Gt 299 NAD, 30 Gt 439 NAD, 50 Gt 699 NAD; ostetaan USSD-koodilla *682#, tekstiviestillä 147, MTC:n verkkosivulla tai MTC-sovelluksessa; data siirtyy eteenpäin vain, kun sama paketti ostetaan uudelleen tai ostetaan vähintään 10 Gt:n paketti; useita paketteja sallittu."
+  },
+  {
+   "label": "MTC · SIMin rekisteröinti verkossa",
+   "supports": "Rekisteröinti verkossa henkilötiedoilla, henkilökortin tai passin valokuvalla ja elävyystunnistuksella; voimassa oleva namibialainen henkilökortti tai passi vaaditaan; saatavilla ulkomaisille asiakkaille; SIMin pitäisi olla aktiivinen muutaman tunnin kuluessa onnistuneesta rekisteröinnistä."
+  },
+  {
+   "label": "MTC · eSIM",
+   "supports": "Valitse *#06#: 32-numeroinen EID tarkoittaa, että puhelin tukee eSIMiä; osta eSIM MTC:n vähittäismyymälästä ja aktivoi se skannaamalla QR-koodi."
+  },
+  {
+   "label": "MTC · eSIM-tietolehtinen (PDF)",
+   "supports": "Paikallinen eSIM lanseerattu 19. syyskuuta 2025; aktivointi edellyttää henkilöllisyyden varmistamista MTC:n vähittäismyymälässä; Wi-Fi tai data tarvitaan vain ensimmäiseen aktivointiin."
+  },
+  {
+   "label": "MTC · Windhoekin myymälät",
+   "supports": "MTC:n myymälä Hosea Kutako Internationalin lentoasemallä, auki maanantaista sunnuntaihin kello 4.00 ja 22.00 välillä; myymälät Maerua Mallissa (ylempi kerros), The Grove Mallissa (ylempi kerros) ja Wernhil Parkissa."
+  },
+  {
+   "label": "MTC · Matkailijapaketti",
+   "supports": "Leisure: 10 Gt dataa, 14 päivää, 349 N$ ilman arvonlisäveroa, 401,35 N$ arvonlisäveron kanssa; Premium: 20 Gt dataa, 30 päivää, 659 N$ ilman arvonlisäveroa, 757,85 N$ arvonlisäveron kanssa; molemmissa ilmaista saldoa paikallisiin ja kansainvälisiin puheluihin ja tekstiviesteihin; vaatii MTC:n aloituspaketin (SIM-kortin); saatavilla yksinomaan Hosea Kutako Internationalin lentoasemallä; aktivoidaan valitsemalla *148# tai *682#; useita paketteja voi ostaa, kullakin oma voimassaolonsa."
+  },
+  {
+   "label": "Namibia Airports Company · Hosea Kutako Internationalin lentoasema",
+   "supports": "Hosea Kutako Internationalin lentoasema sijaitsee noin 45 kilometrin päässä Windhoekista itään; palveluihin kuuluvat vähittäiskauppiaat, rahanvaihtopiste, autovuokraamot ja lentoasemakuljetukset."
+  },
+  {
+   "label": "Paratus Namibia · Prepaid-matkapuhelinpaketit",
+   "supports": "Shap Uncapped Freedom, hotspot sallittu: 1 tunti 15 NAD, 1 päivä 35 NAD, 7 päivää 215 NAD, 14 päivää 380 NAD nopeudella 10 Mbit/s, 30 päivää 595 NAD nopeudella 15 Mbit/s; All-in-puheluilla ja tekstiviesteillä: 7 päivää 250 NAD (150 min, 150 tekstiviestiä), 14 päivää 400 NAD, 30 päivää 650 NAD; Gigs Control 14 päivää 50 Gt 280 NAD; PayGO-SIM-paketti, jossa 15 Gt lahjaksi ensimmäisellä ostolla, eSIM 100 NAD lisämaksusta; 'Vain tietyillä VoLTE-laitteilla voi soittaa verkossamme'; hinnat ilman arvonlisäveroa (0 % kotitaloudet, 15 % yritykset); SIM- tai liittymismaksuja voi tulla."
+  },
+  {
+   "label": "Paratus Namibia · Mobiilisivu",
+   "supports": "Paratuksen eSIM alkaen 100 NAD, ostetaan verkossa ja aktivoituu heti; PayGO-SIM-paketti, jossa 15 Gt ensimmäisellä ostolla; Paratuksen SIMin voi rekisteröidä verkossa."
+  },
+  {
+   "label": "Paratus Namibia · Rekisteröi SIMisi",
+   "supports": "Rekisteröinti verkossa edellyttää henkilökortin tai passin skannausta ja SIMin viivakoodin alla olevaa 19-numeroista ICCID:tä; puhelinnumero lähetetään sähköpostitse; aktivointi kestää 10 minuuttia vahvistussähköpostin vahvistamisen jälkeen."
+  },
+  {
+   "label": "Paratus Namibia · Kuuluvuuden lämpökartta, kesäkuu 2026 (PDF)",
+   "supports": "Kuuluvuuskartta ja -luettelo: '80 communities already switched on, including 50+ major towns', alueittain lueteltuna (muun muassa Windhoek, Swakopmund, Walvis Bay, Outjo, Tsumeb, Otjiwarongo, Maltahöhe, Keetmanshoop, Lüderitz); Sesriemiä ja Etoshan leirejä ei ole lueteltu."
+  },
+  {
+   "label": "Paratus Namibia · Mistä ladata lisää (PDF)",
+   "supports": "Puhelinsaldo Caltexin, Engenin, NAMCORin, Petrosolin, Puma Energyn, Shellin ja Total Energiesin huoltoasemilla; vähittäiskauppiaat, mukaan lukien Checkers, Model, OK, Shoprite, SPAR, Wecke & Voigts ja Woermann Brock; My Paratus -sovellus ja itsepalvelu; USSD *100# vain VoLTE-käyttöisissä puhelimissa; yli 3 000 toimipistettä."
+  },
+  {
+   "label": "Telecom Namibia · TN Mobilen prepaid-paketit",
+   "supports": "Jiva-paketit, tilausmaksut ilman arvonlisäveroa, kullakin oma USSD-tilauskoodinsa: Jiva Explore 99 NAD, 300 minuuttia, 300 tekstiviestiä, 30 Gt, 14 päivää (*130*782#); 31 Day Jiva 185 NAD, 1 000 minuuttia, 400 tekstiviestiä, 50 Gt, 31 päivää (*130*780#); molemmat ilmoitettu pysyviksi."
+  },
+  {
+   "label": "Telecom Namibia · TN Mobilen usein kysytyt kysymykset",
+   "supports": "TN Mobilen lataus-voucherit myydään kaikissa Teleshopeissa, TN Mobilen jakelijoiden pisteissä tai FNB:n kautta."
+  },
+  {
+   "label": "CRAN · Pakollisen SIM-kortin rekisteröinnin alkaminen (11. tammikuuta 2023)",
+   "supports": "Pakollinen rekisteröinti 1. tammikuuta 2023 alkaen Communications Actin 77 §:n nojalla; vasta ostetut SIMit on rekisteröitävä ennen käyttöä; rekisteröinti palveluntarjoajalla koko nimellä, osoitetodistuksella ja henkilökortilla tai passilla; koskee namibialaisia ja ulkomaalaisia oleskelun ajan."
+  },
+  {
+   "label": "CRAN · Biometristen tietojen keräys SIM-rekisteröinnissä (26. toukokuuta 2023)",
+   "supports": "Ohje, jonka mukaan biometristen tietojen pakollinen keräys ei ole enää vaadittua; operaattorit edellyttävät asiakkaan nimeä, tavanomaisen asuinpaikan osoitetta ja namibialaista henkilökorttia, passia tai toisen maan muuta virallista henkilöllisyysasiakirjaa."
+  },
+  {
+   "label": "Kanadan hallitus · Namibian matkustusohje",
+   "supports": "Matkapuhelinkuuluvuus voi olla epäluotettava syrjäisillä alueilla; infrastruktuuri rajallista kaupunkikeskusten ulkopuolella; ota mukaan luotettavat viestintä- ja navigointivälineet, kuten satelliittipuhelin tai VHF-radio ja GPS."
+  },
+  {
+   "label": "France Diplomatie · Namibie, sécurité",
+   "supports": "Pääteiden ulkopuolella ota mukaan GPS ja Tracks4Africa-kartat sekä satelliittipuhelin (satelliittiverkko kattaa koko alueen, matkapuhelin- eli 4G-verkko ei), vettä, varapolttoainetta, ja jätä reittisuunnitelma jollekulle."
+  },
+  {
+   "label": "Namib Trails 4x4 · Ajoneuvot ja hinnat",
+   "supports": "Sen omat valinnaiset lisävarusteet päivää kohti: GPS (Tracks 4 Africa) 75 NAD, satelliittipuhelin 150 NAD."
+  },
+  {
+   "label": "Gondwana Collection · Usein kysytyt kysymykset",
+   "supports": "Sen omat lodget: useimmissa on Wi-Fi vieraiden tiloissa, kuten vastaanotossa, ravintoloissa ja oleskelutiloissa, sekä joissakin huoneissa; yhteys syrjäisillä alueilla voi olla hitaampi kuin kaupungeissa; varmista Wi-Fi varatessasi."
+  },
+  {
+   "label": "Telecom Namibia · Löydä Teleshopimme (kartta)",
+   "supports": "Teleshopien sijainnit: Teleshop Hosea Kutako (lentoasema); Windhoekissa Teleshop Wernhil (Ndemufayo Avenue), Grove Mall (Chasie Street), Maerua Mall (Centaurus Street), Klein Windhoek (Nelson Mandela Avenue) ja iWay (Independence Avenue); muita ovat muun muassa Swakopmund, Walvis Bay, Keetmanshoop, Lüderitz, Tsumeb ja Outjo. Aukioloaikoja ei ole ilmoitettu."
+  },
+  {
+   "label": "MTC · Osta paketteja, lataa lisää ja maksa verkossa",
+   "supports": "Osta paketteja ja puhelinsaldoa verkossa luotto- tai pankkikortilla; osta paketteja suoraan puhelinsaldolla. (Ei kerro, hyväksytäänkö ulkomaiset kortit.)"
+  },
+  {
+   "label": "MTC · MyMTC-sovellus",
+   "supports": "MyMTC prepaid- ja sopimusasiakkaille: tarkista puhelinsaldo, osta datapaketteja, etsi lähimmät MTC:n myymälät ja jälleenmyyjät."
+  },
+  {
+   "label": "MTC · Lataus-voucherit",
+   "supports": "MTC:n lataus-voucherien arvot 5, 10, 20, 30, 50, 100, 150, 180 ja 295 NAD. (Myyntipisteiden luetteloa ei ole.)"
+  }
+ ],
+ "airport": {
+  "name": "Hosea Kutakon kansainvälinen lentoasema"
+ },
+ "photos": {
+  "connectivity-namibia-1": {
+   "alt": "Soratietä C19-tien varrella Sesriemiin päin, akaasiapuita ja vuoria",
+   "caption": "C19-tie Sesriemiin päin: tällaisilla pitkillä kaupunkien välisillä osuuksilla matkapuhelinkuuluvuus voi olla epäluotettava"
+  },
+  "connectivity-namibia-2": {
+   "alt": "Hosea Kutako Internationalin lentoaseman lähtöaula, myymälöitä ja istumapaikkoja",
+   "caption": "Hosea Kutako Internationalin lentoasema Windhoekin ulkopuolella, jossa MTC:llä on myymälä auki päivittäin kello 4.00 ja 22.00 välillä"
+  },
+  "connectivity-namibia-3": {
+   "alt": "Sininen MTC Namibian Tango-prepaid-SIM-kortti harmaalla alustalla",
+   "caption": "Namibiassa vuonna 2016 ostettu MTC:n prepaid-SIM-kortti; jokainen uusi SIM rekisteröidään nykyään passilla"
+  },
+  "connectivity-namibia-4": {
+   "alt": "Post Street Swakopmundissa, matalia myymäläjulkisivuja ja pysäköityjä autoja sinisen taivaan alla",
+   "caption": "Post Street Swakopmundissa, yksi pääkierroksen kaupungeista, joissa voit ostaa puhelinsaldoa ja dataa"
+  },
+  "connectivity-namibia-5": {
+   "alt": "Norsu ja kirahveja Okaukuejon leirin vesialtaalla Etoshan kansallispuistossa",
+   "caption": "Okaukuejon vesiallas Etoshassa: lataa offline-kartat, ennen kuin ajat puistoon"
+  }
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-12-08",
+  "translator": "Claude Sonnet",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
+ }
+}
