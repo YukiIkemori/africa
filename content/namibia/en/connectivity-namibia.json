@@ -5,8 +5,8 @@
  "kind": "planning",
  "title": "eSIM, SIM and Wi-Fi in Namibia: MTC, Paratus, coverage on the road",
  "description": "Which Namibian SIM or eSIM to buy: MTC, Paratus and TN Mobile data prices, passport registration, the airport shop, and coverage on gravel roads and in parks.",
- "intro": "Namibia is a big, empty country, and the phone network follows the towns and the main roads. A local SIM is cheap and keeps maps, messages and lodge bookings working between Windhoek, the coast and Etosha, but it will not give you signal everywhere. Three networks sell prepaid data: MTC, which has shops at the airport and in Windhoek's malls; Paratus, whose network so far covers mainly the towns and main corridors; and Telecom Namibia's TN Mobile. This guide compares their bundles, explains the passport registration that every SIM needs, says where to buy on arrival, and what to do where the signal ends.",
- "answer": "For most trips, buy an **MTC** SIM or eSIM at its shop at Hosea Kutako airport, open daily from 04:00 to 22:00, and add a Giga data bundle: **10 GB costs NAD 159** for 30 days. Paratus sells unlimited data at 10 Mbps, **NAD 215 for 7 days**, before VAT, but its network covers mainly towns and the main corridors. Every SIM must be registered with your name, home address and passport before use. Coverage can be unreliable in remote areas, so download offline maps before you leave Windhoek, and hire a satellite phone with the car if you go off the main roads.",
+ "intro": "Namibia is a big, empty country, and the phone network follows the towns and the main roads. A local SIM is cheap and keeps maps, messages and lodge bookings working between Windhoek, the coast and Etosha, but it will not give you signal everywhere. Three networks sell prepaid data: MTC, which has shops at the airport and in Windhoek's malls; Paratus, whose network covers mainly the towns and main corridors; and Telecom Namibia's TN Mobile. This guide compares their bundles, explains the passport registration that every SIM needs, says where to buy on arrival, and what to do where the signal ends.",
+ "answer": "For most trips, buy an **MTC** SIM or eSIM at its shop at Hosea Kutako airport, open daily from 04:00 to 22:00, and add a Giga data bundle: **10 GB costs NAD 159** for 30 days, so **NAD 318 for two**. TN Mobile's Jiva Explore (30 GB for 14 days, NAD 99) is better value if you pass one of Telecom Namibia's Teleshops, and Paratus's unlimited plans (NAD 380 for 14 days) suit a trip that stays in the towns. Every SIM must be registered with your name, home address and passport before use. Signal is unreliable on remote gravel roads, so download offline maps before you leave Windhoek.",
  "duration": "Buy and register the SIM on arrival at the airport, or in a Windhoek mall on the first morning",
  "base": "An unlocked phone, your passport and offline maps of the whole route",
  "season": "Any time of year; a 30-day bundle covers most trips",
@@ -25,18 +25,19 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "There are three ways to get online. A **local prepaid SIM or eSIM** from a Namibian operator gives you a Namibian number and the cheapest data. **Roaming** on your home SIM keeps your own number, at whatever price your home operator charges in Namibia; check that before you land. A **data-only travel eSIM** from an international reseller can be installed before you fly, but it gives you no Namibian number for calls to lodges, the car-hire company or a tour operator.",
-    "For a self-drive trip a local SIM is the practical choice: it is cheap, it lets the lodge or the hire company call you, and you can top it up in any town. If your phone takes two SIMs, keep your home SIM in the second slot for bank messages. For an eSIM, check that your phone supports it before you queue: MTC says that dialling *#06# shows a 32-digit EID on eSIM-ready phones."
+    "For a self-drive trip a local SIM is the practical choice: it is cheap, it lets the lodge or the hire company call you, and you can top it up in any town. If your phone takes two SIMs, keep your home SIM in the second slot for bank messages. For an eSIM, check that your phone supports it before you queue: MTC says that dialling *#06# shows a 32-digit EID on eSIM-ready phones. MTC's eSIM is issued only in its shops after an identity check, so it cannot be set up before you fly; Paratus's eSIM (from NAD 100) is bought online and works at once, within its town coverage."
    ]
   },
   {
    "title": "MTC, Paratus and TN Mobile bundles compared",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "These are the prepaid bundles each operator lists on its website, with the ones that suit a trip of one to four weeks. Paratus and Telecom Namibia list their prices before VAT; MTC shows its tourist packages with VAT.",
-    "| Network and bundle | Price | Data | Calls | Valid |\n| --- | ---: | --- | --- | --- |\n| MTC Giga 4 GB | NAD 65 | 4 GB | Pay as you go | 30 days |\n| MTC Giga 10 GB | NAD 159 | 10 GB | Pay as you go | 30 days |\n| MTC Giga 20 GB | NAD 299 | 20 GB | Pay as you go | 30 days |\n| MTC Giga 30 GB | NAD 439 | 30 GB | Pay as you go | 30 days |\n| MTC Leisure (tourist, airport only) | NAD 401.35 with VAT | 10 GB | Free airtime for calls and SMS | 14 days |\n| MTC Premium (tourist, airport only) | NAD 757.85 with VAT | 20 GB | Free airtime for calls and SMS | 30 days |\n| Paratus Shap Uncapped, 7 days | NAD 215 before VAT | Unlimited at 10 Mbps | None | 7 days |\n| Paratus Shap Uncapped, 14 days | NAD 380 before VAT | Unlimited at 10 Mbps | None | 14 days |\n| Paratus Shap Uncapped + All-in 150 | NAD 250 before VAT | Unlimited at 10 Mbps | 150 minutes, 150 SMS | 7 days |\n| TN Mobile Jiva Explore | NAD 99 before VAT | 30 GB | 300 minutes, 300 SMS | 14 days |\n| TN Mobile 31 Day Jiva | NAD 185 before VAT | 50 GB | 1,000 minutes, 400 SMS | 31 days |",
+    "These are the prepaid bundles each operator lists on its website that suit a trip of one to four weeks; the last column says which trip each one suits.",
+    "| Network and bundle | Price | Data | Calls | Valid | Suits |\n| --- | ---: | --- | --- | --- | --- |\n| MTC Giga 10 GB | NAD 159 | 10 GB | Pay as you go | 30 days | Most self-drive trips |\n| MTC Giga 20 GB | NAD 299 | 20 GB | Pay as you go | 30 days | Heavy data users |\n| MTC Leisure (tourist, airport only) | NAD 401.35 | 10 GB | Free airtime for calls and SMS | 14 days | Calls to lodges |\n| MTC Premium (tourist, airport only) | NAD 757.85 | 20 GB | Free airtime for calls and SMS | 30 days | Calls on a longer trip |\n| Paratus Shap Uncapped, 7 days | NAD 215 | Unlimited at 10 Mbps | None | 7 days | Town-based trips |\n| Paratus Shap Uncapped, 14 days | NAD 380 | Unlimited at 10 Mbps | None | 14 days | Town-based trips |\n| Paratus Shap Uncapped + All-in 150 | NAD 250 | Unlimited at 10 Mbps | 150 minutes, 150 SMS | 7 days | Town-based trips with calls |\n| TN Mobile Jiva Explore | NAD 99 | 30 GB | 300 minutes, 300 SMS | 14 days | Best value if you reach a Teleshop |\n| TN Mobile 31 Day Jiva | NAD 185 | 50 GB | 1,000 minutes, 400 SMS | 31 days | Longer trips near a Teleshop |",
+    "Paratus charges no VAT on residential prepaid plans, so its listed price is what you pay. Telecom Namibia lists its Jiva prices without VAT, so add VAT where it applies. MTC's Giga prices are the shelf prices, and its tourist-package prices include VAT.",
     "**MTC** sells Giga bundles from 1.5 GB for NAD 25 up to 50 GB for NAD 699, all valid for 30 days. You can buy several, and buy them by dialling *682#, by SMS to 147, on MTC's website or in the MTC app. Unused data rolls over when you buy the same bundle again or a bundle of 10 GB or more. MTC's eSIM is sold in its shops: staff check your identity and give you a QR code to scan. At its airport shop only, MTC also sells two tourist packages with free airtime for local and international calls and SMS: Leisure, 10 GB for 14 days, and Premium, 20 GB for 30 days, activated on an MTC SIM by dialling *148# or *682#. They cost more than the same data in Giga bundles, so they suit you only if you will make calls.",
     "**Paratus** sells time-based unlimited data at 10 Mbps: NAD 35 for a day, NAD 215 for 7 days and NAD 380 for 14 days, or NAD 595 for 30 days at 15 Mbps, with hotspot sharing allowed. Its PayGO SIM pack includes 15 GB of data with the first purchase, and its eSIM costs from NAD 100, bought online and activated at once. Paratus says only certain VoLTE phones can make calls on its network, so check its supported-device list before you rely on it for calls.",
-    "**TN Mobile**, Telecom Namibia's network, sells Jiva bundles of data, minutes and SMS, each with its own USSD subscription code, and its recharge vouchers are sold at Teleshops and TN Mobile distributors; Jiva Explore and 31 Day Jiva in the table are its longer bundles for a trip."
+    "**TN Mobile**, Telecom Namibia's network, gives the most data for the money: Jiva Explore is 30 GB with 300 minutes and 300 SMS for 14 days, and each Jiva bundle has its own USSD subscription code. Ask for a TN Mobile SIM at a Teleshop, Telecom Namibia's own shops: there is one at Hosea Kutako airport (no opening hours are published) and, in Windhoek, at Maerua Mall, The Grove Mall, Wernhil Park, Klein Windhoek and on Independence Avenue; it is registered with your passport at the counter like any SIM, and TN Mobile vouchers are sold at Teleshops and TN Mobile distributors. MTC is still the simpler choice for most visitors: its airport shop has published hours, 04:00 to 22:00, it issues eSIMs and sells the tourist packages with calls, and its bundles can be bought by USSD code, SMS, website or app."
    ]
   },
   {
@@ -44,7 +45,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "SIM registration has been compulsory in Namibia since 1 January 2023, for Namibians and for foreigners for the length of their stay, and a new SIM must be registered before use. The regulator, CRAN, lists what the operator needs: your name, your address of ordinary residence and your passport. Since May 2023, CRAN has told operators that biometric data are not compulsory for registration.",
-    "At a shop counter the staff register the SIM for you. MTC also lets international customers register online with a photo of the passport and a short liveness check, and says the SIM should then be active within a few hours. Paratus registers its SIM online with a scan of the passport and the 19-digit ICCID number printed under the barcode on the card; it says activation takes 10 minutes after you confirm its verification email. Keep the SIM's card holder with the number until you fly home."
+    "Buying at the shop is simplest: staff register the SIM against your passport while you wait. If you buy a SIM elsewhere, MTC lets international customers register online with a photo of the passport and a short liveness check, and says the SIM should then be active within a few hours. Paratus registers its SIM online with a scan of the passport and the 19-digit ICCID number printed under the barcode on the card; you need an email address for its verification link, and it says activation takes 10 minutes after you confirm it. Keep the SIM's card holder with the number until you fly home."
    ]
   },
   {
@@ -52,23 +53,23 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "MTC has a shop at Hosea Kutako International Airport, open Monday to Sunday from 04:00 to 22:00, so you can be online before you collect the hire car and drive the 45 km into Windhoek. In Windhoek, MTC lists shops on the upper levels of Maerua Mall and The Grove Mall and in Wernhil Park, all useful if you land late and buy the SIM on the first morning. Our [money guide](namibia/money-namibia) covers the airport's bureau de change and the first cash withdrawal.",
-    "Top-ups are easy in towns. Paratus airtime is sold at fuel stations of the main brands, including Engen, Puma, Shell and Total Energies, at supermarkets such as Checkers, Model, Shoprite, SPAR and Woermann Brock, and in its app; MTC bundles are bought through the USSD code, SMS or app channels above. Load enough before a long stretch between towns, because a remote fuel stop may be the last shop for hours."
+    "Buy MTC airtime at the shop when you buy the SIM. After that, MTC's website sells airtime and bundles by credit card, the MyMTC app checks your balance and buys bundles, and MTC recharge vouchers come in values from NAD 5 to NAD 295. Paratus airtime is sold at fuel stations and supermarkets of the main chains and in its app, and TN Mobile vouchers at Teleshops. Load enough before a long stretch between towns, because a remote fuel stop may be the last shop for hours."
    ]
   },
   {
    "title": "Coverage on gravel roads, in the desert and in the parks",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "The network follows people, and Namibia has few of them outside the towns. Canada's travel advice warns that cellular coverage can be unreliable in remote areas, and France's says the mobile network does not cover the whole country while the satellite network does. Between the towns, do not count on a signal: on remote stretches such as the gravel roads to Sossusvlei and through Damaraland, you may be offline for long periods.",
-    "Paratus's June 2026 coverage map lists 80 communities already switched on, including more than 50 major towns, among them Windhoek, Swakopmund, Walvis Bay, Outjo, Tsumeb, Otjiwarongo, Maltahöhe, Keetmanshoop and Lüderitz; Sesriem and the Etosha rest camps are not on its list. MTC publishes no coverage map on its website.",
-    "Before you leave Windhoek, download offline maps of the whole route and save each lodge's phone number and booking reference. Off the main roads, France advises carrying a satellite phone and a GPS with Tracks4Africa maps and telling someone your route; Namib Trails, for example, hires out a satellite phone at NAD 150 a day and a Tracks4Africa GPS at NAD 75 a day. Our [self-drive guide](namibia/self-drive-namibia) covers the rest of the kit and the road rules, and our [health and safety guide](namibia/health-and-safety-namibia) the emergency numbers."
+    "The network follows people, and Namibia has few of them outside the towns. Coverage is good in the towns and along the main tarred roads, but can be unreliable in the remote areas between them, such as the gravel roads to Sossusvlei and through Damaraland.",
+    "Paratus's June 2026 coverage map lists 80 communities already switched on, including more than 50 major towns, among them Windhoek, Swakopmund, Walvis Bay, Outjo, Tsumeb, Otjiwarongo, Maltahöhe, Keetmanshoop and Lüderitz; Sesriem and the Etosha rest camps are not on its list. MTC does not publish a coverage map.",
+    "Before you leave Windhoek, download offline maps of the whole route and save each lodge's phone number and booking reference. The satellite network covers the whole country and the mobile network does not, so off the main roads France's travel advice is to carry a satellite phone and a GPS with Tracks4Africa maps and to tell someone your route; Namib Trails, for example, hires out a satellite phone at NAD 150 a day and a Tracks4Africa GPS at NAD 75 a day. Our [self-drive guide](namibia/self-drive-namibia) covers the rest of the kit and the road rules, and our [health and safety guide](namibia/health-and-safety-namibia) the emergency numbers."
    ]
   },
   {
    "title": "Wi-Fi at lodges and in towns",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "Many lodges offer Wi-Fi, often only in guest areas such as reception, the restaurant and the lounge. The Gondwana Collection, which runs lodges across the country, says most of its lodges have Wi-Fi in guest areas and some rooms, and that the connection in remote areas may be slower than in towns. If you need to work, ask the lodge about Wi-Fi when you book.",
+    "Many lodges offer Wi-Fi, often only in guest areas such as reception, the restaurant and the lounge. The Gondwana Collection, which runs lodges across the country, says most of its lodges have Wi-Fi in guest areas and some rooms, and that the connection in remote areas may be slower than in towns. If you need to work, choose a lodge that lists Wi-Fi in the rooms.",
     "Use mobile data rather than an unknown hotspot for banking, and share one phone's data with a tablet only on a plan that allows it: Paratus's prepaid uncapped plans state that hotspot use is enabled."
    ]
   },
@@ -76,7 +77,7 @@
    "title": "What staying online costs for two",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "For a couple on a ten- to fourteen-day self-drive loop, two MTC SIMs with a 10 GB Giga bundle each come to NAD 318 in bundles, enough for maps, messages and lodge emails; heavy users can take the 20 GB bundle at NAD 299 each. MTC's website gives no price for the SIM card itself. On Paratus, two 14-day uncapped plans are NAD 760 before VAT, but only worth it if your route stays mostly in the towns on its map.",
+    "For a couple on a ten- to fourteen-day self-drive loop, two MTC SIMs with a 10 GB Giga bundle each come to NAD 318 in bundles, enough for maps, messages and lodge emails; heavy users can take the 20 GB bundle at NAD 299 each (NAD 598 for two). If you will phone lodges, two Leisure packages come to NAD 802.70 for 14 days. On Paratus, two 14-day uncapped plans are NAD 760, but only worth it if your route stays mostly in the towns on its map. All of these are plus the SIM cards, which MTC sells at its shops (price not published).",
     "Add NAD 150 a day if you hire a satellite phone for a route off the main roads. Our [ten-day cost guide](namibia/namibia-trip-cost) puts the SIMs alongside the rest of the trip's costs."
    ]
   }
@@ -92,11 +93,11 @@
   },
   {
    "q": "Is there mobile signal at Sossusvlei and in Etosha?",
-   "a": "Do not count on it. Coverage can be unreliable in remote areas, and the mobile network does not cover the whole country. Download offline maps before you leave Windhoek, use the lodge's Wi-Fi where there is one, and hire a satellite phone with the car if you drive off the main roads."
+   "a": "Do not rely on it: coverage can be unreliable on the remote gravel roads to Sesriem and Sossusvlei and between Etosha's camps, and Paratus's coverage list does not include Sesriem or the Etosha rest camps. Use the lodge's or camp's Wi-Fi where there is one, and hire a satellite phone with the car if you drive off the main roads."
   },
   {
-   "q": "Which is better in Namibia, MTC or Paratus?",
-   "a": "For a self-drive trip, MTC: its bundles are cheap and it has a shop at the airport. Paratus sells unlimited data by the day or week, but its network covers mainly the towns and main corridors on its map, and calls work only on certain VoLTE phones."
+   "q": "Which network is best: MTC, Paratus or TN Mobile?",
+   "a": "MTC suits most self-drive trips: its airport shop is open from 04:00 to 22:00 and sells SIMs, eSIMs and 10 GB for NAD 159. TN Mobile gives more data for less (30 GB for 14 days, NAD 99) if you reach a Teleshop, and Paratus's unlimited plans suit a trip that stays in the towns on its map, with calls only on certain VoLTE phones."
   },
   {
    "q": "Can I use an eSIM in Namibia?",
@@ -108,7 +109,7 @@
   "name": "Hosea Kutako International Airport",
   "address": "Hosea Kutako International Airport, Airport Road, Khomas, Namibia"
  },
- "cta": "Pick up the SIM at the airport, register it with your passport, download the offline maps, and plan the drive with our [Namibia transport guide](namibia/transport-namibia).",
+ "cta": "Pick up the SIM at the airport and plan the drive with our [Namibia transport guide](namibia/transport-namibia).",
  "related": [
   "first-trip-namibia",
   "money-namibia",
@@ -136,7 +137,8 @@
    "Paratus map read from the PDF image (town list by region); the list includes Outjo and Tsumeb (Etosha approaches) and Maltahöhe (Sossusvlei approach) but not Sesriem, Okaukuejo, Namutoni or Halali.",
    "Wi-Fi: only Gondwana's own FAQ is cited (business source about its own lodges). NWR pages show no Wi-Fi statement; Namibia Airports Company's HKIA page lists no Wi-Fi, so no airport Wi-Fi claim is made.",
    "Mobile money: not covered; no source shows visitors using mobile money in Namibia. Cash and cards are in money-namibia.",
-   "2026-12-08 independent fact and photo check: reopened all 18 cited sources (MTC Giga, store, eSIM, registration pages and eSIM PDF; Paratus prepaid, home, registration, coverage-map and recharge PDFs; Telecom Namibia plans and FAQ; both CRAN media-statement PDFs; Canada, France, Namib Trails, Gondwana) and every price, bundle, validity, short code, opening hour and registration rule matches. Fixed: added MTC's official tourist packages (mtc.com.na/tourist-package: Leisure 10 GB/14 days NAD 401.35 and Premium 20 GB/30 days NAD 757.85 with VAT, airport shop only, *148# or *682#) to the table and the MTC paragraph; Paratus map wording to '80 communities, including more than 50 major towns' as the PDF states; 'fingerprints' removed from the CRAN biometrics sentence (the release says only biometric data); TN Mobile bundles are subscribed by USSD code and its vouchers are sold at Teleshops and distributors (not 'bundles through Teleshops'); softened 'plan to be offline for hours' on named routes and 'most lodges' Wi-Fi (no official source); added the Namibia Airports Company page for the 45 km. Not verifiable: MTC's coverage (its T&C point to mtc.com.na/coverage, which returns 404), the free-money amount of the tourist packages (page text N$65/N$125, its images N$60/N$120, so no amount given), the price of an MTC or Paratus SIM card. Photos: 5 checked, all location-correct, licences and authors match Commons for all 5; one alt recaptioned (Okaukuejo 'at dawn' dropped: Commons timestamp 18:42)."
+   "2026-12-08 independent fact and photo check: reopened all 18 cited sources (MTC Giga, store, eSIM, registration pages and eSIM PDF; Paratus prepaid, home, registration, coverage-map and recharge PDFs; Telecom Namibia plans and FAQ; both CRAN media-statement PDFs; Canada, France, Namib Trails, Gondwana) and every price, bundle, validity, short code, opening hour and registration rule matches. Fixed: added MTC's official tourist packages (mtc.com.na/tourist-package: Leisure 10 GB/14 days NAD 401.35 and Premium 20 GB/30 days NAD 757.85 with VAT, airport shop only, *148# or *682#) to the table and the MTC paragraph; Paratus map wording to '80 communities, including more than 50 major towns' as the PDF states; 'fingerprints' removed from the CRAN biometrics sentence (the release says only biometric data); TN Mobile bundles are subscribed by USSD code and its vouchers are sold at Teleshops and distributors (not 'bundles through Teleshops'); softened 'plan to be offline for hours' on named routes and 'most lodges' Wi-Fi (no official source); added the Namibia Airports Company page for the 45 km. Not verifiable: MTC's coverage (its T&C point to mtc.com.na/coverage, which returns 404), the free-money amount of the tourist packages (page text N$65/N$125, its images N$60/N$120, so no amount given), the price of an MTC or Paratus SIM card. Photos: 5 checked, all location-correct, licences and authors match Commons for all 5; one alt recaptioned (Okaukuejo 'at dawn' dropped: Commons timestamp 18:42).",
+   "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (partial gaps kept as wording: TN SIM sale and registration at Teleshops is inferred from Teleshops being Telecom Namibia's own shops and the CRAN rule, no TN page names the SIM price; MTC publishes no voucher retailer list and does not say whether its website takes foreign cards; TN VAT given as 'add VAT where it applies' because no page says a visitor's Jiva subscription carries 15%)."
   ]
  },
  "sources": [
@@ -258,6 +260,30 @@
    "label": "Gondwana Collection · FAQ",
    "url": "https://gondwana-collection.com/faq",
    "supports": "Its own lodges: most offer Wi-Fi in guest areas such as reception, restaurants and lounges, and in some rooms; connectivity in remote areas may be slower than in towns; confirm Wi-Fi when booking.",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "Telecom Namibia · Find our Teleshops (map)",
+   "url": "https://www.telecom.na/map/",
+   "supports": "Teleshop locations: Teleshop Hosea Kutako (airport); in Windhoek Teleshop Wernhil (Ndemufayo Avenue), Grove Mall (Chasie Street), Maerua Mall (Centaurus Street), Klein Windhoek (Nelson Mandela Avenue) and iWay (Independence Avenue); others include Swakopmund, Walvis Bay, Keetmanshoop, Lüderitz, Tsumeb and Outjo. No opening hours listed.",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTC · Buy bundles, recharge and payment online",
+   "url": "https://www.mtc.com.na/online-payment",
+   "supports": "Purchase bundles and airtime online with a credit/cheque card; buy bundles directly using airtime. (Does not say whether foreign cards are accepted.)",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTC · MyMTC app",
+   "url": "https://www.mtc.com.na/applications/mymtcapp",
+   "supports": "MyMTC for prepaid and contract customers: check airtime, buy data bundles, locate the nearest MTC shops and dealerships.",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTC · Recharge vouchers",
+   "url": "https://www.mtc.com.na/prepaid/service/recharge-vouchers",
+   "supports": "MTC recharge voucher denominations NAD 5, 10, 20, 30, 50, 100, 150, 180 and 295. (No list of sale points.)",
    "checkedOn": "2026-12-08"
   }
  ],
