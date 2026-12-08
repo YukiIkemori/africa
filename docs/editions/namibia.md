@@ -349,3 +349,112 @@ Stage: **public** (all 15 languages), with the other countries' day-trip guides 
 - Checker quirks: "TZS 2,681.539" stays in English format; "25 December. In 2027" is written as "2027: ...".
 - Open: no operator publishes the Walvis Bay Waterfront transfer, scenic-flight or quad fares, so the guide gives none.
   Cape Cross distance is 130 km in one guide and 135 km in another.
+
+## Family guide (2026-12-08)
+
+Stage: `english-drafted` for `family-namibia` only (registry and review status `drafted`; not built until published).
+Written by Claude (writer) at Yuki's request of 8 December 2026 (one family guide per country), branch `family-namibia`.
+
+- `content/namibia/en/family-namibia.json` ("Namibia with children", `kind: planning`): children's papers and visa fees by
+  age, malaria (malaria-free dunes-and-coast week; Etosha May to October after a clinic visit), heat and seal rabies,
+  child seats and family cars, family rooms and child rates (NWR, Gondwana, Desert Quiver Camp, Sossusvlei Lodge,
+  Alte Brücke, The Delight), Sossusvlei, Swakopmund and Etosha with children, age limits on guided activities, a
+  one-week and a two-week plan with a "what the children add" table. 40 sources, 5 new photos (`family-namibia-1` to `-5`).
+- `site/stay-picks.json`: `namibia/family-namibia` -> where-to-stay-namibia, bases Sesriem / Swakopmund town centre /
+  Etosha NWR camps, `after` 3 (the rooms section).
+- Open items for the precheck: no Namibian legal rule on child car seats was found (rental prices only); the Swakopmund
+  aquarium is left out (status unconfirmed); sandboarding age limit not given (Alter Action pages empty); NWR "min 2"
+  and the half-price child rate applied to the per-person-sharing rate (see `review.notes`). `article_check` reports
+  only "published without review.factCheckedOn", which the reviewer sets.
+
+### English precheck (family guide, 2026-12-08)
+
+Independent precheck of `family-namibia` by Claude (not the writer), branch `family-namibia`, with
+`africavela-precheck-english`. Claims ledger `docs/precheck/namibia/english-claims.json` (this guide only): 76 claims
+at the start; now 68 current (ok 48, unverifiable 4, general 16) and 30 resolved (fixed 21, softened 3, removed 6).
+Pages read on 2026-12-08 are saved under `.work/precheck/namibia/pages/` (not committed); the MEFT Sossusvlei notice
+is an image PDF, read as an image. Self-check: every `ok` quote searched in the saved page text (all found);
+`claims.py verify namibia 40 1208` found 24 of 40 automatically, the 16 CHECK lines (PDFs, one script-rendered
+Gondwana page) were opened by hand and all confirmed.
+
+- Wrong facts fixed: "the whole coast" very low malaria risk (the Kunene coast is seasonal; now Swakopmund and Walvis
+  Bay); Alte Brücke family price (NAD 3,360 is four adults sharing; a family with children aged 4 and 9 pays
+  NAD 2,460 + NAD 475 = NAD 2,935); the Mola Mola cruise description (no Pelican Point or oyster lines on its page);
+  "each on gravel at 80 km/h" for legs that are partly tar; Go2 destinations aligned with transport-namibia.
+- Softened or removed: summer temperatures (the Visit Namibia climate page no longer states 35°C / 40°C; note that
+  `first-trip-namibia` still quotes them from the older page: the reviewer should re-check that sentence); Deadvlei
+  1.1 km and 600-year-old trees (the NTB southern-region page now covers only ǁKaras); Dune 45 "45 minutes"; Namibia2Go
+  camping-Hilux day rates (the rack-rate page's 2026/2027 season labels contradict each other); "seals climb onto the
+  boats" (only reviews say so); the Windhoek tap-water line (unsourced).
+- Sources: the self-drive ban now cites the MEFT public notice of 14 April 2026; the NAD 260 shuttle stays
+  "reported" (namibian.org). Park fee: "on entry", with the gazette's silence on multi-day stays said once, as in
+  `etosha`. Added Namib Desert Camping2Go (four-bed tents); Visit Namibia now supports the visa sentence.
+- Trim: about 3,200 -> 2,540 words of reader text (FAQs included, tables excluded): Halali, Kristall Galerie, kayak,
+  transit exemption, duplicate table rows and one hedge cut.
+- Stay22: `site/stay-picks.json` entry kept; its bases match `where-to-stay-namibia` exactly and `after` 3 is the rooms
+  section. Body hotel facts (Desert Quiver, Sossusvlei Lodge, Alte Brücke, The Delight) match their rate pages and the
+  stay guide. Photos 1-5 opened: captions match, none reused.
+- Hard-to-translate sentences: the NWR child-rate sentence ("charged for at least two people"; half of the
+  per-person-sharing rate) and the visa age bands (6 to 10 / from 11) should be checked in every language.
+- Open for the reviewer: no Namibian child car-seat rule found (web search 2026-12-08 returned only South Africa's
+  under-3 rule); Gondwana's lodge pages say 50% for ages 6-13, its general terms 6-12 (the guide follows the terms);
+  NWR's half price applied to the per-person-sharing rate (writer's reading, kept); four unverifiable claims (the
+  climate sentence, OSRM distances, Dune 45 distance, the 360 km return to Windhoek).
+
+### Review fix round (2026-12-08)
+
+The reviewer's editor (Claude: not the writer and not the prechecker) fixed `family-namibia` to the blind scorer's 14 findings
+(`.work/family-scores/namibia-findings.md`; record in `.work/family-scores/namibia-fixes.md`, not committed). All 9
+booking-critical items are fixed. Item 9, the seal kayak, was already removed in the precheck. Changes:
+- Prices now follow the recommended May-to-October trip: Okaukuejo family chalet NAD 2,850 July-October 2027 (NAD 2,130 in May-June).
+- Rooms added for the fortnight's other stops: Namutoni (no family chalet; the children share the parents' bush chalet) and Madisa (family tents; ages 4 to 11 half price).
+- NWR's room rule stated: two children under 12 share the parents' room; over 12, adult rate.
+- Driving legs, the shuttle wording and the per-day park-fee wording are copied from namibia-14-days, sossusvlei and etosha.
+- The visa section now advises applying online (cabinet-approved NAD 2,000 counter fee) and gives the 2027 South African school holidays.
+- The children's cost table now has totals: NAD 4,980 (age 4) and NAD 13,095 (age 9), arithmetic in `review.notes`.
+
+Other fixes: a Damaraland paragraph for children; the age table cleaned (Fish River row and hedge dropped); the clinic repeat cut; a supplies sentence added.
+Partly open: no official source names supermarkets in Outjo or Otjiwarongo. The Stay22 bases are unchanged (the cap is 3 for planning
+guides), so Madisa and Namutoni stay named outside them: for the checker. Claims ledger: 72 claims (ok 56, general
+13, unverifiable 3), `claims.py check` passes. Reader text is 2,742 words by whitespace split. Not marked reviewed.
+
+### English review closed (family guide, 2026-12-08)
+
+Closed by checklist (`africavela-review-english` "Close by checklist") by an independent checker (Claude: not the writer,
+the prechecker or the fixer), against the 14 findings in `.work/family-scores/namibia-findings.md`.
+
+| # | Finding | Kind | Result |
+|---|---|---|---|
+| 1 | Prices in the recommended season (July-October; May-June named) | booking-critical | fixed |
+| 2 | Rooms at Namutoni and in Damaraland (Madisa) | booking-critical | fixed |
+| 3 | When the parents' room is enough; family chalet for over-12s | booking-critical | fixed (last clause added at close) |
+| 4 | Driving legs of the recommended fortnight | booking-critical | fixed |
+| 5 | Park-fee wording (per further day) | booking-critical | fixed |
+| 6 | Apply online; NAD 2,000 counter fee | booking-critical | fixed |
+| 7 | 2027 school-holiday dates | booking-critical | fixed |
+| 8 | Children's cost totals | booking-critical | fixed (4,980 + 13,095 = 18,075 re-added) |
+| 9 | Kayak without rabies advice | booking-critical | fixed (kayak line removed in the precheck) |
+| 10 | Damaraland for children | other | fixed |
+| 11 | Age-limit table | other | fixed |
+| 12 | Shuttle wording | other | fixed |
+| 13 | Clinic advice repeated | other | fixed |
+| 14 | Baby supplies | other | open in part (no official store list for Outjo/Otjiwarongo) |
+
+Result: booking-critical 9 of 9 fixed, other 4 of 5 fixed (80%): **pass**. Spot-check: 10+ claims added or changed in the
+fix round, sources reopened 2026-12-08 (NWR rack rates, Madisa stay and experiences, Desert Quiver rates, Gazette 8877,
+New Era, LCFN, DBE 2027 calendar, Gondwana terms, OSRM): 0 misses. Photos 1-5 opened, location-correct. Stay22 entry
+present. `review.status` and the registry row are `reviewed` (not published: the guide stays unbuilt until all 15
+languages are reviewed).
+
+Stage: `english-reviewed` (family-namibia).
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-namibia` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-namibia` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).

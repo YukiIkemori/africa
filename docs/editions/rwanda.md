@@ -387,3 +387,109 @@ Stage: **public** (all 15 languages), with the other countries' day-trip guides 
   1 serious); cs, hu and ro read through once more.
 - Checker quirks: "TZS 2,681.539" stays in English format; "25 December. In 2027" is written as "2027: ...".
 - Open: no published lunch prices on the Nyanza/Huye route, so none are given.
+
+## Family guide (2026-12-08)
+
+**Stage: english-drafted** (`family-rwanda`, branch `family-rwanda`, local worktree commit; requested by Yuki on 8 December 2026).
+
+- Written: `content/rwanda/en/family-rwanda.json` ("Rwanda with children", `kind: planning`), registry row `drafted`,
+  review.status `drafted`, no `factCheckedOn`. Nine sections: activities by minimum age (table), passports/visas/yellow
+  fever/consent letter, malaria-water-altitude, Akagera (child fees and a family-of-four park-side model), Volcanoes with
+  children under 15 (parents trek on two days), Nyungwe and the King's Palace at Nyanza, Kigali, family rooms, a one-week
+  and a ten-day plan with a drive table. Six FAQs, 32 sources read on 2026-12-08, five new photos (`family-rwanda-1` to `-5`).
+- Stay22: `site/stay-picks.json` entry `rwanda/family-rwanda` with bases Kigali · Kiyovu and the city centre, Akagera ·
+  inside the park, Kinigi · at the Volcanoes park office, `after: 7` (the rooms section).
+- Open items for the precheck: Nyungwe's child rates for the canopy walkway (documents disagree; the guide gives no child
+  rate); the Uwinka Guest House rate reading (per unit, as in where-to-stay-rwanda); migration.gov.rw and rdb.rw were
+  unreachable (no DGIE page on minors; Nyandungu left out); about 3,000 words with FAQs, a little above the brief's range.
+
+### English precheck (family guide, 2026-12-08)
+
+**Stage: english-prechecked** (`family-rwanda`; branch `family-rwanda`, local commit after the writer's `0314c36`). Checked by
+a Claude subagent that did not write the guide. `review.status` stays `drafted`; no `factCheckedOn`.
+
+- Claims ledger (`docs/precheck/rwanda/english-claims.json`): 93 claims, 73 live (ok 66, unverifiable 1, general 6) and 20
+  resolved (fixed 10, softened 3, removed 7). Every `ok` quote was re-found in the page text saved under
+  `.work/precheck/rwanda/pages/` (PDFs through pdftotext). `claims.py check rwanda` passes.
+- Wrong facts fixed: the Sabyinyo hike is 12+ on the RDB portal (the guide said every volcano hike starts at 15; answer,
+  table and FAQ); the night drive is not "for overnight guests only" (the price list says it picks you up at your lodge); the
+  Musanze cave is 2 km in volcanic rock (Visit Rwanda), not a "lava tube"; Nyanza (94 km of 213) is not the halfway point;
+  Kandt was "first colonial governor" (Visit Rwanda); hepatitis A is for every unvaccinated traveller (THP).
+- Conditions: the Akagera family model now says it uses standard-tent rates (the family tent has no separate rate); totals
+  re-added: USD 2,084 low and 2,208 high, written as about 2,080 and 2,210, correct. Table now lists Karisimbi, Muhabura
+  and Gahinga (15) and says foreign children pay the adult fee from the minimum age (the RDB portal has no foreign child fee).
+- Softened: the consent letter rests on Canada's recommendation only, and the unsourced advice to carry birth certificates
+  is cut (migration.gov.rw reset the connection on curl and returned 503 on WebFetch on 8 December); the yellow-fever
+  transit line now sends a Nairobi or Addis Ababa connection to the travel clinic, because no official page gives a transit
+  rule; "most families travel with a driver-guide" became the dated USD 350 package price.
+- Kept after checking: the travel clinic "six to eight weeks" ahead (UK: at least 8 weeks; Canada: preferably 6), as in
+  health-and-safety-rwanda. Dian Fossey's grave and Bisoke (15, USD 75) were re-read on the RDB portal.
+- Sources added: RDB portal pages for Sabyinyo, Bisoke, Fossey's tomb, Karisimbi, Muhabura and Gahinga; Visit Rwanda caving,
+  hiking, Musanze and weather; UK health; Rwanda Biomedical Centre (Ebola); Rwanda High Commission UK (visa fees); German
+  Foreign Office (malaria all year, towns included); visitnyungwe.org Uwinka page; OSRM legs (lodge to park office, Kinigi to
+  Musangabo, airport to centre, the edition's Ruzizi-Kinigi 216 km leg); OSM Musangabo node.
+- Length: about 2,860 words with the two tables and four FAQs (from about 3,070): the repeated age list, a repeated permit
+  rule, the drive distances repeated above the drive table and two FAQs that repeated the answer box were cut.
+- Stay22: `rwanda/family-rwanda` bases match `where-to-stay-rwanda` exactly; `after: 7` is the rooms section; the body's
+  Serena, Ruzizi and Mountain Gorilla View Lodge are hotels of those bases, and their facts match the stay guide.
+- Hard to translate (check in every language): "Children follow the same visa rules as adults: ..."; "With a connection in
+  Nairobi or Addis Ababa, take the question to the travel clinic, which also decides whether the vaccine suits each child";
+  the table's "adult fee from 12" and "not allowed under 15" cells; "USD 1,050 from November to May after two paid nights
+  and a paid activity in Akagera or Nyungwe, which give each person one discounted permit".
+- Open for the reviewer: Uwinka Guest House sheet headed "per person per night" but priced by occupancy (read per cottage,
+  as the rest of the edition); Nyungwe child activity rates disagree between the pricing notes ("only park entry fee rates
+  apply") and the FAQ ("activity fees rate for children"), so the guide says the canopy walkway has no child rate listed;
+  "about 6 hours 30 minutes with lunch" (Ruzizi-Kinigi) and "plan about 3 hours" (airport-Kinigi) in the drive table are
+  edition planning figures (OSRM driving times 4 h 14 min and 1 h 44 min); no Rwandan page on minors' entry documents.
+
+### Review fix round (family guide, 2026-12-08)
+
+The reviewer's editor (a Claude subagent that neither wrote nor prechecked the guide) fixed `family-rwanda` to the blind
+scorer's 14 findings (7/10): 6 of 6 booking-critical fixed, 8 of 8 other fixed, two in part. New: a whole-week family
+budget (two adults, children 8 and 10: about USD 10,850 from 1 November to 14 December and March to May, USD 11,980 from
+June to September; arithmetic in `review.notes`), the low-season discount's buying order, Kinigi's two-cottage answer,
+day three's game drive, the driver's USD 40 allowance, one plan for the memorial, the nature walk (USD 55, from 5),
+hospitals and 112/912, the plastic-bag ban, Umuganda, the day-four timing and the canopy-walkway gap. Open: the Ellen
+DeGeneres Campus (gorillafund.org 403) and a school-holiday line (no source). About 2,710 words without tables. Claims
+re-verified (57 new verdicts; `claims.py check rwanda` passes). Not marked reviewed: a separate checker closes the list.
+
+### English review closed (family guide, 2026-12-08)
+
+A Claude subagent that did not write, precheck or fix `family-rwanda` checked the 14-item contract against the current
+guide. Stage: `english-reviewed` (`review.status` and the registry row `reviewed`; not built until all 15 languages are
+reviewed).
+
+| # | Finding | Result |
+| --- | --- | --- |
+| 1 | Whole-week family budget (booking-critical) | fixed (USD 10,850 / 11,980; arithmetic re-added, correct) |
+| 2 | Low-season discount conditions and buying order (booking-critical) | fixed |
+| 3 | Yellow-fever transit rule (booking-critical) | fixed |
+| 4 | Family of four at Kinigi; Ruzizi under-5 and family tent (booking-critical) | fixed; Ruzizi under-6 closed with note (sheet lists none, guide says ask) |
+| 5 | Day three's game drive provider and price (booking-critical) | fixed |
+| 6 | Driver-guide cost plus allowance (booking-critical) | fixed |
+| 7 | Memorial plan with younger children | fixed |
+| 8 | Under-12 options at Kinigi | fixed (Fossey campus was optional; gorillafund.org 403) |
+| 9 | Hospitals, emergency numbers, evacuation cover | fixed |
+| 10 | Plastic-bag ban | fixed |
+| 11 | Umuganda for drives | fixed |
+| 12 | Day-four timing | fixed |
+| 13 | Canopy walkway gap sentence | fixed |
+| 14 | Rains and school holidays | open in part: rains added; school-holiday line not added (no source) |
+
+Booking-critical 6 of 6 closed; other 7 of 8 fixed (88%). Pass.
+
+Spot-check: 11 claims the fix round added or changed, re-read on 8 December (RDB low-season discount and nature walk,
+African Spice Safaris Kigali Serena and Mountain Gorilla View Lodge, Rwanda Car Rental, Visit Rwanda packages PDF and money
+page, kfh.rw, UK FCDO safety, Canada, Akagera FAQ PDF): 0 misses. The Ruzizi rate sheet could not be re-read (SSL name
+mismatch on curl, 503 on WebFetch). Photos: 5 opened, all location-correct. Stay22 entry `rwanda/family-rwanda` present.
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-rwanda` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-rwanda` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).

@@ -710,3 +710,127 @@ Stage: **public** (all 15 languages), with the other countries' day-trip guides 
 - PR 68 review (Codex, 8 December 2026): Durban guide moved to Ezemvelo's 2026/27 tariff (Hluhluwe-iMfolozi ZAR 360,
   Monk's Cowl ZAR 180); Cape Town guide now says the Postberg roads are gravel, which Pace's cover excludes. Sibling to
   update: the Drakensberg guide and any other guide still quoting Ezemvelo's 2025/26 fees.
+
+## Family guide (2026-12-08)
+
+Stage: **english-drafted**. Branch `family-south-africa` (local worktree, from `origin/main` 33e51ca). Writer: Claude
+(subagent, Yuki's family-guide request of 8 December 2026). Not built: `family-south-africa` is `drafted` in the
+registry and in `review.status`, with no `factCheckedOn`.
+
+- New guide `content/south-africa/en/family-south-africa.json` ("South Africa with children", `kind: planning`):
+  children's papers (Home Affairs 2019 waiver for foreign children; full papers for South African, dual-national and
+  unaccompanied children; SARS declaration per child; yellow fever from age one), malaria and malaria-free reserves
+  (Pilanesberg, Madikwe, Addo against Kruger), SANParks age rules (drives 6+, walks 12+), Kruger child fee
+  (ZAR 345, ages 2-11), Sabi Sabi Bush Lodge's children's policy, the car-seat law (under 3, since 1 May 2015), family
+  rooms, Cape Town days (Boulders, Two Oceans Aquarium, cableway, Kirstenbosch with a family cost table), beaches and
+  uShaka, a one-week and a two-week family route. 8 sections, 6 FAQs, 43 sources, 6 photos (`family-south-africa-1`
+  to `-6`, Commons, all new).
+- Stay22: `site/stay-picks.json` entry `south-africa/family-south-africa` -> `where-to-stay-south-africa`, bases
+  "Cape Town · Atlantic Seaboard (Sea Point)", "Kruger · Hazyview, outside the southern gates",
+  "Kruger · all-inclusive lodges (Sabi Sand, Skukuza, Olifants West)", `after` 4 (Family rooms); `_note` extended.
+- Checks: article_check only the expected `factCheckedOn` error; edition_lint 0 errors (no warning on this guide);
+  unit tests pass; build and validate as on origin/main.
+
+Open items for the precheck:
+- sanparks.org is 403: the drive (6+) and walk (12+) ages rest on Hello Marloth and places.co.za (SANParks's own FAQ
+  seen only as a search snippet). Boulders and Addo fees rest on a press report of the 2026/27 rate card; Kruger's
+  child fee on Kurt Safari's fee page.
+- No official Pilanesberg or Madikwe fee page found; no fees or lodges named there.
+- Hippo Hollow's SA-Venues listing describes family River Chalets but shows adults-only occupancy lines; only the
+  layout is stated.
+- No blind editor score was run for this guide (orchestrated batch; the precheck should score it).
+
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** for `family-south-africa` (still `drafted`, no `factCheckedOn`). Checker: Claude
+(subagent, not the writer), local branch `family-south-africa` on top of the writer's 721db87.
+
+- Claims ledger (`docs/precheck/south-africa/english-claims.json`): 83 claims for this guide, ok 55, fixed 11,
+  softened 3, removed 4, unverifiable 9 (10.8%), general 19; `claims.py check` passes. Page texts read today are in
+  `.work/precheck/south-africa/pages/` (not committed); distances recomputed with OSRM on OSM data (within 3 km of
+  the writer's).
+- Fixes by kind. Wrong fact: Sabi Sabi Bush Lodge does not take children of all ages (2026-27 children's policy PDF:
+  under-6s only with a Luxury Villa and its private vehicle); Leeuwenzee's ZAR 2,390 is a rate for two on
+  13 December 2026, not for the unit; Hippo Hollow's River Chalets now from the hotel's own page (2 adults and
+  2 children, loft with two singles, no TV or Wi-Fi), which settles the writer's occupancy question; the aquarium's
+  "ragged-tooth sharks with giant yellowtail" line is not on its site (now the shark, penguin and kelp exhibits from
+  its own pages). Condition: Sabi Sabi family package valid to 28 February 2027 and for the oldest child; Stony Point
+  child rate for ages 4-17; Wet 'n Wild shut on Mondays and Tuesdays off-peak; Kenya yellow-fever rule tied to arrival
+  from Kenya; bilharzia limited to the provinces the German advice names; seal rabies to the Cape Peninsula (UK);
+  SANews speaks of pre-booking day visits, not time slots. Source wording: NaTHNaC does not name the Sabi Sand and the
+  CDC names no season (was "all year"); NaTHNaC "no risk" (not "no known risk on the map"). Added: South African
+  children on South African passports may board without a birth certificate (DHA ports statement, as in
+  entry-south-africa); the current school holiday to 13 January 2027 (as best-time-south-africa).
+  Consistency: Green Point family flats dropped (where-to-stay-cape-town no longer sells Green Point to families).
+  Softened: Madikwe "the other malaria-free reserve within a drive of Johannesburg"; booster "safer" claim.
+  Length: intro cut to the decisions, FAQ repeats of section text removed; about 2,230 words in the sections, 2,760 with the
+  intro, answer and FAQs (the fee table not counted).
+- Unverifiable (for the reviewer): SANParks game-drive age 6+ and walk age 12+ (sanparks.org 403; Hello Marloth and
+  places.co.za; the Sabi Sabi policy shows the same private-vehicle pattern), Kruger 2026/27 fees and the ZAR 6,222
+  family total (Kurt Safari, matches the Rio Times report and kruger-national-park), Addo and Boulders fees (Rio Times
+  press report, written "about", as in cape-town), the Boulders row of the fee table.
+- Not settled: Hazyview's "low risk" band is read from NaTHNaC's map image (as in health-and-safety). The gov.za FAQ
+  "What are the requirements for travelling with children?" (re-read today) now says "South African children using
+  South African passports don't need to carry a birth certificate" without the DHA statement's "travelling to South
+  Africa" limit; this guide and entry-south-africa keep the narrower DHA wording; Yuki or the reviewer may want the
+  entry guide checked. where-to-stay-south-africa calls Sabi Sabi Bush Lodge "one of the few that welcomes young
+  children"; under-6s need a Luxury Villa there (not changed: published guide).
+- Self-sample (seed 1208, 40 ok claims across the edition): 35 quotes found automatically; the 3 family CHECK lines
+  are OSRM distances (script page; recomputed values saved), the other 2 belong to where-to-stay-cape-town.
+- Hard-to-translate sentences rewritten: the Bush Lodge sentence split into five (age rule, Luxury Villa, EleFun,
+  other lodges, family offer); "with two or more children, the oldest" stays in brackets and should be checked in
+  every language; Pilanesberg distance moved to its own sentence.
+
+### Review fix round (family guide, 2026-12-08)
+
+Editor: Claude (subagent; did not write or precheck the guide), to the blind scorer's 15 findings
+(`.work/family-scores/south-africa-findings.md`, score 7/10). Booking-critical: 6 of 7 fixed, finding 8 open (no named
+malaria-free family lodge with a rate: the stay-picks entry has no Pilanesberg or Madikwe base, and
+where-to-stay-south-africa has none to add; adding one there is the fix). Other: 8 of 8 fixed (Addo's hide and uShaka's
+upper age not stated: no readable page). Changes: answer box with Pilanesberg's fee (about ZAR 748 per foreign visitor a
+day, children included, plus ZAR 168 a car, from a booking agent page; North West Parks has no readable tariff), Sea
+Point as base and the rebuilt nights; fortnight rebuilt with no day over about five hours at the wheel (Pilanesberg 3,
+fly to Cape Town, Sea Point 5, Hermanus 1, Knysna 4, fly out of George on a one-way hire), Hazyview variant flying from
+Kruger Mpumalanga International; new section "What a family week costs" (about ZAR 39,800 for two adults and children
+of 8 and 10 in mid-December, arithmetic in review.notes; fortnight adds about ZAR 9,500 in Pilanesberg fees); Pace child
+seats ZAR 480 once-off; JNB-CPT carriers, about 2 h 15, lap infants on LIFT (no infant fee readable); Kruger fees as
+"about"; Madikwe (4.5 h, no day visitors); Monkeyland priced (ZAR 440/220, 2026); supplies and private-hospital
+paragraph. Three FAQs that repeated the body cut, a budget FAQ added. Claims for the guide: ok 53, unverifiable 13
+(Pilanesberg fee and gates, Kruger fees, copied fuel/Pace/flight figures), general 22. Reader text about 2,770 words.
+Details per finding: `.work/family-scores/south-africa-fixes.md` (not committed). Still `drafted`; a separate checker
+closes the list.
+
+### English review closed (family guide, 2026-12-08)
+
+Checker: Claude (subagent; did not write, precheck or fix the guide), by checklist against the 15 findings.
+
+| # | Kind | Result |
+|---|---|---|
+| 1 | booking-critical | fixed (Pilanesberg fee in the answer box; Kruger fee in the body only) |
+| 2 | booking-critical | fixed (fee and gates from a booking agent page, stated as such; gate times completed for March, April and October; Bakgatla Resort added by the checker) |
+| 3 | other | open in part (Pilanesberg described; Addo's underground hide not added, sanparks.org 403) |
+| 4 | booking-critical | fixed (no day over about five hours at the wheel; drive times given) |
+| 5 | booking-critical | fixed (family week about ZAR 39,800; arithmetic rechecked: 36,154 + 3,615 = 39,769) |
+| 6 | booking-critical | closed with note (carriers, flight time, lap infants; the guide now says no airline publishes a readable infant fee) |
+| 7 | booking-critical | fixed (Pace seats ZAR 480 once-off; bring your own) |
+| 8 | booking-critical | fixed by the checker: Bakgatla Resort at Pilanesberg's Bakgatla Gate leads the lodge paragraph (chalets for up to five, pool, trampoline, playgrounds, game drives; ZAR 3,138 for two with breakfast on its own page, 8 December 2026); Sabi Sabi second with its 2026/27 rate |
+| 9-15 | other | fixed (14 with uShaka's missing upper age stated) |
+
+Booking-critical 7 of 7 closed; other 7 of 8 fixed (88%). Pass.
+Spot-check of 10 claims the fix round added or changed: 9 confirmed on the source page (SA Tourism Addo, gov.za child
+restraint and waiver, SAHO Pilanesberg, Pilanesberg agent tariff and gates, DMPR fuel, NaTHNaC DEET, uShaka Sea World);
+1 miss: the Airpaz FA512 page that gave "2 h 15" no longer loads (kept; to recheck at translation).
+Photos 1-6 opened: location-correct, CC BY / BY-SA, none reused. Bakgatla Resort is named in the body without a Stay22
+link (no Pilanesberg base in where-to-stay-south-africa; adding one there would link it).
+Stage: `english-reviewed` (guide and registry `reviewed`; not built until all 15 languages are reviewed).
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-south-africa` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-south-africa` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).
