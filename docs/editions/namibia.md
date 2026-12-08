@@ -331,3 +331,37 @@ Written by Claude (writer) at Yuki's request of 8 December 2026 (one family guid
   aquarium is left out (status unconfirmed); sandboarding age limit not given (Alter Action pages empty); NWR "min 2"
   and the half-price child rate applied to the per-person-sharing rate (see `review.notes`). `article_check` reports
   only "published without review.factCheckedOn", which the reviewer sets.
+
+### English precheck (family guide, 2026-12-08)
+
+Independent precheck of `family-namibia` by Claude (not the writer), branch `family-namibia`, with
+`africavela-precheck-english`. Claims ledger `docs/precheck/namibia/english-claims.json` (this guide only): 76 claims
+at the start; now 68 current (ok 48, unverifiable 4, general 16) and 30 resolved (fixed 21, softened 3, removed 6).
+Pages read on 2026-12-08 are saved under `.work/precheck/namibia/pages/` (not committed); the MEFT Sossusvlei notice
+is an image PDF, read as an image. Self-check: every `ok` quote searched in the saved page text (all found);
+`claims.py verify namibia 40 1208` found 24 of 40 automatically, the 16 CHECK lines (PDFs, one script-rendered
+Gondwana page) were opened by hand and all confirmed.
+
+- Wrong facts fixed: "the whole coast" very low malaria risk (the Kunene coast is seasonal; now Swakopmund and Walvis
+  Bay); Alte Brücke family price (NAD 3,360 is four adults sharing; a family with children aged 4 and 9 pays
+  NAD 2,460 + NAD 475 = NAD 2,935); the Mola Mola cruise description (no Pelican Point or oyster lines on its page);
+  "each on gravel at 80 km/h" for legs that are partly tar; Go2 destinations aligned with transport-namibia.
+- Softened or removed: summer temperatures (the Visit Namibia climate page no longer states 35°C / 40°C; note that
+  `first-trip-namibia` still quotes them from the older page: the reviewer should re-check that sentence); Deadvlei
+  1.1 km and 600-year-old trees (the NTB southern-region page now covers only ǁKaras); Dune 45 "45 minutes"; Namibia2Go
+  camping-Hilux day rates (the rack-rate page's 2026/2027 season labels contradict each other); "seals climb onto the
+  boats" (only reviews say so); the Windhoek tap-water line (unsourced).
+- Sources: the self-drive ban now cites the MEFT public notice of 14 April 2026; the NAD 260 shuttle stays
+  "reported" (namibian.org). Park fee: "on entry", with the gazette's silence on multi-day stays said once, as in
+  `etosha`. Added Namib Desert Camping2Go (four-bed tents); Visit Namibia now supports the visa sentence.
+- Trim: about 3,200 -> 2,540 words of reader text (FAQs included, tables excluded): Halali, Kristall Galerie, kayak,
+  transit exemption, duplicate table rows and one hedge cut.
+- Stay22: `site/stay-picks.json` entry kept; its bases match `where-to-stay-namibia` exactly and `after` 3 is the rooms
+  section. Body hotel facts (Desert Quiver, Sossusvlei Lodge, Alte Brücke, The Delight) match their rate pages and the
+  stay guide. Photos 1-5 opened: captions match, none reused.
+- Hard-to-translate sentences: the NWR child-rate sentence ("charged for at least two people"; half of the
+  per-person-sharing rate) and the visa age bands (6 to 10 / from 11) should be checked in every language.
+- Open for the reviewer: no Namibian child car-seat rule found (web search 2026-12-08 returned only South Africa's
+  under-3 rule); Gondwana's lodge pages say 50% for ages 6-13, its general terms 6-12 (the guide follows the terms);
+  NWR's half price applied to the per-person-sharing rate (writer's reading, kept); four unverifiable claims (the
+  climate sentence, OSRM distances, Dune 45 distance, the 360 km return to Windhoek).
