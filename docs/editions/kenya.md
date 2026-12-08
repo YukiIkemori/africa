@@ -429,3 +429,20 @@ Stage: **public** (all 15 languages). English `review.status` and registry `publ
   same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
 - Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
   decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
+
+## SIM/eSIM guide connectivity-kenya: English, translations and publication (2026-12-08)
+
+Stage: **public** (all 15 languages), with the five other countries' SIM guides in one PR. Model: AsiaVela's
+`connectivity-thailand`. The generator now shows the Stay22 "rooms for your first nights" box on connectivity guides
+(`FIRST_NIGHTS_RE`), as on entry, money and first-trip guides.
+
+- English: written by one Claude agent from operators' and regulators' pages read on 2026-12-08; independent fact and
+  photo check by another (fixes recorded in `review.notes`); one blind editorial score (7.5/10, 12 findings as the
+  contract); one editing pass; closed by checklist (PASS, every critical finding fixed). No re-score.
+- Translation: 14 languages by Claude (Sonnet) workers, one per language; full fidelity review of every string by
+  separate workers (Rwanda Starter Pack wording, the most common error, fixed everywhere); cross-language check of 17
+  misread sentences (Kilimanjaro airport vs mountain, safari operator vs mobile operator, scratch/recharge cards,
+  liveness check, recharge vouchers, ordinary residence, pay-as-you-go); acceptance sample seed 61847 (150 rows per
+  language over the six SIM guides): all 14 passed (0-4 rows, at most 1 serious); cs, hu, ro read through once more.
+- Rate line in the Rwanda sources keeps "1,478.695" in most languages (the checker refuses a grouped 3-digit decimal).
+- Open: kenya-trip-cost and money-kenya still price SIMs at about KES 1,000 for 5 GB from Paybill KE (a payments blog); Safaricom's own figures give KES 4,500 for two lines with 12 GB Jambo bundles. money-kenya says Safaricom does not say whether its airport counter can open M-Pesa; its M-Pesa page says a Safaricom Shop or Care Desk registers foreign passports. Fix both guides together at the next Kenya edit.
