@@ -69,6 +69,9 @@ comparison: the /africa/ hub and twelve month guides, city stay guides, multi-co
 The /africa/ hub and the January-June month guides went live in 15 languages on 2026-12-08 (`docs/editions/africa.md`;
 template `docs/month-guides-template.md`); July-December follow from a parallel thread.
 
+Family travel guides (2026-12-08): `family-<country>` for all six countries, in 15 languages, with Stay22 hotel
+boxes from each where-to-stay guide (`stay-picks.json`, `after` the rooms section) and a family-week budget.
+
 Still open: Search Console (domain + 15 prefixes), Bing and sitemap submission through dots.
 
 ## Launch day checklist (kept for reference)

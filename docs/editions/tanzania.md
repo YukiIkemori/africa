@@ -793,3 +793,14 @@ TravelHealthPro children, NASA Earth Observatory, National Geographic, TANAPA co
 Photos 1-4 opened (Kendwa, Serengeti vehicles, Changuu tortoise, Jozani colobus): real, location-correct, CC BY-SA.
 Stay22 entry passes `test_hotel_links`. Open items carried from the precheck: Kilimanjaro age rests on the 2020
 TANAPA brochure; Infrastructure Tax web page vs Act (`money-tanzania`).
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-tanzania` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-tanzania` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).

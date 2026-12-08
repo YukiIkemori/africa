@@ -387,3 +387,14 @@ Stage: **public** (all 15 languages), with the five other countries' SIM guides 
   language over the six SIM guides): all 14 passed (0-4 rows, at most 1 serious); cs, hu, ro read through once more.
 - Rate line in the Rwanda sources keeps "1,478.695" in most languages (the checker refuses a grouped 3-digit decimal).
 - Open: mauritius-trip-cost says Emtel's SIM is "sold at its airport counter"; Emtel's page says the counter hands over SIMs booked online. Fix at the next Mauritius edit.
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-mauritius` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-mauritius` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).

@@ -482,3 +482,14 @@ Spot-check: 11 claims the fix round added or changed, re-read on 8 December (RDB
 African Spice Safaris Kigali Serena and Mountain Gorilla View Lodge, Rwanda Car Rental, Visit Rwanda packages PDF and money
 page, kfh.rw, UK FCDO safety, Canada, Akagera FAQ PDF): 0 misses. The Ruzizi rate sheet could not be re-read (SSL name
 mismatch on curl, 503 on WebFetch). Photos: 5 opened, all location-correct. Stay22 entry `rwanda/family-rwanda` present.
+
+## Family guide: translated, reviewed and published (2026-12-08)
+
+`family-rwanda` is public in all 15 languages (stage **public**). Translation: 14 Sonnet agents (two per language,
+three countries each), `translation_batch.py` by stable IDs, stamped "Claude". Check: a separate agent per language
+read every string against the English, then a seeded 150-string sample (seed 20261208; 0 serious errors left in every
+language), then a cross-language pass over about 50 English sentences that were mistranslated in at least one
+language (canopy walkway, conservancy and reserve fee, airport transfer without a direction, "N and over" age bands,
+"before taxes/flights" as excluding, per person sharing, midday vs dinner, the return-flight ticket). Overlays marked
+reviewed, then published with `translation_check.py --mark`; the English and the registry row are `published`;
+`first-trip-rwanda` lists the family guide in `related`. Reports: `.work/check/<lang>/report.md` (not committed).
