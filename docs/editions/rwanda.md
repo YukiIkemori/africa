@@ -418,3 +418,33 @@ day three's game drive, the driver's USD 40 allowance, one plan for the memorial
 hospitals and 112/912, the plastic-bag ban, Umuganda, the day-four timing and the canopy-walkway gap. Open: the Ellen
 DeGeneres Campus (gorillafund.org 403) and a school-holiday line (no source). About 2,710 words without tables. Claims
 re-verified (57 new verdicts; `claims.py check rwanda` passes). Not marked reviewed: a separate checker closes the list.
+
+### English review closed (family guide, 2026-12-08)
+
+A Claude subagent that did not write, precheck or fix `family-rwanda` checked the 14-item contract against the current
+guide. Stage: `english-reviewed` (`review.status` and the registry row `reviewed`; not built until all 15 languages are
+reviewed).
+
+| # | Finding | Result |
+| --- | --- | --- |
+| 1 | Whole-week family budget (booking-critical) | fixed (USD 10,850 / 11,980; arithmetic re-added, correct) |
+| 2 | Low-season discount conditions and buying order (booking-critical) | fixed |
+| 3 | Yellow-fever transit rule (booking-critical) | fixed |
+| 4 | Family of four at Kinigi; Ruzizi under-5 and family tent (booking-critical) | fixed; Ruzizi under-6 closed with note (sheet lists none, guide says ask) |
+| 5 | Day three's game drive provider and price (booking-critical) | fixed |
+| 6 | Driver-guide cost plus allowance (booking-critical) | fixed |
+| 7 | Memorial plan with younger children | fixed |
+| 8 | Under-12 options at Kinigi | fixed (Fossey campus was optional; gorillafund.org 403) |
+| 9 | Hospitals, emergency numbers, evacuation cover | fixed |
+| 10 | Plastic-bag ban | fixed |
+| 11 | Umuganda for drives | fixed |
+| 12 | Day-four timing | fixed |
+| 13 | Canopy walkway gap sentence | fixed |
+| 14 | Rains and school holidays | open in part: rains added; school-holiday line not added (no source) |
+
+Booking-critical 6 of 6 closed; other 7 of 8 fixed (88%). Pass.
+
+Spot-check: 11 claims the fix round added or changed, re-read on 8 December (RDB low-season discount and nature walk,
+African Spice Safaris Kigali Serena and Mountain Gorilla View Lodge, Rwanda Car Rental, Visit Rwanda packages PDF and money
+page, kfh.rw, UK FCDO safety, Canada, Akagera FAQ PDF): 0 misses. The Ruzizi rate sheet could not be re-read (SSL name
+mismatch on curl, 503 on WebFetch). Photos: 5 opened, all location-correct. Stay22 entry `rwanda/family-rwanda` present.
