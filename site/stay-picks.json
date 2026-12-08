@@ -288,5 +288,14 @@
       "Etosha: NWR camps inside the park"
     ],
     "after": 4
+  },
+  "tanzania/family-tanzania": {
+    "guide": "where-to-stay-tanzania",
+    "bases": [
+      "Arusha town",
+      "Karatu",
+      "Central Serengeti (Seronera area)"
+    ],
+    "after": 5
   }
 }

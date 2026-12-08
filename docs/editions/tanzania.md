@@ -660,3 +660,101 @@ Stage: **public** (all 15 languages). English `review.status` and registry `publ
   same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
 - Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
   decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
+
+## Family guide (2026-12-08)
+
+Yuki's request (8 December 2026): one family-travel guide per country, written, checked, translated and published.
+Stage: **english-drafted**. Branch `family-tanzania` (local worktree, from origin/main).
+
+- `content/tanzania/en/family-tanzania.json` (kind `planning`, "Tanzania with children"), registry row `drafted`,
+  `review.status` `drafted`, no `factCheckedOn`. About 2,670 words of reader text (8 sections, 6 FAQs), 40 sources,
+  4 new Commons photos (Kendwa beach, Serengeti safari vehicles, Changuu giant tortoise, Jozani red colobus).
+- Covers: e-visa and consent letter per child, NIC/ZIC child insurance, malaria tablets by weight and yellow fever,
+  sun and water, age limits (game drives, Nasikia camps, balloon 6+, Kilimanjaro under 12 not above 3,000 m, chimps 15+,
+  The Z Hotel 16+), TANAPA and NCA child fees (TZS first with approx USD at TZS 2,681), long drives, car seats and the
+  Arusha-Seronera flight, family rooms in Arusha, Karatu and the Serengeti, Zanzibar tides and child prices, a family
+  week, an under-sixes week and two weeks with the beach.
+- Stay22: `site/stay-picks.json` entry `tanzania/family-tanzania` -> `where-to-stay-tanzania`, bases Arusha town,
+  Karatu, Nungwi and Kendwa, `after` 5 (rooms section); `_note` extended by one sentence.
+- Open items for the precheck: Kilimanjaro minimum age rests on TANAPA's 2020 brochure (no current page); Zanzibar
+  Infrastructure Tax rates differ between the ZRA web page (USD 1-5) and the consolidated Act PDF (USD 2/4/5/10), which
+  affects money-tanzania; reused sources keep their earlier checkedOn dates; no blind editor score was run by the writer
+  (no worker available in this session); see the guide's `review.notes`.
+
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** (family guide only). Branch `family-tanzania` (local worktree), checker: Claude, not the writer.
+Guide `family-tanzania` stays `drafted`, no `factCheckedOn`.
+
+- Claims ledger `docs/precheck/tanzania/english-claims.json`: 108 claims for this guide — ok 58, fixed 18, softened 5,
+  removed 6, unverifiable 0, general 21 (27%; 11 are titles, FAQ questions and intro lines). `claims.py check` passes.
+  Pages saved under `.work/precheck/tanzania/pages/` (not committed); every ok quote matched against the saved text.
+  `verify 40 1208`: the family CHECK lines (Immigration PDF, Nasikia PDF, Flightlink PDF behind its page, OSM directions)
+  were opened by hand: PDFs via pdftotext, OSM via the OSRM engine (306 km / 6.8 h; 56 km / 1.0 h). No miss found.
+- Fixes by kind. Wrong fact: malaria "every night below 1,800 m" / "parks below 1,800 m" (crater rim is higher);
+  mefloquine "from 5 kg" (above 5 kg); Kati Kati "one family tent among its ten" (ten plus one; closed in April); Zuri
+  kids' activities "from its water-sports centre"; Safari Blue "snorkelling gear" (page says everything but the Fumba
+  transfer); season "mid-March" (FCDO: end of March to May, and October to mid-December). Missing source: yellow fever
+  10-day validity (WHO), Kendwa/east-coast tides (Kendwa.com, Frommer's), Changuu crossing (Easy Travel), Mnemba fee
+  inclusion (Spanish Dancer Divers), visa for minors and first-entry insurer (Auswärtiges Amt), clinics not accepting
+  the state cover (France Diplomatie). Condition: tariff validity dates added (adult entrance 16 May 2026-14 March 2027,
+  child to 30 June 2027). Cut as unsourced: Tarangire gate 258 km, pop-up roof, "family room cheaper than two doubles",
+  "staff walk you to the tent" (now Canada's "do not walk around at night"). Length: intro, vehicle paragraph, rooms
+  lead, infrastructure-tax paragraph and duplicate insurance FAQ trimmed (about 2,500 words of reader text).
+- Stay22: `site/stay-picks.json` `tanzania/family-tanzania` bases now Arusha town, Karatu and Central Serengeti
+  (Seronera area), `after` 5 (rooms section). "Nungwi and Kendwa" was dropped because its picks include The Z Hotel,
+  which takes no children under 16; the box would have offered it and linked its body mention as a family hotel.
+  All three Central Serengeti picks take children (Kati Kati family tent; Osupuko babysitting; Dunia above age 5).
+- Hard-to-translate sentences rewritten: the yellow fever sentence split in two ("valid from 10 days after the vaccine.
+  A family flying from Kenya to Tanzania therefore vaccinates..."); "The camp closes in April and has only one family
+  tent, so book it before anything else."
+- Open for the reviewer/Yuki: (1) Kilimanjaro minimum age rests on TANAPA's 2020 general brochure ("Children under the
+  age of 12 years are not allowed above 3000 amsl"); no current TANAPA/KINAPA page states an age, operators often say
+  10, and `kilimanjaro` states only Altezza's 12-70 — decide whether `kilimanjaro` should carry the brochure rule too.
+  (2) Zanzibar Infrastructure Tax: ZRA web page USD 1-5 vs the consolidated Act USD 2/4/5/10 — affects `money-tanzania`
+  (not edited). (3) Approx USD amounts use the BoT rate of 1 December (TZS 2,681), as the other guides. (4) Flightlink
+  safari fare sheet and the WHO page are script-rendered: quotes come from the PDF behind the page and from WebFetch.
+
+### Review fix round (family guide, 2026-12-08)
+
+Editor: Claude (reviewer's editing pass, section 2b; not the writer or the prechecker), one round plus a re-read of the touched items.
+Contract: the blind score (7/10) and its 15 findings in `.work/family-scores/tanzania-findings.md`; per-item results in
+`.work/family-scores/tanzania-fixes.md`. All 9 booking-critical items are fixed (item 9, the Stay22 base, by the precheck), and all 6 other items are fixed.
+Changes: the answer box now gives nights by base, what to book first and two key prices. A new section, "What a family week costs", prices the week for two adults and two children aged 6 to 12 on the 7-day route in February 2027: about USD 8,800 on the ground (USD 2,200 each) and about USD 12,040 with London flights (arithmetic in `review.notes`).
+Also new: the health form; the Irish visa fee and the visa on arrival, as in entry-tanzania; and the Serengeti adult concession. The child concession is now scoped to all four parks, as the tariff data lists it. The Seronera fares to 28 February 2027 come before the March 2027 fares, and the Zanzibar flight now uses one-way fares.
+Further: tsetse flies, game-drive ages from the safari-tanzania operators, the crater timing from Karatu, Materuni priced from Altezza's page, the Infrastructure Tax amount and a when-to-go paragraph.
+Zuri, Kendwa Rocks and Baobab are no longer named in the body, because they sit outside the Stay22 entry's bases. Reader text is about 2,700 words.
+`claims.py check` passes. The guide stays `drafted`, with no `factCheckedOn`, for the separate checker.
+Assumption for the checker: Kati Kati prices family rooms "according to the room configuration". The budget uses a double tent plus a children's tent at its own-room child rate (25% off).
+
+### English review closed (family guide, 2026-12-08)
+
+Checker: Claude (independent; not the writer, the prechecker or the fixer). Closed by checklist against the 15 findings
+of `.work/family-scores/tanzania-findings.md`, each re-read in the current guide. Stage: `english-reviewed`
+(`review.status` and the registry row `reviewed`; not published, the guide stays unbuilt until all 15 languages are reviewed).
+
+| # | Kind | Finding | Result |
+|---|---|---|---|
+| 1 | booking-critical | Answer box: nights by base, book first | fixed |
+| 2 | booking-critical | Family budget | fixed (USD 8,800 on the ground; arithmetic re-added: 8,000 + 800 buffer; 12,040 with flights) |
+| 3 | booking-critical | Health form | fixed |
+| 4 | booking-critical | Visa fee exceptions (US, Irish; on arrival) | fixed |
+| 5 | booking-critical | Serengeti concession, child scope | fixed (TANAPA API re-read: child NR row in all four parks) |
+| 6 | booking-critical | One-way Zanzibar fare | fixed |
+| 7 | booking-critical | Seronera flight before March 2027 | fixed |
+| 8 | booking-critical | Zanzibar family hotel over the holidays | fixed |
+| 9 | booking-critical | Stay box offered The Z Hotel | fixed (bases Arusha town, Karatu, Central Serengeti) |
+| 10 | other | Game-drive ages | fixed |
+| 11 | other | When to go with children | fixed |
+| 12 | other | Tsetse flies | fixed |
+| 13 | other | Crater not a half-day drive | fixed |
+| 14 | other | Altezza and Materuni | fixed |
+| 15 | other | Voice and length | fixed (about 2,700 words, slightly above the 2,500 target; accepted) |
+
+Result: booking-critical 9 of 9 fixed, other 6 of 6 fixed, none open: **pass**.
+Spot-check: 10 random claims added or changed in the fix round, each source opened today (Flightlink 2027-28 sheet,
+ZRA Infrastructure Tax, SafariBookings t120772, African Spice Safaris Kati Kati, Auswärtiges Amt, Kayak LON-JRO,
+TravelHealthPro children, NASA Earth Observatory, National Geographic, TANAPA concession API): 0 misses.
+Photos 1-4 opened (Kendwa, Serengeti vehicles, Changuu tortoise, Jozani colobus): real, location-correct, CC BY-SA.
+Stay22 entry passes `test_hotel_links`. Open items carried from the precheck: Kilimanjaro age rests on the 2020
+TANAPA brochure; Infrastructure Tax web page vs Act (`money-tanzania`).
