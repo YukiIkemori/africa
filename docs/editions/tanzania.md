@@ -726,3 +726,35 @@ Further: tsetse flies, game-drive ages from the safari-tanzania operators, the c
 Zuri, Kendwa Rocks and Baobab are no longer named in the body, because they sit outside the Stay22 entry's bases. Reader text is about 2,700 words.
 `claims.py check` passes. The guide stays `drafted`, with no `factCheckedOn`, for the separate checker.
 Assumption for the checker: Kati Kati prices family rooms "according to the room configuration". The budget uses a double tent plus a children's tent at its own-room child rate (25% off).
+
+### English review closed (family guide, 2026-12-08)
+
+Checker: Claude (independent; not the writer, the prechecker or the fixer). Closed by checklist against the 15 findings
+of `.work/family-scores/tanzania-findings.md`, each re-read in the current guide. Stage: `english-reviewed`
+(`review.status` and the registry row `reviewed`; not published, the guide stays unbuilt until all 15 languages are reviewed).
+
+| # | Kind | Finding | Result |
+|---|---|---|---|
+| 1 | booking-critical | Answer box: nights by base, book first | fixed |
+| 2 | booking-critical | Family budget | fixed (USD 8,800 on the ground; arithmetic re-added: 8,000 + 800 buffer; 12,040 with flights) |
+| 3 | booking-critical | Health form | fixed |
+| 4 | booking-critical | Visa fee exceptions (US, Irish; on arrival) | fixed |
+| 5 | booking-critical | Serengeti concession, child scope | fixed (TANAPA API re-read: child NR row in all four parks) |
+| 6 | booking-critical | One-way Zanzibar fare | fixed |
+| 7 | booking-critical | Seronera flight before March 2027 | fixed |
+| 8 | booking-critical | Zanzibar family hotel over the holidays | fixed |
+| 9 | booking-critical | Stay box offered The Z Hotel | fixed (bases Arusha town, Karatu, Central Serengeti) |
+| 10 | other | Game-drive ages | fixed |
+| 11 | other | When to go with children | fixed |
+| 12 | other | Tsetse flies | fixed |
+| 13 | other | Crater not a half-day drive | fixed |
+| 14 | other | Altezza and Materuni | fixed |
+| 15 | other | Voice and length | fixed (about 2,700 words, slightly above the 2,500 target; accepted) |
+
+Result: booking-critical 9 of 9 fixed, other 6 of 6 fixed, none open: **pass**.
+Spot-check: 10 random claims added or changed in the fix round, each source opened today (Flightlink 2027-28 sheet,
+ZRA Infrastructure Tax, SafariBookings t120772, African Spice Safaris Kati Kati, Auswärtiges Amt, Kayak LON-JRO,
+TravelHealthPro children, NASA Earth Observatory, National Geographic, TANAPA concession API): 0 misses.
+Photos 1-4 opened (Kendwa, Serengeti vehicles, Changuu tortoise, Jozani colobus): real, location-correct, CC BY-SA.
+Stay22 entry passes `test_hotel_links`. Open items carried from the precheck: Kilimanjaro age rests on the 2020
+TANAPA brochure; Infrastructure Tax web page vs Act (`money-tanzania`).
