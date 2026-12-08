@@ -5,7 +5,7 @@
  "name": "eSIM, SIM and Wi-Fi in Rwanda",
  "title": "eSIM, SIM and Wi-Fi in Rwanda: MTN bundles, passport rules, coverage",
  "description": "How to get online in Rwanda: MTN's free SIM and data bundles in francs, passport registration, the RWF 500 eSIM, Kigali service centres, MoMo and coverage.",
- "intro": "Rwanda is a small, well-connected country, and a month of local data costs a few dollars. MTN is the main network and Airtel the second. The catch is where you buy: a SIM is registered to your passport in person, at an operator's own shop, and there is no operator counter listed at Kigali International Airport. This guide gives MTN's bundle prices, the registration rules, the eSIM option, where to go in Kigali and what to expect in the parks.",
+ "intro": "Rwanda is a small, well-connected country, and a month of local data costs a few dollars. MTN is the main network and Airtel the second. The catch is where you buy: a SIM is registered to your passport in person, at an operator's own shop, and the shop MTN lists at Kigali International Airport comes with no opening hours. This guide gives MTN's bundle prices, the registration rules, the eSIM option, where to go in Kigali and what to expect in the parks.",
  "answer": "Buy an **MTN** SIM in Kigali on your first day. The card is free, you register it with your passport at an MTN Service Centre or Connect Shop, and **7 GB valid for 30 days costs RWF 5,000** (about USD 3.40); for a heavier week, **25 GB for 7 days costs RWF 3,000**. A new SIM also gets MTN's Starter Pack: RWF 200 buys 1 GB, 300 minutes to other networks and unlimited MTN calls for 48 hours. MTN's eSIM costs RWF 500 and is issued only at a service centre, with your passport. The same SIM carries MoMo, the mobile money that many payments in Rwanda run on.",
  "duration": "Buy and register the SIM in Kigali on the first day",
  "base": "Kigali, where MTN's service centres are; bring your passport and an unlocked phone",
@@ -57,8 +57,8 @@
    "title": "Where to buy: Kigali, not the airport",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "Neither MTN's store locator nor the Rwanda Airports Company lists a phone-network counter at Kigali International Airport, so plan the SIM as the first errand in town. The [first-trip guide](rwanda/first-trip-rwanda) puts it alongside cash and the ride from the airport; arrange the airport pickup before you fly, so you need no phone signal on landing.",
-    "MTN sells new SIMs at its Service Centres, its Connect Shops and some MTN kiosks. Its store locator lists, among others, Kimironko, Nyabugogo, Gisozi, Nyarutarama, CHIC, KCM, Kabuga and Nyamirambo in Kigali, and service centres in Karongi and Gicumbi.",
+    "MTN's store locator lists an Airport Connect Shop in Kigali, but gives no address and no opening hours for it, and the Rwanda Airports Company's pages on airport shops and services name no phone-network counter. If it is open when you land, it saves a trip; otherwise make the SIM the first errand in town. The [first-trip guide](rwanda/first-trip-rwanda) puts it alongside cash and the ride from the airport; arrange the airport pickup before you fly, so you need no phone signal on landing.",
+    "MTN sells new SIMs at its Service Centres, its Connect Shops and some MTN kiosks. Its store locator lists close to 100 shops. In Kigali they include Kimironko, Nyabugogo, Gisozi, Nyarutarama, CHIC, KCM, Kabuga and Nyamirambo; near the parks there are Service Centres in Musanze, Rubavu and Rusizi, and Connect Shops in Kinigi, at the edge of Volcanoes National Park, and in Kayonza, on the road to Akagera.",
     "| MTN shop, Kigali | Monday to Friday | Saturday | Sunday and public holidays |\n| --- | --- | --- | --- |\n| Nyabugogo, Nyarutarama, CHIC | 08:00–21:00 | 09:00–15:00 | Nyabugogo and CHIC 09:00–15:00; Nyarutarama closed |\n| Kimironko | 08:00–19:00 | 09:00–15:00 | 09:00–15:00 |\n| Gisozi, KCM | 08:00–19:00 | 09:00–15:00 | Closed |",
     "Allow time at the counter: the staff register the SIM to your passport before it works. Before you leave, make a test call, open a web page and buy your first bundle, and keep the SIM's paper holder with your number on it."
    ]
@@ -76,7 +76,7 @@
    "title": "Coverage in the parks, 5G and Wi-Fi",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "Rwanda's mobile network covers almost the entire country, with high-speed 4G in the major cities. MTN's first 5G sites are at the Kigali Convention Centre, KABC and Kigali Heights; any 5G phone connects there on the ordinary bundles, with no special SIM.",
+    "Rwanda's mobile network covers almost the entire country, with high-speed 4G in the major cities. MTN's first 5G sites are at the Kigali Convention Centre, KABC and Kigali Heights; a 5G phone that MTN supports (its list includes iPhones from the iPhone 12 and the Samsung S22) connects there on the ordinary bundles, with no special SIM.",
     "No park publishes a coverage map of its trails. Before the gorilla trek in [Volcanoes National Park](rwanda/volcanoes-national-park), the forest walks of [Nyungwe](rwanda/nyungwe) or the long drive north through Akagera, download offline maps and save your lodge's and your driver-guide's numbers on the phone itself.",
     "Wi-Fi is available in higher-end hotels and lodges, and most towns have internet cafés. At Kigali International Airport, the Pearl and RwandAir's Dream Lounge offer Wi-Fi to lounge guests, 24 hours a day. Use mobile data rather than an open hotspot for banking and MoMo."
    ]
@@ -97,7 +97,7 @@
   },
   {
    "q": "Can I buy a SIM card at Kigali airport?",
-   "a": "Neither MTN nor the Rwanda Airports Company lists an operator counter at Kigali International Airport. Buy the SIM at an MTN Service Centre or Connect Shop in Kigali; several open until 21:00 on weekdays, and Kimironko, Nyabugogo and CHIC also open on Sundays."
+   "a": "MTN's store locator lists an Airport Connect Shop in Kigali but gives no opening hours for it, so do not count on it. Buy the SIM at an MTN Service Centre or Connect Shop in Kigali; several open until 21:00 on weekdays, and Kimironko, Nyabugogo and CHIC also open on Sundays."
   },
   {
    "q": "Can a visitor get an MTN Rwanda eSIM?",
@@ -161,13 +161,37 @@
   {
    "label": "MTN Rwanda · 5G FAQ",
    "url": "https://www.mtn.co.rw/helppersonal/mtn-rwanda-5g-announcement-frequently-asked-questions-faqs/",
-   "supports": "5G available at KCC, KABC and Kigali Heights; any MTN customer with a 5G-compatible phone in coverage can connect; no new SIM or plan needed, regular data bundles used.",
+   "supports": "5G available at KCC, KABC and Kigali Heights; any MTN customer with a 5G-compatible phone in coverage can connect; supported devices currently include TECNO, itel and Infinix phones from 2022, iPhones from the iPhone 12 and the Samsung S22; no new SIM or plan needed, regular data bundles used.",
    "checkedOn": "2026-12-08"
   },
   {
    "label": "MTN Rwanda · Store locator",
    "url": "https://www.mtn.co.rw/stores/",
-   "supports": "MTN shops including Kabuga SC, Nyamirambo SC, Kimironko, Nyabugogo, Gisozi, Nyarutarama, KCM SC and CHIC in Kigali, and service centres in Karongi and Gicumbi; Nyabugogo, Nyarutarama and CHIC Monday-Friday 08:00-21:00, Kimironko, Gisozi and KCM 08:00-19:00; Saturday 09:00-15:00; Sundays and public holidays open 09:00-15:00 at Kimironko, Nyabugogo and CHIC, closed at Gisozi, Nyarutarama and KCM. No airport shop listed.",
+   "supports": "Store locator, ten pages (98 entries); first page: Kabuga SC, Nyamirambo SC, Kimironko, Nyabugogo, Gisozi, Nyarutarama, KCM SC and CHIC in Kigali, service centres in Karongi and Gicumbi; Nyabugogo, Nyarutarama and CHIC Monday-Friday 08:00-21:00, Kimironko, Gisozi and KCM 08:00-19:00; Saturday 09:00-15:00; Sundays and public holidays open 09:00-15:00 at Kimironko, Nyabugogo and CHIC, closed at Gisozi, Nyarutarama and KCM.",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTN Rwanda · Store locator, page 4",
+   "url": "https://www.mtn.co.rw/stores/page/4/",
+   "supports": "Kinigi Connect Shop and Musanze Town Connect Shop (North - Musanze).",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTN Rwanda · Store locator, page 5",
+   "url": "https://www.mtn.co.rw/stores/page/5/",
+   "supports": "Airport Connect Shop, Kigali City - Kigali, with opening hours shown as 00:00 - 00:00 and no address.",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTN Rwanda · Store locator, page 7",
+   "url": "https://www.mtn.co.rw/stores/page/7/",
+   "supports": "Musanze Service center (North - Musanze), Rubavu Town Service center (West - Gisenyi) and Kayonza Connect Shop (East - Kayonza).",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "MTN Rwanda · Store locator, page 8",
+   "url": "https://www.mtn.co.rw/stores/page/8/",
+   "supports": "Rusizi Service center (West - Rusizi).",
    "checkedOn": "2026-12-08"
   },
   {
@@ -201,9 +225,9 @@
    "checkedOn": "2026-12-08"
   },
   {
-   "label": "Rwanda Airports Company · Stores and duty-free shops",
-   "url": "https://www.rac.co.rw/stores-and-duty-free-shops",
-   "supports": "Airport shops and services listed; no mobile-network counter among them.",
+   "label": "Rwanda Airports Company · Bars, restaurants and duty free",
+   "url": "https://www.rac.co.rw/bars-and-restaurants",
+   "supports": "Kigali International Airport's listed shops and outlets: duty-free stores and Bourbon Coffee; no phone-network counter named.",
    "checkedOn": "2026-12-08"
   },
   {
@@ -226,12 +250,13 @@
    "Blocked, not bypassed: airtel.co.rw serves an Incapsula script wall to automated clients, so no Airtel price, eSIM or shop is given; Airtel appears only as the second network (Visit Rwanda) and through the shared toll-free 100 (RURA notice).",
    "Not found on an official page: an operator counter at Kigali International (MTN store locator and RAC shop list name none; the guide says so in one sentence); per-park coverage (no park page found; offline-maps advice only); the current per-person SIM limit for passport holders (2019 press reports say one per network for visitors, but RURA's 2023 draft regulation URL returns 404 and no final text was found, so the guide only repeats MTN's statement that the regulation caps SIMs and eSIM profiles).",
    "To check at review: the network scope of the 1,000 minutes in MTN's RWF 2,000 weekly combo (not stated, so the guide gives no scope); the store locator read through readpage may be a partial list (it lists ten shops, none outside Kigali except Karongi and Gicumbi), and shop types per shop (Service Centre vs Connect Shop) are only explicit for the 'SC' names, so the eSIM sentence says 'an MTN Service Centre' without naming one; RAC's lounge Wi-Fi line comes from a home-page blurb.",
-   "Not set: review.factCheckedOn (so article_check reports 'published without review.factCheckedOn', expected at the drafted stage). edition_lint 'missing spaces' warnings flag MoMo and RwandAir, official names, kept."
+   "Not set: review.factCheckedOn (so article_check reports 'published without review.factCheckedOn', expected at the drafted stage). edition_lint 'missing spaces' warnings flag MoMo and RwandAir, official names, kept.",
+   "2026-12-08 independent fact and photo check: reopened all 15 cited pages (MTN bundles, voice packs, Starter Pack, eSIM, 4G, 5G, MyMTN, MoMo, all ten pages of the store locator, RURA notice rendered as an image, Visit Rwanda, RAC, Auswärtiges Amt, BNR rate); prices, codes, hours, registration rules and the USD conversions match. Fixed: the store locator's page 5 lists an Airport Connect Shop in Kigali (no hours, no address), so intro, 'Where to buy' and FAQ no longer say no airport shop is listed; the RAC 'stores' URL actually shows airport transport, replaced by its bars-and-restaurants page; the locator has 98 entries, so the shop paragraph now names the Service Centres in Musanze, Rubavu and Rusizi and the Connect Shops at Kinigi and Kayonza; 5G now says MTN-supported phones (its list) rather than any 5G phone. Photos: connectivity-rwanda-2 (airport sign through a car window, tilted, frame and reflection, second airport shot) replaced by -6 (MTN-yellow wall at Kimironko Market, Hanay, CC BY-SA 3.0); ledger entry -2 left unused. Not verifiable: whether the airport shop is open or sells SIMs; Airtel (Incapsula wall, not bypassed); per-park coverage; the per-visitor SIM limit; scope of the 1,000 minutes in the RWF 2,000 weekly bundle."
   ]
  },
  "photos": [
   "connectivity-rwanda-1",
-  "connectivity-rwanda-2",
+  "connectivity-rwanda-6",
   "connectivity-rwanda-3",
   "connectivity-rwanda-4",
   "connectivity-rwanda-5"

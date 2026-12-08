@@ -45,7 +45,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "South African law requires every active SIM to be registered to its owner. The law is the Regulation of Interception of Communications and Provision of Communication-Related Information Act, known as **RICA**. Registration is free. You need proof of identity, for a visitor a passport that has not expired, and proof of address, a document showing your name and where you live.",
-    "A visitor has no South African utility bill, so bring the confirmation from your hotel, guesthouse or lodge with your name and its address, on paper or on your phone. South African Tourism tells visitors to bring a letter from the place they are staying as evidence of accommodation, and to register at a customer care centre in person; it can take up to 24 hours before the number works.",
+    "A visitor has no South African utility bill, so bring the confirmation from your hotel, guesthouse or lodge with your name and its address, on paper or on your phone. South African Tourism tells visitors to bring a letter from the place they are staying as evidence of accommodation, and to register at a customer care centre in person.",
     "At a Vodacom airport store the staff register the SIM for you before the bundle is activated. Ask them to switch the phone on, send a test SMS and open a web page before you leave the counter, and keep the SIM's card holder with its number until you fly home."
    ]
   },
@@ -54,7 +54,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "Vodacom sells its Travel Bundles at Vodacom airport stores and participating retailers. At O.R. Tambo in Johannesburg, the international terminal has several mobile phone shops and service providers, and a Vodacom Superstore sits on the shopping level of the domestic terminal. Buying at the airport saves a trip to a mall later and gets you online for the first drive.",
-    "A **Vodacom eSIM** is sold at Vodacom stores: you get a QR code on the till slip and scan it in your phone's settings. Every Vodacom eSIM must be activated in South Africa, so it cannot be installed before you fly; a phone that supports eSIM saves only the swap of the plastic card.",
+    "A **Vodacom eSIM** is sold at Vodacom stores: you get a QR code on the till slip and scan it in your phone's settings. Every Vodacom eSIM must be activated in South Africa, so it cannot be activated before you fly; a phone that supports eSIM saves only the swap of the plastic card.",
     "To add data, buy a once-off bundle with airtime by dialling **\\*135#** and following the Buy menu, in the VodaPay app or in a shop. Once-off bundles do not work when roaming, so they do not follow you across a border."
    ]
   },
@@ -72,7 +72,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "Reception is generally good in the major towns and cities and intermittent in rural areas, which include long stretches of a self-drive route and the game roads of the national parks. Download offline maps for the whole route, save your lodge's address and phone number, and tell someone your plan before driving into [Kruger](south-africa/kruger-national-park) or another remote park.",
-    "Power cuts, including the scheduled national cuts known as load-shedding, still happen. They can knock out mobile networks and Wi-Fi, and longer cuts have slowed internet connections. Carry a charged power bank with spare cables, check Eskom's website or a load-shedding app for planned cuts, and ask your accommodation how it handles them.",
+    "Power cuts, including the scheduled national cuts known as load-shedding, are much rarer than they were but can still happen. They can knock out mobile networks and Wi-Fi, and longer cuts have slowed internet connections. Carry a charged power bank with spare cables, check Eskom's website or a load-shedding app for planned cuts, and ask your accommodation how it handles them.",
     "Wi-Fi at your accommodation goes down with the power unless the building has back-up. Ask staff for the correct network name, use a secure network you know for banking, and keep mobile data for payments when you are unsure who runs a public hotspot. The [transport guide for South Africa](south-africa/transport-south-africa) covers the driving distances where a signal matters most."
    ]
   },
@@ -137,7 +137,8 @@
    "Coverage: no SANParks page (sanparks.org returns 403). 'Intermittent in rural areas' is Canada's wording; applying it to Kruger's game roads is an editorial reading, not a park statement. No Garden Route-specific coverage claim is made. Load-shedding effects from FCDO and Canada.",
    "Not used: an airport Wi-Fi claim (ACSA's Wi-Fi link gave no page text); mobile money (not used by visitors in South Africa); Cell C's Travel eSIM (an outbound roaming product for South Africans abroad).",
    "Cost for two is arithmetic on Vodacom's listed prices (2 x 299 = 598; 2 x 449 = 898; 2 x 699 = 1,398; 699 + 299 = 998), matching the ZAR 598 SIM line in south-africa-trip-cost and the itineraries.",
-   "Finish gate 2026-12-08: article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review). edition_lint: one warning, 'VodaPay' in sources[0].supports, which is Vodacom's official app name and is kept. edition_lint --urls: no failing URL for this guide."
+   "Finish gate 2026-12-08: article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review). edition_lint: one warning, 'VodaPay' in sources[0].supports, which is Vodacom's official app name and is kept. edition_lint --urls: no failing URL for this guide.",
+   "2026-12-08 independent fact and photo check: reopened all 7 sources (Vodacom Travel SIM terms: all three bundle prices, data, minutes, airtime, SMS, 30-day validity, 23:59 expiry, *135#, VodaPay, roaming exclusion, non-transferable; Vodacom eSIM page; ACSA O.R. Tambo shops; Cell C RICA FAQ; South African Tourism 2018 trade page; FCDO; Canada) and checked prices against money-south-africa, south-africa-trip-cost, first-trip-south-africa and the itineraries (consistent). Fixed: dropped the 24-hour activation wait (only on the 2018 trade page); eSIM 'cannot be installed' -> 'cannot be activated' before you fly (Vodacom wording); load-shedding 'still happens' -> 'much rarer than they were but can still happen' (FCDO). Photos: 5 viewed, licences of 5 confirmed on Commons; captions of -4 and -5 now say 'photographed in May 2018'. Not verifiable: Vodacom, MTN, Telkom and gov.za RICA pages give no readable text or 404; no current official page for RICA visitor documents beyond Cell C; SANParks (403) for Kruger coverage; whether Vodacom's CPT stores still trade at the 2018 spots."
   ]
  },
  "sources": [

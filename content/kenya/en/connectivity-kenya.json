@@ -46,7 +46,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "Every Kenyan line is registered to its user. Safaricom registers new SIM cards at its shops and outlets against a National ID or a passport, and an eSIM in Kenya against your original ID or passport at a Safaricom shop. Airtel's eSIM is set up at an Airtel shop with your original ID.",
-    "Take the passport itself. Safaricom does not accept photocopies or photos of ID, nobody can register a line on your behalf, and the name on the registration must match your passport exactly. You must be 18 or older to register for M-Pesa.",
+    "Take the passport itself. For M-Pesa, Safaricom accepts no photocopies or photos of ID, nobody can register on your behalf, the name on your SIM registration must match your passport exactly, and you must be 18 or older.",
     "Before you leave the counter, check that the line works: make a call, send a message and open a web page. Keep the SIM holder or the eSIM confirmation with your number until you fly home."
    ]
   },
@@ -88,7 +88,7 @@
  "faqs": [
   {
    "q": "Do I need a passport to buy a SIM card in Kenya?",
-   "a": "Yes. Every line is registered to its user, and visitors register with their original passport at a Safaricom or Airtel shop. Photocopies and photos of the passport are not accepted, and the name on the registration must match the passport exactly."
+   "a": "Yes. Every line is registered to its user: Safaricom registers new lines against a National ID or a passport, and asks for the original document for an eSIM; Airtel sets up its eSIM at a shop against your original ID. To open M-Pesa, photocopies and photos of the passport are not accepted, and the name on your SIM registration must match the passport exactly."
   },
   {
    "q": "How much is a Safaricom tourist SIM?",
@@ -137,7 +137,8 @@
    "Airtel Smarta 1000 row read from the table as 22 GB, 300 all-net minutes, 700 on-net minutes, 1,000 SMS; the Smarta 1500 row has a missing cell, so it is not quoted. Jambo international-minute country list paraphrased as 'about 50 countries'; the page lists 54 named destinations plus 'any other eligible destinations'.",
    "Finish gate: article_check reports 'published without review.factCheckedOn' because factCheckedOn is left for the fact-check, as the brief asks. edition_lint warns on 'WhatsApp' in two supports lines (possible missing space): it is the product's own name.",
    "edition_lint --urls: the Safaricom pages answer 403 (CloudFront bot protection), krc.co.ke 406 and travel.gc.ca 000 to the lint's automated check; every one of them was read in full with tools/readpage.py on 2026-12-08. Airtel Kenya and ca.go.ke answered 2xx.",
-   "Not set: review.factCheckedOn (left for the fact-check)."
+   "Not set: review.factCheckedOn (left for the fact-check).",
+   "2026-12-08 independent fact and photo check: reopened all 11 sources (Safaricom Jambo FAQs and Emerald Jambo FAQs, eSIM FAQ, new-customer page, Register for M-PESA, retail-shops list; Airtel Amazing, Smarta and eSIM pages incl. T&Cs; CA Q4 2025/26 PDF; KRC Madaraka Express FAQ; travel.gc.ca). Every price, bundle, short code, JKIA shop hour, market share, roaming rule and emergency number matches. Fixed: the no-photocopies, no-proxy and exact-name rules were presented as SIM-registration rules, but Safaricom states them for M-Pesa registration (sections[2].paragraphs[1] and faqs[0] reworded; faqs[0] no longer implies Airtel takes a foreign passport for a SIM). Not verifiable: Jambo validity (neither Jambo FAQ gives it), physical SIM price, Airtel's foreign-passport SIM rule (customer-registration page is a script shell), the 2015/2025 SIM-registration regulations (kenyalaw bot challenge), park coverage. Photos: connectivity-kenya-2 (night shot, face cut in the foreground) dropped from the article and replaced by connectivity-kenya-5 (JKIA check-in hall, daytime); order now 1, 5, 3, 4; the -2 ledger entry and files are unused. Licences of -1, -3, -4 and -2 confirmed on Commons."
   ]
  },
  "sources": [
@@ -210,7 +211,7 @@
  ],
  "photos": [
   "connectivity-kenya-1",
-  "connectivity-kenya-2",
+  "connectivity-kenya-5",
   "connectivity-kenya-3",
   "connectivity-kenya-4"
  ]

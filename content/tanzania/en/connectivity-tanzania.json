@@ -26,7 +26,7 @@
    "paragraphs": [
     "Three ways of getting online compete for your money. A **Tanzanian prepaid SIM** from Yas (formerly Tigo), Vodacom, Airtel or Halotel gives you a local number and the cheapest data, bought as bundles in shillings. **Roaming** on your home SIM keeps your own number at your home operator's prices. A **data-only travel eSIM** from an international reseller can be installed before you fly and suits a short trip on which you only need the internet.",
     "Yas and Vodacom also issue local eSIMs, through their shops, so a Tanzanian eSIM is set up after arrival rather than before. To see whether your phone takes an eSIM, dial *#06#: a phone that supports one shows an EID number. Whatever you choose, check before the trip that your phone is unlocked.",
-    "A local line with calls is worth having even if you also carry a travel eSIM. Canada's travel advice notes that the authorities have at times restricted internet access during unrest, and advises travellers on an eSIM to get a local SIM card with calling minutes as well."
+    "A local line with calls is worth having even if you also carry a travel eSIM. Canada's travel advice notes that the authorities have at times restricted internet access during unrest, and, when unrest is expected, advises travellers on an eSIM to get a local SIM card with calling minutes as well."
    ]
   },
   {
@@ -53,7 +53,7 @@
    "asOf": "2026-12-08",
    "paragraphs": [
     "At Kilimanjaro International Airport, the airport company lists mobile phone services, including new-line registration and mobile money, just after the passenger building, near the car park, so you can register a line before the drive to Arusha.",
-    "In Arusha, Moshi, Dar es Salaam and Stone Town, the networks' own shops register lines and sell airtime, and Yas lists its shops in an online store locator. Load enough airtime when you register to pay for the bundle, then dial the short code."
+    "In the towns, the networks' customer centres, shops and agents register lines and sell airtime, and Yas lists its shops in an online store locator. Load enough airtime when you register to pay for the bundle, then dial the short code."
    ]
   },
   {
@@ -78,7 +78,7 @@
    "title": "What staying online costs for two",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "For two people on a ten-day trip with a safari and a Zanzibar beach stay, two Yas TZS 20,000 monthly combos (500 minutes, 8 GB and 50 SMS each) come to TZS 40,000, about USD 15. If you only need data for a week, two 7.2 GB Yas packs cost TZS 30,000, about USD 11. The operators publish no price for the SIM card itself; it is paid at the counter.",
+    "For two people on a ten-day trip with a safari and a Zanzibar beach stay, two Yas TZS 20,000 monthly combos (500 minutes, 8 GB and 50 SMS each) come to TZS 40,000, about USD 15. If you only need data for a week, two 7.2 GB Yas packs cost TZS 30,000, about USD 11. The SIM card itself is paid for separately, at the counter.",
     "That is a small line in the budget. Our [Tanzania trip-cost guide](tanzania/tanzania-trip-cost) adds it to the rest of the trip."
    ]
   }
@@ -138,7 +138,8 @@
    "Exchange: BoT mean 2,680.88 on 8 December 2026, rounded to 'about TZS 2,681' as money-tanzania; 15,000/2,681 = 5.59, 20,000/2,681 = 7.46, 40,000/2,681 = 14.92, 30,000/2,681 = 11.19.",
    "Finish gate 2026-12-08: article_check prints one ERROR, 'published without review.factCheckedOn', because validate.py checks every guide of a public country; factCheckedOn is left unset for the fact-check as the brief requires. edition_lint: 0 errors, 0 warnings; --urls: all 17 source URLs answer.",
    "Photos: hero is the Stone Town street (connectivity-tanzania-2), bright; the JRO terminal photo has a grey sky so it is second. Captions use 'Creek Road' as the existing Tanzania guides do (official name Benjamin Mkapa Road, per the Commons description).",
-   "Not set: review.factCheckedOn (left for the fact-check)."
+   "Not set: review.factCheckedOn (left for the fact-check).",
+   "2026-12-08 independent fact and photo check: reopened all 17 cited sources plus TCRA, Yas store locator and Mixx pages. Confirmed against the live pages: every Yas and Halotel bundle in the table (Halotel lists 492 MB / TZS 1,000 both as 1 day and as 7 days; table keeps 1 day), short codes *147*00# and *148*66#, Yas on-demand menu (page writes 14700#), Yas combos, Yas eSIM and EID check, Yas 4,000+ sites, KADCO mobile-services counter and 'Kia Hotspot' Wi-Fi, Canada and FCDO advice, TANAPA gate payments, Mixx NIDA rule, BoT mean 2,680.8823 on 8 December, Citizen/Huawei Kilimanjaro dates and heights, Vodacom eSIM via shops. Fixed: Canada's eSIM-plus-local-SIM advice is for when unrest is expected (wording added); town list 'Arusha, Moshi, Dar es Salaam and Stone Town' replaced by 'customer centres, shops and agents' (no official shop list readable: Yas store locator loads by script); 'operators publish no price for the SIM card' reworded (SIM price gap: Yas and Halotel publish none, Vodacom 403, Airtel script-only); added Yas's own 'Tigo is now Yas' page for 'Mixx by Yas (formerly Tigo Pesa)'. Not verifiable: TCRA visitor SIM guidelines PDF (address.tcra.go.tz no answer; tcra.go.tz copy returns an error page), so registration still rests on FB Attorneys' summary of GN 112 reg. 5(1)(f); whether TTCL's Kilimanjaro service still runs; Vodacom and Airtel bundles. Photos: all 4 match captions, hero (Stone Town, bright, shows a mobile-money Wakala sign) kept; airport photo carries a Commons personality-rights warning, people not the main subject, kept second; licences of -1, -3, -4 confirmed on Commons (CC BY-SA 2.0, authors and SHA-1 match)."
   ]
  },
  "sources": [
@@ -224,6 +225,12 @@
    "label": "Huawei · Network coverage on Mount Kilimanjaro (19 December 2022)",
    "url": "https://www.huawei.com/en/news/2022/12/network-coverage-on-mount-kilimanjaro",
    "supports": "On 13 December 2022 high-speed internet coverage was provided on Uhuru Peak and at rest huts including Horombo and Kibo; the network was built by Tanzania Telecommunications Corporation (TTCL).",
+   "checkedOn": "2026-12-08"
+  },
+  {
+   "label": "Yas Tanzania · Tigo is now Yas: your guide to the new brand",
+   "url": "https://yas.co.tz/tigo-is-now-yas-your-guide-to-the-new-brand/",
+   "supports": "Tigo Tanzania is now Yas; Tigo Pesa has been rebranded to Mixx by Yas; existing SIM cards keep working on the Yas network.",
    "checkedOn": "2026-12-08"
   },
   {
