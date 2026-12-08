@@ -66,6 +66,9 @@ its city guide. Points come from Nominatim and the OSM editing API, outlines fro
 label translations were written by one agent, so include them in the independent language check. Still to do from the
 comparison: the /africa/ hub and twelve month guides, city stay guides, multi-country itineraries.
 
+The /africa/ hub and the January-June month guides went live in 15 languages on 2026-12-08 (`docs/editions/africa.md`;
+template `docs/month-guides-template.md`); July-December follow from a parallel thread.
+
 Still open: Search Console (domain + 15 prefixes), Bing and sitemap submission through dots.
 
 ## Launch day checklist (kept for reference)
