@@ -353,3 +353,18 @@ site-wide `X-Robots-Tag: noindex` removed from `site/firebase.json` (first launc
 Front image, licence and 15-language caption in `site/image-licenses.json` and `site/photo-copy.json`; share image
 `site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
 checks: see the PR "AfricaVela: publish all six countries".
+
+## Family guide (2026-12-08)
+
+**Stage: english-drafted** (`family-rwanda`, branch `family-rwanda`, local worktree commit; requested by Yuki on 8 December 2026).
+
+- Written: `content/rwanda/en/family-rwanda.json` ("Rwanda with children", `kind: planning`), registry row `drafted`,
+  review.status `drafted`, no `factCheckedOn`. Nine sections: activities by minimum age (table), passports/visas/yellow
+  fever/consent letter, malaria-water-altitude, Akagera (child fees and a family-of-four park-side model), Volcanoes with
+  children under 15 (parents trek on two days), Nyungwe and the King's Palace at Nyanza, Kigali, family rooms, a one-week
+  and a ten-day plan with a drive table. Six FAQs, 32 sources read on 2026-12-08, five new photos (`family-rwanda-1` to `-5`).
+- Stay22: `site/stay-picks.json` entry `rwanda/family-rwanda` with bases Kigali · Kiyovu and the city centre, Akagera ·
+  inside the park, Kinigi · at the Volcanoes park office, `after: 7` (the rooms section).
+- Open items for the precheck: Nyungwe's child rates for the canopy walkway (documents disagree; the guide gives no child
+  rate); the Uwinka Guest House rate reading (per unit, as in where-to-stay-rwanda); migration.gov.rw and rdb.rw were
+  unreachable (no DGIE page on minors; Nyandungu left out); about 3,000 words with FAQs, a little above the brief's range.
