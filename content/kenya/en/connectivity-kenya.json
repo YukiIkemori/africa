@@ -127,7 +127,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08 (connectivity batch). Pages read with tools/readpage.py on 2026-12-08: Safaricom Jambo Tourist Bundles FAQs, Safaricom eSIM FAQ, Safaricom new-customer page, Safaricom Register for M-PESA, Safaricom retail shops list, Airtel Kenya eSIM, Amazing data bundles and Smarta bundles pages, CA Sector Statistics Report Q4 2025/26 (PDF), Kenya Railways Madaraka Express FAQ, Government of Canada Kenya travel advice.",
    "Blocked or unreadable: new.kenyalaw.org (Legal Notice 90 of 2025, Registration of Telecommunications Service Subscribers Regulations, and LN 163 of 2015) returns an empty 202 bot challenge to both readpage and WebFetch; no regulation is cited, and the registration paragraph rests on Safaricom's and Airtel's own pages. kaa.go.ke (airport services, JKIA Wi-Fi) is behind a Cloudflare wall, so no claim on JKIA Wi-Fi as an airport service; the guide makes no claim about airport Wi-Fi. airtelkenya.com/customer-registration is a script shell; Airtel's foreign-passport rule is therefore not quoted, only its eSIM page's 'original ID' at a shop.",
@@ -138,8 +138,12 @@
    "edition_lint --urls: the Safaricom pages answer 403 (CloudFront bot protection), krc.co.ke 406 and travel.gc.ca 000 to the lint's automated check; every one of them was read in full with tools/readpage.py on 2026-12-08. Airtel Kenya and ca.go.ke answered 2xx.",
    "Not set: review.factCheckedOn (left for the fact-check).",
    "2026-12-08 independent fact and photo check: reopened all 11 sources (Safaricom Jambo FAQs and Emerald Jambo FAQs, eSIM FAQ, new-customer page, Register for M-PESA, retail-shops list; Airtel Amazing, Smarta and eSIM pages incl. T&Cs; CA Q4 2025/26 PDF; KRC Madaraka Express FAQ; travel.gc.ca). Every price, bundle, short code, JKIA shop hour, market share, roaming rule and emergency number matches. Fixed: the no-photocopies, no-proxy and exact-name rules were presented as SIM-registration rules, but Safaricom states them for M-Pesa registration (sections[2].paragraphs[1] and faqs[0] reworded; faqs[0] no longer implies Airtel takes a foreign passport for a SIM). Not verifiable: Jambo validity (neither Jambo FAQ gives it), physical SIM price, Airtel's foreign-passport SIM rule (customer-registration page is a script shell), the 2015/2025 SIM-registration regulations (kenyalaw bot challenge), park coverage. Photos: connectivity-kenya-2 (night shot, face cut in the foreground) dropped from the article and replaced by connectivity-kenya-5 (JKIA check-in hall, daytime); order now 1, 5, 3, 4; the -2 ledger entry and files are unused. Licences of -1, -3, -4 and -2 confirmed on Commons.",
-   "2026-12-08 editing pass to the blind-score list: fixed 11 of 12; open: 1 (cross-guide: kenya-trip-cost and money-kenya still give the Paybill KE KES 1,000 counter bundle; this guide keeps Safaricom's KES 2,000 Jambo price and KES 4,500 for two; the coordinator must align the other two guides or ask for the attributed sentence here). Also for the coordinator: money-kenya's 'Safaricom does not say whether its airport counter can open M-Pesa' should say the JKIA shops are on Safaricom's retail-shops list (finding 2). No official park coverage map found (Safaricom coverage URLs empty, Airtel's 404), so s5 uses a one-line gap. The live-photo step at registration is not stated: only Paybill KE reports it. New sources: Safaricom Buy Airtime, Apple eSIM setup."
-  ]
+   "2026-12-08 editing pass to the blind-score list: fixed 11 of 12; open: 1 (cross-guide: kenya-trip-cost and money-kenya still give the Paybill KE KES 1,000 counter bundle; this guide keeps Safaricom's KES 2,000 Jambo price and KES 4,500 for two; the coordinator must align the other two guides or ask for the attributed sentence here). Also for the coordinator: money-kenya's 'Safaricom does not say whether its airport counter can open M-Pesa' should say the JKIA shops are on Safaricom's retail-shops list (finding 2). No official park coverage map found (Safaricom coverage URLs empty, Airtel's 404), so s5 uses a one-line gap. The live-photo step at registration is not stated: only Paybill KE reports it. New sources: Safaricom Buy Airtime, Apple eSIM setup.",
+   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS)."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {

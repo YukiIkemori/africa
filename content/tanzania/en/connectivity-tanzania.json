@@ -132,7 +132,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Written 2026-12-08 for the connectivity batch (writer brief .work/connectivity/writer-brief.md). All operator, airport, regulator-summary and advisory pages read with tools/readpage.py on 2026-12-08 unless stated.",
    "Blocked, not bypassed: vodacom.co.tz answers 403 to scripts, and the page-fetch tool only returns a 'Welcome to Vodacom Tanzania' heading, so no Vodacom bundle price, tourist offer or M-Pesa-for-visitors rule is given; Vodacom's eSIM rests on The Citizen's 2023 report. airtel.co.tz is a JavaScript app whose bundle list is only reachable through its internal API (not used), so no Airtel price is given. TCRA's visitor SIM-registration guidelines PDF (address.tcra.go.tz) did not resolve from this environment, and the GN 112 PDF copy on policyvault.africa reset the connection; the registration paragraph rests on FB Attorneys' summary of regulation 5(1)(f) (a law firm, weak for a public rule): the acceptor should confirm against TCRA if reachable.",
@@ -144,8 +144,12 @@
    "Photos: hero is the Stone Town street (connectivity-tanzania-2), bright; the JRO terminal photo has a grey sky so it is second. Captions use 'Creek Road' as the existing Tanzania guides do (official name Benjamin Mkapa Road, per the Commons description).",
    "Not set: review.factCheckedOn (left for the fact-check).",
    "2026-12-08 independent fact and photo check: reopened all 17 cited sources plus TCRA, Yas store locator and Mixx pages. Confirmed against the live pages: every Yas and Halotel bundle in the table (Halotel lists 492 MB / TZS 1,000 both as 1 day and as 7 days; table keeps 1 day), short codes *147*00# and *148*66#, Yas on-demand menu (page writes 14700#), Yas combos, Yas eSIM and EID check, Yas 4,000+ sites, KADCO mobile-services counter and 'Kia Hotspot' Wi-Fi, Canada and FCDO advice, TANAPA gate payments, Mixx NIDA rule, BoT mean 2,680.8823 on 8 December, Citizen/Huawei Kilimanjaro dates and heights, Vodacom eSIM via shops. Fixed: Canada's eSIM-plus-local-SIM advice is for when unrest is expected (wording added); town list 'Arusha, Moshi, Dar es Salaam and Stone Town' replaced by 'customer centres, shops and agents' (no official shop list readable: Yas store locator loads by script); 'operators publish no price for the SIM card' reworded (SIM price gap: Yas and Halotel publish none, Vodacom 403, Airtel script-only); added Yas's own 'Tigo is now Yas' page for 'Mixx by Yas (formerly Tigo Pesa)'. Not verifiable: TCRA visitor SIM guidelines PDF (address.tcra.go.tz no answer; tcra.go.tz copy returns an error page), so registration still rests on FB Attorneys' summary of GN 112 reg. 5(1)(f); whether TTCL's Kilimanjaro service still runs; Vodacom and Airtel bundles. Photos: all 4 match captions, hero (Stone Town, bright, shows a mobile-money Wakala sign) kept; airport photo carries a Commons personality-rights warning, people not the main subject, kept second; licences of -1, -3, -4 confirmed on Commons (CC BY-SA 2.0, authors and SHA-1 match).",
-   "2026-12-08 editing pass to the blind-score list: fixed 11 of 12; open: finding 10 in part (money-tanzania still says 'Tigo Pesa' without '(now Mixx by Yas)'; that guide is published and outside this pass). New sources read today: Airalo (USD 38 for 10 days), Auswärtiges Amt (internet cut for several days after the October 2025 elections), an agent's Kati Kati listing (Wi-Fi), Yas brand page (network to Zanzibar). Stone Town Yas shop rests on the store locator (script-loaded; no shop address quoted). Arithmetic: 2 x 38 = 76; 76 - 14.92 = 61.08, 'about USD 60'."
-  ]
+   "2026-12-08 editing pass to the blind-score list: fixed 11 of 12; open: finding 10 in part (money-tanzania still says 'Tigo Pesa' without '(now Mixx by Yas)'; that guide is published and outside this pass). New sources read today: Airalo (USD 38 for 10 days), Auswärtiges Amt (internet cut for several days after the October 2025 elections), an agent's Kati Kati listing (Wi-Fi), Yas brand page (network to Zanzibar). Stone Town Yas shop rests on the store locator (script-loaded; no shop address quoted). Arithmetic: 2 x 38 = 76; 76 - 14.92 = 61.08, 'about USD 60'.",
+   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS)."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {

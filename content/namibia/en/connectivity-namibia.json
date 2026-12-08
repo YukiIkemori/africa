@@ -126,7 +126,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08. All operator pages read with tools/readpage.py or curl on 2026-12-08 (mtc.com.na, paratus.africa, telecom.na, cran.na download pages via their PDF files, travel.gc.ca, diplomatie.gouv.fr, namibia4x4.rentals, gondwana-collection.com).",
    "Brief hint corrected: Paratus is not 'formerly TN Mobile'. TN Mobile is Telecom Namibia's mobile brand and still sells Jiva bundles on telecom.na; Paratus launched its own LTE network in September 2025 according to news reports (ITWeb, TechCentral; not cited, so no launch date or '4G only' claim in the copy).",
@@ -138,8 +138,12 @@
    "Wi-Fi: only Gondwana's own FAQ is cited (business source about its own lodges). NWR pages show no Wi-Fi statement; Namibia Airports Company's HKIA page lists no Wi-Fi, so no airport Wi-Fi claim is made.",
    "Mobile money: not covered; no source shows visitors using mobile money in Namibia. Cash and cards are in money-namibia.",
    "2026-12-08 independent fact and photo check: reopened all 18 cited sources (MTC Giga, store, eSIM, registration pages and eSIM PDF; Paratus prepaid, home, registration, coverage-map and recharge PDFs; Telecom Namibia plans and FAQ; both CRAN media-statement PDFs; Canada, France, Namib Trails, Gondwana) and every price, bundle, validity, short code, opening hour and registration rule matches. Fixed: added MTC's official tourist packages (mtc.com.na/tourist-package: Leisure 10 GB/14 days NAD 401.35 and Premium 20 GB/30 days NAD 757.85 with VAT, airport shop only, *148# or *682#) to the table and the MTC paragraph; Paratus map wording to '80 communities, including more than 50 major towns' as the PDF states; 'fingerprints' removed from the CRAN biometrics sentence (the release says only biometric data); TN Mobile bundles are subscribed by USSD code and its vouchers are sold at Teleshops and distributors (not 'bundles through Teleshops'); softened 'plan to be offline for hours' on named routes and 'most lodges' Wi-Fi (no official source); added the Namibia Airports Company page for the 45 km. Not verifiable: MTC's coverage (its T&C point to mtc.com.na/coverage, which returns 404), the free-money amount of the tourist packages (page text N$65/N$125, its images N$60/N$120, so no amount given), the price of an MTC or Paratus SIM card. Photos: 5 checked, all location-correct, licences and authors match Commons for all 5; one alt recaptioned (Okaukuejo 'at dawn' dropped: Commons timestamp 18:42).",
-   "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (partial gaps kept as wording: TN SIM sale and registration at Teleshops is inferred from Teleshops being Telecom Namibia's own shops and the CRAN rule, no TN page names the SIM price; MTC publishes no voucher retailer list and does not say whether its website takes foreign cards; TN VAT given as 'add VAT where it applies' because no page says a visitor's Jiva subscription carries 15%)."
-  ]
+   "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (partial gaps kept as wording: TN SIM sale and registration at Teleshops is inferred from Teleshops being Telecom Namibia's own shops and the CRAN rule, no TN page names the SIM price; MTC publishes no voucher retailer list and does not say whether its website takes foreign cards; TN VAT given as 'add VAT where it applies' because no page says a visitor's Jiva subscription carries 15%).",
+   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS)."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {

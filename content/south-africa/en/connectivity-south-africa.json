@@ -127,7 +127,7 @@
  "publishedAt": "2026-12-08",
  "modifiedAt": "2026-12-08",
  "review": {
-  "status": "drafted",
+  "status": "published",
   "notes": [
    "Writer, 2026-12-08 (connectivity batch). Vodacom Travel SIM terms, Vodacom eSIM page, ACSA O.R. Tambo shops page, Cell C RICA FAQ, South African Tourism's trade page, FCDO and Canada pages read with tools/readpage.py on 2026-12-08.",
    "MTN (mtn.co.za), Telkom (telkom.co.za) and Cell C's bundle pages render prices only by script; no readable text, so no MTN, Cell C or Telkom price or tourist product is given. MTN Traveller Bundles (10 GB R449 etc.) appear only in 2020 trade press and third-party blogs; not used. Vodacom's own RICA and roaming pages returned no text.",
@@ -138,8 +138,12 @@
    "Cost for two is arithmetic on Vodacom's listed prices (2 x 299 = 598; 2 x 449 = 898; 2 x 699 = 1,398; 699 + 299 = 998), matching the ZAR 598 SIM line in south-africa-trip-cost and the itineraries.",
    "Finish gate 2026-12-08: article_check prints only 'published without review.factCheckedOn', which the writer must not set (expected until review). edition_lint: one warning, 'VodaPay' in sources[0].supports, which is Vodacom's official app name and is kept. edition_lint --urls: no failing URL for this guide.",
    "2026-12-08 independent fact and photo check: reopened all 7 sources (Vodacom Travel SIM terms: all three bundle prices, data, minutes, airtime, SMS, 30-day validity, 23:59 expiry, *135#, VodaPay, roaming exclusion, non-transferable; Vodacom eSIM page; ACSA O.R. Tambo shops; Cell C RICA FAQ; South African Tourism 2018 trade page; FCDO; Canada) and checked prices against money-south-africa, south-africa-trip-cost, first-trip-south-africa and the itineraries (consistent). Fixed: dropped the 24-hour activation wait (only on the 2018 trade page); eSIM 'cannot be installed' -> 'cannot be activated' before you fly (Vodacom wording); load-shedding 'still happens' -> 'much rarer than they were but can still happen' (FCDO). Photos: 5 viewed, licences of 5 confirmed on Commons; captions of -4 and -5 now say 'photographed in May 2018'. Not verifiable: Vodacom, MTN, Telkom and gov.za RICA pages give no readable text or 404; no current official page for RICA visitor documents beyond Cell C; SANParks (403) for Kruger coverage; whether Vodacom's CPT stores still trade at the 2018 spots.",
-   "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (partial gaps worded plainly: no Vodacom once-off bundle price readable, so top-up advice is to buy a larger Travel Bundle up front; Travel Bundle on eSIM rests on Vodacom's eSIM page, 'available for all new activations' and 'works with all our offerings unless eSIM forms part of an exclusion list', with no eSIM exclusion in the Travel SIM terms; Kruger rest-camp signal sentence is editorial, SANParks 403; CPT Vodashop locations from ACSA's CPT shops page read 2026-12-08, the page loads intermittently; South African Tourism 2018 trade page kept in sources only)."
-  ]
+   "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (partial gaps worded plainly: no Vodacom once-off bundle price readable, so top-up advice is to buy a larger Travel Bundle up front; Travel Bundle on eSIM rests on Vodacom's eSIM page, 'available for all new activations' and 'works with all our offerings unless eSIM forms part of an exclusion list', with no eSIM exclusion in the Travel SIM terms; Kruger rest-camp signal sentence is editorial, SANParks 403; CPT Vodashop locations from ACSA's CPT shops page read 2026-12-08, the page loads intermittently; South African Tourism 2018 trade page kept in sources only).",
+   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS)."
+  ],
+  "factCheckedOn": "2026-12-08",
+  "photosApprovedOn": "2026-12-08",
+  "offersCheckedOn": "2026-12-08"
  },
  "sources": [
   {
