@@ -92,7 +92,7 @@
    ],
    "bullets": [
     "**Hermanus ja Namaqualandin kukat**: etelänsileävalaat näkee helpoimmin Walker Bayssa elo-, syys- ja lokakuussa, ja Namaqualandin luonnonkukkien kausi kestää yleensä elokuun alusta syyskuun loppuun, parhaimmillaan elokuun lopusta. Katso [Hermanus-opas](south-africa/hermanus).",
-    "**Kilimanjaro**: Tansanian kansallispuistoviranomainen mainitsee kesäkuun lopun ja syyskuun vuoren kuivakaudeksi. Katso [Kilimanjaro-opas](tanzania/kilimanjaro).",
+    "**Kilimanjaro**: Tansanian kansallispuistoviranomainen mainitsee ajan kesäkuun lopusta syyskuuhun vuoren kuivakaudeksi. Katso [Kilimanjaro-opas](tanzania/kilimanjaro).",
     "**Mount Kenya**: Mountain Club of Kenya mainitsee elokuun tammi- ja helmikuun sekä maaliskuun alun ohella kuivina kuukausina, jolloin parhaita näkymiä odotetaan. Katso [paras aika matkustaa Keniaan -opas](kenya/best-time-kenya).",
     "**Drakensberg**: South African Tourism kutsuu toukokuuta noin elokuun loppuun ihanteelliseksi ajaksi sen kylmille, kirkkaille talvipäiville, ja lunta on todennäköisimmin heinäkuussa ja elokuun alussa. Katso [Drakensberg-opas](south-africa/drakensberg)."
    ]
@@ -389,8 +389,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

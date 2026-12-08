@@ -1,430 +1,432 @@
 {
-  "lang": "cs",
-  "source": "where-to-go-in-africa-december",
-  "sourceModifiedAt": "2026-12-08",
-  "name": "Kam v Africe v prosinci",
-  "province": "Afrika",
-  "title": "Kam v Africe v prosinci: pět cest, které se na měsíc hodí",
-  "description": "Kde je v Africe v prosinci sucho, zeleno nebo teplo a kde vítězí vedro a bouře: pět cest s denními náklady, svátky a místy, která vynechat.",
-  "searchIntent": "Kam v prosinci cestovat po Africe: které země a oblasti mají dobré počasí nebo dobrou zvěř, které jsou příliš horké, mokré nebo mimo sezonu, denní náklady, prosincové svátky a akce a kam nejezdit.",
-  "intro": "Prosinec je léto jižně od rovníku a konec krátkých dešťů ve východní Africe. Kapské Město je nejsušší a nejjasnější, stáda pakoňů jsou zpět na pláních s krátkou trávou v jižním Serengeti, deště ve Rwandě slábnou, zatímco platí sleva na povolení ke gorilám, a na pobřežích Indického oceánu na Mauriciu a v Keni se otevírá plážová sezona. Je to také měsíc školních prázdnin, Vánoc a Nového roku, kdy nejlepší pokoje mizí první a ceny po zhruba 20. prosinci vyskočí. Tato stránka spojuje měsíc s pěti cestami, které fungují, u každé uvádí denní cenu vše v ceně z našich průvodců náklady na cestu, vyjmenovává svátky, které mění rezervaci, a jmenuje místa, která nechat na jiný měsíc.",
-  "answer": "Na suché a teplé dny v prosinci vyrazte do **Kapského Města a na Garden Route**. Za zvěří zvolte **severní Tanzanii**, kde jsou stáda zpět kolem Ndutu v jižním Serengeti, nebo **rwandské gorily**, kde deště slábnou a povolení stojí 1 050 USD místo 1 500 USD se dvěma nocemi v Akageře nebo Nyungwe. Za teplým mořem si vyberte **západní pobřeží Mauricia** nebo **pobřeží Keni po krátkém safari**. Den na střední úrovni stojí zhruba 155 EUR na osobu v Jihoafrické republice, 150 EUR na Mauriciu, 325 EUR v Keni, 390 EUR v Tanzanii a 505 EUR ve Rwandě, včetně pokojů a jídla. První okruh Namibií na vlastní pěst, velryby u Hermanusu a přechody řeky v Maře nechte na jiné měsíce. Noci od zhruba 20. prosince do začátku ledna rezervujte jako první: safari tábory a pronajatá auta tehdy účtují vrcholové sazby.",
-  "duration": "Jedna země na 7 až 10 dní, nebo Kapské Město a safari země na 14 dní.",
-  "base": "Kapské Město, Ndutu v jižním Serengeti, Kinigi u Národního parku Volcanoes, Flic en Flac, nebo pláž Diani.",
-  "season": "Prosinec: léto v jižní Africe a v Indickém oceánu, konec krátkých dešťů ve východní Africe a vánoční a novoroční špička všude.",
-  "cta": "Vyberte si cestu, která odpovídá počasí, jaké chcete, nejdřív rezervujte vánoční a novoroční noci a pak podle itineráře sestavte trasu.",
-  "keywords": [
-    "kam v Africe v prosinci",
-    "Afrika v prosinci",
-    "nejlepší místa v Africe v prosinci",
-    "prosincové safari Afrika",
-    "Kapské Město v prosinci",
-    "kam cestovat v prosinci"
-  ],
-  "sections": [
-    {
-      "title": "Prosinec v kostce",
-      "paragraphs": [
-        "Pět cest níže je těch, u nichž prosincové počasí a zvěř vycházejí vstříc plánu, který si dělá většina lidí: jízda městem a vinařskou oblastí, safari, trek za gorilami nebo plážový týden. Tabulka je shrnuje, včetně ceny dne na střední úrovni.",
-        "| Cesta | Prosincové počasí | Den na střední úrovni, na osobu | Svátky a akce |\n| --- | --- | --- | --- |\n| Kapské Město a Garden Route | Sucho, teplo a vítr | asi 155 EUR | Den smíření, 16. prosince; letní školní prázdniny |\n| Severní Tanzanie a stáda u Ndutu | Krátké deště slábnou; zelené pláně | asi 390 EUR | Den nezávislosti, 9. prosince |\n| Rwandské gorily | Deště slábnou po období dešťů od září do prosince | asi 505 EUR | Boží hod vánoční a druhý svátek vánoční; Umuganda v poslední sobotu |\n| Mauricius: západní pobřeží | Horko a vlhko, teplé moře; sezona cyklon | asi 150 EUR | Mezinárodní festival Kreol, obvykle v prosinci |\n| Pobřeží Keni po krátkém safari | Horko, na jižním pobřeží přeháňky | asi 325 EUR | Jamhuri Day, 12. prosince |",
-        "Každá denní cena na této stránce pochází z průvodce nákladů na cestu příslušné země: z jeho celkové ceny na střední úrovni, vše v ceně, na osobu při dvou lidech sdílejících pokoj, vydělené počtem dní a přepočtené na eura kurzem, který ten průvodce uvádí. Zahrnuje pokoje, jídlo, místní dopravu, vstupné do parků, aktivity a rezervu; navíc je jen mezinárodní let. Každý průvodce počítá vlastní trasu, takže čísla ukazují cenovou úroveň země, ne nabídku pro vaše termíny."
-      ]
-    },
-    {
-      "title": "Kapské Město, Winelands a Garden Route",
-      "paragraphs": [
-        "Prosinec je kapské léto: podle normálů WMO z let 1961 až 1990 má Kapské Město v průměru 17 mm srážek asi za 6 dní, průměrné maximum 24,9 °C a minimum 14,9 °C, proti 93 mm v červnu. To je počasí na lanovku na Stolovou horu, jízdu na Cape Point a dlouhé večery na vinných farmách ve Stellenboschi a Franschhoeku. Háček je jihovýchodní vítr, silný letní vítr. Na koupání zvolte Muizenberg na False Bay, kde voda pochází z Indického oceánu a je asi o 5,5 °C teplejší než v Table Bay na atlantské straně.",
-        "Náš průvodce [Jihoafrická republika za 10 dní](south-africa/south-africa-10-days) tráví čtyři noci v Kapském Městě, dvě ve Stellenboschi a tři v Knysně na Garden Route, kde má Gqeberha, nejbližší stanice WMO, v prosinci v průměru 45 mm srážek a maximum 24,3 °C.",
-        "**Jihoafrická republika stojí zhruba 155 EUR na den, vše v ceně**, na střední úrovni, 29 400 ZAR na osobu za deset dní, podle našeho [průvodce náklady na cestu do Jihoafrické republiky](south-africa/south-africa-trip-cost). Je spočítaná na sazby ze začátku prosince; od 10. prosince do 10. ledna stojí malé auto s automatickou převodovkou půjčené v Kapském Městě na týden nebo déle 665 ZAR za den místo 615 ZAR.",
-        "Dlouhé jihoafrické letní školní prázdniny obvykle začínají začátkem prosince a následují tři státní svátky: **Den smíření 16. prosince**, **Boží hod vánoční 25. prosince** a **Day of Goodwill 26. prosince**, přičemž když některý připadne na neděli, volné je pondělí. Většinu nedělí od konce listopadu do konce března zaplňují Kirstenbosch Summer Sunset Concerts trávníky botanické zahrady od 17:15 nebo 17:30 do 19:00, s novoročním koncertem 31. prosince; zbytek roku najdete v našem [kalendáři festivalů v Jihoafrické republice](south-africa/festivals-and-events-south-africa). Pod horou v Gardens a Oranjezicht náš [průvodce ubytováním v Kapském Městě](south-africa/where-to-stay-cape-town) vybírá The Cape Colonial, La Grenadine Petit Hotel a Four Rosmead."
-      ]
-    },
-    {
-      "title": "Severní Tanzanie: stáda zpět u Ndutu",
-      "paragraphs": [
-        "V prosinci se pakoni vrátili na jih. Od prosince do března se většina stád pase na pláních s krátkou trávou kolem Ndutu, v chráněné oblasti Ngorongoro na jižním cípu serengetských plání, a následuje telení, které vrcholí v únoru. Krátké deště, které přivedly trávu zpět, slábnou: mezinárodní letiště Kilimandžáro, stanice nejblíže Arushe, má v prosinci podle klimatické tabulky německé meteorologické služby v průměru 65 mm za 6,5 deštivého dne, proti 87 mm za 9,1 dne v listopadu, s horkými dny kolem 32 °C. Pláně jsou zelené.",
-        "Náš průvodce [Tanzanie za 7 dní](tanzania/tanzania-7-days) vede přes Arushu, Tarangire, střední Serengeti a vysočinu Ngorongoro; v prosinci dejte noci v Serengeti raději Ndutu, jak s tábory a možností přeletu vysvětluje náš [průvodce Serengeti](tanzania/serengeti). Ndutu leží v chráněné oblasti Ngorongoro, takže platíte poplatek této oblasti místo poplatku za Serengeti: 70,80 USD na dospělého za 24 hodin, plus koncesní poplatek 59 USD na dospělého za noc v lodge nebo stálém stanovém táboře, oba včetně DPH.",
-        "**Tanzanie stojí zhruba 390 EUR na den, vše v ceně**, na střední úrovni, 4 270 USD na osobu za deset dní se Zanzibarem, podle našeho [průvodce náklady na cestu do Tanzanie](tanzania/tanzania-trip-cost). Toto číslo je spočítané na únor; u Ndutu stojí dvoulůžko v Ndutu Safari Lodge 520 USD s plnou penzí do 15. prosince a 700 USD od 16. prosince, podle sazeb pro rok 2026, takže první polovina měsíce je výhodnější.",
-        "Pokud přidáte Zanzibar, lepším plážovým měsícem je leden: ostrov má v prosinci v průměru 13 deštivých dní proti 7 v lednu. Období sucha na Kilimandžáru od prosince do února začíná ve druhé polovině měsíce, takže výstup rezervujte od konce prosince; náš [průvodce Kilimandžárem](tanzania/kilimanjaro) srovnává trasy. **Den nezávislosti 9. prosince**, **Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)** jsou státní svátky. U Ndutu náš [průvodce ubytováním v Tanzanii](tanzania/where-to-stay-tanzania) vybírá Ndutu Safari Lodge, Lake Ndutu Luxury Tented Lodge a Lake Masek Tented Camp."
-      ]
-    },
-    {
-      "title": "Rwanda: gorily, když deště slábnou",
-      "paragraphs": [
-        "Druhé rwandské období dešťů trvá od poloviny září do poloviny prosince, takže prosinec je měsíc, kdy povolí. Musanze, město pod Národním parkem Volcanoes, má v prosinci v průměru 83,0 mm srážek za 16 deštivých dní, asi polovinu říjnových a listopadových úhrnů a mnohem méně než 23 deštivých dní v dubnu, s maximy 24,2 °C a chladnými nocemi kolem 10,7 °C. Počítejte s přeháňkou v některé dny a s blátivými stezkami na svazích sopek, kam treky stoupají do výšky mezi 2 500 a 4 000 m.",
-        "Prosinec spadá také do slevy na povolení od listopadu do května: Rwanda Development Board prodává povolení ke gorilám za **1 050 USD** místo **1 500 USD**, pokud zaplatíte i dvě noci v Akageře a/nebo Nyungwe s jednou tamní aktivitou, nebo po jedné noci v každé v po sobě jdoucích nocích. Náš průvodce [Rwanda za 9 dní](rwanda/rwanda-9-days) je kolem toho pravidla postaven a [Rwanda za 5 dní](rwanda/rwanda-5-days) je krátká verze za plnou cenu. Prodává se jen 96 povolení denně, takže své kupte dřív než lodge.",
-        "**Rwanda stojí zhruba 505 EUR na den, vše v ceně**, na střední úrovni, 5 490 USD na osobu za deset dní od 1. listopadu do 14. prosince, podle našeho [průvodce náklady na cestu do Rwandy](rwanda/rwanda-trip-cost). Od 15. prosince přecházejí parkové lodge v Akageře a Nyungwe na sazby vysoké sezony a stejná cesta stojí zhruba 5 650 USD na osobu: pro nejnižší celkovou cenu rezervujte první polovinu měsíce.",
-        "**Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)** jsou státní svátky; když některý připadne na víkend, volný je následující pracovní den, a když oba, nahradí je jediný pracovní den. Umuganda, dopoledne společné práce v poslední sobotu v měsíci, zavírá většinu služeb od 07:00 do 11:00 a Památník genocidy v Kigali je zavřený na Boží hod vánoční a na Nový rok. [Průvodce trekem za gorilami](rwanda/gorilla-trekking-rwanda) popisuje instruktáž a túru. V Kinigi, u parkové kanceláře, náš [průvodce ubytováním ve Rwandě](rwanda/where-to-stay-rwanda) vybírá Mountain Gorilla View Lodge, Amakoro Songa Lodge a Wilderness Bisate Lodge."
-      ]
-    },
-    {
-      "title": "Mauricius: teplé moře na západním pobřeží",
-      "paragraphs": [
-        "Prosinec je na Mauriciu plné léto: horko a vlhko, s mořem 26 až 30 °C od listopadu do dubna a klidnými slunečnými rány. Port Louis na chráněné západní straně má v prosinci v průměru 85 mm srážek za 6 dní s maximem 31,1 °C, zatímco Plaisance u letiště na jihovýchodě má 172 mm a Vacoas na centrální plošině 197 mm, podle normálů WMO z let 1971 až 2000. Zůstaňte proto na západním pobřeží a túry si nechte na květen až říjen, kdy jsou příjemnější. Léto je hlavní potápěčská sezona, s asi 100 potápěčskými místy kolem ostrova. Prosinec spadá také do sezony cyklon, která obvykle trvá od listopadu do května. Pokud nějaká přijde, musíte zůstat ve svém ubytování a pojištění auta vás často přestane krýt, proto nechte na konci cesty volný den.",
-        "Náš průvodce [Mauricius za 7 dní](mauritius/mauritius-7-days) tráví tři noci ve Flic en Flac a tři v Grand Baie; náš [průvodce Flic en Flac](mauritius/flic-en-flac-and-the-west) popisuje pláž a potápění na útesu u pobřeží.",
-        "**Mauricius stojí zhruba 150 EUR na den, vše v ceně**, na střední úrovni, 77 500 MUR na osobu za deset dní, podle našeho [průvodce náklady na cestu na Mauricius](mauritius/mauritius-trip-cost). Prosinec je pro příjezdy návštěvníků nejrušnějším měsícem ostrova, takže pokoje rezervujte brzy.",
-        "**Mezinárodní festival Kreol**, několik dní kreolské hudby, tance a jídla po celém ostrově, se obvykle koná v prosinci, v termínech, které vláda stanoví v listopadu; města pořádají od poloviny prosince noční trhy, od Štědrého dne do Silvestra se většinu nocí střílí ohňostroje a **Boží hod vánoční** je státním svátkem. Termíny najdete v našem [průvodci festivaly na Mauriciu](mauritius/festivals-and-events-mauritius). Ve Flic en Flac náš [průvodce ubytováním na Mauriciu](mauritius/where-to-stay-mauritius) vybírá Rayan Tourist Villa, Gosun Beach Residence a Sugar Beach."
-      ]
-    },
-    {
-      "title": "Keňa: krátké safari a pak pobřeží",
-      "paragraphs": [
-        "Prosinec otevírá keňskou plážovou sezonu, i když jižní pobřeží ještě není nejsušší. Mombasa má v prosinci v průměru 75 mm srážek za 7 deštivých dní proti 15 mm v únoru, zatímco Malindi, u Watamu na severním pobřeží, má 35 mm za 3 dny, s maximy kolem 31 °C v obou. V Maře zanechávají krátké deště zelené pláně: Narok, stanice nejblíže rezervaci, má v prosinci v průměru 75,9 mm srážek. Pakoni jsou tou dobou zpět v Tanzanii, takže prosincové safari je za místními lvy, slony a dalšími zvířaty, a ne za přechody řeky.",
-        "Náš průvodce [Keňa za 10 dní](kenya/kenya-10-days) dělá přesně tuto cestu: Amboseli, jezero Naivasha a dvě noci v Maasai Maře, pak tři noci na pláži Diani. Pro sušší severní pobřeží viz náš [průvodce Watamu](kenya/watamu).",
-        "**Keňa stojí zhruba 325 EUR na den, vše v ceně**, na střední úrovni, 3 615 USD na osobu za deset dní, podle našeho [průvodce náklady na cestu do Keni](kenya/kenya-trip-cost), spočítaného na leden až březen. Prosinec je dražší: poplatek za vstup do rezervace Mara činí 200 USD na dospělého nerezidenta za den od července do prosince a 100 USD od 1. ledna a Masai Mara Travel, provozovatel této trasy, účtuje za soukromé čtyřdenní safari autem v Maře 1 490 USD na dospělého při sdílení do 19. prosince a 1 960 USD od 20. prosince do 2. ledna.",
-        "**Jamhuri Day, 12. prosince**, je keňský státní svátek, po kterém následují **Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)**; když svátek připadne na neděli, volné je pondělí. Roční termíny uvádí náš [kalendář festivalů v Keni](kenya/festivals-and-events-kenya). Na Diani Beach Road náš [průvodce ubytováním v Keni](kenya/where-to-stay-kenya) vybírá PrideInn Hotel Diani Beach, Southern Palms Beach Resort a Almanara Luxury Boutique Hotel & Villas."
-      ]
-    },
-    {
-      "title": "Dobré i v prosinci",
-      "paragraphs": [
-        "Na tento měsíc se hodí ještě čtyři cesty, s výhradami."
-      ],
-      "bullets": [
-        "**Kruger v zelené sezoně.** Mbombela u parku má v prosinci v průměru 115 mm srážek a maxima 27,3 °C: park je zelený, horký a mokrý. Je to také sezona malárie v Krugeru, od září do května, kdy britská zdravotní služba pro cestovatele doporučuje tablety. Náš [průvodce Krugerem](south-africa/kruger-national-park) srovnává rest campy a soukromé rezervace.",
-        "**Pláže v Durbanu.** Durban má v prosinci v průměru 102 mm srážek a maximum 26,9 °C a jeho pláže jsou obrácené k teplému Indickému oceánu; prosinec až únor jsou jejich nejoblíbenější měsíce, s plnými plážemi od časného rána. Viz náš [průvodce Durbanem](south-africa/durban).",
-        "**Swakopmund a namibijské pobřeží.** Pobřeží je téměř bez deště, zatímco vnitrozemí je nejteplejší. **Nedbank Desert Dash**, 401 km dlouhý závod horských kol z Windhoeku do Swakopmundu, se obvykle koná v pátek a v sobotu na začátku nebo v polovině prosince a jeho jezdci, doprovodné týmy a fanoušci zaplní v cíli Swakopmund. Náš [průvodce Swakopmundem](namibia/swakopmund) popisuje město; vánoční týdny rezervujte jako první.",
-        "**Kilimandžáro od konce prosince.** Tanzanský úřad parků uvádí prosinec až začátek března jako jedno ze dvou období sucha na hoře, s chladnými nocemi a jasnými dny. Výstup začněte po krátkých deštích, ve druhé polovině měsíce; náš [průvodce Kilimandžárem](tanzania/kilimanjaro) srovnává trasy."
-      ]
-    },
-    {
-      "title": "Kam v prosinci nejezdit a proč",
-      "paragraphs": [
-        "V těchto místech je prosinec pro běžnou cestu nevýhodou. Každé má lepší měsíc, který uvádí jeho průvodce, kdy navštívit."
-      ],
-      "bullets": [
-        "**První okruh Namibií na vlastní pěst** (Sossusvlei a Etosha): Windhoek má v prosinci průměrné maximum 31,4 °C a Okaukuejo v Etoshe 35,2 °C a začínají letní deště; nejlepší měsíce Etoshy na pozorování zvěře jsou květen až říjen. Britská zdravotní služba pro cestovatele hodnotí riziko malárie v regionech kolem Etoshy od prosince do dubna jako vysoké. Jeďte od května do října; proč, vysvětluje náš [průvodce, kdy navštívit Namibii](namibia/best-time-namibia). Namibijské svátky tohoto měsíce jsou **Mezinárodní den lidských práv, 10. prosince**, **Boží hod vánoční** a **Family Day, 26. prosince**, přičemž když připadne na neděli, volné je pondělí.",
-        "**Túra kaňonem Fish River**: stezka je otevřená jen od 1. května do 15. září. Sezonu pro túry uvádí náš [průvodce kaňonem Fish River](namibia/fish-river-canyon).",
-        "**Hermanus za velrybami**: v prosinci už velryby jižní téměř všechny opustily záliv Walker Bay a Hermanus Whale Cruises provozuje plavby za velrybami jen od 1. června do 30. listopadu. Sezonu uvádí náš [průvodce Hermanusem](south-africa/hermanus).",
-        "**Mara za přechody řeky**: stáda opouštějí Keňu do listopadu a tráví prosinec až březen kolem Ndutu v Tanzanii, takže prosincové safari v Maře uvidí stálá zvířata, ale žádnou migraci. Měsíce přechodů uvádí náš [průvodce Maasai Marou](kenya/maasai-mara)."
-      ]
-    }
-  ],
-  "faqs": [
-    {
-      "q": "Kde je v Africe v prosinci teplo a sucho?",
-      "a": "V Kapském Městě a Západním Kapsku, s průměrně 17 mm srážek v prosinci, a na Garden Route východně od nich. Západní pobřeží Mauricia a severní pobřeží Keni jsou horká a s málem deště; jižní keňské pobřeží má ještě přeháňky."
-    },
-    {
-      "q": "Je prosinec dobrý měsíc na safari v Africe?",
-      "a": "Ano, v severní Tanzanii: stáda pakoňů jsou od prosince do března zpět na pláních s krátkou trávou kolem Ndutu. Keňská Mara je zelená a klidnější, ale migrace tam tehdy není, a Kruger je v horké, mokré zelené sezoně."
-    },
-    {
-      "q": "Kolik stojí den v Africe v prosinci?",
-      "a": "Podle našich průvodců náklady na cestu stojí den na střední úrovni zhruba 150 EUR na osobu na Mauriciu, 155 EUR v Jihoafrické republice, 325 EUR v Keni, 390 EUR v Tanzanii a 505 EUR ve Rwandě, včetně pokojů, jídla, dopravy a poplatků v parcích. Od zhruba 20. prosince do začátku ledna ceny rostou."
-    },
-    {
-      "q": "Je prosinec dobrý čas na gorily ve Rwandě?",
-      "a": "Ano: deště v prosinci slábnou, s 16 deštivými dny v Musanze proti 22 v listopadu, a povolení ke gorilám stojí 1 050 USD místo 1 500 USD, pokud také strávíte dvě placené noci v Akageře nebo Nyungwe. Tamní parkové lodge účtují od 15. prosince sazby vysoké sezony."
-    },
-    {
-      "q": "Které státní svátky ovlivňují cestování po Africe v prosinci?",
-      "a": "Boží hod vánoční je svátek ve všech šesti zemích a 26. prosince v Jihoafrické republice, Keni, Tanzanii, Namibii a Rwandě. Tanzanie má Den nezávislosti 9. prosince, Namibie Mezinárodní den lidských práv 10. prosince, Keňa Jamhuri Day 12. prosince a Jihoafrická republika Den smíření 16. prosince."
-    }
-  ],
-  "food": [],
-  "hotelBases": [
-    {
-      "name": "Gardens a Oranjezicht",
-      "note": "Pod Stolovou horou a blízko Kloof Street, pro lanovku za jasných prosincových rán.",
-      "hotels": [
-        {},
-        {},
-        {}
-      ]
-    },
-    {
-      "name": "Ndutu (jižní Serengeti)",
-      "note": "Na pláních s krátkou trávou, kde se stáda od prosince pasou.",
-      "hotels": [
-        {},
-        {},
-        {}
-      ]
-    },
-    {
-      "name": "Kinigi · u kanceláře parku Volcanoes",
-      "note": "Vedle parkové kanceláře, odkud každý trek za gorilami začíná, když deště slábnou.",
-      "hotels": [
-        {},
-        {},
-        {}
-      ]
-    },
-    {
-      "name": "Flic en Flac",
-      "note": "Na sušším západním pobřeží, s teplým letním mořem a potápěním na útesu u pobřeží.",
-      "hotels": [
-        {},
-        {},
-        {}
-      ]
-    },
-    {
-      "name": "Diani Beach",
-      "note": "Na pláži jižního pobřeží na dny po safari, když se otevírá plážová sezona.",
-      "hotels": [
-        {},
-        {},
-        {}
-      ]
-    }
-  ],
-  "sources": [
-    {
-      "label": "Světová meteorologická organizace · klima Kapského Města",
-      "supports": "Normály stanice Kapské Město 1961-1990, prosinec: průměrné maximum 24,9 °C, minimum 14,9 °C, 17 mm srážek za 6,2 deštivého dne; v červnu 93 mm."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima Port Elizabeth (Gqeberha)",
-      "supports": "Normály stanice Port Elizabeth 1981-2010, prosinec: 45 mm srážek, průměrné maximum 24,3 °C."
-    },
-    {
-      "label": "South African Tourism · Exploring the False Bay coastline",
-      "supports": "False Bay sahá od Muizenbergu k Cape Point; její voda pochází z Indického oceánu a je asi o 5,5 °C teplejší než v Table Bay; v létě jihovýchodní větry."
-    },
-    {
-      "label": "Vláda Jihoafrické republiky · Státní svátky",
-      "supports": "Den smíření 16. prosince, Boží hod vánoční 25. prosince, Day of Goodwill 26. prosince; státní svátek, který připadne na neděli, dává následující pondělí."
-    },
-    {
-      "label": "Department of Basic Education · Školní kalendář 2027 pro veřejné školy (Government Gazette)",
-      "supports": "4. období končí na začátku prosince (v kalendáři 2027 8. prosince), kdy začínají dlouhé letní školní prázdniny; 16., 25. a 26. prosince jsou státní svátky."
-    },
-    {
-      "label": "Pace Car Rental · Ceny pronájmu aut v Kapském Městě",
-      "supports": "Malé auto s automatickou převodovkou, 7+ dní: 665 ZAR za den od 10. prosince 2026 do 10. ledna 2027; 615 ZAR od 17. listopadu do 9. prosince 2026 a od 11. ledna 2027 do 15. dubna 2027."
-    },
-    {
-      "label": "SANBI · Kirstenbosch Summer Sunset Concerts 2026/27",
-      "supports": "Sezona od 22. listopadu 2026 do 28. března 2027; brány v 16:00, hudba od 17:15 (několik koncertů od 17:30) do 19:00 většinu nedělí; novoroční koncert 31. prosince."
-    },
-    {
-      "label": "NASA Earth Observatory · Circling the Serengeti",
-      "supports": "Od prosince do března se většina pakoňů shromažďuje kolem Ndutu, na jižním cípu serengetských plání v chráněné oblasti Ngorongoro; telení každý únor; stáda se k Ndutu vracejí do listopadu, když začínají deště."
-    },
-    {
-      "label": "Deutscher Wetterdienst (německá národní meteorologická služba) · Klimatická tabulka, letiště Kilimandžáro (PDF)",
-      "supports": "Letiště Kilimandžáro, 891 m: v prosinci 65 mm za 6,5 dne s alespoň 1 mm, v listopadu 87 mm za 9,1 dne; průměrné denní maximum v prosinci 32,0 °C a minimum 18,4 °C (1975-1992)."
-    },
-    {
-      "label": "Jaynevy Tours · Poplatky v tanzanských parcích pro 2026 a 2027",
-      "supports": "Poplatek chráněné oblasti Ngorongoro tohoto provozovatele 70,80 USD na dospělého za 24 hodin včetně 18% DPH, poplatek, který naši průvodci po Tanzanii používají pro Ndutu. Dokládá jen tento provozovatelem uvedený údaj."
-    },
-    {
-      "label": "Ngorongoro Crater Tanzania (web provozovatele) · Sazby chráněné oblasti Ngorongoro",
-      "supports": "Koncesní poplatek uvedený na tomto webu 50 USD za noc bez DPH pro dospělé mimo východní Afriku ubytované v lodge a stanových táborech v chráněné oblasti (asi 59 USD s 18% DPH). Dokládá jen tento provozovatelem uvedený údaj."
-    },
-    {
-      "label": "African Spice Safaris · Sazby Ndutu Safari Lodge",
-      "supports": "Sazby této lodge pro 2026: 520 USD dvoulůžko s plnou penzí od 1. dubna do 15. prosince, 700 USD od 16. prosince a v lednu až březnu; koncesní poplatek navíc. Dokládá jen sazby tohoto podniku."
-    },
-    {
-      "label": "Lonely Planet · Nejlepší doba k návštěvě Tanzanie",
-      "supports": "Během vánočních a novoročních prázdnin, od poloviny prosince do prvního týdne v lednu, ceny prudce rostou, s nižšími sazbami mimo sezonu na obou stranách."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima Zanzibar (1971-2000)",
-      "supports": "Zanzibar, průměrný počet deštivých dní: 13 v prosinci, 7 v lednu."
-    },
-    {
-      "label": "Tanzania National Parks · Brožura Národního parku Kilimandžáro",
-      "supports": "Období sucha od konce června do září a od prosince do začátku března, s chladnými nocemi a úplně jasnými dny."
-    },
-    {
-      "label": "Lonely Planet · Průvodce výstupem na Kilimandžáro",
-      "supports": "Nejlepší měsíce na výstup jsou období sucha, od konce června do října a od konce prosince do února."
-    },
-    {
-      "label": "Tanzanská centrální banka · Státní svátky 2025",
-      "supports": "Státní svátky s pevným datem zahrnují Den nezávislosti (9. prosince), Boží hod vánoční (25. prosince) a druhý svátek vánoční, Boxing Day (26. prosince)."
-    },
-    {
-      "label": "Visit Rwanda (Rwanda Development Board) · Počasí",
-      "supports": "Dvě období dešťů, od poloviny února do května a od poloviny září do poloviny prosince; období sucha od června do poloviny září."
-    },
-    {
-      "label": "Světová meteorologická organizace (WWIS) · klima Musanze (Rwanda Meteorology Agency)",
-      "supports": "Musanze 1961-1990, prosinec: 83,0 mm za 16 deštivých dní, průměrné maximum 24,2 °C, minimum 10,7 °C; říjen 162,2 mm a listopad 147,4 mm, oba za 22 dní; duben 23 deštivých dní."
-    },
-    {
-      "label": "Rwanda Development Board · Sleva v nízké sezoně (rezervační portál)",
-      "supports": "30% sleva na povolení ke gorilám od listopadu do května se dvěma placenými nocemi v Akageře a/nebo Nyungwe a jednou placenou aktivitou, nebo po jedné noci v každém parku za sebou; jedno zlevněné povolení na dvě noci pobytu."
-    },
-    {
-      "label": "Rwanda Development Board · Sledování horských goril (rezervační portál)",
-      "supports": "Povolení ke gorilám 1 500 USD."
-    },
-    {
-      "label": "Visit Rwanda (RDB) · Sledování goril",
-      "supports": "Osm povolení na rodinu a den a 96 denně ve Rwandě; túry ve výšce 2 500 až 4 000 m; rezervujte předem."
-    },
-    {
-      "label": "Národní park Akagera · Ceník Ruzizi Tented Lodge 2026-2027 (PDF)",
-      "supports": "Nízká sezona od 1. března do 31. května a od 1. října do 14. prosince; vysoká sezona od 15. prosince do 28. února a od 1. června do 30. září."
-    },
-    {
-      "label": "Ministerstvo veřejné služby a práce (Rwanda) · Prezidentské nařízení o státních svátcích (2022)",
-      "supports": "Státní svátky zahrnují 25. prosince (Boží hod vánoční) a 26. prosince (druhý svátek vánoční, Boxing Day); svátek připadající na víkend se přesouvá na následující pracovní den a dva po sobě jdoucí svátky o víkendu se nahrazují jedním pracovním dnem."
-    },
-    {
-      "label": "Britské FCDO · Rwanda, doporučení pro cesty: bezpečnost a ochrana",
-      "supports": "Umuganda každou poslední sobotu v měsíci; většina běžných služeb je zavřená od 07:00 do 11:00."
-    },
-    {
-      "label": "Kigali Genocide Memorial · Know before you go",
-      "supports": "Každoročně zavřeno na Boží hod vánoční a na Nový rok; v poslední sobotu v měsíci otevřeno od 13:00 do 17:00 kvůli Umugandě."
-    },
-    {
-      "label": "Mauritius Tourism Promotion Authority · Počasí na Mauriciu",
-      "supports": "Léto od listopadu do dubna; voda 26 až 30 °C; slunečná rána takřka bez větru; potápění nejoblíbenější od listopadu do dubna, kolem 100 potápěčských míst; túry mnohem příjemnější od května do října."
-    },
-    {
-      "label": "WMO World Weather Information Service · Port Louis",
-      "supports": "Port Louis 1971-2000, prosinec: průměrné maximum 31,1 °C, minimum 23,2 °C, 85,0 mm za 6 deštivých dní."
-    },
-    {
-      "label": "WMO World Weather Information Service · Plaisance",
-      "supports": "Plaisance 1971-2000, prosinec: 172,0 mm za 12 deštivých dní."
-    },
-    {
-      "label": "WMO World Weather Information Service · Vacoas",
-      "supports": "Vacoas 1971-2000, prosinec: 197,0 mm za 13 deštivých dní."
-    },
-    {
-      "label": "Britské FCDO · Mauricius, doporučení pro cesty: bezpečnost a ochrana",
-      "supports": "Sezona tropických cyklon obvykle trvá od listopadu do května; během cyklony nesmíte opustit své ubytování a pojištění aut často přestává platit."
-    },
-    {
-      "label": "Statistics Mauritius · Mezinárodní cestovní ruch, leden až září 2026",
-      "supports": "Příjezdy turistů po měsících, 2024 a 2025: prosinec je v obou letech nejvyšším měsícem (154 208 a 161 440)."
-    },
-    {
-      "label": "Úřad premiéra, Mauricius · Hlavní body jednání vlády, 20. listopadu 2026",
-      "supports": "Festival Internasional Kreol, každoroční akce, od 14. do 20. prosince 2026; noční trhy od 14. prosince 2026 (v Port Louis od 18. prosince) do začátku ledna 2027."
-    },
-    {
-      "label": "Mauritius Tourism Promotion Authority · Festivaly na Mauriciu",
-      "supports": "Boží hod vánoční je státní svátek; ohňostroje většinu nocí od Štědrého dne do Silvestra."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima města Mombasa",
-      "supports": "Mombasa: v prosinci 75 mm za 7 deštivých dní, průměrné maximum 31,6 °C; v únoru 15 mm."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima města Malindi",
-      "supports": "Malindi: v prosinci 35 mm za 3 deštivé dny, průměrné maximum 30,8 °C."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima města Narok",
-      "supports": "Narok, stanice nejblíže Maasai Maře: v prosinci 75,9 mm."
-    },
-    {
-      "label": "Vláda okresu Narok · poplatky a sazby v Národní rezervaci Maasai Mara 2025/26",
-      "supports": "Dospělý nerezident 200 USD ve vysoké sezoně, od července do prosince, a 100 USD v nízké sezoně, od ledna do června."
-    },
-    {
-      "label": "Masai Mara Travel · 4denní safari v Masai Maře",
-      "supports": "Soukromé čtyřdenní safari autem na dospělého při sdílení: 1 490 USD od 1. října do 19. prosince 2026, 1 960 USD od 20. prosince 2026 do 2. ledna 2027. Stejný provozovatel vede naši trasu kenya-10-days (Amboseli, jezero Naivasha a Mara)."
-    },
-    {
-      "label": "Kenya Law Reform Commission · Ústava Keni, článek 9",
-      "supports": "Jamhuri Day, který se slaví 12. prosince."
-    },
-    {
-      "label": "Office Holidays · Státní svátky v Keni 2027 (sekundární kalendář)",
-      "supports": "Jamhuri Day s náhradním dnem, Boží hod vánoční a druhý svátek vánoční (Boxing Day) v roce 2027."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima Nelspruitu (Mbombela)",
-      "supports": "Nelspruit 1981-2010, prosinec: 115 mm, průměrné maximum 27,3 °C."
-    },
-    {
-      "label": "TravelHealthPro (NaTHNaC) · Jihoafrická republika",
-      "supports": "Malárie v nížinách Mpumalangy a Limpopa, včetně Krugeru: tablety se doporučují v období přenosu, od září do května."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima Durbanu",
-      "supports": "Durban 1961-1990, prosinec: 102 mm, průměrné maximum 26,9 °C."
-    },
-    {
-      "label": "South African Tourism · Pláže v Durbanu",
-      "supports": "Pláže v Durbanu a teplý Indický oceán; letní měsíce, prosinec až únor, jsou nejoblíbenější, s plnými plážemi od časného rána do tmy."
-    },
-    {
-      "label": "The Namibian · Nedbank Desert Dash se chystá na 22. ročník",
-      "supports": "401 km dlouhý závod z Windhoeku do Swakopmundu 11. a 12. prosince 2026, 22. ročník."
-    },
-    {
-      "label": "Světová meteorologická organizace · klima Windhoeku",
-      "supports": "Windhoek 1961-1990, prosinec: průměrné maximum 31,4 °C, minimum 17,2 °C, 30,7 mm."
-    },
-    {
-      "label": "Deutscher Wetterdienst · Klimatafel Okaukuejo (PDF)",
-      "supports": "Okaukuejo, Etosha, 1974-1984, prosinec: průměrné denní maximum 35,2 °C, 39 mm."
-    },
-    {
-      "label": "TravelHealthPro (NaTHNaC) · Namibie",
-      "supports": "Vysoké riziko malárie od prosince do dubna v regionech Kunene, Omusati, Oshana, Ohangwena, Oshikoto, Omaheke a Otjozondjupa."
-    },
-    {
-      "label": "Namibia Tourism Board · Climate",
-      "supports": "Pobřeží je téměř bez deště; riziko malárie na severu a severovýchodě, nejvyšší od listopadu do dubna."
-    },
-    {
-      "label": "Namibia Tourism Board · Northern region",
-      "supports": "Nejlepší doba návštěvy květen až říjen; letní deště hlavně od prosince do března."
-    },
-    {
-      "label": "Bicycling South Africa · Jezdci se chystají na 401 kilometrů přes poušť Namib",
-      "supports": "Desert Dash v pátek a v sobotu (5. a 6. prosince 2025); víkend přivádí do Swakopmundu příval jezdců, doprovodných týmů, dobrovolníků a fanoušků."
-    },
-    {
-      "label": "Velvyslanectví Namibijské republiky ve Finsku · Státní svátky",
-      "supports": "Mezinárodní den lidských práv 10. prosince, Boží hod vánoční 25. prosince, Family Day 26. prosince; pondělí po svátku v neděli je také svátek."
-    },
-    {
-      "label": "Namibia Wildlife Resorts · /Ai-/Ais Hot Springs Spa",
-      "supports": "Stezka v kaňonu Fish River otevřena od 1. května do 15. září."
-    },
-    {
-      "label": "South African Tourism · Přijďte pozdravit obry",
-      "supports": "V prosinci jsou velryby jižní už téměř všechny pryč."
-    },
-    {
-      "label": "Hermanus Whale Cruises · Plavby za velrybami",
-      "supports": "Pozorování velryb tohoto provozovatele probíhá od 1. června do 30. listopadu."
-    }
-  ],
-  "airport": {
-    "name": "Mezinárodní letiště Kapské Město",
-    "onward": "Kapské Město je branou pro první prosincovou cestu; průvodci jednotlivých cest uvádějí letiště pro ostatní."
+ "lang": "cs",
+ "source": "where-to-go-in-africa-december",
+ "sourceModifiedAt": "2026-12-08",
+ "name": "Kam v Africe v prosinci",
+ "province": "Afrika",
+ "title": "Kam v Africe v prosinci: pět cest, které se na měsíc hodí",
+ "description": "Kde je v Africe v prosinci sucho, zeleno nebo teplo a kde vítězí vedro a bouře: pět cest s denními náklady, svátky a místy, která vynechat.",
+ "searchIntent": "Kam v prosinci cestovat po Africe: které země a oblasti mají dobré počasí nebo dobrou zvěř, které jsou příliš horké, mokré nebo mimo sezonu, denní náklady, prosincové svátky a akce a kam nejezdit.",
+ "intro": "Prosinec je léto jižně od rovníku a konec krátkých dešťů ve východní Africe. Kapské Město je nejsušší a nejjasnější, stáda pakoňů jsou zpět na pláních s krátkou trávou v jižním Serengeti, deště ve Rwandě slábnou, zatímco platí sleva na povolení ke gorilám, a na pobřežích Indického oceánu na Mauriciu a v Keni se otevírá plážová sezona. Je to také měsíc školních prázdnin, Vánoc a Nového roku, kdy nejlepší pokoje mizí první a ceny po zhruba 20. prosinci vyskočí. Tato stránka spojuje měsíc s pěti cestami, které fungují, u každé uvádí denní cenu vše v ceně z našich průvodců náklady na cestu, vyjmenovává svátky, které mění rezervaci, a jmenuje místa, která nechat na jiný měsíc.",
+ "answer": "Na suché a teplé dny v prosinci vyrazte do **Kapského Města a na Garden Route**. Za zvěří zvolte **severní Tanzanii**, kde jsou stáda zpět kolem Ndutu v jižním Serengeti, nebo **rwandské gorily**, kde deště slábnou a povolení stojí 1 050 USD místo 1 500 USD se dvěma nocemi v Akageře nebo Nyungwe. Za teplým mořem si vyberte **západní pobřeží Mauricia** nebo **pobřeží Keni po krátkém safari**. Den na střední úrovni stojí zhruba 155 EUR na osobu v Jihoafrické republice, 150 EUR na Mauriciu, 325 EUR v Keni, 390 EUR v Tanzanii a 505 EUR ve Rwandě, včetně pokojů a jídla. První okruh Namibií na vlastní pěst, velryby u Hermanusu a přechody řeky v Maře nechte na jiné měsíce. Noci od zhruba 20. prosince do začátku ledna rezervujte jako první: safari tábory a pronajatá auta tehdy účtují vrcholové sazby.",
+ "duration": "Jedna země na 7 až 10 dní, nebo Kapské Město a safari země na 14 dní.",
+ "base": "Kapské Město, Ndutu v jižním Serengeti, Kinigi u Národního parku Volcanoes, Flic en Flac, nebo pláž Diani.",
+ "season": "Prosinec: léto v jižní Africe a v Indickém oceánu, konec krátkých dešťů ve východní Africe a vánoční a novoroční špička všude.",
+ "cta": "Vyberte si cestu, která odpovídá počasí, jaké chcete, nejdřív rezervujte vánoční a novoroční noci a pak podle itineráře sestavte trasu.",
+ "keywords": [
+  "kam v Africe v prosinci",
+  "Afrika v prosinci",
+  "nejlepší místa v Africe v prosinci",
+  "prosincové safari Afrika",
+  "Kapské Město v prosinci",
+  "kam cestovat v prosinci"
+ ],
+ "sections": [
+  {
+   "title": "Prosinec v kostce",
+   "paragraphs": [
+    "Pět cest níže je těch, u nichž prosincové počasí a zvěř vycházejí vstříc plánu, který si dělá většina lidí: jízda městem a vinařskou oblastí, safari, trek za gorilami nebo plážový týden. Tabulka je shrnuje, včetně ceny dne na střední úrovni.",
+    "| Cesta | Prosincové počasí | Den na střední úrovni, na osobu | Svátky a akce |\n| --- | --- | --- | --- |\n| Kapské Město a Garden Route | Sucho, teplo a vítr | asi 155 EUR | Den smíření, 16. prosince; letní školní prázdniny |\n| Severní Tanzanie a stáda u Ndutu | Krátké deště slábnou; zelené pláně | asi 390 EUR | Den nezávislosti, 9. prosince |\n| Rwandské gorily | Deště slábnou po období dešťů od září do prosince | asi 505 EUR | Boží hod vánoční a druhý svátek vánoční; Umuganda v poslední sobotu |\n| Mauricius: západní pobřeží | Horko a vlhko, teplé moře; sezona cyklon | asi 150 EUR | Mezinárodní festival Kreol, obvykle v prosinci |\n| Pobřeží Keni po krátkém safari | Horko, na jižním pobřeží přeháňky | asi 325 EUR | Jamhuri Day, 12. prosince |",
+    "Každá denní cena na této stránce pochází z průvodce nákladů na cestu příslušné země: z jeho celkové ceny na střední úrovni, vše v ceně, na osobu při dvou lidech sdílejících pokoj, vydělené počtem dní a přepočtené na eura kurzem, který ten průvodce uvádí. Zahrnuje pokoje, jídlo, místní dopravu, vstupné do parků, aktivity a rezervu; navíc je jen mezinárodní let. Každý průvodce počítá vlastní trasu, takže čísla ukazují cenovou úroveň země, ne nabídku pro vaše termíny."
+   ]
   },
-  "photos": {
-    "where-to-go-in-africa-december-1": {
-      "alt": "Pláž Camps Bay a domy pod Dvanácti apoštoly v Kapském Městě",
-      "caption": "Camps Bay na atlantském pobřeží Kapského Města, pod Dvanácti apoštoly: suché kapské léto je nejjistějším prosincovým počasím."
-    },
-    "where-to-go-in-africa-december-7": {
-      "alt": "Pakoň na břehu jezera Ndutu, za ním se v mělčině pasou plameňáci",
-      "caption": "Pakoň u jezera Ndutu v polovině prosince, kdy se stáda vracejí na pláně s krátkou trávou v jižním Serengeti"
-    },
-    "where-to-go-in-africa-december-6": {
-      "alt": "Samice gorily horské kojí mládě mezi zelenými rostlinami v Národním parku Volcanoes ve Rwandě",
-      "caption": "Samice gorily s mládětem v Národním parku Volcanoes, kde slábnoucí prosincové deště udržují svahy zelené."
-    },
-    "where-to-go-in-africa-december-4": {
-      "alt": "Bílý písek, palmy a doškové slunečníky u Flic en Flac na západním pobřeží Mauricia za soumraku",
-      "caption": "Pláž Flic en Flac za soumraku na západním pobřeží Mauricia, v létě sušší straně ostrova."
-    },
-    "where-to-go-in-africa-december-5": {
-      "alt": "Dlouhá bílá pláž s palmami v Diani na jižním pobřeží Keni",
-      "caption": "Pláž Diani jižně od Mombasy na začátku keňské plážové sezony."
-    }
+  {
+   "title": "Kapské Město, Winelands a Garden Route",
+   "paragraphs": [
+    "Prosinec je kapské léto: podle normálů WMO z let 1961 až 1990 má Kapské Město v průměru 17 mm srážek asi za 6 dní, průměrné maximum 24,9 °C a minimum 14,9 °C, proti 93 mm v červnu. To je počasí na lanovku na Stolovou horu, jízdu na Cape Point a dlouhé večery na vinných farmách ve Stellenboschi a Franschhoeku. Háček je jihovýchodní vítr, silný letní vítr. Na koupání zvolte Muizenberg na False Bay, kde voda pochází z Indického oceánu a je asi o 5,5 °C teplejší než v Table Bay na atlantské straně.",
+    "Náš průvodce [Jihoafrická republika za 10 dní](south-africa/south-africa-10-days) tráví čtyři noci v Kapském Městě, dvě ve Stellenboschi a tři v Knysně na Garden Route, kde má Gqeberha, nejbližší stanice WMO, v prosinci v průměru 45 mm srážek a maximum 24,3 °C.",
+    "**Jihoafrická republika stojí zhruba 155 EUR na den, vše v ceně**, na střední úrovni, 29 400 ZAR na osobu za deset dní, podle našeho [průvodce náklady na cestu do Jihoafrické republiky](south-africa/south-africa-trip-cost). Je spočítaná na sazby ze začátku prosince; od 10. prosince do 10. ledna stojí malé auto s automatickou převodovkou půjčené v Kapském Městě na týden nebo déle 665 ZAR za den místo 615 ZAR.",
+    "Dlouhé jihoafrické letní školní prázdniny obvykle začínají začátkem prosince a následují tři státní svátky: **Den smíření 16. prosince**, **Boží hod vánoční 25. prosince** a **Day of Goodwill 26. prosince**, přičemž když některý připadne na neděli, volné je pondělí. Většinu nedělí od konce listopadu do konce března zaplňují Kirstenbosch Summer Sunset Concerts trávníky botanické zahrady od 17:15 nebo 17:30 do 19:00, s novoročním koncertem 31. prosince; zbytek roku najdete v našem [kalendáři festivalů v Jihoafrické republice](south-africa/festivals-and-events-south-africa). Pod horou v Gardens a Oranjezicht náš [průvodce ubytováním v Kapském Městě](south-africa/where-to-stay-cape-town) vybírá The Cape Colonial, La Grenadine Petit Hotel a Four Rosmead."
+   ]
   },
-  "review": {
-    "status": "translated",
-    "translatedAt": "2026-12-08",
-    "translator": "Claude (Sonnet)"
+  {
+   "title": "Severní Tanzanie: stáda zpět u Ndutu",
+   "paragraphs": [
+    "V prosinci se pakoni vrátili na jih. Od prosince do března se většina stád pase na pláních s krátkou trávou kolem Ndutu, v chráněné oblasti Ngorongoro na jižním cípu serengetských plání, a následuje telení, které vrcholí v únoru. Krátké deště, které přivedly trávu zpět, slábnou: mezinárodní letiště Kilimandžáro, stanice nejblíže Arushe, má v prosinci podle klimatické tabulky německé meteorologické služby v průměru 65 mm za 6,5 deštivého dne, proti 87 mm za 9,1 dne v listopadu, s horkými dny kolem 32 °C. Pláně jsou zelené.",
+    "Náš průvodce [Tanzanie za 7 dní](tanzania/tanzania-7-days) vede přes Arushu, Tarangire, střední Serengeti a vysočinu Ngorongoro; v prosinci dejte noci v Serengeti raději Ndutu, jak s tábory a možností přeletu vysvětluje náš [průvodce Serengeti](tanzania/serengeti). Ndutu leží v chráněné oblasti Ngorongoro, takže platíte poplatek této oblasti místo poplatku za Serengeti: 70,80 USD na dospělého za 24 hodin, plus koncesní poplatek 59 USD na dospělého za noc v lodge nebo stálém stanovém táboře, oba včetně DPH.",
+    "**Tanzanie stojí zhruba 390 EUR na den, vše v ceně**, na střední úrovni, 4 270 USD na osobu za deset dní se Zanzibarem, podle našeho [průvodce náklady na cestu do Tanzanie](tanzania/tanzania-trip-cost). Toto číslo je spočítané na únor; u Ndutu stojí dvoulůžko v Ndutu Safari Lodge 520 USD s plnou penzí do 15. prosince a 700 USD od 16. prosince, podle sazeb pro rok 2026, takže první polovina měsíce je výhodnější.",
+    "Pokud přidáte Zanzibar, lepším plážovým měsícem je leden: ostrov má v prosinci v průměru 13 deštivých dní proti 7 v lednu. Období sucha na Kilimandžáru od prosince do února začíná ve druhé polovině měsíce, takže výstup rezervujte od konce prosince; náš [průvodce Kilimandžárem](tanzania/kilimanjaro) srovnává trasy. **Den nezávislosti 9. prosince**, **Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)** jsou státní svátky. U Ndutu náš [průvodce ubytováním v Tanzanii](tanzania/where-to-stay-tanzania) vybírá Ndutu Safari Lodge, Lake Ndutu Luxury Tented Lodge a Lake Masek Tented Camp."
+   ]
+  },
+  {
+   "title": "Rwanda: gorily, když deště slábnou",
+   "paragraphs": [
+    "Druhé rwandské období dešťů trvá od poloviny září do poloviny prosince, takže prosinec je měsíc, kdy povolí. Musanze, město pod Národním parkem Volcanoes, má v prosinci v průměru 83,0 mm srážek za 16 deštivých dní, asi polovinu říjnových a listopadových úhrnů a mnohem méně než 23 deštivých dní v dubnu, s maximy 24,2 °C a chladnými nocemi kolem 10,7 °C. Počítejte s přeháňkou v některé dny a s blátivými stezkami na svazích sopek, kam treky stoupají do výšky mezi 2 500 a 4 000 m.",
+    "Prosinec spadá také do slevy na povolení od listopadu do května: Rwanda Development Board prodává povolení ke gorilám za **1 050 USD** místo **1 500 USD**, pokud zaplatíte i dvě noci v Akageře a/nebo Nyungwe s jednou tamní aktivitou, nebo po jedné noci v každé v po sobě jdoucích nocích. Náš průvodce [Rwanda za 9 dní](rwanda/rwanda-9-days) je kolem toho pravidla postaven a [Rwanda za 5 dní](rwanda/rwanda-5-days) je krátká verze za plnou cenu. Prodává se jen 96 povolení denně, takže své kupte dřív než lodge.",
+    "**Rwanda stojí zhruba 505 EUR na den, vše v ceně**, na střední úrovni, 5 490 USD na osobu za deset dní od 1. listopadu do 14. prosince, podle našeho [průvodce náklady na cestu do Rwandy](rwanda/rwanda-trip-cost). Od 15. prosince přecházejí parkové lodge v Akageře a Nyungwe na sazby vysoké sezony a stejná cesta stojí zhruba 5 650 USD na osobu: pro nejnižší celkovou cenu rezervujte první polovinu měsíce.",
+    "**Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)** jsou státní svátky; když některý připadne na víkend, volný je následující pracovní den, a když oba, nahradí je jediný pracovní den. Umuganda, dopoledne společné práce v poslední sobotu v měsíci, zavírá většinu služeb od 07:00 do 11:00 a Památník genocidy v Kigali je zavřený na Boží hod vánoční a na Nový rok. [Průvodce trekem za gorilami](rwanda/gorilla-trekking-rwanda) popisuje instruktáž a túru. V Kinigi, u parkové kanceláře, náš [průvodce ubytováním ve Rwandě](rwanda/where-to-stay-rwanda) vybírá Mountain Gorilla View Lodge, Amakoro Songa Lodge a Wilderness Bisate Lodge."
+   ]
+  },
+  {
+   "title": "Mauricius: teplé moře na západním pobřeží",
+   "paragraphs": [
+    "Prosinec je na Mauriciu plné léto: horko a vlhko, s mořem 26 až 30 °C od listopadu do dubna a klidnými slunečnými rány. Port Louis na chráněné západní straně má v prosinci v průměru 85 mm srážek za 6 dní s maximem 31,1 °C, zatímco Plaisance u letiště na jihovýchodě má 172 mm a Vacoas na centrální plošině 197 mm, podle normálů WMO z let 1971 až 2000. Zůstaňte proto na západním pobřeží a túry si nechte na květen až říjen, kdy jsou příjemnější. Léto je hlavní potápěčská sezona, s asi 100 potápěčskými místy kolem ostrova. Prosinec spadá také do sezony cyklon, která obvykle trvá od listopadu do května. Pokud nějaká přijde, musíte zůstat ve svém ubytování a pojištění auta vás často přestane krýt, proto nechte na konci cesty volný den.",
+    "Náš průvodce [Mauricius za 7 dní](mauritius/mauritius-7-days) tráví tři noci ve Flic en Flac a tři v Grand Baie; náš [průvodce Flic en Flac](mauritius/flic-en-flac-and-the-west) popisuje pláž a potápění na útesu u pobřeží.",
+    "**Mauricius stojí zhruba 150 EUR na den, vše v ceně**, na střední úrovni, 77 500 MUR na osobu za deset dní, podle našeho [průvodce náklady na cestu na Mauricius](mauritius/mauritius-trip-cost). Prosinec je pro příjezdy návštěvníků nejrušnějším měsícem ostrova, takže pokoje rezervujte brzy.",
+    "**Mezinárodní festival Kreol**, několik dní kreolské hudby, tance a jídla po celém ostrově, se obvykle koná v prosinci, v termínech, které vláda stanoví v listopadu; města pořádají od poloviny prosince noční trhy, od Štědrého dne do Silvestra se většinu nocí střílí ohňostroje a **Boží hod vánoční** je státním svátkem. Termíny najdete v našem [průvodci festivaly na Mauriciu](mauritius/festivals-and-events-mauritius). Ve Flic en Flac náš [průvodce ubytováním na Mauriciu](mauritius/where-to-stay-mauritius) vybírá Rayan Tourist Villa, Gosun Beach Residence a Sugar Beach."
+   ]
+  },
+  {
+   "title": "Keňa: krátké safari a pak pobřeží",
+   "paragraphs": [
+    "Prosinec otevírá keňskou plážovou sezonu, i když jižní pobřeží ještě není nejsušší. Mombasa má v prosinci v průměru 75 mm srážek za 7 deštivých dní proti 15 mm v únoru, zatímco Malindi, u Watamu na severním pobřeží, má 35 mm za 3 dny, s maximy kolem 31 °C v obou. V Maře zanechávají krátké deště zelené pláně: Narok, stanice nejblíže rezervaci, má v prosinci v průměru 75,9 mm srážek. Pakoni jsou tou dobou zpět v Tanzanii, takže prosincové safari je za místními lvy, slony a dalšími zvířaty, a ne za přechody řeky.",
+    "Náš průvodce [Keňa za 10 dní](kenya/kenya-10-days) dělá přesně tuto cestu: Amboseli, jezero Naivasha a dvě noci v Maasai Maře, pak tři noci na pláži Diani. Pro sušší severní pobřeží viz náš [průvodce Watamu](kenya/watamu).",
+    "**Keňa stojí zhruba 325 EUR na den, vše v ceně**, na střední úrovni, 3 615 USD na osobu za deset dní, podle našeho [průvodce náklady na cestu do Keni](kenya/kenya-trip-cost), spočítaného na leden až březen. Prosinec je dražší: poplatek za vstup do rezervace Mara činí 200 USD na dospělého nerezidenta za den od července do prosince a 100 USD od 1. ledna a Masai Mara Travel, provozovatel této trasy, účtuje za soukromé čtyřdenní safari autem v Maře 1 490 USD na dospělého při sdílení do 19. prosince a 1 960 USD od 20. prosince do 2. ledna.",
+    "**Jamhuri Day, 12. prosince**, je keňský státní svátek, po kterém následují **Boží hod vánoční** a **druhý svátek vánoční (Boxing Day)**; když svátek připadne na neděli, volné je pondělí. Roční termíny uvádí náš [kalendář festivalů v Keni](kenya/festivals-and-events-kenya). Na Diani Beach Road náš [průvodce ubytováním v Keni](kenya/where-to-stay-kenya) vybírá PrideInn Hotel Diani Beach, Southern Palms Beach Resort a Almanara Luxury Boutique Hotel & Villas."
+   ]
+  },
+  {
+   "title": "Dobré i v prosinci",
+   "paragraphs": [
+    "Na tento měsíc se hodí ještě čtyři cesty, s výhradami."
+   ],
+   "bullets": [
+    "**Kruger v zelené sezoně.** Mbombela u parku má v prosinci v průměru 115 mm srážek a maxima 27,3 °C: park je zelený, horký a mokrý. Je to také sezona malárie v Krugeru, od září do května, kdy britská zdravotní služba pro cestovatele doporučuje tablety. Náš [průvodce Krugerem](south-africa/kruger-national-park) srovnává rest campy a soukromé rezervace.",
+    "**Pláže v Durbanu.** Durban má v prosinci v průměru 102 mm srážek a maximum 26,9 °C a jeho pláže jsou obrácené k teplému Indickému oceánu; prosinec až únor jsou jejich nejoblíbenější měsíce, s plnými plážemi od časného rána. Viz náš [průvodce Durbanem](south-africa/durban).",
+    "**Swakopmund a namibijské pobřeží.** Pobřeží je téměř bez deště, zatímco vnitrozemí je nejteplejší. **Nedbank Desert Dash**, 401 km dlouhý závod horských kol z Windhoeku do Swakopmundu, se obvykle koná v pátek a v sobotu na začátku nebo v polovině prosince a jeho jezdci, doprovodné týmy a fanoušci zaplní v cíli Swakopmund. Náš [průvodce Swakopmundem](namibia/swakopmund) popisuje město; vánoční týdny rezervujte jako první.",
+    "**Kilimandžáro od konce prosince.** Tanzanský úřad parků uvádí prosinec až začátek března jako jedno ze dvou období sucha na hoře, s chladnými nocemi a jasnými dny. Výstup začněte po krátkých deštích, ve druhé polovině měsíce; náš [průvodce Kilimandžárem](tanzania/kilimanjaro) srovnává trasy."
+   ]
+  },
+  {
+   "title": "Kam v prosinci nejezdit a proč",
+   "paragraphs": [
+    "V těchto místech je prosinec pro běžnou cestu nevýhodou. Každé má lepší měsíc, který uvádí jeho průvodce, kdy navštívit."
+   ],
+   "bullets": [
+    "**První okruh Namibií na vlastní pěst** (Sossusvlei a Etosha): Windhoek má v prosinci průměrné maximum 31,4 °C a Okaukuejo v Etoshe 35,2 °C a začínají letní deště; nejlepší měsíce Etoshy na pozorování zvěře jsou květen až říjen. Britská zdravotní služba pro cestovatele hodnotí riziko malárie v regionech kolem Etoshy od prosince do dubna jako vysoké. Jeďte od května do října; proč, vysvětluje náš [průvodce, kdy navštívit Namibii](namibia/best-time-namibia). Namibijské svátky tohoto měsíce jsou **Mezinárodní den lidských práv, 10. prosince**, **Boží hod vánoční** a **Family Day, 26. prosince**, přičemž když připadne na neděli, volné je pondělí.",
+    "**Túra kaňonem Fish River**: stezka je otevřená jen od 1. května do 15. září. Sezonu pro túry uvádí náš [průvodce kaňonem Fish River](namibia/fish-river-canyon).",
+    "**Hermanus za velrybami**: v prosinci už velryby jižní téměř všechny opustily záliv Walker Bay a Hermanus Whale Cruises provozuje plavby za velrybami jen od 1. června do 30. listopadu. Sezonu uvádí náš [průvodce Hermanusem](south-africa/hermanus).",
+    "**Mara za přechody řeky**: stáda opouštějí Keňu do listopadu a tráví prosinec až březen kolem Ndutu v Tanzanii, takže prosincové safari v Maře uvidí stálá zvířata, ale žádnou migraci. Měsíce přechodů uvádí náš [průvodce Maasai Marou](kenya/maasai-mara)."
+   ]
   }
+ ],
+ "faqs": [
+  {
+   "q": "Kde je v Africe v prosinci teplo a sucho?",
+   "a": "V Kapském Městě a Západním Kapsku, s průměrně 17 mm srážek v prosinci, a na Garden Route východně od nich. Západní pobřeží Mauricia a severní pobřeží Keni jsou horká a s málem deště; jižní keňské pobřeží má ještě přeháňky."
+  },
+  {
+   "q": "Je prosinec dobrý měsíc na safari v Africe?",
+   "a": "Ano, v severní Tanzanii: stáda pakoňů jsou od prosince do března zpět na pláních s krátkou trávou kolem Ndutu. Keňská Mara je zelená a klidnější, ale migrace tam tehdy není, a Kruger je v horké, mokré zelené sezoně."
+  },
+  {
+   "q": "Kolik stojí den v Africe v prosinci?",
+   "a": "Podle našich průvodců náklady na cestu stojí den na střední úrovni zhruba 150 EUR na osobu na Mauriciu, 155 EUR v Jihoafrické republice, 325 EUR v Keni, 390 EUR v Tanzanii a 505 EUR ve Rwandě, včetně pokojů, jídla, dopravy a poplatků v parcích. Od zhruba 20. prosince do začátku ledna ceny rostou."
+  },
+  {
+   "q": "Je prosinec dobrý čas na gorily ve Rwandě?",
+   "a": "Ano: deště v prosinci slábnou, s 16 deštivými dny v Musanze proti 22 v listopadu, a povolení ke gorilám stojí 1 050 USD místo 1 500 USD, pokud také strávíte dvě placené noci v Akageře nebo Nyungwe. Tamní parkové lodge účtují od 15. prosince sazby vysoké sezony."
+  },
+  {
+   "q": "Které státní svátky ovlivňují cestování po Africe v prosinci?",
+   "a": "Boží hod vánoční je svátek ve všech šesti zemích a 26. prosince v Jihoafrické republice, Keni, Tanzanii, Namibii a Rwandě. Tanzanie má Den nezávislosti 9. prosince, Namibie Mezinárodní den lidských práv 10. prosince, Keňa Jamhuri Day 12. prosince a Jihoafrická republika Den smíření 16. prosince."
+  }
+ ],
+ "food": [],
+ "hotelBases": [
+  {
+   "name": "Gardens a Oranjezicht",
+   "note": "Pod Stolovou horou a blízko Kloof Street, pro lanovku za jasných prosincových rán.",
+   "hotels": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "name": "Ndutu (jižní Serengeti)",
+   "note": "Na pláních s krátkou trávou, kde se stáda od prosince pasou.",
+   "hotels": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "name": "Kinigi · u kanceláře parku Volcanoes",
+   "note": "Vedle parkové kanceláře, odkud každý trek za gorilami začíná, když deště slábnou.",
+   "hotels": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "name": "Flic en Flac",
+   "note": "Na sušším západním pobřeží, s teplým letním mořem a potápěním na útesu u pobřeží.",
+   "hotels": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "name": "Diani Beach",
+   "note": "Na pláži jižního pobřeží na dny po safari, když se otevírá plážová sezona.",
+   "hotels": [
+    {},
+    {},
+    {}
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "label": "Světová meteorologická organizace · klima Kapského Města",
+   "supports": "Normály stanice Kapské Město 1961-1990, prosinec: průměrné maximum 24,9 °C, minimum 14,9 °C, 17 mm srážek za 6,2 deštivého dne; v červnu 93 mm."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima Port Elizabeth (Gqeberha)",
+   "supports": "Normály stanice Port Elizabeth 1981-2010, prosinec: 45 mm srážek, průměrné maximum 24,3 °C."
+  },
+  {
+   "label": "South African Tourism · Exploring the False Bay coastline",
+   "supports": "False Bay sahá od Muizenbergu k Cape Point; její voda pochází z Indického oceánu a je asi o 5,5 °C teplejší než v Table Bay; v létě jihovýchodní větry."
+  },
+  {
+   "label": "Vláda Jihoafrické republiky · Státní svátky",
+   "supports": "Den smíření 16. prosince, Boží hod vánoční 25. prosince, Day of Goodwill 26. prosince; státní svátek, který připadne na neděli, dává následující pondělí."
+  },
+  {
+   "label": "Department of Basic Education · Školní kalendář 2027 pro veřejné školy (Government Gazette)",
+   "supports": "4. období končí na začátku prosince (v kalendáři 2027 8. prosince), kdy začínají dlouhé letní školní prázdniny; 16., 25. a 26. prosince jsou státní svátky."
+  },
+  {
+   "label": "Pace Car Rental · Ceny pronájmu aut v Kapském Městě",
+   "supports": "Malé auto s automatickou převodovkou, 7+ dní: 665 ZAR za den od 10. prosince 2026 do 10. ledna 2027; 615 ZAR od 17. listopadu do 9. prosince 2026 a od 11. ledna 2027 do 15. dubna 2027."
+  },
+  {
+   "label": "SANBI · Kirstenbosch Summer Sunset Concerts 2026/27",
+   "supports": "Sezona od 22. listopadu 2026 do 28. března 2027; brány v 16:00, hudba od 17:15 (několik koncertů od 17:30) do 19:00 většinu nedělí; novoroční koncert 31. prosince."
+  },
+  {
+   "label": "NASA Earth Observatory · Circling the Serengeti",
+   "supports": "Od prosince do března se většina pakoňů shromažďuje kolem Ndutu, na jižním cípu serengetských plání v chráněné oblasti Ngorongoro; telení každý únor; stáda se k Ndutu vracejí do listopadu, když začínají deště."
+  },
+  {
+   "label": "Deutscher Wetterdienst (německá národní meteorologická služba) · Klimatická tabulka, letiště Kilimandžáro (PDF)",
+   "supports": "Letiště Kilimandžáro, 891 m: v prosinci 65 mm za 6,5 dne s alespoň 1 mm, v listopadu 87 mm za 9,1 dne; průměrné denní maximum v prosinci 32,0 °C a minimum 18,4 °C (1975-1992)."
+  },
+  {
+   "label": "Jaynevy Tours · Poplatky v tanzanských parcích pro 2026 a 2027",
+   "supports": "Poplatek chráněné oblasti Ngorongoro tohoto provozovatele 70,80 USD na dospělého za 24 hodin včetně 18% DPH, poplatek, který naši průvodci po Tanzanii používají pro Ndutu. Dokládá jen tento provozovatelem uvedený údaj."
+  },
+  {
+   "label": "Ngorongoro Crater Tanzania (web provozovatele) · Sazby chráněné oblasti Ngorongoro",
+   "supports": "Koncesní poplatek uvedený na tomto webu 50 USD za noc bez DPH pro dospělé mimo východní Afriku ubytované v lodge a stanových táborech v chráněné oblasti (asi 59 USD s 18% DPH). Dokládá jen tento provozovatelem uvedený údaj."
+  },
+  {
+   "label": "African Spice Safaris · Sazby Ndutu Safari Lodge",
+   "supports": "Sazby této lodge pro 2026: 520 USD dvoulůžko s plnou penzí od 1. dubna do 15. prosince, 700 USD od 16. prosince a v lednu až březnu; koncesní poplatek navíc. Dokládá jen sazby tohoto podniku."
+  },
+  {
+   "label": "Lonely Planet · Nejlepší doba k návštěvě Tanzanie",
+   "supports": "Během vánočních a novoročních prázdnin, od poloviny prosince do prvního týdne v lednu, ceny prudce rostou, s nižšími sazbami mimo sezonu na obou stranách."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima Zanzibar (1971-2000)",
+   "supports": "Zanzibar, průměrný počet deštivých dní: 13 v prosinci, 7 v lednu."
+  },
+  {
+   "label": "Tanzania National Parks · Brožura Národního parku Kilimandžáro",
+   "supports": "Období sucha od konce června do září a od prosince do začátku března, s chladnými nocemi a úplně jasnými dny."
+  },
+  {
+   "label": "Lonely Planet · Průvodce výstupem na Kilimandžáro",
+   "supports": "Nejlepší měsíce na výstup jsou období sucha, od konce června do října a od konce prosince do února."
+  },
+  {
+   "label": "Tanzanská centrální banka · Státní svátky 2025",
+   "supports": "Státní svátky s pevným datem zahrnují Den nezávislosti (9. prosince), Boží hod vánoční (25. prosince) a druhý svátek vánoční, Boxing Day (26. prosince)."
+  },
+  {
+   "label": "Visit Rwanda (Rwanda Development Board) · Počasí",
+   "supports": "Dvě období dešťů, od poloviny února do května a od poloviny září do poloviny prosince; období sucha od června do poloviny září."
+  },
+  {
+   "label": "Světová meteorologická organizace (WWIS) · klima Musanze (Rwanda Meteorology Agency)",
+   "supports": "Musanze 1961-1990, prosinec: 83,0 mm za 16 deštivých dní, průměrné maximum 24,2 °C, minimum 10,7 °C; říjen 162,2 mm a listopad 147,4 mm, oba za 22 dní; duben 23 deštivých dní."
+  },
+  {
+   "label": "Rwanda Development Board · Sleva v nízké sezoně (rezervační portál)",
+   "supports": "30% sleva na povolení ke gorilám od listopadu do května se dvěma placenými nocemi v Akageře a/nebo Nyungwe a jednou placenou aktivitou, nebo po jedné noci v každém parku za sebou; jedno zlevněné povolení na dvě noci pobytu."
+  },
+  {
+   "label": "Rwanda Development Board · Sledování horských goril (rezervační portál)",
+   "supports": "Povolení ke gorilám 1 500 USD."
+  },
+  {
+   "label": "Visit Rwanda (RDB) · Sledování goril",
+   "supports": "Osm povolení na rodinu a den a 96 denně ve Rwandě; túry ve výšce 2 500 až 4 000 m; rezervujte předem."
+  },
+  {
+   "label": "Národní park Akagera · Ceník Ruzizi Tented Lodge 2026-2027 (PDF)",
+   "supports": "Nízká sezona od 1. března do 31. května a od 1. října do 14. prosince; vysoká sezona od 15. prosince do 28. února a od 1. června do 30. září."
+  },
+  {
+   "label": "Ministerstvo veřejné služby a práce (Rwanda) · Prezidentské nařízení o státních svátcích (2022)",
+   "supports": "Státní svátky zahrnují 25. prosince (Boží hod vánoční) a 26. prosince (druhý svátek vánoční, Boxing Day); svátek připadající na víkend se přesouvá na následující pracovní den a dva po sobě jdoucí svátky o víkendu se nahrazují jedním pracovním dnem."
+  },
+  {
+   "label": "Britské FCDO · Rwanda, doporučení pro cesty: bezpečnost a ochrana",
+   "supports": "Umuganda každou poslední sobotu v měsíci; většina běžných služeb je zavřená od 07:00 do 11:00."
+  },
+  {
+   "label": "Kigali Genocide Memorial · Know before you go",
+   "supports": "Každoročně zavřeno na Boží hod vánoční a na Nový rok; v poslední sobotu v měsíci otevřeno od 13:00 do 17:00 kvůli Umugandě."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Počasí na Mauriciu",
+   "supports": "Léto od listopadu do dubna; voda 26 až 30 °C; slunečná rána takřka bez větru; potápění nejoblíbenější od listopadu do dubna, kolem 100 potápěčských míst; túry mnohem příjemnější od května do října."
+  },
+  {
+   "label": "WMO World Weather Information Service · Port Louis",
+   "supports": "Port Louis 1971-2000, prosinec: průměrné maximum 31,1 °C, minimum 23,2 °C, 85,0 mm za 6 deštivých dní."
+  },
+  {
+   "label": "WMO World Weather Information Service · Plaisance",
+   "supports": "Plaisance 1971-2000, prosinec: 172,0 mm za 12 deštivých dní."
+  },
+  {
+   "label": "WMO World Weather Information Service · Vacoas",
+   "supports": "Vacoas 1971-2000, prosinec: 197,0 mm za 13 deštivých dní."
+  },
+  {
+   "label": "Britské FCDO · Mauricius, doporučení pro cesty: bezpečnost a ochrana",
+   "supports": "Sezona tropických cyklon obvykle trvá od listopadu do května; během cyklony nesmíte opustit své ubytování a pojištění aut často přestává platit."
+  },
+  {
+   "label": "Statistics Mauritius · Mezinárodní cestovní ruch, leden až září 2026",
+   "supports": "Příjezdy turistů po měsících, 2024 a 2025: prosinec je v obou letech nejvyšším měsícem (154 208 a 161 440)."
+  },
+  {
+   "label": "Úřad premiéra, Mauricius · Hlavní body jednání vlády, 20. listopadu 2026",
+   "supports": "Festival Internasional Kreol, každoroční akce, od 14. do 20. prosince 2026; noční trhy od 14. prosince 2026 (v Port Louis od 18. prosince) do začátku ledna 2027."
+  },
+  {
+   "label": "Mauritius Tourism Promotion Authority · Festivaly na Mauriciu",
+   "supports": "Boží hod vánoční je státní svátek; ohňostroje většinu nocí od Štědrého dne do Silvestra."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima města Mombasa",
+   "supports": "Mombasa: v prosinci 75 mm za 7 deštivých dní, průměrné maximum 31,6 °C; v únoru 15 mm."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima města Malindi",
+   "supports": "Malindi: v prosinci 35 mm za 3 deštivé dny, průměrné maximum 30,8 °C."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima města Narok",
+   "supports": "Narok, stanice nejblíže Maasai Maře: v prosinci 75,9 mm."
+  },
+  {
+   "label": "Vláda okresu Narok · poplatky a sazby v Národní rezervaci Maasai Mara 2025/26",
+   "supports": "Dospělý nerezident 200 USD ve vysoké sezoně, od července do prosince, a 100 USD v nízké sezoně, od ledna do června."
+  },
+  {
+   "label": "Masai Mara Travel · 4denní safari v Masai Maře",
+   "supports": "Soukromé čtyřdenní safari autem na dospělého při sdílení: 1 490 USD od 1. října do 19. prosince 2026, 1 960 USD od 20. prosince 2026 do 2. ledna 2027. Stejný provozovatel vede naši trasu kenya-10-days (Amboseli, jezero Naivasha a Mara)."
+  },
+  {
+   "label": "Kenya Law Reform Commission · Ústava Keni, článek 9",
+   "supports": "Jamhuri Day, který se slaví 12. prosince."
+  },
+  {
+   "label": "Office Holidays · Státní svátky v Keni 2027 (sekundární kalendář)",
+   "supports": "Jamhuri Day s náhradním dnem, Boží hod vánoční a druhý svátek vánoční (Boxing Day) v roce 2027."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima Nelspruitu (Mbombela)",
+   "supports": "Nelspruit 1981-2010, prosinec: 115 mm, průměrné maximum 27,3 °C."
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Jihoafrická republika",
+   "supports": "Malárie v nížinách Mpumalangy a Limpopa, včetně Krugeru: tablety se doporučují v období přenosu, od září do května."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima Durbanu",
+   "supports": "Durban 1961-1990, prosinec: 102 mm, průměrné maximum 26,9 °C."
+  },
+  {
+   "label": "South African Tourism · Pláže v Durbanu",
+   "supports": "Pláže v Durbanu a teplý Indický oceán; letní měsíce, prosinec až únor, jsou nejoblíbenější, s plnými plážemi od časného rána do tmy."
+  },
+  {
+   "label": "The Namibian · Nedbank Desert Dash se chystá na 22. ročník",
+   "supports": "401 km dlouhý závod z Windhoeku do Swakopmundu 11. a 12. prosince 2026, 22. ročník."
+  },
+  {
+   "label": "Světová meteorologická organizace · klima Windhoeku",
+   "supports": "Windhoek 1961-1990, prosinec: průměrné maximum 31,4 °C, minimum 17,2 °C, 30,7 mm."
+  },
+  {
+   "label": "Deutscher Wetterdienst · Klimatafel Okaukuejo (PDF)",
+   "supports": "Okaukuejo, Etosha, 1974-1984, prosinec: průměrné denní maximum 35,2 °C, 39 mm."
+  },
+  {
+   "label": "TravelHealthPro (NaTHNaC) · Namibie",
+   "supports": "Vysoké riziko malárie od prosince do dubna v regionech Kunene, Omusati, Oshana, Ohangwena, Oshikoto, Omaheke a Otjozondjupa."
+  },
+  {
+   "label": "Namibia Tourism Board · Climate",
+   "supports": "Pobřeží je téměř bez deště; riziko malárie na severu a severovýchodě, nejvyšší od listopadu do dubna."
+  },
+  {
+   "label": "Namibia Tourism Board · Northern region",
+   "supports": "Nejlepší doba návštěvy květen až říjen; letní deště hlavně od prosince do března."
+  },
+  {
+   "label": "Bicycling South Africa · Jezdci se chystají na 401 kilometrů přes poušť Namib",
+   "supports": "Desert Dash v pátek a v sobotu (5. a 6. prosince 2025); víkend přivádí do Swakopmundu příval jezdců, doprovodných týmů, dobrovolníků a fanoušků."
+  },
+  {
+   "label": "Velvyslanectví Namibijské republiky ve Finsku · Státní svátky",
+   "supports": "Mezinárodní den lidských práv 10. prosince, Boží hod vánoční 25. prosince, Family Day 26. prosince; pondělí po svátku v neděli je také svátek."
+  },
+  {
+   "label": "Namibia Wildlife Resorts · /Ai-/Ais Hot Springs Spa",
+   "supports": "Stezka v kaňonu Fish River otevřena od 1. května do 15. září."
+  },
+  {
+   "label": "South African Tourism · Přijďte pozdravit obry",
+   "supports": "V prosinci jsou velryby jižní už téměř všechny pryč."
+  },
+  {
+   "label": "Hermanus Whale Cruises · Plavby za velrybami",
+   "supports": "Pozorování velryb tohoto provozovatele probíhá od 1. června do 30. listopadu."
+  }
+ ],
+ "airport": {
+  "name": "Mezinárodní letiště Kapské Město",
+  "onward": "Kapské Město je branou pro první prosincovou cestu; průvodci jednotlivých cest uvádějí letiště pro ostatní."
+ },
+ "photos": {
+  "where-to-go-in-africa-december-1": {
+   "alt": "Pláž Camps Bay a domy pod Dvanácti apoštoly v Kapském Městě",
+   "caption": "Camps Bay na atlantském pobřeží Kapského Města, pod Dvanácti apoštoly: suché kapské léto je nejjistějším prosincovým počasím."
+  },
+  "where-to-go-in-africa-december-7": {
+   "alt": "Pakoň na břehu jezera Ndutu, za ním se v mělčině pasou plameňáci",
+   "caption": "Pakoň u jezera Ndutu v polovině prosince, kdy se stáda vracejí na pláně s krátkou trávou v jižním Serengeti"
+  },
+  "where-to-go-in-africa-december-6": {
+   "alt": "Samice gorily horské kojí mládě mezi zelenými rostlinami v Národním parku Volcanoes ve Rwandě",
+   "caption": "Samice gorily s mládětem v Národním parku Volcanoes, kde slábnoucí prosincové deště udržují svahy zelené."
+  },
+  "where-to-go-in-africa-december-4": {
+   "alt": "Bílý písek, palmy a doškové slunečníky u Flic en Flac na západním pobřeží Mauricia za soumraku",
+   "caption": "Pláž Flic en Flac za soumraku na západním pobřeží Mauricia, v létě sušší straně ostrova."
+  },
+  "where-to-go-in-africa-december-5": {
+   "alt": "Dlouhá bílá pláž s palmami v Diani na jižním pobřeží Keni",
+   "caption": "Pláž Diani jižně od Mombasy na začátku keňské plážové sezony."
+  }
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-12-08",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
+ }
 }

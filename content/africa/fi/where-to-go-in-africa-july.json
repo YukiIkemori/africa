@@ -93,7 +93,7 @@
    ],
    "bullets": [
     "**Mauritiuksen länsirannikko**, jos haluat rauhallisemman ja tuulisemman rannan: Port Louisissa heinäkuun ylin lämpötila on keskimäärin 26,7 °C ja sadetta tulee 18,0 mm, ja ryhävalaat kulkevat ohi heinäkuusta marraskuuhun, enimmäkseen länsirannikon edustalla. Keskihintaluokan päivä maksaa noin 150 EUR [Mauritiuksen matkakustannusoppaamme](mauritius/mauritius-trip-cost) mukaan. Katso [Le Morne -opas](mauritius/le-morne).",
-    "**Kilimanjaro**, nousua varten: kansallispuistoviranomainen mainitsee kesäkuun lopun ja syyskuun vuoren kuivakausiksi, joina yöt ovat viileitä ja päivät kirkkaita. Katso [Kilimanjaro-opas](tanzania/kilimanjaro).",
+    "**Kilimanjaro**, nousua varten: kansallispuistoviranomainen mainitsee ajan kesäkuun lopusta syyskuuhun yhdeksi vuoren kuivakausista, jolloin yöt ovat viileitä ja päivät kirkkaita. Katso [Kilimanjaro-opas](tanzania/kilimanjaro).",
     "**Hermanus**, ensimmäisiä valaita varten: etelänsileävalaat ovat Walker Bayssa kesäkuusta lähtien, mutta heinä- ja elokuussa niiden määrä vaihtelee vuosittain; syyskuusta marraskuuhun ne ovat lähes varmoja. Katso [Hermanus-opas](south-africa/hermanus)."
    ]
   },
@@ -382,8 +382,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

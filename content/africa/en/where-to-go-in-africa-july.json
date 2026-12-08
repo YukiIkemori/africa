@@ -546,7 +546,7 @@
  ],
  "staySection": 7,
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "notes": [
    "Drafted 2026-12-08 (July of the July-December month guides, shape agreed with the January-June writer). Trips: Maasai Mara, northern Serengeti, Zanzibar, Rwanda gorillas, Etosha/Namibia, Kruger; Mauritius west coast, Kilimanjaro and Hermanus as 'also good'. Daily costs as given in the brief (costSummary.midPerPerson / eurRate / days, rounded to EUR 5): South Africa 155, Kenya 325, Tanzania 390, Namibia 285, Rwanda 505, Mauritius 150.",
    "Every source re-read on 2026-12-08 (WMO JSON, DWD PDFs, Narok fee PDF, TANAPA tariff API, NWR rack-rate PDF, MIFOTRA order, KGM, Visit Rwanda, NASA, Chumbe, Kite Centre Zanzibar, Music In Africa, Daily News, Durban July, Knysna Oyster Festival, National Arts Festival, SAnews, TravelHealthPro, MTPA, Le Morne Kite School, Hermanus Tourism, TANAPA Kilimanjaro brochure, NWR resort pages). The DBE 2027 school calendar PDF reset the connection to curl and was read through a web fetch (text extracted from the PDF): term 2 ends 25 June, term 3 starts 20 July 2027.",
