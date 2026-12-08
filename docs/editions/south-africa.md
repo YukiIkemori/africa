@@ -701,3 +701,44 @@ Open items for the precheck:
 - Hippo Hollow's SA-Venues listing describes family River Chalets but shows adults-only occupancy lines; only the
   layout is stated.
 - No blind editor score was run for this guide (orchestrated batch; the precheck should score it).
+
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** for `family-south-africa` (still `drafted`, no `factCheckedOn`). Checker: Claude
+(subagent, not the writer), local branch `family-south-africa` on top of the writer's 721db87.
+
+- Claims ledger (`docs/precheck/south-africa/english-claims.json`): 83 claims for this guide, ok 55, fixed 11,
+  softened 3, removed 4, unverifiable 9 (10.8%), general 19; `claims.py check` passes. Page texts read today are in
+  `.work/precheck/south-africa/pages/` (not committed); distances recomputed with OSRM on OSM data (within 3 km of
+  the writer's).
+- Fixes by kind. Wrong fact: Sabi Sabi Bush Lodge does not take children of all ages (2026-27 children's policy PDF:
+  under-6s only with a Luxury Villa and its private vehicle); Leeuwenzee's ZAR 2,390 is a rate for two on
+  13 December 2026, not for the unit; Hippo Hollow's River Chalets now from the hotel's own page (2 adults and
+  2 children, loft with two singles, no TV or Wi-Fi), which settles the writer's occupancy question; the aquarium's
+  "ragged-tooth sharks with giant yellowtail" line is not on its site (now the shark, penguin and kelp exhibits from
+  its own pages). Condition: Sabi Sabi family package valid to 28 February 2027 and for the oldest child; Stony Point
+  child rate for ages 4-17; Wet 'n Wild shut on Mondays and Tuesdays off-peak; Kenya yellow-fever rule tied to arrival
+  from Kenya; bilharzia limited to the provinces the German advice names; seal rabies to the Cape Peninsula (UK);
+  SANews speaks of pre-booking day visits, not time slots. Source wording: NaTHNaC does not name the Sabi Sand and the
+  CDC names no season (was "all year"); NaTHNaC "no risk" (not "no known risk on the map"). Added: South African
+  children on South African passports may board without a birth certificate (DHA ports statement, as in
+  entry-south-africa); the current school holiday to 13 January 2027 (as best-time-south-africa).
+  Consistency: Green Point family flats dropped (where-to-stay-cape-town no longer sells Green Point to families).
+  Softened: Madikwe "the other malaria-free reserve within a drive of Johannesburg"; booster "safer" claim.
+  Length: intro cut to the decisions, FAQ repeats of section text removed; about 2,230 words in the sections, 2,760 with the
+  intro, answer and FAQs (the fee table not counted).
+- Unverifiable (for the reviewer): SANParks game-drive age 6+ and walk age 12+ (sanparks.org 403; Hello Marloth and
+  places.co.za; the Sabi Sabi policy shows the same private-vehicle pattern), Kruger 2026/27 fees and the ZAR 6,222
+  family total (Kurt Safari, matches the Rio Times report and kruger-national-park), Addo and Boulders fees (Rio Times
+  press report, written "about", as in cape-town), the Boulders row of the fee table.
+- Not settled: Hazyview's "low risk" band is read from NaTHNaC's map image (as in health-and-safety). The gov.za FAQ
+  "What are the requirements for travelling with children?" (re-read today) now says "South African children using
+  South African passports don't need to carry a birth certificate" without the DHA statement's "travelling to South
+  Africa" limit; this guide and entry-south-africa keep the narrower DHA wording; Yuki or the reviewer may want the
+  entry guide checked. where-to-stay-south-africa calls Sabi Sabi Bush Lodge "one of the few that welcomes young
+  children"; under-6s need a Luxury Villa there (not changed: published guide).
+- Self-sample (seed 1208, 40 ok claims across the edition): 35 quotes found automatically; the 3 family CHECK lines
+  are OSRM distances (script page; recomputed values saved), the other 2 belong to where-to-stay-cape-town.
+- Hard-to-translate sentences rewritten: the Bush Lodge sentence split into five (age rule, Luxury Villa, EleFun,
+  other lodges, family offer); "with two or more children, the oldest" stays in brackets and should be checked in
+  every language; Pilanesberg distance moved to its own sentence.
