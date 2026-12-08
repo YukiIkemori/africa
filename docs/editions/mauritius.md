@@ -47,6 +47,10 @@ Stage: **english-prechecked** (family guide only). Checker: Claude, a precheck a
   season dates (same wording as the fact-checked health and best-time guides); Odysseo hours and price (odysseo.mu unreachable; described from
   mauritiusnow only); Casela plain day ticket not published as text; no Mauritian child-seat law or minors' document rule found (none stated).
 
+### Review fix round (2026-12-08, family guide)
+
+Editor: Claude, a fix agent that neither wrote nor prechecked the guide; branch `family-mauritius` (local worktree). Contract: the blind score (7.5/10) list `.work/family-scores/mauritius-findings.md`; results per item in `.work/family-scores/mauritius-fixes.md`. One edit round plus a re-read of the touched items. Booking-critical 7 of 7 fixed: an all-in family budget for the one-week plan (two adults, children 5 and 8: about MUR 130,700 on a budget and MUR 211,800 at mid-range before flights; two rooms per level because no base pick publishes a dated rate for a room for four), second-week costs for four, age bands (Casela no under-4 price, Île aux Cerfs child rate 3-9 only, catamaran infants 1-4 free and no child fare from 5), the two Île aux Cerfs packages described and Day 5 moved to a weekend, LUX* Belle Mare from its own pages (Studio 17 12-17), Eden Villa and Veranda Belle Mare, a 96-word answer box with the booking order. Other 7 of 8 fixed (88%): car-seat wording, repeats and two FAQs cut, Pamplemousses and the Blue Bay boat described, a two-week day plan with OSRM moves, operator attributions, the fresh-water line, the flight and children's food. Open: PLAY kids-club ages (no LUX* page states them), whether under-4s ride Casela's jeep, where to buy nappies and formula (no official or operator page), Odysseo hours and price. Claims ledger 96 claims, 0 problems. About 2,750 words. Not marked reviewed.
+
 ## Translation review (2026-12-06, independent reviewer)
 
 Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.
