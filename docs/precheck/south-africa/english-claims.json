@@ -1333,15 +1333,15 @@
    "note": "Fix round 2026-12-08: Booking agent page: \"Adults Foreign Nationals: R748\", \"Children Foreign Nationals: R748\", \"Vehicles (Sedan/LDV/SUV): R168\", \"as of 01 December 2025\"; North West Parks publishes no readable tariff (checked nwptb.co.za 2026-12-08). The sentence names the agent as its source."
   },
   {
-   "id": "family-south-africa:bbe9a057d195",
+   "id": "family-south-africa:e11cbd4eec8f",
    "slug": "family-south-africa",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "From November to February the gates open from 05:30 to 19:00; from May to September, 06:30 to 18:00.",
+   "sentence": "The gates open from 05:30 to 19:00 from November to February, 06:00 to 18:30 in March, April and October, and 06:30 to 18:00 from May to September.",
    "kind": "time",
    "verdict": "unverifiable",
    "source": "https://www.pilanesbergnationalpark.org/travel/tariffs-gate-times/",
    "evidence": "",
-   "note": "Fix round 2026-12-08: Booking agent page: \"November to February: 5h30-19h00\", \"May to September: 6h30-18h00\"; no North West Parks page readable."
+   "note": "Close 2026-12-08: booking agent page (not North West Parks): \"November to February: 5h30-19h00\", \"March and April: 6h00-18h30\", \"September and October: 6h00-18h30\", \"May to September: 6h30-18h00\"; no official page readable."
   },
   {
    "id": "family-south-africa:2c32c3aaade4",
@@ -1454,6 +1454,17 @@
    "note": "Same release: \"Pre-booking is crucial for day visitors, as it allows them to secure up to 80% of the Day Visitor Quota per gate.\""
   },
   {
+   "id": "family-south-africa:2b7d26192c93",
+   "slug": "family-south-africa",
+   "path": "sections[2].paragraphs[2]",
+   "sentence": "At Pilanesberg's Bakgatla Gate, Bakgatla Resort has chalets for up to five, with a double bed, single beds in the loft, a kitchen and a braai, plus an Olympic-sized pool, a trampoline and playgrounds; its own page listed a chalet at ZAR 3,138 a night for two with breakfast on 8 December 2026, and the resort runs game drives into the park.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://goldenleopardresorts.co.za/resorts/bakgatla-resort/",
+   "evidence": "Chalets ZAR 3138 Price above is for 2 Guests We have chalets available that sleep up to 5 guests. The chalets have a double bed in the main bedroom and single beds in the loft areas.",
+   "note": "Same page: \"ideally situated at the Bakgatla Gate entrance\", \"an Olympic-sized swimming pool, trampoline, outdoor chess, and numerous playgrounds\", \"game drives, guided walks\", stove/microwave/fridge/crockery, \"Private patio and braai area\", \"Bed & Breakfast\". Read 2026-12-08 by the closing reviewer."
+  },
+  {
    "id": "family-south-africa:e4379fc70e74",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[2]",
@@ -1562,6 +1573,17 @@
    "source": "https://www.airpaz.com/en/flight/code/FA-512",
    "evidence": "connecting Johannesburg - Cape Town with an average flight time of 2h 15m",
    "note": "Fix round 2026-12-08: flight-schedule site (WebFetch 2026-12-08); carriers from transport-south-africa (SAA sells JNB-CPT; LIFT daily; FlySafair FA512 JNB-CPT). LIFT booking form lists \"Infants on lap\" (lift.co.za, saved .work/fixround/pages/p9.txt). No infant fee published on a readable airline page."
+  },
+  {
+   "id": "family-south-africa:4a78b20abdc0",
+   "slug": "family-south-africa",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "None of the three airlines publishes its infant fee on a page we could read; it shows in the fare once the child is added.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Statement of the research gap (FlySafair and Airlink pages script-only; LIFT form shows \"Infants on lap\" only), 2026-12-08."
   },
   {
    "id": "family-south-africa:e3b6b4ef5fd7",

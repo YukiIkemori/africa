@@ -761,3 +761,27 @@ paragraph. Three FAQs that repeated the body cut, a budget FAQ added. Claims for
 (Pilanesberg fee and gates, Kruger fees, copied fuel/Pace/flight figures), general 22. Reader text about 2,770 words.
 Details per finding: `.work/family-scores/south-africa-fixes.md` (not committed). Still `drafted`; a separate checker
 closes the list.
+
+### English review closed (family guide, 2026-12-08)
+
+Checker: Claude (subagent; did not write, precheck or fix the guide), by checklist against the 15 findings.
+
+| # | Kind | Result |
+|---|---|---|
+| 1 | booking-critical | fixed (Pilanesberg fee in the answer box; Kruger fee in the body only) |
+| 2 | booking-critical | fixed (fee and gates from a booking agent page, stated as such; gate times completed for March, April and October; Bakgatla Resort added by the checker) |
+| 3 | other | open in part (Pilanesberg described; Addo's underground hide not added, sanparks.org 403) |
+| 4 | booking-critical | fixed (no day over about five hours at the wheel; drive times given) |
+| 5 | booking-critical | fixed (family week about ZAR 39,800; arithmetic rechecked: 36,154 + 3,615 = 39,769) |
+| 6 | booking-critical | closed with note (carriers, flight time, lap infants; the guide now says no airline publishes a readable infant fee) |
+| 7 | booking-critical | fixed (Pace seats ZAR 480 once-off; bring your own) |
+| 8 | booking-critical | fixed by the checker: Bakgatla Resort at Pilanesberg's Bakgatla Gate leads the lodge paragraph (chalets for up to five, pool, trampoline, playgrounds, game drives; ZAR 3,138 for two with breakfast on its own page, 8 December 2026); Sabi Sabi second with its 2026/27 rate |
+| 9-15 | other | fixed (14 with uShaka's missing upper age stated) |
+
+Booking-critical 7 of 7 closed; other 7 of 8 fixed (88%). Pass.
+Spot-check of 10 claims the fix round added or changed: 9 confirmed on the source page (SA Tourism Addo, gov.za child
+restraint and waiver, SAHO Pilanesberg, Pilanesberg agent tariff and gates, DMPR fuel, NaTHNaC DEET, uShaka Sea World);
+1 miss: the Airpaz FA512 page that gave "2 h 15" no longer loads (kept; to recheck at translation).
+Photos 1-6 opened: location-correct, CC BY / BY-SA, none reused. Bakgatla Resort is named in the body without a Stay22
+link (no Pilanesberg base in where-to-stay-south-africa; adding one there would link it).
+Stage: `english-reviewed` (guide and registry `reviewed`; not built until all 15 languages are reviewed).
