@@ -660,3 +660,23 @@ Stage: **public** (all 15 languages). English `review.status` and registry `publ
   same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
 - Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
   decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
+
+## Family guide (2026-12-08)
+
+Yuki's request (8 December 2026): one family-travel guide per country, written, checked, translated and published.
+Stage: **english-drafted**. Branch `family-tanzania` (local worktree, from origin/main).
+
+- `content/tanzania/en/family-tanzania.json` (kind `planning`, "Tanzania with children"), registry row `drafted`,
+  `review.status` `drafted`, no `factCheckedOn`. About 2,670 words of reader text (8 sections, 6 FAQs), 40 sources,
+  4 new Commons photos (Kendwa beach, Serengeti safari vehicles, Changuu giant tortoise, Jozani red colobus).
+- Covers: e-visa and consent letter per child, NIC/ZIC child insurance, malaria tablets by weight and yellow fever,
+  sun and water, age limits (game drives, Nasikia camps, balloon 6+, Kilimanjaro under 12 not above 3,000 m, chimps 15+,
+  The Z Hotel 16+), TANAPA and NCA child fees (TZS first with approx USD at TZS 2,681), long drives, car seats and the
+  Arusha-Seronera flight, family rooms in Arusha, Karatu and the Serengeti, Zanzibar tides and child prices, a family
+  week, an under-sixes week and two weeks with the beach.
+- Stay22: `site/stay-picks.json` entry `tanzania/family-tanzania` -> `where-to-stay-tanzania`, bases Arusha town,
+  Karatu, Nungwi and Kendwa, `after` 5 (rooms section); `_note` extended by one sentence.
+- Open items for the precheck: Kilimanjaro minimum age rests on TANAPA's 2020 brochure (no current page); Zanzibar
+  Infrastructure Tax rates differ between the ZRA web page (USD 1-5) and the consolidated Act PDF (USD 2/4/5/10), which
+  affects money-tanzania; reused sources keep their earlier checkedOn dates; no blind editor score was run by the writer
+  (no worker available in this session); see the guide's `review.notes`.
