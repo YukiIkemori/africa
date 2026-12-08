@@ -407,3 +407,14 @@ a Claude subagent that did not write the guide. `review.status` stays `drafted`;
   apply") and the FAQ ("activity fees rate for children"), so the guide says the canopy walkway has no child rate listed;
   "about 6 hours 30 minutes with lunch" (Ruzizi-Kinigi) and "plan about 3 hours" (airport-Kinigi) in the drive table are
   edition planning figures (OSRM driving times 4 h 14 min and 1 h 44 min); no Rwandan page on minors' entry documents.
+
+### Review fix round (family guide, 2026-12-08)
+
+The reviewer's editor (a Claude subagent that neither wrote nor prechecked the guide) fixed `family-rwanda` to the blind
+scorer's 14 findings (7/10): 6 of 6 booking-critical fixed, 8 of 8 other fixed, two in part. New: a whole-week family
+budget (two adults, children 8 and 10: about USD 10,850 from 1 November to 14 December and March to May, USD 11,980 from
+June to September; arithmetic in `review.notes`), the low-season discount's buying order, Kinigi's two-cottage answer,
+day three's game drive, the driver's USD 40 allowance, one plan for the memorial, the nature walk (USD 55, from 5),
+hospitals and 112/912, the plastic-bag ban, Umuganda, the day-four timing and the canopy-walkway gap. Open: the Ellen
+DeGeneres Campus (gorillafund.org 403) and a school-holiday line (no source). About 2,710 words without tables. Claims
+re-verified (57 new verdicts; `claims.py check rwanda` passes). Not marked reviewed: a separate checker closes the list.
