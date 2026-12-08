@@ -451,3 +451,51 @@ translated and published. Branch `family-kenya` (local worktree).
   reviewed Nairobi and Amboseli guides; blind editor scoring not run by the writer (left for the precheck).
 - Checks: article_check only the expected draft error (no factCheckedOn); edition_lint 0 errors (1 existing warning on
   where-to-stay-kenya); unit tests OK; build and validate as recorded in the commit report.
+
+### English precheck (family guide, 2026-12-08)
+
+**Stage: english-prechecked** (family-kenya only; `review.status` stays "drafted", no `factCheckedOn`). Branch
+`family-kenya`, on top of the writer's commit 314108a. Every cited page was re-read on 2026-12-08 (texts under
+`.work/precheck/kenya/pages/fam/`, not committed); the two image-only PDFs (Safarilink 2026 timetable, LN 160 schedule
+B) were rendered and read page by page.
+
+- Claims (`docs/precheck/kenya/english-claims.json`, family-kenya): 96 judged = ok 67, fixed 12, softened 2, removed 0,
+  unverifiable 0, general 15 (titles, questions, cross-references, itinerary days, advice with no number). All 78
+  ok/fixed quotes were found again in the saved page texts. No separate recheck worker was available, so the
+  40-claim sample of step 8 is left to the reviewer.
+- Wrong facts fixed: dose "by weight, not age" (UKHSA: weight and age, weight the better guide); rabies first aid
+  "15 minutes" (TravelHealthPro: flush for several minutes, then soap); the USD 400 private vehicle is Basecamp Masai
+  Mara's price, not every Saruni Mara camp's; Hemingways Nairobi's USD 210 child rate is for ages 6 to 12 (6 to 16 is the
+  child band); Kicheche Mara North closes 1 April and reopens 23 May 2027; Mara flight 30-45 min -> 30 minutes to an hour
+  (AirKenya first stop 30 min, Mombasa Air Safari 1 h, as in maasai-mara); AirKenya stores excess luggage (not "hard
+  cases"); Mara North conservancy "under 3 free" not on Kicheche's sheet (dash); Safarilink fare is before taxes;
+  Mombasa Air Safari's 13:45 is the coast-airstrip arrival, not Ukunda alone; FAQ conflated eTA and insurance
+  exemptions (insurance exemptions are narrower: EAC citizens, residents, diplomats, crew, transit); the 10-day
+  itinerary description.
+- Missing conditions added: Madaraka Express minor ticket needs a birth certificate, and a second child under 3, or one
+  who needs a seat, pays the child fare; Safarilink allows 20 kg to Diani and none for an infant without a paid seat;
+  beaches "no lifeguards" -> generally unsupervised, no warning system (Canada; the FCDO safety page no longer carries
+  the riptide text, so Canada's advice was added as a source and "France" dropped from the night-driving line).
+- Softened: "most camps pay the park fees and bill them" -> camps charge the reserve or conservancy fee on top of the
+  room rate (Basecamp, Kicheche sheets); Nairobi National Park "06:00 opening" -> "at dawn" (the hour rests on an operator
+  page; kws.go.ke fails TLS).
+- Enchoro: no minimum age published, so the table and FAQ now say infants stay free up to 2 instead of "all ages".
+  Basecamp Masai Mara "all ages" kept: Saruni's family page welcomes children of all ages and its 5+ list does not
+  name Basecamp Masai Mara; the rate sheet has under-5s free.
+- Voice and length: reader text cut from about 2,870 to about 2,650 words (tables another 320): repeated malaria and
+  age-limit lines, Almanara and Enchoro detail (they are in the hotel box), the Giraffe Centre talk and busy hours,
+  shorter FAQs. edition_lint shows no voice warning on the guide.
+- Consistency: KWS (LN 160 schedule B, page image: Nairobi child USD 40, Amboseli 45), Narok 2025/26, Mara Triangle,
+  Sheldrick, Giraffe Centre, Mombasa Air Safari fares and times, Madaraka times and fares agree with nairobi,
+  maasai-mara, transport-kenya and diani-beach. Mara North conservancy fee here is the 2027 USD 150 (Kicheche 2027 sheet);
+  where-to-stay-kenya still gives the 2026 USD 130 with its date: both dated, left as they are. Stay22 entry checked:
+  bases "Karen", "Maasai Mara reserve and its gates", "Diani Beach" match where-to-stay-kenya exactly, `after` 4 is
+  the rooms section. Kicheche Mara North, Saruni Eagle View and Hemingways Ol Seki are in the "Maasai Mara
+  conservancies" district, which is not in the family entry (three bases already): reviewer to decide.
+- Hard to translate (rewritten): "One child under 3 travels free without a seat; a second one, or one who needs a
+  seat, pays the child fare." "Hemingways ... one child of 6 to 16 may share a suite with two adults at a child rate,
+  from USD 210 for ages 6 to 12." "Camps charge the reserve or conservancy fee on top of the room rate."
+- Open for the reviewer: the krc.co.ke Madaraka FAQ page now carries injected casino spam (facts taken from
+  metickets.krc.co.ke instead; consider dropping that source); Southern Palms' USD 240 rate ends 15 December 2026 and the
+  Safarilink and Mombasa Air Safari timetables end 31 December 2026; Masai Mara Travel (a tour site) is still the only
+  source for the 5.5-6 hour road time; photo -3's caption mentions lions out of the frame (from the Commons description).
