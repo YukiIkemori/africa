@@ -44,7 +44,7 @@
    "title": "Passport, address and the 30-day limit",
    "asOf": "2026-12-08",
    "paragraphs": [
-    "Every SIM in Mauritius is registered under the Information and Communication Technologies (Registration of SIM) Regulations 2023. A tourist gives the operator the details page of a passport (or another valid travel document) and proof of an address in Mauritius. At a counter, the operator takes a colour photograph of you and checks it against the passport photo; online, the same check is done with a selfie and a liveness test. No SIM may be sold to anyone under 18, and the SIM is switched off the day after your visa or entry permit expires.",
+    "Every SIM in Mauritius is registered in the buyer's name before it is switched on. Since 1 April 2025 the rules are the ICT Authority's Telecommunication Directive 1 of 2025: a tourist shows a passport (or another valid travel document) and gives an address of stay in Mauritius, and the operator or its authorised agent registers the SIM in the tourist's name and then activates it. No SIM may be sold to anyone under 18, and no SIM is sold ready-activated.",
     "In practice the address is your accommodation. CHiLi lists a hotel booking confirmation as proof of address; if you stay with a Mauritian resident, it asks for a letter from your host with the host's own proof of address. my.t asks only for a valid passport and an address of stay, and Emtel's online booking for the passport and your trip details. Have the booking confirmation on your phone or on paper when you reach the counter.",
     "All three tourist plans last 30 days. my.t says its tourist SIM is valid for 30 days only, and that a visitor staying longer should visit a my.t shop or call 8900, free from a Mauritian phone."
    ]
@@ -90,7 +90,7 @@
  "faqs": [
   {
    "q": "Do I need a passport to buy a SIM card in Mauritius?",
-   "a": "Yes. Under the 2023 SIM registration regulations a tourist gives the details page of a passport or other travel document and proof of an address in Mauritius, usually the hotel booking. At a counter the operator also takes your photo and checks it against the passport. Buyers must be 18 or over."
+   "a": "Yes. Under the ICT Authority's Telecommunication Directive 1 of 2025, a tourist shows a passport or other valid travel document and gives an address of stay in Mauritius, usually the hotel booking. No SIM may be sold to anyone under 18."
   },
   {
    "q": "Which is cheaper: Emtel, my.t or CHiLi?",
@@ -102,7 +102,7 @@
   },
   {
    "q": "What happens after 30 days?",
-   "a": "The tourist plans run for 30 days. my.t says its tourist SIM is valid for 30 days only and asks visitors who stay longer to visit a my.t shop or call 8900. Under the regulations, a tourist's SIM is also switched off the day after the visa or entry permit expires."
+   "a": "The tourist plans run for 30 days. my.t says its tourist SIM is valid for 30 days only and asks visitors who stay longer to visit a my.t shop or call 8900."
   },
   {
    "q": "Does a Mauritian SIM work on Rodrigues?",
@@ -142,7 +142,8 @@
    "Photos: four Commons photos (motorway towards Grand Baie, SSR baggage reclaim, Louise Lane in Quatre Bornes, Port Mathurin on Rodrigues); none shows operator signage, as no licensed Commons photo of an Emtel, my.t or CHiLi shop or counter was found.",
    "2026-12-08 independent fact and photo check: reopened all 8 sources (Emtel tourist SIM page incl. embedded FAQ, Emtel prepaid PAYG rates and contact/showrooms, my.t tourist page and support FAQ, CHiLi tourist SIM, ICTA GN 93 of 2023 PDF, Airports of Mauritius services page) and confirmed every price (EUR 35 Emtel/my.t, CHiLi MUR 900/999), allowance, 30-day validity, registration rule (passport or travel document, proof of address, photo check, under-18 ban, deactivation the day after the visa or entry permit expires), counter/kiosk/arrival-lounge details, the 14 November 2026 eSIM change, short codes (*#06#, *122#, 8900), call rates (my.t VAT exclusive), MUR 100 SIM replacement, Emtel's 18 showrooms and Port Mathurin office, and the airport Wi-Fi; consistent with money-, trip-cost-, first-trip- and solo-female-travel-mauritius. Fixed: removed 'CHiLi, the smallest network' (twice) and 'Emtel and my.t are the two big networks' from the FAQ, as no official page gives subscriber shares; Emtel source URL updated to its canonical www.emtel.com/prepaid/tourist-sim (tourist-pack redirects there). Not verified: relative network sizes in the intro wording ('two big networks ... a smaller third one', kept as general description), Rodrigues coverage, counter hours, my.t fair usage terms (www.myt.mu not reached by the writer; not retried). Photos: all four viewed and match alt and caption; Commons pages confirm author and licence for all four (PD-self, CC0, CC BY-SA 4.0, CC BY-SA 3.0); no replacement needed.",
    "2026-12-08 editing pass to the blind-score list: fixed 12 of 12; open: none (other guides' 'Emtel Tourist SIM, sold at its airport counter' wording in mauritius-trip-cost and first-trip-mauritius not touched, as they are published; Emtel's counter is collection of online bookings). New facts read today: Emtel eSIM QR emailed 3 days before arrival (emtel.com/prepaid/tourist-sim embedded checkout text); CHiLi pre-booking form for SIM and eSIM (chili.mu/tourist-sim/); CHiLi recharge methods (chili.mu/chili-prepaid-recharge/). Not published and written as gaps: Emtel/CHiLi eSIM start of the 30 days, counter hours, Emtel/CHiLi balance codes, tourist-plan call rates for Emtel and CHiLi, hotspot limits, Rodrigues coverage.",
-   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS)."
+   "2026-12-08 English review closed: independent fact and photo check, one blind editorial score (contract list in the PR), one editing pass, closed by checklist (PASS).",
+   "2026-12-08 PR review fixes: the ICT (Registration of SIM) Regulations 2023 (GN 93 of 2023) were revoked by GN 2 of 2025 (ICT (Registration of SIM) (Revocation) Regulations 2025, in operation 6 January 2025; operators to destroy stored photographs by 14 January 2025), read today as a scanned PDF at icta.mu/documents/2025/01/Revocation_of_SIM_Registration_Regulations.pdf. Registration now follows Telecommunication Directive 1 of 2025 (icta.mu/documents/2025/03/TD_1_of_2025.pdf, pdftotext, in operation 1 April 2025): directive 6(1)(c) tourist gives passport or other valid travel document and address of stay; 4(a) no pre-activated SIM; 4(c) no SIM to a child (under 18). Rewrote sections[2].paragraphs[0], faqs[0].a and faqs[3].a; removed the photo check, liveness test and the deactivation the day after the visa or entry permit expires (no such rule in the directive); sources[6] now cites the directive. Operator conditions (my.t 18+, passport and address of stay, kiosk passport scan; CHiLi's hotel booking as proof of address) stay sourced to the operators' pages."
   ],
   "factCheckedOn": "2026-12-08",
   "photosApprovedOn": "2026-12-08",
@@ -186,9 +187,9 @@
    "checkedOn": "2026-12-08"
   },
   {
-   "label": "Government of Mauritius (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "url": "https://www.icta.mu/documents/2023/07/sim_registration_reg_2023.pdf",
-   "supports": "No sale of a SIM to a child (under 18) or of a pre-activated SIM; a tourist submits the personal details of a passport or other valid travel document and proof of address in Mauritius; in person, the operator takes a colour photograph and verifies it against the passport photo; online, liveness detection and image check; a tourist's SIM is deactivated on the day following the expiry or cancellation of the visa or entry permit; in force from 31 October 2023.",
+   "label": "ICT Authority of Mauritius · Telecommunication Directive 1 of 2025 (SIM registration)",
+   "url": "https://www.icta.mu/documents/2025/03/TD_1_of_2025.pdf",
+   "supports": "Directive of 24 March 2025, in operation from 1 April 2025: no operator may sell a pre-activated detachable SIM or a SIM to a child (any person under 18); for a tourist, the operator or its authorised agent requests the passport or any other valid travel document and the address of stay in Mauritius; the SIM is registered in the tourist's name and then activated; licensed tourism businesses may be authorised agents selling SIMs to tourists.",
    "checkedOn": "2026-12-08"
   },
   {

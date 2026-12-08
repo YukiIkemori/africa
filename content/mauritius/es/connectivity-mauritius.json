@@ -43,7 +43,7 @@
   {
    "title": "Pasaporte, dirección y el límite de 30 días",
    "paragraphs": [
-    "Toda SIM en Mauricio se registra con arreglo al Reglamento de 2023 sobre Tecnologías de la Información y la Comunicación (Registro de SIM). Un turista entrega al operador la página de datos de un pasaporte (u otro documento de viaje válido) y un justificante de una dirección en Mauricio. En un mostrador, el operador te hace una fotografía en color y la compara con la foto del pasaporte; en línea, la misma comprobación se hace con un selfi y una prueba de que eres una persona real. No se puede vender ninguna SIM a menores de 18 años, y la SIM se desactiva el día siguiente a que caduque tu visado o tu permiso de entrada.",
+    "Toda SIM en Mauricio se registra a nombre del comprador antes de activarse. Desde el 1 de abril de 2025 las normas son la Directiva de Telecomunicaciones 1 de 2025 de la ICT Authority: un turista muestra un pasaporte (u otro documento de viaje válido) e indica una dirección de estancia en Mauricio, y el operador o su agente autorizado registra la SIM a nombre del turista y luego la activa. No se puede vender ninguna SIM a menores de 18 años, y ninguna SIM se vende ya activada.",
     "En la práctica, la dirección es tu alojamiento. CHiLi admite como justificante de domicilio la confirmación de la reserva de un hotel; si te alojas con un residente mauriciano, pide una carta de tu anfitrión con el justificante de domicilio del propio anfitrión. my.t solo pide un pasaporte válido y una dirección de estancia, y la reserva en línea de Emtel, el pasaporte y los datos de tu viaje. Ten la confirmación de la reserva en el teléfono o en papel cuando llegues al mostrador.",
     "Los tres planes turísticos duran 30 días. my.t dice que su SIM turística es válida solo durante 30 días, y que el visitante que se quede más tiempo debe acudir a una tienda de my.t o llamar al 8900, gratuito desde un teléfono mauriciano."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "¿Necesito el pasaporte para comprar una tarjeta SIM en Mauricio?",
-   "a": "Sí. Con arreglo al reglamento de registro de SIM de 2023, un turista entrega la página de datos de un pasaporte u otro documento de viaje y un justificante de una dirección en Mauricio, normalmente la reserva del hotel. En un mostrador, el operador también te hace una foto y la compara con el pasaporte. Los compradores deben tener 18 años o más."
+   "a": "Sí. Con arreglo a la Directiva de Telecomunicaciones 1 de 2025 de la ICT Authority, un turista muestra un pasaporte u otro documento de viaje válido e indica una dirección de estancia en Mauricio, normalmente la reserva del hotel. No se puede vender ninguna SIM a menores de 18 años."
   },
   {
    "q": "¿Qué es más barato: Emtel, my.t o CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "¿Qué pasa después de 30 días?",
-   "a": "Los planes turísticos duran 30 días. my.t dice que su SIM turística es válida solo durante 30 días y pide a los visitantes que se queden más tiempo que acudan a una tienda de my.t o llamen al 8900. Según el reglamento, la SIM de un turista también se desactiva el día siguiente a que caduque el visado o el permiso de entrada."
+   "a": "Los planes turísticos duran 30 días. my.t dice que su SIM turística es válida solo durante 30 días y pide a los visitantes que se queden más tiempo que acudan a una tienda de my.t o llamen al 8900."
   },
   {
    "q": "¿Funciona una SIM mauriciana en Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 y eSIM MUR 999, IVA incluido; MUR 200 de tiempo de llamadas, datos ilimitados, llamadas ilimitadas dentro de la red a CHiLi, SMS locales ilimitados, válido 30 días; se vende en todos los puntos de venta de CHiLi y en el mostrador n.º 21 dentro del aeropuerto internacional SSR; documentos: datos del pasaporte con visado válido y justificante de la dirección de estancia (confirmación de la reserva del hotel; carta de autorización del anfitrión y justificante de su domicilio si te alojas con un residente mauriciano; una carta de empresa). Formulario de reserva previa para SIM físicas y eSIM (nombre, nacionalidad, número de pasaporte, dirección de estancia, número de vuelo, fecha de llegada)."
   },
   {
-   "label": "Gobierno de Mauricio (ICTA) · Reglamento de TIC (Registro de SIM) de 2023, GN 93 de 2023",
-   "supports": "Prohibida la venta de una SIM a un menor (menor de 18 años) o de una SIM preactivada; un turista presenta los datos personales de un pasaporte u otro documento de viaje válido y un justificante de domicilio en Mauricio; en persona, el operador toma una fotografía en color y la verifica con la foto del pasaporte; en línea, detección de que eres una persona real y comprobación de la imagen; la SIM de un turista se desactiva el día siguiente a la caducidad o la cancelación del visado o del permiso de entrada; en vigor desde el 31 de octubre de 2023."
+   "label": "ICT Authority de Mauricio · Directiva de Telecomunicaciones 1 de 2025 (registro de SIM)",
+   "supports": "Directiva del 24 de marzo de 2025, en vigor desde el 1 de abril de 2025: ningún operador puede vender una SIM extraíble preactivada ni una SIM a un menor (cualquier persona menor de 18 años); para un turista, el operador o su agente autorizado solicita el pasaporte u otro documento de viaje válido y la dirección de estancia en Mauricio; la SIM se registra a nombre del turista y luego se activa; las empresas turísticas con licencia pueden ser agentes autorizados que vendan SIM a turistas."
   },
   {
    "label": "Aeropuertos de Mauricio · Servicios e instalaciones",

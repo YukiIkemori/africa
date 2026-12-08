@@ -43,7 +43,7 @@
   {
    "title": "Paspoort, adres en de limiet van 30 dagen",
    "paragraphs": [
-    "Elke simkaart op Mauritius wordt geregistreerd volgens de Information and Communication Technologies (Registration of SIM) Regulations 2023. Een toerist geeft de aanbieder de gegevenspagina van een paspoort (of een ander geldig reisdocument) en een bewijs van een adres op Mauritius. Aan een balie maakt de aanbieder een kleurenfoto van je en vergelijkt die met de paspoortfoto; online gebeurt dezelfde controle met een selfie en een controle of er echt een levend persoon aanwezig is. Aan niemand onder de 18 mag een simkaart worden verkocht, en de simkaart wordt de dag nadat je visum of toegangsvergunning verloopt uitgeschakeld.",
+    "Elke simkaart op Mauritius wordt op naam van de koper geregistreerd voordat die wordt ingeschakeld. Sinds 1 april 2025 gelden de regels van de Telecommunicatierichtlijn 1 van 2025 van de ICT Authority: een toerist toont een paspoort (of een ander geldig reisdocument) en geeft een verblijfsadres op Mauritius op, en de aanbieder of zijn gemachtigde agent registreert de simkaart op naam van de toerist en activeert die daarna. Aan niemand onder de 18 mag een simkaart worden verkocht, en er wordt geen simkaart al geactiveerd verkocht.",
     "In de praktijk is het adres je accommodatie. CHiLi vermeldt een bevestiging van een hotelboeking als bewijs van adres; als je bij een Mauritiaanse inwoner logeert, vraagt het om een brief van je gastheer met het eigen bewijs van adres van de gastheer. my.t vraagt alleen om een geldig paspoort en een verblijfsadres, en de online boeking van Emtel om het paspoort en je reisgegevens. Heb de boekingsbevestiging op je telefoon of op papier bij de hand wanneer je bij de balie komt.",
     "Alle drie de toeristenplannen duren 30 dagen. my.t zegt dat zijn toeristen-simkaart alleen 30 dagen geldig is, en dat een bezoeker die langer blijft een my.t-winkel moet bezoeken of 8900 moet bellen, gratis vanaf een Mauritiaanse telefoon."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Heb ik een paspoort nodig om een simkaart op Mauritius te kopen?",
-   "a": "Ja. Volgens de regels voor simregistratie van 2023 geeft een toerist de gegevenspagina van een paspoort of ander reisdocument en een bewijs van een adres op Mauritius, meestal de hotelboeking. Aan een balie maakt de aanbieder ook je foto en vergelijkt die met het paspoort. Kopers moeten 18 jaar of ouder zijn."
+   "a": "Ja. Volgens de Telecommunicatierichtlijn 1 van 2025 van de ICT Authority toont een toerist een paspoort of ander geldig reisdocument en geeft een verblijfsadres op Mauritius op, meestal de hotelboeking. Aan niemand onder de 18 mag een simkaart worden verkocht."
   },
   {
    "q": "Wat is goedkoper: Emtel, my.t of CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Wat gebeurt er na 30 dagen?",
-   "a": "De toeristenplannen duren 30 dagen. my.t zegt dat zijn toeristen-simkaart alleen 30 dagen geldig is en vraagt bezoekers die langer blijven een my.t-winkel te bezoeken of 8900 te bellen. Volgens de regelgeving wordt de simkaart van een toerist bovendien de dag nadat het visum of de toegangsvergunning verloopt uitgeschakeld."
+   "a": "De toeristenplannen duren 30 dagen. my.t zegt dat zijn toeristen-simkaart alleen 30 dagen geldig is en vraagt bezoekers die langer blijven een my.t-winkel te bezoeken of 8900 te bellen."
   },
   {
    "q": "Werkt een Mauritiaanse simkaart op Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 en eSIM MUR 999, inclusief btw; MUR 200 beltegoed, onbeperkt data, onbeperkt on-net bellen naar CHiLi, onbeperkt lokale sms, 30 dagen geldig; verkocht in alle verkooppunten van CHiLi en aan balie nr. 21 in SSR International Airport; documenten: paspoortgegevens met geldig visum en bewijs van verblijfsadres (bevestiging van een hotelboeking; een machtigingsbrief en adresbewijs van de gastheer bij verblijf bij een Mauritiaanse inwoner; een brief van een bedrijf). Voorboekformulier voor fysieke simkaarten en eSIM's (naam, nationaliteit, paspoortnummer, verblijfsadres, vluchtnummer, aankomstdatum)."
   },
   {
-   "label": "Regering van Mauritius (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 van 2023",
-   "supports": "Geen verkoop van een simkaart aan een kind (onder de 18) of van een vooraf geactiveerde simkaart; een toerist dient de persoonsgegevens van een paspoort of ander geldig reisdocument en een bewijs van een adres op Mauritius in; persoonlijk maakt de aanbieder een kleurenfoto en vergelijkt die met de paspoortfoto; online een controle of er een levend persoon aanwezig is en een beeldcontrole; de simkaart van een toerist wordt gedeactiveerd op de dag na het verlopen of annuleren van het visum of de toegangsvergunning; van kracht vanaf 31 oktober 2023."
+   "label": "ICT Authority van Mauritius · Telecommunicatierichtlijn 1 van 2025 (simregistratie)",
+   "supports": "Richtlijn van 24 maart 2025, van kracht vanaf 1 april 2025: geen aanbieder mag een vooraf geactiveerde losse simkaart verkopen of een simkaart aan een kind (iedereen onder de 18); voor een toerist vraagt de aanbieder of zijn gemachtigde agent om het paspoort of een ander geldig reisdocument en het verblijfsadres op Mauritius; de simkaart wordt op naam van de toerist geregistreerd en daarna geactiveerd; gelicentieerde toerismebedrijven mogen gemachtigde agenten zijn die simkaarten aan toeristen verkopen."
   },
   {
    "label": "Airports of Mauritius · Diensten en voorzieningen",

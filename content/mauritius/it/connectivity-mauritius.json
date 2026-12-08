@@ -43,7 +43,7 @@
   {
    "title": "Passaporto, indirizzo e il limite di 30 giorni",
    "paragraphs": [
-    "Ogni SIM a Mauritius è registrata ai sensi delle Information and Communication Technologies (Registration of SIM) Regulations 2023. Il turista consegna all'operatore la pagina dei dati di un passaporto (o di un altro documento di viaggio valido) e la prova di un indirizzo a Mauritius. Al banco l'operatore vi scatta una fotografia a colori e la confronta con la foto del passaporto; online lo stesso controllo si fa con un selfie e un test di presenza reale. Nessuna SIM può essere venduta a persone di meno di 18 anni, e la SIM viene disattivata il giorno dopo la scadenza del visto o del permesso di ingresso.",
+    "Ogni SIM a Mauritius viene registrata a nome dell'acquirente prima di essere attivata. Dal 1° aprile 2025 le regole sono quelle della Direttiva sulle telecomunicazioni 1 del 2025 dell'ICT Authority: il turista mostra un passaporto (o un altro documento di viaggio valido) e indica un indirizzo di soggiorno a Mauritius, e l'operatore o il suo agente autorizzato registra la SIM a nome del turista e poi la attiva. Nessuna SIM può essere venduta a persone di meno di 18 anni, e nessuna SIM viene venduta già attivata.",
     "In pratica l'indirizzo è la vostra struttura ricettiva. CHiLi indica come prova dell'indirizzo la conferma di prenotazione di un hotel; se alloggiate presso un residente mauriziano, chiede una lettera dell'ospite con la prova dell'indirizzo dell'ospite stesso. my.t chiede solo un passaporto valido e un indirizzo di soggiorno, ed Emtel, nella prenotazione online, il passaporto e i dettagli del viaggio. Tenete la conferma di prenotazione sul telefono o su carta quando arrivate al banco.",
     "Tutti e tre i piani turistici durano 30 giorni. my.t dice che la sua SIM turistica è valida solo 30 giorni e che un visitatore che si ferma più a lungo deve andare in un negozio my.t o chiamare l'8900, gratuito da un telefono mauriziano."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Serve il passaporto per comprare una SIM card a Mauritius?",
-   "a": "Sì. Ai sensi del regolamento del 2023 sulla registrazione delle SIM, il turista consegna la pagina dei dati di un passaporto o di un altro documento di viaggio e la prova di un indirizzo a Mauritius, di solito la prenotazione dell'hotel. Al banco l'operatore vi scatta anche una foto e la confronta con il passaporto. Chi acquista deve avere almeno 18 anni."
+   "a": "Sì. Ai sensi della Direttiva sulle telecomunicazioni 1 del 2025 dell'ICT Authority, il turista mostra un passaporto o un altro documento di viaggio valido e indica un indirizzo di soggiorno a Mauritius, di solito la prenotazione dell'hotel. Nessuna SIM può essere venduta a persone di meno di 18 anni."
   },
   {
    "q": "Quale conviene di più: Emtel, my.t o CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Che cosa succede dopo 30 giorni?",
-   "a": "I piani turistici durano 30 giorni. my.t dice che la sua SIM turistica è valida solo 30 giorni e chiede ai visitatori che si fermano più a lungo di andare in un negozio my.t o di chiamare l'8900. Ai sensi del regolamento, la SIM di un turista viene inoltre disattivata il giorno dopo la scadenza del visto o del permesso di ingresso."
+   "a": "I piani turistici durano 30 giorni. my.t dice che la sua SIM turistica è valida solo 30 giorni e chiede ai visitatori che si fermano più a lungo di andare in un negozio my.t o di chiamare l'8900."
   },
   {
    "q": "Una SIM mauriziana funziona a Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 ed eSIM MUR 999, IVA inclusa; MUR 200 di tempo di conversazione, dati illimitati, chiamate on-net illimitate verso CHiLi, SMS locali illimitati, valida 30 giorni; venduta in tutti i punti vendita CHiLi e al banco n. 21 all'interno dell'aeroporto internazionale SSR; documenti: dati del passaporto con visto valido e prova dell'indirizzo di soggiorno (conferma di prenotazione di un hotel; lettera di autorizzazione dell'ospite e prova del suo indirizzo se si alloggia presso un residente mauriziano; lettera dell'azienda). Modulo di prenotazione anticipata per SIM fisiche ed eSIM (nome, nazionalità, numero di passaporto, indirizzo di soggiorno, numero del volo, data di arrivo)."
   },
   {
-   "label": "Governo di Mauritius (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "supports": "Vietata la vendita di una SIM a un minore (sotto i 18 anni) o di una SIM preattivata; il turista presenta i dati personali di un passaporto o di un altro documento di viaggio valido e la prova dell'indirizzo a Mauritius; di persona, l'operatore scatta una fotografia a colori e la verifica con la foto del passaporto; online, rilevamento della presenza reale e controllo dell'immagine; la SIM di un turista viene disattivata il giorno successivo alla scadenza o all'annullamento del visto o del permesso di ingresso; in vigore dal 31 ottobre 2023."
+   "label": "ICT Authority di Mauritius · Direttiva sulle telecomunicazioni 1 del 2025 (registrazione delle SIM)",
+   "supports": "Direttiva del 24 marzo 2025, in vigore dal 1° aprile 2025: nessun operatore può vendere una SIM rimovibile preattivata né una SIM a un minore (qualsiasi persona sotto i 18 anni); per un turista, l'operatore o il suo agente autorizzato richiede il passaporto o un altro documento di viaggio valido e l'indirizzo di soggiorno a Mauritius; la SIM viene registrata a nome del turista e poi attivata; le imprese turistiche con licenza possono essere agenti autorizzati che vendono SIM ai turisti."
   },
   {
    "label": "Airports of Mauritius · Servizi e strutture",

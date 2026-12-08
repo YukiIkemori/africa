@@ -43,7 +43,7 @@
   {
    "title": "Paszport, adres i limit 30 dni",
    "paragraphs": [
-    "Każda karta SIM na Mauritiusie jest rejestrowana na podstawie Information and Communication Technologies (Registration of SIM) Regulations 2023. Turysta podaje operatorowi stronę z danymi paszportu (lub innego ważnego dokumentu podróży) i potwierdzenie adresu na Mauritiusie. Przy stanowisku operator robi ci kolorowe zdjęcie i porównuje je ze zdjęciem w paszporcie; online to samo sprawdzenie odbywa się przez selfie i test obecności żywej osoby. Karty SIM nie wolno sprzedać nikomu poniżej 18 lat, a karta jest wyłączana następnego dnia po wygaśnięciu twojej wizy lub zezwolenia na wjazd.",
+    "Każda karta SIM na Mauritiusie jest rejestrowana na nazwisko kupującego, zanim zostanie włączona. Od 1 kwietnia 2025 roku obowiązują przepisy dyrektywy telekomunikacyjnej 1 z 2025 roku wydanej przez ICT Authority: turysta okazuje paszport (lub inny ważny dokument podróży) i podaje adres pobytu na Mauritiusie, a operator lub jego upoważniony agent rejestruje kartę SIM na nazwisko turysty, a następnie ją aktywuje. Karty SIM nie wolno sprzedać nikomu poniżej 18 lat i żadna karta SIM nie jest sprzedawana jako już aktywna.",
     "W praktyce adresem jest twój nocleg. CHiLi uznaje za potwierdzenie adresu potwierdzenie rezerwacji hotelu; jeśli zatrzymujesz się u mieszkańca Mauritiusa, prosi o list od gospodarza z jego własnym potwierdzeniem adresu. my.t prosi tylko o ważny paszport i adres pobytu, a Emtel w rezerwacji online o paszport i szczegóły podróży. Miej potwierdzenie rezerwacji w telefonie lub na papierze, gdy podejdziesz do stanowiska.",
     "Wszystkie trzy plany dla turystów trwają 30 dni. my.t podaje, że jego turystyczna karta SIM jest ważna tylko 30 dni, a odwiedzający zostający dłużej powinien odwiedzić sklep my.t lub zadzwonić pod 8900, bezpłatnie z mauritiuskiego telefonu."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Czy potrzebuję paszportu, żeby kupić kartę SIM na Mauritiusie?",
-   "a": "Tak. Zgodnie z przepisami o rejestracji kart SIM z 2023 roku turysta podaje stronę z danymi paszportu lub innego dokumentu podróży i potwierdzenie adresu na Mauritiusie, zwykle rezerwację hotelu. Przy stanowisku operator robi też twoje zdjęcie i porównuje je z paszportem. Kupujący muszą mieć ukończone 18 lat."
+   "a": "Tak. Zgodnie z dyrektywą telekomunikacyjną 1 z 2025 roku wydaną przez ICT Authority turysta okazuje paszport lub inny ważny dokument podróży i podaje adres pobytu na Mauritiusie, zwykle rezerwację hotelu. Karty SIM nie wolno sprzedać nikomu poniżej 18 lat."
   },
   {
    "q": "Co jest tańsze: Emtel, my.t czy CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Co się dzieje po 30 dniach?",
-   "a": "Plany dla turystów trwają 30 dni. my.t podaje, że jego turystyczna karta SIM jest ważna tylko 30 dni, i prosi odwiedzających zostających dłużej o odwiedzenie sklepu my.t lub zadzwonienie pod 8900. Zgodnie z przepisami karta SIM turysty jest też wyłączana następnego dnia po wygaśnięciu wizy lub zezwolenia na wjazd."
+   "a": "Plany dla turystów trwają 30 dni. my.t podaje, że jego turystyczna karta SIM jest ważna tylko 30 dni, i prosi odwiedzających zostających dłużej o odwiedzenie sklepu my.t lub zadzwonienie pod 8900."
   },
   {
    "q": "Czy mauritiuska karta SIM działa na Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 i eSIM MUR 999, z VAT; MUR 200 czasu rozmów, nielimitowany internet, nielimitowane rozmowy wewnątrz sieci do CHiLi, nielimitowane lokalne SMS-y, ważne 30 dni; sprzedawane we wszystkich punktach CHiLi i na stanowisku nr 21 wewnątrz Międzynarodowego Lotniska SSR; dokumenty: dane paszportu z ważną wizą i potwierdzenie adresu pobytu (potwierdzenie rezerwacji hotelu; upoważnienie gospodarza i potwierdzenie jego adresu przy pobycie u mieszkańca Mauritiusa; list od firmy). Formularz rezerwacji fizycznych kart SIM i eSIM (imię i nazwisko, narodowość, numer paszportu, adres pobytu, numer lotu, data przylotu)."
   },
   {
-   "label": "Rząd Mauritiusa (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "supports": "Zakaz sprzedaży karty SIM dziecku (poniżej 18 lat) oraz wstępnie aktywowanej karty SIM; turysta przedstawia dane osobowe z paszportu lub innego ważnego dokumentu podróży i potwierdzenie adresu na Mauritiusie; osobiście operator robi kolorowe zdjęcie i porównuje je ze zdjęciem w paszporcie; online wykrywanie obecności żywej osoby i sprawdzenie obrazu; karta SIM turysty jest dezaktywowana w dniu następującym po wygaśnięciu lub unieważnieniu wizy lub zezwolenia na wjazd; obowiązuje od 31 października 2023 roku."
+   "label": "ICT Authority Mauritiusa · Dyrektywa telekomunikacyjna 1 z 2025 roku (rejestracja kart SIM)",
+   "supports": "Dyrektywa z 24 marca 2025 roku, obowiązująca od 1 kwietnia 2025 roku: żaden operator nie może sprzedawać wstępnie aktywowanej wyjmowanej karty SIM ani karty SIM dziecku (każdej osobie poniżej 18 lat); w przypadku turysty operator lub jego upoważniony agent żąda paszportu lub innego ważnego dokumentu podróży oraz adresu pobytu na Mauritiusie; karta SIM jest rejestrowana na nazwisko turysty, a następnie aktywowana; licencjonowane firmy turystyczne mogą być upoważnionymi agentami sprzedającymi karty SIM turystom."
   },
   {
    "label": "Airports of Mauritius · Usługi i udogodnienia",

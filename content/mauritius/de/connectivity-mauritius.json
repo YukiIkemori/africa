@@ -43,7 +43,7 @@
   {
    "title": "Reisepass, Adresse und die 30-Tage-Grenze",
    "paragraphs": [
-    "Jede SIM auf Mauritius wird nach den Information and Communication Technologies (Registration of SIM) Regulations 2023 registriert. Ein Tourist gibt dem Anbieter die Datenseite eines Reisepasses (oder eines anderen gültigen Reisedokuments) und den Nachweis einer Adresse auf Mauritius. An einem Schalter macht der Anbieter ein Farbfoto von Ihnen und gleicht es mit dem Passfoto ab; online wird dieselbe Prüfung mit einem Selfie und einem Lebenderkennungstest durchgeführt. Keine SIM darf an Personen unter 18 Jahren verkauft werden, und die SIM wird am Tag nach dem Ablauf Ihres Visums oder Einreisetitels abgeschaltet.",
+    "Jede SIM auf Mauritius wird auf den Namen des Käufers registriert, bevor sie freigeschaltet wird. Seit dem 1. April 2025 gilt die Telekommunikationsrichtlinie 1 von 2025 der ICT Authority: Ein Tourist zeigt einen Reisepass (oder ein anderes gültiges Reisedokument) vor und gibt eine Aufenthaltsadresse auf Mauritius an; der Anbieter oder sein autorisierter Vertreter registriert die SIM auf den Namen des Touristen und aktiviert sie danach. Keine SIM darf an Personen unter 18 Jahren verkauft werden, und keine SIM wird bereits aktiviert verkauft.",
     "In der Praxis ist die Adresse Ihre Unterkunft. CHiLi nennt eine Hotelbuchungsbestätigung als Adressnachweis; wenn Sie bei einem Einwohner von Mauritius wohnen, verlangt es ein Schreiben Ihres Gastgebers mit dessen eigenem Adressnachweis. my.t verlangt nur einen gültigen Reisepass und eine Aufenthaltsadresse, und Emtel bei der Online-Buchung den Reisepass und Ihre Reisedaten. Halten Sie die Buchungsbestätigung auf dem Handy oder auf Papier bereit, wenn Sie den Schalter erreichen.",
     "Alle drei Touristentarife gelten 30 Tage. my.t sagt, seine Touristen-SIM sei nur 30 Tage gültig, und ein Besucher, der länger bleibt, solle einen my.t-Shop aufsuchen oder die 8900 anrufen, kostenlos aus einem mauritischen Telefonnetz."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Brauche ich einen Reisepass, um auf Mauritius eine SIM-Karte zu kaufen?",
-   "a": "Ja. Nach den SIM-Registrierungsvorschriften von 2023 gibt ein Tourist die Datenseite eines Reisepasses oder eines anderen Reisedokuments und den Nachweis einer Adresse auf Mauritius an, meist die Hotelbuchung. An einem Schalter macht der Anbieter außerdem Ihr Foto und gleicht es mit dem Reisepass ab. Käufer müssen mindestens 18 Jahre alt sein."
+   "a": "Ja. Nach der Telekommunikationsrichtlinie 1 von 2025 der ICT Authority zeigt ein Tourist einen Reisepass oder ein anderes gültiges Reisedokument vor und gibt eine Aufenthaltsadresse auf Mauritius an, meist die Hotelbuchung. Keine SIM darf an Personen unter 18 Jahren verkauft werden."
   },
   {
    "q": "Was ist günstiger: Emtel, my.t oder CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Was passiert nach 30 Tagen?",
-   "a": "Die Touristentarife laufen 30 Tage. my.t sagt, seine Touristen-SIM sei nur 30 Tage gültig, und bittet Besucher, die länger bleiben, einen my.t-Shop aufzusuchen oder die 8900 anzurufen. Nach den Vorschriften wird die SIM eines Touristen außerdem am Tag nach dem Ablauf des Visums oder Einreisetitels abgeschaltet."
+   "a": "Die Touristentarife laufen 30 Tage. my.t sagt, seine Touristen-SIM sei nur 30 Tage gültig, und bittet Besucher, die länger bleiben, einen my.t-Shop aufzusuchen oder die 8900 anzurufen."
   },
   {
    "q": "Funktioniert eine mauritische SIM auf Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 und eSIM MUR 999, Mehrwertsteuer inbegriffen; MUR 200 Gesprächsguthaben, unbegrenzte Daten, unbegrenzt Anrufe im eigenen Netz zu CHiLi, unbegrenzt lokale SMS, 30 Tage gültig; verkauft in allen CHiLi-Filialen und am Schalter Nr. 21 im Internationalen Flughafen SSR; Dokumente: Reisepassdaten mit gültigem Visum und Nachweis der Aufenthaltsadresse (Hotelbuchungsbestätigung; Vollmachtsschreiben und Adressnachweis des Gastgebers bei Aufenthalt bei einem Einwohner von Mauritius; ein Firmenschreiben). Vorbestellformular für physische SIMs und eSIMs (Name, Staatsangehörigkeit, Reisepassnummer, Aufenthaltsadresse, Flugnummer, Ankunftsdatum)."
   },
   {
-   "label": "Regierung von Mauritius (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 von 2023",
-   "supports": "Kein Verkauf einer SIM an ein Kind (unter 18) oder einer vorab aktivierten SIM; ein Tourist übermittelt die persönlichen Daten eines Reisepasses oder eines anderen gültigen Reisedokuments und den Nachweis einer Adresse auf Mauritius; persönlich macht der Anbieter ein Farbfoto und gleicht es mit dem Passfoto ab; online Lebenderkennung und Bildprüfung; die SIM eines Touristen wird am Tag nach dem Ablauf oder der Aufhebung des Visums oder Einreisetitels deaktiviert; in Kraft seit dem 31. Oktober 2023."
+   "label": "ICT Authority von Mauritius · Telekommunikationsrichtlinie 1 von 2025 (SIM-Registrierung)",
+   "supports": "Richtlinie vom 24. März 2025, in Kraft seit dem 1. April 2025: Kein Anbieter darf eine vorab aktivierte, herausnehmbare SIM oder eine SIM an ein Kind (jede Person unter 18 Jahren) verkaufen; bei einem Touristen verlangt der Anbieter oder sein autorisierter Vertreter den Reisepass oder ein anderes gültiges Reisedokument und die Aufenthaltsadresse auf Mauritius; die SIM wird auf den Namen des Touristen registriert und danach aktiviert; lizenzierte Tourismusbetriebe können autorisierte Vertreter sein, die SIMs an Touristen verkaufen."
   },
   {
    "label": "Airports of Mauritius · Dienste und Einrichtungen",

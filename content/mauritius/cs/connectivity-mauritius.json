@@ -43,7 +43,7 @@
   {
    "title": "Pas, adresa a limit 30 dní",
    "paragraphs": [
-    "Každá SIM karta na Mauriciu se registruje podle předpisu Information and Communication Technologies (Registration of SIM) Regulations 2023. Turista předá operátorovi stranu s údaji z pasu (nebo jiného platného cestovního dokladu) a doklad o adrese na Mauriciu. Na přepážce operátor pořídí vaši barevnou fotografii a porovná ji s fotografií v pasu; online se stejná kontrola provádí selfie a testem živosti. SIM karta se nesmí prodat nikomu mladšímu 18 let a vypne se den po vypršení vašeho víza nebo povolení ke vstupu.",
+    "Každá SIM karta na Mauriciu se registruje na jméno kupujícího, než se zapne. Od 1. dubna 2025 platí telekomunikační směrnice 1 z roku 2025 úřadu ICT Authority: turista předloží pas (nebo jiný platný cestovní doklad) a uvede adresu pobytu na Mauriciu a operátor nebo jeho pověřený zástupce SIM kartu zaregistruje na jméno turisty a poté ji aktivuje. SIM karta se nesmí prodat nikomu mladšímu 18 let a žádná SIM karta se neprodává předem aktivovaná.",
     "V praxi je adresou vaše ubytování. CHiLi uvádí jako doklad o adrese potvrzení rezervace hotelu; pokud bydlíte u mauricijského rezidenta, žádá dopis od hostitele s vlastním dokladem hostitele o adrese. my.t žádá jen platný pas a adresu pobytu a online rezervace Emtelu pas a údaje o cestě. Mějte potvrzení rezervace v telefonu nebo na papíře, až dojdete k přepážce.",
     "Všechny tři turistické tarify trvají 30 dní. my.t uvádí, že její turistická SIM karta platí jen 30 dní a že návštěvník, který zůstává déle, má zajít do obchodu my.t nebo zavolat na 8900, bezplatně z mauricijského telefonu."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Potřebuji k nákupu SIM karty na Mauriciu pas?",
-   "a": "Ano. Podle předpisů o registraci SIM karet z roku 2023 turista předá stranu s údaji z pasu nebo jiného cestovního dokladu a doklad o adrese na Mauriciu, obvykle rezervaci hotelu. Na přepážce operátor také pořídí vaši fotografii a porovná ji s pasem. Kupující musí mít alespoň 18 let."
+   "a": "Ano. Podle telekomunikační směrnice 1 z roku 2025 úřadu ICT Authority turista předloží pas nebo jiný platný cestovní doklad a uvede adresu pobytu na Mauriciu, obvykle rezervaci hotelu. SIM karta se nesmí prodat nikomu mladšímu 18 let."
   },
   {
    "q": "Co je levnější: Emtel, my.t, nebo CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Co se stane po 30 dnech?",
-   "a": "Turistické tarify trvají 30 dní. my.t uvádí, že její turistická SIM karta platí jen 30 dní, a žádá návštěvníky, kteří zůstávají déle, aby zašli do obchodu my.t nebo zavolali na 8900. Podle předpisů se turistická SIM karta také vypne den po vypršení víza nebo povolení ke vstupu."
+   "a": "Turistické tarify trvají 30 dní. my.t uvádí, že její turistická SIM karta platí jen 30 dní, a žádá návštěvníky, kteří zůstávají déle, aby zašli do obchodu my.t nebo zavolali na 8900."
   },
   {
    "q": "Funguje mauricijská SIM karta na Rodriguesu?",
@@ -132,8 +132,8 @@
    "supports": "Turistická SIM MUR 900 a eSIM MUR 999 včetně DPH; hovory v hodnotě MUR 200, neomezená data, neomezené hovory v síti CHiLi, neomezené místní SMS, platnost 30 dní; prodává se ve všech prodejnách CHiLi a na přepážce č. 21 uvnitř mezinárodního letiště SSR; doklady: údaje z pasu s platným vízem a doklad o adrese pobytu (potvrzení rezervace hotelu; zplnomocňující dopis hostitele a doklad o jeho adrese při pobytu u mauricijského rezidenta; dopis společnosti). Formulář předobjednávky pro fyzické SIM karty i eSIM (jméno, státní příslušnost, číslo pasu, adresa pobytu, číslo letu, datum příletu)."
   },
   {
-   "label": "Vláda Mauricia (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 z roku 2023",
-   "supports": "Zákaz prodeje SIM karty dítěti (do 18 let) nebo předem aktivované SIM karty; turista předkládá osobní údaje z pasu nebo jiného platného cestovního dokladu a doklad o adrese na Mauriciu; osobně operátor pořídí barevnou fotografii a ověří ji podle fotografie v pasu; online detekce živosti a kontrola snímku; SIM karta turisty se deaktivuje v den následující po vypršení nebo zrušení víza nebo povolení ke vstupu; v platnosti od 31. října 2023."
+   "label": "ICT Authority Mauricia · Telekomunikační směrnice 1 z roku 2025 (registrace SIM karet)",
+   "supports": "Směrnice z 24. března 2025, platná od 1. dubna 2025: žádný operátor nesmí prodat předem aktivovanou vyjímatelnou SIM kartu ani SIM kartu dítěti (jakékoli osobě mladší 18 let); u turisty operátor nebo jeho pověřený zástupce požaduje pas nebo jiný platný cestovní doklad a adresu pobytu na Mauriciu; SIM karta se zaregistruje na jméno turisty a poté se aktivuje; licencované turistické podniky mohou být pověřenými zástupci, kteří SIM karty turistům prodávají."
   },
   {
    "label": "Airports of Mauritius · Služby a zázemí",

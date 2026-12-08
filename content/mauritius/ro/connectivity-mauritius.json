@@ -43,7 +43,7 @@
   {
    "title": "Pașaport, adresă și limita de 30 de zile",
    "paragraphs": [
-    "Fiecare SIM din Mauritius este înregistrat conform Information and Communication Technologies (Registration of SIM) Regulations 2023. Un turist dă operatorului pagina cu datele din pașaport (sau din alt document de călătorie valabil) și o dovadă a unei adrese din Mauritius. La ghișeu, operatorul vă face o fotografie color și o verifică față de fotografia din pașaport; online, aceeași verificare se face cu un selfie și un test de prezență (liveness). Niciun SIM nu poate fi vândut cuiva sub 18 ani, iar SIM-ul este dezactivat în ziua de după expirarea vizei sau a permisului de intrare.",
+    "Fiecare SIM din Mauritius este înregistrat pe numele cumpărătorului înainte de a fi activat. Începând cu 1 aprilie 2025, regulile sunt cele din Directiva de telecomunicații 1 din 2025 a ICT Authority: un turist prezintă un pașaport (sau alt document de călătorie valabil) și indică o adresă de ședere în Mauritius, iar operatorul sau agentul său autorizat înregistrează SIM-ul pe numele turistului și apoi îl activează. Niciun SIM nu poate fi vândut cuiva sub 18 ani, iar niciun SIM nu se vinde deja activat.",
     "În practică, adresa este cazarea dumneavoastră. CHiLi listează confirmarea rezervării la hotel drept dovadă a adresei; dacă stați la un rezident mauritian, cere o scrisoare de la gazdă, cu dovada adresei proprii a gazdei. my.t cere doar un pașaport valabil și o adresă de ședere, iar Emtel cere o rezervare online, cu pașaportul și detaliile călătoriei. Aveți confirmarea rezervării pe telefon sau pe hârtie când ajungeți la ghișeu.",
     "Toate cele trei planuri pentru turiști durează 30 de zile. my.t spune că SIM-ul său pentru turiști este valabil doar 30 de zile și că un vizitator care rămâne mai mult trebuie să meargă la un magazin my.t sau să sune la 8900, gratuit de pe un telefon mauritian."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Am nevoie de pașaport ca să cumpăr o cartelă SIM în Mauritius?",
-   "a": "Da. Conform regulamentului din 2023 privind înregistrarea SIM, un turist dă pagina cu datele din pașaport sau din alt document de călătorie și o dovadă a unei adrese din Mauritius, de obicei rezervarea la hotel. La ghișeu, operatorul vă face și o fotografie și o verifică față de pașaport. Cumpărătorii trebuie să aibă 18 ani sau mai mult."
+   "a": "Da. Conform Directivei de telecomunicații 1 din 2025 a ICT Authority, un turist prezintă un pașaport sau alt document de călătorie valabil și indică o adresă de ședere în Mauritius, de obicei rezervarea la hotel. Niciun SIM nu poate fi vândut cuiva sub 18 ani."
   },
   {
    "q": "Care este mai ieftin: Emtel, my.t sau CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Ce se întâmplă după 30 de zile?",
-   "a": "Planurile pentru turiști durează 30 de zile. my.t spune că SIM-ul său pentru turiști este valabil doar 30 de zile și le cere vizitatorilor care rămân mai mult să meargă la un magazin my.t sau să sune la 8900. Conform regulamentului, SIM-ul unui turist este dezactivat și în ziua de după expirarea vizei sau a permisului de intrare."
+   "a": "Planurile pentru turiști durează 30 de zile. my.t spune că SIM-ul său pentru turiști este valabil doar 30 de zile și le cere vizitatorilor care rămân mai mult să meargă la un magazin my.t sau să sune la 8900."
   },
   {
    "q": "Funcționează un SIM mauritian în Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 și eSIM MUR 999, TVA inclus; MUR 200 timp de convorbire, date nelimitate, apeluri nelimitate on-net către CHiLi, SMS-uri locale nelimitate, valabil 30 de zile; vândut la toate punctele CHiLi și la ghișeul nr. 21 din interiorul Aeroportului Internațional SSR; documente: datele din pașaport cu viză valabilă și dovada adresei de ședere (confirmarea rezervării la hotel; scrisoarea de autorizare a gazdei și dovada adresei când stați la un rezident mauritian; o scrisoare a companiei). Formular de precomandă pentru SIM-uri fizice și eSIM-uri (nume, naționalitate, număr de pașaport, adresă de ședere, număr de zbor, data sosirii)."
   },
   {
-   "label": "Guvernul Mauritiusului (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "supports": "Niciun SIM nu se vinde unui copil (sub 18 ani) și nici un SIM preactivat; un turist prezintă datele personale dintr-un pașaport sau din alt document de călătorie valabil și o dovadă a unei adrese din Mauritius; în persoană, operatorul face o fotografie color și o verifică față de fotografia din pașaport; online, detectare de prezență (liveness) și verificarea imaginii; SIM-ul unui turist este dezactivat în ziua de după expirarea sau anularea vizei ori a permisului de intrare; în vigoare din 31 octombrie 2023."
+   "label": "ICT Authority din Mauritius · Directiva de telecomunicații 1 din 2025 (înregistrarea SIM)",
+   "supports": "Directiva din 24 martie 2025, în vigoare din 1 aprilie 2025: niciun operator nu poate vinde un SIM detașabil preactivat și nici un SIM unui copil (orice persoană sub 18 ani); pentru un turist, operatorul sau agentul său autorizat cere pașaportul sau alt document de călătorie valabil și adresa de ședere în Mauritius; SIM-ul este înregistrat pe numele turistului și apoi activat; întreprinderile turistice licențiate pot fi agenți autorizați care vând SIM-uri turiștilor."
   },
   {
    "label": "Airports of Mauritius · Servicii și facilități",

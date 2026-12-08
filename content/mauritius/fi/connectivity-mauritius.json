@@ -43,7 +43,7 @@
   {
    "title": "Passi, osoite ja 30 päivän raja",
    "paragraphs": [
-    "Jokainen Mauritiuksen SIM rekisteröidään säädöksen Information and Communication Technologies (Registration of SIM) Regulations 2023 mukaisesti. Matkailija antaa operaattorille passin tietosivun (tai toisen voimassa olevan matkustusasiakirjan) ja todisteen Mauritiuksella olevasta osoitteesta. Tiskillä operaattori ottaa sinusta värivalokuvan ja vertaa sitä passikuvaan; verkossa sama tarkistus tehdään selfiellä ja elävyystestillä. SIMiä ei saa myydä alle 18-vuotiaalle, ja SIM suljetaan päivää sen jälkeen, kun viisumisi tai maahantulolupasi päättyy.",
+    "Jokainen Mauritiuksen SIM rekisteröidään ostajan nimiin ennen kuin se kytketään päälle. 1. huhtikuuta 2025 alkaen säännöt ovat ICT Authorityn televiestintädirektiivi 1/2025: matkailija näyttää passin (tai toisen voimassa olevan matkustusasiakirjan) ja ilmoittaa oleskeluosoitteen Mauritiuksella, ja operaattori tai sen valtuutettu edustaja rekisteröi SIMin matkailijan nimiin ja aktivoi sen sitten. SIMiä ei saa myydä alle 18-vuotiaalle, eikä yhtään SIMiä myydä valmiiksi aktivoituna.",
     "Käytännössä osoite on majoituspaikkasi. CHiLi hyväksyy osoitetodisteeksi hotellivarauksen vahvistuksen; jos yövyt mauritiuslaisen asukkaan luona, se pyytää isännältä kirjeen sekä isännän oman osoitetodisteen. my.t pyytää vain voimassa olevan passin ja oleskeluosoitteen, ja Emtel verkkovarauksessaan passin ja matkasi tiedot. Pidä varausvahvistus puhelimessasi tai paperilla, kun tulet tiskille.",
     "Kaikki kolme matkailijapakettia kestävät 30 päivää. my.t kertoo, että sen matkailija-SIM on voimassa vain 30 päivää, ja että pidempään oleskeleva vierailija menee my.t:n myymälään tai soittaa numeroon 8900, joka on maksuton mauritiuslaisesta puhelimesta."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Tarvitsenko passin SIM-kortin ostamiseen Mauritiuksella?",
-   "a": "Kyllä. Vuoden 2023 SIM-rekisteröintisäännösten mukaan matkailija antaa passin tai muun matkustusasiakirjan tietosivun ja todisteen Mauritiuksella olevasta osoitteesta, yleensä hotellivarauksen. Tiskillä operaattori ottaa myös kuvasi ja vertaa sitä passiin. Ostajan täytyy olla vähintään 18-vuotias."
+   "a": "Kyllä. ICT Authorityn televiestintädirektiivin 1/2025 mukaan matkailija näyttää passin tai muun voimassa olevan matkustusasiakirjan ja ilmoittaa oleskeluosoitteen Mauritiuksella, yleensä hotellivarauksen. SIMiä ei saa myydä alle 18-vuotiaalle."
   },
   {
    "q": "Mikä on halvin: Emtel, my.t vai CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Mitä tapahtuu 30 päivän jälkeen?",
-   "a": "Matkailijapaketit ovat voimassa 30 päivää. my.t kertoo, että sen matkailija-SIM on voimassa vain 30 päivää, ja pyytää pidempään oleskelevia vierailijoita menemään my.t:n myymälään tai soittamaan numeroon 8900. Säädösten mukaan matkailijan SIM suljetaan myös päivää sen jälkeen, kun viisumi tai maahantulolupa päättyy."
+   "a": "Matkailijapaketit ovat voimassa 30 päivää. my.t kertoo, että sen matkailija-SIM on voimassa vain 30 päivää, ja pyytää pidempään oleskelevia vierailijoita menemään my.t:n myymälään tai soittamaan numeroon 8900."
   },
   {
    "q": "Toimiiko mauritiuslainen SIM Rodriguesilla?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM 900 MUR ja eSIM 999 MUR, arvonlisävero mukana; 200 MUR puheaikaa, rajoittamaton data, rajoittamattomat puhelut CHiLin omaan verkkoon, rajoittamattomat paikalliset tekstiviestit, voimassa 30 päivää; myydään kaikissa CHiLin toimipisteissä ja tiskillä nro 21 SSR:n kansainvälisen lentoaseman sisällä; asiakirjat: passin tiedot voimassa olevalla viisumilla ja oleskeluosoitteen todiste (hotellivarauksen vahvistus; isännän valtuuskirje ja osoitetodiste, kun yövytään mauritiuslaisen asukkaan luona; yrityksen kirje). Ennakkovarauslomake fyysisille SIMeille ja eSIMeille (nimi, kansalaisuus, passin numero, oleskeluosoite, lennon numero, saapumispäivä)."
   },
   {
-   "label": "Mauritiuksen hallitus (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
-   "supports": "SIMiä ei myydä lapselle (alle 18-vuotiaalle) eikä esiaktivoitua SIMiä; matkailija toimittaa passin tai muun voimassa olevan matkustusasiakirjan henkilötiedot ja todisteen osoitteesta Mauritiuksella; henkilökohtaisesti operaattori ottaa värivalokuvan ja vertaa sitä passikuvaan; verkossa elävyystunnistus ja kuvatarkistus; matkailijan SIM deaktivoidaan viisumin tai maahantuloluvan päättymistä tai peruuntumista seuraavana päivänä; voimassa 31. lokakuuta 2023 alkaen."
+   "label": "Mauritiuksen ICT Authority · Televiestintädirektiivi 1/2025 (SIM-rekisteröinti)",
+   "supports": "Direktiivi 24. maaliskuuta 2025, voimassa 1. huhtikuuta 2025 alkaen: operaattori ei saa myydä esiaktivoitua irrotettavaa SIMiä eikä SIMiä lapselle (alle 18-vuotiaalle); matkailijalta operaattori tai sen valtuutettu edustaja pyytää passin tai muun voimassa olevan matkustusasiakirjan ja oleskeluosoitteen Mauritiuksella; SIM rekisteröidään matkailijan nimiin ja aktivoidaan sen jälkeen; luvan saaneet matkailuyritykset voivat olla valtuutettuja edustajia, jotka myyvät SIMejä matkailijoille."
   },
   {
    "label": "Airports of Mauritius · Palvelut ja tilat",

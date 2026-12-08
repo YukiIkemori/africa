@@ -43,7 +43,7 @@
   {
    "title": "Pass, adresse og grensen på 30 dager",
    "paragraphs": [
-    "Hvert SIM-kort på Mauritius registreres etter forskriften Information and Communication Technologies (Registration of SIM) Regulations 2023. En turist gir operatøren siden med personopplysninger i et pass (eller et annet gyldig reisedokument) og dokumentasjon på en adresse på Mauritius. I en skranke tar operatøren et fargefotografi av deg og sammenligner det med passbildet; på nett gjøres den samme kontrollen med en selfie og en test av at du er en levende person. Ingen SIM-kort kan selges til noen under 18 år, og SIM-kortet slås av dagen etter at visumet eller innreisetillatelsen utløper.",
+    "Hvert SIM-kort på Mauritius registreres i kjøperens navn før det slås på. Siden 1. april 2025 gjelder ICT Authoritys telekommunikasjonsdirektiv 1 av 2025: en turist viser et pass (eller et annet gyldig reisedokument) og oppgir en oppholdsadresse på Mauritius, og operatøren eller dens autoriserte agent registrerer SIM-kortet i turistens navn og aktiverer det deretter. Ingen SIM-kort kan selges til noen under 18 år, og ingen SIM-kort selges ferdig aktivert.",
     "I praksis er adressen overnattingsstedet ditt. CHiLi oppgir en hotellbookingbekreftelse som dokumentasjon på adresse; hvis du bor hos en bosatt på Mauritius, ber selskapet om et brev fra verten med vertens egen dokumentasjon på adresse. my.t ber bare om et gyldig pass og en adresse for oppholdet, og Emtels bestilling på nett om passet og reisedetaljene dine. Ha bookingbekreftelsen på telefonen eller på papir når du kommer til skranken.",
     "Alle de tre turistplanene varer i 30 dager. my.t sier at turist-SIM-et bare er gyldig i 30 dager, og at en besøkende som blir lenger, bør gå til en my.t-butikk eller ringe 8900, gratis fra en mauritisk telefon."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Trenger jeg pass for å kjøpe SIM-kort på Mauritius?",
-   "a": "Ja. Etter forskriften om SIM-registrering fra 2023 gir en turist siden med personopplysninger i et pass eller et annet reisedokument og dokumentasjon på en adresse på Mauritius, vanligvis hotellbookingen. I en skranke tar operatøren også bilde av deg og sammenligner det med passet. Kjøpere må være 18 år eller eldre."
+   "a": "Ja. Etter ICT Authoritys telekommunikasjonsdirektiv 1 av 2025 viser en turist et pass eller et annet gyldig reisedokument og oppgir en oppholdsadresse på Mauritius, vanligvis hotellbookingen. Ingen SIM-kort kan selges til noen under 18 år."
   },
   {
    "q": "Hva er billigst: Emtel, my.t eller CHiLi?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Hva skjer etter 30 dager?",
-   "a": "Turistplanene varer i 30 dager. my.t sier at turist-SIM-et bare er gyldig i 30 dager og ber besøkende som blir lenger, om å gå til en my.t-butikk eller ringe 8900. Etter forskriften slås en turists SIM-kort også av dagen etter at visumet eller innreisetillatelsen utløper."
+   "a": "Turistplanene varer i 30 dager. my.t sier at turist-SIM-et bare er gyldig i 30 dager og ber besøkende som blir lenger, om å gå til en my.t-butikk eller ringe 8900."
   },
   {
    "q": "Virker et mauritisk SIM-kort på Rodrigues?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 og eSIM MUR 999, inkl. moms; MUR 200 taletid, ubegrenset data, ubegrensede samtaler i eget nett til CHiLi, ubegrenset lokal SMS, gyldig i 30 dager; solgt i alle CHiLi-butikker og i skranke nr. 21 inne på SSR International Airport; dokumenter: passopplysninger med gyldig visum og dokumentasjon på adressen for oppholdet (hotellbookingbekreftelse; en vertens fullmaktsbrev og adressedokumentasjon ved opphold hos en bosatt på Mauritius; et firmabrev). Skjema for forhåndsbestilling av fysiske SIM og eSIM (navn, nasjonalitet, passnummer, adresse for oppholdet, flynummer, ankomstdato)."
   },
   {
-   "label": "Mauritius' regjering (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 av 2023",
-   "supports": "Ingen salg av SIM til et barn (under 18) eller av et forhåndsaktivert SIM; en turist leverer personopplysningene i et pass eller et annet gyldig reisedokument og dokumentasjon på adresse på Mauritius; personlig tar operatøren et fargefotografi og verifiserer det mot passbildet; på nett påvisning av at du er en levende person og bildekontroll; en turists SIM deaktiveres dagen etter at visumet eller innreisetillatelsen utløper eller kanselleres; i kraft fra 31. oktober 2023."
+   "label": "ICT Authority på Mauritius · Telekommunikasjonsdirektiv 1 av 2025 (SIM-registrering)",
+   "supports": "Direktiv av 24. mars 2025, i kraft fra 1. april 2025: ingen operatør kan selge et forhåndsaktivert utskiftbart SIM-kort eller et SIM-kort til et barn (enhver person under 18 år); for en turist ber operatøren eller dens autoriserte agent om passet eller et annet gyldig reisedokument og oppholdsadressen på Mauritius; SIM-kortet registreres i turistens navn og aktiveres deretter; lisensierte turistvirksomheter kan være autoriserte agenter som selger SIM-kort til turister."
   },
   {
    "label": "Airports of Mauritius · Tjenester og fasiliteter",

@@ -43,7 +43,7 @@
   {
    "title": "Passeport, adresse et limite de 30 jours",
    "paragraphs": [
-    "Chaque SIM à Maurice est enregistrée en vertu du règlement de 2023 sur les technologies de l’information et de la communication (enregistrement des SIM) (Information and Communication Technologies (Registration of SIM) Regulations 2023). Un touriste remet à l’opérateur la page d’identité d’un passeport (ou d’un autre titre de voyage valide) et un justificatif d’adresse à Maurice. À un comptoir, l’opérateur prend une photographie en couleur de vous et la compare à la photo du passeport ; en ligne, le même contrôle se fait avec un selfie et un test de détection du vivant. Aucune SIM ne peut être vendue à une personne de moins de 18 ans, et la SIM est désactivée le lendemain de l’expiration de votre visa ou de votre permis d’entrée.",
+    "Chaque SIM à Maurice est enregistrée au nom de l’acheteur avant d’être activée. Depuis le 1er avril 2025, les règles sont celles de la directive sur les télécommunications 1 de 2025 de l’ICT Authority : un touriste présente un passeport (ou un autre titre de voyage valide) et indique une adresse de séjour à Maurice, et l’opérateur ou son agent agréé enregistre la SIM au nom du touriste, puis l’active. Aucune SIM ne peut être vendue à une personne de moins de 18 ans, et aucune SIM n’est vendue déjà activée.",
     "En pratique, l’adresse est votre hébergement. CHiLi accepte une confirmation de réservation d’hôtel comme justificatif d’adresse ; si vous logez chez un résident mauricien, il demande une lettre de votre hôte avec le propre justificatif d’adresse de celui-ci. my.t ne demande qu’un passeport valide et une adresse de séjour, et la réservation en ligne d’Emtel le passeport et les détails de votre voyage. Ayez la confirmation de réservation sur votre téléphone ou sur papier en arrivant au comptoir.",
     "Les trois forfaits touristes durent 30 jours. my.t indique que sa SIM touriste n’est valable que 30 jours, et qu’un visiteur qui reste plus longtemps doit se rendre dans une boutique my.t ou appeler le 8900, gratuit depuis un téléphone mauricien."
    ]
@@ -85,7 +85,7 @@
  "faqs": [
   {
    "q": "Faut-il un passeport pour acheter une carte SIM à Maurice ?",
-   "a": "Oui. Selon le règlement de 2023 sur l’enregistrement des SIM, un touriste remet la page d’identité d’un passeport ou d’un autre titre de voyage et un justificatif d’adresse à Maurice, en général la réservation d’hôtel. À un comptoir, l’opérateur prend aussi votre photo et la compare au passeport. Les acheteurs doivent avoir 18 ans ou plus."
+   "a": "Oui. Selon la directive sur les télécommunications 1 de 2025 de l’ICT Authority, un touriste présente un passeport ou un autre titre de voyage valide et indique une adresse de séjour à Maurice, en général la réservation d’hôtel. Aucune SIM ne peut être vendue à une personne de moins de 18 ans."
   },
   {
    "q": "Qu’est-ce qui est le moins cher : Emtel, my.t ou CHiLi ?",
@@ -97,7 +97,7 @@
   },
   {
    "q": "Que se passe-t-il après 30 jours ?",
-   "a": "Les forfaits touristes durent 30 jours. my.t indique que sa SIM touriste n’est valable que 30 jours et demande aux visiteurs qui restent plus longtemps de se rendre dans une boutique my.t ou d’appeler le 8900. Selon le règlement, la SIM d’un touriste est aussi désactivée le lendemain de l’expiration du visa ou du permis d’entrée."
+   "a": "Les forfaits touristes durent 30 jours. my.t indique que sa SIM touriste n’est valable que 30 jours et demande aux visiteurs qui restent plus longtemps de se rendre dans une boutique my.t ou d’appeler le 8900."
   },
   {
    "q": "Une SIM mauricienne fonctionne-t-elle à Rodrigues ?",
@@ -132,8 +132,8 @@
    "supports": "Tourist SIM MUR 900 et eSIM MUR 999, TVA comprise ; MUR 200 de communication, données illimitées, appels illimités sur le réseau vers CHiLi, SMS locaux illimités, valable 30 jours ; vendue dans tous les points de vente CHiLi et au comptoir n° 21 de l’aéroport international SSR ; documents : données du passeport avec visa valide et justificatif d’adresse de séjour (confirmation de réservation d’hôtel ; lettre d’autorisation de l’hôte et justificatif d’adresse lorsque l’on séjourne chez un résident mauricien ; lettre d’entreprise). Formulaire de pré-réservation pour les SIM physiques et les eSIM (nom, nationalité, numéro de passeport, adresse de séjour, numéro de vol, date d’arrivée)."
   },
   {
-   "label": "Gouvernement de Maurice (ICTA) · Règlement 2023 sur les TIC (enregistrement des SIM), GN 93 de 2023",
-   "supports": "Aucune vente d’une SIM à un enfant (moins de 18 ans) ni d’une SIM préactivée ; un touriste remet les données personnelles d’un passeport ou d’un autre titre de voyage valide et un justificatif d’adresse à Maurice ; en personne, l’opérateur prend une photographie en couleur et la vérifie avec la photo du passeport ; en ligne, détection du vivant et contrôle de l’image ; la SIM d’un touriste est désactivée le jour suivant l’expiration ou l’annulation du visa ou du permis d’entrée ; en vigueur à partir du 31 octobre 2023."
+   "label": "ICT Authority de Maurice · Directive sur les télécommunications 1 de 2025 (enregistrement des SIM)",
+   "supports": "Directive du 24 mars 2025, en vigueur depuis le 1er avril 2025 : aucun opérateur ne peut vendre une SIM amovible préactivée ni une SIM à un enfant (toute personne de moins de 18 ans) ; pour un touriste, l’opérateur ou son agent agréé demande le passeport ou tout autre titre de voyage valide et l’adresse de séjour à Maurice ; la SIM est enregistrée au nom du touriste, puis activée ; les entreprises touristiques titulaires d’une licence peuvent être des agents agréés vendant des SIM aux touristes."
   },
   {
    "label": "Airports of Mauritius · Services et équipements",
