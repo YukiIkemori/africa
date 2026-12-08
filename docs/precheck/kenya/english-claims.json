@@ -1036,15 +1036,15 @@
    "note": "Intro: list of the guide's sections."
   },
   {
-   "id": "family-kenya:3b796f64b369",
+   "id": "family-kenya:8c931c7e051c",
    "slug": "family-kenya",
    "path": "answer",
-   "sentence": "Apply for an **eTA (USD 30)** for **every child**, babies included, unless your nationality is exempt, and Kenya's government travel health insurance, at least two weeks before you fly.",
-   "kind": "price",
+   "sentence": "Apply for an **eTA** for **every child**, babies included, unless your nationality is exempt, and Kenya's government travel health insurance, at least two weeks before you fly.",
+   "kind": "rule",
    "verdict": "ok",
    "source": "https://www.etakenya.go.ke/eligibility",
    "evidence": "Standard eTA Allows entry into Kenya once $30",
-   "note": "Exemption: Kenya High Commission visas page (children below 18 need an eTA unless exempt); insurance in the same application: https://www.kenyahighcom.org.uk/news/mandatory-inbound-travel-insurance; two weeks: FCDO entry requirements."
+   "note": "Exemption: Kenya High Commission visas page (children below 18 need an eTA unless exempt); insurance in the same application: https://www.kenyahighcom.org.uk/news/mandatory-inbound-travel-insurance; two weeks: FCDO entry requirements. Price dropped from the answer box at the review close (2026-12-08); the rule is unchanged."
   },
   {
    "id": "family-kenya:86515ce4dbc1",

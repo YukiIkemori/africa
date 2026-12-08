@@ -514,3 +514,34 @@ answer box. Stay22 entry kept as Karen / Mara reserve / Diani (the plan's three 
 longer named in the body (the Maasai Mara guide is linked for them). Claims: every new or changed sentence verified
 (`claims.py check kenya family-kenya` passes; one unverifiable: the CBK 12 November rate copied from the published guides).
 Reader text about 2,760 words (plain count). Not marked reviewed; the checklist check is left to a separate checker.
+
+### English review closed (family guide, 2026-12-08)
+
+Closed by checklist by an independent reviewer (not the writer, prechecker or fixer), against the 14 findings in
+`.work/family-scores/kenya-findings.md`. Stage: `english-reviewed` (`review.status` and registry row `reviewed`; the
+guide stays unbuilt until all 15 languages are reviewed).
+
+| # | Finding | Type | Result |
+| --- | --- | --- | --- |
+| 1 | No family budget | booking-critical | fixed (week USD 12,670; Jan-Feb USD 8,930; fortnight USD 18,260; arithmetic re-added and correct) |
+| 2 | Two seasons conflict in the fortnight | booking-critical | fixed |
+| 3 | Basecamp rate for an unstated season | booking-critical | fixed (high USD 500/250, other USD 300/150, dates given) |
+| 4 | No child fare for the main flights | booking-critical | fixed (Mombasa Air Safari publishes none; Safarilink Ukunda-Wilson 75%) |
+| 5 | Flight time contradicts the timetable | booking-critical | fixed (10:00-11:00, 11:15-12:15) |
+| 6 | Kisite day without fees | booking-critical | fixed |
+| 7 | Diani rate expires before the beach season | booking-critical | fixed (USD 265 Jan-Apr and Jul-Aug 2026; five-night Christmas minimum) |
+| 8 | Ol Pejeta rows lead nowhere | other | fixed |
+| 9 | Road advisory cites unlisted sources | other | fixed |
+| 10 | Research narrative in reader copy | other | fixed |
+| 11 | Conservancy fees incomplete | other | fixed (Mara North billed by camps; Naboisho USD 130/65 + USD 5) |
+| 12 | Health basics thin | other | fixed |
+| 13 | Answer box overstates and is too long | other | fixed (reviewer dropped the eTA price so the box carries two prices) |
+| 14 | Named hotels in a planning guide | other | fixed (decision: stay entry Karen / Mara reserve / Diani; only hotels in those bases named) |
+
+Result: booking-critical 7 of 7, other 7 of 7: pass. Spot-check of 10 fix-round claims re-opened today (Mombasa Air
+Safari return and through fares and times; Saruni 2026 Basecamp sheet rates and insurance rule; Southern Palms 2026 rates
+and Christmas minimum; Perfect Evaworld Kisite day; Ol Pejeta 2026-27 factsheet; Ol Pejeta Stables; Masaimara.co.ke
+Nairobi day; Amref Tourist Bronze Plus USD 35; Hemingways Naboisho fee): 0 misses. Five photos opened, all
+location-correct. Still open (noted, not blocking): 2026 timetables end 31 December 2026; no 2027 Basecamp or Southern
+Palms rates; road time from an operator site; CBK 12 November rate unverifiable; Masaimara.co.ke now labels its prices
+2027 (same USD 245 for two); Basecamp lists Flying Doctors cover as an extra, so the budget's Amref plans are not doubled.
