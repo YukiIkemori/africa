@@ -43,8 +43,8 @@ No `coordinates`. `airport` as AsiaVela's (the gateway of the first trip, with `
    4. Holidays and events that month, from `site/calendar.json` and the country's festivals guide (linked), and where
       to sleep: name the three hotels of the matching district of the country's where-to-stay guide in one sentence
       ("In the Mara, our [Kenya stay guide](kenya/where-to-stay-kenya) picks Enchoro Wildlife Camp, Basecamp Masai Mara
-      and Elewana Sand River Masai Mara."). The generator turns the names into Stay22 links and puts the three
-      buttons after the section.
+      and Elewana Sand River Masai Mara."). The generator links the one hotel kept in `hotelBases` (see below) where the
+      body names it and puts its button after the section; the other two names stay plain text.
 3. **"Also good in <Month>"**: one line, then three or four bullets (a bold place, why, one link).
 4. **"Where not to go in <Month>, and why"**: one line, then bullets (bold place: the reason from a source, and the
    better month with a link to the best-time guide). Every one of the six countries appears somewhere on the page.
@@ -76,8 +76,13 @@ One district per recommended trip section, in section order, copied from the cou
 {"name": "Maasai Mara reserve and its gates", "country": "kenya",
  "address": "<the district's address from the stay guide>",
  "note": "<one short sentence: why this base for this month's trip>",
- "hotels": [{"name": "...", "address": "...", "band": "budget"}, {"...": "mid"}, {"...": "upper"}]}
+ "hotels": [{"name": "...", "address": "...", "band": "mid"}]}
 ```
+
+**One hotel per trip** (Yuki, 2026-12-08: pages had 44-54 Stay22 links, each of three hotels linked three times):
+keep only the district's mid-range hotel (or the stay guide's clear first pick if there is no mid band). It appears
+three times: linked in the body, one button after its trip section and once in the stay box, so a page carries 9-18
+Stay22 links (three to six trips). Overlays keep the same one-element `hotels` list.
 
 Copy `name`, `address` and `band` of each hotel exactly; leave out the hotels' `note` and `rate` (they carry prices
 and dates that would need a yearly rewrite and a translation). `staySection` is the index of "Also good in <Month>",

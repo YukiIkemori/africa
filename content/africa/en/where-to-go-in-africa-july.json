@@ -412,19 +412,9 @@
    "note": "Camps by the reserve's gates and rivers, where the herds usually arrive in July.",
    "hotels": [
     {
-     "name": "Enchoro Wildlife Camp",
-     "address": "Enchoro Wildlife Camp, near Oloolaimutia Gate, Maasai Mara National Reserve, Kenya",
-     "band": "budget"
-    },
-    {
      "name": "Basecamp Masai Mara",
      "address": "Basecamp Masai Mara, Talek River, about 2 km from Talek Gate, Maasai Mara, Kenya",
      "band": "mid"
-    },
-    {
-     "name": "Elewana Sand River Masai Mara",
-     "address": "Sand River, southern Maasai Mara National Reserve, Kenya",
-     "band": "upper"
     }
    ]
   },
@@ -435,19 +425,9 @@
    "note": "The camps nearest the Mara River, where the July crossings begin.",
    "hotels": [
     {
-     "name": "Nasikia Mobile Migration Camp",
-     "address": "Kogatende, northern Serengeti, Serengeti National Park, Tanzania (June to October)",
-     "band": "budget"
-    },
-    {
      "name": "Kaskaz Mara Camp",
      "address": "Nyamalumbwa, northern Serengeti, Serengeti National Park, Tanzania",
      "band": "mid"
-    },
-    {
-     "name": "Taasa Migration Camp",
-     "address": "Kogatende, northern Serengeti, Serengeti National Park, Tanzania (16 May to 31 October)",
-     "band": "upper"
     }
    ]
   },
@@ -458,19 +438,9 @@
    "note": "The east coast's kite lagoon in the July kusi, with Makunduchi's Mwaka Kogwa just to the south.",
    "hotels": [
     {
-     "name": "Paje by Night",
-     "address": "Jambiani road, Paje, Zanzibar, Tanzania",
-     "band": "budget"
-    },
-    {
      "name": "Seconda Stella",
      "address": "Jambiani, Zanzibar, Tanzania",
      "band": "mid"
-    },
-    {
-     "name": "Breezes Beach Club & Spa",
-     "address": "Bwejuu Beach, Dongwe, Zanzibar, Tanzania",
-     "band": "upper"
     }
    ]
   },
@@ -484,16 +454,6 @@
      "name": "Mountain Gorilla View Lodge",
      "address": "NR18, Kinigi, Musanze District, Rwanda",
      "band": "mid"
-    },
-    {
-     "name": "Amakoro Songa Lodge",
-     "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
-    },
-    {
-     "name": "Wilderness Bisate Lodge",
-     "address": "NR18, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
     }
    ]
   },
@@ -504,19 +464,9 @@
    "note": "Inside the park, by the waterholes the animals visit in the dry July days.",
    "hotels": [
     {
-     "name": "Halali Camp",
-     "address": "Halali Camp, Etosha National Park, Namibia",
-     "band": "budget"
-    },
-    {
      "name": "Okaukuejo Camp",
      "address": "Okaukuejo Camp, Etosha National Park, Namibia",
      "band": "mid"
-    },
-    {
-     "name": "Onkoshi Camp",
-     "address": "Onkoshi Camp, Etosha National Park, Namibia",
-     "band": "upper"
     }
    ]
   },
@@ -527,19 +477,9 @@
    "note": "Outside Kruger's southern gates, for game drives in the dry winter bush.",
    "hotels": [
     {
-     "name": "Little Pilgrims Boutique Hotel",
-     "address": "R40 Main Road, Hazyview, South Africa",
-     "band": "budget"
-    },
-    {
      "name": "Hippo Hollow Country Estate",
      "address": "R40, Hazyview, South Africa",
      "band": "mid"
-    },
-    {
-     "name": "Tanamera Lodge",
-     "address": "Sabie Road, Hazyview, South Africa",
-     "band": "upper"
     }
    ]
   }

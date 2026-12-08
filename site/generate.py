@@ -1890,7 +1890,7 @@ def article_page(lang, data, a):
             continue
         counts = [sum(h['name'] in '\n'.join(s['paragraphs'] + (s.get('bullets') or [])) for h in b['hotels']) for s in a['sections']]
         best = max(range(n), key=lambda i: (counts[i], -i))
-        if counts[best] >= 2 and best != stay_at:
+        if counts[best] >= (min(2, len(b['hotels'])) if country == REGION else 2) and best != stay_at:   # a month guide's one-hotel base: one button after its trip
             district_at.setdefault(best, []).append((kb, b))
 
     def planning_picks():

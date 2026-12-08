@@ -479,19 +479,9 @@
    "note": "Below Table Mountain and close to Kloof Street, for the first calm morning on the mountain.",
    "hotels": [
     {
-     "name": "The Cape Colonial",
-     "address": "13 Union Street, Gardens, Cape Town, South Africa",
-     "band": "budget"
-    },
-    {
      "name": "La Grenadine Petit Hotel",
      "address": "15 Park Road, Gardens, Cape Town, South Africa",
      "band": "mid"
-    },
-    {
-     "name": "Four Rosmead",
-     "address": "4 Rosmead Avenue, Oranjezicht, Cape Town, South Africa",
-     "band": "upper"
     }
    ]
   },
@@ -502,19 +492,9 @@
    "note": "Close to Phabeni Gate, for the 05:30 starts when the gates open.",
    "hotels": [
     {
-     "name": "Little Pilgrims Boutique Hotel",
-     "address": "R40 Main Road, Hazyview, South Africa",
-     "band": "budget"
-    },
-    {
      "name": "Hippo Hollow Country Estate",
      "address": "R40, Hazyview, South Africa",
      "band": "mid"
-    },
-    {
-     "name": "Tanamera Lodge",
-     "address": "Sabie Road, Hazyview, South Africa",
-     "band": "upper"
     }
    ]
   },
@@ -525,19 +505,9 @@
    "note": "Inside the park, at the waterholes at dawn and dusk, before and after the November heat.",
    "hotels": [
     {
-     "name": "Halali Camp",
-     "address": "Halali Camp, Etosha National Park, Namibia",
-     "band": "budget"
-    },
-    {
      "name": "Okaukuejo Camp",
      "address": "Okaukuejo Camp, Etosha National Park, Namibia",
      "band": "mid"
-    },
-    {
-     "name": "Onkoshi Camp",
-     "address": "Onkoshi Camp, Etosha National Park, Namibia",
-     "band": "upper"
     }
    ]
   },
@@ -551,16 +521,6 @@
      "name": "Mountain Gorilla View Lodge",
      "address": "NR18, Kinigi, Musanze District, Rwanda",
      "band": "mid"
-    },
-    {
-     "name": "Amakoro Songa Lodge",
-     "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
-    },
-    {
-     "name": "Wilderness Bisate Lodge",
-     "address": "NR18, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
     }
    ]
   },
@@ -571,19 +531,9 @@
    "note": "On the west coast, by Snake Reef and the Ganga Asnan beach prayers.",
    "hotels": [
     {
-     "name": "Rayan Tourist Villa",
-     "address": "24 Morcellement Bismic, Flic en Flac, Mauritius",
-     "band": "budget"
-    },
-    {
      "name": "Gosun Beach Residence",
      "address": "Royal Road, Flic en Flac, Mauritius",
      "band": "mid"
-    },
-    {
-     "name": "Sugar Beach",
-     "address": "Coastal Road, Wolmar, Flic en Flac, Mauritius",
-     "band": "upper"
     }
    ]
   }

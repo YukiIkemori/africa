@@ -400,19 +400,9 @@
    "note": "Ndutu puts you among the herds, which graze the short grass here from December to March.",
    "hotels": [
     {
-     "name": "Ndutu Safari Lodge",
-     "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
-     "band": "budget"
-    },
-    {
      "name": "Lake Ndutu Luxury Tented Lodge",
      "address": "Lake Ndutu, Ngorongoro Conservation Area, Tanzania",
      "band": "mid"
-    },
-    {
-     "name": "Lake Masek Tented Camp",
-     "address": "Lake Masek, Ndutu, Tanzania",
-     "band": "upper"
     }
    ]
   },
@@ -423,19 +413,9 @@
    "note": "Diani is the beach end of the trip, in the driest weeks of the coast's year.",
    "hotels": [
     {
-     "name": "PrideInn Hotel Diani Beach",
-     "address": "Diani Beach Road, Gombato, Ukunda, Kwale County, Kenya",
-     "band": "budget"
-    },
-    {
      "name": "Southern Palms Beach Resort",
      "address": "Diani Beach Road, Gombato, Ukunda, Kwale County, Kenya",
      "band": "mid"
-    },
-    {
-     "name": "Almanara Luxury Boutique Hotel & Villas",
-     "address": "Diani Beach Road, Kona ya Musa, Diani Beach, Kwale County, Kenya",
-     "band": "upper"
     }
    ]
   },
@@ -446,19 +426,9 @@
    "note": "Gardens sits below Table Mountain, a short drive from Kirstenbosch and the city centre.",
    "hotels": [
     {
-     "name": "The Cape Colonial",
-     "address": "13 Union Street, Gardens, Cape Town, South Africa",
-     "band": "budget"
-    },
-    {
      "name": "La Grenadine Petit Hotel",
      "address": "15 Park Road, Gardens, Cape Town, South Africa",
      "band": "mid"
-    },
-    {
-     "name": "Four Rosmead",
-     "address": "4 Rosmead Avenue, Oranjezicht, Cape Town, South Africa",
-     "band": "upper"
     }
    ]
   },
@@ -472,16 +442,6 @@
      "name": "Mountain Gorilla View Lodge",
      "address": "NR18, Kinigi, Musanze District, Rwanda",
      "band": "mid"
-    },
-    {
-     "name": "Amakoro Songa Lodge",
-     "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
-    },
-    {
-     "name": "Wilderness Bisate Lodge",
-     "address": "NR18, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
     }
    ]
   }
