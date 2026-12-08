@@ -680,3 +680,37 @@ Stage: **english-drafted**. Branch `family-tanzania` (local worktree, from origi
   Infrastructure Tax rates differ between the ZRA web page (USD 1-5) and the consolidated Act PDF (USD 2/4/5/10), which
   affects money-tanzania; reused sources keep their earlier checkedOn dates; no blind editor score was run by the writer
   (no worker available in this session); see the guide's `review.notes`.
+
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** (family guide only). Branch `family-tanzania` (local worktree), checker: Claude, not the writer.
+Guide `family-tanzania` stays `drafted`, no `factCheckedOn`.
+
+- Claims ledger `docs/precheck/tanzania/english-claims.json`: 108 claims for this guide — ok 58, fixed 18, softened 5,
+  removed 6, unverifiable 0, general 21 (27%; 11 are titles, FAQ questions and intro lines). `claims.py check` passes.
+  Pages saved under `.work/precheck/tanzania/pages/` (not committed); every ok quote matched against the saved text.
+  `verify 40 1208`: the family CHECK lines (Immigration PDF, Nasikia PDF, Flightlink PDF behind its page, OSM directions)
+  were opened by hand: PDFs via pdftotext, OSM via the OSRM engine (306 km / 6.8 h; 56 km / 1.0 h). No miss found.
+- Fixes by kind. Wrong fact: malaria "every night below 1,800 m" / "parks below 1,800 m" (crater rim is higher);
+  mefloquine "from 5 kg" (above 5 kg); Kati Kati "one family tent among its ten" (ten plus one; closed in April); Zuri
+  kids' activities "from its water-sports centre"; Safari Blue "snorkelling gear" (page says everything but the Fumba
+  transfer); season "mid-March" (FCDO: end of March to May, and October to mid-December). Missing source: yellow fever
+  10-day validity (WHO), Kendwa/east-coast tides (Kendwa.com, Frommer's), Changuu crossing (Easy Travel), Mnemba fee
+  inclusion (Spanish Dancer Divers), visa for minors and first-entry insurer (Auswärtiges Amt), clinics not accepting
+  the state cover (France Diplomatie). Condition: tariff validity dates added (adult entrance 16 May 2026-14 March 2027,
+  child to 30 June 2027). Cut as unsourced: Tarangire gate 258 km, pop-up roof, "family room cheaper than two doubles",
+  "staff walk you to the tent" (now Canada's "do not walk around at night"). Length: intro, vehicle paragraph, rooms
+  lead, infrastructure-tax paragraph and duplicate insurance FAQ trimmed (about 2,500 words of reader text).
+- Stay22: `site/stay-picks.json` `tanzania/family-tanzania` bases now Arusha town, Karatu and Central Serengeti
+  (Seronera area), `after` 5 (rooms section). "Nungwi and Kendwa" was dropped because its picks include The Z Hotel,
+  which takes no children under 16; the box would have offered it and linked its body mention as a family hotel.
+  All three Central Serengeti picks take children (Kati Kati family tent; Osupuko babysitting; Dunia above age 5).
+- Hard-to-translate sentences rewritten: the yellow fever sentence split in two ("valid from 10 days after the vaccine.
+  A family flying from Kenya to Tanzania therefore vaccinates..."); "The camp closes in April and has only one family
+  tent, so book it before anything else."
+- Open for the reviewer/Yuki: (1) Kilimanjaro minimum age rests on TANAPA's 2020 general brochure ("Children under the
+  age of 12 years are not allowed above 3000 amsl"); no current TANAPA/KINAPA page states an age, operators often say
+  10, and `kilimanjaro` states only Altezza's 12-70 — decide whether `kilimanjaro` should carry the brochure rule too.
+  (2) Zanzibar Infrastructure Tax: ZRA web page USD 1-5 vs the consolidated Act USD 2/4/5/10 — affects `money-tanzania`
+  (not edited). (3) Approx USD amounts use the BoT rate of 1 December (TZS 2,681), as the other guides. (4) Flightlink
+  safari fare sheet and the WHO page are script-rendered: quotes come from the PDF behind the page and from WebFetch.
