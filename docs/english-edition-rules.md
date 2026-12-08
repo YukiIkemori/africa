@@ -739,15 +739,15 @@ The examples show the voice only. Every fact in a real guide still needs its sou
 copy the English sentence shape when it reads stiffly. Keep the meaning, every condition and every
 number (section 13). The full review and the long-string read check voice as well as meaning.
 
-## 16. Asia-wide pages (content/asia/)
+## 16. Africa-wide pages (content/africa/)
 
-Guides that cover several countries at once, such as the monthly "Where to go in Asia in <Month>" pages, live in `content/asia/`. They are served at `/<lang>/asia/<slug>/`, with a hub at `/<lang>/asia/` that lists them (monthly pages first, in calendar order). The home page and the header menu link to the hub once it has a guide in that language. `asia` is not a country. It has no country card, it is not counted, and it has no calendar or entry-table row.
+Guides that cover several countries at once, such as the monthly "Where to go in Africa in <Month>" pages, live in `content/africa/`. They are served at `/<lang>/africa/<slug>/`, with a hub at `/<lang>/africa/` that lists them (monthly pages first, in calendar order). The home page and the header menu link to the hub once it has a guide in that language. The month-guide template is `docs/month-guides-template.md`. `africa` is not a country. It has no country card, it is not counted, and it has no calendar or entry-table row.
 
 - The folder has the same shape as a country folder: `registry.json`, `en/<slug>.json`, `<lang>/<slug>.json` overlays, and `photos.json`. The hub copy is in `country.json` and `<lang>/country.json`, and is already written in 15 languages.
-- Use the normal article JSON with `kind` "planning" and `region` "". The practical-guide rules in §9 apply: no hotel box and no food box.
-- Photos: add them to `content/asia/photos.json` with `tools/photos.py asia ...`. The files go in `site/assets/photos/asia/`. The photo rules in §10 and CLAUDE.md apply unchanged: at least four photos, and none that is already used, or nearly the same as one used, in any other guide, country guides included.
-- Links: inline links and `related` use the usual `country/slug` form (`japan/best-time-japan`). Country guides can link back with `asia/<slug>`.
-- `coordinates`, if set, must fall inside Asia. Omit them for a page that covers the whole region.
+- Use the normal article JSON with `kind` "planning" and `region` "". No food box. Unlike other practical guides, the monthly guides carry Stay22 hotels (Yuki, 2026-12-07): one `hotelBases` district per recommended trip, with the `country` it is in and the three named hotels of that district copied from the country's where-to-stay guide (name, address, band; no notes or rates). `tools/edition_lint.py` allows them on `where-to-go-in-*` slugs only.
+- Photos: add them to `content/africa/photos.json` with `tools/photos.py africa ...`. The files go in `site/assets/photos/africa/`. The photo rules in §10 and CLAUDE.md apply unchanged: at least four photos, and none that is already used, or nearly the same as one used, in any other guide, country guides included.
+- Links: inline links and `related` use the usual `country/slug` form (`kenya/best-time-kenya`). Country guides can link back with `africa/<slug>`.
+- `coordinates`, if set, must fall inside the region. Omit them for a page that covers the whole region.
 - Translations follow §13 and `tools/translation_numbers.py` as for any guide.
 
 ## Finish gate (run before handover)
