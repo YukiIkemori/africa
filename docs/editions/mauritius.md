@@ -51,6 +51,30 @@ Stage: **english-prechecked** (family guide only). Checker: Claude, a precheck a
 
 Editor: Claude, a fix agent that neither wrote nor prechecked the guide; branch `family-mauritius` (local worktree). Contract: the blind score (7.5/10) list `.work/family-scores/mauritius-findings.md`; results per item in `.work/family-scores/mauritius-fixes.md`. One edit round plus a re-read of the touched items. Booking-critical 7 of 7 fixed: an all-in family budget for the one-week plan (two adults, children 5 and 8: about MUR 130,700 on a budget and MUR 211,800 at mid-range before flights; two rooms per level because no base pick publishes a dated rate for a room for four), second-week costs for four, age bands (Casela no under-4 price, Île aux Cerfs child rate 3-9 only, catamaran infants 1-4 free and no child fare from 5), the two Île aux Cerfs packages described and Day 5 moved to a weekend, LUX* Belle Mare from its own pages (Studio 17 12-17), Eden Villa and Veranda Belle Mare, a 96-word answer box with the booking order. Other 7 of 8 fixed (88%): car-seat wording, repeats and two FAQs cut, Pamplemousses and the Blue Bay boat described, a two-week day plan with OSRM moves, operator attributions, the fresh-water line, the flight and children's food. Open: PLAY kids-club ages (no LUX* page states them), whether under-4s ride Casela's jeep, where to buy nappies and formula (no official or operator page), Odysseo hours and price. Claims ledger 96 claims, 0 problems. About 2,750 words. Not marked reviewed.
 
+### English review closed (family guide, 2026-12-08)
+
+Stage: **english-reviewed** (family guide only). Checker: Claude, a fresh agent that did not write, precheck or fix the guide; closed by checklist against `.work/family-scores/mauritius-findings.md` (no re-score). `review.status` and registry `status` = `reviewed`; the guide stays unbuilt until its 14 translations are reviewed.
+
+| # | Kind | Result |
+|---|---|---|
+| 1 all-in family budget | booking-critical | fixed (two rooms per level: no base pick publishes a rate for a room for four; arithmetic re-done, totals match) |
+| 2 second-week costs | booking-critical | fixed |
+| 3 age bands | booking-critical | closed with note (Casela under-4 and Île aux Cerfs under-3 unpublished, said in the text; catamaran infants 1-4 free) |
+| 4 Île aux Cerfs packages | booking-critical | fixed (contents of both; Day 5 on a weekend) |
+| 5 resort policy from KAYAK | booking-critical | fixed (sentence gone; Sunlife fact sheet only) |
+| 6 east-coast picks | booking-critical | closed with note: this close added "LUX* publishes no age range for it" and attributed the lifeguard hours to Mr & Mrs Smith (LUX*'s pages give neither) |
+| 7 answer box | booking-critical | fixed (96 words, plan and booking order) |
+| 8 airport drive time | other | fixed |
+| 9 car seats | other | fixed |
+| 10 repeats and length | other | fixed |
+| 11 two sights described | other | fixed (Odysseo one line, site unreachable) |
+| 12 flight, baby supplies, food | other | open in part: no official or operator page for nappies and formula |
+| 13 second week | other | fixed |
+| 14 operator rules attributed | other | fixed |
+| 15 fresh water, demand phrase | other | fixed |
+
+Booking-critical 7 of 7 closed; other 7 of 8 fixed (88%): **pass**. Spot-check: 10 random claims added or changed by the fix round re-opened (passport office, time zone, OSRM legs, Île aux Cerfs weekend package, winter shelter, taxi-fare PDF, Sunset Garden menu, Karlos child price, MRA customs rates, Casela FMD notice): 0 misses. Photos: all 5 opened, location-correct. Claims ledger 97 claims, 0 problems.
+
 ## Translation review (2026-12-06, independent reviewer)
 
 Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.

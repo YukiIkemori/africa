@@ -277,15 +277,26 @@
    "note": ""
   },
   {
-   "id": "family-mauritius:47913c5be079",
+   "id": "family-mauritius:e67733d6379f",
    "slug": "family-mauritius",
    "path": "sections[3].paragraphs[3]",
-   "sentence": "On the east coast, LUX* Belle Mare's kids club, PLAY, runs cooking workshops, an e-zone and a reading corner; its Studio 17 takes teenagers of 12 to 17, and the main pool has children's sections with a lifeguard from 09:00 to 18:00.",
-   "kind": "time",
+   "sentence": "On the east coast, LUX* Belle Mare's kids club, PLAY, runs cooking workshops, an e-zone and a reading corner, but LUX* publishes no age range for it; its Studio 17 takes teenagers of 12 to 17.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.luxresorts.com/en/mauritius/hotel/luxbellemare/family",
    "evidence": "At Studio 17, our teens' club for teenagers ages 12 to 17",
-   "note": "PLAY features from the PLAY page (\"cooking workshops, an e-zone, a reading corner\"); lifeguard 9am-6pm from Mr & Mrs Smith (\"It’s open (and manned by a lifeguard) from 9am till 6pm.\")."
+   "note": "PLAY activities from the PLAY page; neither LUX* page gives an age range for PLAY (re-read 2026-12-08, review close)."
+  },
+  {
+   "id": "family-mauritius:3fba911133d3",
+   "slug": "family-mauritius",
+   "path": "sections[3].paragraphs[3]",
+   "sentence": "The main pool has children's sections, with a lifeguard from 09:00 to 18:00 according to the booking site Mr & Mrs Smith.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.mrandmrssmith.com/luxury-hotels/lux-belle-mare",
+   "evidence": "It's open (and manned by a lifeguard) from 9am till 6pm.",
+   "note": "LUX*'s own pages give no lifeguard hours; attributed to Mr & Mrs Smith in the text (review close 2026-12-08)."
   },
   {
    "id": "family-mauritius:0ad5505dc360",
