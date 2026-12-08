@@ -365,3 +365,20 @@ Gondwana page) were opened by hand and all confirmed.
   under-3 rule); Gondwana's lodge pages say 50% for ages 6-13, its general terms 6-12 (the guide follows the terms);
   NWR's half price applied to the per-person-sharing rate (writer's reading, kept); four unverifiable claims (the
   climate sentence, OSRM distances, Dune 45 distance, the 360 km return to Windhoek).
+
+### Review fix round (2026-12-08)
+
+The reviewer's editor (Claude: not the writer and not the prechecker) fixed `family-namibia` to the blind scorer's 14 findings
+(`.work/family-scores/namibia-findings.md`; record in `.work/family-scores/namibia-fixes.md`, not committed). All 9
+booking-critical items are fixed. Item 9, the seal kayak, was already removed in the precheck. Changes:
+- Prices now follow the recommended May-to-October trip: Okaukuejo family chalet NAD 2,850 July-October 2027 (NAD 2,130 in May-June).
+- Rooms added for the fortnight's other stops: Namutoni (no family chalet; the children share the parents' bush chalet) and Madisa (family tents; ages 4 to 11 half price).
+- NWR's room rule stated: two children under 12 share the parents' room; over 12, adult rate.
+- Driving legs, the shuttle wording and the per-day park-fee wording are copied from namibia-14-days, sossusvlei and etosha.
+- The visa section now advises applying online (cabinet-approved NAD 2,000 counter fee) and gives the 2027 South African school holidays.
+- The children's cost table now has totals: NAD 4,980 (age 4) and NAD 13,095 (age 9), arithmetic in `review.notes`.
+
+Other fixes: a Damaraland paragraph for children; the age table cleaned (Fish River row and hedge dropped); the clinic repeat cut; a supplies sentence added.
+Partly open: no official source names supermarkets in Outjo or Otjiwarongo. The Stay22 bases are unchanged (the cap is 3 for planning
+guides), so Madisa and Namutoni stay named outside them: for the checker. Claims ledger: 72 claims (ok 56, general
+13, unverifiable 3), `claims.py check` passes. Reader text is 2,742 words by whitespace split. Not marked reviewed.

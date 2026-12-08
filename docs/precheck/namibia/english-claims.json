@@ -24,15 +24,15 @@
    "note": "Summary of the guide; each fact is a claim in the body."
   },
   {
-   "id": "family-namibia:ea36c11af401",
+   "id": "family-namibia:2cdf7febb68f",
    "slug": "family-namibia",
    "path": "answer",
-   "sentence": "Visas cost **NAD 1,600** from age 11, NAD 800 for ages 6 to 10 and nothing under 6.",
+   "sentence": "Apply online for the visas: **NAD 1,600** from age 11, NAD 800 for ages 6 to 10 and nothing under 6.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements",
-   "evidence": "the cost is 1,600 Namibian dollars for travellers over 11 years old. Children between the ages of 11 to 6 will will be charged 800 Namibian dollars. Children under the age of 6 will not be charged a fee",
-   "note": ""
+   "evidence": "the cost is 1,600 Namibian dollars for travellers over 11 years old",
+   "note": "Ages 6-10 NAD 800 and under 6 free: same GOV.UK sentence and the ministry fact sheet; online advice from New Era (cabinet NAD 2,000 counter fee)."
   },
   {
    "id": "family-namibia:e2277fd1df21",
@@ -57,15 +57,15 @@
    "note": "Gazette table (pdftotext): ages 8 and below Nil; above 8 and below 16, nationals of other foreign countries 90 + 90 = 180."
   },
   {
-   "id": "family-namibia:4d9931076e79",
+   "id": "family-namibia:1e34625b2f2d",
    "slug": "family-namibia",
    "path": "answer",
-   "sentence": "Book the car with child seats (NAD 50 to 60 a day) and the NWR family chalet at Okaukuejo (NAD 2,130 per person sharing with breakfast, children under 6 free, ages 6 to 12 half) first.",
+   "sentence": "Book the car with child seats (NAD 50 to 60 a day) and the NWR family chalet at Okaukuejo first: **NAD 2,850 per person sharing** with breakfast from July to October 2027 (NAD 2,130 in May and June), children under 6 free and ages 6 to 12 half price.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "Family chalet (4 beds) - min 2 BB 2130",
-   "note": "Seat prices: Namib Trails NAD 50 and Namibia2Go NAD 60/50 (sources 11, 12). Child rules from the same PDF: under 6 free (accommodation only), 6-12 pay 50%."
+   "evidence": "Family chalet (4 beds) - min 2           BB        2130                                  2850",
+   "note": "Seats NAD 50-60: Namib Trails baby seat N$ 50.00, Namibia2Go baby seat 60; children rules from the same NWR sheet (under 6 free, 6-12 pay 50%). Nov 2026-June 2027 rate covers May and June."
   },
   {
    "id": "family-namibia:6be5b9a07111",
@@ -101,26 +101,26 @@
    "note": "GOV.UK: children aged 17 and under = under 18."
   },
   {
-   "id": "family-namibia:3a12890a03c8",
-   "slug": "family-namibia",
-   "path": "sections[0].paragraphs[1]",
-   "sentence": "Our Namibia entry guide has the full rules, the e-visa portal and the land borders.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "family-namibia:37c827523e2d",
+   "id": "family-namibia:90611686a105",
    "slug": "family-namibia",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Most visitors need a visa, bought online before you fly or, for eligible nationalities, at the counter on arrival, and children pay by age:",
+   "sentence": "Most visitors need a visa, bought online before you fly or, for eligible nationalities, at the counter on arrival.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://visitnamibia.com.na/climate/",
-   "evidence": "Most visitors need a visa, applied for online or, for selected nationalities, on arrival.",
-   "note": "Page served at visitnamibia.com.na/climate/ on 2026-12-08."
+   "evidence": "Most visitors need a visa, applied for online or, for selected nationalities, on arrival",
+   "note": ""
+  },
+  {
+   "id": "family-namibia:cee35bd14ecd",
+   "slug": "family-namibia",
+   "path": "sections[0].paragraphs[2]",
+   "sentence": "The cabinet has approved NAD 2,000 for counter applications from a date still to be published in the Government Gazette, so apply online for every child and skip the airport queue with tired children.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://neweralive.na/?p=358934",
+   "evidence": "The new fee will be N$2 000, up from N$1 600, while the e-Visa remains at N$1 600",
+   "note": "Copied from entry-namibia; implementation once gazetted."
   },
   {
    "id": "family-namibia:5974b38aaba8",
@@ -145,15 +145,15 @@
    "note": "Arithmetic 2 x 1,600 + 800 + 0 = 4,000."
   },
   {
-   "id": "family-namibia:ab33c8542ff0",
+   "id": "family-namibia:764aa6830045",
    "slug": "family-namibia",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "Windhoek, Sossusvlei, Swakopmund and Walvis Bay are very low risk, and there is no malaria transmission in Windhoek itself, so a trip to the dunes and the sea needs only repellent and long sleeves in the evening.",
+   "sentence": "Windhoek, Sossusvlei, Swakopmund and Walvis Bay are very low risk, so a trip to the dunes and the sea needs only repellent and long sleeves in the evening.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/country/157/namibia",
-   "evidence": "There is a very low risk of malaria in the rest of Namibia",
-   "note": "Swakopmund, Walvis Bay (Erongo), Sossusvlei (Hardap) and Windhoek (Khomas) are outside the listed regions; CDC: \"No malaria transmission in Windhoek (the capital)\"."
+   "evidence": "There is a very low risk of malaria in the rest of Namibia: awareness of risk and bite avoidance recommended.",
+   "note": ""
   },
   {
    "id": "family-namibia:f5c5713859ed",
@@ -222,15 +222,15 @@
    "note": "Baby and booster seats are optional extras booked with the rental (Baby Seat 60.00, Booster Seat 50.00)."
   },
   {
-   "id": "family-namibia:3c1ee38b18cf",
+   "id": "family-namibia:6caf2a40eb55",
    "slug": "family-namibia",
    "path": "sections[2].paragraphs[0]",
-   "sentence": "Namib Trails 4x4 rents a baby seat for NAD 50 a day, and Namibia2Go a baby seat for NAD 60 and a booster seat for NAD 50 a day, at its 2026 and 2027 rates; over ten days that is NAD 500 to 600 per seat, so families on longer trips often bring their own.",
+   "sentence": "Namib Trails 4x4 rents a baby seat for NAD 50 a day, and Namibia2Go a baby seat for NAD 60 and a booster seat for NAD 50 a day, at its 2026 and 2027 rates; check at collection that each seat fits the rear belts.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://namibia2go.com/rack-rates",
-   "evidence": "Baby Seat 60.00 60.00 Booster Seat 50.00 50.00",
-   "note": "Namib Trails: \"Baby Seat N$ 50.00\" (per day). 10 x 50-60 = 500-600."
+   "source": "https://namibia4x4.rentals/landing-pages/namibtrails4x4-vehicles-rates.html",
+   "evidence": "Baby Seat N$ 50.00",
+   "note": "Namibia2Go baby seat 60 and booster 50 on its rack-rate page (2026 and 2027 columns), unchanged sentence content from the precheck."
   },
   {
    "id": "family-namibia:3fef6d1abab6",
@@ -244,92 +244,114 @@
    "note": "Same page: \"5 Seats\"."
   },
   {
-   "id": "family-namibia:60524cd997a1",
+   "id": "family-namibia:169220fb602c",
    "slug": "family-namibia",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Windhoek to Sesriem is about 340 km, Sesriem to Swakopmund about 345 km and Swakopmund to Okaukuejo in Etosha about 515 km, and each takes most of a day with stops.",
-   "kind": "number",
-   "verdict": "unverifiable",
-   "source": "",
-   "evidence": "",
-   "note": "Distances are OSRM road distances as in self-drive-namibia and namibia-14-days (cross-guide consistent); no official page states them; \"most of a day\" is the self-drive guide's estimate."
+   "sentence": "On the fortnight, Windhoek to Sesriem (about 340 km) and Sesriem to Swakopmund (about 345 km) are mostly gravel; Swakopmund to Madisa Camp in Damaraland is about 280 km, gravel after Uis; Twyfelfontein to Okaukuejo is about 340 km, 4 to 5 hours, gravel to Khorixas and then tar on the C38; and Namutoni to Windhoek is about 545 km on tar.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://router.project-osrm.org/route/v1/driving/14.52806,-22.67526;14.6825,-20.7264;14.36936,-20.57122;15.91658,-19.17793?overview=false",
+   "evidence": "\"distance\":340518.1",
+   "note": "Swakopmund-Madisa leg 278,273 m (~280 km), Twyfelfontein-Okaukuejo 340,518 m; Windhoek-Sesriem 339,423 m on the other OSRM query; Sesriem-Swakopmund 345 km and Namutoni-Windhoek 545 km and the gravel/tar wording copied from namibia-14-days (published). 4-5 hours as in namibia-14-days and damaraland."
   },
   {
-   "id": "family-namibia:1ccf75e7a7f6",
+   "id": "family-namibia:414d0ff01f96",
    "slug": "family-namibia",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Drive only in daylight, because wildlife and livestock wander onto unlit roads, and plan two nights at each stop so that every driving day is followed by a day out of the car.",
+   "sentence": "Drive only in daylight, because animals wander onto unlit roads, and let a day out of the car follow each driving day.",
    "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.diplomatie.gouv.fr/fr/information-par-pays/namibie/conseils-aux-voyageurs-securite",
-   "evidence": "Il est fortement déconseillé de conduire la nuit, en raison de la présence d’animaux",
-   "note": "Canada: \"Avoid night-time driving outside urban centres.\""
+   "source": "https://travel.gc.ca/destinations/namibia",
+   "evidence": "Avoid night-time driving outside urban centres.",
+   "note": ""
   },
   {
-   "id": "family-namibia:944aee5cd59f",
+   "id": "family-namibia:ec5b2cf07b5b",
+   "slug": "family-namibia",
+   "path": "sections[2].paragraphs[1]",
+   "sentence": "Buy nappies, formula and baby food at a supermarket in Windhoek or Swakopmund: Sesriem and Okaukuejo have only a camp shop, so bring the formula your child is used to from home.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://www.nwr.com.na/resorts/okaukuejo-resort/",
+   "evidence": "restaurant, bar, shop, swimming pool, kiosk and camping facilities",
+   "note": "Sesriem: NWR Sesriem Campsite page lists a shop. Supermarkets in Windhoek and Swakopmund as in food-namibia (published). No official store list found for Outjo/Otjiwarongo (chain sites script-rendered), so those towns are not named. Bring-from-home advice is general."
+  },
+  {
+   "id": "family-namibia:0faa27edf5d7",
    "slug": "family-namibia",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "Without a car, Gondwana's Go2 Tourism Shuttle connects Windhoek, Sesriem, Swakopmund and Etosha for NAD 850 per person one way.",
+   "sentence": "Without a car, Gondwana's Go2 Tourism Shuttle connects Windhoek, Sesriem, Swakopmund and Etosha for NAD 850 per person one way; every child needs a seat of its own, and car seats are available on request.",
    "kind": "number",
    "verdict": "ok",
-   "source": "https://gondwana-collection.com/accommodation/the-delight-swakopmund",
-   "evidence": "Go2 Tourism Shuttle Departure point: The Delight Swakopmund Destination: Sesriem (via Namib Desert Lodge) N$ 850.00 per person one-way",
-   "note": "Etosha Safari Camp page (read 2026-12-08): \"Departure point: Etosha Trading Post Destination: Windhoek (via Etosha Safari Camp) N$ 850.00 per person\"."
+   "source": "https://gondwana-collection.com/general-terms-and-conditions",
+   "evidence": "All children must occupy a seat and may not be seated on another passenger's lap. Car seats are available on request.",
+   "note": "NAD 850 per person: The Delight page, N$ 850.00 per person."
   },
   {
-   "id": "family-namibia:e411eb5541cc",
+   "id": "family-namibia:f3b05fea6944",
    "slug": "family-namibia",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "| Where | Children free | Half price | Room for a family |\n|---|---|---|---|\n| NWR camps (Etosha, Sesriem, Sossus Dune Lodge) | Under 6 (room only) | 6 to 12, rooms and activities | At most two children under 12 in the parents' room; four-bed family chalets at Okaukuejo and Halali |\n| Gondwana lodges (Namib Desert Lodge, Etosha Safari Camp, The Delight Swakopmund) | 0 to 5 | 6 to 12, of the B&B rate | Four-bed safari tents at Namib Desert Camping2Go; four-bed family lofts at The Delight |\n| Desert Quiver Camp, Sesriem | Up to two under 12 on a sleeper couch, subject to availability | Meals: half for 5 to 11, free under 5 | Self-catering units with a kitchenette |\n| Sossusvlei Lodge, Sesriem | – | Meals: half for 5 to 11, free under 5 | One child under 12 and/or one infant in a cot with two adults |",
+   "sentence": "| Where | Children free | Half price | Room for a family |\n|---|---|---|---|\n| NWR camps (Etosha, Sesriem, Sossus Dune Lodge) | Under 6 (room only) | 6 to 12, rooms and activities | Up to two children under 12 in the parents' room; four-bed family chalets at Okaukuejo and Halali |\n| Gondwana lodges (The Delight Swakopmund among them) | 0 to 5 | 6 to 12, of the B&B rate | Four-bed family lofts at The Delight |\n| Desert Quiver Camp, Sesriem | Up to two under 12 on a sleeper couch, subject to availability | Meals: half for 5 to 11, free under 5 | Self-catering units with a kitchenette |\n| Sossusvlei Lodge, Sesriem | – | Meals: half for 5 to 11, free under 5 | One child under 12 and/or one infant in a cot with two adults |\n| Madisa Camp, Damaraland | 0 to 3 | 4 to 11, of the tent rate | Three family safari tents |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "No more than two children (0-12 years) may share a room with their parents.",
-   "note": "Gondwana terms: \"Ages 0–5 Free Ages 6–12 50% of B&B rate\"; Camping2Go: \"8 tentes safari self-catering, entièrement équipées avec 4 lits chacune\"; The Delight \"10 family rooms (4 beds)\"; Desert Quiver and Sossusvlei Lodge child policies quoted on their rate pages (0-4 meals free, 5-11 50%; max 1 child under 12 and/or 1 infant). Note: Gondwana lodge pages say 6-13 at 50%, its terms say 6-12; the guide follows the terms."
+   "source": "https://madisacamp.com/stay.html",
+   "evidence": "Madisa offers five Double Safari Tents for two guests and three Family Safari Tents",
+   "note": "Madisa row new (child 0-3 free, 4-11 50%: plan-your-stay child policy). Other rows from the precheck: NWR sheet ('No more than two children (0-12 years) may share a room with their parents'), Gondwana terms, Desert Quiver and Sossusvlei Lodge rate pages, The Delight page (family lofts)."
   },
   {
-   "id": "family-namibia:1206372802ac",
+   "id": "family-namibia:5c19db344554",
    "slug": "family-namibia",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "**In Etosha**, Okaukuejo Camp's family chalets have four beds and cost NAD 2,130 per person sharing with breakfast from November 2026 to June 2027 (NAD 2,850 from July to October 2027), charged for at least two people.",
+   "sentence": "**In Etosha**, two children under 12 may share the parents' room at NWR's camps, with beds provided on arrival if they are on the booking; a child over 12 pays the adult rate and cannot share.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "Family chalet (4 beds) - min 2 BB 2130 2850",
+   "evidence": "Provision for children sharing with adults will be made upon arrival; however, the booking must be made in advance.",
+   "note": "Same sheet: \"No more than two children (0-12 years) may share a room with their parents\"; \"Children in own chalet; adults rates apply\"; 13+ not in the sharing band."
+  },
+  {
+   "id": "family-namibia:0f040f373d5f",
+   "slug": "family-namibia",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Okaukuejo's four-bed family chalet, charged per person sharing with breakfast for at least two people, costs NAD 2,850 from July to October 2027 and NAD 2,130 from November 2026 to June 2027.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
+   "evidence": "Family chalet (4 beds) - min 2           BB        2130                                  2850",
    "note": ""
   },
   {
-   "id": "family-namibia:283c7a85e8d2",
+   "id": "family-namibia:186613c7f641",
    "slug": "family-namibia",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "For two adults with children aged 4 and 9 that is NAD 5,325 a night: NAD 4,260 for the adults, NAD 1,065 for the 9-year-old and nothing for the 4-year-old.",
-   "kind": "number",
+   "sentence": "For two adults with children aged 4 and 9 that is NAD 7,125 a night from July to October (NAD 5,700 for the adults, NAD 1,425 for the 9-year-old, nothing for the 4-year-old), against NAD 5,950 in an Okaukuejo double room at NAD 2,380 per person sharing.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "Children 6-12 years old pay 50% of adult rate on accommodation & activities.",
-   "note": "2 x 2,130 + 1,065 + 0 = 5,325. Interpretation: per-person-sharing rate is the adult rate the 50% applies to (sheet: \"Children are charged based on the adult rate\"), as where-to-stay-namibia."
+   "evidence": "Double room A (2 beds)                     BB        1900      2130                        2380       2770",
+   "note": "Arithmetic: 2x2,850=5,700 + 1,425 (50% for the 9-year-old) = 7,125; double 2x2,380=4,760 + 1,190 = 5,950."
   },
   {
-   "id": "family-namibia:e0535671b662",
+   "id": "family-namibia:7d1f51f84fcb",
    "slug": "family-namibia",
    "path": "sections[3].paragraphs[2]",
-   "sentence": "NWR's children's menu, for under-12s, is ordered on arrival.",
-   "kind": "number",
+   "sentence": "Namutoni has no family chalet: the children share the parents' bush chalet, at NAD 2,680 per person sharing from July to October and NAD 2,160 from November to June, so NAD 6,700 a night for the same family in July to October.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "Children’s meal – kiddies menu is applicable to the children under the age of 12 and bookable upon arrival only.",
-   "note": ""
+   "evidence": "Bush Chalet (2 beds)                       BB        2160      2160                       2680       2915",
+   "note": "Namutoni block lists only campsite, double room and bush chalet: no family chalet. 2x2,680 + 1,340 = 6,700."
   },
   {
-   "id": "family-namibia:f0f91ce190c8",
+   "id": "family-namibia:6c712cd7ef02",
    "slug": "family-namibia",
    "path": "sections[3].paragraphs[3]",
-   "sentence": "**At Sossusvlei**, Desert Quiver Camp, 5 km from the Sesriem gate, takes up to two children under 12 free on a fold-out sleeper couch when they share with two paying adults: NAD 3,180 for the whole family a night, room only, from January to June 2027, with a kitchenette on the patio for children's suppers.",
+   "sentence": "**At Sossusvlei**, Desert Quiver Camp, 5 km from the Sesriem gate, takes up to two children under 12 free on a fold-out sleeper couch when they share with two paying adults: NAD 3,180 for the whole family a night, room only, from January to June 2027 and NAD 3,450 from July to November 2027, with a kitchenette on the patio for children's suppers.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.desertquivercamp.com/rates.html",
    "evidence": "max 2 children under 12 years can be accommodated free of charge if accompanying and sharing a room with two full paying adults",
-   "note": "Room only NAD 1,590 pps 1 Jan-30 Jun 2027; 2 x 1,590 = 3,180. 5 km and kitchenette: desertquivercamp.com."
+   "note": "2027 room only NAD 1,590 pps (1 Jan-30 Jun) and NAD 1,725 (1 Jul-30 Nov 2027): 2x1,590=3,180, 2x1,725=3,450."
   },
   {
    "id": "family-namibia:99a2daa34bf8",
@@ -354,6 +376,17 @@
    "note": "Peak season valid from 19 December 2027 until 8 January 2028."
   },
   {
+   "id": "family-namibia:fca544fd900f",
+   "slug": "family-namibia",
+   "path": "sections[3].paragraphs[5]",
+   "sentence": "Children up to 3 stay free and those aged 4 to 11 pay NAD 700 a night, half the adult NAD 1,400 per person sharing, bed only (2026 rates), with children's breakfast at NAD 120 and dinner at NAD 230, so two adults with children aged 4 and 9 pay NAD 4,200 a night before meals.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://madisacamp.com/stay.html",
+   "evidence": "Child 4–11 N$700 / night",
+   "note": "Adult sharing N$1 400; breakfast child N$120, dinner child N$230; 2x1,400 + 700 + 700 = 4,200 (the 4-year-old is in the 4-11 band)."
+  },
+  {
    "id": "family-namibia:0e922b234e24",
    "slug": "family-namibia",
    "path": "sections[4].paragraphs[0]",
@@ -365,59 +398,37 @@
    "note": "Gate at sunrise: NWR park regulations (no crossing park borders between sunset and sunrise). Dune 45 at about 45 km on the tarred Sossusvlei road: OpenStreetMap/OSRM (46 km), as the sossusvlei guide; no official page gives the distance."
   },
   {
-   "id": "family-namibia:c47e2d027926",
-   "slug": "family-namibia",
-   "path": "sections[4].paragraphs[0]",
-   "sentence": "Go early in every season, while the sand is cool and the shadows sharp.",
-   "kind": "date",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice."
-  },
-  {
-   "id": "family-namibia:74fd2f03f9ac",
+   "id": "family-namibia:8b43f70b55c5",
    "slug": "family-namibia",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Since 1 May 2026 no private car may drive beyond the 2x4 parking, and every visitor to Deadvlei rides the authorised concession shuttle from there, reported at about NAD 260 per person, half for children.",
+   "sentence": "Since 1 May 2026 no private car may drive beyond the 2x4 parking, and every visitor to Deadvlei rides the authorised concession shuttle from there, which costs about NAD 260 per person (NWR lists its own shuttle at NAD 180), half for children.",
    "kind": "date",
    "verdict": "ok",
-   "source": "https://www.dropbox.com/scl/fi/7rbgxpco4eplxsxhxkwi6/PUBLIC-NOTICE-SOSSUSVLEI-SHUTTLE-SERVICES-AND-DEADVLEI-ACCESS.pdf?rlkey=i0vgisn23sjnutgyza0b3rg9o&dl=0",
-   "evidence": "all visitors to Deadvlei will be required to use the authorised shuttle service, and self-driving by tourists beyond the 2x4 parking area will not be permitted",
-   "note": "Scanned notice (image PDF) read on 2026-12-08, image saved at .work/precheck/namibia/pages/meft-sossusvlei-notice-2026-04-14.png. Price \"about NAD 260, children half\" is the namibian.org report (\"the tour costs 260 Namibian dollars per person ... Children pay half price\"), marked as reported."
+   "source": "https://namibian.org/blog/access-to-sossusvlei-for-self-drivers-prohibited",
+   "evidence": "Children pay half price.",
+   "note": "NAD 260 on the same page; NWR shuttle (2x4 to Deadvlei) 180 per person on the NWR rack-rate sheet; 1 May 2026 rule from the MEFT notice. Wording as in namibia-14-days."
   },
   {
-   "id": "family-namibia:68f83c8ddf70",
+   "id": "family-namibia:c919f4d57c00",
    "slug": "family-namibia",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "The park fee is NAD 280 per adult from outside SADC, NAD 180 for children aged 9 to 15, nothing for children aged 8 and under, and NAD 60 for the car: NAD 800 for two adults, a 9-year-old and a younger child.",
+   "sentence": "The park fee, paid at the gate, is NAD 280 per adult from outside SADC, NAD 180 for children aged 9 to 15, nothing for children aged 8 and under, and NAD 60 for the car: NAD 800 for two adults, a 9-year-old and a younger child.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.lac.org.na/laws/2026/8877.pdf",
-   "evidence": "Nationals of other 140 140 280",
-   "note": "Gazette: 9-15 non-SADC 180; 8 and below Nil; 10 seats or less 60. 2 x 280 + 180 + 0 + 60 = 800."
+   "evidence": "Persons aged above 8 years and below 16 years",
+   "note": "Gazette: non-SADC 140+140=280, children 9-15 NAD 180, 8 and under nil, vehicle NAD 60; 2x280+180+0+60 = 800."
   },
   {
-   "id": "family-namibia:daa3eece74eb",
+   "id": "family-namibia:7f50c217a74b",
    "slug": "family-namibia",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "On the afternoon before or after the dunes, Sesriem Canyon, about 1 km long and 30 to 40 m deep, is a short outing close to the gate.",
-   "kind": "number",
+   "sentence": "The gazette does not say whether a stay of several days pays once or each day (Gondwana reports a daily fee), so allow NAD 800 for the family for each further day inside a park.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.nwr.com.na/resorts/sesriem-campsite/",
-   "evidence": "a narrow gorge about 1 km in length. At the foot of the gorge, which plunges down to 30 to 40 metres",
-   "note": ""
-  },
-  {
-   "id": "family-namibia:7fd7ba7389f7",
-   "slug": "family-namibia",
-   "path": "sections[5].paragraphs[0]",
-   "sentence": "On a foggy morning, the Swakopmund Museum below the lighthouse, open daily from 10:00 to 17:00, has the coast's animals and the country's peoples under one roof.",
-   "kind": "time",
-   "verdict": "ok",
-   "source": "https://museums.com.na/museums/coast/swakopmund-museum",
-   "evidence": "10h00 - 17h00, Monday - Sunday",
-   "note": "\"Ludwig Koch Street, just below the Lighthouse\"."
+   "source": "https://namibian.org/blog/namibia-raises-park-fees-by-80-to-100-percent",
+   "evidence": "280 Namibian dollars per person per day",
+   "note": "Gazette silent on per-day; wording as in etosha and namibia-14-days."
   },
   {
    "id": "family-namibia:1bf54e31117d",
@@ -475,15 +486,15 @@
    "note": "NWR park regulations (k)."
   },
   {
-   "id": "family-namibia:b6e5feedbf16",
+   "id": "family-namibia:019e2c94a795",
    "slug": "family-namibia",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "Children aged 8 and under enter Etosha free, and those aged 9 to 15 pay NAD 180; the fee notice does not say whether several days inside the park pay once or each day.",
+   "sentence": "Etosha charges the same park fee as Sossusvlei.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.lac.org.na/laws/2026/8877.pdf",
-   "evidence": "the following fees per person, in respect of the different national game parks, nature reserves and other protected areas indicated hereunder, shall be paid for permission to enter",
-   "note": "Same table: 8 and below Nil; above 8 and below 16 (other foreign) 180. No per-day wording, as etosha."
+   "evidence": "Persons aged 8 years and below",
+   "note": "The same schedule covers Etosha and the Namib-Naukluft Park."
   },
   {
    "id": "family-namibia:d9f53abb19d3",
@@ -497,26 +508,37 @@
    "note": "Guided morning/afternoon drives 650, night drives 750 per person (Okaukuejo/Halali)."
   },
   {
-   "id": "family-namibia:21b50870b7a4",
+   "id": "family-namibia:5dc8bc3a2e63",
    "slug": "family-namibia",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "Other guided activities have their own limits, and they decide some plans:",
+   "sentence": "Other guided activities have their own limits: Gondwana's terms set minimum ages, often 12, for some of its excursions and sleep-outs, and these decide the Damaraland plans:",
    "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Lead-in to the table."
-  },
-  {
-   "id": "family-namibia:3940215d587f",
-   "slug": "family-namibia",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "| Activity | Age rule |\n|---|---|\n| Gondwana lodges' guided excursions and sleep-outs | Often 12 and over |\n| Damara Mopane Lodge's Damaraland Elephant Explorer | Not for children under 12 |\n| Palmwag Lodge's rhino tracking on foot | Not for children under 12 |\n| Madisa Camp's desert elephant tracking | NAD 950 per child, NAD 1,900 per adult (2026) |\n| Fish River Canyon hiking trail | Not for children under 13 |",
-   "kind": "date",
    "verdict": "ok",
    "source": "https://gondwana-collection.com/general-terms-and-conditions",
    "evidence": "Certain guided excursions and remote sleep-out adventures have minimum age requirements, often 12 years and older.",
-   "note": "Damara Mopane and Palmwag pages: \"not suitable for children under 12 years of age\"; Madisa \"2026 adult rate N$1 900 / 2026 child rate N$950\"; MET fact sheet \"Children under 13 are not allowed\"."
+   "note": ""
+  },
+  {
+   "id": "family-namibia:bc1737169392",
+   "slug": "family-namibia",
+   "path": "sections[6].paragraphs[3]",
+   "sentence": "| Activity | Age rule |\n|---|---|\n| Gondwana's Damaraland Elephant Explorer, from Damara Mopane Lodge | Not for children under 12 |\n| Rhino tracking on foot from Palmwag Lodge | Not for children under 12 |\n| Madisa Camp's desert elephant tracking | Children taken at a child rate of NAD 950 (2026); no minimum age published |",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://madisacamp.com/experiences.html",
+   "evidence": "2026 child rate N$950",
+   "note": "Damara Mopane and Palmwag: their Gondwana pages, not for children under 12. Madisa experiences page gives no minimum age (re-read 2026-12-08)."
+  },
+  {
+   "id": "family-namibia:d69ed0047c3e",
+   "slug": "family-namibia",
+   "path": "sections[6].paragraphs[4]",
+   "sentence": "Damaraland has more: the guided walk among Twyfelfontein's thousands of San rock engravings is free under 8 and NAD 220 for ages 8 to 17 at the latest published fee (NAD 270 for adults); about 9 km north, the Damara Living Museum shows fire-making, blacksmithing, songs and dances in a reconstructed village, at NAD 130 per adult and half price for children aged 3 to 12, in cash; and on the drive to Etosha the Petrified Forest has fossil tree trunks about 280 million years old lying in the open.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.lcfn.info/damara/programs-rates",
+   "evidence": "Children from 3 – 12 years pay half price.",
+   "note": "Twyfelfontein fees: Gazette 8206 (8-17 N$220, 0-7 Free, 18+ N$270); \"thousands of San rock engravings\": Visit Namibia Kunene page; cash: LCFN FAQ \"must be done in Cash\"; 280 million years: Gondwana petrified-forest blog; 9 km and the C39 position copied from damaraland."
   },
   {
    "id": "family-namibia:edac7c7f0d2e",
@@ -530,15 +552,15 @@
    "note": "Itinerary arithmetic: 1+2+2+1 = 6 nights, 7 days."
   },
   {
-   "id": "family-namibia:c367ecec5f68",
+   "id": "family-namibia:90e88e285949",
    "slug": "family-namibia",
    "path": "sections[7].paragraphs[0]",
-   "sentence": "Day 2 is the drive to Sesriem, day 3 the dune morning, day 4 the drive over the Kuiseb Canyon to the coast, day 5 the Living Desert or the Walvis Bay cruise, and day 6 the tarred road back to Windhoek, about 360 km.",
+   "sentence": "Day 3 is the dune morning, day 5 the Living Desert or the Walvis Bay cruise, and day 6 the tarred road back to Windhoek, about 360 km.",
    "kind": "number",
    "verdict": "unverifiable",
    "source": "",
    "evidence": "",
-   "note": "Day plan; the 360 km Swakopmund-Windhoek is OSRM-based in transport-namibia and swakopmund (cross-guide consistent), no official page states it."
+   "note": "Swakopmund-Windhoek about 360 km by the tar road: no official distance found (kept from the precheck, which marked it unverifiable)."
   },
   {
    "id": "family-namibia:2a3a64f91192",
@@ -552,21 +574,21 @@
    "note": "Advice."
   },
   {
-   "id": "family-namibia:df807e31b26d",
+   "id": "family-namibia:2d5e0f19f853",
    "slug": "family-namibia",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Follow our 14-day route: one night in Windhoek, two at Sesriem, three in Swakopmund, two in Damaraland, two at Okaukuejo and two at Namutoni, and a last night in Windhoek before you fly home on day 14.",
+   "sentence": "Follow our 14-day route: one night in Windhoek, two at Sesriem, three in Swakopmund, two in Damaraland, two at Okaukuejo and two at Namutoni and a last night in Windhoek.",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Itinerary arithmetic: 1+2+3+2+2+2+1 = 13 nights, 14 days; matches namibia-14-days."
+   "note": "Night counts copied from namibia-14-days."
   },
   {
-   "id": "family-namibia:092df8996a6c",
+   "id": "family-namibia:46e75f2df24c",
    "slug": "family-namibia",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Go between May and October, when TravelHealthPro rates Etosha low risk, the days are cooler and the animals gather at the waterholes, and still see a travel clinic.",
+   "sentence": "Go between May and October, when TravelHealthPro rates Etosha low risk, the days are cooler and the animals gather at the waterholes.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/country/157/namibia",
@@ -574,37 +596,59 @@
    "note": ""
   },
   {
-   "id": "family-namibia:fe0624e6fbaf",
+   "id": "family-namibia:7575a18b8c14",
    "slug": "family-namibia",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Book the NWR family chalets and the hire car first, months ahead for July to October and the school holidays.",
+   "sentence": "Book the NWR camps and the hire car first, months ahead for July to October and for South Africa's 2027 school holidays (20 March to 5 April, 26 June to 19 July, 23 September to 4 October and from 9 December), the busiest weeks in the park camps.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.education.gov.za/portals/0/documents/publications/2025/Published%202027%20School%20Calendar.pdf",
+   "evidence": "06 April – 25 June",
+   "note": "Terms 13 Jan-19 Mar, 6 Apr-25 Jun, 20 Jul-22 Sep, 5 Oct-8 Dec give the holidays as in best-time-namibia; July-October high NWR rates from the NWR sheet."
+  },
+  {
+   "id": "family-namibia:fc8e995f1d37",
+   "slug": "family-namibia",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "What the children add on the two-week route, for children aged 4 and 9, at July-to-October 2027 rates:",
    "kind": "date",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Advice."
+   "note": "Table heading."
   },
   {
-   "id": "family-namibia:a7eaaf99d019",
-   "slug": "family-namibia",
-   "path": "sections[7].paragraphs[2]",
-   "sentence": "What the children add, for two children aged 4 and 9 on the two-week route:",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Lead-in."
-  },
-  {
-   "id": "family-namibia:7a671b073cad",
+   "id": "family-namibia:a5c3a99f9ea2",
    "slug": "family-namibia",
    "path": "sections[7].paragraphs[3]",
-   "sentence": "| Item | Child aged 4 | Child aged 9 |\n|---|---:|---:|\n| Visa | Free | NAD 800 |\n| Park fee on entry at Sesriem and at Etosha | Free | NAD 180 |\n| Okaukuejo family chalet with breakfast, per night (November to June) | Free | NAD 1,065 |\n| Concession shuttle to Deadvlei (reported) | About NAD 130 | About NAD 130 |\n| Living Desert tour (2027) | NAD 600 | NAD 600 |\n| Mola Mola cruise | NAD 1,500 | NAD 1,500 |",
+   "sentence": "| Item | Child aged 4 | Child aged 9 |\n|---|---:|---:|\n| Visa | Free | NAD 800 |\n| Park fee, one entry at Sesriem and one at Etosha | Free | NAD 360 |\n| Desert Quiver Camp, 2 nights | Free | Free |\n| Alte Brücke chalet, Swakopmund, 3 nights | Free | NAD 1,425 |\n| Madisa Camp tent with breakfast and dinner, 2 nights (2026) | NAD 2,100 | NAD 2,100 |\n| Okaukuejo family chalet, 2 nights | Free | NAD 2,850 |\n| Namutoni bush chalet, 2 nights | Free | NAD 2,680 |\n| Child seat, 13 days at NAD 50 | NAD 650 | NAD 650 |\n| Concession shuttle to Deadvlei | About NAD 130 | About NAD 130 |\n| Living Desert tour (2027) | NAD 600 | NAD 600 |\n| Mola Mola cruise | NAD 1,500 | NAD 1,500 |\n| **Total** | **NAD 4,980** | **NAD 13,095** |",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
    "evidence": "Children 6-12 years old pay 50% of adult rate on accommodation & activities.",
-   "note": "Rows: visa GOV.UK (800 for 6-11, free under 6); gazette 180/nil; Okaukuejo 2,130/2 = 1,065; shuttle reported 260/2 (namibian.org); Living Desert 2027 N$600 12 and younger; Mola Mola N$1500 4-12."
+   "note": "Rows: visa 800 (GOV.UK); park 2x180 (gazette); Desert Quiver free (DQ rates); Alte Brücke NAD 475 x 3 = 1,425 (2027 PDF); Madisa (700+120+230) x 2 = 2,100 each (Madisa stay); Okaukuejo 1,425 x 2 = 2,850; Namutoni 1,340 x 2 = 2,680; seat 13 x 50 = 650 (Namib Trails); shuttle 130 (namibian.org); Living Desert 600 (2027); Mola Mola 1,500. Totals 4,980 and 13,095."
+  },
+  {
+   "id": "family-namibia:a571b20a4347",
+   "slug": "family-namibia",
+   "path": "sections[7].paragraphs[4]",
+   "sentence": "Together the two children add about NAD 18,075, before the Windhoek nights.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Arithmetic: 4,980 + 13,095 = 18,075 (review.notes)."
+  },
+  {
+   "id": "family-namibia:ada793c319fe",
+   "slug": "family-namibia",
+   "path": "sections[7].paragraphs[4]",
+   "sentence": "If Etosha charges its fee per day, add NAD 720 for the 9-year-old's four further days in the park; in May and June the two Etosha camps cost NAD 1,240 less.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
+   "evidence": "Bush Chalet (2 beds)                       BB        2160      2160                       2680       2915",
+   "note": "Per-day fee: 4 further Etosha days x 180 = 720 (namibia-14-days counts four further days). May-June: Okaukuejo 2x(1,425-1,065)=720 + Namutoni 2x(1,340-1,080)=520 = 1,240."
   },
   {
    "id": "family-namibia:ab89c4e139fc",
@@ -618,15 +662,26 @@
    "note": "Question."
   },
   {
-   "id": "family-namibia:dff6072c0ee9",
+   "id": "family-namibia:dc3abb4438c0",
    "slug": "family-namibia",
    "path": "faqs[1].a",
-   "sentence": "Children under 6 pay nothing, children aged 6 to 10 pay NAD 800, and from 11 they pay the adult NAD 1,600, online before you fly or at the counter on arrival.",
+   "sentence": "Children under 6 pay nothing, children aged 6 to 10 pay NAD 800, and from 11 they pay the adult NAD 1,600.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements",
-   "evidence": "the cost is 1,600 Namibian dollars for travellers over 11 years old. Children between the ages of 11 to 6 will will be charged 800 Namibian dollars.",
-   "note": "Online e-visa or visa on arrival: same page."
+   "evidence": "the cost is 1,600 Namibian dollars for travellers over 11 years old",
+   "note": ""
+  },
+  {
+   "id": "family-namibia:80fa3f745945",
+   "slug": "family-namibia",
+   "path": "faqs[1].a",
+   "sentence": "Apply online before you fly: the cabinet has approved NAD 2,000 for counter applications from a date still to be gazetted.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://neweralive.na/?p=358934",
+   "evidence": "The new fee will be N$2 000, up from N$1 600, while the e-Visa remains at N$1 600",
+   "note": ""
   },
   {
    "id": "family-namibia:7d03d7ac6152",
@@ -662,20 +717,9 @@
    "note": "Low May-November same page; young children: malaria factsheet (UKMEAG)."
   },
   {
-   "id": "family-namibia:1a923bd1a348",
-   "slug": "family-namibia",
-   "path": "faqs[3].a",
-   "sentence": "Yes, with the car: Namib Trails 4x4 rents a baby seat for NAD 50 a day, and Namibia2Go a baby seat for NAD 60 and a booster seat for NAD 50 a day.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://namibia2go.com/rack-rates",
-   "evidence": "Baby Seat 60.00 60.00 Booster Seat 50.00 50.00",
-   "note": "Namib Trails: \"Baby Seat N$ 50.00\" (per day)."
-  },
-  {
    "id": "family-namibia:116a50630ffa",
    "slug": "family-namibia",
-   "path": "faqs[4].q",
+   "path": "faqs[3].q",
    "sentence": "Do children pay the Etosha park fee?",
    "kind": "price",
    "verdict": "general",
@@ -684,31 +728,31 @@
    "note": "Question."
   },
   {
-   "id": "family-namibia:92b0fd4db30b",
+   "id": "family-namibia:53bb713ace1f",
    "slug": "family-namibia",
-   "path": "faqs[4].a",
-   "sentence": "Children aged 8 and under enter free, and those aged 9 to 15 pay NAD 180, against NAD 280 for adults from outside SADC, plus NAD 60 for the car.",
+   "path": "faqs[3].a",
+   "sentence": "Children aged 8 and under enter free and those aged 9 to 15 pay NAD 180, against NAD 280 for adults from outside SADC.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.lac.org.na/laws/2026/8877.pdf",
-   "evidence": "Nationals of other 140 140 280",
-   "note": "Gazette: 9-15 = 180; 8 and below Nil; vehicle 60."
+   "evidence": "Persons aged above 8 years and below 16 years",
+   "note": ""
   },
   {
-   "id": "family-namibia:3d3787d16a06",
+   "id": "family-namibia:bb0d02cff1b6",
    "slug": "family-namibia",
-   "path": "faqs[5].a",
-   "sentence": "On NWR's guided drives, children aged 6 to 12 pay half, and children under 6 join only at the camp manager's discretion, so their places cannot be booked ahead.",
-   "kind": "rule",
+   "path": "faqs[3].a",
+   "sentence": "Allow the fee for each further day: the gazette does not say whether it is paid once.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.nwr.com.na/wp-content/uploads/2026/06/NWR-Rack-Rates-2026-2027.pdf",
-   "evidence": "Participation of children under the age of 6 in guided activities is at the discretion of the Camp Manager and cannot therefore be pre-booked",
-   "note": ""
+   "source": "https://namibian.org/blog/namibia-raises-park-fees-by-80-to-100-percent",
+   "evidence": "280 Namibian dollars per person per day",
+   "note": "Gazette silent; as in etosha."
   },
   {
    "id": "family-namibia:fadb92e07129",
    "slug": "family-namibia",
-   "path": "faqs[6].q",
+   "path": "faqs[4].q",
    "sentence": "How old must children be for the desert elephant and rhino tracking?",
    "kind": "rule",
    "verdict": "general",
@@ -719,7 +763,7 @@
   {
    "id": "family-namibia:9f924d924b27",
    "slug": "family-namibia",
-   "path": "faqs[6].a",
+   "path": "faqs[4].a",
    "sentence": "Damara Mopane Lodge's elephant day and Palmwag Lodge's rhino tracking take no children under 12.",
    "kind": "number",
    "verdict": "ok",
@@ -728,15 +772,15 @@
    "note": "Damara Mopane page has the same sentence for the Damaraland Elephant Explorer."
   },
   {
-   "id": "family-namibia:fd7689dc1df9",
+   "id": "family-namibia:ee2650222fc8",
    "slug": "family-namibia",
-   "path": "faqs[6].a",
-   "sentence": "Madisa Camp's elephant tracking has a child rate of NAD 950 (2026).",
+   "path": "faqs[4].a",
+   "sentence": "Madisa Camp's elephant tracking takes children at NAD 950 (2026) and publishes no minimum age.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://madisacamp.com/experiences.html",
    "evidence": "2026 child rate N$950",
-   "note": ""
+   "note": "No minimum age on the page (re-read 2026-12-08)."
   },
   {
    "id": "family-namibia:b4899345af23",
