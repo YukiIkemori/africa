@@ -21,6 +21,32 @@ Stage: **english-drafted** (family guide only; the rest of the edition is unchan
   charge); no Mauritian child-seat law found, none stated; odysseo.mu unreachable (no price given); Casela plain day ticket not published as text;
   La Vanille under-3 rule not stated. Details in the guide's `review.notes`.
 
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** (family guide only). Checker: Claude, a precheck agent that did not write the guide; branch `family-mauritius`
+(local worktree, on top of the writer's f9285f0). Claims (`tools/claims.py`, ledger `docs/precheck/mauritius/english-claims.json`):
+81 current (ok 66, general 11, unverifiable 4) and 14 resolved (fixed 12, removed 2). Fixes by kind:
+- **Wrong fact**: season field (November is in the cyclone season); intro "no coast much more than an hour" (Grand Baie is 1-1.5 h, fare list);
+  dengue "all year" (Canada: risk varies by season); Mauritian winter "dry" (only the west coast); Christmas "dearest weeks" (unsourced; now
+  busiest, book first); Easter "in April" (28 March 2027); Day 7 "about an hour" -> an hour to an hour and a half, as in belle-mare-and-the-east.
+- **Source quality**: Sugar Beach "under-12s stay and eat free" removed with its KAYAK source; hepatitis A attributed to the US CDC (new source).
+- **Condition**: Île aux Cerfs booking is compulsory; car seat: conditions EUR 5 a day vs home page "no extra charge", both stated, plus free
+  airport delivery for rentals over 10 days; "two seats at most EUR 10 a day".
+- **Arithmetic**: ticket total now exact (MUR 25,260); every child band checked for ages 5 and 8.
+- **Voice/length**: sea safety limited to France's and the UK's wording (drownings, no-swimming signs); repeated taxi/time detail cut;
+  about 2,600 words with intro and answer (from about 2,960).
+- **Photo**: family-mauritius-5 shows one ring-tailed lemur, so its alt and caption are now singular.
+- Consistency: Casela GMS, La Vanille, Chamarel, Ebony, Île aux Cerfs, SSRBG, airport taxi fares, 48 km/11 km distances and hotel facts
+  (Eden Villa 600 m, Shandrani kids club 3-11, LUX* pool) match the published guides. stay-picks bases match where-to-stay exactly; `after: 3`
+  is "Choosing the coast and the room".
+- Sample: seed 1208, 40 ok claims; 31 quotes found by script; 9 CHECK lines (taxi-fare and MRA PDFs, car-rental conditions) confirmed by hand;
+  0 misses. No separate recheck worker was available.
+- Hard-to-translate sentences rewritten: the consent-letter sentence (Mauritius publishes no rule; Canada recommends one); the car-seat sentence
+  ("although its home page lists ... no extra charge"). Check both in every language.
+- Unverifiable / open for the reviewer: metservice.intnet.mu (503 / reset, 2026-12-08) for the 2026-27 outlook and the 1 November-15 May
+  season dates (same wording as the fact-checked health and best-time guides); Odysseo hours and price (odysseo.mu unreachable; described from
+  mauritiusnow only); Casela plain day ticket not published as text; no Mauritian child-seat law or minors' document rule found (none stated).
+
 ## Translation review (2026-12-06, independent reviewer)
 
 Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.
