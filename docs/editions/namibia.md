@@ -382,3 +382,33 @@ Other fixes: a Damaraland paragraph for children; the age table cleaned (Fish Ri
 Partly open: no official source names supermarkets in Outjo or Otjiwarongo. The Stay22 bases are unchanged (the cap is 3 for planning
 guides), so Madisa and Namutoni stay named outside them: for the checker. Claims ledger: 72 claims (ok 56, general
 13, unverifiable 3), `claims.py check` passes. Reader text is 2,742 words by whitespace split. Not marked reviewed.
+
+### English review closed (family guide, 2026-12-08)
+
+Closed by checklist (`africavela-review-english` "Close by checklist") by an independent checker (Claude: not the writer,
+the prechecker or the fixer), against the 14 findings in `.work/family-scores/namibia-findings.md`.
+
+| # | Finding | Kind | Result |
+|---|---|---|---|
+| 1 | Prices in the recommended season (July-October; May-June named) | booking-critical | fixed |
+| 2 | Rooms at Namutoni and in Damaraland (Madisa) | booking-critical | fixed |
+| 3 | When the parents' room is enough; family chalet for over-12s | booking-critical | fixed (last clause added at close) |
+| 4 | Driving legs of the recommended fortnight | booking-critical | fixed |
+| 5 | Park-fee wording (per further day) | booking-critical | fixed |
+| 6 | Apply online; NAD 2,000 counter fee | booking-critical | fixed |
+| 7 | 2027 school-holiday dates | booking-critical | fixed |
+| 8 | Children's cost totals | booking-critical | fixed (4,980 + 13,095 = 18,075 re-added) |
+| 9 | Kayak without rabies advice | booking-critical | fixed (kayak line removed in the precheck) |
+| 10 | Damaraland for children | other | fixed |
+| 11 | Age-limit table | other | fixed |
+| 12 | Shuttle wording | other | fixed |
+| 13 | Clinic advice repeated | other | fixed |
+| 14 | Baby supplies | other | open in part (no official store list for Outjo/Otjiwarongo) |
+
+Result: booking-critical 9 of 9 fixed, other 4 of 5 fixed (80%): **pass**. Spot-check: 10+ claims added or changed in the
+fix round, sources reopened 2026-12-08 (NWR rack rates, Madisa stay and experiences, Desert Quiver rates, Gazette 8877,
+New Era, LCFN, DBE 2027 calendar, Gondwana terms, OSRM): 0 misses. Photos 1-5 opened, location-correct. Stay22 entry
+present. `review.status` and the registry row are `reviewed` (not published: the guide stays unbuilt until all 15
+languages are reviewed).
+
+Stage: `english-reviewed` (family-namibia).
