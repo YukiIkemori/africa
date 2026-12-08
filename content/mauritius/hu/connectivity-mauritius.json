@@ -1,0 +1,173 @@
+{
+ "lang": "hu",
+ "source": "connectivity-mauritius",
+ "sourceModifiedAt": "2026-12-08",
+ "name": "eSIM, SIM-kártya és wifi Mauritiuson",
+ "province": "Mauritius",
+ "title": "eSIM, SIM-kártya és wifi Mauritiuson: turistacsomagok, árak és regisztráció",
+ "description": "Melyik mauritiusi turista-SIM-et vagy eSIM-et vegye: Emtel, my.t és CHiLi csomagok és árak, útlevélregisztráció, repülőtéri pultok, Rodrigues és wifi.",
+ "searchIntent": "mauritiusi turista-SIM, mauritiusi eSIM turistáknak, Emtel turista-SIM ára, my.t turista-SIM, CHiLi turista-SIM, mauritiusi SIM-regisztráció útlevéllel, SSR repülőtéri SIM-pult, Rodrigues mobilhálózat, ingyenes wifi a mauritiusi repülőtéren",
+ "intro": "Mauritius kis sziget, két nagy mobilhálózattal, az Emtellel és a my.t-vel, és egy kisebb harmadikkal, a CHiLivel. Mindhárom 30 napos, korlátlan adatú turistacsomagot árul, műanyag SIM-ként a repülőtéren vagy eSIM-ként, és a csomagok majdnem azonosak; az áruk nem. A választás azon múlik, hogy a telefonja fogad-e eSIM-et, hogy érkezéskor át szeretne-e venni egy kártyát, és mennyit akar költeni. Ez az útmutató összehasonlítja a három csomagot, elmagyarázza az útlevélre és címre épülő regisztrációt, és megmondja, hol vannak a pultok, és mit tud az ingyenes repülőtéri wifi.",
+ "answer": "A legalacsonyabb áron a CHiLi turista-SIM-jét vegye meg a repülőtéri 21-es számú pultnál (**MUR 900**, eSIM MUR 999); indulás előtt telepített eSIM-hez vagy 5G-hez válassza az Emtelt vagy a my.t-t (**EUR 35**, kb. MUR 1800). Az árak az áfát tartalmazzák, és minden csomag korlátlan adatot és MUR 200 értékű hívást ad. Szerezzen eSIM-et indulás előtt, vagy SIM-et az érkezési csarnokban a my.t vagy a CHiLi pultjánál. Minden SIM-et az útlevélre és egy mauritiusi címre, általában a szállásfoglalásra regisztrálnak, és a vevőnek legalább 18 évesnek kell lennie. A csomag 30 napig tart, ami a legtöbb nyaralást lefedi.",
+ "duration": "Indulás előtt telepítsen eSIM-et, vagy érkezéskor vegye át a SIM-et a repülőtéren",
+ "base": "SIM-zár nélküli telefon, az útlevele és a szállásfoglalása",
+ "season": "Egy 30 napos csomag a legtöbb nyaralást lefedi",
+ "cta": "Telepítse az eSIM-et indulás előtt, vagy vegye meg a kártyát az érkezési csarnokban a my.t vagy a CHiLi pultjánál az útlevelével és a szállásfoglalásával, majd a repülőtérről a kocsival vagy taxival megtett utat tervezze meg a [mauritiusi közlekedési útmutatónkkal](mauritius/transport-mauritius).",
+ "keywords": [
+  "mauritiusi turista-SIM",
+  "mauritiusi eSIM",
+  "Emtel turista-SIM",
+  "my.t turista-SIM",
+  "mauritiusi SIM-regisztráció",
+  "wifi Mauritiuson"
+ ],
+ "sections": [
+  {
+   "title": "Turistacsomag, roaming otthoni SIM-mel vagy utazó-eSIM",
+   "paragraphs": [
+    "Három módon lehet online lenni, és mindhárom a pénzére pályázik. Az Emtel, a my.t vagy a CHiLi mauritiusi **turistacsomagja** helyi számot, 30 napra korlátlan adatot és némi hívókeretet ad. Az otthoni SIM-mel történő **roaming** megtartja a saját számát, azon az áron, amelyet az otthoni szolgáltatója szab. A nemzetközi viszonteladótól vásárolt, **csak adatforgalmat adó utazó-eSIM** annak az utazónak jó, akinek csak térképre és üzenetküldő alkalmazásokra van szüksége, de nem ad helyi számot, amelyen egy taxis vagy egy hajós hívhatná.",
+    "A legtöbb látogatónak a helyi turistacsomag a legegyszerűbb válasz. Egyetlen fix áron egy hónapnyi korlátlan adatot kap, a mauritiusi szám pedig megkönnyíti a taxi-felvétel, egy katamaránnap vagy egy merülés megszervezését. Ha a telefonja két SIM-et fogad, az otthoni SIM-et tartsa mellette aktívan a banki üzenetek miatt.",
+    "Az eSIM-hez a telefonnak SIM-zár nélkülinek kell lennie, és támogatnia kell az eSIM-et. A my.t tesztje: tárcsázza a *#06# számot, és a telefon kompatibilis, ha az eszközinformációban megjelenik egy „EID”. Ha nem, válasszon fizikai SIM-et."
+   ]
+  },
+  {
+   "title": "Az Emtel, a my.t és a CHiLi turistacsomagjai összehasonlítva",
+   "paragraphs": [
+    "A három turistacsomag mind 30 napig tart, korlátlan adattal. Az Emtel és a my.t ugyanazt az euróárat kéri; a CHiLi rúpiában árazza a csomagját, és olcsóbb. A legalacsonyabb árért a CHiLit válassza; az indulás előtt telepített eSIM-hez vagy az 5G-hez az Emtelt vagy a my.t-t.",
+    "| Szolgáltató | Ár | Adat | Hívások és SMS | Hol kapható |\n| --- | ---: | --- | --- | --- |\n| Emtel Tourist SIM | EUR 35 (kb. MUR 1800), áfával | Korlátlan, 5G | MUR 200 értékű hívás, korlátlan SMS | eSIM e-mailben érkezés előtt, vagy online foglalt SIM, amelyet a repülőtéri Emtel pultnál vesz át |\n| my.t 5G Tourist SIM / eSIM | EUR 35 (kb. MUR 1800), áfával | Korlátlan, 5G | MUR 200 értékű helyi vagy nemzetközi hívás, korlátlan SMS | Online, a my.t bolt a repülőtér érkezési csarnokában, a my.t eSIM-kioszk a repülőtéren, my.t boltok |\n| CHiLi Tourist SIM | MUR 900 (eSIM MUR 999), áfával | Korlátlan | MUR 200 beszélgetési idő, korlátlan hívás CHiLi számokra, korlátlan helyi SMS | SIM vagy eSIM a repülőtéri 21-es számú CHiLi pultnál vagy a CHiLi kirendeltségeken; online előfoglalási űrlap |",
+    "Az **Emtel** Tourist SIM-je EUR 35-ba kerül 30 napra, korlátlan adattal, eSIM-ként, amelyet érkezés előtt e-mailben küldenek, vagy SIM-ként, amelyet a repülőtéri pultnál vesz át. Az ár MUR 200 hívókeretet és korlátlan SMS-t tartalmaz, ezen kívül partnerkedvezményeket látványosságokhoz.",
+    "A **my.t**, a Mauritius Telecom mobilmárkája ugyanezen az EUR 35-ös, áfával együtt számolt áron árulja az 5G Tourist SIM-jét vagy eSIM-jét, korlátlan 5G adattal, korlátlan SMS-sel és MUR 200 airtime-mal (hívókerettel), amely helyi vagy nemzetközi hívásokra is használható. Az online vásárlások nem téríthetők vissza, a csomagra a my.t méltányos használati szabályzata (fair usage policy) vonatkozik, és partnerkedvezmények járnak hozzá látványosságokhoz.",
+    "A **CHiLi** MUR 900-at kér a fizikai turista-SIM-ért és MUR 999-et az eSIM-ért, mindkettő áfával együtt, ami körülbelül fele a másik kettő árának (kb. MUR 1800). A csomagja 30 napra korlátlan adatot, MUR 200 beszélgetési időt, korlátlan hívást más CHiLi számokra és korlátlan helyi SMS-t ad. A CHiLi mindkettőt árulja a repülőtéri 21-es számú pultnál és a kirendeltségein, és bármelyikre előfoglalást fogad a weboldalán lévő űrlapon (útlevélszám, járatszám és érkezési dátum)."
+   ]
+  },
+  {
+   "title": "Útlevél, cím és a 30 napos korlát",
+   "paragraphs": [
+    "Mauritiuson minden SIM-et az Information and Communication Technologies (Registration of SIM) Regulations 2023 alapján regisztrálnak. A turista átadja a szolgáltatónak az útlevél (vagy más érvényes úti okmány) adatlapját és egy mauritiusi cím igazolását. A pultnál a szolgáltató színes fényképet készít Önről, és összeveti az útlevélfényképpel; online ugyanezt az ellenőrzést szelfivel és életjelenség-teszttel végzik. 18 év alattinak SIM nem adható el, és a SIM-et a vízum vagy a belépési engedély lejáratát követő napon kikapcsolják.",
+    "A gyakorlatban a cím a szállása. A CHiLi lakcímigazolásként elfogadja a szállodai foglalás visszaigazolását; ha mauritiusi lakosnál száll meg, a házigazda levelét kéri a házigazda saját lakcímigazolásával. A my.t csak érvényes útlevelet és tartózkodási címet kér, az Emtel online foglalása pedig az útlevelet és az utazás adatait. A foglalás visszaigazolását a telefonján vagy papíron tartsa kéznél, amikor a pulthoz ér.",
+    "Mindhárom turistacsomag 30 napig tart. A my.t közlése szerint a turista-SIM-je csak 30 napig érvényes, és aki hosszabb ideig marad, keressen fel egy my.t boltot, vagy hívja a 8900-at, amely mauritiusi telefonról ingyenes."
+   ]
+  },
+  {
+   "title": "Hol vegye meg: repülőtéri pultok, kioszk és online",
+   "paragraphs": [
+    "Mindhárom szolgáltatónak van pultja az SSR nemzetközi repülőtéren, de eltérő módon árulnak. A **my.t** az érkezési csarnokban lévő boltjában árul érkezéskor, ahol az előre foglalt SIM-eket is átadják az útlevél és a tartózkodási cím bemutatásakor, és van egy önkiszolgáló **digitális kioszkja**, kizárólag eSIM-ekhez: beolvassa az útlevelét, a mellette lévő kártyaterminálon Visával vagy Mastercarddal fizet, és a QR-kódot e-mailben és nyomtatásban kapja. A **CHiLi** SIM-et és eSIM-et is árul a 21-es számú pultjánál. Az **Emtel** pultja az online foglalt SIM-eket adja át: előbb foglaljon, majd mutassa meg a foglalási hivatkozási számot. A pultok nyitvatartását nem közlik; ha éjjel érkezik, vegyen eSIM-et indulás előtt, vagy használja a my.t kioszkját és az ingyenes repülőtéri wifit.",
+    "Az indulás előtt vett eSIM megspórolja a sorban állást. Az Emtel a QR-kódot az érkezési dátum előtt három nappal e-mailben küldi, hogy leszállás előtt beolvashassa. A 2026. november 14-től vásárolt my.t eSIM-ek QR-kódja e-mailben érkezik, az eSIM utazás előtt telepíthető, és az előre megadott érkezési napon kezd működni; ha ez a nap változik, forduljon a my.t-hez. Az előre foglalt my.t fizikai SIM az átvételkor indul, bármelyik napra foglalta. Hogy az Emtel vagy a CHiLi eSIM 30 napja mikor kezdődik, azt nem közlik.",
+    "Az eSIM repülőtéri telepítéséhez internetkapcsolat kell: az alább ismertetett ingyenes terminál-wifi ezt fedezi. A repülőtéren kívül a my.t turista-SIM-eket a szigeten szerte lévő boltjaiban, partnerszállodákban és hivatalos viszonteladókon keresztül is árul, a CHiLi pedig az összes kirendeltségén. Az Emtelnek 18 bemutatóterme van Mauritiuson."
+   ]
+  },
+  {
+   "title": "Hívások, feltöltés és elveszett SIM",
+   "paragraphs": [
+    "Minden csomag MUR 200 hívókeretet tartalmaz, az üzenetküldő alkalmazások, például a WhatsApp pedig a korlátlan adaton futnak. A my.t-n egy másik hálózaton lévő taxis vagy hajós hívása percenként néhány rúpiába kerül.",
+    "| Szolgáltató | Helyi hívás díja | Feltöltés | Egyenleg |\n| --- | --- | --- | --- |\n| my.t | MUR 1,20 percenként my.t mobilokra, MUR 3,60 más hálózatokba, áfa nélkül | Online, my.t boltokban, helyi kiskereskedőknél és szupermarketekben | *122# |\n| Emtel | A turistacsomaghoz nem közölt | Online, a blink alkalmazásban, hivatalos kiskereskedőknél, banki alkalmazásokban és ATM-eknél | Nem közölt |\n| CHiLi | Korlátlan CHiLi számokra; a többi díj nem közölt | Online, kaparós kártyákkal, CHiLi bemutatótermekben, banki alkalmazásokban | Nem közölt |",
+    "Az elveszett vagy megsérült my.t turista-SIM-et bármelyik my.t boltban MUR 100-ért cserélik.",
+    "Ezek a csomagok egyike sem fizetési tárca a látogatóknak. Fizessen kártyával vagy rúpiával, ahogy a [mauritiusi pénzügyi útmutatónk](mauritius/money-mauritius) elmagyarázza."
+   ]
+  },
+  {
+   "title": "Wifi, lefedettség és Rodrigues",
+   "paragraphs": [
+    "A repülőtér ingyenes wifit kínál az utasterminál nyilvános területein. Válassza a **3Hours@MauritiusAirport** hálózatot; jelszó nem kell, a bejelentkezési oldal magától megnyílik, vagy a MRU.AIRPORT.AERO címen érhető el. Üzenetekre és térképekre szól: a streaming és a nagy letöltések nem támogatottak.",
+    "Az Emtel és a my.t egyaránt a főszigetet teljes egészében lefedő hálózatot hirdet, de a jel kieshet a Black River Gorgesban, a dombokon és a Le Morne-i ösvényen; túra vagy az oda vezető út előtt töltsön le offline térképeket, és mentse el a szállása címét. A [mauritiusi közlekedési útmutatónk](mauritius/transport-mauritius) az utakról, a buszokról és a menetidőkről szól.",
+    "A szállodai és vendégházi wifi a telek szélénél véget ér. A helyi SIM taxiban, a mólónál vagy a hallból messze eső parton is működésben tartja a térképeket és az üzeneteket, és pontosan ott van rájuk szüksége.",
+    "Rodrigues, a keletebbre fekvő kisebb sziget ugyanahhoz az országhoz tartozik, ezért a mauritiusi SIM ott nem roaming. Az Emtelnek irodája és bemutatóterme van Port Mathurinban, a sziget fő városában. Rodrigues lefedettségének részleteit a turistacsomagokkal együtt nem teszik közzé; repülés előtt töltsön le offline térképeket a szigetről."
+   ]
+  },
+  {
+   "title": "Mennyibe kerül az online lét két főnek",
+   "paragraphs": [
+    "Egy párnak két Emtel vagy két my.t turistacsomag kb. MUR 3600-ba (EUR 70) kerül. Két CHiLi fizikai SIM MUR 1800, eSIM-ként MUR 1998. Mindegyik csomag 30 napig tart, így az ár egy hétre ugyanannyi, mint egy hónapra.",
+    "A [mauritiusi utazási költségekről szóló útmutatónk](mauritius/mauritius-trip-cost) a takarékos szinten két ember között megosztott egy SIM-mel számol (kb. MUR 1800), a közép- és a felső szinten fejenként eggyel (kb. MUR 3600), az [első utazásról szóló útmutatónk](mauritius/first-trip-mauritius) pedig minden utazónak egyet ad. Ha egyetlen csomagot oszt meg, kapcsolja be a telefon hotspotját a második telefonnak; a turistacsomagok hotspot-korlátait nem közlik."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Kell útlevél SIM-kártya vásárlásához Mauritiuson?",
+   "a": "Igen. A 2023-as SIM-regisztrációs szabályozás szerint a turista átadja az útlevél vagy más úti okmány adatlapját és egy mauritiusi cím igazolását, általában a szállásfoglalást. A pultnál a szolgáltató fényképet is készít Önről, és összeveti az útlevéllel. A vevőnek legalább 18 évesnek kell lennie."
+  },
+  {
+   "q": "Melyik olcsóbb: az Emtel, a my.t vagy a CHiLi?",
+   "a": "A CHiLi, nagyjából fele áron: MUR 900 a fizikai turista-SIM-jéért és MUR 999 az eSIM-ért, szemben az Emtel és a my.t csomagjának EUR 35-ével (kb. MUR 1800). Mindhárom 30 napig tart, korlátlan adattal és MUR 200 hívókerettel."
+  },
+  {
+   "q": "Vehetek turista-eSIM-et a repülőtéren?",
+   "a": "Igen. A my.t-nek van egy önkiszolgáló eSIM-kioszkja az SSR nemzetközi repülőtéren, ahol beolvassa az útlevelét és Visával vagy Mastercarddal fizet; a QR-kódot e-mailben és nyomtatásban kapja. A telepítéséhez használja az ingyenes repülőtéri wifit, a 3Hours@MauritiusAirportot. Az Emtelnek és a CHiLinek is van ott pultja."
+  },
+  {
+   "q": "Mi történik 30 nap után?",
+   "a": "A turistacsomagok 30 napig tartanak. A my.t közlése szerint a turista-SIM-je csak 30 napig érvényes, és arra kéri a tovább maradó látogatókat, hogy keressenek fel egy my.t boltot, vagy hívják a 8900-at. A szabályozás szerint a turista SIM-jét a vízum vagy a belépési engedély lejáratát követő napon is kikapcsolják."
+  },
+  {
+   "q": "Működik a mauritiusi SIM Rodriguesen?",
+   "a": "Rodrigues Mauritius része, ezért a mauritiusi SIM ott nem roaming. Az Emtelnek bemutatóterme van Port Mathurinban; a sziget lefedettségének részleteit a turistacsomagokkal együtt nem teszik közzé, ezért vigyen offline térképeket."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "Emtel · Turista-SIM",
+   "supports": "Turista-SIM EUR 35 áfával, 30 nap, korlátlan 5G adat, korlátlan SMS, MUR 200 airtime; eSIM QR-kód e-mailben érkezés előtt, vagy fizikai SIM az SSR nemzetközi repülőtéri Emtel pultnál a foglalási hivatkozási szám bemutatásakor (előbb online foglalni kell); az eSIM QR-kódját az érkezési dátum előtt 3 nappal e-mailben küldik, hogy leszállás előtt beolvassák és aktiválják; online foglalás útlevéllel és az utazás adataival; az eSIM-hez eSIM-kompatibilis, SIM-zár nélküli készülék kell; gyakori kérdések: az 5G hálózat az egész szigetet lefedi, az északi strandoktól a déli erdőkig; partnerkedvezmények, köztük az Ebony Forest és a La Vanille Nature Park."
+  },
+  {
+   "label": "Emtel · Előre fizetett csomagok és használat szerinti díjak",
+   "supports": "Szokásos használat szerinti díjak: Emtelre MUR 1,2 percenként, más helyi mobilszolgáltatókra MUR 3,60 percenként; feltöltés online, a blink alkalmazással, hivatalos kiskereskedőknél, banki alkalmazásokon és ATM-eken át."
+  },
+  {
+   "label": "Emtel · Kapcsolat, irodák és bemutatótermek",
+   "supports": "Irodák Ebène-ben és Rodriguesen (Port Mathurin); 18 bemutatóterem Mauritiuson; egy bemutatóterem Port Mathurinban, Rodriguesen."
+  },
+  {
+   "label": "my.t (Mauritius Telecom) · 5G Tourist SIM / eSIM",
+   "supports": "EUR 35 áfával; korlátlan 5G mobiladat, MUR 200 ingyenes hívás, korlátlan helyi SMS, 30 napig érvényes a my.t hálózatán; előfoglalás névvel, útlevélszámmal és érkezési dátummal; átvétel a repülőtéri pultnál vagy bármelyik Telecom boltban; feltöltés online, my.t boltban vagy bármelyik helyi kiskereskedőnél vagy szupermarketben; méltányos használati szabályzat (fair usage policy) hivatkozva; partnerajánlatok, köztük 30% kedvezmény az Aquacity Belle Mare Watersportsnál és 10% a Mauritius Helicopternél."
+  },
+  {
+   "label": "my.t támogatás · Tourist SIM: gyakori kérdések",
+   "supports": "Jogosultság 18 éves kortól, turista vagy üzleti látogató; érvényes útlevél és tartózkodási cím; online, az SSR nemzetközi repülőtéri my.t boltban (érkezéskor), a repülőtéri my.t digitális kioszkban (csak eSIM), my.t boltokban, partnerszállodákban és hivatalos viszonteladóknál kapható; az eSIM-kompatibilitás a *#06# tárcsázásával és az EID keresésével ellenőrizhető; csak 30 napig érvényes, hosszabb tartózkodás esetén my.t boltban vagy a 8900-on (Mauritiuson ingyenes); az elveszett SIM cseréje MUR 100; egyenleg *122#; helyi hívási díjak áfa nélkül: my.t mobilra MUR 1,20, más szolgáltatókra MUR 3,60; az online vásárlások nem téríthetők vissza; átvétel a repülőtéri érkezési csarnokban útlevéllel és tartózkodási címmel; a 2026. november 14-től vásárolt eSIM-eket e-mailben küldik, utazás előtt telepíthetők, és az előre megadott érkezési napon aktiválódnak; a fizikai SIM az átvételkor aktiválódik; Visa és Mastercard; kioszk: útlevél beolvasása, kártyás fizetés a mellette lévő terminálon, QR-kód e-mailben és nyomtatva, egyszerre legfeljebb 10 eSIM, az aktiváláshoz internet vagy wifi kell."
+  },
+  {
+   "label": "CHiLi · Turista-SIM",
+   "supports": "Turista-SIM MUR 900 és eSIM MUR 999 áfával; MUR 200 beszélgetési idő, korlátlan adat, korlátlan hálózaton belüli hívás CHiLi számokra, korlátlan helyi SMS, 30 napig érvényes; minden CHiLi kirendeltségen és az SSR nemzetközi repülőtéren belüli 21-es számú pultnál kapható; okmányok: útlevéladatok érvényes vízummal és a tartózkodási cím igazolása (szállodai foglalás visszaigazolása; mauritiusi lakosnál megszálláskor a házigazda meghatalmazó levele és lakcímigazolása; céges levél). Előfoglalási űrlap fizikai SIM-ekhez és eSIM-ekhez (név, állampolgárság, útlevélszám, tartózkodási cím, járatszám, érkezési dátum)."
+  },
+  {
+   "label": "Mauritius kormánya (ICTA) · ICT (Registration of SIM) Regulations 2023, GN 93 of 2023",
+   "supports": "Gyermeknek (18 év alattinak) SIM nem adható el, előre aktivált SIM sem; a turista benyújtja az útlevél vagy más érvényes úti okmány személyes adatait és egy mauritiusi cím igazolását; személyesen a szolgáltató színes fényképet készít, és összeveti az útlevélfényképpel; online életjelenség-észlelés és képellenőrzés; a turista SIM-jét a vízum vagy a belépési engedély lejáratát vagy visszavonását követő napon deaktiválják; 2023. október 31-től hatályos."
+  },
+  {
+   "label": "Airports of Mauritius · Szolgáltatások és létesítmények",
+   "supports": "Ingyenes utas-wifi az utasterminálon belüli nyilvános területeken, 3Hours@MauritiusAirport hálózat, jelszó nélkül, bejelentkezés a MRU.AIRPORT.AERO címen; streaming és nagy letöltések nélkül."
+  },
+  {
+   "label": "CHiLi · Előre fizetett feltöltés",
+   "supports": "Feltöltés kaparós kártyával, CHiLi bemutatótermekben, online hitel- vagy bankkártyával, banki alkalmazásokon keresztül és SMS-feltöltéssel (MCB, SBM)."
+  }
+ ],
+ "airport": {
+  "name": "Sir Seewoosagur Ramgoolam nemzetközi repülőtér"
+ },
+ "photos": {
+  "connectivity-mauritius-1": {
+   "alt": "A Grand Baie felé vezető autópálya kék ég alatt, a távolban az északnyugati partvonallal",
+   "caption": "A Grand Baie felé vezető autópálya Mauritius északi részén."
+  },
+  "connectivity-mauritius-2": {
+   "alt": "A Sir Seewoosagur Ramgoolam nemzetközi repülőtér poggyászkiadó csarnoka szalaggal és kijelzőkkel",
+   "caption": "Poggyászkiadó az SSR nemzetközi repülőtéren, az érkezési csarnokba vezető úton."
+  },
+  "connectivity-mauritius-3": {
+   "alt": "A Louise Lane Quatre Bornes-ban üzlethomlokzatokkal, egy parkoló autóval és felsővezetékekkel",
+   "caption": "A Louise Lane, egy bevásárlóutca Quatre Bornes-ban."
+  },
+  "connectivity-mauritius-4": {
+   "alt": "Port Mathurin, Rodrigues fő városa, a város feletti domboldalról nézve",
+   "caption": "Port Mathurin, Rodrigues fő városa."
+  }
+ },
+ "review": {
+  "status": "translated",
+  "translatedAt": "2026-12-08",
+  "translator": "Claude Sonnet"
+ }
+}
