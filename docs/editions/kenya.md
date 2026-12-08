@@ -499,3 +499,18 @@ B) were rendered and read page by page.
   metickets.krc.co.ke instead; consider dropping that source); Southern Palms' USD 240 rate ends 15 December 2026 and the
   Safarilink and Mombasa Air Safari timetables end 31 December 2026; Masai Mara Travel (a tour site) is still the only
   source for the 5.5-6 hour road time; photo -3's caption mentions lions out of the frame (from the Commons description).
+
+### Review fix round (family guide, 2026-12-08)
+
+Editor's fix round on family-kenya against the blind score's 14 findings (7/10; `.work/family-scores/kenya-findings.md`,
+results in `kenya-fixes.md`): all 7 booking-critical and all 7 other items fixed, one round. New "What a family week costs"
+section (two adults, children of 6 and 10, August, 2026 rates): about USD 12,670 in Kenya (USD 15,510 with London flights),
+about USD 8,930 in January-February, about USD 18,260 for the August fortnight with Diani; arithmetic in `review.notes`.
+Also: Basecamp season dates and high-season rates, Mombasa Air Safari return and through fares (no child fare published),
+operator flight times replacing the 30-45 min line, Safarilink Ukunda-Wilson fare, Kisite fees (diani-beach wording, LN 160
+child USD 15), Southern Palms rate for both windows and its Christmas five-night minimum, a season paragraph for the
+fortnight, a Laikipia/Ol Pejeta alternative, Naboisho conservancy fee, water/rehydration and Amref sentences, a shorter
+answer box. Stay22 entry kept as Karen / Mara reserve / Diani (the plan's three stops); conservancy camps outside it are no
+longer named in the body (the Maasai Mara guide is linked for them). Claims: every new or changed sentence verified
+(`claims.py check kenya family-kenya` passes; one unverifiable: the CBK 12 November rate copied from the published guides).
+Reader text about 2,760 words (plain count). Not marked reviewed; the checklist check is left to a separate checker.
