@@ -6,6 +6,21 @@
 
 The English edition was accepted on 2026-12-05. Its 20 guides and registry entries retain their existing `published` status, and their `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` dates are 2026-12-05. See the original [PR #9](https://github.com/YukiIkemori/africa/pull/9) and the independent English review below.
 
+## Family guide (2026-12-08)
+
+Stage: **english-drafted** (family guide only; the rest of the edition is unchanged). Branch `family-mauritius` (local worktree), from `origin/main` 33e51ca.
+- New guide `content/mauritius/en/family-mauritius.json` ("Mauritius with children", `kind: planning`), registry `status: drafted`, review `drafted`, no `factCheckedOn`.
+  Nine sections: documents per child (passport, one All in One Travel Form each, consent letter per Canada, yellow fever over 1 year,
+  tourist fee from 12), health (no malaria, dengue/chikungunya, heat), lagoons and sea safety (beach table), coast and room (Sugar Beach family
+  room and kids club, LUX* Belle Mare, Eden Villa, Shandrani kids club), taxis and car seats, days out (Casela Good Morning Safari, La Vanille,
+  Île aux Cerfs packages, Chamarel, Ebony Forest, age limits), when to go, a one-week plan (Flic en Flac 3 + Belle Mare 3) and a two-week
+  outline (+ Grand Baie and Blue Bay) with a ticket total for a family of four. 5 FAQs, 51 sources, 5 new photos (family-mauritius-1..5).
+- `site/stay-picks.json`: `mauritius/family-mauritius` -> `where-to-stay-mauritius`, bases Flic en Flac, Belle Mare, Blue Bay, `after: 3`
+  (box after "Choosing the coast and the room"); `_note` sentence added. Checked by a temporary local publish: box after section 4, inline hotel links.
+- Open items for the precheck: Mauritius Car Rental's baby-seat price conflicts between its conditions (EUR 5 a day) and home page (no extra
+  charge); no Mauritian child-seat law found, none stated; odysseo.mu unreachable (no price given); Casela plain day ticket not published as text;
+  La Vanille under-3 rule not stated. Details in the guide's `review.notes`.
+
 ## Translation review (2026-12-06, independent reviewer)
 
 Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.
