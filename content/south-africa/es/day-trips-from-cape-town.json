@@ -83,7 +83,7 @@
     "**Región vinícola:** dos plazas de Wine Flies a 2.277 ZAR, que incluyen recogida en el hotel, cuatro catas, maridajes y almuerzo. Un día de Wine Tram cuesta 370 ZAR cada uno por el tranvía, más las catas que elijas y el traslado desde Ciudad del Cabo, cuyo precio figura en la reserva.",
     "**Hermanus:** un día del mismo coche a 535 ZAR, su tarifa para un alquiler de siete días o más desde el 16 de abril de 2027, el periodo que abarca la temporada de ballenas (625 ZAR al día para un alquiler más corto); unos 260 km de combustible, unos 400 ZAR; Pace incluye 200 km al día, así que los otros 60 km cuestan unos 276 ZAR a 4,60 ZAR el km; dos adultos en Hermanus Whale Cruises a 1.500 ZAR. El almuerzo en Bientang's Cave son dos merluzas rebozadas a 185 ZAR y un paté de snoek para compartir a 145 ZAR.",
     "**Isla Robben:** dos billetes a 600 ZAR y dos entradas al Zeitz MOCAA a 350 ZAR. Desde Gardens, las rutas 104 y 113 de MyCiTi llegan al Waterfront: dos tarjetas myconnect a 40 ZAR y luego cuatro viajes a unos 20 ZAR cada uno, ya que un viaje de hasta 5 km cuesta 15 ZAR fuera de hora punta y más en hora punta. El almuerzo es pescado con patatas fritas en Our Local, en Kloof Street, a 165 ZAR cada uno.",
-    "**Parque nacional de la Costa Oeste:** un día del mismo coche a 535 ZAR (agosto y septiembre de 2027, siete días o más); unos 250 km en total, hasta el parque, a través de él hasta Postberg y de vuelta, así que unos 390 ZAR de combustible y unos 50 km por encima de los 200 km al día de Pace a 4,60 ZAR, unos 230 ZAR; dos tasas de temporada de flores a unos 306 ZAR. La comida queda fuera: no se pudo confirmar ningún precio actual de restaurante dentro del parque, así que lleva un picnic desde Ciudad del Cabo.",
+    "**Parque nacional de la Costa Oeste:** un día del mismo coche a 535 ZAR (agosto y septiembre de 2027, siete días o más); unos 250 km en total, hasta el parque, a través de él hasta Postberg y de vuelta, así que unos 390 ZAR de combustible y unos 50 km por encima de los 200 km al día de Pace a 4,60 ZAR, unos 230 ZAR; dos tasas de temporada de flores a unos 306 ZAR. Las carreteras de acceso a Postberg y dentro de él son de grava, que la cobertura de Pace excluye, así que esta línea calcula solo el coche de Pace como referencia: comprueba que el coche que reserves esté cubierto en grava. La comida queda fuera: no se pudo confirmar ningún precio actual de restaurante dentro del parque, así que lleva un picnic desde Ciudad del Cabo.",
     "**Vuelos:** los vuelos internacionales a Ciudad del Cabo se suman a estos totales, que empiezan en tu hotel de Ciudad del Cabo."
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": "Tour guiado o coche propio",
    "paragraphs": [
-    "Conduce tú mismo en la península, hasta Hermanus y hasta el parque nacional de la Costa Oeste: las carreteras son buenas, el circuito es tuyo para parar donde quieras y un coche para dos cuesta menos que dos plazas en un autocar. Pace alquila solo a conductores de 23 años o más, y su cobertura excluye las pistas de grava, así que mantén el coche en el asfalto. Nuestra [guía de transporte](south-africa/transport-south-africa) trata el alquiler de coches, los peajes y las normas de conducción.",
+    "Conduce tú mismo en la península, hasta Hermanus y hasta el parque nacional de la Costa Oeste: las carreteras son buenas, el circuito es tuyo para parar donde quieras y un coche para dos cuesta menos que dos plazas en un autocar. Pace alquila solo a conductores de 23 años o más, y su cobertura excluye las pistas de grava: en la península y hasta Hermanus, mantén el coche en el asfalto. El último tramo de carretera hasta Postberg y los caminos dentro de él son de grava, así que para el día de las flores elige un alquiler cuya cobertura incluya las pistas de grava. Nuestra [guía de transporte](south-africa/transport-south-africa) trata el alquiler de coches, los peajes y las normas de conducción.",
     "Toma un tour o un conductor para la región vinícola, porque catar y conducir no se mezclan, y para la isla Robben, donde el ferri y los guías del propio museo son el tour. Un día en autocar a Cape Point solo compensa su precio sin coche: City Sightseeing se salta Chapman's Peak y Kalk Bay, y deja alrededor de una hora en Boulders. Un buen tour indica la hora de recogida, qué incluye su precio (entradas, catas, almuerzo) y cuándo te devuelve a tu hotel."
    ]
   }
@@ -410,6 +410,10 @@
   {
    "label": "Aquila Private Game Reserve, preguntas frecuentes sobre la fauna",
    "supports": "No se pueden garantizar los avistamientos de los Big 5; los leones rescatados de la industria de la caza enlatada viven en un amplio recinto seguro, aparte de la fauna que anda libre."
+  },
+  {
+   "label": "Roxanne Reid: guía del Parque Nacional de la Costa Oeste",
+   "supports": "La mayoría de las carreteras del parque están asfaltadas; el último tramo de la carretera a Tsaarsbank y Postberg, y los caminos de la propia sección de Postberg, son de grava en bastante buen estado; Postberg abre solo en agosto y septiembre."
   }
  ],
  "airport": {

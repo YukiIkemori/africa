@@ -83,7 +83,7 @@
     "**Winelands:** due posti Wine Flies a ZAR 2.277, che comprendono il ritiro in hotel, quattro degustazioni, gli abbinamenti e il pranzo. Una giornata con il Wine Tram costa ZAR 370 a testa per il tram, più le degustazioni che scegliete e il trasferimento da Città del Capo con prezzo indicato nella prenotazione.",
     "**Hermanus:** un giorno della stessa auto a ZAR 535, la sua tariffa per un noleggio di sette giorni o più dal 16 aprile 2027, il periodo che copre la stagione delle balene (ZAR 625 al giorno per un noleggio più breve); circa 260 km di carburante, circa ZAR 400; Pace include 200 km al giorno, quindi gli altri 60 km costano circa ZAR 276 a ZAR 4,60 al km; due adulti con Hermanus Whale Cruises a ZAR 1.500. Il pranzo a Bientang's Cave è composto da due naselli in pastella a ZAR 185 e un patè di snoek da dividere a ZAR 145.",
     "**Robben Island:** due biglietti a ZAR 600 e due biglietti Zeitz MOCAA a ZAR 350. Da Gardens, le linee MyCiTi 104 e 113 arrivano al Waterfront: due carte myconnect a ZAR 40, poi quattro corse a circa ZAR 20 ciascuna, dato che una corsa fino a 5 km costa ZAR 15 fuori dall'ora di punta e di più nelle ore di punta. Il pranzo è fish and chips da Our Local in Kloof Street, ZAR 165 a testa.",
-    "**West Coast National Park:** un giorno della stessa auto a ZAR 535 (agosto e settembre 2027, sette giorni o più); circa 250 km in tutto, fino al parco, attraverso il parco fino a Postberg e ritorno, quindi circa ZAR 390 di carburante e circa 50 km oltre i 200 km al giorno di Pace a ZAR 4,60, circa ZAR 230; due tasse della stagione dei fiori a circa ZAR 306. Il cibo è escluso: non è stato possibile confermare alcun prezzo attuale di ristorante dentro il parco, quindi portate un picnic da Città del Capo.",
+    "**West Coast National Park:** un giorno della stessa auto a ZAR 535 (agosto e settembre 2027, sette giorni o più); circa 250 km in tutto, fino al parco, attraverso il parco fino a Postberg e ritorno, quindi circa ZAR 390 di carburante e circa 50 km oltre i 200 km al giorno di Pace a ZAR 4,60, circa ZAR 230; due tasse della stagione dei fiori a circa ZAR 306. Le strade che portano a Postberg e al suo interno sono sterrate, e la copertura di Pace le esclude, quindi questa riga indica l'auto di Pace solo come riferimento: verificate che l'auto prenotata sia coperta anche sullo sterrato. Il cibo è escluso: non è stato possibile confermare alcun prezzo attuale di ristorante dentro il parco, quindi portate un picnic da Città del Capo.",
     "**Voli:** i voli internazionali per Città del Capo vanno aggiunti; questi totali partono dal vostro hotel di Città del Capo."
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": "Tour guidato o auto propria",
    "paragraphs": [
-    "Guidate voi sulla Penisola, fino a Hermanus e al West Coast National Park: le strade sono buone, il giro è vostro e potete fermarvi dove volete, e un'auto per due costa meno di due posti in pullman. Pace noleggia solo a conducenti di 23 anni o più e la sua copertura esclude le strade sterrate, quindi tenete l'auto sull'asfalto. La nostra [guida ai trasporti](south-africa/transport-south-africa) tratta auto a noleggio, pedaggi e regole di guida.",
+    "Guidate voi sulla Penisola, fino a Hermanus e al West Coast National Park: le strade sono buone, il giro è vostro e potete fermarvi dove volete, e un'auto per due costa meno di due posti in pullman. Pace noleggia solo a conducenti di 23 anni o più e la sua copertura esclude le strade sterrate: sulla Penisola e fino a Hermanus tenete l'auto sull'asfalto. L'ultimo tratto di strada per Postberg e le strade al suo interno sono sterrati, quindi per la giornata dei fiori scegliete un noleggio la cui copertura includa le strade sterrate. La nostra [guida ai trasporti](south-africa/transport-south-africa) tratta auto a noleggio, pedaggi e regole di guida.",
     "Prendete un tour o un autista per le Winelands, perché degustare e guidare non vanno insieme, e per Robben Island, dove il traghetto e le guide del museo sono il tour stesso. Una giornata in pullman a Cape Point vale il suo prezzo solo senza auto: City Sightseeing salta Chapman's Peak e Kalk Bay e lascia circa un'ora a Boulders. Un buon tour indica l'orario di ritiro, che cosa comprende il prezzo (biglietti d'ingresso, degustazioni, pranzo) e quando vi riporta in hotel."
    ]
   }
@@ -410,6 +410,10 @@
   {
    "label": "Aquila Private Game Reserve, domande frequenti sulla fauna",
    "supports": "Gli avvistamenti dei Big 5 non possono essere garantiti; i leoni salvati dall'industria della caccia in recinto vivono in un recinto sicuro e spazioso separato dalla fauna libera."
+  },
+  {
+   "label": "Roxanne Reid: guida al West Coast National Park",
+   "supports": "La maggior parte delle strade del parco è asfaltata; l'ultimo tratto della strada per Tsaarsbank e Postberg e le strade nella sezione di Postberg sono sterrate in condizioni abbastanza buone; Postberg aperta solo ad agosto e settembre."
   }
  ],
  "airport": {

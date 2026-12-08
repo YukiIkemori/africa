@@ -83,7 +83,7 @@
     "**Winelands:** két Wine Flies-hely ZAR 2277-ért, amely tartalmazza a szállodai felvételt, négy kóstolót, a párosításokat és az ebédet. Egy Wine Tram-nap fejenként ZAR 370 a villamosra, plusz a választott kóstolók és a foglalásban megadott fokvárosi átszállítás.",
     "**Hermanus:** egy nap ugyanazzal az autóval ZAR 535-ért, ez a 2027. április 16-tól érvényes, hét napos vagy hosszabb bérlet díja, amely lefedi a bálnaszezont (rövidebb bérlet esetén ZAR 625 naponta); körülbelül 260 km üzemanyag, körülbelül ZAR 400; a Pace napi 200 km-t tartalmaz, így a többi 60 km körülbelül ZAR 276-ba kerül kilométerenként ZAR 4,60-nal; két felnőtt a Hermanus Whale Cruisesnál ZAR 1500-ért. Az ebéd a Bientang's Cave-ben két tésztában sült hekk ZAR 185-ért és egy közösen fogyasztott snoek-pástétom ZAR 145-ért.",
     "**Robben-sziget:** két jegy ZAR 600-ért és két Zeitz MOCAA-jegy ZAR 350-ért. Gardensből a MyCiTi 104-es és 113-as vonala jár a Waterfrontra: két myconnect kártya ZAR 40-ért, majd négy út körülbelül ZAR 20-ért, mivel az akár 5 km-es út csúcsidőn kívül ZAR 15, csúcsidőben több. Az ebéd halas sült krumpli az Our Localban a Kloof Streeten, fejenként ZAR 165.",
-    "**West Coast Nemzeti Park:** egy nap ugyanazzal az autóval ZAR 535-ért (2027 augusztusa és szeptembere, hét nap vagy több); összesen körülbelül 250 km a parkig, rajta át Postbergig és vissza, így körülbelül ZAR 390 üzemanyag és körülbelül 50 km a Pace napi 200 km-es keretén túl kilométerenként ZAR 4,60-nal, körülbelül ZAR 230; két virágszezoni díj körülbelül ZAR 306-ért. Az étkezés kimaradt: a parkon belüli aktuális étteremár nem volt megerősíthető, ezért vigyen pikniket Fokvárosból.",
+    "**West Coast Nemzeti Park:** egy nap ugyanazzal az autóval ZAR 535-ért (2027 augusztusa és szeptembere, hét nap vagy több); összesen körülbelül 250 km a parkig, rajta át Postbergig és vissza, így körülbelül ZAR 390 üzemanyag és körülbelül 50 km a Pace napi 200 km-es keretén túl kilométerenként ZAR 4,60-nal, körülbelül ZAR 230; két virágszezoni díj körülbelül ZAR 306-ért. A Postbergbe vezető és a Postbergen belüli utak murvásak, amelyeket a Pace biztosítása kizár, ezért ez a sor a Pace autóját csak tájékoztatásul árazza: ellenőrizze, hogy a lefoglalt autó biztosítása kiterjed-e a murvás utakra. Az étkezés kimaradt: a parkon belüli aktuális étteremár nem volt megerősíthető, ezért vigyen pikniket Fokvárosból.",
     "**Repülőjegyek:** a Fokvárosba tartó nemzetközi járatok ezeken felül jönnek; ezek az összegek a fokvárosi szállodánál kezdődnek."
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": "Vezetett túra vagy saját autó",
    "paragraphs": [
-    "A Fok-félszigeten, Hermanusba és a West Coast Nemzeti Parkba vezessen maga: az utak jók, a körön ott áll meg, ahol akar, és két főre egy autó kevesebbe kerül, mint két buszülés. A Pace csak 23 éves vagy idősebb vezetőknek bérel, és a biztosítása kizárja a murvás utakat, ezért tartsa az autót az aszfalton. A [közlekedési útmutatónk](south-africa/transport-south-africa) a bérautókat, az útdíjakat és a közlekedési szabályokat tárgyalja.",
+    "A Fok-félszigeten, Hermanusba és a West Coast Nemzeti Parkba vezessen maga: az utak jók, a körön ott áll meg, ahol akar, és két főre egy autó kevesebbe kerül, mint két buszülés. A Pace csak 23 éves vagy idősebb vezetőknek bérel, és a biztosítása kizárja a murvás utakat: a Fok-félszigeten és Hermanusba tartsa az autót az aszfalton. A Postbergig vezető út utolsó szakasza és a Postbergen belüli utak murvásak, ezért a virágzási napra olyan bérautót válasszon, amelynek a biztosítása a murvás utakra is kiterjed. A [közlekedési útmutatónk](south-africa/transport-south-africa) a bérautókat, az útdíjakat és a közlekedési szabályokat tárgyalja.",
     "A Winelandsre vegyen túrát vagy sofőrt, mert a kóstolás és a vezetés nem fér össze, és a Robben-szigetre is, ahol a múzeum saját kompja és idegenvezetői jelentik a túrát. A Cape Pointra tartó buszos nap csak autó nélkül éri meg az árát: a City Sightseeing kihagyja a Chapman's Peaket és Kalk Bayt, és körülbelül egy órát hagy Bouldersben. A jó túra megnevezi a felvétel idejét, azt, hogy az ára mit tartalmaz (kapubelépők, kóstolók, ebéd), és hogy mikor viszi vissza a szállodához."
    ]
   }
@@ -410,6 +410,10 @@
   {
    "label": "Aquila Private Game Reserve, vadállatokkal kapcsolatos gyakori kérdések",
    "supports": "A Big 5 látványa nem garantálható; a zárt trófeavadászatból megmentett oroszlánok tágas, biztonságos kifutóban élnek, elkülönítve a szabadon élő vadaktól."
+  },
+  {
+   "label": "Roxanne Reid: West Coast Nemzeti Park útmutató",
+   "supports": "A park legtöbb útja aszfaltozott; a Tsaarsbankba és Postbergbe vezető út utolsó szakasza és maga a Postberg-szakasz útjai meglehetősen jó murvás utak; a Postberg csak augusztusban és szeptemberben tart nyitva."
   }
  ],
  "airport": {

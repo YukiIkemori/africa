@@ -83,7 +83,7 @@
     "**Vinařské oblasti:** dvě místa u Wine Flies po 2 277 ZAR, v nichž je vyzvednutí v hotelu, čtyři degustace, párování a oběd. Den s Wine Tram stojí 370 ZAR na osobu za tramvaj, plus degustace, které si vyberete, a transfer z Kapského Města zahrnutý v ceně rezervace.",
     "**Hermanus:** jeden den stejného vozu za 535 ZAR, jeho sazba při pronájmu na sedm dní a více od 16. dubna 2027, tedy v období, které zahrnuje sezonu velryb (625 ZAR za den při kratším pronájmu); asi 260 km paliva, asi 400 ZAR; Pace zahrnuje 200 km denně, takže dalších 60 km vyjde asi na 276 ZAR při 4,60 ZAR za km; dva dospělí na Hermanus Whale Cruises po 1 500 ZAR. Oběd v Bientang's Cave tvoří dva smažení štikozubci po 185 ZAR a snoeková paštika ke sdílení za 145 ZAR.",
     "**Robben Island:** dvě vstupenky po 600 ZAR a dvě vstupenky do Zeitz MOCAA po 350 ZAR. Z Gardens jezdí do Waterfront linky MyCiTi 104 a 113: dvě karty myconnect po 40 ZAR, pak čtyři jízdy po asi 20 ZAR, protože jízda do 5 km stojí mimo špičku 15 ZAR a ve špičce víc. Oběd tvoří ryba s hranolky v Our Local na Kloof Street, po 165 ZAR na osobu.",
-    "**Národní park West Coast:** jeden den stejného vozu za 535 ZAR (srpen a září 2027, sedm dní a více); celkem asi 250 km, do parku, jím do Postbergu a zpět, takže asi 390 ZAR za palivo a asi 50 km nad 200 km denně u Pace po 4,60 ZAR, asi 230 ZAR; dvakrát poplatek za sezonu květů po asi 306 ZAR. Jídlo je vynecháno: žádnou aktuální cenu restaurace uvnitř parku se nepodařilo potvrdit, proto si vezměte svačinu z Kapského Města.",
+    "**Národní park West Coast:** jeden den stejného vozu za 535 ZAR (srpen a září 2027, sedm dní a více); celkem asi 250 km, do parku, jím do Postbergu a zpět, takže asi 390 ZAR za palivo a asi 50 km nad 200 km denně u Pace po 4,60 ZAR, asi 230 ZAR; dvakrát poplatek za sezonu květů po asi 306 ZAR. Silnice do Postbergu a v něm jsou štěrkové, což pojištění Pace vylučuje, takže tento řádek oceňuje auto Pace jen orientačně: ověřte, že auto, které rezervujete, je pojištěné i na štěrku. Jídlo je vynecháno: žádnou aktuální cenu restaurace uvnitř parku se nepodařilo potvrdit, proto si vezměte svačinu z Kapského Města.",
     "**Lety:** mezinárodní lety do Kapského Města se připočítávají; tyto částky začínají ve vašem hotelu v Kapském Městě."
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": "Výlet s průvodcem, nebo vlastním autem",
    "paragraphs": [
-    "Na poloostrov, do Hermanusu a do národního parku West Coast jeďte vlastním autem: silnice jsou dobré, okruh si zastavíte, kde chcete, a auto pro dva vyjde levněji než dvě místa v autobuse. Pace půjčuje jen řidičům ve věku 23 let a víc a jeho pojištění nezahrnuje štěrkové silnice, proto s autem zůstaňte na asfaltu. Náš [průvodce dopravou](south-africa/transport-south-africa) popisuje půjčená auta, mýtné i pravidla silničního provozu.",
+    "Na poloostrov, do Hermanusu a do národního parku West Coast jeďte vlastním autem: silnice jsou dobré, okruh si zastavíte, kde chcete, a auto pro dva vyjde levněji než dvě místa v autobuse. Pace půjčuje jen řidičům ve věku 23 let a víc a jeho pojištění nezahrnuje štěrkové silnice: na poloostrově a cestou do Hermanusu zůstaňte s autem na asfaltu. Poslední úsek silnice k Postbergu a silnice uvnitř něj jsou štěrkové, proto si na den květů vyberte pronájem, jehož pojištění štěrkové silnice zahrnuje. Náš [průvodce dopravou](south-africa/transport-south-africa) popisuje půjčená auta, mýtné i pravidla silničního provozu.",
     "Do vinařských oblastí si vezměte výlet nebo řidiče, protože degustace a řízení k sobě nepatří; stejně tak na Robben Island, kde vlastní trajekt a průvodci muzea tvoří samotný výlet. Autobusový den na Cape Point se vyplatí jen bez auta: City Sightseeing vynechává Chapman's Peak a Kalk Bay a na Boulders poskytuje asi hodinu. Dobrý výlet uvádí čas vyzvednutí, co je v ceně (vstupné, degustace, oběd) a kdy vás přiveze zpátky do hotelu."
    ]
   }
@@ -410,6 +410,10 @@
   {
    "label": "Aquila Private Game Reserve, časté dotazy o divoké zvěři",
    "supports": "Pozorování Big 5 nelze zaručit; lvi zachránění z lovu v uzavřených oborách (canned hunting) žijí v prostorné zabezpečené ohradě odděleně od volně žijící zvěře."
+  },
+  {
+   "label": "Roxanne Reid: průvodce národním parkem West Coast",
+   "supports": "Většina silnic v parku je asfaltová; poslední úsek silnice k Tsaarsbanku a Postbergu a silnice v samotné části Postberg jsou poměrně dobrý štěrk; Postberg je otevřen jen v srpnu a v září."
   }
  ],
  "airport": {

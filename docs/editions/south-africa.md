@@ -707,3 +707,6 @@ Stage: **public** (all 15 languages), with the other countries' day-trip guides 
 - Checker quirks: "TZS 2,681.539" stays in English format; "25 December. In 2027" is written as "2027: ...".
 - Open (siblings, not edited here): cape-winelands says the Wine Tram has "six to nine" stops (seven to nine); pl
   overlays use "uchatka karłowata" for Cape fur seal site-wide (a native check of the species name is worth doing).
+- PR 68 review (Codex, 8 December 2026): Durban guide moved to Ezemvelo's 2026/27 tariff (Hluhluwe-iMfolozi ZAR 360,
+  Monk's Cowl ZAR 180); Cape Town guide now says the Postberg roads are gravel, which Pace's cover excludes. Sibling to
+  update: the Drakensberg guide and any other guide still quoting Ezemvelo's 2025/26 fees.

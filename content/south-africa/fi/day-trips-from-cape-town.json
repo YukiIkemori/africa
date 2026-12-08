@@ -83,7 +83,7 @@
     "**Viinialue:** kaksi Wine Fliesin paikkaa hintaan 2 277 ZAR, joihin sisältyvät hotellinouto, neljä maistelua, yhdistelmät ja lounas. Wine Tram -päivä maksaa 370 ZAR henkeä kohti raitiovaunusta, lisäksi valitsemasi maistelut ja Kapkaupungista tuleva siirtokyyti, joka hinnoitellaan varauksessa.",
     "**Hermanus:** yksi päivä samalla autolla hintaan 535 ZAR, mikä on sen hinta vähintään seitsemän päivän vuokralle 16. huhtikuuta 2027 alkaen eli ajalle, joka kattaa valaskauden (625 ZAR päivältä lyhyemmälle vuokralle); noin 260 km polttoainetta, noin 400 ZAR; Pace sisällyttää hintaan 200 km päivässä, joten loput 60 km maksavat noin 276 ZAR hintaan 4,60 ZAR kilometriltä; kaksi aikuista Hermanus Whale Cruisesilla hintaan 1 500 ZAR. Lounas Bientang's Cavessa on kaksi friteerattua kummeliturskaa hintaan 185 ZAR ja jaettava snoek-pâté hintaan 145 ZAR.",
     "**Robben Island:** kaksi lippua hintaan 600 ZAR ja kaksi Zeitz MOCAA -lippua hintaan 350 ZAR. Gardensista MyCiTin reitit 104 ja 113 kulkevat Waterfrontille: kaksi myconnect-korttia hintaan 40 ZAR, sitten neljä matkaa noin 20 ZAR kappale, sillä enintään 5 km:n matka maksaa 15 ZAR ruuhka-ajan ulkopuolella ja enemmän ruuhka-aikaan. Lounas on fish and chips Our Localissa Kloof Streetillä, 165 ZAR henkeä kohti.",
-    "**West Coast National Park:** yksi päivä samalla autolla hintaan 535 ZAR (elo- ja syyskuu 2027, vähintään seitsemän päivää); yhteensä noin 250 km, puistoon, sen läpi Postbergiin ja takaisin, joten polttoainetta noin 390 ZAR ja noin 50 km Pacen 200 km:n päiväkiintiön yli hintaan 4,60 ZAR, noin 230 ZAR; kaksi kukkakauden maksua noin 306 ZAR. Ruoka on jätetty pois: puiston sisäpuolelta ei voitu vahvistaa mitään ajantasaista ravintolahintaa, joten ota eväät mukaan Kapkaupungista.",
+    "**West Coast National Park:** yksi päivä samalla autolla hintaan 535 ZAR (elo- ja syyskuu 2027, vähintään seitsemän päivää); yhteensä noin 250 km, puistoon, sen läpi Postbergiin ja takaisin, joten polttoainetta noin 390 ZAR ja noin 50 km Pacen 200 km:n päiväkiintiön yli hintaan 4,60 ZAR, noin 230 ZAR; kaksi kukkakauden maksua noin 306 ZAR. Postbergiin johtavat tiet ja sen sisäiset tiet ovat soratietä, jota Pacen vakuutus ei kata, joten tämä rivi hinnoittelee vain Pacen auton suuntaa-antavasti: tarkista, että varaamasi auto on katettu soratiellä. Ruoka on jätetty pois: puiston sisäpuolelta ei voitu vahvistaa mitään ajantasaista ravintolahintaa, joten ota eväät mukaan Kapkaupungista.",
     "**Lennot:** kansainväliset lennot Kapkaupunkiin tulevat tämän lisäksi; nämä kokonaissummat alkavat Kapkaupungin hotellistasi."
    ]
   },
@@ -113,7 +113,7 @@
   {
    "title": "Opastettu retki vai oma auto",
    "paragraphs": [
-    "Aja itse niemimaalla, Hermanusiin ja West Coast National Parkiin: tiet ovat hyvät, kierroksella saat pysähtyä missä haluat, ja kahden hengen auto maksaa vähemmän kuin kaksi paikkaa linja-autossa. Pace vuokraa vain 23 vuotta täyttäneille kuljettajille, ja sen vakuutus ei kata sorateitä, joten pidä auto asfaltilla. [Liikenneoppaamme](south-africa/transport-south-africa) kattaa vuokra-autot, tietullit ja ajosäännöt.",
+    "Aja itse niemimaalla, Hermanusiin ja West Coast National Parkiin: tiet ovat hyvät, kierroksella saat pysähtyä missä haluat, ja kahden hengen auto maksaa vähemmän kuin kaksi paikkaa linja-autossa. Pace vuokraa vain 23 vuotta täyttäneille kuljettajille, ja sen vakuutus ei kata sorateitä: niemimaalla ja Hermanusiin pidä auto asfaltilla. Postbergiin johtava tien viimeinen osuus ja sen sisäiset tiet ovat soratietä, joten kukkapäivää varten valitse vuokra-auto, jonka vakuutus kattaa sorateet. [Liikenneoppaamme](south-africa/transport-south-africa) kattaa vuokra-autot, tietullit ja ajosäännöt.",
     "Ota retki tai kuljettaja viinialueelle, sillä maistelu ja ajaminen eivät sovi yhteen, sekä Robben Islandille, jossa museon oma lautta ja oppaat ovat itse retki. Linja-autopäivä Cape Pointille on hintansa väärti vain ilman autoa: City Sightseeing ohittaa Chapman's Peakin ja Kalk Bayn ja antaa Bouldersille noin tunnin. Hyvä retki kertoo noutoaikansa, mitä hinta sisältää (porttimaksut, maistelut, lounas) ja milloin se tuo sinut takaisin hotelliisi."
    ]
   }
@@ -410,6 +410,10 @@
   {
    "label": "Aquila Private Game Reserve, villieläinten UKK",
    "supports": "Big 5 -havaintoja ei voi taata; säilykemetsästyksestä pelastetut leijonat elävät tilavassa, turvallisessa aitauksessa erillään vapaana liikkuvista villieläimistä."
+  },
+  {
+   "label": "Roxanne Reid: West Coast National Parkin opas",
+   "supports": "Useimmat puiston tiet on päällystetty; Tsaarsbankiin ja Postbergiin johtavan tien viimeinen osuus ja itse Postbergin alueen tiet ovat melko hyvää soratietä; Postberg on avoinna vain elo- ja syyskuussa."
   }
  ],
  "airport": {
