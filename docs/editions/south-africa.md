@@ -742,3 +742,22 @@ Stage: **english-prechecked** for `family-south-africa` (still `drafted`, no `fa
 - Hard-to-translate sentences rewritten: the Bush Lodge sentence split into five (age rule, Luxury Villa, EleFun,
   other lodges, family offer); "with two or more children, the oldest" stays in brackets and should be checked in
   every language; Pilanesberg distance moved to its own sentence.
+
+### Review fix round (family guide, 2026-12-08)
+
+Editor: Claude (subagent; did not write or precheck the guide), to the blind scorer's 15 findings
+(`.work/family-scores/south-africa-findings.md`, score 7/10). Booking-critical: 6 of 7 fixed, finding 8 open (no named
+malaria-free family lodge with a rate: the stay-picks entry has no Pilanesberg or Madikwe base, and
+where-to-stay-south-africa has none to add; adding one there is the fix). Other: 8 of 8 fixed (Addo's hide and uShaka's
+upper age not stated: no readable page). Changes: answer box with Pilanesberg's fee (about ZAR 748 per foreign visitor a
+day, children included, plus ZAR 168 a car, from a booking agent page; North West Parks has no readable tariff), Sea
+Point as base and the rebuilt nights; fortnight rebuilt with no day over about five hours at the wheel (Pilanesberg 3,
+fly to Cape Town, Sea Point 5, Hermanus 1, Knysna 4, fly out of George on a one-way hire), Hazyview variant flying from
+Kruger Mpumalanga International; new section "What a family week costs" (about ZAR 39,800 for two adults and children
+of 8 and 10 in mid-December, arithmetic in review.notes; fortnight adds about ZAR 9,500 in Pilanesberg fees); Pace child
+seats ZAR 480 once-off; JNB-CPT carriers, about 2 h 15, lap infants on LIFT (no infant fee readable); Kruger fees as
+"about"; Madikwe (4.5 h, no day visitors); Monkeyland priced (ZAR 440/220, 2026); supplies and private-hospital
+paragraph. Three FAQs that repeated the body cut, a budget FAQ added. Claims for the guide: ok 53, unverifiable 13
+(Pilanesberg fee and gates, Kruger fees, copied fuel/Pace/flight figures), general 22. Reader text about 2,770 words.
+Details per finding: `.work/family-scores/south-africa-fixes.md` (not committed). Still `drafted`; a separate checker
+closes the list.

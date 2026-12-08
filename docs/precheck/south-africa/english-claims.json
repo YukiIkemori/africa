@@ -1091,81 +1091,70 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:935091d31333",
+   "id": "family-south-africa:c4233040d371",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "Foreign children travelling with a parent need only their own **passport** at the border; South African and dual-national children, and children travelling alone, also carry an unabridged birth certificate, plus a consent affidavit from any parent who is not travelling.",
+   "sentence": "Foreign children travelling with a parent need only their own **passport** at the border; South African and dual-national children, and children travelling alone, also carry an unabridged birth certificate.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.za/news/media-statements/home-affairs-requirements-children-travelling-through-south-african-ports",
    "evidence": "3.2 Where only one parent is travelling with a child, (or children), each child has to produce a valid passport, a BC or Equivalent Document for each travelling child and the Parental Consent Affidavit from the non-travelling parent",
-   "note": "Waiver page: \"South African children are still required to provide supporting documents ... The same applies to unaccompanied foreign children.\" Dual nationals: Canada travel advice \"All minors holding South African citizenship, including dual citizens, are also subject to additional requirements.\""
+   "note": "Waiver page: \"South African children are still required to provide supporting documents ... The same applies to unaccompanied foreign children.\" Dual nationals: Canada travel advice \"All minors holding South African citizenship, including dual citizens, are also subject to additional requirements.\" Fix round 2026-12-08: affidavit clause moved out of the answer box (still in section 1)."
   },
   {
-   "id": "family-south-africa:230e09364b0b",
+   "id": "family-south-africa:90e49cdf00f0",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "With children under five, or between September and May, choose a **malaria-free** safari such as Pilanesberg, about 193 km from O.R.",
+   "sentence": "With children under five, or between September and May, choose a **malaria-free** safari such as Pilanesberg, some 2 hours 40 minutes by road from O.R.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.openstreetmap.org/directions",
    "evidence": "O.R. Tambo airport to Pilanesberg Manyane gate: 196 km (writer 193 km)",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt). Malaria-free: NaTHNaC 'There is no risk in the rest of South Africa: bite avoidance recommended.'; the under-five/September-May choice is the guide's advice."
+   "note": "Fix round 2026-12-08: OSRM driving time recomputed 2026-12-08: 2 h 36 min to 2 h 40 min by start point (191-196 km); malaria-free per NaTHNaC \"no risk in the rest of South Africa\"."
   },
   {
-   "id": "family-south-africa:8234608e2ede",
+   "id": "family-south-africa:d8b33cca2ce8",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "Tambo, or Addo, 74 km from Gqeberha's airport, over Kruger.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.openstreetmap.org/directions",
-   "evidence": "Gqeberha airport to Addo Main Camp: 74 km",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt)."
-  },
-  {
-   "id": "family-south-africa:265b000c214c",
-   "slug": "family-south-africa",
-   "path": "answer",
-   "sentence": "SANParks game drives take children from age 6, and Kruger's conservation fee is **ZAR 345** a day for an international child aged 2 to 11 (ZAR 692 for an adult; under-2s free).",
+   "sentence": "Pilanesberg charges foreign visitors about **ZAR 748** a day each, children included, plus ZAR 168 for the car.",
    "kind": "price",
    "verdict": "unverifiable",
-   "source": "https://www.kurtsafari.com/kruger-national-park-entrance-fees/",
+   "source": "https://www.pilanesbergnationalpark.org/travel/tariffs-gate-times/",
    "evidence": "",
-   "note": "sanparks.org returns 403 (writer, 2026-12-08, also via WebFetch; not retried). Rests on a secondary page: Hello Marloth ('On SANParks drives, there are no children under 6 years') for the age; Kurt Safari operator page ('R692 per adult and R345 per child a day for international visitors ... Children are 2 to 11 years old ... Children under 2 enter free', stated as checked against SANParks 12 Nov 2026) for the fee. Same figures as kruger-national-park."
+   "note": "Fix round 2026-12-08: Booking agent page (Biggestleaf Travel, not affiliated with North West Parks): \"Adults Foreign Nationals: R748\", \"Children Foreign Nationals: R748\", \"Vehicles (Sedan/LDV/SUV): R168\", \"as of 01 December 2025\", charged per day. No North West Parks tariff page readable (nwptb.co.za has none; press reports of the 2025/26 hike disagree: R680 proposed, R748 reported). Written \"about\", as the Kruger fee."
   },
   {
-   "id": "family-south-africa:ed46cb9f8a87",
+   "id": "family-south-africa:b59165146091",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "Every child under 3 rides in a car seat by law, so book seats with the hire car.",
-   "kind": "rule",
+   "sentence": "Children under 3 ride in a car seat by law.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.gov.za/news/media-statements/free-state-police-roads-and-transport-child-restraint-regulations-14-may-2015",
-   "evidence": "The driver of a motor vehicle operated on a public road shall ensure that an infant travelling in such a motor vehicle is seated on an appropriate child restraint. This provision shall not apply in the case of a minibus, midibus or bus operating for reward.” This amended regulation came into effect on 1 May 2015.",
-   "note": ""
+   "evidence": "The driver of a motor vehicle operated on a public road shall ensure that an infant travelling in such a motor vehicle is seated on an appropriate chi",
+   "note": "Infant = a person below the age of three years (same page)."
   },
   {
-   "id": "family-south-africa:cf74bc419d68",
+   "id": "family-south-africa:b52d3b84ce51",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "In Cape Town, the Two Oceans Aquarium charges **ZAR 130** for a child aged 4 to 13.",
+   "sentence": "In Cape Town, base yourselves in Sea Point; the Two Oceans Aquarium charges **ZAR 130** for a child aged 4 to 13.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://shop.aquarium.co.za/day-tickets-and-memberships",
    "evidence": "Day Ticket - Child 4-13 years Must be accompanied by an adult ticket holder. R130.00",
-   "note": ""
+   "note": "Fix round 2026-12-08: Sea Point as the base: the guide's own recommendation (section 5)."
   },
   {
-   "id": "family-south-africa:af12508c3e18",
+   "id": "family-south-africa:2f1e80cbe185",
    "slug": "family-south-africa",
    "path": "answer",
-   "sentence": "Two weeks fit three nights in Pilanesberg and ten on the Cape: book the safari nights first, then the flight between them and the car.",
+   "sentence": "Two weeks fit three nights at Pilanesberg, five in Sea Point, one in Hermanus and four in Knysna on the Garden Route: book the safari nights first, then the flight to Cape Town and the cars.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Fix round 2026-12-08: night counts of the rebuilt fortnight (3+5+1+4=13) and booking order; editorial."
   },
   {
    "id": "family-south-africa:613c4d920434",
@@ -1201,21 +1190,10 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:bbe6122e7ee9",
+   "id": "family-south-africa:8c4e0077d041",
    "slug": "family-south-africa",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "South African law counts everyone under 18 as a child.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.gov.za/faq/travel-tourism/what-are-requirements-travelling-children",
-   "evidence": "All children (under 18) arriving in or departing from South Africa must have the correct documentation",
-   "note": ""
-  },
-  {
-   "id": "family-south-africa:a14e12f1de84",
-   "slug": "family-south-africa",
-   "path": "sections[0].paragraphs[0]",
-   "sentence": "Since 8 November 2019, foreign children travelling with a parent or another adult have entered and left the country without birth certificates, consent letters or other proof of parentage, under a waiver signed by the Minister of Home Affairs.",
+   "sentence": "Since 8 November 2019, foreign children travelling with a parent or another adult have entered and left the country without birth certificates, consent letters or other proof of parentage, under a Home Affairs waiver.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.gov.za/news/media-statements/minister-aaron-motsoaledi-signs-waiver-foreign-children-entering-sa-10-nov",
@@ -1278,10 +1256,10 @@
    "note": "Same page: \"From 1 July 2026, all travellers entering or leaving South Africa ... are required to submit an online traveller declaration\"; Q18 \"Each traveller must be covered by a declaration, including children and infants.\""
   },
   {
-   "id": "family-south-africa:277259aaed98",
+   "id": "family-south-africa:89c3b6b73be9",
    "slug": "family-south-africa",
    "path": "sections[0].paragraphs[2]",
-   "sentence": "Travellers aged one or over who arrive from a country with yellow fever, such as Kenya, Uganda or Ethiopia, or after more than 12 hours in transit at an airport there, need a vaccination certificate, so a family flying in from a Kenyan safari needs one for every child aged one or over.",
+   "sentence": "Travellers aged one or over who arrive from a country with yellow fever, such as Kenya, Uganda or Ethiopia, or after more than 12 hours in transit at an airport there, need a vaccination certificate.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.gov.za/news/media-statements/health-reviews-yellow-fever-requirements-03-feb-2015",
@@ -1289,15 +1267,37 @@
    "note": "Same page: \"having been in transit exceeding 12 hours, through the airport of a country with risk of Yellow Fever transmission\". Kenya, Uganda, Ethiopia on the NaTHNaC/WHO list (nathnacyfzone factsheet 65)."
   },
   {
-   "id": "family-south-africa:1894ce9f15b8",
+   "id": "family-south-africa:5f47dfe6e205",
    "slug": "family-south-africa",
    "path": "sections[1].paragraphs[0]",
-   "sentence": "The UK's NaTHNaC advises tablets from September to May for Kruger National Park and the low-lying areas of Mpumalanga and Limpopo around it, which take in private reserves such as the Sabi Sand, and rates the risk there very low from June to August; the US CDC recommends tablets for Kruger and the surrounding Ehlanzeni district without naming a season.",
+   "sentence": "The UK's NaTHNaC advises tablets from September to May for Kruger National Park and the low-lying areas around it, private reserves such as the Sabi Sand included, and rates the risk there very low from June to August; the US CDC recommends tablets there without naming a season.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/country/201/south-africa",
    "evidence": "There is a risk of malaria in the low altitude areas of Mpumalanga and Limpopo particularly those bordering Mozambique, Estwatini and Zimbabwe; this includes the Kruger National Park: atovaquone/proguanil OR doxycycline OR mefloquine recommended during the transmission season, September to May only. In June, July and August, the risk in this area is considered to be very low",
    "note": "CDC page: \"Mpumalanga Province (Ehlanzeni District); and Kruger National Park: Atovaquone-proguanil, doxycycline, mefloquine, tafenoquine\" with no season. Sabi Sand lies in low-lying Mpumalanga beside Kruger (geography)."
+  },
+  {
+   "id": "family-south-africa:7aeb784864f4",
+   "slug": "family-south-africa",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "**Pilanesberg National Park**, in North West Province, is set within the crater of an ancient volcano, formed 1.2 billion years ago.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.sahistory.org.za/place/pilanesberg-game-reserve",
+   "evidence": "set within the crater of an ancient volcano, formed 1.2 billion years ago",
+   "note": "North West Province: same page and OSM."
+  },
+  {
+   "id": "family-south-africa:dfd704caec03",
+   "slug": "family-south-africa",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Its 550 km² hold the Big Five, wild dogs and more than 360 bird species, and more than 200 km of roads let you drive your own loops between the waterholes at the children's pace.",
+   "kind": "number",
+   "verdict": "ok",
+   "source": "https://www.pilanesbergnationalpark.org/accommodation/child-friendly/",
+   "evidence": "more than 200 kilometres of roads",
+   "note": "Booking agent home page (Biggestleaf, saved .work/fixround/pages/p2.txt): \"With an area of 550km2\"; SAHO: \"including the Big 5, wild dog, Roan, Tsessebe, Sable antelope and more than 360 species of bird\". Self-drive loops at the children's pace is editorial."
   },
   {
    "id": "family-south-africa:cc049e6314ee",
@@ -1311,43 +1311,76 @@
    "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt); 'about 193' kept (writer's start point). SAHO: 'Only three hours’ drive away from ... Johannesburg'."
   },
   {
-   "id": "family-south-africa:23b193123e24",
+   "id": "family-south-africa:9826e90c36fd",
    "slug": "family-south-africa",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "**Madikwe Game Reserve**, also in North West Province, lies outside the malaria area too.",
-   "kind": "rule",
+   "sentence": "Tambo airport, some 2 hours 40 minutes at the wheel.",
+   "kind": "time",
    "verdict": "ok",
-   "source": "https://travelhealthpro.org.uk/country/201/south-africa",
-   "evidence": "There is no risk in the rest of South Africa: bite avoidance recommended.",
-   "note": "Madikwe in North West Province: OpenStreetMap relation 2583904 (writer, sources)."
+   "source": "https://www.openstreetmap.org/directions",
+   "evidence": "O.R. Tambo airport to Pilanesberg Manyane gate: 196 km (writer 193 km)",
+   "note": "Fix round 2026-12-08: OSRM time 2 h 36-40 min recomputed 2026-12-08."
   },
   {
-   "id": "family-south-africa:a43e5af3cfc5",
+   "id": "family-south-africa:8935cb7e12f8",
    "slug": "family-south-africa",
    "path": "sections[1].paragraphs[1]",
-   "sentence": "**Addo Elephant National Park**, in the Eastern Cape, was founded in 1931 to protect the last 16 elephants of the area and now holds more than 600; its main camp is 74 km by road from Gqeberha's airport and 315 km from Knysna on the Garden Route.",
+   "sentence": "Foreign visitors pay about ZAR 748 a day each, children as well as adults, plus ZAR 168 for the car (rates from 1 December 2025, as a Pilanesberg booking agent lists them; North West Parks publishes no tariff we could read).",
+   "kind": "date",
+   "verdict": "unverifiable",
+   "source": "https://www.pilanesbergnationalpark.org/travel/tariffs-gate-times/",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: Booking agent page: \"Adults Foreign Nationals: R748\", \"Children Foreign Nationals: R748\", \"Vehicles (Sedan/LDV/SUV): R168\", \"as of 01 December 2025\"; North West Parks publishes no readable tariff (checked nwptb.co.za 2026-12-08). The sentence names the agent as its source."
+  },
+  {
+   "id": "family-south-africa:bbe9a057d195",
+   "slug": "family-south-africa",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "From November to February the gates open from 05:30 to 19:00; from May to September, 06:30 to 18:00.",
+   "kind": "time",
+   "verdict": "unverifiable",
+   "source": "https://www.pilanesbergnationalpark.org/travel/tariffs-gate-times/",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: Booking agent page: \"November to February: 5h30-19h00\", \"May to September: 6h30-18h00\"; no North West Parks page readable."
+  },
+  {
+   "id": "family-south-africa:2c32c3aaade4",
+   "slug": "family-south-africa",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "**Madikwe Game Reserve**, on the Botswana border in North West Province, is another malaria-free reserve, about four and a half hours by road from Johannesburg.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.madikwegamereserve.co.za/",
+   "evidence": "A 4.5-hour drive or short charter flight from Johannesburg",
+   "note": "Lodge booking site; same page \"border with Botswana\", \"malaria-free reserve\"; NaTHNaC: no risk outside the north-east. North West Province: OSM relation 2583904."
+  },
+  {
+   "id": "family-south-africa:ad20d343d569",
+   "slug": "family-south-africa",
+   "path": "sections[1].paragraphs[2]",
+   "sentence": "**Addo Elephant National Park**, in the Eastern Cape, was founded in 1931 to protect the last 16 elephants of the area and now holds more than 600 across 180,000 ha; its main camp is 74 km by road from Gqeberha's airport and 315 km from Knysna on the Garden Route.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://southafrica.net/gl/en/travel/article/meet-the-gentle-giants-addo-elephant-national-park",
    "evidence": "It was then that Addo was proclaimed as a protected area for the 16 elephants that remained there – showing that South Africa has always revered these gentle giants. Today it’s a world-famous mega park and elephant numbers have swelled to over 600",
-   "note": "Distances 74 km and 315 km: OSRM recomputed (pages/osrm-family.txt)."
+   "note": "Distances 74 km and 315 km: OSRM recomputed (pages/osrm-family.txt). Fix round 2026-12-08: 180,000 ha from the same SA Tourism page (sources)."
   },
   {
-   "id": "family-south-africa:0d76b037a1c8",
+   "id": "family-south-africa:6e305c402aaa",
    "slug": "family-south-africa",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "With children under five, or with any child between September and May, these reserves are the simpler choice: the same open vehicles and elephants, without tablets.",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "With children under five, or with any child between September and May, these reserves are the simpler choice.",
    "kind": "date",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Advice that follows the malaria section."
   },
   {
-   "id": "family-south-africa:c88883322f82",
+   "id": "family-south-africa:02ad87aa0138",
    "slug": "family-south-africa",
-   "path": "sections[1].paragraphs[2]",
-   "sentence": "Wherever you go, NaTHNaC recommends a 50% DEET repellent for every traveller over two months old; add loose clothing from dusk and sleep under a net or in a screened or air-conditioned room.",
+   "path": "sections[1].paragraphs[3]",
+   "sentence": "Wherever you go, NaTHNaC recommends a 50% DEET repellent for every traveller over two months old.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/factsheet/38/insect-and-tick-bite-avoidance",
@@ -1377,37 +1410,26 @@
    "note": "sanparks.org returns 403 (writer, 2026-12-08, also via WebFetch; not retried). Rests on a secondary page: Hello Marloth visitor guide ('Children under 6 years can't go on SANParks drives') and places.co.za ('Children under 12 years are not allowed' on rest-camp walks). A search snippet of sanparks.org/contact/faq/activities says the same but could not be opened."
   },
   {
-   "id": "family-south-africa:18fa0e0da979",
-   "slug": "family-south-africa",
-   "path": "sections[2].paragraphs[0]",
-   "sentence": "Private operators set their own rules: some take children of 4 or 5 only in a vehicle booked for the family.",
-   "kind": "rule",
-   "verdict": "unverifiable",
-   "source": "https://www.hellomarloth.co.za/things-to-do/game-drives/",
-   "evidence": "",
-   "note": "Hello Marloth visitor guide: 'Some private operators set their own rule: No children under 3; ages 4-5 on private bookings only.' Not an operator's own page; Sabi Sabi's children's policy (under-6s on safari only with a Luxury Villa's private vehicle) shows the same pattern."
-  },
-  {
-   "id": "family-south-africa:b2093e36f147",
+   "id": "family-south-africa:6dc49e98e37b",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Kruger's conservation fee for international visitors, from 1 November 2026 to 31 October 2027, is ZAR 692 per adult and ZAR 345 per child aged 2 to 11 for each day in the park; under-2s enter free.",
+   "sentence": "Kruger's conservation fee for international visitors in 2026/27 is about ZAR 692 per adult and about ZAR 345 per child aged 2 to 11 for each day in the park; under-2s enter free.",
    "kind": "price",
    "verdict": "unverifiable",
    "source": "https://www.kurtsafari.com/kruger-national-park-entrance-fees/",
    "evidence": "",
-   "note": "sanparks.org returns 403 (writer, 2026-12-08, also via WebFetch; not retried). Rests on a secondary page: Kurt Safari operator page: 'From 1 November 2026 to 31 October 2027 ... R692 per adult and R345 per child a day for international visitors ... Children are 2 to 11 years old'; 'Children under 2 enter free'. The Rio Times press report gives the same 692/345."
+   "note": "Fix round 2026-12-08: now written \"about\" as first-trip-south-africa and south-africa-14-days do. sanparks.org 403; Kurt Safari operator page (R692 adult 12+, R345 child 2-11, under-2 free, 2026/27), matches the Rio Times report and kruger-national-park."
   },
   {
-   "id": "family-south-africa:ac9a14b43b1b",
+   "id": "family-south-africa:fc04ec82d866",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Three park days for two adults and two children of that age come to ZAR 6,222.",
+   "sentence": "Three park days for two adults and two children of that age come to about ZAR 6,222.",
    "kind": "number",
    "verdict": "unverifiable",
    "source": "https://www.kurtsafari.com/kruger-national-park-entrance-fees/",
    "evidence": "",
-   "note": "Derived: 3 x (2 x 692 + 2 x 345) = 6,222; rests on the unverifiable fee above (Kurt Safari states the same total for an international family over three days)."
+   "note": "Derived: 3 x (2 x 692 + 2 x 345) = 6,222; rests on the unverifiable fee (Kurt Safari states the same total). Now \"about\"."
   },
   {
    "id": "family-south-africa:94ab5e5c8b34",
@@ -1421,10 +1443,10 @@
    "note": "SANParks rate card not readable (403). Rio Times press report: 'Addo Elephant National Park, Eastern Cape: adults R565 (US$34) ... children R283'; written 'about'."
   },
   {
-   "id": "family-south-africa:70b2eaa5ee1f",
+   "id": "family-south-africa:e23da25cf656",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[1]",
-   "sentence": "Families sleeping outside Kruger enter as day visitors, and each gate's daily quota fills mostly on long weekends and in school holidays, so pre-book your day visit with SANParks for those days.",
+   "sentence": "Families sleeping outside Kruger enter as day visitors, and the gate quotas fill on long weekends and in school holidays, so pre-book with SANParks for those days.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.sanews.gov.za/node/72294",
@@ -1432,10 +1454,10 @@
    "note": "Same release: \"Pre-booking is crucial for day visitors, as it allows them to secure up to 80% of the Day Visitor Quota per gate.\""
   },
   {
-   "id": "family-south-africa:67e099a226b9",
+   "id": "family-south-africa:e4379fc70e74",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "Private lodges set their own children's policies, and few luxury lodges take children under 13.",
+   "sentence": "Few luxury lodges in the Kruger area take children under 13.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.sabisabi.com/rates",
@@ -1443,37 +1465,26 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:2c80554950a5",
+   "id": "family-south-africa:58449c32deb7",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "It takes children from age 6, and younger children when the family books a Luxury Villa, which comes with a private vehicle.",
-   "kind": "number",
+   "sentence": "In the Sabi Sand, Sabi Sabi's Bush Lodge takes children from age 6, and younger ones only with a Luxury Villa and its private vehicle, and its EleFun centre runs crafts and child-friendly game drives for ages 4 to 12 at no extra fee.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.sabisabi.com/application/files/4417/6361/9847/SABI_SABI_RATES_Childrens_Policy_-_2026-2027.pdf",
    "evidence": "Children under the age of 6 years are not permitted at Bush Lodge unless a Luxury Villa has been booked.",
-   "note": "Same PDF: \"In the case of a Luxury Villa booking at Bush Lodge, where a private vehicle is included, children under the age of 6 years may accompany their parents / guardians on safari.\""
+   "note": "EleFun page: \"EleFun Centre for children ages 4 to 12\", activities \"at no additional fee\"; Luxury Villa includes a private vehicle (same PDF)."
   },
   {
-   "id": "family-south-africa:1395ea93b92b",
+   "id": "family-south-africa:231f463da6f7",
    "slug": "family-south-africa",
    "path": "sections[2].paragraphs[2]",
-   "sentence": "Its EleFun centre for children aged 4 to 12 runs crafts, bush walks and child-friendly game drives with trained childminders at no extra fee.",
-   "kind": "price",
+   "sentence": "Its 2026/27 rate is ZAR 29,600 per person sharing a night, with meals and game drives.",
+   "kind": "date",
    "verdict": "ok",
-   "source": "https://www.sabisabi.com/lodges/bush-lodge/elefun-centre",
-   "evidence": "EleFun runs separate activities for various age groups at no additional fee to you.",
-   "note": "Same page: \"EleFun Centre for children ages 4 to 12\"; \"Managed by trained childminders\"; \"arts, crafts and games. Bush walks, bush talks, animal identification and child-friendly game drives\"."
-  },
-  {
-   "id": "family-south-africa:9efe8cc5bd1c",
-   "slug": "family-south-africa",
-   "path": "sections[2].paragraphs[2]",
-   "sentence": "Sabi Sabi's other lodges take children only when a family books the whole lodge.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.sabisabi.com/rates",
-   "evidence": "should a family group choose to reserve exclusive use of any of our other lodges, the little ones are more than welcome too.",
-   "note": "Children's policy PDF: \"Selati Camp, Little Bush Camp and Earth Lodge: Providing there is exclusivity of either lodge with family and/or friend's children may be allowed\"."
+   "source": "https://www.sabisabi.com/rates#bush-lodge",
+   "evidence": "Bush Lodge Luxury Suite R29,600 per person sharing per night",
+   "note": "Fix round 2026-12-08: copied from where-to-stay-south-africa (Sabi Sabi rates page read there 2026-12-01: 1 March 2026 to 28 February 2027; rates include game drives, meals and beverages). Not re-read today."
   },
   {
    "id": "family-south-africa:6fb86bc8b870",
@@ -1509,59 +1520,48 @@
    "note": "Infant = \"a person below the age of three years\" (same page)."
   },
   {
-   "id": "family-south-africa:1709d40ee4c4",
+   "id": "family-south-africa:0567da46a050",
    "slug": "family-south-africa",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "Book seats with the hire car: Pace Car Rental, whose rates our transport guide uses, rents ISOFIX child seats and charges the replacement cost if one is lost or damaged.",
+   "sentence": "Reserve seats when you book the car: Pace Car Rental, whose rates our transport guide uses, rents ISOFIX baby seats for children up to 13 kg and booster seats for a once-off fee of ZAR 480, collected with the car.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.pacecarrental.co.za/terms-and-conditions/",
-   "evidence": "5.6 Loss or damage to the ISOFIX child seat will incur a charge equal to the replacement cost of such a seat at the time of return.",
-   "note": ""
+   "source": "https://www.pacecarrental.co.za/child-seat/",
+   "evidence": "For a small once-off fee of R480, you can make a big difference to your loved ones’ safety, no matter if it’s a short or long term car rental",
+   "note": "Same page: \"designed for children weighing between 0kg and 13kg\"; \"Step 1: Book your vehicle and select the Baby Seat option\"; \"Collect your baby seat or booster seat when you collect your rental vehicle\". The page does not say whether R480 is per seat; the budget counts it per seat."
   },
   {
-   "id": "family-south-africa:e7a9a3a578de",
+   "id": "family-south-africa:2f01f94428d1",
    "slug": "family-south-africa",
    "path": "sections[3].paragraphs[0]",
-   "sentence": "The law stops at age three; for older children, reserve a booster seat or bring your own.",
-   "kind": "rule",
+   "sentence": "The law stops at age three, but a booster suits older children too; you may also bring your own seats.",
+   "kind": "date",
    "verdict": "ok",
    "source": "https://www.gov.za/news/media-statements/free-state-police-roads-and-transport-child-restraint-regulations-14-may-2015",
    "evidence": "An infant is a person below the age of three years.",
    "note": "Booster advice is the guide's own."
   },
   {
-   "id": "family-south-africa:03f80b17e9f7",
+   "id": "family-south-africa:1e5e467fa633",
    "slug": "family-south-africa",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "From Sea Point to Knysna is about 490 km, a full day at the wheel, and from O.R.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.openstreetmap.org/directions",
-   "evidence": "Sea Point to Knysna: 493 km",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt)."
+   "sentence": "Distances set the family's pace, so fly between regions and keep each day's drive under about five hours.",
+   "kind": "time",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Editorial planning rule (brief: no day with children over about five hours at the wheel)."
   },
   {
-   "id": "family-south-africa:45cf22efae62",
+   "id": "family-south-africa:ba9ee39195f7",
    "slug": "family-south-africa",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "Tambo to Hazyview, outside Kruger, about 385 km.",
-   "kind": "number",
+   "sentence": "South African Airways, LIFT and FlySafair fly between Johannesburg and Cape Town, about 2 hours 15 minutes in the air; LIFT books children under 2 as infants on a parent's lap, so add them when you buy the tickets.",
+   "kind": "time",
    "verdict": "ok",
-   "source": "https://www.openstreetmap.org/directions",
-   "evidence": "O.R. Tambo airport to Hazyview: 387 km",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt)."
-  },
-  {
-   "id": "family-south-africa:ab7c74726341",
-   "slug": "family-south-africa",
-   "path": "sections[3].paragraphs[1]",
-   "sentence": "Fly between regions instead of driving them: LIFT flies daily between Johannesburg and Cape Town.",
-   "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.lift.co.za/",
-   "evidence": "LIFT | Daily flights between Johannesburg – Cape Town – Durban",
-   "note": ""
+   "source": "https://www.airpaz.com/en/flight/code/FA-512",
+   "evidence": "connecting Johannesburg - Cape Town with an average flight time of 2h 15m",
+   "note": "Fix round 2026-12-08: flight-schedule site (WebFetch 2026-12-08); carriers from transport-south-africa (SAA sells JNB-CPT; LIFT daily; FlySafair FA512 JNB-CPT). LIFT booking form lists \"Infants on lap\" (lift.co.za, saved .work/fixround/pages/p9.txt). No infant fee published on a readable airline page."
   },
   {
    "id": "family-south-africa:e3b6b4ef5fd7",
@@ -1575,10 +1575,21 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:9520dcebeb91",
+   "id": "family-south-africa:4f98150335c5",
+   "slug": "family-south-africa",
+   "path": "sections[3].paragraphs[2]",
+   "sentence": "Supermarkets in the cities and larger towns sell nappies, formula and baby food, so pack only for the drives and the reserves.",
+   "kind": "rule",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: editorial advice (supermarkets in towns stock baby supplies), no price or rule."
+  },
+  {
+   "id": "family-south-africa:01be55ed0307",
    "slug": "family-south-africa",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Book for the whole party and give every child's age: a room's permitted occupancy decides what you can book, not the number of beds.",
+   "sentence": "Give every child's age when you book: a room's permitted occupancy decides what you can book, not the number of beds.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
@@ -1586,21 +1597,21 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:1b141667bed9",
+   "id": "family-south-africa:0bbdb7b96ffc",
    "slug": "family-south-africa",
    "path": "sections[4].paragraphs[0]",
-   "sentence": "Leeuwenzee Guest House, at the foot of Lion's Head, has a Family Studio for up to four guests, two of them adults at most, with a queen bed, space for an extra bed, a kitchen with a stove, microwave and fridge, and a balcony or garden with a braai, at ZAR 2,390 a night for two on 13 December 2026, a school-holiday rate.",
-   "kind": "date",
+   "sentence": "Leeuwenzee Guest House, at the foot of Lion's Head, has a Family Studio for up to four guests, two of them adults at most, with a queen bed, space for an extra bed, a kitchen and a balcony or garden with a braai, at ZAR 2,390 a night for two on 13 December 2026, a school-holiday rate; the children's charge is added when you book.",
+   "kind": "price",
    "verdict": "ok",
    "source": "https://www.sa-venues.com/visit/leeuwenzeegh/rates.php",
    "evidence": "Rates shown are based on two (2) persons sharing the room/unit per night.",
-   "note": "Same page: Family Studio \"Sleeps: 4 guests (max 2 adults)\", \"queen-size bed ... room for a an additional bed ... The kitchen has a stove, microwave and a fridge ... balcony or a terrace and garden with braai facilities\"; R2,390 shown for Sun 13 Dec (date grid read 2026-12-08). Lion's Head: SA-Venues main page (where-to-stay-south-africa)."
+   "note": "Fix round 2026-12-08: same page: \"Unit Rate: R2390\", \"Child Policy: Rates calculated upon room selection\", \"Sleeps: 4 guests (max 2 adults)\"."
   },
   {
-   "id": "family-south-africa:6c47ca24092e",
+   "id": "family-south-africa:b08b952ffe02",
    "slug": "family-south-africa",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Hippo Hollow Country Estate, beside the Sabie River on the edge of town, has 15 thatched River Chalets for two adults and two children, each with a loft room of two single beds and a deck over the river, and no television or Wi-Fi.",
+   "sentence": "Hippo Hollow Country Estate, beside the Sabie River on the edge of town, has 15 thatched River Chalets for two adults and two children, each with a loft of two single beds and a deck over the river.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.hippohollow.co.za/accommodation",
@@ -1608,21 +1619,10 @@
    "note": "Same page: \"Each has a loft room with two single beds, and a private deck with river views\". Resolves the writer's open point (SA-Venues occupancy lines conflicted)."
   },
   {
-   "id": "family-south-africa:35789349833d",
-   "slug": "family-south-africa",
-   "path": "sections[4].paragraphs[1]",
-   "sentence": "Inside the reserves, Sabi Sabi Bush Lodge is the family lodge described above.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": ""
-  },
-  {
-   "id": "family-south-africa:c2510ff0b84d",
+   "id": "family-south-africa:f5fe64d65c90",
    "slug": "family-south-africa",
    "path": "sections[5].paragraphs[0]",
-   "sentence": "**Boulders Beach**, near Simon's Town about 46 km from Sea Point, is a string of sheltered inlets between granite boulders where a colony of African penguins has nested since 1983, when a single pair was seen on Foxy Beach.",
+   "sentence": "**Boulders Beach**, near Simon's Town about 46 km from Sea Point, is a string of sheltered inlets between granite boulders where a colony of African penguins has nested since 1983.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.southafrica.net/gl/en/travel/article/visit-the-boulders-beach-penguins",
@@ -1630,21 +1630,10 @@
    "note": "46 km: OSRM recomputed 45 km (osrm-family.txt)."
   },
   {
-   "id": "family-south-africa:eda5dfdd719d",
+   "id": "family-south-africa:e612bafa24c7",
    "slug": "family-south-africa",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "Children press up to the glass of the shark exhibit, meet two penguin species in the new Penguin Exhibit and watch giant kelp sway in the open-air Kelp Forest Exhibit; only a handful of aquariums in the world display a living kelp forest.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://www.aquarium.co.za/animals/kelp-forest",
-   "evidence": "Living kelp forests are currently only displayed in a handful of aquariums in the world.",
-   "note": "Same page: \"The exhibit is open to the sky\". Home page: \"Get closer to two extraordinary penguin species ... at our new Penguin Exhibit\"; \"Save Our Seas Foundation Shark Exhibit\"."
-  },
-  {
-   "id": "family-south-africa:9c63710a270b",
-   "slug": "family-south-africa",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "It opens every day from 09:30 to 18:00 on weekdays and from 09:00 at weekends, on public holidays and in school holidays, with nappy-changing rooms on site; children under 14 must come with an adult.",
+   "sentence": "It opens daily from 09:30 to 18:00, from 09:00 at weekends and in school holidays, with nappy-changing rooms; children under 14 must come with an adult.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://www.aquarium.co.za/visit-us/plan-your-trip",
@@ -1652,10 +1641,10 @@
    "note": "Same page: \"nappy changing facilities are on-site\"; \"Children under 14 must be accompanied by an adult\"."
   },
   {
-   "id": "family-south-africa:f92c5a768983",
+   "id": "family-south-africa:c0a1c5586782",
    "slug": "family-south-africa",
    "path": "sections[5].paragraphs[1]",
-   "sentence": "A day ticket bought online can be used within 90 days, which suits a windy day you cannot plan.",
+   "sentence": "An online day ticket is valid for 90 days, so keep it for a windy day.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://shop.aquarium.co.za/day-tickets-and-memberships",
@@ -1663,10 +1652,10 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:91fa27270554",
+   "id": "family-south-africa:985a64c05a96",
    "slug": "family-south-africa",
    "path": "sections[5].paragraphs[2]",
-   "sentence": "At **Kirstenbosch**, 13 km from the city centre, the Boomslang canopy walkway winds for 130 m through the trees and up to 12 m above the ground, and the lawns below the mountain take a picnic.",
+   "sentence": "At **Kirstenbosch**, 13 km from the city centre, the Boomslang canopy walkway winds for 130 m through the trees and up to 12 m above the ground.",
    "kind": "number",
    "verdict": "ok",
    "source": "https://www.sanbi.org/gardens/kirstenboch/tours/tree-canopy-walkway/",
@@ -1685,21 +1674,10 @@
    "note": "Aquarium (R280/R130/under 4 free, shop page), cableway (WebFetch 2026-12-08, saved pages/fam-30.txt: online adult R475, child 4-17 R230) and Kirstenbosch (SANBI: R270 outside Africa and SADC, R40 6-17, under 6 free) rows verified; family totals recomputed (820, 840, 1,410, 620). The Boulders row (about R282/R138, 2-11) rests on the Rio Times press report because sanparks.org returns 403."
   },
   {
-   "id": "family-south-africa:f63c50dd79db",
-   "slug": "family-south-africa",
-   "path": "sections[5].paragraphs[4]",
-   "sentence": "Children aged 14 to 17 pay ZAR 210 at the aquarium, and the cableway's ticket office charges ZAR 530 per adult and ZAR 270 per child, so buy those tickets online.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://shop.aquarium.co.za/day-tickets-and-memberships",
-   "evidence": "Day Ticket - Child 14-17 years R210.00",
-   "note": "Cableway office prices: WebFetch of tablemountain.net ticket prices 2026-12-08 (saved pages/fam-30.txt): \"Ticket Office adult R530; Ticket Office child (4-17 years) R270\"."
-  },
-  {
-   "id": "family-south-africa:2ca2184c43a1",
+   "id": "family-south-africa:9579fb9ac0bf",
    "slug": "family-south-africa",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "Strong currents drown people on South African beaches every year: swim only between the red and yellow flags on lifeguarded beaches.",
+   "sentence": "Strong currents drown people every year: swim only between the red and yellow flags on lifeguarded beaches.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.gov.uk/foreign-travel-advice/south-africa/safety-and-security",
@@ -1707,43 +1685,43 @@
    "note": "Same page: \"only swim between the red and yellow flags\"."
   },
   {
-   "id": "family-south-africa:9a4a1ff0df34",
+   "id": "family-south-africa:03081beaa09d",
    "slug": "family-south-africa",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "In Durban, **uShaka Marine World** has Sea World, an aquarium with galleries through old shipwrecks and daily dolphin and seal shows, beside the Wet 'n Wild slides.",
+   "sentence": "For families adding Durban or the Drakensberg, **uShaka Marine World** in Durban has Sea World, an aquarium in old shipwrecks with daily dolphin and seal shows.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://ushakamarine.com/seaworld/",
    "evidence": "with underground viewing galleries, extending 500 meters through a series of four superbly designed old ship wrecks",
-   "note": "Same page: dolphin shows \"each day\", seal shows \"daily\"."
+   "note": "Same page: dolphin shows \"each day\", seal shows \"daily\". Fix round 2026-12-08: \"for families adding Durban or the Drakensberg\" is editorial."
   },
   {
-   "id": "family-south-africa:95168df92cce",
+   "id": "family-south-africa:bd1c14986967",
    "slug": "family-south-africa",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "Sea World costs ZAR 267 for adults and ZAR 216 for children, opens daily from 09:00 to 17:00, and under-3s go free; the combo ticket for both is ZAR 399 and ZAR 324.",
+   "sentence": "Sea World costs ZAR 267 for adults and ZAR 216 for children from age 3 (uShaka sets no upper age for its kids' rate; under-3s go free) and opens daily from 09:00 to 17:00.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://ushakamarine.com/ratesandtimes/",
-   "evidence": "SEA WORLD Entry into Sea World. The largest aquarium in the Southern Hemisphere and watch live shows! ADULTS: R 267 KIDS / SENIORS: R 216 Toddlers (Under 3): Free Daily: 09:00 - 17:00",
-   "note": "Combo: \"SEA WORLD & WET N' WILD COMBO TICKET ... ADULTS: R399 - KIDS /SENIORS: R324\"."
+   "evidence": "KIDS / SENIORS: R 216",
+   "note": "Fix round 2026-12-08: same page \"ADULTS: R 267\", \"Toddlers (Under 3): Free\"; the page gives no upper age for KIDS."
   },
   {
-   "id": "family-south-africa:e96abe1c80b2",
+   "id": "family-south-africa:2597bf811eab",
    "slug": "family-south-africa",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "Wet 'n Wild closes on Mondays and Tuesdays outside the peak season, and tickets are sold only at the office on site.",
-   "kind": "date",
+   "sentence": "Tickets are sold only at the office on site.",
+   "kind": "rule",
    "verdict": "ok",
    "source": "https://ushakamarine.com/ratesandtimes/",
    "evidence": "*Wet n' Wild is closed on Mondays and Tuesdays during off-peak season",
    "note": "Same page: \"Ticket purchases are only available at the uShaka Ticketing Office\"."
   },
   {
-   "id": "family-south-africa:c9803e23a111",
+   "id": "family-south-africa:9cf9e7c1b2b3",
    "slug": "family-south-africa",
    "path": "sections[6].paragraphs[2]",
-   "sentence": "The sun burns fast on the beach and in the mountains, even on cool or cloudy days: use sunscreen of SPF 30 or more, hats and shade, and keep children out of the midday sun between 11:00 and 15:00.",
+   "sentence": "The sun burns even on cloudy days: use sunscreen of SPF 30 or more, hats and shade, and keep children out of the midday sun between 11:00 and 15:00.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/factsheet/23/sun-protection",
@@ -1784,70 +1762,103 @@
    "note": ""
   },
   {
-   "id": "family-south-africa:9073889aa427",
+   "id": "family-south-africa:75bfdd919ed4",
    "slug": "family-south-africa",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "Tambo on day 1 and drive about 193 km to Pilanesberg for three nights of game drives without malaria tablets.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://www.openstreetmap.org/directions",
-   "evidence": "O.R. Tambo airport to Pilanesberg Manyane gate: 196 km (writer 193 km)",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt). Writer's Nominatim start point gives 193; \"about\" kept."
-  },
-  {
-   "id": "family-south-africa:a26c1545d91b",
-   "slug": "family-south-africa",
-   "path": "sections[7].paragraphs[1]",
-   "sentence": "On day 4, drive back to the airport and fly to Cape Town for five nights in Sea Point, as in the week above.",
+   "sentence": "Tambo on day 1 and drive to Pilanesberg for three nights of game drives without malaria tablets.",
    "kind": "number",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Itinerary day; distance and time are in section 2 (ok)."
   },
   {
-   "id": "family-south-africa:5a71010377ff",
+   "id": "family-south-africa:cb1a5d5d8e44",
    "slug": "family-south-africa",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "On day 9, drive the N2 about 490 km to Knysna for four nights: the Gap Circuit at Robberg Nature Reserve near Plettenberg Bay is a 2.1 km loop of about 30 minutes, and Monkeyland, a sanctuary of free-roaming primates in Plettenberg Bay, charges children aged 3 to 12 half price.",
-   "kind": "price",
+   "sentence": "On day 4, drive back to the airport, return the car and fly to Cape Town for five nights in Sea Point, as in the week above.",
+   "kind": "number",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Itinerary day."
+  },
+  {
+   "id": "family-south-africa:8092fce8f411",
+   "slug": "family-south-africa",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "On day 9, drive about 123 km, some 1 hour 45 minutes, to Hermanus for one night, and on day 10 the 413 km to Knysna, about five hours, for four nights.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.openstreetmap.org/directions",
+   "evidence": "Hermanus-Knysna 412.7 km (5 h 01)",
+   "note": "Fix round 2026-12-08: south-africa-14-days OSRM source; Sea Point-Hermanus OSRM 2026-12-08: 123 km, 1 h 42 min (added to the OSM source)."
+  },
+  {
+   "id": "family-south-africa:cbe4c709ac87",
+   "slug": "family-south-africa",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "From Knysna, walk Robberg's Gap Circuit near Plettenberg Bay, a 2.1 km loop of about 30 minutes.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://www.capenature.co.za/reserves/robberg-nature-reserve/",
    "evidence": "Gap Circuit Trail distance: 2.1km",
    "note": "Same page \"Estimated time: 30 minutes\"; Robberg \"8km south of Plettenberg Bay\". Monkeyland own page: \"Children (aged 3 to 12): pay half price\"; free roaming. Knysna 493 km (OSRM)."
   },
   {
-   "id": "family-south-africa:86b8fac634c5",
+   "id": "family-south-africa:8e7c27300e3a",
    "slug": "family-south-africa",
    "path": "sections[7].paragraphs[1]",
-   "sentence": "On day 13, drive about 413 km back west to Hermanus for one night, and on day 14 drive the 103 km to Cape Town airport for the flight home.",
-   "kind": "number",
+   "sentence": "At Monkeyland in Plettenberg Bay, safari guides lead walks of 45 minutes to an hour through a forest where more than 550 primates of nine species roam free; a ticket costs ZAR 440 for adults and ZAR 220 for children aged 3 to 12 in 2026.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.monkeyland.co.za/page/our-rates",
+   "evidence": "tours are conducted by our safari guides, and are 45minutes to an hour",
+   "note": "Same page: \"R 440.00 (adult)\", \"R 220.00 (child 3/12years)\" for 1 Jan-31 Dec 2026; home page \"over 550 primates which are spread across 9 species\", \"free roaming\"."
+  },
+  {
+   "id": "family-south-africa:3d9064e99520",
+   "slug": "family-south-africa",
+   "path": "sections[7].paragraphs[1]",
+   "sentence": "On day 14, drive the 71 km to George Airport, about 1 hour 10 minutes, return the car there on a one-way hire and fly to Johannesburg or Cape Town for the flight home.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://www.openstreetmap.org/directions",
-   "evidence": "Knysna to Hermanus: 413 km",
-   "note": "OSRM route on OSM data recomputed by the precheck 2026-12-08 (.work/precheck/south-africa/pages/osrm-family.txt). Hermanus to Cape Town International 103 km."
+   "evidence": "George Airport-Knysna about 1 h 10",
+   "note": "Fix round 2026-12-08: garden-route OSRM source (71 km); Pace one-way hires include George (transport-south-africa source)."
   },
   {
-   "id": "family-south-africa:c383dc534778",
+   "id": "family-south-africa:b0e5c39cc29f",
    "slug": "family-south-africa",
    "path": "sections[7].paragraphs[2]",
-   "sentence": "With children of six or more and a trip between June and August, replace the Pilanesberg nights with three in Hazyview near Kruger; at about 385 km from O.R.",
+   "sentence": "With children of six or more and a trip between June and August, replace the Pilanesberg nights with three in Hazyview near Kruger: about 385 km from O.R.",
    "kind": "date",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.openstreetmap.org/directions",
+   "evidence": "O.R. Tambo-Hazyview about 385 km (OSRM 384-387 km by start point), about 4 h 40 min driving time",
+   "note": "transport-south-africa OSRM source."
   },
   {
-   "id": "family-south-africa:677778da3907",
+   "id": "family-south-africa:35a37d12961b",
    "slug": "family-south-africa",
    "path": "sections[7].paragraphs[2]",
-   "sentence": "Tambo, the drive fills most of days 1 and 4, as our Kruger guide explains.",
+   "sentence": "Tambo, some 4 hours 40 minutes at the wheel (see our Kruger guide).",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.openstreetmap.org/directions",
+   "evidence": "O.R. Tambo-Hazyview about 385 km (OSRM 384-387 km by start point), about 4 h 40 min driving time",
+   "note": "transport-south-africa OSRM source."
+  },
+  {
+   "id": "family-south-africa:a3604d06ff03",
+   "slug": "family-south-africa",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "On day 4, drive the 45 km to Kruger Mpumalanga International Airport, outside Mbombela, and fly to Cape Town from there.",
    "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": ""
+   "verdict": "ok",
+   "source": "https://www.kmiairport.co.za/where-can-i-fly/",
+   "evidence": "destinations you can travel to from KMI Airport Cape Town",
+   "note": "Fix round 2026-12-08: KMI destinations list Cape Town (page saved .work/fixround/pages/p12.txt); Hazyview-KMI 45 km by OSRM 2026-12-08."
   },
   {
    "id": "family-south-africa:ec47d4ec4b20",
@@ -1859,6 +1870,72 @@
    "source": "https://www.education.gov.za/portals/0/documents/publications/2025/Published%202027%20School%20Calendar.pdf",
    "evidence": "1 (11)13 January – 19 March ... 2 06 April – 25 June ... 3 20 July – 22 September ... 4 05 October – 08(10) December",
    "note": "Holidays are the gaps between the 2027 terms; learners return 13 January (teachers 11). Same wording as best-time-south-africa. pdftotext saved in pages/fam-42.txt."
+  },
+  {
+   "id": "family-south-africa:f71948cf85a2",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "A week in Cape Town for two adults and two children aged 8 and 10 comes to about **ZAR 39,800** in mid-December, before flights and the children's charge for the room.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: derived total of the budget table; arithmetic in review.notes."
+  },
+  {
+   "id": "family-south-africa:d8acd7a5f5d7",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[1]",
+   "sentence": "| For four, mid-December 2026 (ZAR) | |\n|---|---:|\n| Leeuwenzee Family Studio, six nights at ZAR 2,390 | 14,340 |\n| Meals out: lunch at ZAR 165 and dinner at ZAR 320 a person, six days, four people | 11,640 |\n| Pace Group D automatic, seven days at ZAR 665 | 4,655 |\n| Two booster seats at ZAR 480 | 960 |\n| Fuel for about 420 km, and the Chapman's Peak toll | 719 |\n| The four Cape Town sights in the table above, and Stony Point | 3,840 |\n| 10% for tips, parking and ice creams | 3,615 |\n| **Total** | **about 39,800** |",
+   "kind": "date",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: derived table: room ZAR 2,390 (SA-Venues, ok above), meals 165+320 (south-africa-trip-cost, Our Local and Tannin), Pace ZAR 665 (transport-south-africa source), seats ZAR 480 (Pace, ok above), fuel ZAR 25.85 (DMPR), sights (table, ok/unverifiable above) and Stony Point (CapeNature). Arithmetic in review.notes."
+  },
+  {
+   "id": "family-south-africa:dc2a887cdb02",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[2]",
+   "sentence": "Fuel is 6 litres per 100 km at ZAR 25.85 a litre.",
+   "kind": "time",
+   "verdict": "unverifiable",
+   "source": "https://www.gov.za/news/media-statements/minister-gwede-mantashe-announces-adjustment-fuel-prices-effective-2-1",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: copied from transport-south-africa and south-africa-trip-cost (coastal 95 at ZAR 25.85 from 2 December 2026, derived there from the DMPR November price less 352 c/l); not re-read today. 6 l/100 km is the edition's assumption."
+  },
+  {
+   "id": "family-south-africa:5b58fb9036fc",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[2]",
+   "sentence": "From 11 January 2027 the same car costs ZAR 615 a day.",
+   "kind": "date",
+   "verdict": "unverifiable",
+   "source": "https://www.pacecarrental.co.za/rental-rates/cape-town-car-hire-rates/",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: copied from transport-south-africa (Pace Group D, ZAR 615 for 7+ days, 11 Jan-15 Apr 2027, read 2026-12-02); not re-read today."
+  },
+  {
+   "id": "family-south-africa:6e77e67cc8c9",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[3]",
+   "sentence": "The fortnight adds about ZAR 9,500 in Pilanesberg fees for three days (four people at about ZAR 748 and the car at ZAR 168 a day); the rooms there and on the coast, a second car, the flight to Cape Town and the one-way charge at George are quoted when you book.",
+   "kind": "price",
+   "verdict": "unverifiable",
+   "source": "https://www.pilanesbergnationalpark.org/travel/tariffs-gate-times/",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: derived: 3 x (4 x 748 + 168) = 9,480; rests on the booking agent tariff (unverifiable above)."
+  },
+  {
+   "id": "family-south-africa:0c8cb3fa1634",
+   "slug": "family-south-africa",
+   "path": "sections[8].paragraphs[3]",
+   "sentence": "Flights from Europe come on top: Virgin Atlantic's London–Cape Town economy returns cost about ZAR 25,300-37,500 a seat for early-December departures.",
+   "kind": "date",
+   "verdict": "unverifiable",
+   "source": "https://flights.virginatlantic.com/en/flights-from-london-to-cape-town",
+   "evidence": "",
+   "note": "Fix round 2026-12-08: copied from south-africa-trip-cost (GBP 1,117-1,658 for 2-9 December 2026 departures, ZAR 25,300-37,500 at ECB rates of 1 December 2026); not re-read today."
   },
   {
    "id": "family-south-africa:651c712379af",
@@ -1938,48 +2015,26 @@
    "note": "sanparks.org returns 403 (writer, 2026-12-08, also via WebFetch; not retried). Rests on a secondary page: Hello Marloth ('On SANParks drives, there are no children under 6 years') and places.co.za ('Children under 12 years are not allowed')."
   },
   {
-   "id": "family-south-africa:da31a088ac6d",
+   "id": "family-south-africa:fee184877937",
    "slug": "family-south-africa",
    "path": "faqs[3].a",
-   "sentence": "Yes, for children under three: since 1 May 2015 the driver must seat them in an appropriate child restraint, except in a minibus, midibus or bus operating for reward.",
+   "sentence": "About ZAR 39,800 for two adults and two children in mid-December: six nights in a Sea Point family studio, meals out, a hire car with two booster seats, the main sights and 10% for extras.",
    "kind": "date",
-   "verdict": "ok",
-   "source": "https://www.gov.za/news/media-statements/free-state-police-roads-and-transport-child-restraint-regulations-14-may-2015",
-   "evidence": "The driver of a motor vehicle operated on a public road shall ensure that an infant travelling in such a motor vehicle is seated on an appropriate child restraint. This provision shall not apply in the case of a minibus, midibus or bus operating for reward.” This amended regulation came into effect on 1 May 2015.",
-   "note": ""
-  },
-  {
-   "id": "family-south-africa:86bc61d9750d",
-   "slug": "family-south-africa",
-   "path": "faqs[3].a",
-   "sentence": "Book seats with the hire car.",
-   "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": ""
+   "note": "Fix round 2026-12-08: FAQ repeat of the derived budget total."
   },
   {
-   "id": "family-south-africa:4670b2d7cd76",
+   "id": "family-south-africa:c7873b894491",
    "slug": "family-south-africa",
-   "path": "faqs[4].a",
-   "sentence": "A day ticket costs ZAR 130 for a child aged 4 to 13, ZAR 210 for ages 14 to 17 and ZAR 280 for an adult; children under 4 go free.",
+   "path": "faqs[3].a",
+   "sentence": "Flights and the room's children's charge come on top.",
    "kind": "price",
-   "verdict": "ok",
-   "source": "https://shop.aquarium.co.za/day-tickets-and-memberships",
-   "evidence": "Day Ticket - Adult R280.00 Add to cart Day Ticket - Child 14-17 years R210.00 Add to cart Day Ticket - Child 4-13 years Must be accompanied by an adult ticket holder. R130.00",
-   "note": "Under 4: \"Day Ticket - Child under 4 ... R0\"."
-  },
-  {
-   "id": "family-south-africa:48afae9d1a1d",
-   "slug": "family-south-africa",
-   "path": "faqs[5].a",
-   "sentence": "Entry costs about ZAR 282 per international adult and ZAR 138 per child aged 2 to 11 (2026/27).",
-   "kind": "date",
-   "verdict": "unverifiable",
-   "source": "https://www.riotimesonline.com/kruger-cape-point-park-fees-1-november-2026/",
+   "verdict": "general",
+   "source": "",
    "evidence": "",
-   "note": "SANParks rate card not readable (403). Rio Times press report: 'Boulders penguin colony, Simon’s Town: adults R282 (US$17) ... children R138'; children aged 2 to 11. Written 'about' as in cape-town."
+   "note": "Editorial."
   }
  ],
  "resolved": [
