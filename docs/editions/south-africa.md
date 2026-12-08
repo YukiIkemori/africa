@@ -689,3 +689,24 @@ Stage: **public** (all 15 languages), with the five other countries' SIM guides 
   language over the six SIM guides): all 14 passed (0-4 rows, at most 1 serious); cs, hu, ro read through once more.
 - Rate line in the Rwanda sources keeps "1,478.695" in most languages (the checker refuses a grouped 3-digit decimal).
 - Open: health-and-safety-south-africa still says "Power cuts still happen" (FCDO now: much rarer, can still happen); Kruger signal near rest camps rests on no SANParks page (403); MTN, Cell C and Telkom prices load only by script, so the guide prices Vodacom only.
+
+## Day-trip guides (8 December 2026): day-trips-from-cape-town, day-trips-from-johannesburg, day-trips-from-durban
+
+Stage: **public** (all 15 languages), with the other countries' day-trip guides in one PR. Plan and stay picks:
+`docs/day-trips-plan.md`; Stay22 box from `site/stay-picks.json` (after 0), the same named hotels as the stay guides.
+
+- English: one writer per guide; one blind score by a separate worker (its finding list was the contract); fixes by the
+  reviewer in at most two rounds, with every price, time and fee rechecked on its official page (`review.notes`);
+  closed by checklist, no re-score.
+- Translation: 14 languages by Claude (Sonnet), one worker per language; full fidelity review of every string by
+  separate workers; cross-language sweep of the misread sentences ("by HH:MM" = at the latest, "off the road",
+  "battered hake", "the night of 7 June", "up to/within 24 hours", "a hotel transfer", species names and others);
+  150-row sample per language over the eight day-trip guides (seeds: de 5237, fr 5274, it 5311, es 5348, sv 5385,
+  nl 5422, da 5459, no 5496, fi 5533, pl 5570, pt 5607, cs 5644, hu 5681, ro 5718): all passed (0-3 rows, at most
+  1 serious); cs, hu and ro read through once more.
+- Checker quirks: "TZS 2,681.539" stays in English format; "25 December. In 2027" is written as "2027: ...".
+- Open (siblings, not edited here): cape-winelands says the Wine Tram has "six to nine" stops (seven to nine); pl
+  overlays use "uchatka karłowata" for Cape fur seal site-wide (a native check of the species name is worth doing).
+- PR 68 review (Codex, 8 December 2026): Durban guide moved to Ezemvelo's 2026/27 tariff (Hluhluwe-iMfolozi ZAR 360,
+  Monk's Cowl ZAR 180); Cape Town guide now says the Postberg roads are gravel, which Pace's cover excludes. Sibling to
+  update: the Drakensberg guide and any other guide still quoting Ezemvelo's 2025/26 fees.

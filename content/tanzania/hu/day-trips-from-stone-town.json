@@ -1,0 +1,402 @@
+{
+ "lang": "hu",
+ "source": "day-trips-from-stone-town",
+ "sourceModifiedAt": "2026-12-08",
+ "name": "Egynapos kirándulások Stone Townból",
+ "province": "Zanzibár",
+ "title": "Egynapos kirándulások Stone Townból: Prison Island, fűszerfarmok és Jozani",
+ "description": "Mely kirándulások férnek egy délelőttbe vagy napba Stone Townból: Changuu, fűszerfarm, Jozani, Safari Blue, Nakupenda és Mnemba, költségekkel két főre.",
+ "searchIntent": "eldönteni, melyik egynapos kirándulást válassza Stone Townból, Zanzibárról: Prison Island, egy fűszerfarm, a Jozani-erdő, Safari Blue, a Nakupenda homokpad vagy Mnemba, honnan indul mindegyik, mennyi ideig tart, mennyibe kerül egy nap két főre, és mely helyekhez kell egy éjszaka",
+ "intro": "Stone Town Zanzibár nyugati partjának felénél fekszik, így a sziget klasszikus kirándulásainak többsége a küszöbénél kezdődik. Changuu óriásteknősei és a Nakupenda homokpad egy hajóútra vannak a kikötőtől, a fűszerfarmok és Jozani vörös colobusmajmai rövid autóútra a szárazföld belsejében, a Safari Blue dhow-i pedig Fumbából, 25 km-re délre indulnak. Csak Mnemba zátonya, az északkeleti partnál, válik hosszú, utazással töltött nappá. Ez az útmutató rangsorolja a kirándulásokat, megadja mindegyik indulási pontját, hosszát és árát, összeadja egy nap költségét két főre, és megmondja, mely helyekhez jobb egy éjszaka.",
+ "answer": "Első látogatáskor szánjon egy stone towni délelőttöt **Changuura (Prison Island)**, egy közös fél napra hajóval a kikötőből **USD 40 személyenként**, plusz az USD 10 tengeri természetvédelmi díj, és egy egész napot a tengerre: a **Safari Blue** saját dhow-napja a Menai-öbölben **USD 85 felnőttenként** snorkelinggel, a homokpaddal és tengeri herkentyűs ebéddel, plusz az út Fumbába, autónként USD 45 irányonként egy fix díjas transzferszolgáltatóval. A harmadik napon egy fűszerfarm és a Jozani-erdő vörös colobusmajmai egy közös túrán kapcsolódnak össze, USD 50 személyenként. Mnemba rendelkezik a legjobb zátonnyal, de Stone Townból több mint tíz órás nap, irányonként 46 km úttal, ezért egy matemwei vagy nungwi éjszakából nézze meg. Shanganiban szálljon meg, és a szobát foglalja le elsőként: minden itteni túra a szállodájánál veszi fel, vagy a kikötőben kezdődik.",
+ "duration": "Changuu, egy fűszerfarm, Jozani és a várostól északra lévő romok: egyenként fél nap; Safari Blue, Nakupenda és Mnemba: egy egész nap; Nungwi, Matemwe, Paje és Pemba: legalább 1 éjszaka",
+ "base": "Stone Town: Shangani és az óváros; a Changuuba és Nakupendába induló hajók a kikötőből, a Safari Blue Fumbából, a Mnemba hajói pedig Matemwéből indulnak",
+ "season": "Egész évben; a hosszú esők, nagyjából március közepétől májusig, hozzák a legtöbb esős napot és a legtöbb törölt hajójáratot, a Kusi szél pedig júniustól októberig délkeletről fúj. A homokpados kirándulások az árapályt követik.",
+ "stayText": "Ezekhez a kirándulásokhoz Stone Townban aludjon: a túrák a következő helyeken lévő szállodákban veszik fel: {places}, a Changuuba és Nakupendába induló hajók pedig a kikötőből indulnak, néhány percnyi sétára. Mnemba és a strandok esetében a tengerparti éjszaka jobb, mint egy nap az úton.",
+ "keywords": [
+  "egynapos kirándulások Stone Townból",
+  "Prison Island túra Zanzibár",
+  "Zanzibár fűszertúra és Jozani-erdő",
+  "Safari Blue Zanzibár",
+  "Mnemba egynapos kirándulás Stone Townból",
+  "Nakupenda homokpad"
+ ],
+ "sections": [
+  {
+   "title": "A sorrend egy első utazáshoz, és hol aludjon",
+   "paragraphs": [
+    "Így rangsorolja őket. A **Changuu**, közismertebb nevén Prison Island, a legkönnyebb: egy hajó a Stone Town-i kikötőből, óriásteknősök, a régi börtön és egy fürdés, és ebédre már visszaér. A **Safari Blue** az a tengeri egész nap, amely a legtöbb első látogatáshoz illik, az eredeti dhow-nap a Menai-öbölben, mindennel az árban, amint a fumbai hajókhoz ér. Egy **fűszerfarm a Jozani-erdővel** kitölti a harmadik napot a sziget belsejében. A **Nakupenda**, egy homokpad a várostól, amelyet az apály szabaddá tesz, az a tengeri nap, amelyhez egyáltalán nem kell út, a **Mnemba**, a sziget legismertebb zátonya, pedig a hosszú. Két szabad nappal vegye Changuut az egyik délelőttjén, délutánra az óvárossal, és a Safari Blue-t a másikon; három nappal adja hozzá a fűszerfarmot és Jozanit.",
+    "Mindegyik kirándulás más helyről indul, de az alábbi túrák vagy egy stone towni szállodából veszik fel, vagy a kikötőben találkoznak Önnel, kivéve a Safari Blue-t, ahová az autót kell hozzáadni Fumbába:",
+    "| Kirándulás | Innen indul | Odajutás | A nap hossza | Ár személyenként |\n| --- | --- | --- | --- | --- |\n| Changuu (Prison Island) | Stone Town kikötője | 25-30 perc hajóval | 09:00-12:30 | USD 40 közös, plusz az USD 10 tengeri díj |\n| Fűszerfarm | A szállodája | Körülbelül 15 km a szárazföld belsejébe, Kizimbaniba | 09:00-13:00 | USD 25 közös |\n| Jozani-erdő és egy fűszerfarm | A szállodája | 37 km a Jozani-kapuig | 5-6 óra | USD 50 közös |\n| Safari Blue, Menai-öböl | Fumba | 25 km közúton, 35-50 perc, majd a dhow | Egy egész nap a tengeren | USD 85, plusz az autó Fumbába |\n| Nakupenda homokpad | Stone Town kikötője | 20-30 perc hajóval | 09:00-15:30, vagy az apály szerint | USD 70 közös, plusz az USD 10 tengeri díj |\n| Mnemba-zátony | A szállodája, majd Matemwe | 46 km közúton, majd a hajó | 08:00-tól körülbelül 18:00-18:30-ig | USD 75 közös, plusz az USD 25 Mnemba-díj |",
+    "Mindegyikhez Stone Townban aludjon. A **Shangani**, a Régi Erődtől nyugatra fekvő tengerparti negyed, néhány percnyi gyalogútra van a kikötőtől és a Forodhani-kert esti ételstandjaitól. A Shangani tengerparton álló **Tembo House Hotel** az ár-érték választás, a **Zanzibar Palace Hotel** kilenc szobával rendelkezik egy kereskedőház épületében Kiponda negyedben, a régi központban, a **Zanzibar Serena Hotel** pedig a tengerparton áll a Kelele Square-en. A [zanzibári szálláshely-útmutatónk](tanzania/where-to-stay-zanzibar) megadja a díjaikat, és összehasonlítja a tengerparti területeket."
+   ]
+  },
+  {
+   "title": "Changuu (Prison Island) és a Nakupenda homokpad: hajóval a kikötőből",
+   "paragraphs": [
+    "Changuu rövid hajóútra fekszik Stone Towntól. Az 1860-as években Majid szultán arab rabszolgatartóknak adta, akik lázadó rabszolgák börtönének használták; később egy brit konzul új börtönt tervezett ott, amely soha nem fogadta a szánt rabokat, és a sziget helyette a Brit Kelet-Afrika karanténállomása lett. Ma szálloda van rajta medencével, egy étterem a régi börtönben és egy kis múzeum, de a vonzerő az aldabrai óriásteknősök kolóniája, amelyeket eredetileg ajándékként hoztak a Seychelle-szigetekről.",
+    "A GoZanzibar Transfers közös fél napos programja 09:00-kor találkozik a Stone Town-i kikötőben, körülbelül 10:00-kor ér a szigetre a teknősök, a börtönrom és egy fürdés kedvéért, és 12:30-ra visszaér, USD 40-ért személyenként a hajóval, a sziget belépődíjaival, snorkelfelszereléssel és vezetővel. A Rama Zanzibar fél napja két vagy három főnek fejenként USD 70, a szállodai felvétellel és minden állami díjjal, az Easy Travel privát fél napja pedig személyenként USD 85 két utazónak (egy főnek USD 95, négy vagy több főnek fejenként USD 65), szállodai felvétellel, az oda-vissza hajóval és a sziget belépődíjával; az átkelés a tengertől függően 25-30 perc. A GoZanzibar a Changuut és a vezetett óvárosi sétát is összekapcsolja egy 6-7 órás egész napban, ebéddel, USD 60-ért személyenként. A Changuu, a Bawe és a Chumbe vizei egy tengeri védett területet alkotnak, amelynek díja a Kelet-Afrikán kívüli látogatóknak felnőttenként USD 10 naponta és USD 5 az 5 és 15 év közötti gyermekeknek; a Rama ára tartalmazza, a GoZanzibar listája viszont csak a belépődíjakat nevezi meg, ezért számolja hozzá a tengeri díjat az USD 40-hez.",
+    "A Nakupenda egy fehér homokcsík 5-7 km-re Stone Towntól, ugyanabban a vízben, mint Changuu, amely apálykor kiemelkedik a tengerből, dagálykor pedig eltűnik; nincs rajta fa vagy épület, ezért a hajó személyzete hozza az árnyékot és az ebédet. A GoZanzibar közös egésznapos programja 09:00-kor száll hajóra a Stone Town-i kikötőben, megáll snorkelezni egy korallzátonynál, árnyékot állít a homokon, és grillezett tengeri herkentyűs ebédet szolgál fel ott, és 15:30-ra visszaér, USD 70-ért személyenként a hajóval, snorkelfelszereléssel, ebéddel és italokkal; ugyanez az USD 10 tengeri díj ráadásként érvényes. A Rama Zanzibar napja két vagy három főnek fejenként USD 95, a szállodai felvétellel és minden állami díjjal, az indulása pedig minden nap az apállyal együtt tolódik. Ez az a tengeri nap, amelyhez egyáltalán nem kell autózni: Shanganiból gyalog megy a hajóhoz."
+   ]
+  },
+  {
+   "title": "Egy fűszerfarm és a Jozani-erdő: egy nap a sziget belsejében",
+   "paragraphs": [
+    "Zanzibárt Fűszer-szigetként ismerik. A szegfűszegültetvények a 19. század elején terjedtek el Zanzibáron és Pembán, rabszolgasorba taszított emberek munkájával, és a Kizimbani körüli farmokon ma is termesztenek szegfűszeget, fahéjat, vaníliát, szerecsendiót, kardamomot és gyömbért a gyümölcsfák között. Egy fűszertúrán a vezető leveleket, kérget és magtokokat vág le és adogat körbe, elmagyarázza, hogyan termesztik és használják az egyes fűszereket, és megkóstoltat szezonális gyümölcsöt; a GoZanzibar túrája zanzibári főzés bemutatójával és fűszervásárlásra szánt idővel egészül ki.",
+    "A Jozani Chwaka Bay Nemzeti Park a sziget talajvízerdejét védi, amely a zanzibári vörös colobus erődje, egy olyan majomé, amely csak Zanzibáron él; a Wildlife Conservation Society első teljes felmérése 5862 egyedre becsülte a számukat a szigeten. A vezetett séta a colobuscsapatokat keresi, egy erdei ösvényt követ, és a mangrove-on átvezető pallósoron ér véget.",
+    "A GoZanzibar közös fűszertúrája 09:00-kor veszi fel, és 13:00-ra visszaér, USD 25-ért személyenként a szállítással, a vezetővel, a gyümölcskóstolóval és a fűszermintákkal. Jozani-túrája, amely a szállodától számítva 3-4 óra, a szállítással, a park belépődíjával és a vezetett sétával, USD 35 személyenként, kombinált Jozani és fűszeres, 5-6 órás napja pedig USD 50 személyenként a szállítással, belépődíjakkal, vezetővel és gyümölcskóstolóval. Az Easy Travellel privátban foglalva a Kizimbani Spice Farm fél napja, amely Stone Towntól körülbelül 15 km-re van, USD 65 személyenként két utazónak, a Jozani fél nap pedig USD 85 személyenként két főnek. A jozani falunál lévő parkkapu Stone Towntól 37 km-re van a Paje felé vezető úton, ezért ha a délkeleti partra tart tovább, útközben álljon meg ott; a [zanzibári strandok útmutatónk](tanzania/zanzibar-beaches) ezt a partot mutatja be."
+   ]
+  },
+  {
+   "title": "Safari Blue a Menai-öbölben: az egész napos tengeri program",
+   "paragraphs": [
+    "A Menai Bay Conservation Area a sziget délnyugati oldalán lévő tengert fedi, ahol zöld tengeri teknősök és karett-teknősök raknak fészket a strandokon. A Safari Blue napja egy hagyományos fa dhow-t vezet ki Fumbából, vezetett snorkelinggel, delfinleséssel, megállóval egy púderszerű homokpadon és szuahéli tengeri herkentyűs ebéddel a Kwale-szigeten: homár, kétféle grillezett hal és kalmár a svédasztalról, az ott lévő homokbár koktéljaival, ha kér.",
+    "Magánál a Safari Blue-nál foglalja a napot, mert más cégek is használják a nevét. USD 85 felnőttenként és USD 45 a 6 és 14 év közötti gyermekenként (a hat év alattiak ingyen), és mindent tartalmaz, kivéve a Fumbába és onnan vissza való szállítást, amelyet foglaláskor hozzáadhat. Fumba Stone Towntól 25 km-re van közúton; a GoZanzibar Transfers fix díja az autóra USD 45 irányonként, 35-50 perc.",
+    "A GoZanzibar saját, olcsóbb csomagot árul ugyanabban az öbölben, egy Menai-öböl dhow-napot USD 85-ért személyenként, 07:00-kor szállodai felvétellel, 08:30-kor dhow Fumbából, snorkelinggel, Kwale-szigettel és tengeri herkentyűs ebéddel, körülbelül 17:30-ra vissza a szállodában. Ez nem a Safari Blue hajója, és a listája nem tartalmazza a Menai-öböl természetvédelmi díját, felnőttenként USD 10 naponta a Kelet-Afrikán kívüli látogatóknak."
+   ]
+  },
+  {
+   "title": "Mnemba: a legjobb zátony, és a leghosszabb nap a várostól",
+   "paragraphs": [
+    "A Mnemba egy kis sziget az északkeleti partnál, magánkezelésben bérbe adva; a kirándulások a körülötte lévő patkó alakú korallzátonyt látogatják, a Mnemba Island-Chwaka Bay Marine Conservation Area-n belül. Meleg, sekély vízben snorkelezik korallok felett zátonyhalak és gyakran zöld tengeri teknősök között, és a terület ritkább lakói közé tartozik a Napóleon-ajakoshal. Delfineket néha lehet látni kifelé menet, de ez soha nem garantált.",
+    "Stone Townból a GoZanzibar közös napja 08:00-kor veszi fel, körülbelül 09:30-ra ér a Matemwe-strandra, és egy órával később a zátonyhoz, kétszer snorkelez, közben a hajón tengeri herkentyűs ebéddel és idővel a Mnemba-homokpadon, és 16:30-kor indul vissza, így körülbelül 18:00 és 18:30 között ér a stone towni szállodájába; USD 75-be kerül személyenként a szállítással, a hajóval, snorkelfelszereléssel, ebéddel és italokkal. A Mnemba-díj, USD 25 felnőttenként és USD 10 gyermekenként a Kelet-Afrikán kívüli látogatóknak, az öt év alatti gyermekeknek ingyenes, ráadásként jön. A Rama Zanzibar hajói hajnalban indulnak a Matemwe-strandról, amikor a tenger a legnyugodtabb, 20-30 perc alatt kelnek át, és kora délutánra visszaérnek, két vagy három főnek fejenként USD 70-ért a hajóval, vezetővel, felszereléssel, gyümölccsel, üdítőkkel és minden állami díjjal. Stone Townból a felvétel hajnal előtt van, mert a Matemwéig tartó út 1 óra 15 perctől 1 óra 30 percig tart, és az autó külön díjért jár: sem a Rama, sem a GoZanzibar nem közöl Stone Town–Matemwe viteldíjat, de mindketten USD 45-öt számítanak autónként egy irányban a repülőtértől, amely 7 km-re van a várostól, Matemwéig. Matemwe Stone Towntól 46 km-re van közúton, így a zátony mindkét esetben a nap nagy részébe kerül, amelyet az autóban kell töltenie."
+   ]
+  },
+  {
+   "title": "Mennyibe kerül egy-egy nap két főre",
+   "paragraphs": [
+    "Mindent beleszámító összegek két felnőttre, egy stone towni szálloda elhagyásától a visszatérésig, a közös túrákon. Mindegyik tartalmazza a túrát, az ebédet és 10%-ot italokra, borravalóra és egyebekre; a városba visszatérő vacsora bármelyik napon ugyanannyiba kerül, körülbelül TZS 80 000 (körülbelül USD 30) két főre a Forodhani standjainál.",
+    "| Nap | Túra két főre | Ebéd | Díjak és szállítás a túrán kívül | Összesen két főre |\n| --- | ---: | ---: | ---: | ---: |\n| Changuu-délelőtt a GoZanzibarral, ebéd a Lukmaanban | USD 80 | Körülbelül USD 11 | USD 20 tengeri díj | **Körülbelül USD 120** |\n| Jozani és egy fűszerfarm, ebéd a Lukmaanban | USD 100 | Körülbelül USD 11 | Nincs | **Körülbelül USD 120** |\n| Nakupenda homokpad a GoZanzibarral | USD 140 | Benne van | USD 20 tengeri díj | **Körülbelül USD 180** |\n| Safari Blue, közvetlenül foglalva | USD 170 | Benne van | USD 90 autó Fumbába és vissza | **Körülbelül USD 290** |\n| A GoZanzibar Menai-öböli dhow-napja | USD 170 | Benne van | USD 20 tengeri díj | **Körülbelül USD 210** |\n| Mnemba a GoZanzibar felvételével | USD 150 | Benne van | USD 50 Mnemba-díj | **Körülbelül USD 220** |"
+   ],
+   "bullets": [
+    "**Ebéd a városban:** a Lukmaan, egy kantin a New Mkunazini Roadon az anglikán katedrális mögött, pultból szolgál ki biryanit, pilaut és polipcurryt; az ebéd két főre körülbelül TZS 30 000 (körülbelül USD 11), a vacsora a Forodhaniban pedig körülbelül TZS 80 000 két főre egy megosztott tengeri herkentyűtállal, fejenként egy zanzibári pizzával és urojóval. Mindkettő tipikus ár egy keltezett, 2026-os stone towni gasztronómiai útmutatóból, a Tanzániai Bank körülbelül TZS 2680-as dollárárfolyamán átszámítva.",
+    "**Díjakkal együtt foglalva:** a Rama Zanzibar changuui fél napja USD 140 két főre és nakupendai napja USD 190, mindkettő a szállodai felvétellel és minden állami díjjal. Az Easy Travel privát changuui fél napja USD 170 két főre, privát fűszerfarmja pedig USD 130.",
+    "**Mnemba a Ramával Stone Townból:** USD 140 két főre minden állami díjjal, plusz körülbelül USD 90 az autóra Matemwéig és vissza (USD 45 irányonként, a repülőtéri díj), körülbelül USD 250 két főre 10% egyebekre; az ebéd a parton vagy a városban van."
+   ]
+  },
+  {
+   "title": "Rövidebb kirándulások és más napi programok",
+   "paragraphs": [
+    "Mindegyik egy második látogatáshoz vagy egy szabad délelőttre való."
+   ],
+   "bullets": [
+    "**Kizimkazi és a delfinek:** a GoZanzibar közös fél napja 06:00-kor veszi fel Önt, és viszi az 59 km-re lévő Kizimkaziba, egy halászfaluba a déli parton; körülbelül 07:30-kor kimegy delfineket keresni, snorkelezést és a falu régi mecsetének megtekintését adja hozzá, amelynek belső kufi felirata 1107-ből származik, így a kelet-afrikai part egyik legrégebbi iszlám épülete, és körülbelül 11:30-ra visszaér, USD 40-ért személyenként a szállítással, a hajóval, a felszereléssel és vezetővel. 8 órás déli napja Jozanit és a Kuza-barlangot adja hozzá USD 65-ért személyenként ebéddel és belépődíjakkal.",
+    "**Chumbe-sziget:** egy teljesen védett korallzátony-rezervátum és erdőrezervátum a nyugati parttól 8 km-re, ökoszállásként működik, amely napi látogatókat is fogad. Zátonyán legalább 59 nemzetségnyi kőkorallt és több mint 500 zátonyhalfajt jegyeztek fel, karett-teknősökkel, zöld tengeri teknősökkel és feketeúszójú zátonycápákkal; a vezetett snorkelezések körülbelül egy óráig tartanak. A GoZanzibar egésznapos programja a Mbweni-strandról USD 150 személyenként a hajóval, snorkelinggel, erdei sétával, bioételes ebéddel és vezetővel.",
+    "**A várostól északra: Maruhubi, Kidichi és Mangapwani:** 5 km-re északra a parti úton állnak a Maruhubi-palota romjai, amelyet 1882-ben építettek Barghash szultán háremének, és néhány évvel később leégett; falai, ívei és a felső erkélyt tartó magas oszlopai ma is mutatják a méreteit, és a belépődíj tartalmaz egy vezetőt. A Mtoni-palota romjai egy kilométerrel távolabb találhatók. A szárazföld belsejében, Kidichinél, körülbelül 13 km-re a fűszerfarmok között találhatók a perzsa fürdők, amelyeket Seyyid Said szultán a 19. század közepén épített perzsa feleségének, kupolás mennyezetekkel és vastag kőfalakkal, így egy fűszerfarmos délelőtthöz illenek. A várostól 25 km-re északra, Mangapwaniban, egy korallsziklába vájt sötét kamrát használtak rabszolgasorba taszított emberek elrejtésére a legális kereskedelem eltörlése után, mellette emlékművel. Az útmutatóban szereplő egyetlen közös túra sem áll meg mindháromnál; egy autó sofőrrel fél nap alatt végigjárja őket.",
+    "**Naplementés dhow:** a GoZanzibar háromórás hajókirándulása a Stone Town-i kikötőből indul USD 55-ért személyenként, italokkal és gyümölcstálakkal; bármelyik fél nap utáni estére jó.",
+    "**A délkelet: a Kuza-barlang és a The Rock:** a Kuza-barlang Jambianiban, Stone Towntól 54 km-re, egy édesvizű tó egy barlangban, amelyben úszhat, mellette egy szuahéli kultúrközponttal; a belépő USD 10, minden nap 08:30-tól 18:30-ig, Swahili Culture Day programja pedig, amely úszást, főzőleckét, ebédet és dobolást tartalmaz, USD 75 a Zanzibar Town-i felvétellel. A Pingwe-stranddal szemben, a várostól 63 km-re a **The Rock** egy tengeri herkentyűs étterem egy körülbelül 30 méterrel a parttól lévő korallsziklán, apálykor gyalog, dagálykor hajóval megközelíthető, naponta öt időpontban 12:00-tól 20:00-ig; minden foglaláshoz személyenként USD 15 vissza nem téríthető foglaló tartozik. Jozani mindkettőhöz útba esik.",
+    "**Az északi vagy a keleti part egy napra:** a GoZanzibar 7 órás közös napjai Nungwit és Kendwát látogatják a nungwi teknősmedencével, vagy Pajét, Jambianit és a hínárfarmokat, mindegyik USD 55-ért személyenként ebéddel. Mindkét part jobb éjszakákkal, lásd alább."
+   ]
+  },
+  {
+   "title": "Jobb egy éjszakával: a strandok, Mnemba és Pemba",
+   "paragraphs": [
+    "Ezek a legtöbb egynapos kirándulás-listán szerepelnek, de az út túl sok időt visz el a napból, vagy a hely többet érdemel egy napnál."
+   ],
+   "bullets": [
+    "**Nungwi és Kendwa:** az északi csücsök Stone Towntól 58 km-re van, autóval irányonként 75-100 perc; a GoZanzibar Transfers autónként USD 45-öt számít egy irányban. Kendwánál minden apálynál és dagálynál van úszásra alkalmas víz, és naplementére néz; Nungwiban dhow-építők dolgoznak, és ott van a falu Mnarani teknősmedencéje (felnőttenként körülbelül USD 10, készpénzben). Nungwiból a Spanish Dancer Divers egy fa dhow-val vitorlázik Mnembába USD 110-ért személyenként, a tengeri parkdíjakkal együtt, és Nungwiból és Kendwából ingyen szedi fel a vendégeket. A [zanzibári strandok útmutatónk](tanzania/zanzibar-beaches) három-négy éjszakát javasol.",
+    "**Matemwe és Mnemba:** a Matemwében alvás, az atollal szemben, a Mnemba-kirándulást rövid délelőtté változtatja: a Rama Zanzibar hajói a szállodák előtti strandról indulnak.",
+    "**Paje és a keleti part:** Paje Stone Towntól 50 km-re van, autóval 60-85 perc, szintén USD 45. Ott dagály körül úszhat, Jozani útba esik, a pajei kitesurf-iskolák pedig júniustól októberig és december végétől márciusig tanítanak.",
+    "**Pemba:** az arkhipelágus második legnagyobb szigete, dombjai, szegfűszegültetvényei és erdői miatt Zöld-szigetnek hívják. Tapasztalt búvároknak való, meredek zátonyfalai miatt, és mindenkinek, aki nyugalmat keres: a Ngezi-erdő, a védett Misali-szigetecske és halászfalvai. A Coastal Aviation menetrend szerinti és privát járatokkal repül oda Zanzibárról, az Azam Marine kompjai pedig összekötik Zanzibárt és Pembát; tervezzen legalább két éjszakát."
+   ]
+  },
+  {
+   "title": "Választás az árapály, a szél és az évszak szerint",
+   "paragraphs": [
+    "A tenger többet dönt, mint a naptár. A hajók csak akkor indulnak, ha a tenger engedi, és a hosszú esők idején, nagyjából március közepétől májusig, áprilisban körülbelül 17, májusban körülbelül 15 esős nappal, tartson fenn egy tartalék napot minden hajós kirándulásra. Júniustól októberig a Kusi délkeletről fúj; a reggelek a legnyugodtabb idő a vízen, ezért indulnak a Mnemba hajói hajnalban.",
+    "Az árapály alakítja a homokpados napokat. A Nakupenda csak apálykor emelkedik ki a tengerből, a Spanish Dancer homokpados megállója a Mnemba dhow-n pedig a hónap egyes napjain dagálykor víz alatt van.",
+    "Zanzibáron nagy a muszlimok aránya. Az útba eső falvakban, köztük Kizimkaziban és a fűszerfarmokon, takarja el a vállát és a térdét, és a fürdőruhát csak a hajóra és a strandra tartogassa. A ramadán 2027-ben körülbelül február 8-án kezdődik, a holdlátástól függően; a hónap alatt kerülje a nyilvános evést és ivást a szállodákon és éttermeken kívül. A [legjobb időszakról szóló útmutatónk](tanzania/best-time-tanzania) hónapról hónapra közli az időjárást."
+   ]
+  },
+  {
+   "title": "Vezetett túra vagy önállóan",
+   "paragraphs": [
+    "Szinte mindegyikhez foglaljon túrát. Az útmutatóban szereplő közös túrák egy stone towni szállodából vesznek fel, vagy a kikötőben találkoznak Önnel, tartalmazzák a felsorolt belépődíjakat, és USD 25 és 85 között kerülnek személyenként; a GoZanzibaré az indulás előtt legalább 24 órával ingyen lemondható. Egy privát túra, például az Easy Travelé USD 65 és 85 között személyenként két főre, lehetővé teszi, hogy Ön válassza meg az órát és a tempót, és egy vezető a fűszerfarmon vagy az erdőben a fák közötti sétát a sziget történetévé varázsolja.",
+    "Egy önálló napra, például a várostól északra lévő romokhoz, béreljen autót sofőrrel a tömegközlekedés helyett: Kanada eltanácsol a dala-dalak (a helyi kisbuszok), valamint a motorkerékpáros és háromkerekű taxik használatától. A GoZanzibar Transfers fix díjai autónként értendők, legfeljebb 6 vagy 7 utasra: USD 20 Stone Town területén belül, és USD 45 egy irányban Nungwiba, Kendwába vagy Pajéba. A [közlekedési útmutatónk](tanzania/transport-tanzania) a szigetre vezető járatokat és a kompot mutatja be. Ha maga vezet, Zanzibár a jogosítványon kívül helyi zanzibári vezetői engedélyt is megkövetel, amelyet a bérbeadó cég el tud intézni."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Mi a legjobb egynapos kirándulás Stone Townból?",
+   "a": "Fél napra a Changuu (Prison Island): közös hajó a kikötőből 09:00-kor, az óriásteknősök és egy fürdés, 12:30-ra vissza, USD 40 személyenként plusz az USD 10 tengeri díj. Egész napra a Safari Blue saját dhow-napja a Menai-öbölben USD 85 felnőttenként snorkelinggel és tengeri herkentyűs ebéddel, plusz az autó Fumbába (USD 45 irányonként)."
+  },
+  {
+   "q": "Mennyi ideig tart a hajóút Prison Islandre?",
+   "a": "25-30 perc Stone Towntól, a tengertől függően. A GoZanzibar Transfers közös fél napja USD 40 személyenként a hajóval, belépődíjakkal, snorkelfelszereléssel és vezetővel, plusz az USD 10 tengeri természetvédelmi díj; a Rama Zanzibaré USD 70 fejenként két főnek a felvétellel és minden állami díjjal."
+  },
+  {
+   "q": "Megnézhetek egy fűszerfarmot és a Jozani-erdőt ugyanazon a napon?",
+   "a": "Igen. A GoZanzibar Transfers közös Jozani és fűszeres napja a szállodától számítva 5-6 óra, és USD 50 személyenként, a szállítással, belépődíjakkal, vezetővel és gyümölcskóstolóval."
+  },
+  {
+   "q": "Megéri Mnemba egynapos kirándulásként Stone Townból?",
+   "a": "A zátony a sziget legjobbja, de Stone Townból a GoZanzibar napja 08:00-tól körülbelül 18:00 és 18:30 közötti időpontig tart, irányonként 46 km úttal a matemwei hajókhoz, és az USD 25 Mnemba-díj az USD 75 mellé jön. Egy matemwei vagy nungwi éjszaka egy délelőtté teszi."
+  },
+  {
+   "q": "Minden Safari Blue kirándulás ugyanolyan?",
+   "a": "Nem. Más cégek is használják a Safari Blue nevet. Foglaljon magánál a Safari Blue-nál: a napja USD 85 felnőttenként és USD 45 a 6 és 14 év közötti gyermekenként, és mindent tartalmaz, kivéve a Fumbába való szállítást, amelyet foglaláskor hozzáadhat."
+  },
+  {
+   "q": "Mely kirándulások függnek az árapálytól?",
+   "a": "A homokpados napok: a Nakupenda csak apálykor emelkedik ki a tengerből, a Nungwiból induló Mnemba dhow homokpados megállója pedig a hónap egyes napjain dagálykor víz alatt van."
+  }
+ ],
+ "food": [],
+ "hotelBases": [],
+ "sources": [
+  {
+   "label": "GoZanzibar Transfers, túrák",
+   "supports": "Ennek a szolgáltatónak a személyenkénti árai: 3 órás naplementés dhow-hajókirándulás a Stone Town-i kikötőből USD 55; Jozani-erdő és fűszertúra, 5-6 óra, USD 50; Kizimkazi delfintúra USD 40; Mnemba-atoll snorkeling USD 75; Nakupenda homokpad USD 70."
+  },
+  {
+   "label": "GoZanzibar Transfers, Prison Island túra",
+   "supports": "Ennek a szolgáltatónak a kiscsoportos fél napja: találkozó a Stone Town-i kikötőben 09:00, érkezés a szigetre 10:00, óriásteknősök, börtönrom, strand és snorkeling, visszaút 12:30; USD 40 személyenként hajóúttal, belépődíjakkal, snorkelfelszereléssel és vezetővel; ingyenes lemondás az indulás előtt legalább 24 órával."
+  },
+  {
+   "label": "GoZanzibar Transfers, Prison Island és Stone Town",
+   "supports": "Ennek a szolgáltatónak a 6-7 órás egész napja, amely a Prison Islandet és egy stone towni sétatúrát kapcsol össze, USD 60 személyenként hajóval, sétatúrával, belépődíjakkal, snorkelfelszereléssel, vezetővel és ebéddel."
+  },
+  {
+   "label": "GoZanzibar Transfers, Nakupenda homokpad",
+   "supports": "Ennek a szolgáltatónak a 6-7 órás egész napja: beszállás a Stone Town-i kikötőben 09:00, snorkeling egy korallzátonynál, az apálykor kiemelkedő homokpad, a strand berendezése, tengeri herkentyűs ebéd a homokpadon, visszaút 15:30; USD 70 személyenként hajóval, snorkelfelszereléssel, tengeri herkentyűs ebéddel és italokkal."
+  },
+  {
+   "label": "GoZanzibar Transfers, fűszertúra",
+   "supports": "Ennek a szolgáltatónak a 3-4 órás kiscsoportos fűszertúrája: szállodai felvétel 09:00, fűszersétány szegfűszeg, szerecsendió és fahéj között, gyümölcskóstoló, főzőbemutató, fűszervásárlás, visszaút 13:00; USD 25 személyenként a szállítással, vezetővel, gyümölcskóstolóval és fűszermintákkal."
+  },
+  {
+   "label": "GoZanzibar Transfers, Jozani-erdő túra",
+   "supports": "Ennek a szolgáltatónak a 3-4 órás túrája szállodai felvétellel: vörös colobusmajmok, erdei ösvény és mangrove-pallósor; USD 35 személyenként a szállítással, belépődíjakkal és vezetett sétával."
+  },
+  {
+   "label": "GoZanzibar Transfers, Jozani-erdő és fűszertúra",
+   "supports": "Ennek a szolgáltatónak az 5-6 órás egész napja szállodai felvétellel: Jozani vörös colobusmajmai és mangrove-pallósora, majd egy fűszerültetvény; USD 50 személyenként a szállítással, belépődíjakkal, vezetővel és gyümölcskóstolóval."
+  },
+  {
+   "label": "GoZanzibar Transfers, „Safari Blue” (saját Menai-öböli dhow-napja)",
+   "supports": "Ennek a szolgáltatónak a Safari Blue név alatt árult saját Menai-öböli napja: szállodai felvétel 07:00, beszállás a dhow-ra Fumba faluban 08:30, Kwale-sziget, tengeri herkentyűs ebéd, visszaérkezés a szállodába 17:30; USD 85 személyenként a szállítással, hajóval, snorkelfelszereléssel, ebéddel, gyümölccsel és üdítőkkel (tengeri díjat nem tüntetnek fel)."
+  },
+  {
+   "label": "GoZanzibar Transfers, Mnemba-atoll snorkeling",
+   "supports": "Ennek a szolgáltatónak az egész napja: szállodai felvétel 08:00, Matemwe-strand 09:30, Mnemba 10:30, két snorkelingalkalom, tengeri herkentyűs ebéd a hajón, Mnemba-homokpad, visszahajózás 16:30; USD 75 személyenként a szállítással, hajóval, snorkelfelszereléssel, ebéddel és italokkal (tengeri díjat nem tüntetnek fel)."
+  },
+  {
+   "label": "GoZanzibar Transfers, delfintúra",
+   "supports": "Ennek a szolgáltatónak a 4-5 órás fél napja: felvétel 06:00, Kizimkazi 07:00, delfinkeresés 07:30, snorkeling, a kizimkazi mecset, visszaút 11:30; USD 40 személyenként a szállítással, hajóval, snorkelfelszereléssel és vezetővel."
+  },
+  {
+   "label": "GoZanzibar Transfers, Dél-Zanzibár túra",
+   "supports": "Ennek a szolgáltatónak a 8 órás napja: Kizimkazi delfinjei, Kuza-barlang, Jozani-erdő és falvak; USD 65 személyenként a szállítással, vezetővel, belépődíjakkal és ebéddel."
+  },
+  {
+   "label": "GoZanzibar Transfers, Chumbe-sziget ökotúra",
+   "supports": "Ennek a szolgáltatónak a 8 órás napja a Mbweni-strandról: USD 150 személyenként hajótranszferrel, snorkelinggel, erdei sétával, bioételes ebéddel és vezetővel."
+  },
+  {
+   "label": "GoZanzibar Transfers, naplementés dhow-hajókirándulás",
+   "supports": "Ennek a szolgáltatónak a 3 órás hajókirándulása a Stone Town-i kikötőből, USD 55 személyenként."
+  },
+  {
+   "label": "GoZanzibar Transfers, Északi-part és Keleti-part túrák",
+   "supports": "Ennek a szolgáltatónak a 7 órás Északi-part napja (Nungwi és Kendwa strandjai, teknősrezervátum, ebéd, belépődíjak) USD 55 személyenként; Keleti-part napja (https://gozanzibartransfers.com/tours/east-coast-tour: Paje, Jambiani, hínárfarmok, ebéd) szintén USD 55."
+  },
+  {
+   "label": "GoZanzibar Transfers, taxi Zanzibáron",
+   "supports": "Ennek a cégnek a járművenkénti fix díjai (6-7 utas): Stone Town területén belül USD 20; Stone Townból Nungwiba, Kendwába vagy Pajéba USD 45."
+  },
+  {
+   "label": "GoZanzibar Transfers, útvonalak és árak",
+   "supports": "Ennek a cégnek a fix díjai és autós menetidői, autónként: repülőtértől a stone towni szállodákig 15-20 perc; Stone Townból Nungwiba vagy Kendwába 75-100 perc; Stone Townból Pajéba vagy Jambianiba 60-85 perc; Stone Townból Fumbába USD 45, 35-50 perc; repülőtértől Matemwéig USD 45 (Stone Town–Matemwe útvonalat nem tüntetnek fel)."
+  },
+  {
+   "label": "Easy Travel, Prison Island túra",
+   "supports": "Ennek a szolgáltatónak a privát fél napja Changuuba a stone towni szállodákból: USD 95 egy főnek, USD 85 személyenként két főnek, USD 65 fejenként négy vagy több főnek; az oda-vissza hajó, a felvétel és a sziget belépődíjai benne vannak; az átkelés körülbelül 25-30 perc a tengeri viszonyoktól függően."
+  },
+  {
+   "label": "Easy Travel, zanzibári fűszertúra",
+   "supports": "Ennek a szolgáltatónak a privát fél napja a Kizimbani Spice Farmon: USD 65 személyenként két főnek; Zanzibár mint Fűszer-sziget; szegfűszeg, fahéj, vanília, szerecsendió, kardamom és gyömbér Kizimbaniban."
+  },
+  {
+   "label": "Easy Travel, Jozani-erdő túra",
+   "supports": "Ennek a szolgáltatónak a privát fél napos Jozani-túrája stone towni szállodákból: USD 85 személyenként két utazónak; a park belépője és a vezető benne van."
+  },
+  {
+   "label": "The Citizen, Rabszolgaságtól a menedékig: Changuu-sziget (2024. július 12.)",
+   "supports": "Az 1860-as években Majid szultán arab rabszolgatartóknak utalta ki lázadó rabszolgák börtönének; egy brit konzul későbbi börtöntervezete, amely soha nem fogadta a szánt rabokat; karanténállomás; ma szálloda medencével, étterem a volt börtönben és múzeum; aldabrai óriásteknősök, a Seychelle-szigetek ajándéka."
+  },
+  {
+   "label": "The Citizen, Zanzibár felülvizsgálja a tengeri természetvédelmi belépődíjakat",
+   "supports": "A Kék Gazdasági és Halászati Minisztérium díjai a MIMCA, a Menai-öböl, Chumbe és Changuu-Bawe és a Pemba-csatorna esetében: nem kelet-afrikai látogatóknak USD 10 felnőttenként naponta és USD 5 az 5 és 15 év közötti gyermekeknek; a Mnemba Special Area díja nem kelet-afrikaiaknak USD 25 felnőttenként és USD 10 gyermekenként marad; az öt év alatti gyermekek mentesek."
+  },
+  {
+   "label": "Wildlife Conservation Society Tanzania, zanzibári vörös colobus",
+   "supports": "A Zanzibáron endemikus zanzibári vörös colobus a Jozani Chwaka Bay Nemzeti Park talajvízerdejétől függ; a WCS első teljes felmérése 5862 egyedre becsült."
+  },
+  {
+   "label": "College Board AP Central, Rabszolgaság, rabszolga-kereskedelem és az eltörlés Kelet-Afrikában",
+   "supports": "A szegfűszegültetvények a tizenkilencedik század elején alakultak ki Zanzibáron és Pembán, rabszolgasorba taszított emberek munkájával."
+  },
+  {
+   "label": "Safari Blue, Eredeti élmény",
+   "supports": "A Safari Blue saját Menai-öböli dhow-napja: snorkeling, vitorlázás, delfinleselés, púderszerű homokpad, a Kwale-sziget és a Sand Bar; USD 85 felnőttenként, USD 45 a 6 és 14 év közötti gyermekenként."
+  },
+  {
+   "label": "Safari Blue, GYIK",
+   "supports": "Mások is használhatják a Safari Blue nevét; USD 85 felnőtteknek és 15 éveseknek és idősebbeknek, USD 45 a 6 és 14 év közötti gyermekeknek, a hat év alattiak ingyen; minden benne van, kivéve a Fumbába és onnan vissza való szállítást, amelyet foglaláskor külön lehet foglalni; svédasztalos ebéd homárral, kétféle grillezett hallal és kalmárral."
+  },
+  {
+   "label": "IUCN, a zanzibári tengeri természetvédelmi területek esettanulmánya (2020)",
+   "supports": "A Mnemba Island-Chwaka Bay és a Menai-öböl tengeri természetvédelmi területek; a Mnemba-atoll magánkezelő szervezetnek van bérbe adva; a Napóleon-ajakoshal a MIMCA ritka halai között; zöld tengeri teknősök és karett-teknősök raknak fészket a Menai-öböl strandjain."
+  },
+  {
+   "label": "Rama Zanzibar, Mnemba-sziget snorkeling",
+   "supports": "A Rama Zanzibar saját kirándulása a Matemwe-strandról: patkó alakú korallzátony egy kis magánsziget körül, halászatmentes védett zóna; zöld tengeri teknősök; USD 95 egy főnek, USD 70 fejenként 2-3, USD 60 fejenként 4-6, USD 55 fejenként 7-14 fős csoportnak; maszk, uszony és mentőmellény, minden állami díj benne van; szállodai transzfer felár ellenében."
+  },
+  {
+   "label": "Rama Zanzibar, Mnemba-sziget Matemwéből",
+   "supports": "A hajók hajnalban indulnak a Matemwe-strandról, amikor a tenger a legnyugodtabb; az átkelés nagyjából 20-30 perc; szállodai felvétel körülbelül 06:00-tól 07:30-ig a távolságtól függően; a legtöbb snorkelező kora délutánra visszaér. Az út Matemwéig a Stone Town / repülőtér környékéről körülbelül 1 óra 15 perctől 1 óra 30 percig tart."
+  },
+  {
+   "label": "Spanish Dancer Divers, Mnemba snorkeling és óceáni szafari",
+   "supports": "A Spanish Dancer Divers saját dhow-kirándulása a Nungwi-strandról: USD 110 személyenként, a tengeri parkdíjakkal együtt, ingyenes felvétel Nungwiból és Kendwából; a homokpad a hónap egyes napjain dagálykor víz alatt van."
+  },
+  {
+   "label": "Chumbe Island Coral Park, főoldal",
+   "supports": "Egy teljesen védett sziget 8 km-re Unguja nyugati partjától, korallzátony-rezervátummal és erdőrezervátummal, ökoturizmusból finanszírozva."
+  },
+  {
+   "label": "Chumbe Island Coral Park, tevékenységek",
+   "supports": "Egynapos látogatás a szigeten lehetséges; vezetett snorkeling körülbelül egy órán át felszereléssel; legalább 59 kőkorall-nemzetséget és több mint 500 zátonyhalfajt jegyeztek fel; karett-teknősök és zöld tengeri teknősök, feketeúszójú zátonycápák."
+  },
+  {
+   "label": "Coastal Aviation, Pemba-sziget",
+   "supports": "Pemba mint a Zanzibári-szigetcsoport második legnagyobb szigete, a Zöld-sziget; zátonyfalak tapasztalt búvároknak; a Ngezi-erdő, szegfűszegültetvények, a Misali-sziget, romok és halászfalvak; menetrend szerinti és privát járatok, menetrendek és díjak a foglalásoknál."
+  },
+  {
+   "label": "Azam Marine, főoldal",
+   "supports": "Az Azam Marine napi járatokat üzemeltet Dar es Salaamba, Zanzibárra, Pembára és Tangába, illetve onnan."
+  },
+  {
+   "label": "Kendwa.com, Kendwa-strand",
+   "supports": "Úszásra alkalmas víz minden apálynál és dagálynál; a strand pontosan nyugatra néz."
+  },
+  {
+   "label": "Nungwi.com, Mnarani teknősakvárium",
+   "supports": "Falusi üzemeltetésű teknősmedence a világítótorony mellett; belépődíj körülbelül USD 10 felnőttenként, készpénzben; dhow-építők a közelben."
+  },
+  {
+   "label": "Kite Centre Zanzibar, kitesurfing Zanzibáron",
+   "supports": "A kitesurf-szezonok júniustól október végéig (a Kusi, délkeletről) és december végétől március végéig tartanak."
+  },
+  {
+   "label": "Meteorológiai Világszervezet, Zanzibár éghajlata",
+   "supports": "Átlagos esős napok Zanzibáron: április 17, május 15."
+  },
+  {
+   "label": "Egyesült Királyság FCDO, Tanzánia biztonsága",
+   "supports": "A muszlimok magas aránya Zanzibáron és Pembán; a turistaüdülőhelyeken kívül rövidnadrágban vagy ujjatlan felsőben járó nők megbotránkozást kelthetnek; ramadán alatt kerülje a nyilvános evést és ivást a szállodákon vagy éttermeken kívül."
+  },
+  {
+   "label": "The National, a 2027-es ramadán dátumai (az Emirátusok Csillagászati Központjának előrejelzése)",
+   "supports": "A 2027-es ramadán előrejelzések szerint február 8-án kezdődik, a holdlátástól függően."
+  },
+  {
+   "label": "Kanada kormánya, Tanzánia utazási tanácsai",
+   "supports": "Kerülje a buszokat (dala dala), a motoros taxikat és a háromkerekű taxikat (bajaj)."
+  },
+  {
+   "label": "Migrationology, Lukmaan, Stone Town",
+   "supports": "A Lukmaan a New Mkunazini Roadon, közvetlenül az anglikán katedrális mögött; pultos kiszolgálás; biryani, pilau és polipcurry."
+  },
+  {
+   "label": "travell.cc, zanzibári gasztronómiai útmutató (2026. március 26.)",
+   "supports": "Forodhani tengeri herkentyűs grillek TZS 15 000-40 000 két főre, zanzibári pizza, urojo; Lukmaan TZS 20 000-35 000 két főre. A forodhanii vacsora (körülbelül TZS 80 000 két főre) és a lukmaani ebéd (körülbelül TZS 30 000 két főre) becslésének alapja, mint a zanzibar-stone-town oldalon."
+  },
+  {
+   "label": "Tanzániai Bank, árfolyamok",
+   "supports": "Átlagárfolyam 2026. december 6-án: TZS 2,681.539 egy USD-re (a where-to-stay-zanzibar oldalhoz olvasva)."
+  },
+  {
+   "label": "OpenStreetMap, autós útvonalak Stone Townból (Forodhani)",
+   "supports": "OSM autós útvonaltervezés a Forodhani-kerttől: Maruhubi-palota körülbelül 5 km; Mtoni-palotaromok körülbelül 6 km; Kidichi körülbelül 13 km; Kizimbani körülbelül 15 km; Mangapwani rabszolgakamra körülbelül 25 km; Fumba körülbelül 25 km; Jozani falu (a park kapuja) körülbelül 37 km; Matemwe körülbelül 46 km; Paje körülbelül 50 km; Kuza-barlang, Jambiani, körülbelül 54 km; Nungwi körülbelül 58 km; Kizimkazi Dimbani körülbelül 59 km; The Rock, Pingwe, körülbelül 63 km (routing.openstreetmap.de, 2026. december 8.)."
+  },
+  {
+   "label": "Rama Zanzibar, Prison Island túra",
+   "supports": "Ennek a szolgáltatónak a fél napja Changuuba, amely körülbelül 5,6 km-re van Stone Towntól, 20-30 perc hajóval, szállodai felvétellel: USD 80 egy főnek, USD 70 fejenként 2-3, USD 65 4-6, USD 60 7-14 fős csoportnak; a belépődíjak és minden állami díj benne van."
+  },
+  {
+   "label": "Rama Zanzibar, Nakupenda homokpad túra",
+   "supports": "Ennek a szolgáltatónak a Nakupenda napja szállodai felvétellel: USD 100 egy főnek, USD 95 fejenként 2-3 főnek; minden állami díj benne van; 5-7 km-re Stone Towntól a Prison Island közelében, 20-30 perc hajóval."
+  },
+  {
+   "label": "Rama Zanzibar, Nakupenda homokpad: árapály és időzítés",
+   "supports": "Egy fehér homokcsík Stone Towntól ugyanabban a vízszakaszban, mint Changuu, apálykor szabaddá válik, dagálykor pedig víz borítja, épületek, fák és szolgáltatások nélkül; az indulási idők az árapállyal együtt naponta változnak."
+  },
+  {
+   "label": "Rama Zanzibar, zanzibári transzferek",
+   "supports": "Ennek a cégnek a járművenkénti díjai: repülőtértől Matemwéig USD 45-től; a Zanzibár repülőtér körülbelül 7 km-re van Stone Towntól."
+  },
+  {
+   "label": "Lonely Planet, Maruhubi-palota",
+   "supports": "1882-ben épült Barghash szultán háremének, néhány évvel később tűzvész pusztította el; falak, ívek és egy felső erkély oszlopai maradtak meg; a vezető benne van a belépődíjban; 4 km-re északra Zanzibar Towntól a Bububu úton."
+  },
+  {
+   "label": "The Citizen, A hammam: Zanzibár királyi hagyománya",
+   "supports": "A Kidichi perzsa fürdők a 19. század közepén épültek Seyyid Said bin Sultan által, ajándékként perzsa feleségének, perzsa stílusban, kupolás mennyezetekkel és vastag kőfalakkal."
+  },
+  {
+   "label": "Lonely Planet, Mangapwani rabszolgakamra",
+   "supports": "Egy korallsziklába vájt sötét cella, amelyet fogvatartóhelyként használtak a rabszolgák elrejtésére a legális kereskedelem 19. század végi eltörlése után; a közelben egy modern emlékmű."
+  },
+  {
+   "label": "Lonely Planet, Kizimkazi régi mecset",
+   "supports": "Feltehetően a kelet-afrikai part egyik legrégebbi iszlám épülete; belső feliratok kufi és arab írással, 1107-ből és 1770-ből."
+  },
+  {
+   "label": "Kuza Cave Culture Centre, főoldal",
+   "supports": "Barlang Jambianiban édesvizű úszással; minden nap 08:30-tól 18:30-ig nyitva; a barlang belépője USD 10; a Swahili Culture Day USD 75 a barlang belépőjével, főzőleckével és ebéddel, dobolással, felvétellel Zanzibar Townból."
+  },
+  {
+   "label": "The Rock Restaurant, foglalások",
+   "supports": "Naponta öt időpont 12:00-tól 20:00-ig; vissza nem téríthető foglaló személyenként USD 15; a legmagasabb dagálykor a hajós kiszállás késhet (a megfogalmazás megegyezik a where-to-stay-zanzibar oldalon használttal)."
+  },
+  {
+   "label": "Egyesült Királyság FCDO, Tanzánia biztonsága: vezetés",
+   "supports": "Zanzibáron való vezetéshez a jogosítványon kívül helyi zanzibári vezetői engedély is szükséges, amelyet a bérautó-cégén keresztül szerezhet meg."
+  }
+ ],
+ "airport": {
+  "name": "Abeid Amani Karume Nemzetközi Repülőtér",
+  "onward": "Egy transzfercég fix árú autója egy stone towni szállodába USD 20 autónként, érkezéskor készpénzben fizetve; az út 15-20 percig tart. Az első egynapos kirándulást hagyja a leszállás utáni reggelre."
+ },
+ "photos": {
+  "day-trips-from-stone-town-1": {
+   "alt": "Fa dhow horgonyoz tiszta, sekély vízben egy kis szigetnél a Kwale-sziget közelében, Zanzibáron",
+   "caption": "Dhow horgonyoz tiszta, sekély vízben egy kis szigetnél Kwale közelében, a Menai-öbölben."
+  },
+  "day-trips-from-stone-town-2": {
+   "alt": "Aldabrai óriásteknősök a fák alatt a kifutójukban Changuun (Prison Island)",
+   "caption": "Aldabrai óriásteknősök árnyékos kifutójukban Changuun, közismertebb nevén Prison Islanden."
+  },
+  "day-trips-from-stone-town-3": {
+   "alt": "A régi börtönépület a Changuu-szigeten, kék spalettákkal és cserepes tetővel",
+   "caption": "A régi börtön Changuun, amelyben ma étterem működik."
+  },
+  "day-trips-from-stone-town-4": {
+   "alt": "Egy zanzibári vörös colobus anya a kicsinyével és egy másik kifejlett egyed a Jozani-erdő fái között",
+   "caption": "Zanzibári vörös colobusmajmok, egy anya a kicsinyével, a Jozani Chwaka Bay Nemzeti Parkban."
+  },
+  "day-trips-from-stone-town-5": {
+   "alt": "Egy oroszlánhal terpeszti az úszóit a korallok fölött a Mnemba-atollnál",
+   "caption": "Egy oroszlánhal a korallok fölött a Mnemba-atollnál, Zanzibár északkeleti partjánál."
+  }
+ },
+ "review": {
+  "status": "published",
+  "translatedAt": "2026-12-08",
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
+ }
+}
