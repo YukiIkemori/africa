@@ -1069,70 +1069,59 @@
    "note": "Meta description listing the topics; facts are verified in the body."
   },
   {
-   "id": "family-tanzania:52196b6a4ef8",
+   "id": "family-tanzania:5242ce7e4f7c",
    "slug": "family-tanzania",
    "path": "intro",
-   "sentence": "With children, the planning makes it work: papers for each child, malaria tablets, age limits and long drives.",
+   "sentence": "This guide takes the decisions in order: papers, malaria, age limits, fees, long drives, family rooms and the beaches where small children can swim at any tide.",
+   "kind": "price",
+   "verdict": "general",
+   "source": "",
+   "evidence": "",
+   "note": "Intro listing the topics."
+  },
+  {
+   "id": "family-tanzania:0fd312d2a38d",
+   "slug": "family-tanzania",
+   "path": "answer",
+   "sentence": "Book six nights for the safari week: Arusha 1, Tarangire 1, the central Serengeti 2 and Karatu 2; with the beach, add Stone Town 1 and Kendwa or Nungwi 6.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Intro summary; facts verified in the sections."
+   "note": "Nights by base, the 7-day itinerary (tanzania-7-days answer: Arusha 1, Tarangire 1, the central Serengeti 2 and the Ngorongoro highlands 2) and this guide's two-week plan (Stone Town 1, Kendwa or Nungwi 6); editorial plan."
   },
   {
-   "id": "family-tanzania:b579246e33f5",
-   "slug": "family-tanzania",
-   "path": "intro",
-   "sentence": "This guide takes those decisions in order, with the child fees, the family rooms and the beaches where small children can swim at any tide.",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Intro summary."
-  },
-  {
-   "id": "family-tanzania:32043485fc05",
+   "id": "family-tanzania:d236dcca1250",
    "slug": "family-tanzania",
    "path": "answer",
-   "sentence": "Apply for an e-visa for every child (USD 50 each, no child rate) and buy the inbound insurance, free for ages 0 to 2 and USD 22 for ages 3 to 17 on the mainland policy.",
-   "kind": "price",
+   "sentence": "Book the Serengeti family tent at Kati Kati first, then a private vehicle.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.nicinsurance.co.tz",
-   "evidence": "Ages 0–2 Free cover 50% Ages 3–17 Half price Total · USD 44 per adult",
-   "note": "USD 50 per child: embassy fee table \"Visa for Other Nationalities $50 Single entry\"; half of USD 44 = USD 22."
+   "source": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
+   "evidence": "Serengeti Kati Kati Tented Camp has 10 Tents and 1 family tent.",
+   "note": "Booking order as tanzania-7-days (\"Book the Serengeti camp first, since it sets the route, then the vehicle\"); one family tent only."
   },
   {
-   "id": "family-tanzania:10d6244eb1fd",
+   "id": "family-tanzania:ac6c0344e08c",
    "slug": "family-tanzania",
    "path": "answer",
-   "sentence": "See a travel clinic four to six weeks ahead: all of Tanzania below 1,800 m, Zanzibar included, is a malaria area, and tablets are dosed by each child's weight.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://travelhealthpro.org.uk/country/220/tanzania",
-   "evidence": "There is a high risk of malaria in all areas of Tanzania below 1,800m (including Zanzibar)",
-   "note": "Clinic 4-6 weeks and dose by weight: TravelHealthPro children factsheet."
-  },
-  {
-   "id": "family-tanzania:560a217ab32b",
-   "slug": "family-tanzania",
-   "path": "answer",
-   "sentence": "Under-fives enter the parks free and children aged 5 to 15 pay TZS 51,100 (about USD 19) a day in the Serengeti.",
+   "sentence": "Each child needs an e-visa of their own, USD 50 with no child rate, and in the Serengeti children aged 5 to 15 pay TZS 51,100 (about USD 19) per 24 hours.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
    "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":51100",
-   "note": "Under-5 free: TANAPA tariff page \"Children under 5 years of age enter FREE of charge\". USD at BoT TZS 2,681 (1 Dec 2026, as in the other Tanzania guides): 19.1."
+   "note": "Visa USD 50, no child rate: Immigration PDF fee table and Auswärtiges Amt \"50 USD pro Visum (auch für minderjährige Kinder)\". USD at BoT 2,681: 19.1."
   },
   {
-   "id": "family-tanzania:1746d317b3ad",
+   "id": "family-tanzania:2815f28571bb",
    "slug": "family-tanzania",
    "path": "answer",
-   "sentence": "On Kilimanjaro, TANAPA allows no child under 12 above 3,000 m.",
-   "kind": "number",
+   "sentence": "For two adults and two children aged 6 to 12, the safari week costs about USD 8,800 on the ground in February 2027.",
+   "kind": "price",
    "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1666341420-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE.pdf",
-   "evidence": "Children under the age of 12 years are not allowed above 3000 amsl.",
-   "note": "TANAPA general brochure (2020), the only official statement found; the current TANAPA activities page states no age."
+   "source": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
+   "evidence": "Children aged 3 to 16 years occupying their own room – 25% discount on the adult sharing rate",
+   "note": "Arithmetic (USD, Feb 2027, 2 adults + 2 children 6-12): rooms Ahadi 200 + Baobab family suite 820 + Kati Kati (430 + 0.75 x 430 = 752.50) x 1.18 VAT x 2 = 1,775.90 + Country Lodge FB (250 + 2 x 50) x 2 = 700 -> 3,495.90; fees (Tarangire 332,150 + Serengeti 2 x 459,900 = TZS 1,251,950 / 2,681 = 466.97) + NCA 3 x (2 x 70.80 + 2 x 23.60) = 566.40 + crater 295 + Olduvai 2 x 35.40 + 2 x 11.80 = 94.40 -> 1,422.77; concession Tarangire TZS 255,500 / 2,681 = 95.30 + Kati Kati campsite 2 x (2 x 71 + 2 x 11.80) = 331.20 -> 426.50; vehicle 6 x 220 = 1,320 + entries about 100 (tanzania-7-days); transfer 4 x 60 = 240; meals Ahadi dinner 2 x 20 + 2 x 10 = 60 + Baobab lunch 4 x 25 = 100 + Kati Kati picnic 4 x 15 = 60 + Lilac 4 x 14,000 + Rivertrees 4 x 38,000 = TZS 208,000 = 77.58 -> 297.58; tips 4 x 15 x 6 = 360; visas 200 + insurance 132 = 332; subtotal 7,994.75; buffer 799.48; total 8,794.23 -> about 8,800; per person 2,198.56 -> 2,200; flights 4 x 810 = 3,240 -> 12,034 (table lines 8,000 + 800 = 8,800, + 3,240 = 12,040)."
   },
   {
    "id": "family-tanzania:801fc3f3db43",
@@ -1146,15 +1135,15 @@
    "note": "June to September: Lonely Planet \"The period from June to September is Tanzania’s cooler, drier high season.\""
   },
   {
-   "id": "family-tanzania:7229012233bd",
+   "id": "family-tanzania:2b9402fe63d2",
    "slug": "family-tanzania",
    "path": "cta",
-   "sentence": "Apply for each child's visa, see the travel clinic, then book the Serengeti family tent and a private vehicle; our best-time guide sets the months side by side.",
+   "sentence": "Apply for each child's visa, see the travel clinic, then book the Serengeti family tent and a private vehicle.",
    "kind": "rule",
    "verdict": "general",
    "source": "",
    "evidence": "",
-   "note": "Call to action; the family tent and the vehicle are covered in sections 4-5."
+   "note": "Call to action summarising the booking order."
   },
   {
    "id": "family-tanzania:815e6c3e1017",
@@ -1179,26 +1168,37 @@
    "note": "No child rate: embassy fee table lists only \"Visa for Other Nationalities $50 Single entry\" (no age category); Auswärtiges Amt: \"50 USD pro Visum (auch für minderjährige Kinder)\"."
   },
   {
-   "id": "family-tanzania:e6e8b15ce853",
+   "id": "family-tanzania:5dd4e48a7b57",
    "slug": "family-tanzania",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "The ordinary e-visa costs USD 50 for one entry and up to 90 days (US citizens take the USD 100 multiple-entry visa), so a family of four pays USD 200 before it flies.",
+   "sentence": "The ordinary e-visa costs USD 50 for one entry and up to 90 days, USD 100 for US and Irish citizens, so a family of four pays USD 200 before it flies.",
    "kind": "price",
    "verdict": "ok",
    "source": "https://www.us.tzembassy.go.tz/services/category/visa-information",
-   "evidence": "Fee rates for Ordinary visa is US $50, except for the following Nationals with their specific visa rates in brackets; Pakistan (US $200), USA-(US $100)",
-   "note": "90 days: Immigration PDF \"The fee for an Ordinary Visa is 50 USD and it has a validity of up to 90 days\". 4 x 50 = 200."
+   "evidence": "Fee rates for Ordinary visa is US $50, except for the following Nationals with their specific visa rates in brackets; Pakistan (US $200), USA-(US $100), Ireland ( US $100 )",
+   "note": "90 days: Immigration PDF. 4 x 50 = 200 (a family of four, ordinary visa)."
   },
   {
-   "id": "family-tanzania:34944224710e",
+   "id": "family-tanzania:19a077fd7173",
    "slug": "family-tanzania",
    "path": "sections[0].paragraphs[0]",
-   "sentence": "Apply on immigration.go.tz at least ten working days ahead; our Tanzania entry guide has the rules by nationality.",
+   "sentence": "Apply on immigration.go.tz at least ten working days ahead.",
    "kind": "rule",
    "verdict": "ok",
    "source": "https://www.immigration.go.tz/websiteportal/uploads/information_links/info_link_20260910_084204_a50ed70947.pdf",
    "evidence": "Visa applications will be processed within ten days",
-   "note": "Ten working days as in entry-tanzania (Auswärtiges Amt: at least ten working days)."
+   "note": "Ten working days as entry-tanzania (Auswärtiges Amt: at least ten working days)."
+  },
+  {
+   "id": "family-tanzania:7e83d312b0e0",
+   "slug": "family-tanzania",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "A single-entry visa is also sold on arrival, for USD 50 (USD 100 for Irish citizens), children included; our Tanzania entry guide has the rules by nationality.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.auswaertiges-amt.de/de/service/laender/tansania-node/tansaniasicherheit-208662",
+   "evidence": "Die Kosten betragen zurzeit 50 USD pro Visum (auch für minderjährige Kinder)",
+   "note": "Visa on arrival at the airports and ports: France Diplomatie \"Il est possible de prendre son visa à l’arrivée dans les aéroports internationaux\". Irish USD 100: Washington embassy fee list. Wording as entry-tanzania."
   },
   {
    "id": "family-tanzania:63acfa0663dd",
@@ -1245,17 +1245,6 @@
    "note": ""
   },
   {
-   "id": "family-tanzania:48895464e58f",
-   "slug": "family-tanzania",
-   "path": "sections[1].paragraphs[0]",
-   "sentence": "Babies and young children are more likely than adults to develop severe malaria, and TravelHealthPro, the UK's travel-health service, advises against taking them to malaria areas without adequate precautions.",
-   "kind": "rule",
-   "verdict": "ok",
-   "source": "https://travelhealthpro.org.uk/factsheets/children",
-   "evidence": "parents are advised against taking babies and young children to areas where malaria transmission is known to occur without adequate precautions",
-   "note": ""
-  },
-  {
    "id": "family-tanzania:b12a3fd7f83f",
    "slug": "family-tanzania",
    "path": "sections[1].paragraphs[1]",
@@ -1276,6 +1265,17 @@
    "source": "https://travelhealthpro.org.uk/factsheets/children",
    "evidence": "Repellent, containing N, N-diethylmetatoluamide (DEET) at 50 percent concentration, is recommended for all travellers over 2 months of age.",
    "note": "Sunscreen first: \"applied before the repellent\"; nets \"impregnated with insecticide\"."
+  },
+  {
+   "id": "family-tanzania:a025e27bd6f3",
+   "slug": "family-tanzania",
+   "path": "sections[1].paragraphs[1]",
+   "sentence": "Tsetse flies in Tarangire and the Serengeti bite painfully by day, are drawn to bright and dark clothing and are deterred only weakly by repellent, so dress children in long sleeves in neutral colours on game drives.",
+   "kind": "rule",
+   "verdict": "ok",
+   "source": "https://travel.gc.ca/destinations/tanzania",
+   "evidence": "Tsetse flies usually bite during the day and the bites are usually painful.",
+   "note": "Same page: \"Avoid wearing bright or dark-coloured clothing as these colours attract tsetse flies.\" Auswärtiges Amt: \"In der Serengeti und im Tarangire-Nationalpark ... Tsetsefliegen\"; \"Tsetsefliegen nur gering durch Insektenabwehrmittel abhalten lassen\"."
   },
   {
    "id": "family-tanzania:3502bc1d49ec",
@@ -1311,15 +1311,15 @@
    "note": "Derived advice, same as health-and-safety-tanzania. WHO page read with WebFetch on 2026-12-08 (script-rendered)."
   },
   {
-   "id": "family-tanzania:a677561fa605",
+   "id": "family-tanzania:50f34cb3c967",
    "slug": "family-tanzania",
    "path": "sections[1].paragraphs[3]",
-   "sentence": "Keep babies under six months out of direct sun, give older children a wide-brimmed hat, sunglasses and SPF 30 or more, and plan the midday hours, from 11:00 to 15:00, in the shade or the lodge pool.",
+   "sentence": "Keep babies under six months out of direct sun and spend the midday hours, from 11:00 to 15:00, in the shade or the lodge pool.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/factsheets/children",
    "evidence": "overexposure should be avoided, especially when the sun is at its strongest (11am-3pm)",
-   "note": "Same paragraph: \"wide brimmed hat, sunglasses with UV protection\", \"(SPF 30+)\", \"Infants under 6 months should be kept out of direct sun.\""
+   "note": "Same paragraph: \"Infants under 6 months should be kept out of direct sun.\" (evidence carried from the precheck verdict of the earlier, longer sentence)."
   },
   {
    "id": "family-tanzania:423a6e9c1d49",
@@ -1344,26 +1344,26 @@
    "note": "Lead-in to the list."
   },
   {
-   "id": "family-tanzania:b575a4c8e925",
+   "id": "family-tanzania:4e988290852e",
    "slug": "family-tanzania",
    "path": "sections[2].bullets[0]",
-   "sentence": "**Game drives:** children of any age can ride in the vehicle, though TANAPA, the national parks authority, notes that children under 6 may not be allowed on some game drives, and each operator and camp sets its own rules.",
-   "kind": "date",
+   "sentence": "**Game drives:** each operator sets its own minimum age.",
+   "kind": "rule",
    "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/api/activities?pagination%5BpageSize%5D=100",
-   "evidence": "\"question\":\"Can I bring children?\",\"answer\":\"Yes, but children under 6 may not be allowed on some game drives.\"",
-   "note": ""
+   "source": "https://www.safaribookings.com/rates/t120772",
+   "evidence": "This tour accepts children who are 5 years and older",
+   "note": "Operators set the age: Nkollo all ages, Akondo minimum 2, Dream Peak from 5 (pages read 2026-12-08)."
   },
   {
-   "id": "family-tanzania:c7287cf4c662",
+   "id": "family-tanzania:a8726a7fb88a",
    "slug": "family-tanzania",
    "path": "sections[2].bullets[0]",
-   "sentence": "Ask before you book.",
+   "sentence": "Of the safaris our safari guide prices, the private mid-range circuit takes children of any age, the upper-tier circuit from age 2 and one shared safari only from 5, so book a private vehicle with an operator that takes your youngest.",
    "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Advice following the TANAPA note."
+   "verdict": "ok",
+   "source": "https://www.safaribookings.com/rates/t90563",
+   "evidence": "This tour accepts children of all ages . Children under 16 receive a discount and children under 5 are free.",
+   "note": "Akondo (t89551): \"The minimum age for this tour is 2 years.\" Dream Peak (t120772): \"This tour accepts children who are 5 years and older\". Same three operators as safari-tanzania FAQ 2."
   },
   {
    "id": "family-tanzania:e00ad19178f7",
@@ -1388,26 +1388,26 @@
    "note": "Same page: \"The price is US$599 per person ($550 in Tarangire) all inclusive in a shared balloon\", \"From 1st January 2027, our price will be $660 per person in Serengeti\", \"The price does not include park entry fees\"."
   },
   {
-   "id": "family-tanzania:51a171a1c29b",
-   "slug": "family-tanzania",
-   "path": "sections[2].bullets[2]",
-   "sentence": "Younger brothers and sisters follow the balloon by car with a carer and join the bush breakfast at no charge.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.balloonsafaris.com/faq",
-   "evidence": "We will have a dedicated carer on hand to look after them and we won't charge a thing for those children who couldn't fly with the rest of their families.",
-   "note": ""
-  },
-  {
-   "id": "family-tanzania:d77fdaba07a0",
+   "id": "family-tanzania:d319498213a9",
    "slug": "family-tanzania",
    "path": "sections[2].bullets[3]",
-   "sentence": "**Kilimanjaro:** TANAPA's published safety rules do not allow children under 12 above 3,000 m, so a summit climb is for families whose youngest is 12 or over; Altezza Travel's scheduled February departure takes climbers aged 12 to 70.",
-   "kind": "date",
+   "sentence": "**Kilimanjaro:** TANAPA's published safety rules do not allow children under 12 above 3,000 m, so a summit climb is for families whose youngest is 12 or over; our Kilimanjaro guide covers the climb.",
+   "kind": "number",
    "verdict": "ok",
    "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1666341420-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE.pdf",
    "evidence": "Children under the age of 12 years are not allowed above 3000 amsl.",
-   "note": "Altezza departure page (reopened 2026-12-08) lists participants aged 12-70. Brochure dated 2020; no current KINAPA page states an age."
+   "note": "Brochure dated 2020; no current KINAPA page states an age (open item from the precheck)."
+  },
+  {
+   "id": "family-tanzania:f553467b40cc",
+   "slug": "family-tanzania",
+   "path": "sections[2].bullets[3]",
+   "sentence": "With younger children, Altezza Travel's 5 to 6 hour day trip from Moshi to Materuni, a village among coffee farms with a waterfall, costs USD 95 per person for four, with lunch and the entry ticket.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://altezzatravel.com/day-trips/materuni",
+   "evidence": "1 pax / 2 pax / 3 pax / 4 pax / 5+ pax / 5-6 hours / $140 / $105 / $99 / $95 / $91",
+   "note": "Included: \"Transfer from Moshi and back; / Entry ticket; / ... / Lunch\". Waterfall and coffee plantations on the same page."
   },
   {
    "id": "family-tanzania:eb8e36273c57",
@@ -1443,17 +1443,6 @@
    "note": "Section title."
   },
   {
-   "id": "family-tanzania:edcc5f2e4e43",
-   "slug": "family-tanzania",
-   "path": "sections[3].paragraphs[0]",
-   "sentence": "Children aged 5 to 15 pay a reduced park fee, and under-fives enter every park free.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/tourism/visitor-information/tariff",
-   "evidence": "Children under 5 years of age enter FREE of charge",
-   "note": "Reduced 5-15 rates in the tariff data (Entrance Children 5 - 15 Years)."
-  },
-  {
    "id": "family-tanzania:a2ce69b417b4",
    "slug": "family-tanzania",
    "path": "sections[3].paragraphs[0]",
@@ -1476,26 +1465,15 @@
    "note": "Child rows FromDate 2026-07-01 ToDate 2027-06-30. NCA rates from operators (Jaynevy, ngorongorocratertanzania.org)."
   },
   {
-   "id": "family-tanzania:923706cbbf56",
+   "id": "family-tanzania:416cc5e5e01b",
    "slug": "family-tanzania",
    "path": "sections[3].paragraphs[1]",
-   "sentence": "| Fee | Adult | Child aged 5 to 15 | Under 5 |\n|---|---|---|---|\n| Serengeti, per 24 hours | TZS 178,850 (about USD 67) | TZS 51,100 (about USD 19) | Free |\n| Tarangire, Lake Manyara, Arusha National Park, per 24 hours | TZS 127,750 (about USD 48) | TZS 38,325 (about USD 14) | Free |\n| Lodge or camp inside a national park, per night | TZS 102,200 (about USD 38) in Tarangire, Lake Manyara and Arusha | TZS 25,550 (about USD 10) | Free |\n| Ngorongoro Conservation Area, per 24 hours | USD 70.80 | USD 23.60 | Free |\n| Ngorongoro Crater descent | USD 295 per vehicle | Included | Included |",
+   "sentence": "| Fee | Adult | Child aged 5 to 15 | Under 5 |\n|---|---|---|---|\n| Serengeti, per 24 hours | TZS 178,850 (about USD 67) | TZS 51,100 (about USD 19) | Free |\n| Tarangire, Lake Manyara, Arusha National Park, per 24 hours | TZS 127,750 (about USD 48) | TZS 38,325 (about USD 14) | Free |\n| Lodge or camp inside a national park, per night | TZS 102,200 (about USD 38) in Tarangire, Lake Manyara and Arusha; TZS 153,300 (about USD 57) in the Serengeti, the latest published rate, for July to September 2026 | TZS 25,550 (about USD 10) in all four parks | Free |\n| Ngorongoro Conservation Area, per 24 hours | USD 70.80 | USD 23.60 | Free |\n| Ngorongoro Crater descent | USD 295 per vehicle | Included | Included |",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
-   "evidence": "\"Park\":\"Tarangire National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":38325",
-   "note": "Other rows checked in the same data: Serengeti adult 178850, child 51100; Tarangire/Manyara/Arusha adult 127750; concession Tarangire adult 102200 and child 25550 (concession data); NCA USD 70.80 and crater USD 295 per vehicle (Jaynevy); NCA child USD 20 + 18% VAT = 23.60 (ngorongorocratertanzania.org \"Aged between 5 years and below 16 years\" 20). USD at TZS 2,681."
-  },
-  {
-   "id": "family-tanzania:9e608f768b2e",
-   "slug": "family-tanzania",
-   "path": "sections[3].paragraphs[2]",
-   "sentence": "For two adults and two children aged 5 to 15, a day in the Serengeti costs TZS 459,900 (about USD 172) in park fees and a day in Tarangire TZS 332,150 (about USD 124).",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
-   "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0001\",\"ProductName\":\"Entrance Adults (NR)\",\"Season\":\"ENTRY HIGH\",\"FromDate\":\"2026-05-16\",\"ToDate\":\"2027-03-14\",\"Currency\":\"TZS\",\"Amount\":178850",
-   "note": "Arithmetic: 2 x 178,850 + 2 x 51,100 = 459,900 (USD 171.5); 2 x 127,750 + 2 x 38,325 = 332,150 (USD 123.9)."
+   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Concession&pagination%5BpageSize%5D=1000",
+   "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Concession\",\"RevenueCode\":\"REV0305\",\"ProductName\":\"Concession Fee Adult (NR)\",\"Season\":\"ACCOMODATION HIGH\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2026-09-30\",\"Currency\":\"TZS\",\"Amount\":153300",
+   "note": "Concession data (read 2026-12-08): child 5-15 (NR) TZS 25,550 rows for Serengeti, Tarangire, Lake Manyara and Arusha National Park, 1 July 2026-30 June 2027; adult 102,200 Tarangire/Manyara/Arusha. Entrance rows unchanged from the precheck (Serengeti 178,850/51,100, others 127,750/38,325). NCA 70.80 and crater 295 (Jaynevy), NCA child 20 + VAT = 23.60. USD at 2,681: 57.2, 38.1, 9.5."
   },
   {
    "id": "family-tanzania:9f78e7a44603",
@@ -1542,26 +1520,37 @@
    "note": "Editorial advice, no fact."
   },
   {
-   "id": "family-tanzania:bd380a841e36",
+   "id": "family-tanzania:458070dd1829",
    "slug": "family-tanzania",
    "path": "sections[4].paragraphs[1]",
-   "sentence": "Car seats may be unavailable or of poor quality, so bring your child's own travel seat and ask the operator whether the rear seats have belts to fix it.",
+   "sentence": "Car seats may be unavailable or of poor quality, so bring your child's own travel seat and book a vehicle whose rear seats have belts to fix it.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://travelhealthpro.org.uk/factsheets/children",
    "evidence": "Travellers should consider taking appropriate safety equipment including car seats as they may be unavailable or of poor quality at some destinations.",
-   "note": ""
+   "note": "Rear-seat belts: practical advice following from the car-seat line."
   },
   {
-   "id": "family-tanzania:c8dd7a2e8bd5",
+   "id": "family-tanzania:9cc7ab274032",
    "slug": "family-tanzania",
    "path": "sections[4].paragraphs[2]",
-   "sentence": "From March 2027 Flightlink flies direct from Arusha to Seronera in an hour, from USD 125 one way (USD 100 from March to May); children aged 2 to 11 pay 90% of the adult fare.",
-   "kind": "price",
+   "sentence": "Flightlink flies direct from Arusha to Seronera in an hour.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://www.flightlink.co.tz/pdf/FLIGHT_SCHEDULES_2027_2028.pdf",
    "evidence": "SERONERA (SEU) Mixed Fleet 1, 2, 3, 4, 5, 6, 7 7:00 8:00 Direct $125.00 $100.00 $300.00",
-   "note": "Header: HIGH SEASON JUNE - FEB, LOW SEASON MAR - MAY, March 2027 - May 2028. Child 90%: safari fare sheet \"Children aged 2 to 11 years pay 90% of the applicable adult fare.\""
+   "note": "Current sheet (to 28 Feb 2027) also: Arusha to Seronera direct 07:00-08:00 (transport-tanzania)."
+  },
+  {
+   "id": "family-tanzania:021c0ffa4f22",
+   "slug": "family-tanzania",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "Until 28 February 2027 agents sell it at USD 120 one way out and USD 210 back, and children aged 2 to 11 pay 90% of the adult fare; from March 2027 one-way seats start at USD 125 out and USD 200 back (USD 100 and USD 165 in March to May).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.flightlink.co.tz/documents/safari-schedules-and-fares",
+   "evidence": "Children aged 2 to 11 years pay 90% of the applicable adult fare.",
+   "note": "PDF behind the page (read 2026-12-08, pdftotext): \"WEF 15TH JULY 2026 TO 28TH FEBRUARY 2027\", ARUSHA -> SERONERA $120, SERONERA -> ARUSHA $210, \"Fares are Oneway, inclusive of taxes and fuel surcharge, NET basis\". 2027-28 PDF: SERONERA from ARK $125.00/$100.00; ARUSHA from SEU $200.00/$165.00 (high/low)."
   },
   {
    "id": "family-tanzania:d7a66caa1b39",
@@ -1575,20 +1564,9 @@
    "note": "Safari fare sheet PDF (firebase link from the cited page): 20 kg combined, includes hand carry, hard-shell not accepted."
   },
   {
-   "id": "family-tanzania:25de21276c00",
-   "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[0]",
-   "sentence": "Give every child's age when you book: each lodge sets its own child rates.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Booking advice."
-  },
-  {
    "id": "family-tanzania:58b6f0f36df9",
    "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[1]",
+   "path": "sections[5].paragraphs[0]",
    "sentence": "In Arusha, **Ahadi Lodge** in Kiranyi has a family room priced for up to four, with breakfast and taxes included: USD 240 a night in December, July and August, USD 160 from March to May and USD 200 in the other months.",
    "kind": "price",
    "verdict": "ok",
@@ -1597,31 +1575,9 @@
    "note": "Family 4 pax: USD 160,00 (Low march, april, may), USD 200,00 (High rest of year), USD 240,00 (Peak december, july, august); \"Rates bases on Bed and Breakfast\"."
   },
   {
-   "id": "family-tanzania:ab6b4637b740",
-   "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "**Outpost Lodge**, in the leafy Corridor area, lets children up to 2 stay free and charges USD 10 for a child aged 3 to 12 sharing the parents' room.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://outpost-lodge.com/rates/",
-   "evidence": "Children 3-12 are $10.00 extra",
-   "note": "Same page: \"Children 0-2 stay free of charge\", \"Children Rates applicable when sharing a room with an adult\"."
-  },
-  {
-   "id": "family-tanzania:4d2d1bf6683f",
-   "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[1]",
-   "sentence": "**Arusha Coffee Lodge**, among the coffee bushes on the western edge of town, has triple rooms for up to three guests, and its coffee estate tour costs USD 40 per adult and USD 30 per child.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://elewanacollection.com/arusha-coffee-lodge/rates-and-seasons",
-   "evidence": "Guided coffee estate tour, roasting & tasting | Min-2 : Max-10 guests",
-   "note": "Followed by adult 40, child 30 in the table; \"Triple room (up to 3 guests)\"."
-  },
-  {
    "id": "family-tanzania:36bacc8d401e",
    "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[2]",
+   "path": "sections[5].paragraphs[1]",
    "sentence": "**Country Lodge Karatu** has triple rooms at USD 300 a night half board from December 2026 to March 2027, with USD 45 for a child aged 6 to 12 sharing.",
    "kind": "price",
    "verdict": "ok",
@@ -1632,7 +1588,7 @@
   {
    "id": "family-tanzania:06fdc298b3e8",
    "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[2]",
+   "path": "sections[5].paragraphs[1]",
    "sentence": "**Tloma Lodge** has a family room of two rooms with a connecting door, and **Ngorongoro Farm House** a suite of two interconnecting bedrooms recommended for families; at both, children under 3 stay free and children aged 3 to 16 sharing with two adults pay half the adult rate.",
    "kind": "price",
    "verdict": "ok",
@@ -1641,9 +1597,20 @@
    "note": "Child policy: \"Children under 3 years – Complimentary\", \"Children aged (3 to 16 years) sharing with two adults – 50% discount on the adult sharing rate\"; Farm House page: \"The suite has 2-bedroomed interconnecting rooms ... mostly recommended for families\", same policy."
   },
   {
+   "id": "family-tanzania:df024e7297d8",
+   "slug": "family-tanzania",
+   "path": "sections[5].paragraphs[2]",
+   "sentence": "Children under 3 stay free, and the camp prices the family tent by how the family fills it.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
+   "evidence": "Children in family rooms – Rate according to the room configuration",
+   "note": "Same page: \"Children under 3 years – Complimentary\"."
+  },
+  {
    "id": "family-tanzania:493a5d6ea761",
    "slug": "family-tanzania",
-   "path": "sections[5].paragraphs[3]",
+   "path": "sections[5].paragraphs[2]",
    "sentence": "The camp closes in April and has only one family tent, so book it before anything else.",
    "kind": "date",
    "verdict": "ok",
@@ -1652,26 +1619,26 @@
    "note": "Same page: \"has 10 Tents and 1 family tent\"."
   },
   {
-   "id": "family-tanzania:fafecc77452b",
+   "id": "family-tanzania:80789577e303",
    "slug": "family-tanzania",
    "path": "sections[6].paragraphs[0]",
-   "sentence": "At Paje, Jambiani and Bwejuu on the east coast the sea drains hundreds of metres out at low tide, so the swim comes only a few hours either side of high water; at low tide the hotel pool does the work.",
+   "sentence": "At Paje, Jambiani and Bwejuu on the east coast the sea drains hundreds of metres out at low tide, so the swim comes only a few hours either side of high water.",
    "kind": "time",
    "verdict": "ok",
    "source": "https://kendwa.com/destinations/kendwa-beach/",
    "evidence": "the sea retreats for hundreds of metres at low tide and swimming is only possible for a few hours either side of high water",
-   "note": ""
+   "note": "Carried from the precheck verdict of the same sentence (trimmed)."
   },
   {
-   "id": "family-tanzania:3d0a1ba2b159",
+   "id": "family-tanzania:6f51141f5744",
    "slug": "family-tanzania",
    "path": "sections[6].paragraphs[1]",
-   "sentence": "On Kendwa beach, **Zuri Zanzibar** lists kids' activities among its services and has a three-bedroom villa for families; its own reservations reopen on 15 January 2027.",
+   "sentence": "The upper-tier resort there lists kids' activities and has a three-bedroom villa, but takes no reservations until 15 January 2027, so for Christmas and New Year book the bungalow.",
    "kind": "date",
    "verdict": "ok",
    "source": "https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar",
    "evidence": "Reservations are temporarily unavailable and will resume on 15 January 2027.",
-   "note": "Same page lists \"Kids activities\"; Go2Africa: \"A three-bedroom unit provides a spacious setting for families\"."
+   "note": "Same page lists \"Kids activities\"; Go2Africa: \"A three-bedroom unit provides a spacious setting for families\". The bungalow: Kendwa Rocks rooms page \"Family Pool Bungalow ... Sleeps 5\", breakfast included; hotels named in where-to-stay-zanzibar (Kendwa: Kendwa Rocks mid-range, Zuri upper)."
   },
   {
    "id": "family-tanzania:2b83e1c6ef70",
@@ -1707,17 +1674,6 @@
    "note": "Included: Entry fees, Giant Tortoises; crossing 25-30 min from Easy Travel (\"The crossing typically takes around 25 to 30 minutes\")."
   },
   {
-   "id": "family-tanzania:cf01b669b375",
-   "slug": "family-tanzania",
-   "path": "sections[6].paragraphs[2]",
-   "sentence": "In Jozani forest, Zanzibar's red colobus monkeys feed in the trees beside the path, on a 3 to 4 hour tour at USD 35 per person.",
-   "kind": "price",
-   "verdict": "ok",
-   "source": "https://gozanzibartransfers.com/tours/jozani-forest",
-   "evidence": "3-4 hours Hotel pickup Small groups Book This Tour $ 35 per person",
-   "note": ""
-  },
-  {
    "id": "family-tanzania:f1aed66cd082",
    "slug": "family-tanzania",
    "path": "sections[6].paragraphs[3]",
@@ -1729,31 +1685,53 @@
    "note": "Same FAQ: \"US$85 for adults and children aged 15 and over\", \"Everything is included except for transport to and from Fumba\", lunch buffet with lobster, grilled fish and calamari."
   },
   {
-   "id": "family-tanzania:a8d885b662db",
+   "id": "family-tanzania:b90852446074",
    "slug": "family-tanzania",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "Spanish Dancer Divers' snorkelling day to the Mnemba reef costs USD 110 per person from Nungwi and includes the marine fee, which is USD 10 per child against USD 25 per adult, with under-fives free.",
+   "path": "sections[6].paragraphs[4]",
+   "sentence": "Children pay Zanzibar's Infrastructure Tax too, USD 1 to 5 per guest per day by the hotel's star rating; our Zanzibar beaches guide compares the coasts.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-revises-marine-conservation-entry-fees-5177588",
-   "evidence": "non-East African tourists will continue to pay $25 per adult and $10 per child",
-   "note": "Spanish Dancer Divers page: \"Marine park fees\" included, \"Price $110 per person (For pre-booking $99)\". Under-fives: \"Entry remains free for children under five.\""
+   "source": "https://www.zanrevenue.org/tax/infrastructure-tax",
+   "evidence": "the rate ranges from $ 1 to $ 5 per person per day depend of the hotel star rate",
+   "note": "Every guest, no child rate named (ZRA page and the Act); wording as money-tanzania. Act PDF rates differ (open item for money-tanzania)."
   },
   {
-   "id": "family-tanzania:e158c4f0cdda",
+   "id": "family-tanzania:22103d215d4f",
    "slug": "family-tanzania",
-   "path": "sections[6].paragraphs[3]",
-   "sentence": "Boats sail only when the sea allows, so keep a spare day.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Weather advice, no figure."
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "**When to go:** the July and August school holidays fall in the cool, dry high season, but the herds are then in the far north, around the Mara River, beyond the central Serengeti of this plan.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://www.nationalgeographic.com/travel/article/how-to-plan-a-trip-to-see-africas-great-migration",
+   "evidence": "before pushing on towards Kenya’s Maasai Mara between July and August",
+   "note": "NASA: \"By June or July, they arrive in the northern Serengeti plains\". School holidays and the dry high season: general (season line from FCDO and Lonely Planet)."
+  },
+  {
+   "id": "family-tanzania:4d378b561562",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "From about December to March they are on the short-grass plains around Ndutu, with calving peaking in February.",
+   "kind": "date",
+   "verdict": "ok",
+   "source": "https://science.nasa.gov/earth/earth-observatory/circling-the-serengeti-145568/",
+   "evidence": "From December to March, the majority of wildebeest congregate in Ndutu for food. Each February, wildebeest mothers give birth",
+   "note": "Wording as best-time-tanzania."
+  },
+  {
+   "id": "family-tanzania:27be21a19a38",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[0]",
+   "sentence": "The long rains, March to May, bring the low-season rates: Ahadi's family room is USD 160 and the Seronera flight from USD 100, but Kati Kati closes in April.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.ahadilodge.com/rates/",
+   "evidence": "Rates are inclusive of government taxes",
+   "note": "Ahadi family 4 pax USD 160,00 (Low march, april, may) (precheck note). Flightlink 2027-28: Arusha to Seronera $100.00 low season (MAR - MAY). Kati Kati: \"open all year except April\". Long rains March to May: season line (FCDO end of March to May; best-time about mid-March to May)."
   },
   {
    "id": "family-tanzania:f1d68013fd5e",
    "slug": "family-tanzania",
-   "path": "sections[7].paragraphs[0]",
+   "path": "sections[7].paragraphs[1]",
    "sentence": "**One week, children aged about 6 and over:** follow our 7-day safari: a night in Arusha, one in Tarangire, two in the central Serengeti and two in the Ngorongoro highlands around Karatu, flying home on day 7.",
    "kind": "number",
    "verdict": "general",
@@ -1762,31 +1740,53 @@
    "note": "Cross-reference to tanzania-7-days, whose answer reads \"Arusha 1, Tarangire 1, the central Serengeti 2 and the Ngorongoro highlands 2, and fly home on day 7\"."
   },
   {
-   "id": "family-tanzania:dc02ef407727",
-   "slug": "family-tanzania",
-   "path": "sections[7].paragraphs[0]",
-   "sentence": "Day 3, from Tarangire to the Serengeti, is the long drive; book the Serengeti camp first.",
-   "kind": "rule",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Cross-reference to the 7-day itinerary (day 3 Tarangire to the Serengeti)."
-  },
-  {
-   "id": "family-tanzania:fae4407c1539",
+   "id": "family-tanzania:658c96b209bc",
    "slug": "family-tanzania",
    "path": "sections[7].paragraphs[2]",
-   "sentence": "After the last crater morning, fly from Arusha to Zanzibar, 1 hour 15 minutes, at USD 319 return per adult on Flightlink's published fare to 28 February 2027 and USD 300 from March 2027.",
+   "sentence": "The crater descent gate is 1 to 1½ hours from Karatu and closes at 16:00, so leave early and spend the morning on the floor.",
+   "kind": "time",
+   "verdict": "ok",
+   "source": "https://www.ngorongorocrater.org/regulations.html",
+   "evidence": "except for the Seneto Descent Gate, which close at 1600 hours",
+   "note": "Jaynevy: \"From Karatu you can be at the descent gate in 1 to 11⁄2 hours\"."
+  },
+  {
+   "id": "family-tanzania:6942c756533e",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "Each entry to the Ngorongoro Conservation Area is a new 24-hour fee for every child aged 5 and over.",
    "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.ngorongorocratertanzania.org/ngorongoro-conservation-area-rates",
+   "evidence": "FOREIGN NON RESIDENTS Above the age of 16 years 60 Aged between 5 years and below 16 years 20 Below 5years free",
+   "note": "Each entry a new 24-hour permit: as ngorongoro-crater (operators: charged per 24 hours from entry, paid each way on the Serengeti road). Child fee USD 20 + 18% VAT from age 5 (table row USD 23.60)."
+  },
+  {
+   "id": "family-tanzania:4ea7c56ddb44",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[3]",
+   "sentence": "After the last crater morning, fly from Arusha to Zanzibar, 1 hour 15 minutes.",
+   "kind": "time",
    "verdict": "ok",
    "source": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
    "evidence": "ARUSHA ZANZIBAR 10:00 11:15 Direct AT72 are available $319 $300",
-   "note": "Return fare columns (gross 319, net 300) valid 15 July 2026 to 28 February 2027; 2027-28 sheet \"ZANZIBAR (ZNZ) AT7 ... $215.00 $175.00 $300.00\" (return all year)."
+   "note": "1 h 15 min valid to 28 Feb 2027."
+  },
+  {
+   "id": "family-tanzania:8b68d862249e",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[3]",
+   "sentence": "Until 28 February 2027 Flightlink prints only a return fare, USD 319, and prices one-way seats in its booking system; from March 2027 one-way seats start at USD 215, or USD 175 in March to May.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.flightlink.co.tz/pdf/FLIGHT_SCHEDULES_2027_2028.pdf",
+   "evidence": "ZANZIBAR (ZNZ) AT7 1, 2, 3, 4, 5, 6, 7 10:00 11:10 Direct $215.00 $175.00 $300.00",
+   "note": "Domestic sheet to 28 Feb 2027 (PDF behind the page): return gross $319, \"Oneway Fares are available on our system\"; children 2-11 at 90%. 2027-28 columns: ONW - FROM high (June-Feb), ONW - FROM low (Mar-May), RETURN."
   },
   {
    "id": "family-tanzania:7dc129a31d85",
    "slug": "family-tanzania",
-   "path": "sections[7].paragraphs[2]",
+   "path": "sections[7].paragraphs[3]",
    "sentence": "Spend a night in Stone Town, then six on the beach at Kendwa or Nungwi, and fly home from Zanzibar on day 14: thirteen nights in all.",
    "kind": "number",
    "verdict": "general",
@@ -1795,15 +1795,59 @@
    "note": "Itinerary arithmetic: 6 safari nights + 1 Stone Town + 6 beach = 13 nights, home on day 14."
   },
   {
-   "id": "family-tanzania:1c0e35525e1c",
+   "id": "family-tanzania:ea458da1f3bb",
    "slug": "family-tanzania",
-   "path": "sections[7].paragraphs[2]",
-   "sentence": "Our 10-day itinerary runs the same route with a shorter beach stay.",
-   "kind": "number",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "Cross-reference."
+   "path": "sections[8].paragraphs[0]",
+   "sentence": "For two adults and two children aged 6 to 12 on the one-week route in February 2027, the safari costs about USD 8,800 on the ground, about USD 2,200 per person, at each lodge's published rate and child terms for that month (2026 rates where 2027 is not yet listed).",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/country-lodge-karatu-tanzania/",
+   "evidence": "2 Adults sharing a room with children – Double adult rate + Child rate",
+   "note": "Arithmetic (USD, Feb 2027, 2 adults + 2 children 6-12): rooms Ahadi 200 + Baobab family suite 820 + Kati Kati (430 + 0.75 x 430 = 752.50) x 1.18 VAT x 2 = 1,775.90 + Country Lodge FB (250 + 2 x 50) x 2 = 700 -> 3,495.90; fees (Tarangire 332,150 + Serengeti 2 x 459,900 = TZS 1,251,950 / 2,681 = 466.97) + NCA 3 x (2 x 70.80 + 2 x 23.60) = 566.40 + crater 295 + Olduvai 2 x 35.40 + 2 x 11.80 = 94.40 -> 1,422.77; concession Tarangire TZS 255,500 / 2,681 = 95.30 + Kati Kati campsite 2 x (2 x 71 + 2 x 11.80) = 331.20 -> 426.50; vehicle 6 x 220 = 1,320 + entries about 100 (tanzania-7-days); transfer 4 x 60 = 240; meals Ahadi dinner 2 x 20 + 2 x 10 = 60 + Baobab lunch 4 x 25 = 100 + Kati Kati picnic 4 x 15 = 60 + Lilac 4 x 14,000 + Rivertrees 4 x 38,000 = TZS 208,000 = 77.58 -> 297.58; tips 4 x 15 x 6 = 360; visas 200 + insurance 132 = 332; subtotal 7,994.75; buffer 799.48; total 8,794.23 -> about 8,800; per person 2,198.56 -> 2,200; flights 4 x 810 = 3,240 -> 12,034 (table lines 8,000 + 800 = 8,800, + 3,240 = 12,040)."
+  },
+  {
+   "id": "family-tanzania:a8f6e627f33c",
+   "slug": "family-tanzania",
+   "path": "sections[8].paragraphs[1]",
+   "sentence": "| Two adults and two children (USD) | Amount |\n|---|---:|\n| Ahadi Lodge family room, 1 night, breakfast | 200 |\n| The 7-day plan's Tarangire camp, family suite, 1 night, full board | 820 |\n| Kati Kati family tent, 2 nights, full board, plus 18% VAT | 1,780 |\n| Country Lodge Karatu, 2 nights, full board | 700 |\n| Park, Conservation Area, crater and Olduvai fees | 1,420 |\n| Concession and campsite fees | 430 |\n| Vehicle with driver-guide, six days, and its entries | 1,420 |\n| Airport transfer, USD 60 per person | 240 |\n| Meals outside full board | 300 |\n| Tips, USD 15 per person per day for six days | 360 |\n| Visas and inbound insurance | 330 |\n| 10% buffer | 800 |\n| Total | about 8,800 |",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/baobab-tented-camp-tarangire-national-park/",
+   "evidence": "Semi-permanent En suite Luxury Tents which include a family room",
+   "note": "Arithmetic (USD, Feb 2027, 2 adults + 2 children 6-12): rooms Ahadi 200 + Baobab family suite 820 + Kati Kati (430 + 0.75 x 430 = 752.50) x 1.18 VAT x 2 = 1,775.90 + Country Lodge FB (250 + 2 x 50) x 2 = 700 -> 3,495.90; fees (Tarangire 332,150 + Serengeti 2 x 459,900 = TZS 1,251,950 / 2,681 = 466.97) + NCA 3 x (2 x 70.80 + 2 x 23.60) = 566.40 + crater 295 + Olduvai 2 x 35.40 + 2 x 11.80 = 94.40 -> 1,422.77; concession Tarangire TZS 255,500 / 2,681 = 95.30 + Kati Kati campsite 2 x (2 x 71 + 2 x 11.80) = 331.20 -> 426.50; vehicle 6 x 220 = 1,320 + entries about 100 (tanzania-7-days); transfer 4 x 60 = 240; meals Ahadi dinner 2 x 20 + 2 x 10 = 60 + Baobab lunch 4 x 25 = 100 + Kati Kati picnic 4 x 15 = 60 + Lilac 4 x 14,000 + Rivertrees 4 x 38,000 = TZS 208,000 = 77.58 -> 297.58; tips 4 x 15 x 6 = 360; visas 200 + insurance 132 = 332; subtotal 7,994.75; buffer 799.48; total 8,794.23 -> about 8,800; per person 2,198.56 -> 2,200; flights 4 x 810 = 3,240 -> 12,034 (table lines 8,000 + 800 = 8,800, + 3,240 = 12,040). Baobab family suite USD 820 for 6 Jan-29 Feb 2026 (rate table), VAT included; Ahadi family room USD 200 (rest of year) with taxes; Joagro \"6 to 8 days USD 220\"; Jaynevy transfer \"US$60 per person each way\"; tips USD 15 per person per day (money-tanzania); visas 4 x 50, insurance 132 (section 1)."
+  },
+  {
+   "id": "family-tanzania:87d1b255e85c",
+   "slug": "family-tanzania",
+   "path": "sections[8].paragraphs[2]",
+   "sentence": "Kati Kati is a double tent at USD 430 plus the children's tent at 25% off, its rate for children in their own room; Country Lodge is USD 250 for two adults plus USD 50 per child.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
+   "evidence": "Children aged 3 to 16 years occupying their own room – 25% discount on the adult sharing rate",
+   "note": "Kati Kati double USD 430 for 1 Jan-31 Mar 2026 (rate table). Country Lodge full board 1 Dec 2026-31 Mar 2027: double USD 250, child aged 6-12 sharing USD 50 (rate table)."
+  },
+  {
+   "id": "family-tanzania:6390729aefcf",
+   "slug": "family-tanzania",
+   "path": "sections[8].paragraphs[2]",
+   "sentence": "The fees use the rates above, Olduvai at USD 35.40 per adult and USD 11.80 per child, and Kati Kati's campsite fee of USD 71 per adult and USD 11.80 per child a night.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://africanspicesafaris.com/tour/kati-kati-tented-camp-serengeti-tanzania/",
+   "evidence": "Special Camping fees (Conservation Fees) – 71 US Dollars per adult per night & 11.8 US Dollars per child (2-15.99 years) per night, VAT inclusive",
+   "note": "Olduvai: ngorongorocratertanzania.org \"Visiting Olduvai Gorge and Laetoli footprints ... 16 years and above ... 30 ... Children aged 5 years and below 15 years ... 10\" (VAT exclusive; x 1.18 = 35.40 and 11.80)."
+  },
+  {
+   "id": "family-tanzania:137737886b4f",
+   "slug": "family-tanzania",
+   "path": "sections[8].paragraphs[3]",
+   "sentence": "Flights are the one line apart: London to Kilimanjaro returns start at about GBP 625, about USD 810 a seat, which brings the family's week to about USD 12,040.",
+   "kind": "price",
+   "verdict": "ok",
+   "source": "https://www.kayak.co.uk/flight-routes/London-LON/Kilimanjaro-JRO",
+   "evidence": "£625 Multi-carrier",
+   "note": "GBP 625 x 1.2978 (BoE 3 Dec 2026, as tanzania-7-days) = 811 -> 810 per seat; 8,800 + 4 x 810 = 12,040 (child fares not discounted in this estimate)."
   },
   {
    "id": "family-tanzania:50510919d2a5",
@@ -1839,26 +1883,15 @@
    "note": ""
   },
   {
-   "id": "family-tanzania:ec220346f841",
-   "slug": "family-tanzania",
-   "path": "faqs[1].q",
-   "sentence": "What are the Serengeti park fees for children?",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "FAQ question."
-  },
-  {
-   "id": "family-tanzania:75ca5160528e",
+   "id": "family-tanzania:2c8248d9129a",
    "slug": "family-tanzania",
    "path": "faqs[1].a",
-   "sentence": "Children aged 5 to 15 pay TZS 51,100 (about USD 19) per 24 hours, against TZS 178,850 (about USD 67) for an adult, and under-fives enter free.",
+   "sentence": "About USD 8,800 on the ground for two adults and two children aged 6 to 12 on the one-week route in February 2027, or about USD 12,040 with flights from London.",
    "kind": "price",
    "verdict": "ok",
-   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
-   "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":51100",
-   "note": "Adult 178850 in the same data; under-5 free on the tariff page."
+   "source": "https://africanspicesafaris.com/tour/country-lodge-karatu-tanzania/",
+   "evidence": "2 Adults sharing a room with children – Double adult rate + Child rate",
+   "note": "Arithmetic (USD, Feb 2027, 2 adults + 2 children 6-12): rooms Ahadi 200 + Baobab family suite 820 + Kati Kati (430 + 0.75 x 430 = 752.50) x 1.18 VAT x 2 = 1,775.90 + Country Lodge FB (250 + 2 x 50) x 2 = 700 -> 3,495.90; fees (Tarangire 332,150 + Serengeti 2 x 459,900 = TZS 1,251,950 / 2,681 = 466.97) + NCA 3 x (2 x 70.80 + 2 x 23.60) = 566.40 + crater 295 + Olduvai 2 x 35.40 + 2 x 11.80 = 94.40 -> 1,422.77; concession Tarangire TZS 255,500 / 2,681 = 95.30 + Kati Kati campsite 2 x (2 x 71 + 2 x 11.80) = 331.20 -> 426.50; vehicle 6 x 220 = 1,320 + entries about 100 (tanzania-7-days); transfer 4 x 60 = 240; meals Ahadi dinner 2 x 20 + 2 x 10 = 60 + Baobab lunch 4 x 25 = 100 + Kati Kati picnic 4 x 15 = 60 + Lilac 4 x 14,000 + Rivertrees 4 x 38,000 = TZS 208,000 = 77.58 -> 297.58; tips 4 x 15 x 6 = 360; visas 200 + insurance 132 = 332; subtotal 7,994.75; buffer 799.48; total 8,794.23 -> about 8,800; per person 2,198.56 -> 2,200; flights 4 x 810 = 3,240 -> 12,034 (table lines 8,000 + 800 = 8,800, + 3,240 = 12,040)."
   },
   {
    "id": "family-tanzania:771b62d5dc8f",
@@ -1869,34 +1902,12 @@
    "verdict": "ok",
    "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1666341420-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE.pdf",
    "evidence": "Children under the age of 12 years are not allowed above 3000 amsl.",
-   "note": ""
-  },
-  {
-   "id": "family-tanzania:72bc170d316b",
-   "slug": "family-tanzania",
-   "path": "faqs[3].q",
-   "sentence": "Is there a malaria-free safari in Tanzania?",
-   "kind": "price",
-   "verdict": "general",
-   "source": "",
-   "evidence": "",
-   "note": "FAQ question."
-  },
-  {
-   "id": "family-tanzania:a00674dea000",
-   "slug": "family-tanzania",
-   "path": "faqs[3].a",
-   "sentence": "The risk is high everywhere in Tanzania below 1,800 m, Zanzibar included, so the whole family takes tablets chosen by a travel clinic for each child's age and weight.",
-   "kind": "number",
-   "verdict": "ok",
-   "source": "https://travelhealthpro.org.uk/country/220/tanzania",
-   "evidence": "There is a high risk of malaria in all areas of Tanzania below 1,800m (including Zanzibar)",
-   "note": "Dose by weight: children factsheet."
+   "note": "Brochure dated 2020; restored FAQ (the guide needs four FAQs)."
   },
   {
    "id": "family-tanzania:4a27a21f46d0",
    "slug": "family-tanzania",
-   "path": "faqs[4].a",
+   "path": "faqs[3].a",
    "sentence": "On the east coast, at Paje and Jambiani, the sea goes far out at low tide and the swim comes only a few hours either side of high water.",
    "kind": "time",
    "verdict": "ok",
@@ -2334,6 +2345,149 @@
    "source": "",
    "evidence": "",
    "note": "'its single family tent goes first' is not on any page; kept the April closure and the one family tent."
+  },
+  {
+   "id": "family-tanzania:32043485fc05",
+   "slug": "family-tanzania",
+   "path": "answer",
+   "sentence": "Apply for an e-visa for every child (USD 50 each, no child rate) and buy the inbound insurance, free for ages 0 to 2 and USD 22 for ages 3 to 17 on the mainland policy.",
+   "kind": "price",
+   "verdict": "removed",
+   "source": "https://www.nicinsurance.co.tz",
+   "evidence": "Ages 0–2 Free cover 50% Ages 3–17 Half price Total · USD 44 per adult",
+   "note": "removed: answer box rewritten (finding 1); insurance details stay in section 1."
+  },
+  {
+   "id": "family-tanzania:10d6244eb1fd",
+   "slug": "family-tanzania",
+   "path": "answer",
+   "sentence": "See a travel clinic four to six weeks ahead: all of Tanzania below 1,800 m, Zanzibar included, is a malaria area, and tablets are dosed by each child's weight.",
+   "kind": "number",
+   "verdict": "removed",
+   "source": "https://travelhealthpro.org.uk/country/220/tanzania",
+   "evidence": "There is a high risk of malaria in all areas of Tanzania below 1,800m (including Zanzibar)",
+   "note": "removed: answer box rewritten to nights, booking order and two prices (finding 1); the malaria facts stay in section 2."
+  },
+  {
+   "id": "family-tanzania:560a217ab32b",
+   "slug": "family-tanzania",
+   "path": "answer",
+   "sentence": "Under-fives enter the parks free and children aged 5 to 15 pay TZS 51,100 (about USD 19) a day in the Serengeti.",
+   "kind": "price",
+   "verdict": "removed",
+   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
+   "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":51100",
+   "note": "removed: answer box rewritten (finding 1); the Serengeti child fee is restated in the new answer."
+  },
+  {
+   "id": "family-tanzania:1746d317b3ad",
+   "slug": "family-tanzania",
+   "path": "answer",
+   "sentence": "On Kilimanjaro, TANAPA allows no child under 12 above 3,000 m.",
+   "kind": "number",
+   "verdict": "removed",
+   "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1666341420-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE.pdf",
+   "evidence": "Children under the age of 12 years are not allowed above 3000 amsl.",
+   "note": "removed: answer box rewritten (finding 1); the Kilimanjaro rule stays in section 3."
+  },
+  {
+   "id": "family-tanzania:e6e8b15ce853",
+   "slug": "family-tanzania",
+   "path": "sections[0].paragraphs[0]",
+   "sentence": "The ordinary e-visa costs USD 50 for one entry and up to 90 days (US citizens take the USD 100 multiple-entry visa), so a family of four pays USD 200 before it flies.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.us.tzembassy.go.tz/services/category/visa-information",
+   "evidence": "Fee rates for Ordinary visa is US $50, except for the following Nationals with their specific visa rates in brackets; Pakistan (US $200), USA-(US $100)",
+   "note": "fixed: visa exceptions incomplete (Irish citizens USD 100 missing, visa on arrival missing); rewritten to match entry-tanzania (review fix round 2026-12-08, finding 4)."
+  },
+  {
+   "id": "family-tanzania:b575a4c8e925",
+   "slug": "family-tanzania",
+   "path": "sections[2].bullets[0]",
+   "sentence": "**Game drives:** children of any age can ride in the vehicle, though TANAPA, the national parks authority, notes that children under 6 may not be allowed on some game drives, and each operator and camp sets its own rules.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.tanzaniaparks.go.tz/api/activities?pagination%5BpageSize%5D=100",
+   "evidence": "\"question\":\"Can I bring children?\",\"answer\":\"Yes, but children under 6 may not be allowed on some game drives.\"",
+   "note": "fixed: vague; rewritten with the operators' age rules from safari-tanzania (finding 10)."
+  },
+  {
+   "id": "family-tanzania:c7287cf4c662",
+   "slug": "family-tanzania",
+   "path": "sections[2].bullets[0]",
+   "sentence": "Ask before you book.",
+   "kind": "rule",
+   "verdict": "removed",
+   "source": "",
+   "evidence": "",
+   "note": "removed: \"Ask before you book\" cut (finding 10)."
+  },
+  {
+   "id": "family-tanzania:d77fdaba07a0",
+   "slug": "family-tanzania",
+   "path": "sections[2].bullets[3]",
+   "sentence": "**Kilimanjaro:** TANAPA's published safety rules do not allow children under 12 above 3,000 m, so a summit climb is for families whose youngest is 12 or over; Altezza Travel's scheduled February departure takes climbers aged 12 to 70.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.tanzaniaparks.go.tz/uploads/publications/en-1666341420-TANAPA%20GENERAL%20BROCHURES%202020-WEBSITE.pdf",
+   "evidence": "Children under the age of 12 years are not allowed above 3000 amsl.",
+   "note": "fixed: Altezza departure sentence cut, Materuni sourced with a price (finding 14)."
+  },
+  {
+   "id": "family-tanzania:923706cbbf56",
+   "slug": "family-tanzania",
+   "path": "sections[3].paragraphs[1]",
+   "sentence": "| Fee | Adult | Child aged 5 to 15 | Under 5 |\n|---|---|---|---|\n| Serengeti, per 24 hours | TZS 178,850 (about USD 67) | TZS 51,100 (about USD 19) | Free |\n| Tarangire, Lake Manyara, Arusha National Park, per 24 hours | TZS 127,750 (about USD 48) | TZS 38,325 (about USD 14) | Free |\n| Lodge or camp inside a national park, per night | TZS 102,200 (about USD 38) in Tarangire, Lake Manyara and Arusha | TZS 25,550 (about USD 10) | Free |\n| Ngorongoro Conservation Area, per 24 hours | USD 70.80 | USD 23.60 | Free |\n| Ngorongoro Crater descent | USD 295 per vehicle | Included | Included |",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
+   "evidence": "\"Park\":\"Tarangire National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":38325",
+   "note": "fixed: Serengeti adult concession missing; row completed and child scope stated from the tariff API (finding 5)."
+  },
+  {
+   "id": "family-tanzania:c8dd7a2e8bd5",
+   "slug": "family-tanzania",
+   "path": "sections[4].paragraphs[2]",
+   "sentence": "From March 2027 Flightlink flies direct from Arusha to Seronera in an hour, from USD 125 one way (USD 100 from March to May); children aged 2 to 11 pay 90% of the adult fare.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.flightlink.co.tz/pdf/FLIGHT_SCHEDULES_2027_2028.pdf",
+   "evidence": "SERONERA (SEU) Mixed Fleet 1, 2, 3, 4, 5, 6, 7 7:00 8:00 Direct $125.00 $100.00 $300.00",
+   "note": "fixed: Seronera fare given only from March 2027; current agent fare added (finding 7)."
+  },
+  {
+   "id": "family-tanzania:3d0a1ba2b159",
+   "slug": "family-tanzania",
+   "path": "sections[6].paragraphs[1]",
+   "sentence": "On Kendwa beach, **Zuri Zanzibar** lists kids' activities among its services and has a three-bedroom villa for families; its own reservations reopen on 15 January 2027.",
+   "kind": "date",
+   "verdict": "fixed",
+   "source": "https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar",
+   "evidence": "Reservations are temporarily unavailable and will resume on 15 January 2027.",
+   "note": "fixed: research-style wording and unclear booking status; rewritten (finding 8)."
+  },
+  {
+   "id": "family-tanzania:fae4407c1539",
+   "slug": "family-tanzania",
+   "path": "sections[7].paragraphs[2]",
+   "sentence": "After the last crater morning, fly from Arusha to Zanzibar, 1 hour 15 minutes, at USD 319 return per adult on Flightlink's published fare to 28 February 2027 and USD 300 from March 2027.",
+   "kind": "price",
+   "verdict": "fixed",
+   "source": "https://www.flightlink.co.tz/documents/regional-domestic-schedules",
+   "evidence": "ARUSHA ZANZIBAR 10:00 11:15 Direct AT72 are available $319 $300",
+   "note": "fixed: return fare quoted for a one-way plan; one-way fares and the booking-system note now (finding 6)."
+  },
+  {
+   "id": "family-tanzania:75ca5160528e",
+   "slug": "family-tanzania",
+   "path": "faqs[1].a",
+   "sentence": "Children aged 5 to 15 pay TZS 51,100 (about USD 19) per 24 hours, against TZS 178,850 (about USD 67) for an adult, and under-fives enter free.",
+   "kind": "price",
+   "verdict": "removed",
+   "source": "https://www.tanzaniaparks.go.tz/api/tariff-items?filters%5BCategory%5D%5B%24eq%5D=Entrance&pagination%5BpageSize%5D=1000",
+   "evidence": "\"Park\":\"Serengeti National Park\",\"Category\":\"Entrance\",\"RevenueCode\":\"REV0002\",\"ProductName\":\"Entrance Children 5 - 15 Years (NR)\",\"Season\":\"ALL\",\"FromDate\":\"2026-07-01\",\"ToDate\":\"2027-06-30\",\"Currency\":\"TZS\",\"Amount\":51100",
+   "note": "removed: Serengeti-fee FAQ cut as a repeat of the body and answer (finding 15)."
   }
  ],
  "updated": "2026-12-08"

@@ -714,3 +714,15 @@ Guide `family-tanzania` stays `drafted`, no `factCheckedOn`.
   (2) Zanzibar Infrastructure Tax: ZRA web page USD 1-5 vs the consolidated Act USD 2/4/5/10 — affects `money-tanzania`
   (not edited). (3) Approx USD amounts use the BoT rate of 1 December (TZS 2,681), as the other guides. (4) Flightlink
   safari fare sheet and the WHO page are script-rendered: quotes come from the PDF behind the page and from WebFetch.
+
+### Review fix round (family guide, 2026-12-08)
+
+Editor: Claude (reviewer's editing pass, section 2b; not the writer or the prechecker), one round plus a re-read of the touched items.
+Contract: the blind score (7/10) and its 15 findings in `.work/family-scores/tanzania-findings.md`; per-item results in
+`.work/family-scores/tanzania-fixes.md`. All 9 booking-critical items are fixed (item 9, the Stay22 base, by the precheck), and all 6 other items are fixed.
+Changes: the answer box now gives nights by base, what to book first and two key prices. A new section, "What a family week costs", prices the week for two adults and two children aged 6 to 12 on the 7-day route in February 2027: about USD 8,800 on the ground (USD 2,200 each) and about USD 12,040 with London flights (arithmetic in `review.notes`).
+Also new: the health form; the Irish visa fee and the visa on arrival, as in entry-tanzania; and the Serengeti adult concession. The child concession is now scoped to all four parks, as the tariff data lists it. The Seronera fares to 28 February 2027 come before the March 2027 fares, and the Zanzibar flight now uses one-way fares.
+Further: tsetse flies, game-drive ages from the safari-tanzania operators, the crater timing from Karatu, Materuni priced from Altezza's page, the Infrastructure Tax amount and a when-to-go paragraph.
+Zuri, Kendwa Rocks and Baobab are no longer named in the body, because they sit outside the Stay22 entry's bases. Reader text is about 2,700 words.
+`claims.py check` passes. The guide stays `drafted`, with no `factCheckedOn`, for the separate checker.
+Assumption for the checker: Kati Kati prices family rooms "according to the room configuration". The budget uses a double tent plus a children's tent at its own-room child rate (25% off).
