@@ -6,6 +6,75 @@
 
 The English edition was accepted on 2026-12-05. Its 20 guides and registry entries retain their existing `published` status, and their `factCheckedOn`, `photosApprovedOn` and `offersCheckedOn` dates are 2026-12-05. See the original [PR #9](https://github.com/YukiIkemori/africa/pull/9) and the independent English review below.
 
+## Family guide (2026-12-08)
+
+Stage: **english-drafted** (family guide only; the rest of the edition is unchanged). Branch `family-mauritius` (local worktree), from `origin/main` 33e51ca.
+- New guide `content/mauritius/en/family-mauritius.json` ("Mauritius with children", `kind: planning`), registry `status: drafted`, review `drafted`, no `factCheckedOn`.
+  Nine sections: documents per child (passport, one All in One Travel Form each, consent letter per Canada, yellow fever over 1 year,
+  tourist fee from 12), health (no malaria, dengue/chikungunya, heat), lagoons and sea safety (beach table), coast and room (Sugar Beach family
+  room and kids club, LUX* Belle Mare, Eden Villa, Shandrani kids club), taxis and car seats, days out (Casela Good Morning Safari, La Vanille,
+  Île aux Cerfs packages, Chamarel, Ebony Forest, age limits), when to go, a one-week plan (Flic en Flac 3 + Belle Mare 3) and a two-week
+  outline (+ Grand Baie and Blue Bay) with a ticket total for a family of four. 5 FAQs, 51 sources, 5 new photos (family-mauritius-1..5).
+- `site/stay-picks.json`: `mauritius/family-mauritius` -> `where-to-stay-mauritius`, bases Flic en Flac, Belle Mare, Blue Bay, `after: 3`
+  (box after "Choosing the coast and the room"); `_note` sentence added. Checked by a temporary local publish: box after section 4, inline hotel links.
+- Open items for the precheck: Mauritius Car Rental's baby-seat price conflicts between its conditions (EUR 5 a day) and home page (no extra
+  charge); no Mauritian child-seat law found, none stated; odysseo.mu unreachable (no price given); Casela plain day ticket not published as text;
+  La Vanille under-3 rule not stated. Details in the guide's `review.notes`.
+
+### English precheck (family guide, 2026-12-08)
+
+Stage: **english-prechecked** (family guide only). Checker: Claude, a precheck agent that did not write the guide; branch `family-mauritius`
+(local worktree, on top of the writer's f9285f0). Claims (`tools/claims.py`, ledger `docs/precheck/mauritius/english-claims.json`):
+81 current (ok 66, general 11, unverifiable 4) and 14 resolved (fixed 12, removed 2). Fixes by kind:
+- **Wrong fact**: season field (November is in the cyclone season); intro "no coast much more than an hour" (Grand Baie is 1-1.5 h, fare list);
+  dengue "all year" (Canada: risk varies by season); Mauritian winter "dry" (only the west coast); Christmas "dearest weeks" (unsourced; now
+  busiest, book first); Easter "in April" (28 March 2027); Day 7 "about an hour" -> an hour to an hour and a half, as in belle-mare-and-the-east.
+- **Source quality**: Sugar Beach "under-12s stay and eat free" removed with its KAYAK source; hepatitis A attributed to the US CDC (new source).
+- **Condition**: Île aux Cerfs booking is compulsory; car seat: conditions EUR 5 a day vs home page "no extra charge", both stated, plus free
+  airport delivery for rentals over 10 days; "two seats at most EUR 10 a day".
+- **Arithmetic**: ticket total now exact (MUR 25,260); every child band checked for ages 5 and 8.
+- **Voice/length**: sea safety limited to France's and the UK's wording (drownings, no-swimming signs); repeated taxi/time detail cut;
+  about 2,600 words with intro and answer (from about 2,960).
+- **Photo**: family-mauritius-5 shows one ring-tailed lemur, so its alt and caption are now singular.
+- Consistency: Casela GMS, La Vanille, Chamarel, Ebony, Île aux Cerfs, SSRBG, airport taxi fares, 48 km/11 km distances and hotel facts
+  (Eden Villa 600 m, Shandrani kids club 3-11, LUX* pool) match the published guides. stay-picks bases match where-to-stay exactly; `after: 3`
+  is "Choosing the coast and the room".
+- Sample: seed 1208, 40 ok claims; 31 quotes found by script; 9 CHECK lines (taxi-fare and MRA PDFs, car-rental conditions) confirmed by hand;
+  0 misses. No separate recheck worker was available.
+- Hard-to-translate sentences rewritten: the consent-letter sentence (Mauritius publishes no rule; Canada recommends one); the car-seat sentence
+  ("although its home page lists ... no extra charge"). Check both in every language.
+- Unverifiable / open for the reviewer: metservice.intnet.mu (503 / reset, 2026-12-08) for the 2026-27 outlook and the 1 November-15 May
+  season dates (same wording as the fact-checked health and best-time guides); Odysseo hours and price (odysseo.mu unreachable; described from
+  mauritiusnow only); Casela plain day ticket not published as text; no Mauritian child-seat law or minors' document rule found (none stated).
+
+### Review fix round (2026-12-08, family guide)
+
+Editor: Claude, a fix agent that neither wrote nor prechecked the guide; branch `family-mauritius` (local worktree). Contract: the blind score (7.5/10) list `.work/family-scores/mauritius-findings.md`; results per item in `.work/family-scores/mauritius-fixes.md`. One edit round plus a re-read of the touched items. Booking-critical 7 of 7 fixed: an all-in family budget for the one-week plan (two adults, children 5 and 8: about MUR 130,700 on a budget and MUR 211,800 at mid-range before flights; two rooms per level because no base pick publishes a dated rate for a room for four), second-week costs for four, age bands (Casela no under-4 price, Île aux Cerfs child rate 3-9 only, catamaran infants 1-4 free and no child fare from 5), the two Île aux Cerfs packages described and Day 5 moved to a weekend, LUX* Belle Mare from its own pages (Studio 17 12-17), Eden Villa and Veranda Belle Mare, a 96-word answer box with the booking order. Other 7 of 8 fixed (88%): car-seat wording, repeats and two FAQs cut, Pamplemousses and the Blue Bay boat described, a two-week day plan with OSRM moves, operator attributions, the fresh-water line, the flight and children's food. Open: PLAY kids-club ages (no LUX* page states them), whether under-4s ride Casela's jeep, where to buy nappies and formula (no official or operator page), Odysseo hours and price. Claims ledger 96 claims, 0 problems. About 2,750 words. Not marked reviewed.
+
+### English review closed (family guide, 2026-12-08)
+
+Stage: **english-reviewed** (family guide only). Checker: Claude, a fresh agent that did not write, precheck or fix the guide; closed by checklist against `.work/family-scores/mauritius-findings.md` (no re-score). `review.status` and registry `status` = `reviewed`; the guide stays unbuilt until its 14 translations are reviewed.
+
+| # | Kind | Result |
+|---|---|---|
+| 1 all-in family budget | booking-critical | fixed (two rooms per level: no base pick publishes a rate for a room for four; arithmetic re-done, totals match) |
+| 2 second-week costs | booking-critical | fixed |
+| 3 age bands | booking-critical | closed with note (Casela under-4 and Île aux Cerfs under-3 unpublished, said in the text; catamaran infants 1-4 free) |
+| 4 Île aux Cerfs packages | booking-critical | fixed (contents of both; Day 5 on a weekend) |
+| 5 resort policy from KAYAK | booking-critical | fixed (sentence gone; Sunlife fact sheet only) |
+| 6 east-coast picks | booking-critical | closed with note: this close added "LUX* publishes no age range for it" and attributed the lifeguard hours to Mr & Mrs Smith (LUX*'s pages give neither) |
+| 7 answer box | booking-critical | fixed (96 words, plan and booking order) |
+| 8 airport drive time | other | fixed |
+| 9 car seats | other | fixed |
+| 10 repeats and length | other | fixed |
+| 11 two sights described | other | fixed (Odysseo one line, site unreachable) |
+| 12 flight, baby supplies, food | other | open in part: no official or operator page for nappies and formula |
+| 13 second week | other | fixed |
+| 14 operator rules attributed | other | fixed |
+| 15 fresh water, demand phrase | other | fixed |
+
+Booking-critical 7 of 7 closed; other 7 of 8 fixed (88%): **pass**. Spot-check: 10 random claims added or changed by the fix round re-opened (passport office, time zone, OSRM legs, Île aux Cerfs weekend package, winter shelter, taxi-fare PDF, Sunset Garden menu, Karlos child price, MRA customs rates, Casela FMD notice): 0 misses. Photos: all 5 opened, location-correct. Claims ledger 97 claims, 0 problems.
+
 ## Translation review (2026-12-06, independent reviewer)
 
 Reviewer: Claude (project thread), with fresh workers who neither translated nor fixed the language they checked.

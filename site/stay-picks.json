@@ -44,6 +44,15 @@
       "Le Morne"
     ]
   },
+  "mauritius/family-mauritius": {
+    "guide": "where-to-stay-mauritius",
+    "bases": [
+      "Flic en Flac",
+      "Belle Mare",
+      "Blue Bay"
+    ],
+    "after": 3
+  },
   "mauritius/flic-en-flac-and-the-west": {
     "guide": "where-to-stay-mauritius",
     "bases": [
