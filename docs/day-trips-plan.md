@@ -35,3 +35,9 @@ blind-score loop); then one blind score by a fresh worker, whose finding list is
 writer) fact-checks and fixes to that list in at most two rounds; a fresh checker closes by checklist (no re-score);
 `review.status: "reviewed"`; then 14 languages (one Sonnet worker per language), a full fidelity check by another
 worker, a 150-sentence sample per language, and publication in all 15 languages together.
+
+Status (8 December 2026): **public** in all 15 languages. All eight guides closed by checklist after one score each;
+14 languages translated, every string read by a separate fidelity checker (about 450 fixes), a cross-language sweep of
+about 60 misread English sentences in every language (about 380 strings fixed), and a 150-row sample per language from
+the eight guides (seeds 5237-5718 in `docs/editions/<country>.md`): all 14 passed (0-3 rows with an error, at most 1
+serious); cs, hu and ro read through once more.
