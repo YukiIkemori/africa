@@ -157,7 +157,7 @@
   "publishedAt": "2026-12-08",
   "modifiedAt": "2026-12-08",
   "review": {
-    "status": "reviewed",
+    "status": "published",
     "notes": [
       "Writer (Claude subagent), 2026-12-08: family guide drafted from the brief of 8 December 2026. Read the same day with tools/readpage.py or curl + pdftotext: RDB booking portal pages (mountain-gorilla-tracking, golden-monkeys, caves, nature-walk, low-season-discount), Visit Rwanda (primate tracking, canopy walkway, museums and art galleries, immigration and visas), Nyungwe Pricing Scheme 2025-2026 PDF, Nyungwe FAQ PDF, Akagera pricing 2026-2027 PDF, Akagera FAQ PDF, Ruzizi rack rates 2026-2027 PDF, Akagera day-visitors page, KGM know-before-you-go and visit pages, RCHA museum fees page, UK FCDO entry requirements and safety pages, TravelHealthPro Rwanda, Canada Rwanda advice and consent-letter page, Kigali Serena's own page, African Spice Safaris' Mountain Gorilla View Lodge page, Visit Rwanda priced packages PDF (USD 350 4x4), OSRM routes and the OSM node of the King's Palace Museum.",
       "Not reachable: migration.gov.rw (connection reset), so no DGIE page on minors was read; the consent-letter advice rests on Canada's own consent-letter page (a recommendation for Canadian children, written here as general advice). rdb.rw (Nyandungu release) reset the connection too, so Nyandungu Eco-Park is left out of this guide.",

@@ -521,7 +521,7 @@
   }
  ],
  "review": {
-  "status": "reviewed",
+  "status": "published",
   "notes": [
    "Writer draft 2026-12-08 (family guide requested by Yuki, 8 December 2026). Read with tools/readpage.py on 2026-12-08: gov.za Home Affairs waiver, Free State child-restraint statement, Canada travel advice, NaTHNaC malaria and insect-bite factsheets, Hello Marloth game drives, places.co.za guided walks, Kurt Safari fees page, Rio Times fee report, Sabi Sabi rates, family package and EleFun pages, Pace terms, Two Oceans Aquarium plan-your-trip and ticket shop, SA Tourism Addo and Boulders articles, SAHO Pilanesberg, SANBI Kirstenbosch pages, uShaka rates, SA-Venues Leeuwenzee and Hippo Hollow. OSRM/Nominatim distances computed 2026-12-08. Sources with an earlier checkedOn are reused from the published South Africa guides (entry, health-and-safety, cape-town, best-time, garden-route, hermanus, durban, transport) with their supports and dates, not re-read today.",
    "Blocked: sanparks.org returns 403 (also via WebFetch), so the SANParks age rules rest on secondary pages: under-6 on SANParks drives from Hello Marloth (as kruger-national-park does), under-12 on rest-camp guided walks from places.co.za, a travel listing site. A search snippet of SANParks's own FAQ (sanparks.org/contact/faq/activities) and its activity matrix say the same (drives 6+, walks 12+), but neither could be opened. The gov.za 'requirements for travelling with children' FAQ timed out through the proxy on 2026-12-08, so its entry-guide date (2026-12-02) is kept.",

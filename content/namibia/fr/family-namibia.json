@@ -124,7 +124,7 @@
  "sources": [
   {
    "label": "UK FCDO · Namibia entry requirements",
-   "supports": "Visa à l’arrivée ou e-visa à 1 600 NAD au-dessus de 11 ans, à 800 NAD de 6 à 11 ans, gratuit avant 6 ans ; les enfants de 17 ans et moins ont besoin d’un acte de naissance intégral indiquant les deux parents, en original ou en copie certifiée conforme, l’acte abrégé n’étant pas accepté ; attestation de l’autre parent en cas de voyage avec un seul parent ; attestation des parents en cas de voyage avec un autre adulte."
+   "supports": "Visa à l’arrivée ou e-visa : NAD 1 600 au-dessus de 11, NAD 800 de 6 à 11 ans, gratuit avant 6 ans ; les enfants de 17 ans et moins ont besoin d’un acte de naissance intégral indiquant les deux parents, en original ou en copie certifiée conforme, l’acte abrégé n’étant pas accepté ; attestation de l’autre parent en cas de voyage avec un seul parent ; attestation des parents en cas de voyage avec un autre adulte."
   },
   {
    "label": "Ministère de l’Intérieur, de l’Immigration, de la Sûreté et de la Sécurité · Fiche d’information sur les conditions de visa (version 4, 28 mai 2025)",
@@ -334,8 +334,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude"
+  "translator": "Claude",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }
