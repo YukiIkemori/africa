@@ -91,6 +91,13 @@
     "status": "published"
   },
   {
+    "slug": "connectivity-tanzania",
+    "name": "eSIM, SIM and Wi-Fi in Tanzania",
+    "kind": "planning",
+    "region": "",
+    "status": "published"
+  },
+  {
     "slug": "arusha",
     "name": "Arusha",
     "kind": "destination",
@@ -157,6 +164,20 @@
     "slug": "nairobi-to-arusha",
     "name": "Nairobi to Arusha",
     "kind": "itineraries",
+    "region": "",
+    "status": "published"
+  },
+  {
+    "slug": "day-trips-from-arusha",
+    "name": "Day trips from Arusha",
+    "kind": "planning",
+    "region": "",
+    "status": "published"
+  },
+  {
+    "slug": "day-trips-from-stone-town",
+    "name": "Day trips from Stone Town",
+    "kind": "planning",
     "region": "",
     "status": "published"
   },

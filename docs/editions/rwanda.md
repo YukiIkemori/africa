@@ -354,6 +354,40 @@ Front image, licence and 15-language caption in `site/image-licenses.json` and `
 `site/assets/og/<country>.jpg`. Open items above stay as recorded (accepted as residuals for launch). PR and live
 checks: see the PR "AfricaVela: publish all six countries".
 
+## SIM/eSIM guide connectivity-rwanda: English, translations and publication (2026-12-08)
+
+Stage: **public** (all 15 languages), with the five other countries' SIM guides in one PR. Model: AsiaVela's
+`connectivity-thailand`. The generator now shows the Stay22 "rooms for your first nights" box on connectivity guides
+(`FIRST_NIGHTS_RE`), as on entry, money and first-trip guides.
+
+- English: written by one Claude agent from operators' and regulators' pages read on 2026-12-08; independent fact and
+  photo check by another (fixes recorded in `review.notes`); one blind editorial score (7/10, 12 findings as the
+  contract); one editing pass; closed by checklist (PASS, every critical finding fixed). No re-score.
+- Translation: 14 languages by Claude (Sonnet) workers, one per language; full fidelity review of every string by
+  separate workers (Rwanda Starter Pack wording, the most common error, fixed everywhere); cross-language check of 17
+  misread sentences (Kilimanjaro airport vs mountain, safari operator vs mobile operator, scratch/recharge cards,
+  liveness check, recharge vouchers, ordinary residence, pay-as-you-go); acceptance sample seed 61847 (150 rows per
+  language over the six SIM guides): all 14 passed (0-4 rows, at most 1 serious); cs, hu, ro read through once more.
+- Rate line in the Rwanda sources keeps "1,478.695" in most languages (the checker refuses a grouped 3-digit decimal).
+- Open: first-trip-rwanda says "buy a local SIM on arrival"; MTN lists an Airport Connect Shop with no hours, so the new guide names MTN Kimironko as the fallback. Airtel Rwanda is behind a bot wall: MTN prices only.
+
+## Day-trip guides (8 December 2026): day-trips-from-kigali
+
+Stage: **public** (all 15 languages), with the other countries' day-trip guides in one PR. Plan and stay picks:
+`docs/day-trips-plan.md`; Stay22 box from `site/stay-picks.json` (after 0), the same named hotels as the stay guides.
+
+- English: one writer per guide; one blind score by a separate worker (its finding list was the contract); fixes by the
+  reviewer in at most two rounds, with every price, time and fee rechecked on its official page (`review.notes`);
+  closed by checklist, no re-score.
+- Translation: 14 languages by Claude (Sonnet), one worker per language; full fidelity review of every string by
+  separate workers; cross-language sweep of the misread sentences ("by HH:MM" = at the latest, "off the road",
+  "battered hake", "the night of 7 June", "up to/within 24 hours", "a hotel transfer", species names and others);
+  150-row sample per language over the eight day-trip guides (seeds: de 5237, fr 5274, it 5311, es 5348, sv 5385,
+  nl 5422, da 5459, no 5496, fi 5533, pl 5570, pt 5607, cs 5644, hu 5681, ro 5718): all passed (0-3 rows, at most
+  1 serious); cs, hu and ro read through once more.
+- Checker quirks: "TZS 2,681.539" stays in English format; "25 December. In 2027" is written as "2027: ...".
+- Open: no published lunch prices on the Nyanza/Huye route, so none are given.
+
 ## Family guide (2026-12-08)
 
 **Stage: english-drafted** (`family-rwanda`, branch `family-rwanda`, local worktree commit; requested by Yuki on 8 December 2026).

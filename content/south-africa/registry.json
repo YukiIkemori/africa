@@ -63,6 +63,13 @@
     "status": "published"
   },
   {
+    "slug": "connectivity-south-africa",
+    "name": "eSIM, SIM and Wi-Fi in South Africa",
+    "kind": "planning",
+    "region": "",
+    "status": "published"
+  },
+  {
     "slug": "health-and-safety-south-africa",
     "name": "Health and safety in South Africa",
     "kind": "planning",
@@ -157,6 +164,27 @@
     "slug": "south-africa-14-days",
     "name": "South Africa in 14 days",
     "kind": "itineraries",
+    "region": "",
+    "status": "published"
+  },
+  {
+    "slug": "day-trips-from-cape-town",
+    "name": "Day trips from Cape Town",
+    "kind": "planning",
+    "region": "",
+    "status": "published"
+  },
+  {
+    "slug": "day-trips-from-johannesburg",
+    "name": "Day trips from Johannesburg",
+    "kind": "planning",
+    "region": "",
+    "status": "published"
+  },
+  {
+    "slug": "day-trips-from-durban",
+    "name": "Day trips from Durban",
+    "kind": "planning",
     "region": "",
     "status": "published"
   },

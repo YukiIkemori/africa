@@ -433,19 +433,9 @@
    "note": "The camps nearest the Mara River crossings, which peak in August.",
    "hotels": [
     {
-     "name": "Nasikia Mobile Migration Camp",
-     "address": "Kogatende, northern Serengeti, Serengeti National Park, Tanzania (June to October)",
-     "band": "budget"
-    },
-    {
      "name": "Kaskaz Mara Camp",
      "address": "Nyamalumbwa, northern Serengeti, Serengeti National Park, Tanzania",
      "band": "mid"
-    },
-    {
-     "name": "Taasa Migration Camp",
-     "address": "Kogatende, northern Serengeti, Serengeti National Park, Tanzania (16 May to 31 October)",
-     "band": "upper"
     }
    ]
   },
@@ -456,19 +446,9 @@
    "note": "The reserve camps put you on the plains while the herds are there.",
    "hotels": [
     {
-     "name": "Enchoro Wildlife Camp",
-     "address": "Enchoro Wildlife Camp, near Oloolaimutia Gate, Maasai Mara National Reserve, Kenya",
-     "band": "budget"
-    },
-    {
      "name": "Basecamp Masai Mara",
      "address": "Basecamp Masai Mara, Talek River, about 2 km from Talek Gate, Maasai Mara, Kenya",
      "band": "mid"
-    },
-    {
-     "name": "Elewana Sand River Masai Mara",
-     "address": "Sand River, southern Maasai Mara National Reserve, Kenya",
-     "band": "upper"
     }
    ]
   },
@@ -482,16 +462,6 @@
      "name": "Mountain Gorilla View Lodge",
      "address": "NR18, Kinigi, Musanze District, Rwanda",
      "band": "mid"
-    },
-    {
-     "name": "Amakoro Songa Lodge",
-     "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
-    },
-    {
-     "name": "Wilderness Bisate Lodge",
-     "address": "NR18, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
     }
    ]
   },
@@ -502,19 +472,9 @@
    "note": "In the dry winter the game gathers at the waterholes by these camps.",
    "hotels": [
     {
-     "name": "Halali Camp",
-     "address": "Halali Camp, Etosha National Park, Namibia",
-     "band": "budget"
-    },
-    {
      "name": "Okaukuejo Camp",
      "address": "Okaukuejo Camp, Etosha National Park, Namibia",
      "band": "mid"
-    },
-    {
-     "name": "Onkoshi Camp",
-     "address": "Onkoshi Camp, Etosha National Park, Namibia",
-     "band": "upper"
     }
    ]
   },
@@ -525,19 +485,9 @@
    "note": "Hazyview is a short drive from the southern gates for winter dawn drives.",
    "hotels": [
     {
-     "name": "Little Pilgrims Boutique Hotel",
-     "address": "R40 Main Road, Hazyview, South Africa",
-     "band": "budget"
-    },
-    {
      "name": "Hippo Hollow Country Estate",
      "address": "R40, Hazyview, South Africa",
      "band": "mid"
-    },
-    {
-     "name": "Tanamera Lodge",
-     "address": "Sabie Road, Hazyview, South Africa",
-     "band": "upper"
     }
    ]
   },
@@ -548,19 +498,9 @@
    "note": "The west coast is the most sheltered from August's trade wind.",
    "hotels": [
     {
-     "name": "Rayan Tourist Villa",
-     "address": "24 Morcellement Bismic, Flic en Flac, Mauritius",
-     "band": "budget"
-    },
-    {
      "name": "Gosun Beach Residence",
      "address": "Royal Road, Flic en Flac, Mauritius",
      "band": "mid"
-    },
-    {
-     "name": "Sugar Beach",
-     "address": "Coastal Road, Wolmar, Flic en Flac, Mauritius",
-     "band": "upper"
     }
    ]
   }
