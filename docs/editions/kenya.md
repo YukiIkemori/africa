@@ -429,3 +429,25 @@ Stage: **public** (all 15 languages). English `review.status` and registry `publ
   same error in 9 Zanzibar rates; fi and ro had self-catering as self-service / no meals): fixed.
 - Open: cs writes the Bank of Tanzania rates "2.681,539" (dot grouping) because the checker refuses a space-grouped
   decimal; hotel names after a definite article ("Il The Marly", "Das The Cape Colonial") left as house style.
+
+## Family guide (2026-12-08)
+
+**Stage: english-drafted.** New planning guide `family-kenya` ("Kenya with children"), requested by Yuki on
+2026-12-08; registry and `review.status` "drafted", no `factCheckedOn`, so it is not built until it is reviewed,
+translated and published. Branch `family-kenya` (local worktree).
+
+- Eight sections: eTA and insurance per child (group application, Germany's consent-letter advice); malaria for
+  children (UKHSA 2026 guidelines: weight-based doses, atovaquone-proguanil and mefloquine from 5 kg, no doxycycline
+  under 12), yellow fever from nine months, sun, rabies and fresh water; a table of camp and activity age limits
+  (Basecamp Masai Mara, Enchoro, Kicheche Mara North / Bush Olare / Valley Naboisho, Saruni Eagle View, Hemingways
+  Ol Seki, Governors' balloon 8+ and 1.2 m, Ol Pejeta); a children's fee table (KWS, Narok/Mara Triangle, Mara North,
+  Ol Pejeta, Sheldrick, Giraffe Centre, Madaraka Express, Safarilink); family rooms at the where-to-stay-kenya hotels;
+  Nairobi with children; small planes, the train and car seats; a family week (2 Karen + 4 Mara) and a fortnight
+  (+ 7 Diani). 5 FAQs, 47 sources, 5 new photos (`family-kenya-1` to `-5`).
+- Stay22: `site/stay-picks.json` entry `kenya/family-kenya` -> `where-to-stay-kenya`, bases Karen, Maasai Mara reserve
+  and its gates, Diani Beach, `after` 4 (the rooms section).
+- Open items: no Kenyan child car-seat rule found (advice only); Elewana's rates page behind a bot check (not used);
+  Basecamp Masai Mara figures are its 2026 table; flight times are 2026 timetables; KWS child band 6-17 as in the
+  reviewed Nairobi and Amboseli guides; blind editor scoring not run by the writer (left for the precheck).
+- Checks: article_check only the expected draft error (no factCheckedOn); edition_lint 0 errors (1 existing warning on
+  where-to-stay-kenya); unit tests OK; build and validate as recorded in the commit report.
