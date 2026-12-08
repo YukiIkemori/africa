@@ -195,7 +195,10 @@ def main():
         # an error from Sri Lanka, Nepal and India on, a warning on the older editions until they are cleaned
         if a.get('kind') == 'planning':
             level = 'WARN' if country in PRACTICAL_BOX_LEGACY else 'ERROR'
-            if a.get('hotelBases') and 'stay' not in slug and 'ryokan' not in slug and not slug.endswith('trip-cost'):
+            # the monthly where-to-go guides carry the named hotels of the stay guides they send the reader to
+            # (Yuki, handover of 2026-12-07: every new guide carries Stay22 links)
+            month_guide = slug.startswith('where-to-go-in-')
+            if a.get('hotelBases') and 'stay' not in slug and 'ryokan' not in slug and not slug.endswith('trip-cost') and not month_guide:
                 report(level, slug, 'practical guide has hotelBases: remove them (only stay and trip-cost guides keep a hotel box)')
             if a.get('food') and not re.search(r'food|hawker', slug):
                 report(level, slug, 'practical guide has a food box: remove it (only food guides keep one)')
