@@ -381,19 +381,9 @@
    "note": "Inside the reserve or by its gates, for the first dry-season game drives and any early herds.",
    "hotels": [
     {
-     "name": "Enchoro Wildlife Camp",
-     "address": "Enchoro Wildlife Camp, near Oloolaimutia Gate, Maasai Mara National Reserve, Kenya",
-     "band": "budget"
-    },
-    {
      "name": "Basecamp Masai Mara",
      "address": "Basecamp Masai Mara, Talek River, about 2 km from Talek Gate, Maasai Mara, Kenya",
      "band": "mid"
-    },
-    {
-     "name": "Elewana Sand River Masai Mara",
-     "address": "Sand River, southern Maasai Mara National Reserve, Kenya",
-     "band": "upper"
     }
    ]
   },
@@ -404,19 +394,9 @@
    "note": "Seronera is the base for a full day out to the western corridor, where the herds spend June.",
    "hotels": [
     {
-     "name": "Serengeti Osupuko Camp",
-     "address": "Rongai Hills, central Serengeti, Tanzania",
-     "band": "budget"
-    },
-    {
      "name": "Kati Kati Tented Camp",
      "address": "Central Serengeti National Park, Tanzania",
      "band": "mid"
-    },
-    {
-     "name": "Dunia Camp",
-     "address": "Moru area, Serengeti National Park, Tanzania",
-     "band": "upper"
     }
    ]
   },
@@ -430,16 +410,6 @@
      "name": "Mountain Gorilla View Lodge",
      "address": "NR18, Kinigi, Musanze District, Rwanda",
      "band": "mid"
-    },
-    {
-     "name": "Amakoro Songa Lodge",
-     "address": "HJ97+3W4, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
-    },
-    {
-     "name": "Wilderness Bisate Lodge",
-     "address": "NR18, Kinigi, Musanze District, Rwanda",
-     "band": "upper"
     }
    ]
   },
@@ -450,19 +420,9 @@
    "note": "The park camps, with their floodlit waterholes, still on their lower rates in June.",
    "hotels": [
     {
-     "name": "Halali Camp",
-     "address": "Halali Camp, Etosha National Park, Namibia",
-     "band": "budget"
-    },
-    {
      "name": "Okaukuejo Camp",
      "address": "Okaukuejo Camp, Etosha National Park, Namibia",
      "band": "mid"
-    },
-    {
-     "name": "Onkoshi Camp",
-     "address": "Onkoshi Camp, Etosha National Park, Namibia",
-     "band": "upper"
     }
    ]
   },
@@ -473,19 +433,9 @@
    "note": "The sheltered, dry west coast, with sunsets over the sea.",
    "hotels": [
     {
-     "name": "Rayan Tourist Villa",
-     "address": "24 Morcellement Bismic, Flic en Flac, Mauritius",
-     "band": "budget"
-    },
-    {
      "name": "Gosun Beach Residence",
      "address": "Royal Road, Flic en Flac, Mauritius",
      "band": "mid"
-    },
-    {
-     "name": "Sugar Beach",
-     "address": "Coastal Road, Wolmar, Flic en Flac, Mauritius",
-     "band": "upper"
     }
    ]
   }
