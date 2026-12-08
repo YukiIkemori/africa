@@ -213,7 +213,7 @@
   },
   {
    "label": "Ministerstwo Edukacji Podstawowej · Kalendarz szkolny na 2027 rok dla szkół publicznych (PDF)",
-   "supports": "Pierwszy trymestr szkolny 2027 roku zaczyna się 13 stycznia; Nowy Rok, 1 stycznia, jest świętem państwowym."
+   "supports": "Pierwszy okres szkolny 2027 roku zaczyna się 13 stycznia; Nowy Rok, 1 stycznia, jest świętem państwowym."
   },
   {
    "label": "Rząd RPA · Święta państwowe",
@@ -347,8 +347,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

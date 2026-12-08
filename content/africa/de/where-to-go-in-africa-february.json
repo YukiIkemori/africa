@@ -51,7 +51,7 @@
   {
    "title": "Südafrika: Kapstadt und die Winelands",
    "paragraphs": [
-    "Der Februar ist am Kap der Hochsommer und einer der trockensten Monate: Nach den langjährigen Durchschnittswerten der Weltorganisation für Meteorologie fallen in Kapstadt 17 mm Regen, bei einem mittleren Tageshöchstwert von 26,5 °C. Es ist auch die windige Jahreszeit. Südöstliche Sturmwinde, der „Cape Doctor“, können an klaren, heißen Tagen tagelang wehen und ein Wolkentuch über den Tafelberg ziehen, heben Sie sich die Seilbahn also für einen ruhigen Vormittag auf. Die Strände am Atlantik bleiben kalt; das Wasser der False Bay von Muizenberg bis zum Kap der Guten Hoffnung ist zum Schwimmen wärmer.",
+    "Der Februar ist am Kap der Hochsommer und einer der trockensten Monate: Nach den langjährigen Durchschnittswerten der Weltorganisation für Meteorologie fallen in Kapstadt 17 mm Regen, bei einem mittleren Tageshöchstwert von 26,5 °C. Es ist auch die windige Jahreszeit. Südöstliche Sturmwinde, der „Cape Doctor“, können an klaren, heißen Tagen tagelang wehen und ein Wolkentuch über den Tafelberg ziehen, heben Sie sich die Seilbahn also für einen ruhigen Vormittag auf. Die Strände am Atlantik bleiben kalt; das Wasser der False Bay von Muizenberg bis zum Cape Point ist zum Schwimmen wärmer.",
     "Unser Führer [Südafrika in 10 Tagen](south-africa/south-africa-10-days) fährt von Kapstadt nach Stellenbosch, Franschhoek und zur Garden Route; [Kapstadt in fünf Tagen](south-africa/cape-town) behandelt die Stadt, Robben Island und die Halbinsel für sich.",
     "In Südafrika kostet eine Reise in der mittleren Preisklasse etwa **EUR 155 pro Tag, alles eingerechnet**, aus unserem [Südafrika-Reisekostenführer](south-africa/south-africa-trip-cost).",
     "Südafrika hat im Februar keinen gesetzlichen Feiertag, und der Monat liegt im ersten Schulabschnitt (Term 1). An den meisten Sonntagen bis Ende März bauen die Kirstenbosch Summer Sunset Concerts am frühen Abend eine Bühne auf den Rasenflächen des Botanischen Gartens unterhalb des Tafelbergs auf; bringen Sie ein Picknick und eine Decke mit. Der [Südafrika-Festführer](south-africa/festivals-and-events-south-africa) nennt die Termine der Saison. In Gardens und Oranjezicht empfiehlt unser [Kapstadt-Unterkunftsführer](south-africa/where-to-stay-cape-town) das The Cape Colonial, das La Grenadine Petit Hotel und das Four Rosmead."
@@ -211,7 +211,7 @@
   },
   {
    "label": "South African Tourism · Exploring the False Bay coastline",
-   "supports": "Die False Bay reicht von Muizenberg bis zum Kap der Guten Hoffnung; das Wasser auf dieser Seite des Kaps ist wärmer."
+   "supports": "Die False Bay reicht von Muizenberg bis zum Cape Point; das Wasser auf dieser Seite des Kaps ist wärmer."
   },
   {
    "label": "Regierung von Südafrika · Public holidays",
@@ -304,8 +304,8 @@
  },
  "photos": {
   "where-to-go-in-africa-february-2": {
-   "alt": "Ein Gepard steht über drei jungen Jungtieren auf kurzem grünem Gras in der Nähe der Ndutu Lodge",
-   "caption": "Ein Gepard und ihre Jungen in der Nähe der Ndutu Lodge auf den südlichen Serengeti-Ebenen"
+   "alt": "Ein Gepard steht über drei Jungen auf kurzem grünem Gras in der Nähe der Ndutu Lodge",
+   "caption": "Ein Gepard und seine Jungen in der Nähe der Ndutu Lodge auf den südlichen Serengeti-Ebenen"
   },
   "where-to-go-in-africa-february-3": {
    "alt": "Ein langer weißer Sandstrand mit Seegras an der Flutlinie, Palmen und ruhigem türkisfarbenem Indischen Ozean bei Diani",
@@ -325,8 +325,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

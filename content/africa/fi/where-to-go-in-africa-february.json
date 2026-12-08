@@ -27,7 +27,7 @@
    "paragraphs": [
     "Näillä kolmella matkalla helmikuun sää ja eläimet sopivat ensimmäiselle vierailulle, ja rantaa on siellä, missä sellainen on. Taulukossa ne on vertailtu keskihintaluokan päiväkuluineen.",
     "| Matka | Helmikuun sää | Keskihintaluokan päivä, henkeä kohti | Juhlapäivät ja tapahtumat |\n| --- | --- | --- | --- |\n| Tansania: vasikointi Ndutussa, sitten Sansibar | Pohjoisessa kuivempi jakso, Sansibarilla vuoden vähiten sadepäiviä | 390 EUR | Vasikointi huipentuu. Ramadan joinakin vuosina. Kilimanjaro Marathon helmi- tai maaliskuussa |\n| Kenia: Amboseli, Laikipia ja rannikko | Mombasan kuivin kuukausi (15 mm) | 325 EUR | Magical Kenya Open Nairobissa. Ramadan joinakin vuosina |\n| Etelä-Afrikka: Kapkaupunki ja viinialue | Kuivaa ja kuumaa (17 mm, ylin lämpötila 26,5 °C) | 155 EUR | Kirstenboschin sunnuntaikonsertit. Ei yleisiä vapaapäiviä |",
-    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivämäärällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
+    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivien määrällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
    ]
   },
   {
@@ -51,7 +51,7 @@
   {
    "title": "Etelä-Afrikka: Kapkaupunki ja viinialue",
    "paragraphs": [
-    "Helmikuu on Kapin keskikesä ja yksi sen kuivimmista kuukausista: Maailman ilmatieteen järjestön pitkän aikavälin keskiarvojen mukaan Kapkaupungissa sataa 17 mm ja päivän ylin lämpötila on keskimäärin 26,5 °C. Se on myös tuulten aikaa. Kaakkoistuulet eli ”Cape Doctor” voivat puhaltaa päiväkausia kirkkaina, kuumina päivinä ja vetää pilvilakanan Pöytävuoren ylle, joten säästä köysirata tyyntä aamua varten. Atlantin rannat pysyvät kylminä. False Bayn vesi Muizenbergistä Kapin niemelle on uimiseen lämpimämpää.",
+    "Helmikuu on Kapin keskikesä ja yksi sen kuivimmista kuukausista: Maailman ilmatieteen järjestön pitkän aikavälin keskiarvojen mukaan Kapkaupungissa sataa 17 mm ja päivän ylin lämpötila on keskimäärin 26,5 °C. Se on myös tuulten aikaa. Kaakkoistuulet eli ”Cape Doctor” voivat puhaltaa päiväkausia kirkkaina, kuumina päivinä ja vetää pilvilakanan Pöytävuoren ylle, joten säästä köysirata tyyntä aamua varten. Atlantin rannat pysyvät kylminä. False Bayn vesi Muizenbergistä Cape Pointiin on uimiseen lämpimämpää.",
     "Oppaamme [Etelä-Afrikka 10 päivässä](south-africa/south-africa-10-days) ajaa Kapkaupungista Stellenboschiin, Franschhoekiin ja Garden Routelle. [Kapkaupunki viidessä päivässä](south-africa/cape-town) kattaa kaupungin, Robben Islandin ja niemimaan sellaisenaan.",
     "Etelä-Afrikassa keskihintaluokan matka maksaa noin **155 EUR päivässä kaikki mukaan lukien** [Etelä-Afrikan matkakustannusoppaamme](south-africa/south-africa-trip-cost) mukaan.",
     "Etelä-Afrikassa ei ole helmikuussa yleistä vapaapäivää, ja kuukausi osuu ensimmäiselle lukukaudelle. Useimpina sunnuntaina maaliskuun loppuun asti Kirstenbosch Summer Sunset Concerts tuo lavan Pöytävuoren alla olevan kasvitieteellisen puutarhan nurmikoille alkuillasta. Ota mukaan eväät ja viltti. Kauden päivämäärät löytyvät [Etelä-Afrikan festivaalioppaasta](south-africa/festivals-and-events-south-africa). Gardensissa ja Oranjezichtissä [Kapkaupungin majoitusoppaamme](south-africa/where-to-stay-cape-town) suosittelee The Cape Colonialia, La Grenadine Petit Hotelia ja Four Rosmeadia."
@@ -211,7 +211,7 @@
   },
   {
    "label": "South African Tourism · Exploring the False Bay coastline",
-   "supports": "False Bay ulottuu Muizenbergistä Kapin niemelle. Veden lämpötila on tällä puolella Kapia lämpimämpi."
+   "supports": "False Bay ulottuu Muizenbergistä Cape Pointiin. Veden lämpötila on tällä puolella Kapia lämpimämpi."
   },
   {
    "label": "South African Government · Public holidays",
@@ -325,8 +325,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

@@ -198,7 +198,7 @@
    "supports": "Secondo trimestre dal 6 aprile al 25 giugno 2027 (maggio cade nel trimestre)."
   },
   {
-   "label": "SAnews (agenzia di stampa del governo sudafricano) · Ai visitatori giornalieri del Kruger ricordate le quote ai cancelli",
+   "label": "SAnews (agenzia di stampa del governo sudafricano) · Le quote ai cancelli ricordate ai visitatori giornalieri del Kruger",
    "supports": "La quota di visitatori giornalieri è applicata tutto l’anno e viene raggiunta per lo più nei fine settimana lunghi e nelle vacanze scolastiche."
   },
   {
@@ -301,8 +301,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

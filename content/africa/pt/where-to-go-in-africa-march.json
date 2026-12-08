@@ -161,7 +161,7 @@
   },
   {
    "label": "South African Tourism · Explorar o litoral da False Bay",
-   "supports": "A False Bay estende-se de Muizenberg ao Cabo da Boa Esperança; a água deste lado do Cabo é mais quente."
+   "supports": "A False Bay estende-se de Muizenberg a Cape Point; a água deste lado do Cabo é mais quente."
   },
   {
    "label": "Governo da África do Sul · Feriados nacionais",
@@ -335,8 +335,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

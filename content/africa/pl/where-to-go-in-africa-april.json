@@ -156,7 +156,7 @@
   },
   {
    "label": "Rząd RPA · Święta państwowe",
-   "supports": "Dzień Wolności 27 kwietnia; Wielki Piątek i Dzień Rodziny następują po Wielkanocy."
+   "supports": "Dzień Wolności 27 kwietnia; Wielki Piątek i Dzień Rodziny zależą od daty Wielkanocy."
   },
   {
    "label": "Two Oceans Marathon · 2027 dates announced",
@@ -330,8 +330,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

@@ -80,7 +80,7 @@
   {
    "title": "Hvor du ikke bør reise i mars, og hvorfor",
    "paragraphs": [
-    "På disse stedene jobber mars mot en vanlig reise."
+    "På disse stedene er mars en dårlig måned for en vanlig reise."
    ],
    "bullets": [
     "**Maasai Mara og Nairobi sent i måneden**: de lange regntidene begynner i mars (95 mm i Narok), og flokkene er fortsatt i Tanzania. Reis fra juni til oktober. Se [guiden til beste reisetid i Kenya](kenya/best-time-kenya).",
@@ -245,7 +245,7 @@
   },
   {
    "label": "Storbritannias utenriksdepartement (FCDO) · Mauritius safety and security",
-   "supports": "Den tropiske syklonsesongen varer vanligvis fra november til mai. Under en syklon har du kanskje ikke lov til å forlate overnattingsstedet."
+   "supports": "Den tropiske syklonsesongen varer vanligvis fra november til mai. Under en syklon har du ikke lov til å forlate overnattingsstedet."
   },
   {
    "label": "Mauritius Tourism Promotion Authority · Festivals in Mauritius",
@@ -335,8 +335,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

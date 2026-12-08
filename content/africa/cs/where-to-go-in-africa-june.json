@@ -8,7 +8,7 @@
  "description": "Červen v Africe znamená začátek sucha na východě a zimu na jihu. Pět cest od Mary a rwandských goril po Etoshu a Mauricius, s cenou za den.",
  "searchIntent": "Kam v červnu cestovat po Africe: které safari parky jsou suché, kde uvidíte migraci a gorily, které pláže se hodí na začátek zimy, denní náklady, červnové svátky a akce a kam nejezdit.",
  "intro": "Červen je měsíc, kdy se safari rok láme. V Keni, Tanzanii a Rwandě skončily dlouhé deště, tráva na pláních schne a pakoně se ze západního Serengeti vydávají směrem k Maře. Na dalekém jihu je zima: v Namibii je chladno, jasno a sucho, na Mauriciu jsou na krytém západním pobřeží klidné a suché plážové týdny a Kapské Město má nejdeštivější měsíc. Najdete tu pět cest, které se na červen hodí, kolik na nich stojí den, svátky a akce, které mění rezervaci, a místa, která je lepší nechat na jiný měsíc.",
- "answer": "V červnu vyrazte na safari do **keňské Maasai Mary** nebo do **západního Serengeti v Tanzanii** a skončete na Zanzibaru, vyhledejte gorily ve **Rwandě** (nejdřív si koupte povolení za 1 500 USD), vydejte se do **Etoshy v Namibii** v chladném suchém období, nebo zůstaňte na suchém západním pobřeží **Mauricia**. Den na střední úrovni stojí zhruba 325 EUR na osobu v Keni, 390 EUR v Tanzanii, 505 EUR ve Rwandě, 285 EUR v Namibii a 150 EUR na Mauriciu, vše v ceně. Vynechte Kapské Město v jeho nejdeštivějším měsíci a severní pobřeží Keni a přechody řeky Mara si nechte na srpen nebo září. V Keni připadá Madaraka Day na 1. června, v Jihoafrické republice Den mládeže na 16. června a Kigali pořádá v červnu svůj Mírový maraton.",
+ "answer": "V červnu vyrazte na safari do **keňské Maasai Mary** nebo do **západního Serengeti v Tanzanii** a skončete na Zanzibaru, vyhledejte gorily ve **Rwandě** (nejdřív si koupte povolení za 1 500 USD), vydejte se do **Etoshy v Namibii** v chladném suchém období, nebo zůstaňte na suchém západním pobřeží **Mauricia**. Den na střední úrovni stojí zhruba 325 EUR na osobu v Keni, 390 EUR v Tanzanii, 505 EUR ve Rwandě, 285 EUR v Namibii a 150 EUR na Mauriciu, vše v ceně. Vynechte Kapské Město v jeho nejdeštivějším měsíci i severní pobřeží Keni; přechody řeky Mara si nechte na srpen nebo září. V Keni připadá Madaraka Day na 1. června, v Jihoafrické republice Den mládeže na 16. června a Kigali pořádá v červnu svůj Mírový maraton.",
  "duration": "Jedna země na 5 až 10 dní, nebo dvě sousední na 14 dní.",
  "base": "Maasai Mara, Seronera ve středním Serengeti a Zanzibar, Kinigi pod sopkami Virunga, Etosha a Sossusvlei a Flic en Flac na západním pobřeží Mauricia.",
  "season": "Červen, začátek dlouhého období sucha v Keni, Tanzanii a Rwandě a začátek zimy v Namibii, Jihoafrické republice a na Mauriciu.",
@@ -92,7 +92,7 @@
     "Na těchto místech je červen pro běžnou cestu nevýhodou."
    ],
    "bullets": [
-    "**Kapské Město a Winelands**: červen je nejdeštivější měsíc, s 93 mm srážek přibližně za 13 dní a maximy 18,1 °C, takže dny na Stolové hoře a u Kap Point potřebují časovou rezervu. Jeďte od listopadu do března; viz [průvodce Kdy jet do Jihoafrické republiky](south-africa/best-time-south-africa).",
+    "**Kapské Město a Winelands**: červen je nejdeštivější měsíc, s 93 mm srážek přibližně za 13 dní a maximy 18,1 °C, takže dny na Stolové hoře a u Cape Point potřebují časovou rezervu. Jeďte od listopadu do března; viz [průvodce Kdy jet do Jihoafrické republiky](south-africa/best-time-south-africa).",
     "**Severní pobřeží Keni, Watamu a Malindi**: Malindi má v červnu v průměru 154 mm srážek přibližně za 12 dní. Plážová sezona na pobřeží trvá od prosince do března; viz [průvodce Kdy jet do Keni](kenya/best-time-kenya).",
     "**Severní Serengeti kvůli přechodům řeky Mara**: v červnu jsou stáda stále na západě parku, kde tráví červen a červenec, než se vydají na sever. Přechody vrcholí v srpnu a září; viz [průvodce Kdy vyrazit do Tanzanie](tanzania/best-time-tanzania)."
    ]
@@ -267,7 +267,7 @@
   },
   {
    "label": "Department of Basic Education (Jihoafrická republika) · Školní kalendář 2027 (Government Gazette)",
-   "supports": "Druhý trimestr od 6. dubna do 25. června 2027, takže pololetní školní prázdniny začínají koncem června; Den mládeže 16. června."
+   "supports": "Druhé školní čtvrtletí od 6. dubna do 25. června 2027, takže pololetní školní prázdniny začínají koncem června; Den mládeže 16. června."
   },
   {
    "label": "Světová meteorologická organizace · klima Port Louis (Mauritius Meteorological Services)",
@@ -345,8 +345,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

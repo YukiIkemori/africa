@@ -71,7 +71,7 @@
   {
    "title": "Hová ne menjen májusban, és miért",
    "paragraphs": [
-    "Ezeken a helyeken a május egy átlagos út ellen dolgozik."
+    "Ezeken a helyeken a május nem kedvez egy átlagos útnak."
    ],
    "bullets": [
     "**Kenya**: a hosszú esők a parton májusban, a legcsapadékosabb hónapban tetőznek, Mombasában 240 mm-rel, Malindiban 298 mm-rel; Nairobiban még mindig átlagosan 177 mm, a Mara közelében lévő Narokban 92 mm esik. A [Mikor utazzon Kenyába útmutató](kenya/best-time-kenya) elmagyarázza, miért jobb június végétől októberig a Mara.",
@@ -301,8 +301,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

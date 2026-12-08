@@ -161,7 +161,7 @@
   },
   {
    "label": "South African Tourism · Exploring the False Bay coastline",
-   "supports": "Die False Bay reicht von Muizenberg bis zum Kap der Guten Hoffnung; das Wasser auf dieser Seite des Kaps ist wärmer."
+   "supports": "Die False Bay reicht von Muizenberg bis zum Cape Point; das Wasser auf dieser Seite des Kaps ist wärmer."
   },
   {
    "label": "Regierung von Südafrika · Public holidays",
@@ -335,8 +335,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

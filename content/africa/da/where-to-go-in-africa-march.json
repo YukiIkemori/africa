@@ -260,7 +260,7 @@
    "supports": "En 33 meter høj statue af Shiva ved indgangen til kratersøen; farverige helligdomme rundt om bredden."
   },
   {
-   "label": "South African Tourism · Kruger National Parks sommerfugle",
+   "label": "South African Tourism · Kruger National Parks fugle om sommeren",
    "supports": "Sommer (november til marts): trækfugle, over 500 arter, mange dyreunger; der kan blive meget varmt."
   },
   {
@@ -335,8 +335,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

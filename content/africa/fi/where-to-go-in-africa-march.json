@@ -27,7 +27,7 @@
    "paragraphs": [
     "Näillä neljällä matkalla maaliskuun sää ja tapahtumat toimivat puolestasi, ja kaksi niistä on parhaimmillaan kuun alkupuoliskolla. Taulukossa ne on vertailtu keskihintaluokan päiväkuluineen.",
     "| Matka | Maaliskuun sää | Keskihintaluokan päivä, henkeä kohti | Juhlapäivät ja tapahtumat |\n| --- | --- | --- | --- |\n| Etelä-Afrikka: Kapkaupunki ja viinialue | Kuivaa ja lämmintä: 20 mm sadetta, ylin lämpötila noin 25 °C | 155 EUR | Human Rights Day 21. maaliskuuta. Cycle Tour ja Jazz Festival. Pääsiäinen joinakin vuosina |\n| Tansania: vasikointitasangot Ndutussa | Laumat eteläisillä tasangoilla, pitkät sateet kuun lopulta | 390 EUR | Pääsiäinen joinakin vuosina. Eid al-Fitr, kun Ramadan päättyy maaliskuussa |\n| Kenia: Amboseli ja Diani Beach | Rannikolla lämmintä ja yhä melko kuivaa (56 mm Mombasassa), pitkät sateet alkavat | 325 EUR | Pääsiäinen joinakin vuosina. Idd-ul-Fitr, kun Ramadan päättyy maaliskuussa |\n| Mauritius: länsirannikko | Kuumaa, sataa noin puolet helmikuun määrästä, sykloonikausi | 150 EUR | Independence and Republic Day 12. maaliskuuta. Maha Shivaratri helmi- tai maaliskuussa |",
-    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivämäärällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
+    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivien määrällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
    ]
   },
   {
@@ -161,7 +161,7 @@
   },
   {
    "label": "South African Tourism · Exploring the False Bay coastline",
-   "supports": "False Bay ulottuu Muizenbergistä Kapin niemelle. Veden lämpötila on tällä puolella Kapia lämpimämpi."
+   "supports": "False Bay ulottuu Muizenbergistä Cape Pointiin. Veden lämpötila on tällä puolella Kapia lämpimämpi."
   },
   {
    "label": "South African Government · Public holidays",
@@ -335,8 +335,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

@@ -108,7 +108,7 @@
   },
   {
    "q": "Je leden dobrý na gorilí výpravy ve Rwandě?",
-   "a": "Ano. Spadá do krátkého sušího období mezi dvěma dešťovými obdobími, s 71,0 mm srážek v Musanze proti 173,8 mm v dubnu, a od listopadu do května stojí povolení 1 050 USD místo 1 500 USD, pokud také strávíte dvě placené noci v Akageře a/nebo v Nyungwe s jednou placenou aktivitou."
+   "a": "Ano. Spadá do krátkého suššího období mezi dvěma dešťovými obdobími, s 71,0 mm srážek v Musanze proti 173,8 mm v dubnu, a od listopadu do května stojí povolení 1 050 USD místo 1 500 USD, pokud také strávíte dvě placené noci v Akageře a/nebo v Nyungwe s jednou placenou aktivitou."
   }
  ],
  "food": [],
@@ -213,7 +213,7 @@
   },
   {
    "label": "Department of Basic Education · Školní kalendář 2027 pro veřejné školy (PDF)",
-   "supports": "První školní trimestr roku 2027 začíná 13. ledna; Nový rok, 1. ledna, je státní svátek."
+   "supports": "První školní čtvrtletí roku 2027 začíná 13. ledna; Nový rok, 1. ledna, je státní svátek."
   },
   {
    "label": "Vláda Jihoafrické republiky · Státní svátky",
@@ -347,8 +347,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

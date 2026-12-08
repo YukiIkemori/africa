@@ -27,7 +27,7 @@
    "paragraphs": [
     "Näillä neljällä matkalla tammikuun sää sopii safarille, gorillavaellukselle tai rannalle. Taulukossa ne on vertailtu keskihintaluokan päiväkuluineen.",
     "| Matka | Tammikuun sää | Keskihintaluokan päivä, henkeä kohti | Juhlapäivät ja tapahtumat |\n| --- | --- | --- | --- |\n| Tansania: Ndutu ja Sansibar | Kuivempi jakso sadekausien välissä, kuumat ja aurinkoiset rantaviikot | 390 EUR | Uudenvuodenpäivä. Zanzibar Revolution Day 12. tammikuuta |\n| Kenia: Amboseli, Laikipia ja Diani | Kuiva tauko puistoissa, rannikon kuivimmat viikot | 325 EUR | Uudenvuodenpäivä |\n| Etelä-Afrikka: Kapkaupunki ja viinialue | Kuivaa, kuumaa ja tuulista | 155 EUR | Uudenvuodenpäivä. Tweede Nuwe Jaar. Kirstenboschin sunnuntaikonsertit |\n| Ruanda: gorillat | Lyhyt kuivempi jakso kahden sadekauden välissä | 505 EUR | Uusi vuosi, 1. ja 2. tammikuuta. Umuganda kuukauden viimeisenä lauantaina |",
-    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivämäärällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
+    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivien määrällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
    ]
   },
   {
@@ -209,7 +209,7 @@
   },
   {
    "label": "City of Cape Town · Violent and gale-force winds",
-   "supports": "Kaakkoiset tai eteläiset myrskytuulet voivat puhaltaa päiväkausia peräkkäin kesäkuukausina. 'Cape Doctor' puhaltaa kirkkaina, kuumina päivinä, kun Pöytävuoren päällä on 'pöytäliina'."
+   "supports": "Kaakkoiset myrskytuulet voivat puhaltaa päiväkausia peräkkäin kesäkuukausina. 'Cape Doctor' puhaltaa kirkkaina, kuumina päivinä, kun Pöytävuoren päällä on 'pöytäliina'."
   },
   {
    "label": "Department of Basic Education · 2027 school calendar for public schools (PDF)",
@@ -347,8 +347,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

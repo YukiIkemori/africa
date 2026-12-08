@@ -27,7 +27,7 @@
    "paragraphs": [
     "Näillä kolmella matkalla toukokuun sää toimii puolestasi. Taulukossa ne on vertailtu keskihintaluokan päiväkuluineen.",
     "| Matka | Toukokuun sää | Keskihintaluokan päivä, henkeä kohti | Juhlapäivät ja tapahtumat |\n| --- | --- | --- | --- |\n| Namibia: Sossusvlei, rannikko ja Etosha | Kuivakausi alkaa, lämpimät päivät ja kylmät yöt | 285 EUR | Workers' Day 1. toukokuuta, Cassinga Day 4. toukokuuta, Africa Day 25. toukokuuta, Genocide Remembrance Day (kansanmurhan muistopäivä) 28. toukokuuta. Lüderitz Crayfish Festival noin 1. toukokuuta |\n| Etelä-Afrikka: Kruger ja Kap | Krugerissa kuivaa ja leutoa, Kapin sateet alkavat | 155 EUR | Workers' Day 1. toukokuuta. Cape Town Marathon toukokuun lopussa. Koulut ovat lukukaudella |\n| Mauritius: Le Morne ja länsirannikko | Viileämpää, tuulisempaa ja länsirannikolla kuivempaa | 150 EUR | Labour Day 1. toukokuuta |",
-    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivämäärällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
+    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivien määrällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
    ]
   },
   {
@@ -301,8 +301,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

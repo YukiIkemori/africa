@@ -54,7 +54,7 @@
     "Luty to pełnia lata na Przylądku i jeden z jego najsuchszych miesięcy: według wieloletnich średnich Światowej Organizacji Meteorologicznej w Kapsztadzie spada 17 mm deszczu, a średnie dobowe maksimum wynosi 26,5°C. To także pora wiatrów. Południowo-wschodnie wichury, zwane „Cape Doctor”, potrafią wiać całymi dniami w czyste, gorące dni i naciągać na Górę Stołową „obrus” z chmur, więc kolejkę linową zachowaj na spokojny poranek. Plaże nad Atlantykiem pozostają zimne; woda w False Bay, od Muizenbergu po Cape Point, jest cieplejsza do kąpieli.",
     "Nasza [RPA w 10 dni](south-africa/south-africa-10-days) prowadzi z Kapsztadu do Stellenbosch, Franschhoek i na Garden Route; [Kapsztad w pięć dni](south-africa/cape-town) opisuje samo miasto, Robben Island i Półwysep.",
     "W RPA podróż klasy średniej kosztuje około **EUR 155 dziennie, wszystko wliczone**, według naszego [przewodnika po kosztach podróży do RPA](south-africa/south-africa-trip-cost).",
-    "RPA nie ma w lutym żadnego święta państwowego, a miesiąc przypada w pierwszym trymestrze szkolnym. W większość niedziel do końca marca Kirstenbosch Summer Sunset Concerts ustawiają wczesnym wieczorem scenę na trawnikach ogrodu botanicznego pod Górą Stołową; zabierz piknik i koc. Daty sezonu podaje [przewodnik po festiwalach w RPA](south-africa/festivals-and-events-south-africa). W dzielnicach Gardens i Oranjezicht nasz [przewodnik po noclegach w Kapsztadzie](south-africa/where-to-stay-cape-town) poleca The Cape Colonial, La Grenadine Petit Hotel i Four Rosmead."
+    "RPA nie ma w lutym żadnego święta państwowego, a miesiąc przypada w pierwszym okresie szkolnym. W większość niedziel do końca marca Kirstenbosch Summer Sunset Concerts ustawiają wczesnym wieczorem scenę na trawnikach ogrodu botanicznego pod Górą Stołową; zabierz piknik i koc. Daty sezonu podaje [przewodnik po festiwalach w RPA](south-africa/festivals-and-events-south-africa). W dzielnicach Gardens i Oranjezicht nasz [przewodnik po noclegach w Kapsztadzie](south-africa/where-to-stay-cape-town) poleca The Cape Colonial, La Grenadine Petit Hotel i Four Rosmead."
    ]
   },
   {
@@ -219,7 +219,7 @@
   },
   {
    "label": "Ministerstwo Edukacji Podstawowej · Kalendarz szkolny na 2027 rok dla szkół publicznych (PDF)",
-   "supports": "Trymestr 1 od 13 stycznia do 19 marca 2027."
+   "supports": "Okres 1 od 13 stycznia do 19 marca 2027."
   },
   {
    "label": "SANBI · Kirstenbosch Summer Sunset Concerts 2026/27",
@@ -325,8 +325,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

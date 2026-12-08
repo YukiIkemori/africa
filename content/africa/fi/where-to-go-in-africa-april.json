@@ -27,7 +27,7 @@
    "paragraphs": [
     "Näillä kolmella matkalla huhtikuun sää toimii puolestasi. Taulukossa ne on vertailtu keskihintaluokan päiväkuluineen.",
     "| Matka | Huhtikuun sää | Keskihintaluokan päivä, henkeä kohti | Juhlapäivät ja tapahtumat |\n| --- | --- | --- | --- |\n| Etelä-Afrikka: Kapkaupunki, Garden Route ja Kruger | Kapilla leutoa ja enimmäkseen kuivaa, Krugerissa sateet vähenevät | 155 EUR | Freedom Day 27. huhtikuuta. Two Oceans Marathon Kapkaupungissa maalis- ja huhtikuun vaihteessa |\n| Namibia: Sossusvlei, Swakopmund ja Etosha | Sateet päättyvät, tasangot vihreitä, sorateiden kunto yhä huono | 285 EUR | Lüderitz Crayfish Festival noin 1. toukokuuta. Windhoekin karnevaali WIKA joinakin vuosina |\n| Mauritius: Le Morne ja rannikot | Lämmin meri ja vähemmän sadetta kuin kesällä, sykloonikausi toukokuuhun asti | 150 EUR | Ougadi, kuun ja auringon kalenteriin perustuva uusi vuosi, joinakin vuosina |",
-    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivämäärällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
+    "Kaikki tämän sivun päiväkulut perustuvat kyseisen maan matkakustannusoppaaseen: sen keskihintaluokan kokonaishintaan henkeä kohti kaikki mukaan lukien, kahdelle samassa huoneessa majoittuvalle, jaettuna oppaan päivien määrällä ja muunnettuna euroiksi oppaassa mainitulla kurssilla. Summa kattaa huoneet, ateriat, paikallisliikenteen, puistomaksut, aktiviteetit ja varalle jätettävän summan. Vain kansainvälinen lento on erikseen. Jokainen opas hinnoittelee oman reittinsä, joten luvut kertovat maan hintatason, eivät tarjousta omille päivämäärillesi."
    ]
   },
   {
@@ -330,8 +330,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }

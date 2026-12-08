@@ -314,7 +314,7 @@
    "supports": "Malindi a giugno: 154 mm di pioggia in 12 giorni."
   },
   {
-   "label": "SAnews (agenzia di stampa del governo sudafricano) · Ai visitatori giornalieri del Kruger National Park ricordate le quote ai cancelli",
+   "label": "SAnews (agenzia di stampa del governo sudafricano) · Le quote ai cancelli ricordate ai visitatori giornalieri del Kruger National Park",
    "supports": "SANParks: la quota di visitatori giornalieri è applicata per tutto l’anno e la capacità di carico viene raggiunta per lo più nei fine settimana lunghi e nelle vacanze scolastiche; prenotazione anticipata tramite SANParks Reservations."
   }
  ],
@@ -345,8 +345,10 @@
   }
  },
  "review": {
-  "status": "translated",
+  "status": "published",
   "translatedAt": "2026-12-08",
-  "translator": "Claude (Sonnet)"
+  "translator": "Claude (Sonnet)",
+  "reviewedAt": "2026-12-08",
+  "publishedAt": "2026-12-08"
  }
 }
